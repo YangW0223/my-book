@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="180" viewBox="0 0 820 180" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+<title id="title">奖励、忽视与行为出现频率</title>
+<desc id="desc">第一行：行为，受到奖励，出现得更多。第二行：行为，被忽视，出现得更少。每行各有两支从左向右的箭头。</desc>
+<rect width="820" height="180" fill="#fff"/>
+<defs>
+  <marker id="arrow" viewBox="0 0 18 12" refX="17" refY="6" markerWidth="18" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L18 6 L0 12 L3.5 6 Z" fill="#111" stroke="none"/></marker>
+</defs>
+<g fill="#111" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="400">
+<g>
+  <text x="32" y="64">行为</text>
+  <path d="M127 52 H284"/>
+  <text x="312" y="64">受到奖励</text>
+  <path d="M470 52 H600"/>
+  <text x="628" y="64">出现得更多</text>
+</g>
+<g>
+  <text x="32" y="142">行为</text>
+  <path d="M127 130 H284"/>
+  <text x="312" y="142">被忽视</text>
+  <path d="M470 130 H600"/>
+  <text x="628" y="142">出现得更少</text>
+</g>
+</g>
+<style>g g path { fill:none; stroke:#111; stroke-width:2; marker-end:url(#arrow); }</style>
+</svg>
