@@ -32,6 +32,7 @@
   let queryActive = false;
   let activeId = '';
   let animationFrame = 0;
+  let focusRequestVersion = 0;
 
   try {
     desktopCollapsed = window.localStorage.getItem(storageKey) === 'true';
@@ -162,10 +163,24 @@
       saveDesktopPreference();
     }
     renderSidebar();
-    focusWithoutScrolling(focusSearch && search ? search : firstControl());
+    const target = focusSearch && search ? search : close || nav;
+    const requestVersion = ++focusRequestVersion;
+    const previousFocus = document.activeElement;
+    const tryFocus = () => {
+      const focused = document.activeElement;
+      if (requestVersion !== focusRequestVersion || !sidebarVisible() || nav.inert
+          || (focused !== previousFocus && focused !== body && focused !== document.documentElement && focused !== target)) return true;
+      focusWithoutScrolling(target);
+      return document.activeElement === target;
+    };
+    // visibility transitions can reject focus at t=0; retry after a paint.
+    if (!tryFocus()) window.requestAnimationFrame(() => {
+      if (!tryFocus()) window.requestAnimationFrame(tryFocus);
+    });
   }
 
   function closeSidebar(returnFocus = true) {
+    focusRequestVersion += 1;
     if (mobile.matches) {
       mobileOpen = false;
     } else {
@@ -364,6 +379,10 @@
       .filter(element => element.tabIndex >= 0 && !element.disabled && visible(element));
   }
 
+  // A newer user action always takes precedence over deferred opening focus.
+  document.addEventListener('pointerdown', () => { focusRequestVersion += 1; }, { capture: true, passive: true });
+  document.addEventListener('keydown', () => { focusRequestVersion += 1; }, { capture: true });
+
   document.addEventListener('keydown', event => {
     if (event.defaultPrevented || event.isComposing) return;
     if (event.key === '/' && !event.metaKey && !event.ctrlKey && !event.altKey && !event.shiftKey && !editable(event.target)) {
@@ -403,6 +422,7 @@
   });
 
   function handleBreakpoint() {
+    focusRequestVersion += 1;
     const focused = document.activeElement;
     const focusedInside = nav.contains(focused);
     mobileOpen = false;

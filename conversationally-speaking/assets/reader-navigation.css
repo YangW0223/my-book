@@ -374,8 +374,11 @@
   .reader-shell .reader h1[id],
   .reader-shell .reader h2[id],
   .reader-shell .reader h3[id] { scroll-margin-top: 24px; }
-  .reader-shell .main { margin-left: 0; padding: calc(74px + env(safe-area-inset-top, 0px)) 12px 28px; }
-  .reader-shell .reader-topbar { display: flex; position: fixed; z-index: 80; inset: 0 0 auto; min-height: 58px; align-items: center; gap: 14px; padding: calc(7px + env(safe-area-inset-top, 0px)) max(16px, env(safe-area-inset-right, 0px)) 7px max(12px, env(safe-area-inset-left, 0px)); border-bottom: 1px solid #e4e9ee; background: #fff; font-family: var(--nav-font); }
+  .reader-shell { background: #fff; }
+  .reader-shell .main { margin-left: 0; padding: 0; }
+  .reader-shell .reader,
+  .reader-shell .index-reader { max-width: none; margin: 0; border: 0; border-radius: 0; box-shadow: none; }
+  .reader-shell .reader-topbar { display: flex; position: sticky; z-index: 80; inset: 0 0 auto; min-height: 58px; align-items: center; gap: 14px; padding: calc(7px + env(safe-area-inset-top, 0px)) max(16px, env(safe-area-inset-right, 0px)) 7px max(12px, env(safe-area-inset-left, 0px)); border-bottom: 1px solid #e4e9ee; background: #fff; font-family: var(--nav-font); }
   .reader-shell #book-nav-toggle { min-height: 44px; padding: 9px 11px; border-color: #e2e8ee; }
   .reader-shell .reader-topbar-title { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: #667687; font-size: 12px; line-height: 1.6; }
   .reader-shell .book-nav { width: min(340px, calc(100vw - 24px)); max-width: 100%; transform: translateX(-100%); visibility: hidden; pointer-events: none; border-right: 0; padding-left: env(safe-area-inset-left, 0px); box-shadow: 6px 0 26px rgba(29, 43, 58, .10); }
@@ -424,7 +427,7 @@
   .reader-shell .book-section-link { transition: none; }
 }
 @media print {
-  .reader-shell { background: #fff; }
+  .reader-shell { background: #fff; overflow: visible !important; }
   .reader-shell .book-nav,
   .reader-shell .reader-topbar,
   .reader-shell .book-nav-backdrop { display: none !important; }
