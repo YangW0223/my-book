@@ -280,12 +280,13 @@
       }
     }
 
-    if (article && (progress || progressValue)) {
+    if (article) {
       const rect = article.getBoundingClientRect();
       const start = Math.max(0, y + rect.top - padding);
       const end = Math.max(start, y + rect.bottom - viewportHeight);
       const fraction = end > start ? (y - start) / (end - start) : rect.bottom <= viewportHeight ? 1 : 0;
       const percent = Math.round(Math.min(1, Math.max(0, fraction)) * 100);
+      body.style.setProperty('--read-progress', `${percent}%`);
       if (progress) {
         progress.max = 100;
         progress.value = percent;
