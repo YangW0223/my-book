@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="《谈话的力量》第十三章《安排你的练习》完整中文译文，附本章目录与原书尾注。">
+<title>谈话的力量｜第十三章·安排你的练习</title>
+<style>
+:root { color-scheme: light; --ink: #252b34; --muted: #747b85; --line: #e4e8ed; --accent: #335d87; --sidebar: 286px; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 42px; }
+body { margin: 0; color: var(--ink); background: #f3f5f7; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; }
+a { color: var(--accent); text-underline-offset: 3px; }
+button { font: inherit; }
+.skip-link { position: fixed; top: -80px; left: 20px; z-index: 30; padding: 12px 18px; background: white; border: 1px solid var(--accent); border-radius: 6px; }
+.skip-link:focus { top: 14px; }
+.sidebar { position: fixed; inset: 0 auto 0 0; width: var(--sidebar); z-index: 20; display: flex; flex-direction: column; background: #fafbfc; border-right: 1px solid var(--line); padding: 28px 18px 18px; }
+.sidebar-header { padding: 0 13px 20px; border-bottom: 1px solid var(--line); }
+.book-name { margin: 0 0 8px; font-size: 14px; color: #667485; letter-spacing: .06em; }
+.sidebar-title { margin: 0; font-size: 19px; font-weight: 650; }
+.chapter-label { margin: 7px 0 0; color: var(--muted); font-size: 12px; }
+.toc-scroll { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 15px 1px; scrollbar-width: thin; }
+.toc-list { padding: 0; margin: 0; list-style: none; }
+.toc-list li { margin: 2px 0; }
+.toc-link { position: relative; display: block; border-radius: 6px; padding: 9px 13px; color: #4e5865; font-size: 14px; line-height: 1.65; text-decoration: none; transition: background-color .15s, color .15s; }
+.toc-level-1 > .toc-link { font-weight: 600; margin-top: 7px; }
+.toc-level-2 > .toc-link { padding: 6px 10px 6px 26px; font-size: 13px; color: #697584; }
+.toc-link:hover { background: #edf1f5; color: var(--accent); }
+.toc-link[aria-current="location"] { color: #294f76; background: #e7edf5; }
+.toc-link[aria-current="location"]::before { content: ""; position: absolute; left: 0; top: 10px; bottom: 10px; width: 3px; border-radius: 3px; background: #537ca5; }
+.sidebar-footer { padding: 13px 13px 0; border-top: 1px solid var(--line); }
+.sidebar-footer a { font-size: 12px; color: #6f7a89; text-decoration: none; }
+.mobile-bar, .menu-overlay, .close-menu { display: none; }
+.main { margin-left: var(--sidebar); padding: 34px 32px 60px; }
+.reader { width: min(100%, 920px); margin: 0 auto; padding: 56px clamp(28px, 5vw, 72px) 64px; background: white; border: 1px solid #e8ebef; border-radius: 10px; box-shadow: 0 2px 12px rgba(34, 49, 66, .025); }
+.chapter-header { margin-bottom: 42px; padding-bottom: 30px; border-bottom: 1px solid var(--line); }
+.chapter-ornament { margin: 0 0 23px; }
+.chapter-ornament img { display: block; width: 42px; height: auto; }
+.eyebrow { color: #788391; font-size: 13px; letter-spacing: .12em; margin: 0 0 12px; }
+h1 { margin: 0; color: #1d2b3b; font-family: "Noto Serif CJK SC", "Songti SC", "STSong", "SimSun", Georgia, serif; font-size: clamp(28px, 2.7vw, 38px); line-height: 1.5; font-weight: 700; }
+.english-title { margin: 13px 0 20px; font-size: 16px; color: #7a8490; font-family: Georgia, "Times New Roman", serif; }
+.author { color: #586572; font-size: 13px; line-height: 1.9; margin: 0; }
+.edition-note { color: #818995; font-size: 12px; margin: 6px 0 0; }
+.chapter-body { font-family: "Noto Serif CJK SC", "Songti SC", "STSong", "SimSun", Georgia, serif; font-size: 18px; line-height: 1.95; letter-spacing: .015em; overflow-wrap: anywhere; }
+.chapter-body p { margin: 0 0 1.2em; }
+.chapter-body h2 { color: #233344; font-size: 27px; line-height: 1.55; margin: 2.25em 0 .9em; padding-bottom: .4em; border-bottom: 1px solid #e6ebf0; scroll-margin-top: 34px; }
+.chapter-body h3 { color: #2d3947; font-size: 21px; line-height: 1.65; margin: 1.8em 0 .85em; scroll-margin-top: 34px; }
+.chapter-body strong { font-weight: 700; color: #24303d; }
+.chapter-body ul { padding-left: 1.4em; margin: .4em 0 1.5em; }
+.chapter-body li { margin: .35em 0; padding-left: .2em; }
+blockquote { margin: 1.4em 0; padding: 1.2em 1.4em .1em; border-left: 3px solid #ccd8e3; background: #f7f9fb; border-radius: 0 6px 6px 0; }
+blockquote p { margin-bottom: 1em !important; }
+.poem-credit { margin-top: -.6em !important; color: #65717e; font-size: 16px; }
+.original-figure { margin: 32px 0 36px; text-align: center; break-inside: avoid; }
+.original-figure img { display: block; max-width: 100%; height: auto; margin: 0 auto; }
+.note-ref { font: 11px/1 -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; padding-left: 3px; vertical-align: super; }
+.note-ref a { text-decoration: none; }
+.endnotes { font-size: 15px; color: #586574; }
+.endnotes ol { padding-left: 2.1em; }
+.endnotes li { margin: 0 0 1em; scroll-margin-top: 50px; }
+.back-ref { white-space: nowrap; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; font-size: 11px; text-decoration: none; margin-left: 6px; }
+.translator-note { font-size: 15px; color: #586574; }
+.reader-footer { border-top: 1px solid var(--line); margin-top: 42px; padding-top: 18px; color: #929aa4; font-size: 12px; line-height: 1.8; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+@media (min-width: 1700px) { .main { padding-left: 60px; padding-right: 60px; } }
+@media (max-width: 1000px) and (min-width: 821px) { :root { --sidebar: 246px; } .main { padding: 22px 20px 40px; } .reader { padding: 38px 28px 44px; } .toc-link { font-size: 13px; } .toc-level-2 > .toc-link { font-size: 12px; padding-left: 22px; } }
+@media (max-width: 820px) {
+  html { scroll-padding-top: 86px; }
+  .mobile-bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; position: fixed; inset: 0 0 auto; height: 58px; padding: 0 18px; background: rgba(255,255,255,.97); border-bottom: 1px solid var(--line); z-index: 15; }
+  .mobile-bar span { font-size: 13px; color: #687485; }
+  .mobile-bar button, .close-menu { border: 1px solid #dbe1e8; background: white; padding: 7px 12px; border-radius: 6px; font-size: 13px; color: #354d67; cursor: pointer; }
+  .sidebar { width: min(300px, 86vw); transform: translateX(-100%); transition: transform .2s ease; padding-top: 24px; box-shadow: 7px 0 24px rgba(26,43,61,.08); }
+  .sidebar-header { padding-right: 48px; }
+  .close-menu { display: block; position: absolute; top: 24px; right: 18px; padding: 5px 8px; }
+  .menu-overlay { position: fixed; inset: 0; background: rgba(25,34,44,.3); z-index: 19; border: 0; padding: 0; }
+  body.menu-open .sidebar { transform: translateX(0); }
+  body.menu-open .menu-overlay { display: block; }
+  body.menu-open { overflow: hidden; }
+  .main { margin-left: 0; padding: 76px 12px 28px; }
+  .reader { border-radius: 8px; padding: 30px 22px 38px; }
+  .chapter-header { margin-bottom: 30px; padding-bottom: 24px; }
+  .chapter-body { font-size: 17px; line-height: 1.95; }
+  .chapter-body h2 { font-size: 24px; scroll-margin-top: 82px; }
+  .chapter-body h3 { font-size: 20px; scroll-margin-top: 82px; }
+  h1 { font-size: 28px; }
+  .english-title { font-size: 14px; line-height: 1.65; }
+  blockquote { padding: 1em 1em .1em; }
+  .original-figure { margin: 26px 0; }
+  .endnotes, .translator-note { font-size: 14px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before { transition: none !important; } }
+@media print {
+  @page { size: A4; margin: 20mm 18mm; }
+  html { scroll-behavior: auto; }
+  body { background: white; }
+  .sidebar, .mobile-bar, .menu-overlay, .skip-link, .back-ref { display: none !important; }
+  .main { margin: 0; padding: 0; }
+  .reader { width: auto; max-width: none; padding: 0; border: 0; box-shadow: none; }
+  .chapter-body { font-size: 11.5pt; line-height: 1.75; }
+  .chapter-header { margin-bottom: 22px; }
+  h1 { font-size: 23pt; }
+  .chapter-body h2 { font-size: 17pt; break-after: avoid; }
+  .chapter-body h3 { font-size: 14pt; break-after: avoid; }
+  blockquote { background: none; }
+  .original-figure, .chapter-ornament { break-inside: avoid; }
+  .original-figure img { max-height: 180mm; object-fit: contain; }
+  a { color: inherit; text-decoration: none; }
+  p { orphans: 2; widows: 2; }
+}
+
+.chapter-header .author { margin-top: 16px; white-space: pre-wrap; }
+.chapter-title-separator { position: relative; color: transparent; }
+.chapter-title-separator::after { content: "·"; position: absolute; inset: 0; color: #1d2b3b; text-align: center; }
+.chapter-body .verbatim-numbered-list { list-style: none; padding-left: 0; margin: .4em 0 1.5em; }
+.chapter-body .verbatim-numbered-list > li { padding-left: 0; margin: 0 0 1.2em; }
+.endnotes > p { scroll-margin-top: 90px; }
+</style>
+<style id="book-navigation-style">
+.book-breadcrumb { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 24px; color: #7b8794; font-size: 12px; line-height: 1.8; }
+.book-breadcrumb a { text-decoration: none; }
+.sidebar-footer { display: flex; flex-direction: column; gap: 9px; }
+.sidebar-footer .book-index-link { font-size: 13px; color: #335d87; font-weight: 600; }
+.book-pagination { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 14px; margin-top: 42px; padding-top: 24px; border-top: 1px solid #e4e8ed; }
+.book-pagination a { text-decoration: none; font-size: 14px; line-height: 1.7; overflow-wrap: anywhere; }
+.book-pagination .book-home { grid-column: 1 / -1; text-align: center; padding: 5px; }
+.book-pagination .previous, .book-pagination .next { display: flex; flex-direction: column; gap: 4px; padding: 15px 16px; border: 1px solid #e4e8ed; border-radius: 7px; background: #f9fafc; }
+.book-pagination .previous { grid-column: 1; text-align: left; }
+.book-pagination .next { grid-column: 2; text-align: right; }
+.book-pagination a:hover { color: #1f476e; background: #eef3f8; }
+.book-pagination .direction { font-size: 12px; color: #748293; }
+@media (max-width: 520px) { .book-pagination { grid-template-columns: 1fr; } .book-pagination .previous, .book-pagination .next { grid-column: 1; text-align: left; } }
+@media print { .book-breadcrumb, .book-pagination { display: none !important; } }
+</style></head>
+<body>
+<a class="skip-link" href="#chapter-start">跳到正文</a>
+<div class="mobile-bar"><span>谈话的力量，第十三章</span><button id="open-menu" type="button" aria-controls="toc-panel" aria-expanded="false">目录</button></div>
+<button class="menu-overlay" id="menu-overlay" type="button" aria-label="关闭目录"></button>
+<aside class="sidebar" id="toc-panel" aria-label="章节目录">
+<header class="sidebar-header"><p class="book-name">谈话的力量</p><h2 class="sidebar-title">目录</h2><p class="chapter-label">第十三章</p></header>
+<button class="close-menu" id="close-menu" type="button" aria-label="关闭目录">关闭</button>
+<nav class="toc-scroll" aria-label="本章目录"><ul class="toc-list"><li class="toc-level-1"><a class="toc-link" href="#chapter-start">本章开篇</a></li>
+<li class="toc-level-1"><a class="toc-link" href="#section-7">设定具体目标</a></li>
+<li class="toc-level-1"><a class="toc-link" href="#section-17">把主动开口的目标按难度排个序</a></li>
+<li class="toc-level-1"><a class="toc-link" href="#section-19">把难目标拆成更多小步</a></li>
+<li class="toc-level-1"><a class="toc-link" href="#section-24">先在脑海里演练</a></li>
+<li class="toc-level-1"><a class="toc-link" href="#section-30">奖励自己</a></li>
+<li class="toc-level-1"><a class="toc-link" href="#section-46">真实生活中怎样用具体目标</a></li>
+<li class="toc-level-1"><a class="toc-link" href="#section-52">为练习沟通技巧设定具体目标</a></li>
+<li class="toc-level-2"><a class="toc-link" href="#section-54">非语言技巧</a></li>
+<li class="toc-level-2"><a class="toc-link" href="#section-57">语言技巧</a></li>
+<li class="toc-level-1"><a class="toc-link" href="#original-notes">原书尾注</a></li></ul></nav>
+<footer class="sidebar-footer"><a class="book-index-link" data-book-navigation="true" href="./index.html">← 返回全书目录</a><a href="#chapter-start">回到章节开头</a></footer>
+</aside>
+<main class="main"><article class="reader" aria-labelledby="chapter-start">
+<header class="chapter-header">
+<nav class="book-breadcrumb" aria-label="所在位置" data-book-navigation="true"><a href="./index.html">全书目录</a><span aria-hidden="true">/</span><span>第十三章</span></nav><h1 id="chapter-start" data-docx-paragraph="0">第十三章<span class="chapter-title-separator">　</span>安排你的练习</h1>
+<p class="author" data-docx-paragraph="1">《谈话的力量》  艾伦·加纳（Alan Garner）著</p>
+</header>
+<div class="chapter-body">
+<p data-docx-paragraph="2">和大多数人一样，你大概也对未来怀有一些理想：你希望拥有友谊、过得快乐、收获爱情，或者有一个称心的家庭。也许你只是心里有所向往，还没有确切地说出来。可怎样才能实现这些愿望呢？比如说，你要到哪里去找快乐？该找谁谈？又该说些什么？</p>
+<p data-docx-paragraph="3">目标一旦含糊，你就很难知道究竟该做什么。看不清终点，你也就不知道自己进展如何，走偏了也没法及时纠正。你可能觉得走哪条路都行，也可能觉得哪条路都不行，于是反复怀疑自己的判断，一拖再拖。</p>
+<p data-docx-paragraph="4">也许最难的是，当你一味追求理想化的目标时，你很难体会到完成一件事的成就感。没人能做到完全快乐，也不可能对生活的方方面面都完全满意。即使一切看起来再好，矛盾也会很快冒出来。</p>
+<p data-docx-paragraph="5">温德尔·约翰逊（Wendell Johnson）在《People in Quandaries》一书中，把这个问题称为“IFD 症”。I 代表理想化（idealization），F 代表挫折（frustration），D 代表心灰意冷（demoralization）。约翰逊认为，如果你只顾追求理想，却不说清楚实现理想具体意味着什么，就免不了一次次受挫，直到失去信心，干脆放弃。<sup class="note-ref" id="fnref-13"><a href="#note-13" aria-label="原书尾注13">〔13〕</a></sup></p>
+<p data-docx-paragraph="6">下面就是对付“IFD 症”的办法：一套切实可行的计划，能帮你改善社交生活。</p>
+<h2 data-docx-paragraph="7" id="section-7">设定具体目标</h2>
+<p data-docx-paragraph="8">如果你想在建立和维系人际关系上有所进展，首先得想清楚，那些理想落实到现实生活中，具体要做什么。只有知道自己要往哪里走，你才能把时间和精力用到该用的地方。</p>
+<p data-docx-paragraph="9">具体目标到底是什么？就是用一句话说清楚你要做的一个动作。一个写得好的具体目标有以下几个特点：</p>
+<p data-docx-paragraph="10"><strong>足够具体：</strong>它描述的是一个明确的行为，不会和别的行为混淆。比如，与其说“我想对朋友更热情一点”，不如把目标定为“送给这位朋友一份出乎意料的礼物”。</p>
+<p data-docx-paragraph="11"><strong>可以验证：</strong>如果有人在一旁观察，对方能明确判断你有没有完成目标。比如，“和家人更亲近”还不够具体；“邀请家人一起去野餐”就可以。</p>
+<p data-docx-paragraph="12"><strong>说清要做什么：</strong>它要求你多做某个想养成的行为，而不是只要求你少做某个不想要的行为。比如，把“我不想再躲着杰西了”改成“今天我要请杰西和我一起吃午饭”。</p>
+<p data-docx-paragraph="13"><strong>可以计数：</strong>你能统计自己在一段时间内做了几次。比如，不要只说“我想多认识些人”，可以定成“每天向五个陌生人微笑，并和其中一个人聊至少两分钟”。</p>
+<p data-docx-paragraph="14"><strong>只取决于自己的行动：</strong>你能控制的只有自己的行为，用别人的反应判定自己的成败，对你并不公平。如果目标是邀请邻居来参加烧烤聚会，你发出邀请就算完成了，不管邻居答不答应。</p>
+<p data-docx-paragraph="15">一种简单又实用的办法是，每周至少挑一个具体目标来做。比如，我有个固定目标：每周和邻居家的孩子们玩一次。以前，我常常想去又没去，心里总给自己找理由：还有期刊没看完，还有课要备，还有电话要打。现在，我把和孩子们玩的时间排进日程，觉得它和别的事一样正当、一样重要。我玩得很开心，孩子们也高兴，而其他事情照样都能做完。</p>
+<p data-docx-paragraph="16">规划一周的目标时，最好先想好哪天做，并在日历上那一天旁边记下来，提醒自己这事是认真的。假设你的目标是：“星期二，我要约乔治这周末和我一起去露营。”到了星期二早上，你一醒来就知道今天要做什么。白天你会特意找机会见乔治，或者给他打电话；谈话结束前，你会记得把邀请说出口。即使最后没开口，你也比原来多知道了一件事：今天没有进展，可以再想想星期三怎么做得更好。</p>
+<h2 data-docx-paragraph="17" id="section-17">把主动开口的目标按难度排个序</h2>
+<p data-docx-paragraph="18">如果你有好几个想实现的目标，却对其中一些甚至全部都感到焦虑，就把它们排成一个由易到难的“主动表达阶梯”，接下来几周从最容易的做起，逐步做到最难的。每个目标的具体行动时间，不必一开始就全定好，等到计划完成它的前一周再定。这个过程很像爬梯子：先踩过前四级，第五级就容易够到了；先完成四个较容易的目标，第五个也就没那么难了。</p>
+<h2 data-docx-paragraph="19" id="section-19">把难目标拆成更多小步</h2>
+<p data-docx-paragraph="20">如果某个目标看起来特别难，或者让你很焦虑，就把它拆成几个小目标。比如，请一位还不熟的同事到家里吃晚饭让你犯难，你可以这样拆：</p>
+<blockquote>
+<p data-docx-paragraph="21">星期一，我会跟 B 打招呼，微笑，然后问一个开放式问题。</p>
+<p data-docx-paragraph="22">星期二，我会趁喝咖啡休息时跟 B 聊一会儿。我会先准备至少三个开放式问题，挑 B 可能有兴趣回答的。如果聊得顺利，我会约 B 星期四去 Bersodi’s 餐厅吃午饭。</p>
+<p data-docx-paragraph="23">星期四午饭快结束时，我会请 B 这周日晚上八点来我家吃晚饭。</p>
+</blockquote>
+<h2 data-docx-paragraph="24" id="section-24">先在脑海里演练</h2>
+<p data-docx-paragraph="25">还有两种方法可以减轻你对本周目标的焦虑。第一种前面已经说过：找出自己对这件事抱有哪些不理性的信念，并反驳这些想法。第二种叫“心理演练”（covert rehearsal），也就是先在脑海中试一遍新行为，再到现实里去做。</p>
+<p data-docx-paragraph="26">如果条件允许，演练之前先看看别人是怎么做类似事情的。别人的做法可以给你一个参照，也可以启发你想想，换成自己，更愿意怎么做。</p>
+<p data-docx-paragraph="27">接着，在脑海里尽可能生动地想象自己做到了，而且得到了对方积极的回应。不要像看电视那样站在旁边看，而要把自己放进场景里，用自己的眼睛去看。像置身现场一样，看清颜色，闻到气味，听见声音。想象自己怎样得体、有效地行动和应对，也想象场景里的人正如你所希望的那样回应你。</p>
+<p data-docx-paragraph="28">躺在床上、洗澡时、坐在书桌前，都可以做心理演练。在哪里做不重要，重要的是坚持做。</p>
+<p data-docx-paragraph="29">即使每天只练五分钟，心理演练也有价值。行为心理学家经常推荐这种方法，数十项研究表明，它有助于人在社交场合更放松，也更善于应对。顺带一提，研究也发现，在脑海里练习击剑、滑雪、网球、摔跤和篮球罚球，都能明显提高实际表现。</p>
+<h2 data-docx-paragraph="30" id="section-30">奖励自己</h2>
+<p data-docx-paragraph="31">开始做一个新目标之前，先选好完成后要给自己的奖励。这样，你会更想把目标做到。即使一开始没人注意到、也没人肯定你的新做法，奖励也能帮你把它巩固下来。</p>
+<p data-docx-paragraph="32">奖励得是你真心想要的东西。可以是一件衣服、一本书或一张唱片，也可以是运动装备、露营用品、一顿好吃的；还可以是痛痛快快散一次步，开车出去兜风，到乡下待一天，看一场电影，或者留出一小时打理花园。</p>
+<p data-docx-paragraph="33">目标一达到，就马上兑现奖励，别小气。如果你给得抠抠搜搜，甚至干脆不给，以后再答应给自己奖励，你也不会当真。</p>
+<p data-docx-paragraph="34">每次给自己奖励，再多做一件事：因为完成了目标而表扬自己。这对你变得更自信、更愿意与人交往非常重要。有一项研究发现，敢于主动表达的人常常肯定自己，不善于主动表达的人却常常贬低自己。研究结果很鲜明：样本中，敢于主动表达的人没有一个经常批评自己，被动的人也没有一个经常表扬自己。研究者指出，后面这群人似乎失去了自我强化的能力。既然一个行为会受到它所带来的后果影响，就不难理解，老是惩罚自己、很少肯定自己的人，为什么会变得越来越被动。</p>
+<p data-docx-paragraph="35">所以，当你完成目标，或者做了一件自己满意的事时，要养成一个习惯：告诉自己，你真的很高兴。</p>
+<blockquote>
+<p data-docx-paragraph="36">“你做到了！”</p>
+<p data-docx-paragraph="37">“恭喜！”</p>
+<p data-docx-paragraph="38">“我为你骄傲！”</p>
+<p data-docx-paragraph="39">“刚才我表现得真不错！”</p>
+</blockquote>
+<p data-docx-paragraph="40">表扬自己的时候，别偷偷夹一句责备：“你是做到了，可你本来可以不那么尴尬。”“还行吧，但照这样下去，你也不会有什么进步。”“她是答应了，不过是可怜你罢了。”</p>
+<p data-docx-paragraph="41">就算别人没有按你期待的方式回应，也要肯定自己完成了目标、做出了尝试，再想一想以后可以怎么做得更好。你可以这样对自己说：</p>
+<blockquote>
+<ol class="verbatim-numbered-list">
+<li data-docx-paragraph="42">1. 干得不错！我和她保持了眼神交流，说话声音也稳，还问了两个不错的开放式问题。可惜她这周末要去滑雪，不然我猜她会答应。我下周二一定再约她一次。</li>
+<li data-docx-paragraph="43">2. 你真的进步了！你把这次谈话维持了将近三分钟！也许下次可以先做点准备，多问问他自己的事，聊得更好。</li>
+<li data-docx-paragraph="44">3. 虽然他拒绝了，我还是很高兴自己试过了。</li>
+</ol>
+</blockquote>
+<p data-docx-paragraph="45">大多数人总爱揪着自己的失败不放，一遍又一遍地责骂自己。这样做通常只会让自己难受、耗尽精力，还打消了再试一次的念头。如果你想变得更积极、更敢于主动表达，就从错误里学到东西，然后把错误放下；值得反复回想的，是你做成的那些事。</p>
+<h2 data-docx-paragraph="46" id="section-46">真实生活中怎样用具体目标</h2>
+<p data-docx-paragraph="47">我的学生用设定具体目标的方法，改善了自己生活的许多方面。这里举几个例子：</p>
+<ol class="verbatim-numbered-list">
+<li data-docx-paragraph="48">1. 父亲去世后，本决定多关心母亲。可他发现，尽管初衷很好，自己也不过是偶尔出于愧疚打个电话。他很沮丧，便把目标改得更具体：“每周，我至少陪妈妈两个小时。”第一周，他去母亲家探望之后，特意把车送去清洗、打蜡，作为给自己的奖励。后来，他开始邀请母亲和自己一家人一起看戏、看电影，参观博物馆和美术馆，或到乡下走走。他很高兴大家都玩得这么开心，也很感动彼此的关系越来越亲近。本后来觉得，能和大家一起做这些事，本身就已经是足够好的奖励。</li>
+<li data-docx-paragraph="49">2. 玛丽想和同事熟悉起来，但只这么想，一点进展也没有。于是，她把目标写成：“每周至少三次，约一位同事一起吃午饭，或者在喝咖啡的休息时间一起坐一会儿。相处时，我会聊一点自己的事，也至少问对方一个开放式问题。”她给自己选了两种奖励：吃一顿特别好的午饭，或者坐公交车回家，不用走路。没过多久，她和同事们都熟了，还有同事反过来主动约她吃午饭！</li>
+<li data-docx-paragraph="50">3. 卡洛斯离婚已有十一个月，想重新开始社交。他会去迪斯科舞厅，花很长时间看场里来来往往、跳舞的人。看着看着就开始喝酒，喝着喝着又跟别的男士聊起来。碰见一位让他心动的女士时，他通常先观望，非要确认对方是独自来的才肯开口。她起先是不是一个人先不说，再等一会儿，多半就不是一个人了。卡洛斯意识到，这种做法明摆着是在给自己设障碍。他开始反驳自己的灾难化想法：要是开口请人跳舞，结果发现人家有伴，真有那么“可怕”吗？然后，他给自己定了一个颇有难度的具体目标：“从我进舞厅开始，只要我没有在和一位女士说话，就每三首歌至少邀请一位女士跳一次舞。”他决定给第一次尝试的奖励，是第二天去给球拍换线。卡洛斯这样讲起后来的事：“我去了弗拉尼根酒廊，像平常一样转了一圈。后来发现第三首歌已经开始了，于是我牵起一位女士的手，和她跳了起来。我还对自己说，真为自己骄傲，一开始就照着定好的目标做了。说来也有意思，迈出头一步之后，再开口邀请就容易多了。和我跳舞的第四个姑娘好像挺喜欢我，我们就聊了起来……”</li>
+<li data-docx-paragraph="51">4. 迪娜已经完成难度清单上排在前面的两个目标，决定不再拖延第六项。她和男朋友已经约会了三次，连手都还没牵过，所以她决定主动一点。她给目标加了时间，写成：“这周五晚上看学校演出时，我要摸摸沃尔特的胳膊。如果他没有把胳膊挪开，我就牵他的手。”然后，她和参加《谈话的力量》练习小组的伙伴一起找出那些令她焦虑的不理性信念，把它们逐条反驳了一遍。可她告诉我，即便如此，她还是在沃尔特身边坐了整整半小时，假装看戏，心里却一直把被拒绝想得那么“可怕”，还坚持认为沃尔特是男生，理当由他主动。“最后，”她说，“这破事把我烦透了，我索性就做了。结果沃尔特当场凑过来亲了我！”</li>
+</ol>
+<h2 data-docx-paragraph="52" id="section-52">为练习沟通技巧设定具体目标</h2>
+<p data-docx-paragraph="53">很多人读完这本书，决定练练书里学到的技巧，后来却什么也没做。下面这些简单的做法，能帮你用具体目标避免同样的情况：</p>
+<h3 data-docx-paragraph="54" id="section-54">非语言技巧</h3>
+<p data-docx-paragraph="55">想多用一些 SOFTEN 动作，第一天只练微笑（Smiling）。在当天的日历格里写一个大写的 S，提醒自己。接下来，有意识地在开心的时候微笑，看到喜欢或想认识的人时也微笑。你还可以定得更具体，比如这一天向一个人微笑，甚至向十个人微笑。</p>
+<p data-docx-paragraph="56">第二天，在日历上写 SO，除了微笑，还练习保持开放的身体姿势。第三天写 SOF，以此类推。每次做到，就夸夸自己；每多练一个字母对应的动作，就给自己一点小奖励。</p>
+<h3 data-docx-paragraph="57" id="section-57">语言技巧</h3>
+<p data-docx-paragraph="58">《谈话的力量》讲过几种技巧：提出开放式问题、表达肯定、谈一点自己的事、主动倾听，以及顺着对方主动透露的信息聊下去。从这里选一种你想更常使用的技巧。如果它对你来说是新的，就定下这样的目标：第一天用一次，第二天用两次，依此增加，直到你觉得这个频率合适为止。（大概会是每天六次左右。）</p>
+<p data-docx-paragraph="59">如果你选的是已经会用的技巧，先数一数接下来两天每天用了几次。取这两天的平均次数，作为第三天的目标。之后每天多用一次，直到达到你觉得满意的频率。如果用某种技巧会让你焦虑，就反驳这种焦虑背后的不理性信念，并把每天五分钟的心理演练分出一部分，生动地想象自己用这个技巧，而对方给出了热情、积极的回应。</p>
+<p data-docx-paragraph="60">当一种技巧的使用频率达到你满意的水平后，再每天记一次，记满一周，同时用同样的办法开始练另一项技巧。接下来一周，原来那项技巧隔一天记一次；再下一周，每三天记一次；之后每周记一次，只要你觉得还有帮助，就继续记。等有些技巧的使用频率稳定下来，你也可以开始练别的技巧。</p>
+<p data-docx-paragraph="61">要提高使用频率，你得主动创造和别人相处的机会，把书里教的技巧用起来。记下次数，则能让你确切知道自己做得怎样。设目标不但能让你更常用这些沟通技巧，还能改变你看待生活的方式。比如，你决定每天给出三次赞美，就不再总盯着有什么可抱怨，而会留心别人的举止、他们拥有的东西和他们的外表有哪些值得称赞的地方。你会像侦探那样寻找优点，最后发现，原来值得肯定的地方多得让你自己都惊讶。你遇到的人也会觉得跟你相处愉快，更愿意用心对待你。这又会给你带来更多开心的理由。只要稍稍努力，你就能走出恶性循环，换成一个让人开心、也能滋养彼此的良性循环。</p>
+<section class="endnotes" aria-labelledby="original-notes">
+<h3 data-docx-paragraph="62" id="original-notes">原书尾注</h3>
+<p data-docx-paragraph="63" id="note-13"><a href="#fnref-13" aria-label="返回正文中的尾注13引用">〔13〕</a>本节部分内容改编自罗伯特·马杰（Robert Mager）的《Goal Analysis》（加利福尼亚州贝尔蒙特：Fearson，1972 年）。</p>
+</section>
+</div>
+<nav class="book-pagination" aria-label="章节切换" data-book-navigation="true"><a class="book-home" href="./index.html">返回全书目录</a><a class="previous" rel="prev" href="./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E5%8D%81%E4%BA%8C%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html"><span class="direction">← 上一章 · 第十二章</span><span>减轻社交场合中的焦虑</span></a></nav><footer class="reader-footer">《谈话的力量》第十三章中文译文。原书尾注保留原编号。</footer>
+</article></main>
+<script>
+(() => {
+  const body = document.body;
+  const toggle = document.getElementById('open-menu');
+  const close = document.getElementById('close-menu');
+  const overlay = document.getElementById('menu-overlay');
+  const sidebar = document.getElementById('toc-panel');
+  const links = Array.from(document.querySelectorAll('.toc-link'));
+  const targets = links.map(a => document.getElementById(a.hash.slice(1)));
+  const mobile = window.matchMedia('(max-width: 820px)');
+  let active = '';
+  function setMenu(open, returnFocus = false) {
+    body.classList.toggle('menu-open', open);
+    toggle.setAttribute('aria-expanded', String(open));
+    sidebar.inert = mobile.matches && !open;
+    if (open) close.focus();
+    else if (returnFocus) toggle.focus();
+  }
+  function setActive(id) {
+    if (id === active) return;
+    active = id;
+    for (const a of links) {
+      if (a.hash === '#' + id) a.setAttribute('aria-current', 'location');
+      else a.removeAttribute('aria-current');
+    }
+  }
+  function updateActive() {
+    const offset = mobile.matches ? 115 : 70;
+    let current = targets[0];
+    for (const target of targets) {
+      if (target.getBoundingClientRect().top <= offset) current = target;
+    }
+    if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 3) current = targets[targets.length - 1];
+    setActive(current.id);
+  }
+  let ticking = false;
+  window.addEventListener('scroll', () => {
+    if (!ticking) {
+      requestAnimationFrame(() => { updateActive(); ticking = false; });
+      ticking = true;
+    }
+  }, {passive: true});
+  toggle.addEventListener('click', () => setMenu(!body.classList.contains('menu-open')));
+  close.addEventListener('click', () => setMenu(false, true));
+  overlay.addEventListener('click', () => setMenu(false, true));
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && body.classList.contains('menu-open')) setMenu(false, true);
+    if (event.key === 'Tab' && mobile.matches && body.classList.contains('menu-open')) {
+      const focusable = Array.from(sidebar.querySelectorAll('button, a[href]'));
+      const first = focusable[0], last = focusable[focusable.length - 1];
+      if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus(); }
+      else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
+    }
+  });
+  for (const a of sidebar.querySelectorAll('a[href^="#"]')) {
+    a.addEventListener('click', () => {
+      const target = document.getElementById(a.hash.slice(1));
+      if (mobile.matches) setMenu(false);
+      if (target) {
+        target.setAttribute('tabindex', '-1');
+        target.focus({preventScroll: true});
+      }
+    });
+  }
+  window.addEventListener('resize', () => { if (!mobile.matches) setMenu(false); else sidebar.inert = !body.classList.contains('menu-open'); updateActive(); });
+  window.addEventListener('hashchange', updateActive);
+  setMenu(false);
+  updateActive();
+})();
+</script>
+</body>
+</html>

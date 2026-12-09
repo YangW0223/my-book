@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="《谈话的力量》中文章节目录。每章独立 HTML，点击目录即可进入章节或具体小节。">
+<title>谈话的力量｜中文章节目录</title><style>
+:root { color-scheme: light; --ink:#253141; --muted:#69798b; --line:#e2e8f0; --accent:#315e88; --sidebar:286px; }
+* { box-sizing:border-box; }
+body { margin:0; color:var(--ink); background:#f3f5f7; font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif; line-height:1.75; }
+a { color:var(--accent); text-underline-offset:4px; }
+a:focus-visible,summary:focus-visible { outline:2px solid var(--accent); outline-offset:5px; border-radius:3px; }
+.skip-link { position:absolute; top:-80px; left:16px; z-index:10; background:white; border:1px solid var(--accent); padding:10px 16px; }
+.skip-link:focus { top:14px; }
+.sidebar { position:fixed; inset:0 auto 0 0; width:var(--sidebar); background:#fafbfc; border-right:1px solid var(--line); padding:32px 22px 24px; display:flex; flex-direction:column; overflow-y:auto; }
+.book-name { margin:0 12px 8px; font-size:14px; color:var(--muted); letter-spacing:.05em; }
+.sidebar h2 { margin:0 12px 20px; font-size:21px; }
+.chapter-nav { list-style:none; margin:0; padding:17px 0; border-top:1px solid var(--line); }
+.chapter-nav li { margin:5px 0; }
+.chapter-nav a { display:block; border-radius:7px; padding:12px; text-decoration:none; font-size:14px; font-weight:600; }
+.chapter-nav a:hover { background:#eaf0f7; }
+.chapter-nav .number { display:block; font-size:11px; color:#7a8797; font-weight:400; margin-bottom:3px; }
+.sidebar-note { margin-top:auto; border-top:1px solid var(--line); padding:17px 12px 0; font-size:12px; color:#7a8797; }
+.main { margin-left:var(--sidebar); padding:44px 34px 60px; }
+.index-reader { max-width:980px; margin:auto; background:#fff; border:1px solid #e7ecf1; border-radius:10px; padding:48px clamp(24px,5vw,64px); }
+.eyebrow { margin:0 0 14px; color:#718297; font-size:12px; letter-spacing:.12em; }
+h1 { margin:0; font-family:"Noto Serif CJK SC","Songti SC","STSong","SimSun",Georgia,serif; color:#203246; font-size:clamp(32px,3.5vw,45px); line-height:1.5; }
+.english-title { margin:10px 0 18px; color:#778495; font:18px/1.6 Georgia,serif; }
+.author { color:#5c6e81; font-size:14px; margin:0 0 22px; }
+.intro { font-size:15px; color:#68778a; max-width:40em; margin:0; }
+.catalogue { margin-top:34px; border-top:1px solid var(--line); padding-top:24px; }
+.catalogue-heading { display:flex; align-items:baseline; justify-content:space-between; gap:12px; margin-bottom:20px; }
+.catalogue-heading h2 { font-size:19px; margin:0; }
+.catalogue-heading p { font-size:12px; margin:0; color:#7c8998; }
+.chapter-list { list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:20px; }
+.chapter-card { border:1px solid var(--line); border-radius:8px; padding:24px 26px 19px; background:#fff; }
+.chapter-card h3 { margin:5px 0 12px; font-size:23px; line-height:1.6; font-family:"Noto Serif CJK SC","Songti SC","STSong","SimSun",Georgia,serif; }
+.chapter-card h3 a { color:#263e57; text-decoration:none; }
+.chapter-card h3 a:hover { color:#1c5b93; text-decoration:underline; }
+.chapter-number { margin:0; color:#7d8b9b; font-size:12px; letter-spacing:.06em; }
+.chapter-meta { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; color:#718196; font-size:12px; margin-bottom:18px; }
+.read-chapter { font-size:13px; text-decoration:none; font-weight:600; }
+details { border-top:1px solid #edf0f4; padding-top:12px; }
+summary { cursor:pointer; color:#677b90; font-size:13px; }
+.sections { list-style:none; margin:14px 0 3px; padding:0; font-size:14px; }
+.sections li { margin:6px 0; }
+.sections .level-2 { margin-left:1.3em; font-size:13px; }
+.sections a { text-decoration:none; }
+.sections a:hover { text-decoration:underline; }
+.reading-note { margin-top:30px; padding-top:20px; border-top:1px solid var(--line); color:#78879a; font-size:12px; line-height:1.9; }
+.reading-note p { margin:0; }
+@media (max-width:1000px) and (min-width:821px) { :root { --sidebar:246px; } .main { padding:24px 20px 40px; } .index-reader { padding:36px 28px; } }
+@media (max-width:820px) { .sidebar { position:static; width:auto; padding:20px 22px 14px; border-right:0; border-bottom:1px solid var(--line); } .book-name { margin-left:0; } .sidebar h2 { margin:0 0 12px; font-size:18px; } .chapter-nav { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; padding:10px 0 0; } .chapter-nav li { margin:0; } .chapter-nav a { padding:10px; background:#f0f4f8; font-size:13px; } .sidebar-note { margin:10px 0 0; padding:0; border:0; font-size:11px; } .main { margin-left:0; padding:18px 12px 28px; } .index-reader { padding:28px 22px; border-radius:8px; } h1 { font-size:31px; } .english-title { font-size:17px; } .intro { font-size:14px; } .chapter-card { padding:20px 18px 16px; } .chapter-card h3 { font-size:21px; } .catalogue-heading { align-items:flex-start; flex-direction:column; gap:2px; } }
+@media (max-width:360px) { .chapter-nav { grid-template-columns:1fr; } }
+@media print { .sidebar,.skip-link { display:none; } .main { margin:0; padding:0; } .index-reader { border:0; padding:0; } .chapter-card { break-inside:avoid; } a { color:inherit; } }
+</style></head>
+<body><a class="skip-link" href="#book-title">跳转到目录正文</a>
+<aside class="sidebar" aria-label="全书章节导航"><p class="book-name">谈话的力量</p><h2>章节目录</h2><nav aria-label="已整理章节"><ol class="chapter-nav"><li><a href="./谈话的力量-第十二章-中文全译.html"><span class="number">第十二章</span>减轻社交场合中的焦虑</a></li><li><a href="./谈话的力量-第十三章-中文全译.html"><span class="number">第十三章</span>安排你的练习</a></li></ol></nav><p class="sidebar-note">已收录 2 个章节<br>按原书章序排列</p></aside>
+<main class="main"><div class="index-reader"><header><p class="eyebrow">中文阅读目录</p><h1 id="book-title">谈话的力量</h1><p class="english-title" lang="en">Conversationally Speaking</p><p class="author">艾伦·加纳（Alan Garner）</p><p class="intro">每章独立成页，保留本章目录与注释。选择章节开始阅读，也可以展开小节目录，直接跳转到所需内容。</p></header>
+<section class="catalogue" aria-labelledby="catalogue-title"><div class="catalogue-heading"><h2 id="catalogue-title">章节目录</h2><p>目前收录第十二章、第十三章</p></div><ol class="chapter-list"><li><article class="chapter-card" id="chapter-12">
+<p class="chapter-number">第十二章</p><h3><a href="./谈话的力量-第十二章-中文全译.html">减轻社交场合中的焦虑</a></h3>
+<div class="chapter-meta"><span>中文译文 · 本章目录 · 中文配图</span><a class="read-chapter" href="./谈话的力量-第十二章-中文全译.html" aria-label="阅读第十二章：减轻社交场合中的焦虑">阅读本章 →</a></div>
+<details><summary>展开本章小节</summary><ol class="sections"><li class="level-1"><a href="./谈话的力量-第十二章-中文全译.html#section-31">把情绪归咎于外界</a></li><li class="level-2"><a href="./谈话的力量-第十二章-中文全译.html#section-33">质疑把情绪归咎于外界的信念</a></li><li class="level-1"><a href="./谈话的力量-第十二章-中文全译.html#section-37">灾难化</a></li><li class="level-2"><a href="./谈话的力量-第十二章-中文全译.html#section-42">质疑你的灾难化信念</a></li><li class="level-1"><a href="./谈话的力量-第十二章-中文全译.html#section-48">以偏概全</a></li><li class="level-2"><a href="./谈话的力量-第十二章-中文全译.html#section-49">对自己以偏概全</a></li><li class="level-2"><a href="./谈话的力量-第十二章-中文全译.html#section-55">失败是你为成功付出的代价</a></li><li class="level-2"><a href="./谈话的力量-第十二章-中文全译.html#section-60">标签会限制你</a></li><li class="level-2"><a href="./谈话的力量-第十二章-中文全译.html#section-66">对别人以偏概全</a></li><li class="level-2"><a href="./谈话的力量-第十二章-中文全译.html#section-73">质疑你的以偏概全</a></li><li class="level-1"><a href="./谈话的力量-第十二章-中文全译.html#section-81">绝对化要求</a></li><li class="level-2"><a href="./谈话的力量-第十二章-中文全译.html#section-82">要求自己遵守妨碍自己的规则</a></li><li class="level-2"><a href="./谈话的力量-第十二章-中文全译.html#section-92">要求完美</a></li><li class="level-2"><a href="./谈话的力量-第十二章-中文全译.html#section-101">要求别人完美</a></li><li class="level-2"><a href="./谈话的力量-第十二章-中文全译.html#section-105">要求别人遵守你的规则</a></li><li class="level-2"><a href="./谈话的力量-第十二章-中文全译.html#section-111">质疑你的绝对化要求</a></li><li class="level-1"><a href="./谈话的力量-第十二章-中文全译.html#original-notes">原书注释</a></li><li class="level-1"><a href="./谈话的力量-第十二章-中文全译.html#translator-note">译注</a></li></ol></details>
+</article></li><li><article class="chapter-card" id="chapter-13">
+<p class="chapter-number">第十三章</p><h3><a href="./谈话的力量-第十三章-中文全译.html">安排你的练习</a></h3>
+<div class="chapter-meta"><span>中文译文 · 本章目录</span><a class="read-chapter" href="./谈话的力量-第十三章-中文全译.html" aria-label="阅读第十三章：安排你的练习">阅读本章 →</a></div>
+<details><summary>展开本章小节</summary><ol class="sections"><li class="level-1"><a href="./谈话的力量-第十三章-中文全译.html#section-7">设定具体目标</a></li><li class="level-1"><a href="./谈话的力量-第十三章-中文全译.html#section-17">把主动开口的目标按难度排个序</a></li><li class="level-1"><a href="./谈话的力量-第十三章-中文全译.html#section-19">把难目标拆成更多小步</a></li><li class="level-1"><a href="./谈话的力量-第十三章-中文全译.html#section-24">先在脑海里演练</a></li><li class="level-1"><a href="./谈话的力量-第十三章-中文全译.html#section-30">奖励自己</a></li><li class="level-1"><a href="./谈话的力量-第十三章-中文全译.html#section-46">真实生活中怎样用具体目标</a></li><li class="level-1"><a href="./谈话的力量-第十三章-中文全译.html#section-52">为练习沟通技巧设定具体目标</a></li><li class="level-2"><a href="./谈话的力量-第十三章-中文全译.html#section-54">非语言技巧</a></li><li class="level-2"><a href="./谈话的力量-第十三章-中文全译.html#section-57">语言技巧</a></li><li class="level-1"><a href="./谈话的力量-第十三章-中文全译.html#original-notes">原书尾注</a></li></ol></details>
+</article></li></ol></section>
+<footer class="reading-note"><p>离线阅读时，请将本页和各章 HTML 保持在同一文件夹，使用浏览器打开本页。每章内嵌所需图片，可单独保存阅读。</p></footer>
+</div></main></body></html>
