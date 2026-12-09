@@ -194,10 +194,11 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
     }
   }
   function updateActive() {
-    const offset = mobile.matches ? 115 : 70;
+    const padding = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 0;
     let current = targets[0];
     for (const target of targets) {
-      if (target.getBoundingClientRect().top <= offset) current = target;
+      const margin = parseFloat(getComputedStyle(target).scrollMarginTop) || 0;
+      if (target.getBoundingClientRect().top <= padding + margin + 2) current = target;
     }
     if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 3) current = targets[targets.length - 1];
     setActive(current.id);
