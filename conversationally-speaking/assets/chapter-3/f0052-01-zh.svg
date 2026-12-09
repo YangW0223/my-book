@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="800" height="500" viewBox="0 0 800 500" xml:lang="zh-CN" role="img" aria-labelledby="title desc">
+<title id="title">信息传递中的编码、干扰与解码</title><desc id="desc">左上的发送者进行编码，把“把音量调小点”的信息沿向右的路径发送出去。路径经过锯齿状干扰，末端箭头指向右下进行解码的接收者。</desc>
+<rect width="800" height="500" fill="#fff"/>
+<defs>
+  <marker id="arrow" viewBox="0 0 24 20" refX="22" refY="10" markerWidth="24" markerHeight="20" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L24 10 L0 20 L4 10 Z" fill="#111"/></marker>
+</defs>
+<style>
+  text { font-family: "Noto Sans CJK SC", "PingFang SC", "Microsoft YaHei", sans-serif; fill: #111; }
+  .flow { fill: none; stroke: #111; stroke-width: 5; stroke-linejoin: miter; stroke-linecap: round; }
+  .message { font-size: 27px; letter-spacing: 1px; }
+</style>
+<g>
+  <path class="flow" d="M202 208 C225 217 242 223 264 222" marker-end="url(#arrow)"/>
+  <path class="flow" d="M264 222 C307 221 335 164 373 132 C398 111 426 100 453 100 C476 99 492 109 501 131 L525 102 L518 150 L552 119 L545 164 L580 140 L573 181 L609 170 L594 202 L630 205 L610 229 L641 237 C671 245 673 284 652 313 C638 331 619 337 600 325" marker-end="url(#arrow)"/>
+  <g class="message" aria-label="把音量调小点"><text x="0" y="0" transform="translate(299 184) rotate(-18)" text-anchor="middle">把</text><text x="0" y="0" transform="translate(331 167) rotate(-38)" text-anchor="middle">音</text><text x="0" y="0" transform="translate(357 138) rotate(-46)" text-anchor="middle">量</text><text x="0" y="0" transform="translate(384 111) rotate(-35)" text-anchor="middle">调</text><text x="0" y="0" transform="translate(416 92) rotate(-16)" text-anchor="middle">小</text><text x="0" y="0" transform="translate(450 85) rotate(0)" text-anchor="middle">点</text></g>
+  <text x="653" y="121" font-size="28">干扰</text>
+  
+  <g transform="translate(48 40) scale(1.25) rotate(0 65 70)">
+    <g><path d="M24 45 C14 39 4 46 6 62 C7 75 16 81 23 72 L25 103 C28 126 44 141 65 141 C88 141 101 125 99 102 L96 48 C81 29 46 28 24 45 Z" fill="#fff" stroke="#111" stroke-width="4.2" stroke-linejoin="round"/>
+<path d="M23 47 L15 19 C30 5 45 3 57 5 C76 -2 102 10 112 19 L129 31 L109 31 L117 46 L103 42 L104 57 L91 44 L85 54 L72 40 L63 51 L50 40 L41 53 L28 47 L24 61 Z" fill="#111"/>
+<circle cx="44" cy="76" r="5.5" fill="#111"/>
+<circle cx="81" cy="75" r="5.5" fill="#111"/>
+<path d="M62 76 L69 99 L54 101" fill="none" stroke="#111" stroke-width="4.8" stroke-linejoin="miter"/>
+<path d="M42 114 C51 130 73 132 86 114" fill="none" stroke="#111" stroke-width="4.8" stroke-linecap="round"/></g>
+    <text x="65" y="30" text-anchor="middle" style="fill:#fff" font-size="22" font-weight="500">编码</text>
+  </g>
+  <g transform="translate(430 229) scale(1.25) rotate(17 65 70)">
+    <g transform="translate(130 0) scale(-1 1)"><path d="M24 45 C14 39 4 46 6 62 C7 75 16 81 23 72 L25 103 C28 126 44 141 65 141 C88 141 101 125 99 102 L96 48 C81 29 46 28 24 45 Z" fill="#fff" stroke="#111" stroke-width="4.2" stroke-linejoin="round"/>
+<path d="M23 47 L15 19 C30 5 45 3 57 5 C76 -2 102 10 112 19 L129 31 L109 31 L117 46 L103 42 L104 57 L91 44 L85 54 L72 40 L63 51 L50 40 L41 53 L28 47 L24 61 Z" fill="#111"/>
+<circle cx="44" cy="76" r="5.5" fill="#111"/>
+<circle cx="81" cy="75" r="5.5" fill="#111"/>
+<path d="M62 76 L69 99 L54 101" fill="none" stroke="#111" stroke-width="4.8" stroke-linejoin="miter"/>
+<path d="M42 114 C51 130 73 132 86 114" fill="none" stroke="#111" stroke-width="4.8" stroke-linecap="round"/></g>
+    <text x="65" y="30" text-anchor="middle" style="fill:#fff" font-size="22" font-weight="500">解码</text>
+  </g>
+  <text x="124" y="272" text-anchor="middle" font-size="27">发送者</text>
+<text x="512" y="459" text-anchor="middle" font-size="27">接收者</text>
+</g>
+</svg>
