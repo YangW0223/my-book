@@ -1,4 +1,4 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
@@ -130,28 +130,445 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .book-pagination .direction { font-size: 12px; color: #748293; }
 @media (max-width: 520px) { .book-pagination { grid-template-columns: 1fr; } .book-pagination .previous, .book-pagination .next { grid-column: 1; text-align: left; } }
 @media print { .book-breadcrumb, .book-pagination { display: none !important; } }
+</style><style id="reader-navigation-style">
+/* Shared book navigation. Embedded in every HTML page for offline reading. */
+.reader-shell {
+  --nav-width: 304px;
+  --nav-ink: #293a4b;
+  --nav-muted: #6a7886;
+  --nav-line: #e6eaee;
+  --nav-accent: #335b7c;
+  --nav-active: #edf3f8;
+  --nav-hover: #f5f7f9;
+  --nav-font: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
+  background: #f3f5f7;
+}
+.reader-shell [hidden] { display: none !important; }
+.reader-shell .sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+.reader-shell .skip-link { z-index: 120; }
+.reader-shell .main {
+  min-width: 0;
+  margin-left: var(--nav-width);
+  padding: 34px 32px 60px;
+  transition: margin-left 180ms ease;
+}
+
+/* A quiet, fixed frame; only the chapter list scrolls. */
+.reader-shell .book-nav {
+  position: fixed;
+  inset: 0 auto 0 0;
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  width: var(--nav-width);
+  height: 100vh;
+  height: 100dvh;
+  min-height: 0;
+  overflow: hidden;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+  background: #fff;
+  border-right: 1px solid var(--nav-line);
+  color: var(--nav-ink);
+  font-family: var(--nav-font);
+  font-size: 14px;
+  line-height: 1.5;
+  letter-spacing: 0;
+  text-align: left;
+  transition: transform 180ms ease, visibility 180ms;
+}
+.reader-shell .book-nav:focus { outline: none; }
+.reader-shell .book-nav a { text-decoration: none; }
+.reader-shell .book-nav button,
+.reader-shell .reader-topbar button {
+  appearance: none;
+  margin: 0;
+  font-family: var(--nav-font);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.reader-shell .book-nav svg,
+.reader-shell .reader-topbar svg { display: block; flex: none; }
+.reader-shell .book-nav a:focus-visible,
+.reader-shell .book-nav button:focus-visible,
+.reader-shell .reader-topbar button:focus-visible {
+  outline: 2px solid #3d6e96;
+  outline-offset: 2px;
+  border-radius: 5px;
+}
+.reader-shell .book-nav-brand-row {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 22px 16px 22px 20px;
+}
+.reader-shell .book-brand {
+  display: inline-flex;
+  min-width: 0;
+  align-items: center;
+  gap: 11px;
+  color: var(--nav-ink);
+}
+.reader-shell .book-brand-mark {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 30px;
+  height: 36px;
+  color: #49677f;
+}
+.reader-shell .book-brand-mark svg { width: 24px; height: 24px; }
+.reader-shell .book-brand-copy { display: flex; min-width: 0; flex-direction: column; gap: 2px; }
+.reader-shell .book-brand-name { font-size: 17px; line-height: 1.5; font-weight: 600; letter-spacing: .015em; }
+.reader-shell .book-brand-author { color: var(--nav-muted); font-size: 12px; line-height: 1.5; letter-spacing: .025em; }
+.reader-shell .nav-icon-button {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  min-height: 34px;
+  padding: 6px;
+  border: 0;
+  border-radius: 6px;
+  color: var(--nav-muted);
+  background: transparent;
+  font-size: 14px;
+  line-height: 1;
+}
+.reader-shell .nav-icon-button svg { width: 20px; height: 20px; }
+.reader-shell .book-nav-heading {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 0 20px;
+  margin-bottom: 12px;
+}
+.reader-shell .book-nav-heading h2 { margin: 0; color: #566675; font-size: 13px; line-height: 1.5; font-weight: 600; letter-spacing: .08em; }
+.reader-shell .book-nav-count { color: var(--nav-muted); font-size: 12px; font-variant-numeric: tabular-nums; }
+.reader-shell .book-search {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+  margin: 0 16px 10px;
+  padding: 0 10px;
+  border: 1px solid #dfe5eb;
+  border-radius: 6px;
+  background: #f9fafb;
+  cursor: text;
+}
+.reader-shell .book-search:focus-within { border-color: #7292ad; outline: 2px solid #e4edf5; outline-offset: 1px; background: #fff; }
+.reader-shell .book-search > svg { width: 17px; height: 17px; color: #778594; }
+.reader-shell #book-nav-search {
+  width: 100%;
+  min-width: 0;
+  min-height: 38px;
+  padding: 8px 0;
+  border: 0;
+  outline: none;
+  box-shadow: none;
+  background: transparent;
+  color: var(--nav-ink);
+  font: 13px/1.5 var(--nav-font);
+}
+.reader-shell #book-nav-search::placeholder { color: #697887; opacity: 1; }
+.reader-shell #book-nav-search::-webkit-search-cancel-button { appearance: none; }
+.reader-shell .book-search kbd {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 20px;
+  height: 22px;
+  border: 1px solid #e0e5eb;
+  border-radius: 4px;
+  background: #fff;
+  color: #697887;
+  font: 12px/1 var(--nav-font);
+}
+.reader-shell #book-nav-clear { width: 28px; min-height: 28px; padding: 5px; margin-right: -5px; }
+.reader-shell #book-nav-clear svg { width: 16px; height: 16px; }
+.reader-shell .book-nav-tools {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  min-height: 34px;
+  padding: 0 16px 6px 20px;
+  color: var(--nav-muted);
+  font-size: 12px;
+  line-height: 1.5;
+}
+.reader-shell #book-nav-status { min-width: 0; overflow-wrap: anywhere; }
+.reader-shell #book-nav-collapse-all {
+  flex: none;
+  padding: 6px 4px;
+  border: 0;
+  border-radius: 4px;
+  background: transparent;
+  color: var(--nav-accent);
+  font-size: 12px;
+  line-height: 1.5;
+}
+.reader-shell .book-nav-scroll {
+  flex: 1;
+  min-height: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #cbd4dd transparent;
+  scrollbar-gutter: stable;
+  padding: 2px 10px 16px 12px;
+  scroll-padding-block: 12px;
+}
+.reader-shell .book-nav-scroll::-webkit-scrollbar { width: 5px; }
+.reader-shell .book-nav-scroll::-webkit-scrollbar-thumb { background: #cbd4dd; border-radius: 5px; }
+.reader-shell .book-chapters,
+.reader-shell .book-sections { list-style: none; margin: 0; padding: 0; }
+.reader-shell .book-chapter { margin: 2px 0; padding: 0; }
+.reader-shell .book-chapter-row { display: flex; align-items: stretch; gap: 0; min-height: 48px; border-radius: 6px; }
+.reader-shell .book-chapter-link {
+  display: flex;
+  flex: 1;
+  align-items: flex-start;
+  gap: 7px;
+  min-width: 0;
+  min-height: 48px;
+  padding: 12px 5px 12px 10px;
+  border-radius: 6px;
+  color: #3a4b5b;
+}
+.reader-shell .book-chapter-number {
+  flex: 0 0 28px;
+  width: 28px;
+  padding-top: 2px;
+  color: #697887;
+  font-size: 12px;
+  line-height: 1.75;
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+}
+.reader-shell .book-chapter-title { min-width: 0; font-size: 15px; font-weight: 500; line-height: 1.5; overflow-wrap: anywhere; }
+.reader-shell .chapter-expander {
+  display: inline-flex;
+  flex: 0 0 32px;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  min-height: 44px;
+  padding: 7px;
+  border: 0;
+  border-radius: 5px;
+  color: #83909c;
+  background: transparent;
+}
+.reader-shell .chapter-expander svg { width: 17px; height: 17px; transition: transform 150ms ease; }
+.reader-shell .chapter-expander[aria-expanded="true"] svg { transform: rotate(90deg); }
+.reader-shell .book-chapter[data-current="true"] > .book-chapter-row { background: var(--nav-active); }
+.reader-shell .book-chapter[data-current="true"] > .book-chapter-row .book-chapter-link { color: #294d6c; }
+.reader-shell .book-chapter[data-current="true"] > .book-chapter-row .book-chapter-title { font-weight: 600; }
+.reader-shell .book-chapter[data-current="true"] > .book-chapter-row .book-chapter-number { color: #496d8c; }
+.reader-shell .book-chapter[data-current="true"] > .book-chapter-row .chapter-expander { color: #496d8c; }
+.reader-shell .book-sections {
+  margin: 5px 8px 12px 27px;
+  padding: 0 0 0 10px;
+  border-left: 1px solid #e5eaf0;
+}
+.reader-shell .book-section-item { margin: 1px 0; padding: 0; }
+.reader-shell .book-section-link {
+  position: relative;
+  display: block;
+  min-height: 35px;
+  margin: 0;
+  padding: 7px 8px;
+  border-radius: 4px;
+  background: transparent;
+  color: #626f7c;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.55;
+  letter-spacing: 0;
+  overflow-wrap: anywhere;
+  transition: background-color 120ms ease, color 120ms ease;
+}
+.reader-shell .section-level-2 > .book-section-link { padding-left: 21px; font-size: 13.5px; color: #697887; }
+.reader-shell .book-section-link.is-active,
+.reader-shell .book-section-link[aria-current="location"] { color: #294f70; background: #f0f5f9; font-weight: 500; }
+.reader-shell .book-section-link.is-active::before,
+.reader-shell .book-section-link[aria-current="location"]::before {
+  content: "";
+  position: absolute;
+  top: 7px;
+  bottom: 7px;
+  left: -11px;
+  width: 2px;
+  border-radius: 2px;
+  background: #527b9c;
+}
+.reader-shell .book-chapter.is-search-context > .book-chapter-row .book-chapter-title { color: #5d6d7c; }
+.reader-shell.nav-searching .chapter-expander,
+.reader-shell.nav-searching #book-nav-collapse-all,
+.reader-shell.nav-searching .book-search kbd { display: none; }
+.reader-shell .book-nav-empty { padding: 28px 16px; color: var(--nav-muted); font-size: 13px; line-height: 1.8; text-align: center; overflow-wrap: anywhere; }
+.reader-shell .book-nav-empty p { margin: 0 0 10px; }
+.reader-shell .book-nav-empty button { min-height: 40px; padding: 8px 12px; border: 1px solid #d9e1e9; border-radius: 5px; color: var(--nav-accent); background: #fff; font-size: 13px; }
+.reader-shell .book-nav-footer { flex: none; padding: 14px 20px 16px; border-top: 1px solid var(--nav-line); background: #fff; }
+.reader-shell .reader-progress-label { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin: 0 0 8px; color: #697887; font-size: 12px; line-height: 1.5; }
+.reader-shell #reader-progress-value { color: #57728a; font-variant-numeric: tabular-nums; }
+.reader-shell #reader-progress { appearance: none; display: block; width: 100%; height: 3px; overflow: hidden; border: 0; border-radius: 3px; background: #e9eef2; color: #7994aa; }
+.reader-shell #reader-progress::-webkit-progress-bar { background: #e9eef2; border-radius: 3px; }
+.reader-shell #reader-progress::-webkit-progress-value { background: #7994aa; border-radius: 3px; }
+.reader-shell #reader-progress::-moz-progress-bar { background: #7994aa; border-radius: 3px; }
+.reader-shell .nav-locate { display: flex; align-items: center; justify-content: center; gap: 6px; width: 100%; min-height: 36px; margin: 10px 0 8px; padding: 7px 10px; border: 1px solid #e1e7ed; border-radius: 5px; background: #fff; color: #5a7185; font-size: 12px; line-height: 1.5; }
+.reader-shell .nav-locate svg { width: 15px; height: 15px; }
+.reader-shell .nav-locate:disabled { cursor: default; color: #909aa4; background: #f9fafb; }
+.reader-shell .book-nav-meta { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 5px 12px; color: #697887; font-size: 12px; line-height: 1.6; }
+.reader-shell .book-nav-meta a { color: #5c758b; padding: 4px 0; }
+.reader-shell .reader-topbar,
+.reader-shell .book-nav-backdrop { display: none; }
+.reader-shell #book-nav-toggle { display: inline-flex; flex: none; align-items: center; justify-content: center; gap: 8px; min-height: 42px; padding: 9px 13px; border: 1px solid #dfe6ec; border-radius: 6px; background: #fff; color: #3b566d; font-size: 13px; line-height: 1.5; }
+.reader-shell #book-nav-toggle svg { width: 18px; height: 18px; }
+
+/* The book index uses one editorial list instead of repeated boxed cards. */
+.reader-shell .index-reader { border-color: #e8ecf0; border-radius: 8px; padding: 44px clamp(26px, 4.3vw, 60px); }
+.reader-shell .index-reader .catalogue { margin-top: 32px; padding-top: 24px; }
+.reader-shell .index-reader .catalogue-heading { margin-bottom: 3px; gap: 8px 16px; }
+.reader-shell .index-reader .catalogue-heading h2 { font-size: 18px; font-weight: 600; }
+.reader-shell .index-reader .catalogue-heading p { color: #697887; line-height: 1.7; }
+.reader-shell .index-reader .chapter-list { gap: 0; }
+.reader-shell .index-reader .chapter-card { border: 0; border-bottom: 1px solid #e7ebef; border-radius: 0; padding: 24px 0; background: transparent; }
+.reader-shell .index-reader .chapter-list > li:last-child > .chapter-card { border-bottom: 0; padding-bottom: 8px; }
+.reader-shell .index-reader .chapter-number { color: #697887; font-size: 12px; letter-spacing: .03em; }
+.reader-shell .index-reader .chapter-card h3 { margin: 5px 0 10px; font-family: var(--nav-font); font-size: 22px; font-weight: 600; line-height: 1.5; }
+.reader-shell .index-reader .chapter-card h3 a { color: #2e4358; }
+.reader-shell .index-reader .chapter-meta { margin-bottom: 3px; color: #697887; gap: 4px 16px; line-height: 1.7; }
+.reader-shell .index-reader .read-chapter { display: inline-flex; align-items: center; min-height: 36px; padding: 6px 0; font-size: 13px; font-weight: 500; }
+.reader-shell .index-reader .chapter-card details { border: 0; padding-top: 0; }
+.reader-shell .index-reader .chapter-card summary { width: fit-content; min-height: 36px; padding: 7px 2px; color: #60758a; font-size: 13px; line-height: 1.7; }
+.reader-shell .index-reader .chapter-card summary::marker { color: #8a9aa8; font-size: 10px; }
+.reader-shell .index-reader .sections { margin: 9px 0 2px 3px; padding-left: 16px; border-left: 1px solid #e3e9ef; }
+.reader-shell .index-reader .sections li { margin: 0; }
+.reader-shell .index-reader .sections .level-2 { margin-left: 16px; }
+.reader-shell .index-reader .sections a { display: block; width: fit-content; max-width: 100%; padding: 6px 0; color: #5b738a; line-height: 1.7; overflow-wrap: anywhere; }
+.reader-shell .index-reader .book-resources { margin-top: 22px; }
+.reader-shell .index-reader .source-download { min-height: 44px; border-color: #dce4eb; background: #f7f9fb; color: #43627e; font-size: 13px; font-weight: 500; }
+.reader-shell .index-reader .reading-note { margin-top: 25px; padding-top: 19px; }
+
+@media (hover: hover) {
+  .reader-shell .nav-icon-button:hover,
+  .reader-shell .chapter-expander:hover,
+  .reader-shell #book-nav-collapse-all:hover,
+  .reader-shell .nav-locate:not(:disabled):hover,
+  .reader-shell .book-nav-empty button:hover { color: #345c7b; background: #f1f5f8; }
+  .reader-shell .book-brand:hover .book-brand-name { color: #315e83; }
+  .reader-shell .book-chapter-row:hover { background: var(--nav-hover); }
+  .reader-shell .book-chapter[data-current="true"] > .book-chapter-row:hover { background: #e6eef5; }
+  .reader-shell .book-section-link:hover { color: #385b79; background: #f4f7f9; }
+  .reader-shell .book-section-link.is-active:hover,
+  .reader-shell .book-section-link[aria-current="location"]:hover { background: #eaf1f7; }
+  .reader-shell .book-nav-meta a:hover { color: #315c7d; text-decoration: underline; }
+  .reader-shell .index-reader .chapter-card h3 a:hover { color: #315e83; }
+  .reader-shell .index-reader .source-download:hover { background: #edf3f8; border-color: #bbccd9; }
+}
+
+@media (min-width: 901px) {
+  .reader-shell.nav-collapsed .book-nav { transform: translateX(-100%); visibility: hidden; pointer-events: none; }
+  .reader-shell.nav-collapsed .main { margin-left: 0; }
+  .reader-shell.nav-collapsed .reader-topbar { display: flex; position: fixed; z-index: 80; top: 14px; left: 14px; }
+  .reader-shell.nav-collapsed .reader-topbar-title { display: none; }
+  .reader-shell.nav-collapsed #book-nav-toggle { box-shadow: 0 2px 8px rgba(38, 55, 72, .06); }
+}
+@media (min-width: 901px) and (max-width: 1100px) {
+  .reader-shell { --nav-width: 284px; }
+  .reader-shell .main { padding: 26px 20px 44px; }
+  .reader-shell .book-nav-brand-row { padding-left: 18px; padding-right: 12px; }
+  .reader-shell .book-nav-scroll { padding-left: 10px; padding-right: 7px; }
+}
+@media (min-width: 1700px) { .reader-shell .main { padding-left: 60px; padding-right: 60px; } }
+@media (max-width: 900px) {
+  html { scroll-padding-top: 78px; }
+  .reader-shell .reader h1[id],
+  .reader-shell .reader h2[id],
+  .reader-shell .reader h3[id] { scroll-margin-top: 24px; }
+  .reader-shell .main { margin-left: 0; padding: calc(74px + env(safe-area-inset-top, 0px)) 12px 28px; }
+  .reader-shell .reader-topbar { display: flex; position: fixed; z-index: 80; inset: 0 0 auto; min-height: 58px; align-items: center; gap: 14px; padding: calc(7px + env(safe-area-inset-top, 0px)) max(16px, env(safe-area-inset-right, 0px)) 7px max(12px, env(safe-area-inset-left, 0px)); border-bottom: 1px solid #e4e9ee; background: #fff; font-family: var(--nav-font); }
+  .reader-shell #book-nav-toggle { min-height: 44px; padding: 9px 11px; border-color: #e2e8ee; }
+  .reader-shell .reader-topbar-title { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: #667687; font-size: 12px; line-height: 1.6; }
+  .reader-shell .book-nav { width: min(340px, calc(100vw - 24px)); max-width: 100%; transform: translateX(-100%); visibility: hidden; pointer-events: none; border-right: 0; padding-left: env(safe-area-inset-left, 0px); box-shadow: 6px 0 26px rgba(29, 43, 58, .10); }
+  .reader-shell.nav-open { overflow: hidden; }
+  .reader-shell.nav-open .book-nav { transform: translateX(0); visibility: visible; pointer-events: auto; }
+  .reader-shell .book-nav-backdrop { position: fixed; z-index: 90; inset: 0; width: 100%; height: 100%; margin: 0; padding: 0; border: 0; border-radius: 0; background: rgba(28, 40, 54, .32); cursor: pointer; }
+  .reader-shell.nav-open .book-nav-backdrop { display: block; }
+  .reader-shell .book-nav-brand-row { padding-top: 14px; padding-bottom: 18px; }
+  .reader-shell .nav-icon-button { width: 44px; min-height: 44px; }
+  .reader-shell .book-search { min-height: 44px; padding-right: 3px; }
+  .reader-shell #book-nav-search { min-height: 42px; font-size: 16px; }
+  .reader-shell .book-search kbd { display: none; }
+  .reader-shell #book-nav-clear { width: 44px; min-height: 44px; margin-right: 0; }
+  .reader-shell #book-nav-collapse-all { min-height: 44px; padding: 8px 4px; font-size: 12px; }
+  .reader-shell .book-nav-tools { padding-bottom: 4px; }
+  .reader-shell .chapter-expander { flex-basis: 44px; width: 44px; min-height: 48px; }
+  .reader-shell .book-chapter-link { padding-top: 13px; padding-bottom: 13px; }
+  .reader-shell .book-section-link { min-height: 44px; padding-top: 11px; padding-bottom: 11px; }
+  .reader-shell .book-section-link.is-active::before,
+  .reader-shell .book-section-link[aria-current="location"]::before { top: 11px; bottom: 11px; }
+  .reader-shell .nav-locate { min-height: 44px; margin: 10px 0 5px; }
+  .reader-shell .book-nav-meta a { min-height: 44px; display: inline-flex; align-items: center; padding: 8px 0; }
+  .reader-shell .book-nav-footer { padding-top: 12px; padding-bottom: 10px; }
+  .reader-shell .book-nav-empty button { min-height: 44px; }
+  .reader-shell .index-reader { padding: 30px 23px; }
+  .reader-shell .index-reader .catalogue-heading { align-items: flex-start; flex-direction: column; gap: 2px; }
+  .reader-shell .index-reader .chapter-card { padding: 23px 0; }
+  .reader-shell .index-reader .chapter-card h3 { font-size: 21px; }
+  .reader-shell .index-reader .read-chapter,
+  .reader-shell .index-reader .chapter-card summary { min-height: 44px; padding-top: 10px; padding-bottom: 10px; }
+  .reader-shell .index-reader .sections a { min-height: 44px; padding-top: 10px; padding-bottom: 10px; }
+}
+@media (max-height: 540px) and (max-width: 900px) {
+  .reader-shell .book-nav-brand-row { padding-top: 8px; padding-bottom: 8px; }
+  .reader-shell .book-nav-heading { margin-bottom: 7px; }
+  .reader-shell .book-search { margin-bottom: 3px; }
+  .reader-shell .book-nav-footer { padding-top: 8px; padding-bottom: 5px; }
+  .reader-shell .reader-progress-label { margin-bottom: 4px; }
+  .reader-shell .nav-locate { margin-top: 6px; margin-bottom: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .reader-shell .main,
+  .reader-shell .book-nav,
+  .reader-shell .chapter-expander svg,
+  .reader-shell .book-section-link { transition: none; }
+}
+@media print {
+  .reader-shell { background: #fff; }
+  .reader-shell .book-nav,
+  .reader-shell .reader-topbar,
+  .reader-shell .book-nav-backdrop { display: none !important; }
+  .reader-shell .main { margin: 0 !important; padding: 0 !important; }
+  .reader-shell .index-reader { padding: 0; border: 0; border-radius: 0; }
+  .reader-shell .index-reader .chapter-card { padding: 16px 0; break-inside: avoid; }
+}
 </style></head>
-<body>
+<body class="reader-shell" data-reader-current="chapter-13" data-reader-navigation-version="1">
 <a class="skip-link" href="#chapter-start">跳到正文</a>
-<div class="mobile-bar"><span>谈话的力量，第十三章</span><button id="open-menu" type="button" aria-controls="toc-panel" aria-expanded="false">目录</button></div>
-<button class="menu-overlay" id="menu-overlay" type="button" aria-label="关闭目录"></button>
-<aside class="sidebar" id="toc-panel" aria-label="章节目录">
-<header class="sidebar-header"><p class="book-name">谈话的力量</p><h2 class="sidebar-title">目录</h2><p class="chapter-label">第十三章</p></header>
-<button class="close-menu" id="close-menu" type="button" aria-label="关闭目录">关闭</button>
-<nav class="toc-scroll" aria-label="本章目录"><ul class="toc-list"><li class="toc-level-1"><a class="toc-link" href="#chapter-start">本章开篇</a></li>
-<li class="toc-level-1"><a class="toc-link" href="#section-7">设定具体目标</a></li>
-<li class="toc-level-1"><a class="toc-link" href="#section-17">把主动开口的目标按难度排个序</a></li>
-<li class="toc-level-1"><a class="toc-link" href="#section-19">把难目标拆成更多小步</a></li>
-<li class="toc-level-1"><a class="toc-link" href="#section-24">先在脑海里演练</a></li>
-<li class="toc-level-1"><a class="toc-link" href="#section-30">奖励自己</a></li>
-<li class="toc-level-1"><a class="toc-link" href="#section-46">真实生活中怎样用具体目标</a></li>
-<li class="toc-level-1"><a class="toc-link" href="#section-52">为练习沟通技巧设定具体目标</a></li>
-<li class="toc-level-2"><a class="toc-link" href="#section-54">非语言技巧</a></li>
-<li class="toc-level-2"><a class="toc-link" href="#section-57">语言技巧</a></li>
-<li class="toc-level-1"><a class="toc-link" href="#original-notes">原书尾注</a></li></ul></nav>
-<footer class="sidebar-footer"><a class="book-index-link" data-book-navigation="true" href="./index.html">← 返回全书目录</a><a href="#chapter-start">回到章节开头</a></footer>
-</aside>
-<main class="main"><article class="reader" aria-labelledby="chapter-start">
+<div class="reader-topbar"><button id="book-nav-toggle" type="button" aria-controls="book-nav" aria-expanded="true" aria-label="打开目录"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"></rect><path d="M9 4v16M13 9h4M13 13h4"></path></svg><span class="nav-toggle-label">目录</span></button><span class="reader-topbar-title">第十三章 · 安排你的练习</span></div><aside id="book-nav" class="book-nav" tabindex="-1" aria-label="阅读目录"><div class="book-nav-brand-row"><a href="./index.html" class="book-brand" aria-label="谈话的力量 · 全书目录"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" class="book-brand-mark"><path d="M12 6.5C9.5 4.7 6.5 4.2 3 5v14c3.5-.8 6.5-.3 9 1.5 2.5-1.8 5.5-2.3 9-1.5V5c-3.5-.8-6.5-.3-9 1.5Z"></path><path d="M12 6.5v14"></path></svg><span class="book-brand-copy"><span class="book-brand-name">谈话的力量</span><span class="book-brand-author">ALAN GARNER</span></span></a><button id="book-nav-close" type="button" class="nav-icon-button" aria-label="收起目录" title="收起目录"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 6 12 12M18 6 6 18"></path></svg></button></div><div class="book-nav-heading"><h2 id="book-nav-heading">目录</h2><span class="book-nav-count">已译 6 篇</span></div><div class="book-search" role="search" aria-label="目录搜索"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4.5 4.5"></path></svg><label for="book-nav-search" class="sr-only">搜索章节和小节</label><input id="book-nav-search" type="search" placeholder="搜索章节和小节" autocomplete="off" spellcheck="false" aria-controls="book-nav-tree" aria-describedby="book-nav-status"><kbd aria-hidden="true">/</kbd><button id="book-nav-clear" type="button" class="nav-icon-button" aria-label="清除搜索" hidden="hidden"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 6 12 12M18 6 6 18"></path></svg></button></div><div class="book-nav-tools"><span id="book-nav-status" role="status" aria-live="polite" aria-atomic="true">按原书顺序</span><button id="book-nav-collapse-all" type="button">收起小节</button></div><nav id="book-nav-scroll" class="book-nav-scroll" aria-labelledby="book-nav-heading"><ol id="book-nav-tree" class="book-chapters"><li class="book-chapter" data-chapter-id="preface" data-chapter-label="作者序言" data-chapter-title="第三版序言"><div class="book-chapter-row"><a href="./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E4%BD%9C%E8%80%85%E5%BA%8F%E8%A8%80-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html" class="book-chapter-link" aria-label="作者序言：第三版序言"><span class="book-chapter-number" aria-hidden="true">序</span><span class="book-chapter-title">第三版序言</span></a><button class="chapter-expander" type="button" data-expand-chapter="preface" aria-expanded="false" aria-controls="nav-sections-preface" aria-label="展开作者序言小节"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 5 7 7-7 7"></path></svg></button></div><ol id="nav-sections-preface" class="book-sections" hidden="hidden"><li class="book-section-item section-level-1" data-section-title="序言正文"><a href="./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E4%BD%9C%E8%80%85%E5%BA%8F%E8%A8%80-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html#chapter-start" class="book-section-link" data-section-id="chapter-start">序言正文</a></li></ol></li><li class="book-chapter" data-chapter-id="chapter-1" data-chapter-label="第一章" data-chapter-title="提出有助于交谈的问题"><div class="book-chapter-row"><a href="./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E4%B8%80%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html" class="book-chapter-link" aria-label="第一章：提出有助于交谈的问题"><span class="book-chapter-number" aria-hidden="true">01</span><span class="book-chapter-title">提出有助于交谈的问题</span></a><button class="chapter-expander" type="button" data-expand-chapter="chapter-1" aria-expanded="false" aria-controls="nav-sections-chapter-1" aria-label="展开第一章小节"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 5 7 7-7 7"></path></svg></button></div><ol id="nav-sections-chapter-1" class="book-sections" hidden="hidden"><li class="book-section-item section-level-1" data-section-title="本章开篇"><a href="./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E4%B8%80%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html#chapter-start" class="book-section-link" data-section-id="chapter-start">本章开篇</a></li><li class="book-section-item section-level-1" data-section-title="封闭式问题"><a href="./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E4%B8%80%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html#section-23" class="book-section-link" data-section-id="section-23">封闭式问题</a></li><li class="book-section-item section-level-1" data-section-title="开放式问题"><a href="./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E4%B8%80%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html#section-31" class="book-section-link" data-section-id="section-31">开放式问题</a></li><li class="book-section-item section-level-1" data-section-title="提问让你更能掌握谈话的方向"><a href="./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E4%B8%80%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html#section-49" class="book-section-link" data-section-id="section-49">提问让你更能掌握谈话的方向</a></li><li class="book-section-item section-level-1" data-section-title="提问时的常见错误"><a href="./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E4%B8%80%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html#section-67" class="book-section-link" data-section-id="section-67">提问时的常见错误</a></li><li class="book-section-item section-level-2" data-section-title="提出过于宽泛的开放式问题"><a href="./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E4%B8%80%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html#section-68" class="book-section-link" data-section-id="section-68">提出过于宽泛的开放式问题</a></li><li class="book-section-item section-level-2" data-section-title="一开始就问难以回答的问题"><a href="./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E4%B8%80%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html#section-77" class="book-section-link" data-section-id="section-77">一开始就问难以回答的问题</a></li><li class="book-section-item section-level-2" data-section-title="提出引导性问题"><a href="./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E4%B8%80%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html#section-81" class="book-section-link" data-section-id="section-81">提出引导性问题</a></li><li class="book-section-item section-level-2" data-section-title="还没提问，就先表示不同意"><a href="./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E4%B8%80%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html#section-87" class="book-section-link" data-section-id="section-87">还没提问，就先表示不同意</a></li><li class="book-section-item section-level-2" data-section-title="想不出该问什么"><a href="./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E4%B8%80%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html#section-89" class="book-section-link" data-section-id="section-89">想不出该问什么</a></li><li class="book-section-item section-level-1" data-section-title="原书注释"><a href="./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E4%B8%80%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html#original-notes" class="book-section-link" data-section-id="original-notes">原书注释</a></li><li class="book-section-item section-level-1" data-section-title="译注"><a href="./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E4%B8%80%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html#translator-note" class="book-section-link" data-section-id="translator-note">译注</a></li></ol></li><li class="book-chapter" data-chapter-id="chapter-2" data-chapter-label="第二章" data-chapter-title="表达真诚的赞赏"><div class="book-chapter-row"><a href="./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E4%BA%8C%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html" class="book-chapter-link" aria-label="第二章：表达真诚的赞赏"><span class="book-chapter-number" aria-hidden="true">02</span><span class="book-chapter-title">表达真诚的赞赏</span></a><button class="chapter-expander" type="button" data-expand-chapter="chapter-2" aria-expanded="false" aria-controls="nav-sections-chapter-2" aria-label="展开第二章小节"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 5 7 7-7 7"></path></svg></button></div><ol id="nav-sections-chapter-2" class="book-sections" hidden="hidden"><li class="book-section-item section-level-1" data-section-title="本章开篇"><a href="./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E4%BA%8C%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html#chapter-start" class="book-section-link" data-section-id="chapter-start">本章开篇</a></li><li class="book-section-item section-level-1" data-section-title="被强化的反应会重复出现"><a href="./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E4%BA%8C%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html#section-10" class="book-section-link" data-section-id="section-10">被强化的反应会重复出现</a></li><li class="book-section-item section-level-1" data-section-title="怎样有效地表达直接赞赏"><a href="./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E4%BA%8C%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html#section-28" class="book-section-link" data-section-id="section-28">怎样有效地表达直接赞赏</a></li><li class="book-section-item section-level-1" data-section-title="怎样帮助别人接受我们的直接赞赏"><a href="./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E4%BA%8C%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html#section-44" class="book-section-link" data-section-id="section-44">怎样帮助别人接受我们的直接赞赏</a></li><li class="book-section-item section-level-1" data-section-title="把负面评价转化为直接赞赏"><a href="./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E4%BA%8C%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html#section-60" class="book-section-link" data-section-id="section-60">把负面评价转化为直接赞赏</a></li><li class="book-section-item section-level-1" data-section-title="怎样让你的直接赞赏令人信服"><a href="./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E4%BA%8C%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html#section-70" class="book-section-link" data-section-id="section-70">怎样让你的直接赞赏令人信服</a></li><li class="book-section-item section-level-1" data-section-title="你还可以运用的其他赞赏方式"><a href="./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E4%BA%8C%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html#section-83" class="book-section-link" data-section-id="section-83">你还可以运用的其他赞赏方式</a></li><li class="book-section-item section-level-1" data-section-title="怎样恰当地接受赞赏"><a href="./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E4%BA%8C%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html#section-96" class="book-section-link" data-section-id="section-96">怎样恰当地接受赞赏</a></li><li class="book-section-item section-level-1" data-section-title="原书注释"><a href="./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E4%BA%8C%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html#original-notes" class="book-section-link" data-section-id="original-notes">原书注释</a></li></ol></li><li class="book-chapter" data-chapter-id="chapter-3" data-chapter-label="第三章" data-chapter-title="倾听，让别人愿意说"><div class="book-chapter-row"><a href="./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E4%B8%89%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html" class="book-chapter-link" aria-label="第三章：倾听，让别人愿意说"><span class="book-chapter-number" aria-hidden="true">03</span><span class="book-chapter-title">倾听，让别人愿意说</span></a><button class="chapter-expander" type="button" data-expand-chapter="chapter-3" aria-expanded="false" aria-controls="nav-sections-chapter-3" aria-label="展开第三章小节"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 5 7 7-7 7"></path></svg></button></div><ol id="nav-sections-chapter-3" class="book-sections" hidden="hidden"><li class="book-section-item section-level-1" data-section-title="本章开篇"><a href="./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E4%B8%89%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html#chapter-start" class="book-section-link" data-section-id="chapter-start">本章开篇</a></li><li class="book-section-item section-level-1" data-section-title="主动倾听"><a href="./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E4%B8%89%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html#section-4" class="book-section-link" data-section-id="section-4">主动倾听</a></li><li class="book-section-item section-level-1" data-section-title="什么时候、怎样运用主动倾听"><a href="./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E4%B8%89%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html#section-27" class="book-section-link" data-section-id="section-27">什么时候、怎样运用主动倾听</a></li><li class="book-section-item section-level-1" data-section-title="主动倾听能表达你的接纳"><a href="./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E4%B8%89%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html#section-42" class="book-section-link" data-section-id="section-42">主动倾听能表达你的接纳</a></li><li class="book-section-item section-level-1" data-section-title="主动倾听让交谈继续下去"><a href="./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E4%B8%89%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html#section-61" class="book-section-link" data-section-id="section-61">主动倾听让交谈继续下去</a></li><li class="book-section-item section-level-1" data-section-title="主动倾听中常见的错误"><a href="./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E4%B8%89%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html#section-65" class="book-section-link" data-section-id="section-65">主动倾听中常见的错误</a></li><li class="book-section-item section-level-2" data-section-title="鹦鹉学舌"><a href="./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E4%B8%89%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html#section-66" class="book-section-link" data-section-id="section-66">鹦鹉学舌</a></li><li class="book-section-item section-level-2" data-section-title="忽视或淡化感受"><a href="./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E4%B8%89%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html#section-75" class="book-section-link" data-section-id="section-75">忽视或淡化感受</a></li><li class="book-section-item section-level-1" data-section-title="主动倾听非语言信息"><a href="./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E4%B8%89%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html#section-79" class="book-section-link" data-section-id="section-79">主动倾听非语言信息</a></li><li class="book-section-item section-level-1" data-section-title="让别人用自己的话复述你的意思"><a href="./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E4%B8%89%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html#section-90" class="book-section-link" data-section-id="section-90">让别人用自己的话复述你的意思</a></li><li class="book-section-item section-level-1" data-section-title="原书注释"><a href="./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E4%B8%89%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html#original-notes" class="book-section-link" data-section-id="original-notes">原书注释</a></li><li class="book-section-item section-level-1" data-section-title="译注"><a href="./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E4%B8%89%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html#translator-notes" class="book-section-link" data-section-id="translator-notes">译注</a></li></ol></li><li class="book-chapter" data-chapter-id="chapter-12" data-chapter-label="第十二章" data-chapter-title="减轻社交场合中的焦虑"><div class="book-chapter-row"><a href="./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E5%8D%81%E4%BA%8C%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html" class="book-chapter-link" aria-label="第十二章：减轻社交场合中的焦虑"><span class="book-chapter-number" aria-hidden="true">12</span><span class="book-chapter-title">减轻社交场合中的焦虑</span></a><button class="chapter-expander" type="button" data-expand-chapter="chapter-12" aria-expanded="false" aria-controls="nav-sections-chapter-12" aria-label="展开第十二章小节"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 5 7 7-7 7"></path></svg></button></div><ol id="nav-sections-chapter-12" class="book-sections" hidden="hidden"><li class="book-section-item section-level-1" data-section-title="本章开篇"><a href="./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E5%8D%81%E4%BA%8C%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html#chapter-start" class="book-section-link" data-section-id="chapter-start">本章开篇</a></li><li class="book-section-item section-level-1" data-section-title="把情绪归咎于外界"><a href="./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E5%8D%81%E4%BA%8C%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html#section-31" class="book-section-link" data-section-id="section-31">把情绪归咎于外界</a></li><li class="book-section-item section-level-2" data-section-title="质疑把情绪归咎于外界的信念"><a href="./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E5%8D%81%E4%BA%8C%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html#section-33" class="book-section-link" data-section-id="section-33">质疑把情绪归咎于外界的信念</a></li><li class="book-section-item section-level-1" data-section-title="灾难化"><a href="./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E5%8D%81%E4%BA%8C%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html#section-37" class="book-section-link" data-section-id="section-37">灾难化</a></li><li class="book-section-item section-level-2" data-section-title="质疑你的灾难化信念"><a href="./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E5%8D%81%E4%BA%8C%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html#section-42" class="book-section-link" data-section-id="section-42">质疑你的灾难化信念</a></li><li class="book-section-item section-level-1" data-section-title="以偏概全"><a href="./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E5%8D%81%E4%BA%8C%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html#section-48" class="book-section-link" data-section-id="section-48">以偏概全</a></li><li class="book-section-item section-level-2" data-section-title="对自己以偏概全"><a href="./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E5%8D%81%E4%BA%8C%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html#section-49" class="book-section-link" data-section-id="section-49">对自己以偏概全</a></li><li class="book-section-item section-level-2" data-section-title="失败是你为成功付出的代价"><a href="./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E5%8D%81%E4%BA%8C%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html#section-55" class="book-section-link" data-section-id="section-55">失败是你为成功付出的代价</a></li><li class="book-section-item section-level-2" data-section-title="标签会限制你"><a href="./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E5%8D%81%E4%BA%8C%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html#section-60" class="book-section-link" data-section-id="section-60">标签会限制你</a></li><li class="book-section-item section-level-2" data-section-title="对别人以偏概全"><a href="./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E5%8D%81%E4%BA%8C%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html#section-66" class="book-section-link" data-section-id="section-66">对别人以偏概全</a></li><li class="book-section-item section-level-2" data-section-title="质疑你的以偏概全"><a href="./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E5%8D%81%E4%BA%8C%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html#section-73" class="book-section-link" data-section-id="section-73">质疑你的以偏概全</a></li><li class="book-section-item section-level-1" data-section-title="绝对化要求"><a href="./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E5%8D%81%E4%BA%8C%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html#section-81" class="book-section-link" data-section-id="section-81">绝对化要求</a></li><li class="book-section-item section-level-2" data-section-title="要求自己遵守妨碍自己的规则"><a href="./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E5%8D%81%E4%BA%8C%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html#section-82" class="book-section-link" data-section-id="section-82">要求自己遵守妨碍自己的规则</a></li><li class="book-section-item section-level-2" data-section-title="要求完美"><a href="./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E5%8D%81%E4%BA%8C%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html#section-92" class="book-section-link" data-section-id="section-92">要求完美</a></li><li class="book-section-item section-level-2" data-section-title="要求别人完美"><a href="./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E5%8D%81%E4%BA%8C%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html#section-101" class="book-section-link" data-section-id="section-101">要求别人完美</a></li><li class="book-section-item section-level-2" data-section-title="要求别人遵守你的规则"><a href="./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E5%8D%81%E4%BA%8C%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html#section-105" class="book-section-link" data-section-id="section-105">要求别人遵守你的规则</a></li><li class="book-section-item section-level-2" data-section-title="质疑你的绝对化要求"><a href="./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E5%8D%81%E4%BA%8C%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html#section-111" class="book-section-link" data-section-id="section-111">质疑你的绝对化要求</a></li><li class="book-section-item section-level-1" data-section-title="原书注释"><a href="./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E5%8D%81%E4%BA%8C%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html#original-notes" class="book-section-link" data-section-id="original-notes">原书注释</a></li><li class="book-section-item section-level-1" data-section-title="译注"><a href="./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E5%8D%81%E4%BA%8C%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html#translator-note" class="book-section-link" data-section-id="translator-note">译注</a></li></ol></li><li class="book-chapter" data-chapter-id="chapter-13" data-chapter-label="第十三章" data-chapter-title="安排你的练习" data-current="true"><div class="book-chapter-row"><a href="#chapter-start" class="book-chapter-link" aria-label="第十三章：安排你的练习" aria-current="page"><span class="book-chapter-number" aria-hidden="true">13</span><span class="book-chapter-title">安排你的练习</span></a><button class="chapter-expander" type="button" data-expand-chapter="chapter-13" aria-expanded="true" aria-controls="nav-sections-chapter-13" aria-label="收起第十三章小节"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 5 7 7-7 7"></path></svg></button></div><ol id="nav-sections-chapter-13" class="book-sections"><li class="book-section-item section-level-1" data-section-title="本章开篇"><a href="#chapter-start" class="book-section-link toc-link" data-section-id="chapter-start">本章开篇</a></li><li class="book-section-item section-level-1" data-section-title="设定具体目标"><a href="#section-7" class="book-section-link toc-link" data-section-id="section-7">设定具体目标</a></li><li class="book-section-item section-level-1" data-section-title="把主动开口的目标按难度排个序"><a href="#section-17" class="book-section-link toc-link" data-section-id="section-17">把主动开口的目标按难度排个序</a></li><li class="book-section-item section-level-1" data-section-title="把难目标拆成更多小步"><a href="#section-19" class="book-section-link toc-link" data-section-id="section-19">把难目标拆成更多小步</a></li><li class="book-section-item section-level-1" data-section-title="先在脑海里演练"><a href="#section-24" class="book-section-link toc-link" data-section-id="section-24">先在脑海里演练</a></li><li class="book-section-item section-level-1" data-section-title="奖励自己"><a href="#section-30" class="book-section-link toc-link" data-section-id="section-30">奖励自己</a></li><li class="book-section-item section-level-1" data-section-title="真实生活中怎样用具体目标"><a href="#section-46" class="book-section-link toc-link" data-section-id="section-46">真实生活中怎样用具体目标</a></li><li class="book-section-item section-level-1" data-section-title="为练习沟通技巧设定具体目标"><a href="#section-52" class="book-section-link toc-link" data-section-id="section-52">为练习沟通技巧设定具体目标</a></li><li class="book-section-item section-level-2" data-section-title="非语言技巧"><a href="#section-54" class="book-section-link toc-link" data-section-id="section-54">非语言技巧</a></li><li class="book-section-item section-level-2" data-section-title="语言技巧"><a href="#section-57" class="book-section-link toc-link" data-section-id="section-57">语言技巧</a></li><li class="book-section-item section-level-1" data-section-title="原书尾注"><a href="#original-notes" class="book-section-link toc-link" data-section-id="original-notes">原书尾注</a></li></ol></li></ol><div id="book-nav-empty" class="book-nav-empty" hidden="hidden"><p>没有找到相关章节或小节</p><button type="button" data-clear-search="true">清除搜索</button></div></nav><footer class="book-nav-footer"><div class="reader-progress-label"><span>本章进度</span><output id="reader-progress-value" for="reader-progress">0%</output></div><progress id="reader-progress" max="100" value="0" aria-label="本篇阅读进度"></progress><button type="button" id="book-nav-locate" class="nav-locate"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle><path d="M12 2v3M12 19v3M2 12h3M19 12h3"></path></svg><span>定位当前小节</span></button><div class="book-nav-meta"><span>5 章 · 作者序言</span><a href="./index.html">全书目录</a></div></footer></aside><button id="book-nav-backdrop" class="book-nav-backdrop" type="button" tabindex="-1" aria-label="关闭目录" aria-hidden="true"></button><main class="main"><article class="reader" aria-labelledby="chapter-start">
 <header class="chapter-header">
 <nav class="book-breadcrumb" aria-label="所在位置" data-book-navigation="true"><a href="./index.html">全书目录</a><span aria-hidden="true">/</span><span>第十三章</span></nav><h1 id="chapter-start" data-docx-paragraph="0">第十三章<span class="chapter-title-separator">　</span>安排你的练习</h1>
 <p class="author" data-docx-paragraph="1">《谈话的力量》  艾伦·加纳（Alan Garner）著</p>
@@ -234,75 +651,434 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 </div>
 <nav class="book-pagination" aria-label="篇章切换" data-book-navigation="true"><a class="book-home" href="./index.html">返回全书目录</a><a class="previous" rel="prev" href="./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E5%8D%81%E4%BA%8C%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html"><span class="direction">← 上一章 · 第十二章</span><span>减轻社交场合中的焦虑</span></a></nav><footer class="reader-footer">《谈话的力量》第十三章中文译文。原书尾注保留原编号。</footer>
 </article></main>
-<script>
+<script id="reader-navigation-script">
 (() => {
+  'use strict';
+
   const body = document.body;
-  const toggle = document.getElementById('open-menu');
-  const close = document.getElementById('close-menu');
-  const overlay = document.getElementById('menu-overlay');
-  const sidebar = document.getElementById('toc-panel');
-  const links = Array.from(document.querySelectorAll('.toc-link'));
-  const targets = links.map(a => document.getElementById(a.hash.slice(1)));
-  const mobile = window.matchMedia('(max-width: 820px)');
-  let active = '';
-  function setMenu(open, returnFocus = false) {
-    body.classList.toggle('menu-open', open);
-    toggle.setAttribute('aria-expanded', String(open));
-    sidebar.inert = mobile.matches && !open;
-    if (open) close.focus();
-    else if (returnFocus) toggle.focus();
+  const nav = document.getElementById('book-nav');
+  if (!body || !nav) return;
+
+  const toggle = document.getElementById('book-nav-toggle');
+  const close = document.getElementById('book-nav-close');
+  const backdrop = document.getElementById('book-nav-backdrop');
+  const search = document.getElementById('book-nav-search');
+  const clear = document.getElementById('book-nav-clear');
+  const empty = document.getElementById('book-nav-empty');
+  const status = document.getElementById('book-nav-status');
+  const tree = document.getElementById('book-nav-tree');
+  const collapseAll = document.getElementById('book-nav-collapse-all');
+  const locate = document.getElementById('book-nav-locate');
+  const navScroll = document.getElementById('book-nav-scroll');
+  const article = document.querySelector('article.reader');
+  const progress = document.getElementById('reader-progress');
+  const progressValue = document.getElementById('reader-progress-value');
+  const mobile = window.matchMedia('(max-width: 900px)');
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const storageKey = 'conversationally-speaking:nav-collapsed';
+  const background = Array.from(document.querySelectorAll('main.main, .reader-topbar'))
+    .filter(element => !nav.contains(element));
+  const initialInert = new Map(background.map(element => [element, element.inert]));
+
+  let desktopCollapsed = false;
+  let mobileOpen = false;
+  let openingTrigger = null;
+  let queryActive = false;
+  let activeId = '';
+  let animationFrame = 0;
+
+  try {
+    desktopCollapsed = window.localStorage.getItem(storageKey) === 'true';
+  } catch (_) {
+    // The book also works from file:// and when browser storage is unavailable.
   }
-  function setActive(id) {
-    if (id === active) return;
-    active = id;
-    for (const a of links) {
-      if (a.hash === '#' + id) a.setAttribute('aria-current', 'location');
-      else a.removeAttribute('aria-current');
+
+  function normalize(value) {
+    return String(value || '').normalize('NFKC').toLocaleLowerCase().replace(/\s+/g, ' ').trim();
+  }
+
+  const chapters = tree ? Array.from(tree.children)
+    .filter(element => element.matches('.book-chapter'))
+    .map(element => {
+      const button = element.querySelector('.chapter-expander');
+      const list = element.querySelector('.book-sections');
+      const id = element.dataset.chapterId || '';
+      const label = element.dataset.chapterLabel || '';
+      const title = element.dataset.chapterTitle || '';
+      const number = id.match(/(?:^|[-_])(\d+)$/);
+      const numberAliases = number
+        ? ` ${Number(number[1])} ${String(Number(number[1])).padStart(2, '0')} 第${Number(number[1])}章 ${Number(number[1])}章 chapter ${Number(number[1])}`
+        : '';
+      const chapterText = normalize(`${label} ${title} ${id}${numberAliases}`);
+      let parentSection = null;
+      const sections = Array.from(element.querySelectorAll('.book-section-item')).map(sectionElement => {
+        const sectionTitle = normalize(sectionElement.dataset.sectionTitle || sectionElement.textContent);
+        const parent = sectionElement.classList.contains('section-level-2') ? parentSection : null;
+        const section = {
+          element: sectionElement,
+          title: sectionTitle,
+          parent,
+          text: normalize(`${chapterText} ${parent ? parent.title : ''} ${sectionTitle}`)
+        };
+        if (!parent) parentSection = section;
+        return section;
+      });
+      return {
+        element,
+        id,
+        label,
+        button,
+        list,
+        chapterText,
+        expanded: Boolean(list && (button ? button.getAttribute('aria-expanded') === 'true' : !list.hidden)),
+        sections
+      };
+    }) : [];
+  const currentChapter = chapters.find(chapter => chapter.element.dataset.current === 'true')
+    || chapters.find(chapter => chapter.id === body.dataset.readerCurrent);
+
+  function targetFor(link) {
+    let id = link.dataset.sectionId;
+    if (!id) {
+      try {
+        id = decodeURIComponent(link.hash.slice(1));
+      } catch (_) {
+        id = link.hash.slice(1);
+      }
+    }
+    return id ? document.getElementById(id) : null;
+  }
+
+  const sectionLinks = Array.from(nav.querySelectorAll('a.toc-link'))
+    .map(link => ({ link, target: targetFor(link) }))
+    .filter(entry => entry.target)
+    .sort((left, right) => {
+      if (left.target === right.target) return 0;
+      return left.target.compareDocumentPosition(right.target) & Node.DOCUMENT_POSITION_FOLLOWING ? -1 : 1;
+    });
+  const localLinks = Array.from(nav.querySelectorAll('a[href^="#"]'))
+    .map(link => ({ link, target: targetFor(link) }))
+    .filter(entry => entry.target);
+
+  function visible(element) {
+    return Boolean(element && element.isConnected && !element.closest('[hidden], [inert]')
+      && element.getClientRects().length && getComputedStyle(element).visibility !== 'hidden');
+  }
+
+  function focusWithoutScrolling(element) {
+    if (!element) return;
+    element.focus({ preventScroll: true });
+  }
+
+  function sidebarVisible() {
+    return mobile.matches ? mobileOpen : !desktopCollapsed;
+  }
+
+  function firstControl() {
+    return visible(close) ? close : nav;
+  }
+
+  function renderSidebar() {
+    const expanded = sidebarVisible();
+    const drawerOpen = mobile.matches && mobileOpen;
+    body.classList.toggle('nav-open', drawerOpen);
+    body.classList.toggle('nav-collapsed', !mobile.matches && desktopCollapsed);
+    nav.inert = !expanded;
+    background.forEach(element => {
+      element.inert = drawerOpen ? true : initialInert.get(element);
+    });
+    if (toggle) {
+      toggle.setAttribute('aria-expanded', String(expanded));
+      toggle.setAttribute('aria-label', expanded ? '收起目录' : '打开目录');
+      const label = toggle.querySelector('.nav-toggle-label');
+      if (label) label.textContent = expanded && !mobile.matches ? '收起目录' : '目录';
+    }
+    if (close) close.setAttribute('aria-label', mobile.matches ? '关闭目录' : '收起目录');
+  }
+
+  function saveDesktopPreference() {
+    try {
+      window.localStorage.setItem(storageKey, String(desktopCollapsed));
+    } catch (_) {
+      // Persistence is optional; navigation never depends on it.
     }
   }
-  function updateActive() {
-    const offset = mobile.matches ? 115 : 70;
-    let current = targets[0];
-    for (const target of targets) {
-      if (target.getBoundingClientRect().top <= offset) current = target;
+
+  function openSidebar(focusSearch = false) {
+    if (!sidebarVisible()) {
+      const focused = document.activeElement;
+      openingTrigger = focused && focused !== body && !nav.contains(focused) ? focused : toggle;
     }
-    if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 3) current = targets[targets.length - 1];
-    setActive(current.id);
+    if (mobile.matches) {
+      mobileOpen = true;
+    } else {
+      desktopCollapsed = false;
+      saveDesktopPreference();
+    }
+    renderSidebar();
+    focusWithoutScrolling(focusSearch && search ? search : firstControl());
   }
-  let ticking = false;
-  window.addEventListener('scroll', () => {
-    if (!ticking) {
-      requestAnimationFrame(() => { updateActive(); ticking = false; });
-      ticking = true;
+
+  function closeSidebar(returnFocus = true) {
+    if (mobile.matches) {
+      mobileOpen = false;
+    } else {
+      desktopCollapsed = true;
+      saveDesktopPreference();
     }
-  }, {passive: true});
-  toggle.addEventListener('click', () => setMenu(!body.classList.contains('menu-open')));
-  close.addEventListener('click', () => setMenu(false, true));
-  overlay.addEventListener('click', () => setMenu(false, true));
-  document.addEventListener('keydown', event => {
-    if (event.key === 'Escape' && body.classList.contains('menu-open')) setMenu(false, true);
-    if (event.key === 'Tab' && mobile.matches && body.classList.contains('menu-open')) {
-      const focusable = Array.from(sidebar.querySelectorAll('button, a[href]'));
-      const first = focusable[0], last = focusable[focusable.length - 1];
-      if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus(); }
-      else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
+    renderSidebar();
+    if (returnFocus) {
+      const destination = visible(openingTrigger) && !openingTrigger.disabled ? openingTrigger : toggle;
+      focusWithoutScrolling(destination);
     }
-  });
-  for (const a of sidebar.querySelectorAll('a[href^="#"]')) {
-    a.addEventListener('click', () => {
-      const target = document.getElementById(a.hash.slice(1));
-      if (mobile.matches) setMenu(false);
-      if (target) {
-        target.setAttribute('tabindex', '-1');
-        target.focus({preventScroll: true});
+  }
+
+  function renderTree() {
+    const tokens = normalize(search ? search.value : '').split(' ').filter(Boolean);
+    queryActive = tokens.length > 0;
+    body.classList.toggle('nav-searching', queryActive);
+    nav.classList.toggle('nav-searching', queryActive);
+    if (clear) clear.hidden = !search || !search.value;
+    let matchingChapters = 0;
+
+    chapters.forEach(chapter => {
+      const chapterMatch = tokens.every(token => chapter.chapterText.includes(token));
+      const shownSections = new Set(chapter.sections.filter(section =>
+        !queryActive || chapterMatch || tokens.every(token => section.text.includes(token))));
+      // Flat h3 entries retain their preceding h2 as useful result context.
+      shownSections.forEach(section => { if (section.parent) shownSections.add(section.parent); });
+      chapter.sections.forEach(section => {
+        section.element.hidden = !shownSections.has(section);
+      });
+      const matchingSections = shownSections.size;
+      const matches = !queryActive || chapterMatch || matchingSections > 0;
+      chapter.element.hidden = !matches;
+      if (matches) matchingChapters += 1;
+      const expanded = queryActive ? matches && matchingSections > 0 : chapter.expanded;
+      if (chapter.list) chapter.list.hidden = !expanded;
+      if (chapter.button) {
+        chapter.button.hidden = queryActive;
+        chapter.button.setAttribute('aria-expanded', String(expanded));
+        chapter.button.setAttribute('aria-label', `${expanded ? '收起' : '展开'}${chapter.label}小节`);
       }
     });
+
+    if (collapseAll) {
+      const available = !queryActive && chapters.some(chapter => chapter.list && chapter.expanded);
+      collapseAll.hidden = !available;
+      collapseAll.disabled = !available;
+    }
+    if (empty) empty.hidden = !queryActive || matchingChapters !== 0;
+    if (status) {
+      status.textContent = !queryActive ? '按原书顺序'
+        : matchingChapters ? `匹配 ${matchingChapters} 篇`
+          : '没有匹配的章节或小节';
+    }
   }
-  window.addEventListener('resize', () => { if (!mobile.matches) setMenu(false); else sidebar.inert = !body.classList.contains('menu-open'); updateActive(); });
-  window.addEventListener('hashchange', updateActive);
-  setMenu(false);
-  updateActive();
+
+  function repairHiddenFocus() {
+    const focused = document.activeElement;
+    if (!focused || !nav.contains(focused) || visible(focused) && !focused.disabled) return;
+    const chapter = chapters.find(item => item.element.contains(focused)) || currentChapter;
+    focusWithoutScrolling(chapter && chapter.element.querySelector('.book-chapter-link') || firstControl());
+  }
+
+  function clearSearch(focusSearch = false) {
+    if (search) search.value = '';
+    renderTree();
+    if (focusSearch && search) focusWithoutScrolling(search);
+    else repairHiddenFocus();
+  }
+
+  function updateReadingState() {
+    animationFrame = 0;
+    const root = document.documentElement;
+    const y = window.scrollY || root.scrollTop || 0;
+    const viewportHeight = window.innerHeight || root.clientHeight;
+    const padding = parseFloat(getComputedStyle(root).scrollPaddingTop) || 0;
+    const documentHeight = Math.max(root.scrollHeight, body.scrollHeight);
+
+    if (sectionLinks.length) {
+      let current = sectionLinks[0];
+      sectionLinks.forEach(entry => {
+        const margin = parseFloat(getComputedStyle(entry.target).scrollMarginTop) || 0;
+        if (entry.target.getBoundingClientRect().top <= padding + margin + 2) current = entry;
+      });
+      if (documentHeight > viewportHeight + 3 && y + viewportHeight >= documentHeight - 3) {
+        current = sectionLinks[sectionLinks.length - 1];
+      }
+      const nextId = current.target.id;
+      if (nextId !== activeId) {
+        activeId = nextId;
+        sectionLinks.forEach(entry => {
+          const active = entry.target.id === activeId;
+          entry.link.classList.toggle('is-active', active);
+          if (active) entry.link.setAttribute('aria-current', 'location');
+          else entry.link.removeAttribute('aria-current');
+        });
+      }
+    }
+
+    if (article && (progress || progressValue)) {
+      const rect = article.getBoundingClientRect();
+      const start = Math.max(0, y + rect.top - padding);
+      const end = Math.max(start, y + rect.bottom - viewportHeight);
+      const fraction = end > start ? (y - start) / (end - start) : rect.bottom <= viewportHeight ? 1 : 0;
+      const percent = Math.round(Math.min(1, Math.max(0, fraction)) * 100);
+      if (progress) {
+        progress.max = 100;
+        progress.value = percent;
+        progress.setAttribute('aria-valuetext', `已阅读 ${percent}%`);
+      }
+      if (progressValue) progressValue.textContent = `${percent}%`;
+    }
+  }
+
+  function scheduleReadingUpdate() {
+    if (!animationFrame) animationFrame = window.requestAnimationFrame(updateReadingState);
+  }
+
+  function focusReadingTarget(target) {
+    const hadTabindex = target.hasAttribute('tabindex');
+    if (!hadTabindex) {
+      target.setAttribute('tabindex', '-1');
+      target.addEventListener('blur', () => target.removeAttribute('tabindex'), { once: true });
+    }
+    focusWithoutScrolling(target);
+  }
+
+  if (toggle) toggle.addEventListener('click', () => {
+    if (sidebarVisible()) closeSidebar();
+    else openSidebar();
+  });
+  if (close) close.addEventListener('click', () => closeSidebar());
+  if (backdrop) backdrop.addEventListener('click', () => {
+    if (mobile.matches && mobileOpen) closeSidebar();
+  });
+  if (search) {
+    search.addEventListener('input', renderTree);
+    search.addEventListener('search', renderTree);
+  }
+  if (clear) clear.addEventListener('click', () => clearSearch(true));
+  if (empty) empty.querySelectorAll('[data-clear-search]').forEach(button => {
+    button.addEventListener('click', () => clearSearch(true));
+  });
+  if (tree) tree.addEventListener('click', event => {
+    const button = event.target.closest('[data-expand-chapter]');
+    if (!button || !tree.contains(button) || queryActive) return;
+    const chapter = chapters.find(item => item.id === button.dataset.expandChapter);
+    if (!chapter || !chapter.list) return;
+    chapter.expanded = !chapter.expanded;
+    renderTree();
+  });
+  if (collapseAll) collapseAll.addEventListener('click', () => {
+    chapters.forEach(chapter => { chapter.expanded = false; });
+    renderTree();
+    repairHiddenFocus();
+  });
+
+  localLinks.forEach(({ link, target }) => {
+    link.addEventListener('click', event => {
+      if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
+      if (mobile.matches && mobileOpen) closeSidebar(false);
+      focusReadingTarget(target);
+      scheduleReadingUpdate();
+      // Do not preventDefault: native hash navigation and browser history stay intact.
+    });
+  });
+
+  if (locate) {
+    locate.disabled = !currentChapter || !sectionLinks.length;
+    locate.addEventListener('click', () => {
+      if (!currentChapter || !sectionLinks.length) return;
+      if (search && search.value) clearSearch();
+      currentChapter.expanded = true;
+      renderTree();
+      if (animationFrame) window.cancelAnimationFrame(animationFrame);
+      updateReadingState();
+      const entry = sectionLinks.find(item => item.target.id === activeId) || sectionLinks[0];
+      window.requestAnimationFrame(() => {
+        if (!navScroll || !entry) return;
+        const container = navScroll.getBoundingClientRect();
+        const item = entry.link.getBoundingClientRect();
+        const targetTop = navScroll.scrollTop + item.top - container.top - (navScroll.clientHeight - item.height) / 2;
+        const top = Math.max(0, Math.min(navScroll.scrollHeight - navScroll.clientHeight, targetTop));
+        navScroll.scrollTo({ top, behavior: reducedMotion.matches ? 'auto' : 'smooth' });
+      });
+    });
+  }
+
+  function editable(element) {
+    return document.designMode === 'on' || Boolean(element && element.closest
+      && element.closest('input, textarea, select, [contenteditable]:not([contenteditable="false"]), [role="textbox"], [role="searchbox"]'));
+  }
+
+  function focusableControls() {
+    return Array.from(nav.querySelectorAll('a[href], button, input, select, textarea, summary, [tabindex]'))
+      .filter(element => element.tabIndex >= 0 && !element.disabled && visible(element));
+  }
+
+  document.addEventListener('keydown', event => {
+    if (event.defaultPrevented || event.isComposing) return;
+    if (event.key === '/' && !event.metaKey && !event.ctrlKey && !event.altKey && !event.shiftKey && !editable(event.target)) {
+      event.preventDefault();
+      openSidebar(true);
+      return;
+    }
+    if (event.key === 'Escape' && sidebarVisible()) {
+      if (search && search.value) {
+        event.preventDefault();
+        clearSearch();
+      } else if (mobile.matches && mobileOpen) {
+        event.preventDefault();
+        closeSidebar();
+      }
+      return;
+    }
+    if (event.key !== 'Tab' || event.metaKey || event.ctrlKey || event.altKey || !mobile.matches || !mobileOpen) return;
+    const controls = focusableControls();
+    const first = controls[0];
+    const last = controls[controls.length - 1];
+    const focused = document.activeElement;
+    if (!first) {
+      event.preventDefault();
+      focusWithoutScrolling(nav);
+    } else if (event.shiftKey && (focused === first || !controls.includes(focused))) {
+      event.preventDefault();
+      focusWithoutScrolling(last);
+    } else if (!event.shiftKey && (focused === last || !controls.includes(focused))) {
+      event.preventDefault();
+      focusWithoutScrolling(first);
+    }
+  });
+
+  document.addEventListener('focusin', event => {
+    if (mobile.matches && mobileOpen && !nav.contains(event.target)) focusWithoutScrolling(firstControl());
+  });
+
+  function handleBreakpoint() {
+    const focused = document.activeElement;
+    const focusedInside = nav.contains(focused);
+    mobileOpen = false;
+    renderSidebar();
+    if (!sidebarVisible() && focusedInside) focusWithoutScrolling(toggle);
+    else if (!mobile.matches && sidebarVisible() && focused === toggle) focusWithoutScrolling(firstControl());
+    scheduleReadingUpdate();
+  }
+  if (mobile.addEventListener) mobile.addEventListener('change', handleBreakpoint);
+  else mobile.addListener(handleBreakpoint);
+
+  window.addEventListener('scroll', scheduleReadingUpdate, { passive: true });
+  window.addEventListener('resize', scheduleReadingUpdate, { passive: true });
+  window.addEventListener('hashchange', scheduleReadingUpdate);
+  window.addEventListener('load', scheduleReadingUpdate);
+  window.addEventListener('pageshow', scheduleReadingUpdate);
+  if (article && 'ResizeObserver' in window) new ResizeObserver(scheduleReadingUpdate).observe(article);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(scheduleReadingUpdate);
+
+  renderTree();
+  renderSidebar();
+  scheduleReadingUpdate();
 })();
-</script>
-</body>
+</script></body>
 </html>
