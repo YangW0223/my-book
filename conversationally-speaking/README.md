@@ -8,6 +8,10 @@
 
 离线使用时，下载本目录，将 `index.html`、序言与各章 HTML 保持在同一文件夹，再用浏览器打开 `index.html`。正文、样式、目录交互和图片均内嵌在对应 HTML 内，不需要联网。单独下载某篇 HTML 也能阅读该篇；跨篇跳转需要相应文件一同保留。
 
+## 英文原版
+
+[下载英文原版 EPUB](./original/Conversationally-Speaking-Alan-Garner-English.epub)。文件与提供的英文原书逐字节一致，仅调整保存文件名。目录首页也提供下载入口。
+
 ## 已整理篇章
 
 | 篇章 | 标题 | HTML | 原有其他格式 |
