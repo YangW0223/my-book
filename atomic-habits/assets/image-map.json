@@ -6,5 +6,17 @@
   "002_LatentPotentialvsLinearProgress.jpg": {
     "path": "assets/chapter-1/figure-2.svg",
     "alt": "潜能积累平台期：实际成果曲线先低于线性预期，之后突破；两者早期落差形成失望之谷。"
+  },
+  "003_IPOModel.jpg": {
+    "path": "assets/chapter-2/figure-3.svg",
+    "alt": "行为改变的三个层次：最外层为结果，中间层为过程，最内层为身份认同。"
+  },
+  "004_OutcomeBasedvsIdentityBased_2.jpg": {
+    "path": "assets/chapter-2/figure-4-identity.svg",
+    "alt": "基于身份认同的习惯：改变顺序由内向外，从身份认同（1）到过程（2），再到结果（3）。"
+  },
+  "004_OutcomeBasedvsIdentityBased.jpg": {
+    "path": "assets/chapter-2/figure-4-outcomes.svg",
+    "alt": "基于结果的习惯：改变顺序由外向内，从结果（1）到过程（2），再到身份认同（3）。"
   }
 }
