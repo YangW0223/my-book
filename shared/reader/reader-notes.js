@@ -245,7 +245,7 @@
     count = make('p', 'reader-library-count');
     count.id = 'reader-annotation-count';
     count.setAttribute('role', 'status');
-    intro.append(count, button('新建小节笔记', 'new-note', 'reader-button reader-button-primary'));
+    intro.append(count, button('写一条想法', 'new-note', 'reader-button reader-button-primary'));
     const filters = make('div', 'reader-notes-filters');
     filters.setAttribute('role', 'search');
     filters.setAttribute('aria-label', '筛选划线与笔记');
@@ -265,7 +265,12 @@
     filterType = types.select;
     const order = labeledSelect('排序', 'reader-annotation-sort', [['recent', '最近修改'], ['chapter', '按章节顺序']]);
     sort = order.select;
-    filters.append(searchWrap, chapters.wrap, types.wrap, order.wrap);
+    const advanced = make('details', 'reader-notes-advanced');
+    advanced.append(make('summary', '', '更多筛选'));
+    const advancedFields = make('div', 'reader-notes-advanced-fields');
+    advancedFields.append(types.wrap, order.wrap);
+    advanced.append(advancedFields);
+    filters.append(searchWrap, chapters.wrap, advanced);
     empty = make('div', 'reader-empty');
     empty.id = 'reader-annotation-empty';
     list = make('ol', 'reader-annotations');
@@ -286,6 +291,7 @@
   }
   function renderList() {
     if (!list) return;
+    const editorFocus = editor?.contains(document.activeElement) ? document.activeElement : null;
     const all = records();
     const query = normalize(search.value);
     const visible = all.filter(record => (chapterFilter.value === 'all' || record.chapterId === chapterFilter.value)
@@ -319,15 +325,18 @@
       meta.append(date);
       li.append(meta);
       if (record.quote) li.append(make('blockquote', 'reader-annotation-quote', record.quote));
-      if (record.note) li.append(make('p', 'reader-annotation-note', record.note));
-      else li.append(make('p', 'reader-annotation-no-note', '还没有添加笔记'));
+      if (record.note) {
+        li.append(make('p', 'reader-annotation-note-label', '我的想法'));
+        li.append(make('p', 'reader-annotation-note', record.note));
+      }
       const actions = make('div', 'reader-annotation-actions');
-      const link = make('a', 'reader-button', '返回原文');
+      const link = make('a', 'reader-annotation-source', (window.ReaderConfig?.title ? '《' + window.ReaderConfig.title + '》 · ' : '') + '返回原文');
       link.href = noteHref(record);
-      actions.append(link, button(record.note ? '编辑' : '添加笔记', 'edit-note'), button('删除', 'remove-note'));
+      link.setAttribute('aria-label', '返回' + chapter.label + '“' + sectionName(record.chapterId, record.sectionId) + '”原文');
+      actions.append(link, button(record.note ? '编辑想法' : '写下想法', 'edit-note'), button('删除', 'remove-note'));
       li.append(actions);
       list.append(li);
-      if (editor && editingId === record.id) li.append(editor);
+      if (editor && editingId === record.id) li.insertBefore(editor, actions);
     });
     empty.hidden = Boolean(visible.length);
     empty.replaceChildren(make('h2', '', all.length ? '没有找到匹配的记录' : '把值得留下的句子和想法记下来'),
@@ -338,6 +347,7 @@
       link.href = './index.html';
       empty.append(link);
     }
+    if (editorFocus) focus(editorFocus);
   }
   function closeEditor(returnFocus = true) {
     editor?.remove();
@@ -358,7 +368,7 @@
     editor = make('form', 'reader-annotation-editor');
     editor.id = 'reader-annotation-editor';
     editor.setAttribute('aria-label', editingId ? '编辑笔记' : '新建小节笔记');
-    editor.append(make('h2', '', editingId ? '编辑笔记' : '新建小节笔记'));
+    editor.append(make('h2', '', editingId ? '编辑想法' : '写一条想法'));
     let chapterSelect = null, sectionSelect = null;
     if (!editingId && !record.quote) {
       const fields = make('div', 'reader-note-location-fields');
@@ -379,8 +389,7 @@
       fields.append(chapters.wrap, sections.wrap);
       editor.append(fields);
     } else editor.append(make('p', 'reader-help', chapterMap.get(record.chapterId).label + ' · ' + sectionName(record.chapterId, record.sectionId)));
-    if (record.quote) editor.append(make('blockquote', 'reader-annotation-quote', record.quote));
-    const label = make('label', '', record.quote ? '我的笔记（选填）' : '我的笔记');
+    const label = make('label', '', record.quote ? '我的想法（选填）' : '我的想法');
     label.htmlFor = 'reader-note-text';
     const textarea = make('textarea');
     textarea.id = 'reader-note-text';
@@ -428,7 +437,7 @@
       } catch (failure) { error.textContent = failure.message || '未能保存笔记。'; }
     });
     const card = editingId && Array.from(list.children).find(item => item.dataset.annotationId === editingId);
-    if (card) card.append(editor); else root.insertBefore(editor, list);
+    if (card) card.insertBefore(editor, card.querySelector('.reader-annotation-actions')); else root.insertBefore(editor, list);
     focus(textarea, true);
   }
   function removeRecord(id) {

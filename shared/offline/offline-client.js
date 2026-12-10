@@ -158,7 +158,7 @@
       card.remove.disabled = active || !item.savedVersion;
       card.cancel.hidden = !busy.has(book.id) && !item.downloading;
       card.confirm.hidden = true;
-      card.download.textContent = item.current ? '重新检查并保存' : item.complete ? '更新离线副本' : item.savedVersion ? '重新保存整本书' : '保存整本书';
+      card.download.textContent = item.current ? '重新检查并保存' : item.complete ? '更新离线副本' : item.savedVersion ? '重新保存本书' : '保存本书';
       card.tag.dataset.state = item.current ? 'ready' : item.complete ? 'outdated' : item.savedVersion ? 'partial' : 'none';
       card.tag.textContent = item.removing ? '正在移除' : active ? '正在保存' : item.current ? '已保存 · 最新版本' : item.complete ? '已有副本 · 可更新' : item.savedVersion ? '副本不完整' : '尚未保存';
       if (!active) {
@@ -166,7 +166,7 @@
         card.status.textContent = item.complete
           ? `已完整保存 ${item.savedTotal} 个页面 · ${new Date(item.savedAt).toLocaleString('zh-CN')} · 版本 ${item.savedVersion.slice(0, 8)}`
           : item.savedVersion ? `可用 ${item.available} / ${item.savedTotal} 页。请联网重新保存，补齐丢失的页面。`
-          : '保存后，断网也能打开整本书、正文搜索与个人阅读页面。';
+          : '保存后，断网也能打开已发布章节、正文搜索与个人阅读页面。';
       }
       if (mismatchedWorker) tell('网站已有新版本，请点击“应用更新”，再保存最新离线副本。');
     }
@@ -207,6 +207,43 @@
       tell('取消指令已发送，正在等待当前页面下载停止。稍后可再次检查副本。');
     } catch (error) { tell(error.message); }
   }
+  function setupViewTabs() {
+    const tablist = document.getElementById('offline-view-tabs');
+    if (!root || !tablist) return;
+    const tabs = Array.from(tablist.querySelectorAll('[data-offline-view]'));
+    const activate = (view, focus = false, updateURL = false) => {
+      for (const tab of tabs) {
+        const selected = tab.dataset.offlineView === view;
+        tab.setAttribute('aria-selected', String(selected));
+        tab.tabIndex = selected ? 0 : -1;
+        const panel = document.getElementById(tab.getAttribute('aria-controls'));
+        if (panel) panel.hidden = !selected;
+        if (selected && focus) tab.focus();
+      }
+      if (updateURL) {
+        const url = new URL(location.href);
+        url.hash = 'offline-panel-' + view;
+        try { history.replaceState(null, '', url.href); } catch (_) { /* Local HTML may disallow history updates. */ }
+      }
+    };
+    const hashView = () => activate(location.hash === '#offline-panel-backups' ? 'backups' : 'books');
+    for (const [index, tab] of tabs.entries()) {
+      tab.addEventListener('click', () => activate(tab.dataset.offlineView, false, true));
+      tab.addEventListener('keydown', event => {
+        let next;
+        if (event.key === 'ArrowRight') next = (index + 1) % tabs.length;
+        else if (event.key === 'ArrowLeft') next = (index + tabs.length - 1) % tabs.length;
+        else if (event.key === 'Home') next = 0;
+        else if (event.key === 'End') next = tabs.length - 1;
+        else return;
+        event.preventDefault();
+        activate(tabs[next].dataset.offlineView, true, true);
+      });
+    }
+    tablist.hidden = false;
+    hashView();
+    window.addEventListener('hashchange', hashView);
+  }
   function setupPage() {
     if (!root) return;
     try { catalogue = JSON.parse(document.getElementById('offline-catalogue').textContent); }
@@ -215,6 +252,7 @@
     const network = make('p', 'offline-network');
     network.id = 'offline-network';
     const networkState = () => {
+      network.dataset.online = String(navigator.onLine);
       network.textContent = navigator.onLine ? '当前在线' : '当前离线 · 可阅读已保存的书籍';
       renderState();
     };
@@ -264,7 +302,7 @@
       progress.hidden = true; progress.max = book.fileCount; progress.value = 0;
       progress.setAttribute('aria-label', book.title + '保存进度');
       const controls = make('div', 'offline-book-actions');
-      const download = button('保存整本书', () => saveBook(book), 'offline-button-primary');
+      const download = button('保存本书', () => saveBook(book), 'offline-button-primary');
       download.disabled = true;
       const cancel = button('取消保存', () => cancelBook(book.id));
       cancel.hidden = true;
@@ -295,6 +333,7 @@
     }
   }
   setupPage();
+  setupViewTabs();
   if (supported) navigator.serviceWorker.addEventListener('controllerchange', () => {
     if (activatedByUser) { location.reload(); return; }
     if (registration?.active) refresh().catch(error => tell(error.message));

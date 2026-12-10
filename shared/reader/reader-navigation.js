@@ -18,7 +18,7 @@
 
   const body = document.body;
   const nav = document.getElementById('book-nav');
-  if (!body || !nav) return;
+  if (!body || !nav || body.classList.contains('site-shell')) return;
 
   const toggle = document.getElementById('book-nav-toggle');
   const close = document.getElementById('book-nav-close');
@@ -645,7 +645,7 @@
         homeStart.setAttribute('href', startHref);
         homeStart.textContent = startText;
         homeStart.removeAttribute('aria-label');
-        if (title) title.textContent = '从序言开始';
+        if (title) title.textContent = '从' + catalogue[0].label + '开始';
         if (kicker) kicker.textContent = '开始阅读';
         if (detail) detail.hidden = true;
         if (meter) meter.hidden = true;
@@ -783,6 +783,8 @@
     root.style.setProperty('--reader-topbar-height', topbarHeight + 'px');
     if (!settingsPanel.hidden && compactSettings.matches) {
       root.style.setProperty('scroll-padding-top', (topbarHeight + Math.ceil(settingsPanel.getBoundingClientRect().height) + 12) + 'px');
+    } else if (topbarHeight) {
+      root.style.setProperty('scroll-padding-top', (topbarHeight + 12) + 'px');
     } else if (originalScrollPadding) {
       root.style.setProperty('scroll-padding-top', originalScrollPadding, originalScrollPaddingPriority);
     } else {

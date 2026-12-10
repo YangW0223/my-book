@@ -12,7 +12,9 @@ from urllib.parse import unquote, urlsplit
 
 from lxml import etree, html
 
+from build_offline import SHELL_PAGES, cover_styles
 from build_site import ROOT, catalogue_for, load_books
+from site_ui import site_css, site_script
 
 
 def main() -> None:
@@ -20,7 +22,9 @@ def main() -> None:
     parser.add_argument('--baseline', help='Optional git ref used to compare translated chapter main elements')
     args = parser.parse_args()
     books = load_books()
-    pages = [ROOT / 'index.html', ROOT / 'offline.html']
+    pages = [ROOT / name for name in SHELL_PAGES]
+    for path in pages:
+        assert path.is_file(), f'Missing site entry: {path.name}'
     chapters = []
     for book in books:
         if book['status'] != 'ready':
@@ -31,6 +35,8 @@ def main() -> None:
         for name in ['index.html', 'bookmarks.html', 'reading-data.html', 'notes.html', 'search.html', 'review.html', 'practice.html']:
             assert (directory / name).is_file(), f'Missing page: {directory / name}'
     cache = {path.resolve(): html.parse(str(path)).getroot() for path in pages}
+    expected_site_css = site_css().strip()
+    expected_site_script = site_script().strip()
     link_count = 0
     for path in pages:
         document = cache[path.resolve()]
@@ -61,10 +67,28 @@ def main() -> None:
             link_count += 1
         offline = document.xpath('//script[@id="offline-client-script"]')
         assert len(offline) == 1 and offline[0].text.strip() == (ROOT / 'shared/offline/offline-client.js').read_text(encoding='utf-8').strip(), f'Outdated offline client: {path.name}'
-        if path == ROOT / 'index.html':
+        has_site_shell = bool(document.xpath('//body[contains(concat(" ", normalize-space(@class), " "), " site-shell ")]'))
+        if path.parent == ROOT:
+            assert has_site_shell, f'Missing shared site shell: {path.name}'
+        if has_site_shell:
+            for tag, element_id, expected in [('style', 'site-ui-style', expected_site_css), ('script', 'site-ui-script', expected_site_script)]:
+                embedded = document.xpath(f'//{tag}[@id="{element_id}"]')
+                assert len(embedded) == 1 and (embedded[0].text or '').strip() == expected, f'Outdated {element_id}: {path.relative_to(ROOT)}'
+            for class_name in ['site-sidebar', 'site-mobile-head', 'site-mobile-nav']:
+                assert len(document.xpath(f'//*[contains(concat(" ", normalize-space(@class), " "), " {class_name} ")]')) == 1, f'Missing or duplicate {class_name}: {path.relative_to(ROOT)}'
+            assert len(document.xpath('//main[contains(concat(" ", normalize-space(@class), " "), " site-main ")]')) == 1, f'Missing shared site main: {path.relative_to(ROOT)}'
+        if path.parent == ROOT and path.name in {'index.html', 'notes.html', 'learn.html'}:
             for module in ['study-store', 'store']:
                 embedded = document.xpath(f'//script[@id="reader-{module}-script"]')
-                assert len(embedded) == 1 and embedded[0].text.strip() == (ROOT / f'shared/reader/reader-{module}.js').read_text(encoding='utf-8').strip(), f'Outdated shelf module: {module}'
+                assert len(embedded) == 1 and embedded[0].text.strip() == (ROOT / f'shared/reader/reader-{module}.js').read_text(encoding='utf-8').strip(), f'Outdated shelf module {module}: {path.name}'
+            for tag, element_id, source in [('style', 'bookshelf-style', 'shared/shelf/bookshelf.css'), ('script', 'bookshelf-script', 'shared/shelf/bookshelf.js')]:
+                embedded = document.xpath(f'//{tag}[@id="{element_id}"]')
+                assert len(embedded) == 1 and (embedded[0].text or '').strip() == (ROOT / source).read_text(encoding='utf-8').strip(), f'Outdated {element_id}: {path.name}'
+        if path == ROOT / 'offline.html':
+            catalogue = json.loads(document.xpath('//script[@id="offline-catalogue"]')[0].text)
+            for element_id, expected in [('offline-page-style', (ROOT / 'shared/offline/offline-client.css').read_text(encoding='utf-8')), ('offline-cover-style', cover_styles(catalogue['books']))]:
+                embedded = document.xpath(f'//style[@id="{element_id}"]')
+                assert len(embedded) == 1 and (embedded[0].text or '').strip() == expected.strip(), f'Outdated {element_id}: {path.name}'
         if path.parent != ROOT:
             for module in ['study-store', 'store', 'notes', 'search', 'review', 'practice']:
                 embedded = document.xpath(f'//script[@id="reader-{module}-script"]')
@@ -81,6 +105,7 @@ def main() -> None:
     worker = (ROOT / 'service-worker.js').read_text(encoding='utf-8')
     worker_manifest, _ = json.JSONDecoder().raw_decode(worker.split('const MANIFEST = ', 1)[1])
     assert worker_manifest == manifest, 'Worker and offline manifest disagree'
+    assert {entry['path'] for entry in manifest['shell']} == set(SHELL_PAGES), 'Offline shell does not cover exactly the site entries'
     resources = manifest['shell'] + [entry for book in manifest['books'] for entry in book['files']]
     assert len(resources) == len({entry['path'] for entry in resources}), 'Duplicate offline paths'
     assert {entry['path'] for entry in resources} == {str(path.relative_to(ROOT)) for path in pages}, 'Offline manifest does not cover exactly the published reading pages'

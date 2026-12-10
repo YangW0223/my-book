@@ -26,4 +26,4 @@
 - [Apple Books](https://www.apple.com/apple-books/)
 - [Readwise Reader 布局说明](https://docs.readwise.io/reader/docs/faqs/appearance)
 - 《谈话的力量》封面取自用户提供的英文 EPUB；Atomic Habits 封面来自 [James Clear 官网](https://jamesclear.com/atomic-habits)。
-- 图标使用 [Lucide](https://lucide.dev/license)，遵循其 ISC 许可。
+- 图标使用 [Lucide](https://lucide.dev/license)，遵循 ISC 及其中 Feather 衍生图标的 MIT 许可；完整许可保留在原型 HTML 和 `shared/ui/NOTICE.md` 中。

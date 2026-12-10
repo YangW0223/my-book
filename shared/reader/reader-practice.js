@@ -9,7 +9,7 @@
   const ratings = [['none', '暂不评价'], ['difficult', '还需练习'], ['okay', '基本做到'], ['good', '比较顺利']];
   const params = new URL(location.href).searchParams;
   const expanded = new Set();
-  let search, chapterFilter, statusFilter, list, count, empty, editorSlot;
+  let search, chapterFilter, statusFilter, statusTabs, list, count, empty, editorSlot;
   let editor = null;
   let deletingId = '';
   let signature = '';
@@ -105,18 +105,25 @@
     search = query.input;
     const chapters = selectField('章节', 'reader-practice-chapter', [['all', '全部章节'], ...catalogue.map(chapter => [chapter.id, chapter.label + ' · ' + chapter.title])]);
     chapterFilter = chapters.input;
-    const statuses = selectField('状态', 'reader-practice-status', [['all', '全部目标'], ['active', '进行中'], ['completed', '已完成']]);
-    statusFilter = statuses.input;
-    filters.append(query.wrap, chapters.wrap, statuses.wrap);
+    statusFilter = make('input');
+    statusFilter.type = 'hidden'; statusFilter.id = 'reader-practice-status'; statusFilter.value = 'active';
+    statusTabs = make('div', 'reader-practice-status-tabs');
+    statusTabs.setAttribute('role', 'group');
+    statusTabs.setAttribute('aria-label', '练习状态');
+    [['active', '进行中'], ['completed', '已完成'], ['all', '全部目标']].forEach(([value, label]) => {
+      const tab = button(label, 'filter-status');
+      tab.dataset.practiceStatus = value; tab.dataset.practiceLabel = label;
+      statusTabs.append(tab);
+    });
+    filters.append(query.wrap, chapters.wrap, statusFilter);
     editorSlot = make('div', 'reader-practice-editor-slot');
     list = make('ol', 'reader-practice-list');
     list.id = 'reader-practice-list';
     empty = make('section', 'reader-empty');
     empty.id = 'reader-practice-empty';
-    root.replaceChildren(intro, help, filters, editorSlot, empty, list);
+    root.replaceChildren(intro, help, statusTabs, filters, editorSlot, empty, list);
     search.addEventListener('input', renderList);
     chapterFilter.addEventListener('change', renderList);
-    statusFilter.addEventListener('change', renderList);
     renderList();
     if (params.get('create') === '1') {
       const chapterId = chapterMap.has(params.get('from')) ? params.get('from') : catalogue[0]?.id;
@@ -131,7 +138,7 @@
     const details = make('details', 'reader-practice-history');
     details.open = expanded.has(goal.id) || Boolean(query && logs.some(log => normalize(log.note).includes(query)));
     details.append(make('summary', '', '查看练习记录（' + logs.length + ' 条）'));
-    details.addEventListener('toggle', () => { if (details.open) expanded.add(goal.id); else expanded.delete(goal.id); });
+    details.addEventListener('toggle', () => { if (!details.isConnected) return; if (details.open) expanded.add(goal.id); else expanded.delete(goal.id); });
     if (!logs.length) {
       details.append(make('p', 'reader-practice-no-logs', '还没有记录。完成一次真实尝试后，写下过程和感受。'));
       return details;
@@ -156,6 +163,7 @@
   }
   function renderList() {
     if (!root) return;
+    const editorFocus = editor?.form.contains(document.activeElement) ? document.activeElement : null;
     const { goals, logs } = state();
     const query = normalize(search.value);
     const byGoal = new Map(goals.map(goal => [goal.id, []]));
@@ -171,6 +179,14 @@
     });
     const active = goals.filter(goal => goal.status === 'active').length;
     count.textContent = active + ' 个进行中 · ' + (goals.length - active) + ' 个已完成 · ' + logs.length + ' 条记录';
+    statusTabs.querySelectorAll('[data-practice-status]').forEach(tab => {
+      const value = tab.dataset.practiceStatus;
+      const total = value === 'all' ? goals.length : value === 'active' ? active : goals.length - active;
+      tab.textContent = tab.dataset.practiceLabel + ' ' + total;
+      tab.setAttribute('aria-pressed', String(statusFilter.value === value));
+    });
+    // Keep the original form and its draft when another page updates the store.
+    if (editor) editorSlot.append(editor.form);
     list.replaceChildren();
     shown.forEach(goal => {
       const card = make('li', 'reader-practice-card');
@@ -188,10 +204,12 @@
       if (goal.description) card.append(make('p', 'reader-practice-description', goal.description));
       const related = byGoal.get(goal.id);
       const meta = make('p', 'reader-practice-card-summary', related.length ? related.length + ' 次记录 · 最近一次 ' + related[0].date : '还没有练习记录');
-      card.append(meta, makeHistory(goal, related, query));
+      card.append(meta);
       const actions = make('div', 'reader-practice-actions');
       actions.append(button('记录一次', 'new-log', true), button(goal.status === 'completed' ? '重新开始' : '标记完成', 'toggle-goal'), button('编辑目标', 'edit-goal'), button('删除目标', 'delete-goal'));
       card.append(actions);
+      if (editor?.goalId === goal.id) card.append(editor.form);
+      card.append(makeHistory(goal, related, query));
       if (deletingId === goal.id) {
         const confirmation = make('section', 'reader-practice-delete-confirm');
         confirmation.setAttribute('aria-label', '确认删除练习');
@@ -207,6 +225,7 @@
     empty.replaceChildren(make('h2', '', goals.length ? '没有找到匹配的练习' : '把想练习的事写下来'),
       make('p', '', goals.length ? '试试其他关键词，或清除筛选。' : '先新建自己的练习目标，再记录每次真实尝试。可关联书中的章节和小节。'));
     if (goals.length) empty.append(button('清除筛选', 'reset-filter'));
+    if (editorFocus) focus(editorFocus);
   }
   function returnFocus(goalId, action) {
     const card = Array.from(list.children).find(element => element.dataset.practiceId === goalId);
@@ -233,7 +252,8 @@
     form.setAttribute('aria-label', title);
     form.append(make('h2', '', title));
     editor = { type, goalId, form, trigger: document.activeElement };
-    editorSlot.append(form);
+    const card = goalId && Array.from(list.children).find(item => item.dataset.practiceId === goalId);
+    if (card) card.insertBefore(form, card.querySelector('.reader-practice-history')); else editorSlot.append(form);
     return form;
   }
   function editorActions(form, error) {
@@ -282,7 +302,7 @@
         if (goal.id) { value.id = goal.id; value.updatedAt = latest.updatedAt; }
         const result = store.upsertPractice(value);
         closeEditor(false);
-        if (!goal.id) { search.value = ''; chapterFilter.value = 'all'; statusFilter.value = 'all'; }
+        if (!goal.id) { search.value = ''; chapterFilter.value = 'all'; statusFilter.value = 'active'; }
         refresh(true);
         report(result, goal.id ? '已更新练习目标。' : '已建立练习目标，可以记录第一次尝试。');
         returnFocus(result.practice.id, 'new-log');
@@ -366,7 +386,8 @@
     if (action === 'new-goal') {
       const chapter = chapterMap.get(chapterFilter.value) || chapterMap.get(params.get('from')) || catalogue[0];
       openGoalEditor({chapterId: chapter.id, sectionId: chapter.sections[0].id, title: '', description: '', status: 'active'});
-    } else if (action === 'cancel-editor') closeEditor();
+    } else if (action === 'filter-status') { statusFilter.value = control.dataset.practiceStatus; renderList(); }
+    else if (action === 'cancel-editor') closeEditor();
     else if (action === 'reset-filter') { search.value = ''; chapterFilter.value = 'all'; statusFilter.value = 'all'; renderList(); focus(search); }
     else if (action === 'edit-goal' && goal) openGoalEditor(goal);
     else if (action === 'new-log' && goal) openLogEditor(goal);

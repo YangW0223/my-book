@@ -15,6 +15,7 @@ from pathlib import Path
 from urllib.parse import quote, unquote, urlsplit
 
 from lxml import etree, html
+from site_ui import cover_data, icon as site_icon, icon_notice, shell_navigation, site_css, site_script
 
 ROOT = Path(__file__).resolve().parent.parent
 SHARED = ROOT / 'shared' / 'reader'
@@ -111,12 +112,18 @@ def read_catalogue():
 def make_navigation(chapters, current_id):
     current = next((c for c in chapters if c['id'] == current_id), None)
     topbar = node('div', class_='reader-topbar')
+    back = node('a', href='./index.html', class_='reader-topbar-back', aria_label='返回全书目录', title='返回全书目录')
+    back.append(html.fragment_fromstring(site_icon('arrow-left')))
+    topbar.append(back)
+    title = node('div', class_='reader-topbar-book')
+    title.append(node('strong', CONFIG['title']))
+    title.append(node('span', current['label'] if current else '全书目录'))
+    topbar.append(title)
+    topbar.append(node('span', current['title'] if current else '', class_='reader-topbar-title'))
     toggle = node('button', id='book-nav-toggle', type='button', aria_controls='book-nav', aria_expanded='true', aria_label='打开目录')
     toggle.append(icon('menu'))
     toggle.append(node('span', '目录', class_='nav-toggle-label'))
     topbar.append(toggle)
-    personal_titles = {'bookmarks': '我的书签', 'data': '备份与恢复', 'notes': '划线与笔记', 'search': '正文搜索', 'review': '复习清单', 'practice': '练习记录'}
-    topbar.append(node('span', (current['label'] + ' · ' + current['title']) if current else personal_titles.get(current_id, CONFIG['title']), class_='reader-topbar-title'))
     if current:
         bookmark = node('button', type='button', class_='reader-quick-bookmark', data_reader_action='toggle-bookmark', aria_pressed='false', aria_label='收藏当前小节', title='收藏当前小节')
         bookmark.append(icon('bookmark'))
@@ -200,19 +207,10 @@ def make_navigation(chapters, current_id):
 
     footer = node('footer', class_='book-nav-footer')
     if current:
-        progress_label = node('div', class_='reader-progress-label')
-        progress_label.append(node('span', '序言进度' if current_id == 'preface' else ('本章进度' if current['kind'] == 'chapter' else '本篇进度')))
-        progress_label.append(node('output', '0%', id='reader-progress-value', for_='reader-progress'))
-        footer.append(progress_label)
-        footer.append(node('progress', id='reader-progress', max='100', value='0', aria_label='本篇阅读进度'))
         locate = node('button', type='button', id='book-nav-locate', class_='nav-locate')
         locate.append(icon('locate'))
         locate.append(node('span', '定位当前小节'))
         footer.append(locate)
-        bookmark = node('button', type='button', class_='reader-quick-bookmark reader-sidebar-bookmark', data_reader_action='toggle-bookmark', aria_pressed='false', aria_label='收藏当前小节')
-        bookmark.append(icon('bookmark'))
-        bookmark.append(node('span', '收藏当前小节', class_='reader-quick-bookmark-label'))
-        footer.append(bookmark)
     shortcuts = node('div', class_='reader-local-shortcuts')
     for page_id, label, filename in [('bookmarks', '我的书签', 'bookmarks.html'), ('notes', '划线与笔记', 'notes.html'), ('review', '复习清单', 'review.html'), ('practice', '练习记录', 'practice.html'), ('search', '正文搜索', 'search.html'), ('data', '备份与恢复', 'reading-data.html')]:
         link = node('a', label, href='./' + filename, data_reader_page=page_id)
@@ -388,10 +386,10 @@ def make_personal_page(current_id, chapters):
     pages = {
         'bookmarks': ('我的书签', '收藏过的小节，都在这里。随时找到它，接着读。'),
         'data': ('备份与恢复', '把阅读记录保存下来，也带到下一台设备。'),
-        'notes': ('划线与笔记', '留住打动你的句子，写下自己的理解。'),
+        'notes': ('我的笔记', '留住打动你的句子，写下自己的理解。'),
         'search': ('正文搜索', '从本书已收录的正文中，找到想再读的内容。'),
-        'review': ('复习清单', '先回想，再看参考。把读过的内容慢慢变成自己的理解。'),
-        'practice': ('练习记录', '给自己定一个小目标，把实际做过的练习记下来。'),
+        'review': ('我的学习', '先回想，再看参考。把读过的内容慢慢变成自己的理解。'),
+        'practice': ('我的学习', '给自己定一个小目标，把实际做过的练习记下来。'),
     }
     title, description = pages[current_id]
     page = node('html', lang='zh-CN')
@@ -402,21 +400,33 @@ def make_personal_page(current_id, chapters):
     head.append(node('title', title + ' · ' + CONFIG['title']))
     page.append(head)
     body = node('body', class_='reader-personal-page')
-    main = node('main', class_='main')
+    main = node('main', class_='main site-main')
     article = node('article', class_='reader-library reader-' + current_id + '-library', aria_labelledby='personal-page-title')
     header = node('header', class_='reader-library-header')
     topline = node('div', class_='reader-library-topline')
     topline.append(node('a', '返回全书目录', id='reader-personal-back', class_='reader-library-back', href='./index.html'))
-    if current_id == 'bookmarks':
-        topline.append(node('a', '备份与恢复', href='./reading-data.html', class_='reader-library-action', data_reader_page='data'))
-    else:
-        topline.append(node('a', '我的书签', href='./bookmarks.html', class_='reader-library-action', data_reader_page='bookmarks'))
+    topline.append(node('span', CONFIG['title'], class_='reader-library-book-label'))
     header.append(topline)
     heading = node('div', class_='reader-library-heading')
     heading.append(node('h1', title, id='personal-page-title'))
     heading.append(node('p', description, class_='reader-library-description'))
     header.append(heading)
     article.append(header)
+    groups = {
+        'notes': [('notes', 'notes.html', '划线与笔记'), ('bookmarks', 'bookmarks.html', '书签')],
+        'bookmarks': [('notes', 'notes.html', '划线与笔记'), ('bookmarks', 'bookmarks.html', '书签')],
+        'review': [('review', 'review.html', '复习'), ('practice', 'practice.html', '练习')],
+        'practice': [('review', 'review.html', '复习'), ('practice', 'practice.html', '练习')],
+        'data': [('offline', CONFIG['shelfHref'].removesuffix('index.html') + 'offline.html', '离线阅读'), ('data', 'reading-data.html', '备份与恢复')],
+    }
+    if current_id in groups:
+        tabs = node('nav', class_='reader-page-tabs', aria_label='页内导航')
+        for tab_id, filename, label in groups[current_id]:
+            link = node('a', label, href=filename, data_reader_page=tab_id)
+            if tab_id == current_id:
+                link.set('aria-current', 'page')
+            tabs.append(link)
+        article.append(tabs)
     article.append(node('div', id='reader-page-status', class_='reader-notice', role='status', aria_live='polite', hidden='hidden'))
     if current_id == 'bookmarks':
         article.append(make_bookmark_content())
@@ -443,6 +453,65 @@ def make_personal_page(current_id, chapters):
     return page
 
 
+def decorate_index(page, chapters):
+    """Build the book entry from real catalogue data, including future books."""
+    main = page.find('body').xpath(f'./main[{has_class("main")}]')[0]
+    main.set('class', 'main site-main')
+    container = main.xpath(f'./*[{has_class("index-reader")}]')[0]
+    # The chapter cards and unpublished groups remain the catalogue source.
+    for old in container.xpath('./header'):
+        container.remove(old)
+    header = node('header', class_='book-overview', id='chapter-start')
+    back = node('a', '返回书架', href=CONFIG['shelfHref'], class_='reader-library-back book-overview-back')
+    header.append(back)
+    image = cover_data(CONFIG)
+    if image:
+        header.append(node('img', src=image, alt=CONFIG['title'] + '封面', class_='book-overview-cover', width='146', height='218'))
+    else:
+        placeholder = node('div', class_='book-overview-cover book-cover-placeholder', aria_hidden='true')
+        placeholder.append(node('span', CONFIG['title']))
+        header.append(placeholder)
+    copy = node('div', class_='book-overview-copy')
+    copy.append(node('p', '我的书架 / 书籍详情', class_='book-overview-eyebrow'))
+    copy.append(node('h1', CONFIG['title'], id='book-title'))
+    copy.append(node('p', CONFIG['author'], class_='book-overview-author'))
+    copy.append(node('p', CONFIG.get('previewText', ''), class_='book-overview-description'))
+    chapter_count = sum(chapter['kind'] == 'chapter' for chapter in chapters)
+    pending_count = len(container.xpath(f'.//*[{has_class("pending-chapter")}]'))
+    published = f'已收录 {chapter_count} 章' if chapter_count else '已收录'
+    other = len(chapters) - chapter_count
+    if other:
+        published += (f'，另有 {other} 篇' if chapter_count else f' {other} 篇')
+    if pending_count:
+        published += ' · 持续更新中'
+    copy.append(node('p', published, class_='book-overview-published'))
+    header.append(copy)
+    resume = node('section', class_='reader-resume-card', aria_labelledby='reader-resume-title')
+    resume_copy = node('div', class_='reader-resume-copy')
+    resume_copy.append(node('p', '开始阅读', id='reader-resume-kicker', class_='reader-resume-kicker'))
+    resume_copy.append(node('h2', '从' + chapters[0]['label'] + '开始', id='reader-resume-title'))
+    resume_copy.append(node('p', id='reader-resume-detail', class_='reader-resume-detail', hidden='hidden'))
+    resume.append(resume_copy)
+    resume_bottom = node('div', class_='reader-resume-bottom')
+    progress = node('div', class_='reader-home-progress-wrap')
+    progress.append(node('progress', id='reader-home-progress', max='100', value='0', aria_label='上次阅读位置', hidden='hidden'))
+    progress.append(node('span', id='reader-home-progress-text', hidden='hidden'))
+    resume_bottom.append(progress)
+    resume_bottom.append(node('a', '开始阅读 →', id='reader-start-reading', class_='start-reading', href=chapters[0]['href']))
+    resume.append(resume_bottom)
+    header.append(resume)
+    tools = node('nav', class_='book-overview-tools', aria_label='本书工具')
+    for page_id, filename, label in [('notes', 'notes.html', '笔记与划线'), ('review', 'review.html', '复习与练习'), ('search', 'search.html', '搜索正文')]:
+        tools.append(node('a', label, href='./' + filename, data_reader_page=page_id))
+    header.append(tools)
+    container.insert(0, header)
+    # Generated catalogues may omit status badges; add them without changing links.
+    for card in container.xpath(f'.//*[{has_class("chapter-card")}]'):
+        if not card.xpath('.//*[@data-chapter-state]'):
+            chapter_id = 'preface' if card.get('id') == 'author-preface' else card.get('id')
+            card.append(node('span', class_='chapter-read-state', data_chapter_state=chapter_id, hidden='hidden'))
+
+
 def make_reader_feedback(current_id, chapters):
     """Shared notices and chapter actions remain outside translated articles."""
     hint = node('div', id='reader-return-hint', class_='reader-return-hint', hidden='hidden')
@@ -457,6 +526,24 @@ def make_reader_feedback(current_id, chapters):
         end.append(node('button', '标记本篇已读', type='button', class_='reader-button reader-button-primary', data_reader_action='toggle-read', aria_pressed='false'))
         end.append(node('button', '收藏当前小节', type='button', class_='reader-button', data_reader_action='add-bookmark'))
         nodes.append(end)
+        current_index = next(i for i, chapter in enumerate(chapters) if chapter['id'] == current_id)
+        footer = node('footer', id='reader-bottom-bar', class_='reader-bottom-bar', aria_label='阅读进度与翻篇')
+        if current_index:
+            footer.append(node('a', '← 上一篇', href=chapters[current_index - 1]['href'], class_='reader-bottom-previous'))
+        else:
+            footer.append(node('a', '全书目录', href='./index.html', class_='reader-bottom-previous'))
+        progress = node('div', class_='reader-bottom-progress')
+        label = node('div', class_='reader-progress-label')
+        label.append(node('span', chapters[current_index]['label']))
+        label.append(node('output', '0%', id='reader-progress-value', for_='reader-progress'))
+        progress.append(label)
+        progress.append(node('progress', id='reader-progress', max='100', value='0', aria_label='本篇阅读进度'))
+        footer.append(progress)
+        if current_index + 1 < len(chapters):
+            footer.append(node('a', '下一篇 →', href=chapters[current_index + 1]['href'], class_='reader-bottom-next'))
+        else:
+            footer.append(node('a', '返回书架 →', href=CONFIG['shelfHref'], class_='reader-bottom-next'))
+        nodes.append(footer)
     return nodes
 
 
@@ -467,22 +554,30 @@ def install(page, current_id, chapters, css, script):
     before_main = etree.tostring(main, method='html')
     for old in list(body):
         if (old.tag == 'aside' or old.tag == 'script'
-                or old.get('id') in {'book-nav-backdrop', 'menu-overlay', 'reader-tools-dialog', 'reader-return-hint', 'reader-toast', 'reader-end-actions'}
-                or any(cls in old.get('class', '').split() for cls in ['mobile-bar', 'reader-topbar'])):
+                or old.get('id') in {'book-nav-backdrop', 'menu-overlay', 'reader-tools-dialog', 'reader-return-hint', 'reader-toast', 'reader-end-actions', 'reader-bottom-bar'}
+                or any(cls in old.get('class', '').split() for cls in ['mobile-bar', 'reader-topbar', 'site-mobile-head', 'site-mobile-nav'])):
             body.remove(old)
-    classes = [c for c in body.get('class', '').split() if c not in {'reader-shell', 'nav-open', 'nav-collapsed', 'menu-open', 'nav-searching', 'reader-settings-open'}]
-    body.set('class', ' '.join(classes + ['reader-shell']))
+    is_chapter = current_id in {chapter['id'] for chapter in chapters}
+    classes = [c for c in body.get('class', '').split() if c not in {'reader-shell', 'nav-open', 'nav-collapsed', 'menu-open', 'nav-searching', 'reader-settings-open', 'reader-chapter-page', 'site-shell', 'reader-book-page'}]
+    body.set('class', ' '.join(classes + ['reader-shell'] + (['reader-chapter-page'] if is_chapter else ['site-shell', 'reader-book-page'])))
     body.set('data-reader-current', current_id)
-    body.set('data-reader-navigation-version', '6')
+    body.set('data-reader-navigation-version', '7')
     body.set('data-reader-book-id', CONFIG['id'])
     position = list(body).index(main)
     topbar, navigation, backdrop = make_navigation(chapters, current_id)
-    for offset, element in enumerate([topbar, make_reader_settings(), navigation, backdrop]):
+    shell = [topbar, make_reader_settings(), navigation, backdrop]
+    if not is_chapter:
+        for element in [topbar, navigation, backdrop]:
+            element.set('hidden', 'hidden')
+        active = 'notes' if current_id in {'notes', 'bookmarks'} else ('learn' if current_id in {'review', 'practice'} else ('data' if current_id == 'data' else 'shelf'))
+        book = {**CONFIG, 'directory': str(BOOK.relative_to(ROOT))}
+        shell = html.fragments_fromstring(shell_navigation(CONFIG['shelfHref'].removesuffix('index.html'), active, book)) + shell
+    for offset, element in enumerate(shell):
         body.insert(position + offset, element)
     for element in make_reader_feedback(current_id, chapters):
         body.append(element)
     head = page.find('head')
-    for previous in head.xpath('./style[@id="reader-navigation-style"] | ./script[@id="reader-theme-script"] | ./script[@id="reader-config"]'):
+    for previous in head.xpath('./style[@id="reader-navigation-style"] | ./style[@id="site-ui-style"] | ./script[@id="reader-theme-script"] | ./script[@id="reader-config"] | ./script[@id="site-icon-license"]'):
         head.remove(previous)
     theme_script, separator, main_script = script.partition('/* reader-theme-init:end */')
     if not separator:
@@ -491,6 +586,9 @@ def install(page, current_id, chapters, css, script):
     head.insert(2, node('script', json.dumps(config, ensure_ascii=False).replace('<', '\\u003c'), id='reader-config', type='application/json'))
     head.insert(3, node('script', '\n' + theme_script.strip() + '\n', id='reader-theme-script'))
     head.append(node('style', '\n' + css.rstrip() + '\n', id='reader-navigation-style'))
+    head.append(html.fragment_fromstring(icon_notice()))
+    if not is_chapter:
+        head.append(node('style', '\n' + site_css().strip() + '\n', id='site-ui-style'))
     if current_id == 'search':
         from reader_search import build_search_index
         body.append(node('script', json.dumps(build_search_index(chapters), ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c'), id='reader-search-index', type='application/json'))
@@ -502,6 +600,8 @@ def install(page, current_id, chapters, css, script):
         if not source.is_file():
             raise ValueError(f'Missing shared reader module: {source.name}')
         body.append(node('script', '\n' + source.read_text(encoding='utf-8').strip() + '\n', id=f'reader-{name}-script'))
+    if not is_chapter:
+        body.append(node('script', '\n' + site_script().strip() + '\n', id='site-ui-script'))
     offline_client = ROOT / 'shared/offline/offline-client.js'
     if offline_client.is_file():
         offline_config = {'root': CONFIG['shelfHref'].removesuffix('index.html'), 'bookId': CONFIG['id']}
@@ -529,6 +629,7 @@ def configure_book(directory):
 def build_book(directory):
     configure_book(directory)
     index, chapters = read_catalogue()
+    decorate_index(index, chapters)
     css = '\n'.join((SHARED / f'reader-{name}.css').read_text(encoding='utf-8') for name in ['navigation', 'notes', 'search', 'review', 'practice'])
     script = (SHARED / 'reader-navigation.js').read_text(encoding='utf-8')
     outputs = [(BOOK / 'index.html', install(index, 'index', chapters, css, script))]

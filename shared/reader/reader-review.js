@@ -11,7 +11,10 @@
   const sourceLabels = { section: '小节', bookmark: '书签', annotation: '划线与笔记', manual: '自行添加' };
   const filters = [['due', '待复习'], ['scheduled', '已安排'], ['mastered', '已掌握'], ['all', '全部']];
   let activeFilter = 'due';
-  let list, empty, search, chapterFilter, count, tabs, editor;
+  let list, empty, search, chapterFilter, count, tabs, editor, editorSlot, workspace, queue, stepper;
+  let activeId = '';
+  let visibleRecords = [];
+  let queueLimit = 40;
   let editingId = '';
   let editingUpdatedAt = 0;
   let lastFocus = null;
@@ -216,7 +219,17 @@
     empty.id = 'reader-review-empty';
     list = make('ol', 'reader-review-list');
     list.id = 'reader-review-list';
-    root.replaceChildren(intro, tabs, fields, empty, list);
+    editorSlot = make('div', 'reader-review-editor-slot');
+    workspace = make('div', 'reader-review-workspace');
+    const focusColumn = make('section', 'reader-review-focus');
+    focusColumn.setAttribute('aria-label', '当前复习内容');
+    stepper = make('nav', 'reader-review-stepper');
+    stepper.setAttribute('aria-label', '切换复习内容');
+    focusColumn.append(list, stepper);
+    queue = make('aside', 'reader-review-queue');
+    queue.setAttribute('aria-label', '本组复习内容');
+    workspace.append(focusColumn, queue);
+    root.replaceChildren(intro, tabs, fields, editorSlot, empty, workspace);
     search.addEventListener('input', () => {requestedFocus = ''; renderList();});
     chapterFilter.addEventListener('change', () => {requestedFocus = ''; renderList();});
     const focused = records().find(record => record.id === query.get('focus'));
@@ -237,10 +250,14 @@
     meta.append(make('span', '', chapter.label + ' · ' + sectionTitle(record.chapterId, record.sectionId)));
     const badge = make('span', 'reader-review-status', record.status === 'mastered' ? '已掌握' : record.dueDate < today() ? '待复习 · 已到期' : record.dueDate === today() ? '今天复习' : dateLabel(record.dueDate));
     meta.append(badge);
-    item.append(meta, make('h2', 'reader-review-question', record.prompt));
+    const question = make('h2', 'reader-review-question', record.prompt);
+    question.tabIndex = -1;
+    item.append(meta, make('p', 'reader-review-kicker', '先回想，再看参考'), question);
+    item.append(make('p', 'reader-review-recall-hint', '试着用自己的话回答，再与当时留下的内容对照。'));
     const detail = make('details', 'reader-review-answer');
     detail.open = openAnswers.has(record.id);
-    detail.append(make('summary', '', '展开摘录与自己的理解'));
+    const summary = make('summary', '', detail.open ? '收起参考' : '展开参考');
+    detail.append(summary);
     const answer = make('div', 'reader-review-answer-content');
     if (record.quote) {
       answer.append(make('p', 'reader-review-answer-label', '摘录'));
@@ -258,9 +275,13 @@
     detail.addEventListener('toggle', () => {
       if (!detail.isConnected) return;
       if (detail.open) openAnswers.add(record.id); else openAnswers.delete(record.id);
+      summary.textContent = detail.open ? '收起参考' : '展开参考';
+      schedule.hidden = record.status !== 'mastered' && !detail.open;
     });
     item.append(detail);
     const schedule = make('div', 'reader-review-schedule');
+    schedule.hidden = record.status !== 'mastered' && !detail.open;
+    schedule.append(make('p', 'reader-review-schedule-label', record.status === 'mastered' ? '随时可以再回想一次' : '下次什么时候再看？'));
     if (record.status === 'mastered') schedule.append(button('恢复待复习', 'restore-due'));
     else {
       for (const [days, label] of [[1, '明天再看'], [3, '3 天后'], [7, '7 天后']]) {
@@ -280,8 +301,36 @@
     item.append(footer);
     return item;
   }
+  function renderQueue() {
+    if (!queue) return;
+    const index = visibleRecords.findIndex(record => record.id === activeId);
+    queueLimit = Math.max(queueLimit, Math.ceil((index + 1) / 40) * 40);
+    queue.replaceChildren();
+    const heading = make('div', 'reader-review-queue-heading');
+    heading.append(make('h2', '', '本组复习'), make('span', '', visibleRecords.length + ' 条'));
+    queue.append(heading);
+    const items = make('ol', 'reader-review-queue-list');
+    visibleRecords.slice(0, queueLimit).forEach((record, position) => {
+      const item = make('li');
+      const select = button('', 'select', 'reader-review-queue-item');
+      select.dataset.reviewTarget = record.id;
+      select.setAttribute('aria-current', record.id === activeId ? 'true' : 'false');
+      const label = make('span', 'reader-review-queue-label');
+      label.append(make('span', 'reader-review-queue-prompt', record.prompt));
+      label.append(make('span', 'reader-review-queue-context', chapterMap.get(record.chapterId).label + ' · ' + (record.status === 'mastered' ? '已掌握' : record.dueDate <= today() ? '待复习' : dateLabel(record.dueDate))));
+      select.append(make('span', 'reader-review-queue-number', String(position + 1).padStart(2, '0')), label);
+      item.append(select); items.append(item);
+    });
+    queue.append(items);
+    if (queueLimit < visibleRecords.length) queue.append(button('显示更多（' + queueLimit + ' / ' + visibleRecords.length + '）', 'queue-more', 'reader-button reader-review-more'));
+    stepper.replaceChildren();
+    const previous = button('上一条', 'step'); previous.dataset.reviewStep = '-1'; previous.disabled = index <= 0;
+    const next = button('下一条', 'step'); next.dataset.reviewStep = '1'; next.disabled = index < 0 || index >= visibleRecords.length - 1;
+    stepper.append(previous, make('span', '', (index + 1) + ' / ' + visibleRecords.length), next);
+  }
   function renderList() {
     if (!list) return;
+    const editorFocus = editor?.contains(document.activeElement) ? document.activeElement : null;
     const day = today(), all = records(), words = normalize(search.value).split(' ').filter(Boolean);
     const counts = { due: 0, scheduled: 0, mastered: 0, all: all.length };
     all.forEach(record => counts[statusOf(record, day)] += 1);
@@ -298,36 +347,22 @@
       const states = {due: 0, scheduled: 1, mastered: 2};
       return states[statusOf(left, day)] - states[statusOf(right, day)] || left.dueDate.localeCompare(right.dueDate) || right.updatedAt - left.updatedAt;
     });
-    // A source link must reveal its record even when it is outside the first batch.
-    const focusedIndex = requestedFocus ? visible.findIndex(record => record.id === requestedFocus) : -1;
-    if (focusedIndex > 0) visible.unshift(...visible.splice(focusedIndex, 1));
-    if (editor) root.insertBefore(editor, list);
+    const previousIndex = visibleRecords.findIndex(record => record.id === activeId);
+    if (requestedFocus && visible.some(record => record.id === requestedFocus)) activeId = requestedFocus;
+    if (!visible.some(record => record.id === activeId)) activeId = visible[Math.min(Math.max(previousIndex, 0), visible.length - 1)]?.id || '';
+    requestedFocus = '';
+    visibleRecords = visible;
+    // Move the same form, rather than rebuilding it, so a refresh keeps unsaved input.
+    if (editor) editorSlot.append(editor);
     list.replaceChildren();
-    const limit = 40;
-    let shown = 0;
-    const more = root.querySelector('#reader-review-more');
-    more?.remove();
-    const appendNext = () => {
-      const end = Math.min(shown + limit, visible.length);
-      for (; shown < end; shown += 1) {
-        const record = visible[shown], item = makeCard(record);
-        list.append(item);
-        if (editor && editingId === record.id) item.append(editor);
-      }
-    };
-    appendNext();
-    if (visible.length > shown) {
-      const load = button('显示更多复习（' + shown + ' / ' + visible.length + '）', null, 'reader-button reader-review-more');
-      load.id = 'reader-review-more';
-      load.addEventListener('click', () => {
-        const next = shown;
-        appendNext();
-        if (shown >= visible.length) load.remove(); else load.textContent = '显示更多复习（' + shown + ' / ' + visible.length + '）';
-        const card = list.children[next];
-        if (card) { card.tabIndex = -1; focus(card, true); }
-      });
-      root.append(load);
+    const selected = visible.find(record => record.id === activeId);
+    if (selected) {
+      const item = makeCard(selected);
+      list.append(item);
+      if (editor && editingId === selected.id) item.append(editor);
     }
+    workspace.hidden = !visible.length;
+    renderQueue();
     empty.hidden = visible.length > 0;
     empty.replaceChildren();
     if (!all.length) {
@@ -338,6 +373,7 @@
     } else empty.append(make('h2', '', '没有匹配的复习内容'), make('p', '', '调整状态、章节或关键词后再试。'), button('清除筛选', 'reset-filter'));
     if (words.length || chapterFilter.value !== 'all') count.textContent += ' · 筛选后 ' + visible.length + ' 条';
     lastDay = day;
+    if (editorFocus) focus(editorFocus);
   }
 
   function closeEditor(returnFocus = true) {
@@ -416,7 +452,7 @@
       } catch (failure) { error.textContent = failure.message || '未能保存复习内容。'; }
     });
     const card = editingId && Array.from(list.children).find(item => item.dataset.reviewId === editingId);
-    if (card) card.append(editor); else root.insertBefore(editor, list);
+    if (card) card.append(editor); else editorSlot.append(editor);
     focus(prompt, true);
   }
 
@@ -446,6 +482,16 @@
     if (action === 'filter') { activeFilter = control.dataset.reviewFilter; requestedFocus = ''; renderList(); return; }
     if (action === 'reset-filter' || action === 'show-all') { activeFilter = 'all'; search.value = ''; chapterFilter.value = 'all'; requestedFocus = ''; renderList(); focus(search); return; }
     if (action === 'cancel-edit') { closeEditor(); return; }
+    if (action === 'queue-more') { queueLimit += 40; renderQueue(); return; }
+    if (action === 'select' || action === 'step') {
+      if (editor) { app.notify('请先保存或取消正在编辑的复习。'); focus(editor.querySelector('textarea'), true); return; }
+      const index = visibleRecords.findIndex(record => record.id === activeId);
+      const targetId = action === 'select' ? control.dataset.reviewTarget : visibleRecords[index + Number(control.dataset.reviewStep)]?.id;
+      if (targetId && visibleRecords.some(record => record.id === targetId)) {
+        activeId = targetId; renderList(); focus(list.querySelector('.reader-review-question'), true);
+      }
+      return;
+    }
     if (action === 'new') {
       const chapter = chapterMap.get(origin) || catalogue[0];
       openEditor({chapterId: chapter.id, sectionId: chapter.sections[0].id, source: 'manual', sourceId: '', prompt: '', answer: '', quote: '', status: 'active', dueDate: today()}); return;
@@ -460,7 +506,7 @@
         const result = store.removeReview(record.id);
         openAnswers.delete(record.id); refresh(true);
         focus(search);
-        report(result, '已移出复习清单。', () => { const restored = store.restoreReview(record); activeFilter = statusOf(restored.review); refresh(true); report(restored, '已恢复这条复习。'); });
+        report(result, '已移出复习清单。', () => { const restored = store.restoreReview(record); activeFilter = statusOf(restored.review); requestedFocus = restored.review.id; refresh(true); report(restored, '已恢复这条复习。'); });
       } else if (['schedule', 'mastered', 'restore-due'].includes(action)) {
         const options = action === 'mastered' ? {mastered: true} : {days: action === 'restore-due' ? 0 : Number(control.dataset.reviewDays)};
         const result = store.scheduleReview(record.id, options);
