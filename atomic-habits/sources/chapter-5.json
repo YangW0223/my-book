@@ -1,0 +1,997 @@
+{
+  "id": "chapter-5",
+  "kind": "chapter",
+  "label": "第 5 章",
+  "title": "开始一个新习惯的最佳方法",
+  "files": [
+    "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml"
+  ],
+  "blocks": [
+    {
+      "id": "b1-001",
+      "tag": "h2",
+      "css_class": "x03-Chapter-Number",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "5",
+      "text": "5"
+    },
+    {
+      "id": "b1-002",
+      "tag": "h2",
+      "css_class": "x03-Chapter-Title",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "The Best Way to Start a New Habit",
+      "text": "The Best Way to Start a New Habit"
+    },
+    {
+      "id": "b1-003",
+      "tag": "p",
+      "css_class": "x03-CO-Body-Text",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "I<span>N 2001</span>, <span id=\"EndnotePhraseInText54\"></span><span>RESEARCHERS </span>in Great Britain began working with 248 people to build better exercise habits over the course of two weeks. The subjects were divided into three groups.",
+      "text": "IN 2001, RESEARCHERS in Great Britain began working with 248 people to build better exercise habits over the course of two weeks. The subjects were divided into three groups."
+    },
+    {
+      "id": "b1-004",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "The first group was the control group. They were simply asked to track how often they exercised.",
+      "text": "The first group was the control group. They were simply asked to track how often they exercised."
+    },
+    {
+      "id": "b1-005",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "The second group was the “motivation” group. They were asked not only to track their workouts but also to read some material on the benefits of exercise. The researchers also explained to the group how exercise could reduce the risk of coronary heart disease and improve heart health.",
+      "text": "The second group was the “motivation” group. They were asked not only to track their workouts but also to read some material on the benefits of exercise. The researchers also explained to the group how exercise could reduce the risk of coronary heart disease and improve heart health."
+    },
+    {
+      "id": "b1-006",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "Finally, there was the third group. These subjects received the same presentation as the second group, which ensured that they had equal levels of motivation. However, they were also asked to formulate a plan for when and where they would exercise over the following week. Specifically, each member of the third group completed the following sentence: “During the next week, I will partake in at least 20 minutes of vigorous exercise on [DAY] at [TIME] in [PLACE].”",
+      "text": "Finally, there was the third group. These subjects received the same presentation as the second group, which ensured that they had equal levels of motivation. However, they were also asked to formulate a plan for when and where they would exercise over the following week. Specifically, each member of the third group completed the following sentence: “During the next week, I will partake in at least 20 minutes of vigorous exercise on [DAY] at [TIME] in [PLACE].”"
+    },
+    {
+      "id": "b1-007",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "In the first and second groups, 35 to 38 percent of people exercised at least once per week. (Interestingly, the motivational presentation given to the second group seemed to have no meaningful impact on behavior.) But 91 percent of the third group exercised at least once per week—more than double the normal rate.",
+      "text": "In the first and second groups, 35 to 38 percent of people exercised at least once per week. (Interestingly, the motivational presentation given to the second group seemed to have no meaningful impact on behavior.) But 91 percent of the third group exercised at least once per week—more than double the normal rate."
+    },
+    {
+      "id": "b1-008",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "The sentence they filled out is what researchers refer to as an <i>implementation intention</i>, which is a plan you make beforehand about when and where to act. That is, how you <i>intend</i> to <i>implement</i> a particular habit.",
+      "text": "The sentence they filled out is what researchers refer to as an implementation intention, which is a plan you make beforehand about when and where to act. That is, how you intend to implement a particular habit."
+    },
+    {
+      "id": "b1-009",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "The cues that can trigger a habit come in a wide range of forms—the feel of your phone buzzing in your pocket, the smell of chocolate chip cookies, the sound of ambulance sirens—but the two most common cues are time and location. Implementation intentions leverage both of these cues.",
+      "text": "The cues that can trigger a habit come in a wide range of forms—the feel of your phone buzzing in your pocket, the smell of chocolate chip cookies, the sound of ambulance sirens—but the two most common cues are time and location. Implementation intentions leverage both of these cues."
+    },
+    {
+      "id": "b1-010",
+      "tag": "p",
+      "css_class": "x06-Extract-First",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "Broadly speaking, the format for creating an implementation intention is:",
+      "text": "Broadly speaking, the format for creating an implementation intention is:"
+    },
+    {
+      "id": "b1-011",
+      "tag": "p",
+      "css_class": "x06-Extract-Last",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "“When situation X arises, I will perform response Y.”",
+      "text": "“When situation X arises, I will perform response Y.”"
+    },
+    {
+      "id": "b1-012",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "Hundreds of studies have shown that <span id=\"EndnotePhraseInText55\"></span>implementation intentions are effective for sticking to our goals, whether it’s <span id=\"EndnotePhraseInText56\"></span>writing down the exact time and date of when you will get a flu shot or <span id=\"EndnotePhraseInText57\"></span>recording the time of your colonoscopy appointment. They increase the odds that people will stick with habits like recycling, studying, going to sleep early, and stopping smoking.",
+      "text": "Hundreds of studies have shown that implementation intentions are effective for sticking to our goals, whether it’s writing down the exact time and date of when you will get a flu shot or recording the time of your colonoscopy appointment. They increase the odds that people will stick with habits like recycling, studying, going to sleep early, and stopping smoking."
+    },
+    {
+      "id": "b1-013",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "Researchers have even found that <span id=\"EndnotePhraseInText58\"></span>voter turnout increases when people are forced to create implementation intentions by answering questions like: “What route are you taking to the polling station? At what time are you planning to go? What bus will get you there?” <span id=\"EndnotePhraseInText59\"></span>Other successful government programs have prompted citizens to make a clear plan to send taxes in on time or provided directions on when and where to pay late traffic bills.",
+      "text": "Researchers have even found that voter turnout increases when people are forced to create implementation intentions by answering questions like: “What route are you taking to the polling station? At what time are you planning to go? What bus will get you there?” Other successful government programs have prompted citizens to make a clear plan to send taxes in on time or provided directions on when and where to pay late traffic bills."
+    },
+    {
+      "id": "b1-014",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "The punch line is clear: <span id=\"EndnotePhraseInText60\"></span>people who make a specific plan for when and where they will perform a new habit are more likely to follow through. Too many people try to change their habits without these basic details figured out. We tell ourselves, “I’m going to eat healthier” or “I’m going to write more,” but we never say when and where these habits are going to happen. We leave it up to chance and hope that we will “just remember to do it” or feel motivated at the right time. An implementation intention sweeps away foggy notions like “I want to work out more” or “I want to be more productive” or “I should vote” and transforms them into a concrete plan of action.",
+      "text": "The punch line is clear: people who make a specific plan for when and where they will perform a new habit are more likely to follow through. Too many people try to change their habits without these basic details figured out. We tell ourselves, “I’m going to eat healthier” or “I’m going to write more,” but we never say when and where these habits are going to happen. We leave it up to chance and hope that we will “just remember to do it” or feel motivated at the right time. An implementation intention sweeps away foggy notions like “I want to work out more” or “I want to be more productive” or “I should vote” and transforms them into a concrete plan of action."
+    },
+    {
+      "id": "b1-015",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "Many people think they lack motivation when what they really lack is clarity. It is not always obvious when and where to take action. Some people spend their entire lives waiting for the time to be right to make an improvement.",
+      "text": "Many people think they lack motivation when what they really lack is clarity. It is not always obvious when and where to take action. Some people spend their entire lives waiting for the time to be right to make an improvement."
+    },
+    {
+      "id": "b1-016",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "Once an implementation intention has been set, you don’t have to wait for inspiration to strike. <i>Do I write a chapter today or not? Do I meditate this morning or at lunch?</i> When the moment of action occurs, there is no need to make a decision. Simply follow your predetermined plan.",
+      "text": "Once an implementation intention has been set, you don’t have to wait for inspiration to strike. Do I write a chapter today or not? Do I meditate this morning or at lunch? When the moment of action occurs, there is no need to make a decision. Simply follow your predetermined plan."
+    },
+    {
+      "id": "b1-017",
+      "tag": "p",
+      "css_class": "x06-Extract-First",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "The simple way to apply this strategy to your habits is to fill out this sentence:",
+      "text": "The simple way to apply this strategy to your habits is to fill out this sentence:"
+    },
+    {
+      "id": "b1-018",
+      "tag": "p",
+      "css_class": "x06-Extract-Last",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "I will [BEHAVIOR] at [TIME] in [LOCATION].",
+      "text": "I will [BEHAVIOR] at [TIME] in [LOCATION]."
+    },
+    {
+      "id": "b1-019",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "Meditation. I will meditate for one minute at 7 a.m. in my kitchen.",
+      "text": "Meditation. I will meditate for one minute at 7 a.m. in my kitchen."
+    },
+    {
+      "id": "b1-020",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "Studying. I will study Spanish for twenty minutes at 6 p.m. in my bedroom.",
+      "text": "Studying. I will study Spanish for twenty minutes at 6 p.m. in my bedroom."
+    },
+    {
+      "id": "b1-021",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "Exercise. I will exercise for one hour at 5 p.m. in my local gym.",
+      "text": "Exercise. I will exercise for one hour at 5 p.m. in my local gym."
+    },
+    {
+      "id": "b1-022",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted-Last",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "Marriage. I will make my partner a cup of tea at 8 a.m. in the kitchen.",
+      "text": "Marriage. I will make my partner a cup of tea at 8 a.m. in the kitchen."
+    },
+    {
+      "id": "b1-023",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "If you aren’t sure when to start your habit, try the first day of the week, month, or year. People are more likely to take action at those times because <span id=\"EndnotePhraseInText61\"></span>hope is usually higher. If we have hope, we have a reason to take action. A fresh start feels motivating.",
+      "text": "If you aren’t sure when to start your habit, try the first day of the week, month, or year. People are more likely to take action at those times because hope is usually higher. If we have hope, we have a reason to take action. A fresh start feels motivating."
+    },
+    {
+      "id": "b1-024",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "There is another benefit to implementation intentions. Being specific about what you want and how you will achieve it helps you say no to things that derail progress, distract your attention, and pull you off course. We often say yes to little requests because we are not clear enough about what we need to be doing instead. When your dreams are vague, it’s easy to rationalize little exceptions all day long and never get around to the specific things you need to do to succeed.",
+      "text": "There is another benefit to implementation intentions. Being specific about what you want and how you will achieve it helps you say no to things that derail progress, distract your attention, and pull you off course. We often say yes to little requests because we are not clear enough about what we need to be doing instead. When your dreams are vague, it’s easy to rationalize little exceptions all day long and never get around to the specific things you need to do to succeed."
+    },
+    {
+      "id": "b1-025",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "Give your habits a time and a space to live in the world. The goal is to make the time and location so obvious that, with enough repetition, you get an urge to do the right thing at the right time, even if you can’t say why. As the <span id=\"EndnotePhraseInText62\"></span>writer Jason Zweig noted, “Obviously you’re never going to just work out without conscious thought. But like a dog salivating at a bell, maybe you start to get antsy around the time of day you normally work out.”",
+      "text": "Give your habits a time and a space to live in the world. The goal is to make the time and location so obvious that, with enough repetition, you get an urge to do the right thing at the right time, even if you can’t say why. As the writer Jason Zweig noted, “Obviously you’re never going to just work out without conscious thought. But like a dog salivating at a bell, maybe you start to get antsy around the time of day you normally work out.”"
+    },
+    {
+      "id": "b1-026",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "There are <span id=\"EndnotePhraseInText63\"></span>many ways to use implementation intentions in your life and work. My favorite approach is one I learned from Stanford professor BJ Fogg and it is a strategy I refer to as <i>habit stacking</i>.",
+      "text": "There are many ways to use implementation intentions in your life and work. My favorite approach is one I learned from Stanford professor BJ Fogg and it is a strategy I refer to as habit stacking."
+    },
+    {
+      "id": "b1-027",
+      "tag": "h3",
+      "css_class": "x05-Head-A",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "HABIT STACKING: A SIMPLE PLAN TO OVERHAUL YOUR HABITS",
+      "text": "HABIT STACKING: A SIMPLE PLAN TO OVERHAUL YOUR HABITS"
+    },
+    {
+      "id": "b1-028",
+      "tag": "p",
+      "css_class": "x04-Body-Text-FL",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "<span id=\"EndnotePhraseInText64\"></span>The French philosopher Denis Diderot lived nearly his entire life in poverty, but that all changed one day in 1765.",
+      "text": "The French philosopher Denis Diderot lived nearly his entire life in poverty, but that all changed one day in 1765."
+    },
+    {
+      "id": "b1-029",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "Diderot’s daughter was about to be married and he could not afford to pay for the wedding. Despite his lack of wealth, Diderot was well known for his role as the co-founder and writer of <i>Encyclopédie</i>, one of the most comprehensive encyclopedias of the time. When Catherine the Great, the Empress of Russia, heard of Diderot’s financial troubles, her heart went out to him. She was a book lover and greatly enjoyed his encyclopedia. She offered to buy Diderot’s personal library for £1,000—more than $150,000 today.<span id=\"footnote-011-backlink\"><a href=\"51_Footnote.xhtml#footnote_1\" role=\"doc-noteref\" data-epub-type=\"noteref\">*</a></span> Suddenly, Diderot had money to spare. With his new wealth, he not only paid for the wedding but also <span id=\"EndnotePhraseInText65\"></span>acquired a scarlet robe for himself.",
+      "text": "Diderot’s daughter was about to be married and he could not afford to pay for the wedding. Despite his lack of wealth, Diderot was well known for his role as the co-founder and writer of Encyclopédie, one of the most comprehensive encyclopedias of the time. When Catherine the Great, the Empress of Russia, heard of Diderot’s financial troubles, her heart went out to him. She was a book lover and greatly enjoyed his encyclopedia. She offered to buy Diderot’s personal library for £1,000—more than $150,000 today.* Suddenly, Diderot had money to spare. With his new wealth, he not only paid for the wedding but also acquired a scarlet robe for himself."
+    },
+    {
+      "id": "b1-030",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "Diderot’s scarlet robe was beautiful. So beautiful, in fact, that he immediately noticed how out of place it seemed when surrounded by his more common possessions. He wrote that there was “<span id=\"EndnotePhraseInText66\"></span>no more coordination, no more unity, no more beauty” between his elegant robe and the rest of his stuff.",
+      "text": "Diderot’s scarlet robe was beautiful. So beautiful, in fact, that he immediately noticed how out of place it seemed when surrounded by his more common possessions. He wrote that there was “no more coordination, no more unity, no more beauty” between his elegant robe and the rest of his stuff."
+    },
+    {
+      "id": "b1-031",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "Diderot soon felt the urge to upgrade his possessions. He replaced his rug with one from Damascus. He decorated his home with expensive sculptures. He bought a mirror to place above the mantel, and a better kitchen table. He tossed aside his old straw chair for a leather one. Like falling dominoes, one purchase led to the next.",
+      "text": "Diderot soon felt the urge to upgrade his possessions. He replaced his rug with one from Damascus. He decorated his home with expensive sculptures. He bought a mirror to place above the mantel, and a better kitchen table. He tossed aside his old straw chair for a leather one. Like falling dominoes, one purchase led to the next."
+    },
+    {
+      "id": "b1-032",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "Diderot’s behavior is not uncommon. In fact, the tendency for one purchase to lead to another one has a name: the Diderot Effect. <span id=\"EndnotePhraseInText67\"></span>The Diderot Effect states that obtaining a new possession often creates a spiral of consumption that leads to additional purchases.",
+      "text": "Diderot’s behavior is not uncommon. In fact, the tendency for one purchase to lead to another one has a name: the Diderot Effect. The Diderot Effect states that obtaining a new possession often creates a spiral of consumption that leads to additional purchases."
+    },
+    {
+      "id": "b1-033",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "You can spot this pattern everywhere. You buy a dress and have to get new shoes and earrings to match. You buy a couch and suddenly question the layout of your entire living room. You buy a toy for your child and soon find yourself purchasing all of the accessories that go with it. It’s a chain reaction of purchases.",
+      "text": "You can spot this pattern everywhere. You buy a dress and have to get new shoes and earrings to match. You buy a couch and suddenly question the layout of your entire living room. You buy a toy for your child and soon find yourself purchasing all of the accessories that go with it. It’s a chain reaction of purchases."
+    },
+    {
+      "id": "b1-034",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "Many human behaviors follow this cycle. You often decide what to do next based on what you have just finished doing. Going to the bathroom leads to washing and drying your hands, which reminds you that you need to put the dirty towels in the laundry, so you add laundry detergent to the shopping list, and so on. No behavior happens in isolation. Each action becomes a cue that triggers the next behavior.",
+      "text": "Many human behaviors follow this cycle. You often decide what to do next based on what you have just finished doing. Going to the bathroom leads to washing and drying your hands, which reminds you that you need to put the dirty towels in the laundry, so you add laundry detergent to the shopping list, and so on. No behavior happens in isolation. Each action becomes a cue that triggers the next behavior."
+    },
+    {
+      "id": "b1-035",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "Why is this important?",
+      "text": "Why is this important?"
+    },
+    {
+      "id": "b1-036",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "When it comes to building new habits, you can use the connectedness of behavior to your advantage. One of the best ways to build a new habit is to identify a current habit you already do each day and then stack your new behavior on top. This is called <i>habit stacking</i>.",
+      "text": "When it comes to building new habits, you can use the connectedness of behavior to your advantage. One of the best ways to build a new habit is to identify a current habit you already do each day and then stack your new behavior on top. This is called habit stacking."
+    },
+    {
+      "id": "b1-037",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "Habit stacking is a special form of an implementation intention. Rather than pairing your new habit with a particular time and location, you pair it with a current habit. This method, <span id=\"EndnotePhraseInText68\"></span>which was created by BJ Fogg as part of his Tiny Habits program, can be used to design an obvious cue for nearly any habit.<span id=\"footnote-010-backlink\"><a href=\"52_Footnote.xhtml#footnote_2\" role=\"doc-noteref\" data-epub-type=\"noteref\">*</a></span>",
+      "text": "Habit stacking is a special form of an implementation intention. Rather than pairing your new habit with a particular time and location, you pair it with a current habit. This method, which was created by BJ Fogg as part of his Tiny Habits program, can be used to design an obvious cue for nearly any habit.*"
+    },
+    {
+      "id": "b1-038",
+      "tag": "p",
+      "css_class": "x06-Extract-First",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "Fogg’s habit stacking formula is:",
+      "text": "Fogg’s habit stacking formula is:"
+    },
+    {
+      "id": "b1-039",
+      "tag": "p",
+      "css_class": "x06-Extract-Last",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "“After I [CURRENT HABIT], I will [NEW HABIT].”",
+      "text": "“After I [CURRENT HABIT], I will [NEW HABIT].”"
+    },
+    {
+      "id": "b1-040",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "For example:",
+      "text": "For example:"
+    },
+    {
+      "id": "b1-041",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted-First",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "Meditation. After I pour my cup of coffee each morning, I will meditate for one minute.",
+      "text": "Meditation. After I pour my cup of coffee each morning, I will meditate for one minute."
+    },
+    {
+      "id": "b1-042",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "Exercise. After I take off my work shoes, I will immediately change into my workout clothes.",
+      "text": "Exercise. After I take off my work shoes, I will immediately change into my workout clothes."
+    },
+    {
+      "id": "b1-043",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "Gratitude. After I sit down to dinner, I will say one thing I’m grateful for that happened today.",
+      "text": "Gratitude. After I sit down to dinner, I will say one thing I’m grateful for that happened today."
+    },
+    {
+      "id": "b1-044",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "Marriage. After I get into bed at night, I will give my partner a kiss.",
+      "text": "Marriage. After I get into bed at night, I will give my partner a kiss."
+    },
+    {
+      "id": "b1-045",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted-Last",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "Safety. After I put on my running shoes, I will text a friend or family member where I am running and how long it will take.",
+      "text": "Safety. After I put on my running shoes, I will text a friend or family member where I am running and how long it will take."
+    },
+    {
+      "id": "b1-046",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "The key is to tie your desired behavior into something you already do each day. Once you have mastered this basic structure, you can begin to create larger stacks by chaining small habits together. This allows you to take advantage of the natural momentum that comes from one behavior leading into the next—a positive version of the Diderot Effect.",
+      "text": "The key is to tie your desired behavior into something you already do each day. Once you have mastered this basic structure, you can begin to create larger stacks by chaining small habits together. This allows you to take advantage of the natural momentum that comes from one behavior leading into the next—a positive version of the Diderot Effect."
+    },
+    {
+      "id": "b1-047",
+      "tag": "h3",
+      "css_class": "x05-Head-A",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "HABIT STACKING",
+      "text": "HABIT STACKING"
+    },
+    {
+      "id": "b1-048",
+      "tag": "p",
+      "css_class": "x12-Caption",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "FIGURE 7: Habit stacking increases the likelihood that you’ll stick with a habit by stacking your new behavior on top of an old one. This process can be repeated to chain numerous habits together, each one acting as the cue for the next.",
+      "text": "FIGURE 7: Habit stacking increases the likelihood that you’ll stick with a habit by stacking your new behavior on top of an old one. This process can be repeated to chain numerous habits together, each one acting as the cue for the next."
+    },
+    {
+      "id": "b1-049",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "Your morning routine habit stack might look like this:",
+      "text": "Your morning routine habit stack might look like this:"
+    },
+    {
+      "id": "b1-050",
+      "tag": "p",
+      "css_class": "x07-List-Numbered-First",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "After I pour my morning cup of coffee, I will meditate for sixty seconds.",
+      "text": "After I pour my morning cup of coffee, I will meditate for sixty seconds."
+    },
+    {
+      "id": "b1-051",
+      "tag": "p",
+      "css_class": "x07-List-Numbered",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "After I meditate for sixty seconds, I will write my to-do list for the day.",
+      "text": "After I meditate for sixty seconds, I will write my to-do list for the day."
+    },
+    {
+      "id": "b1-052",
+      "tag": "p",
+      "css_class": "x07-List-Numbered-Last",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "After I write my to-do list for the day, I will immediately begin my first task.",
+      "text": "After I write my to-do list for the day, I will immediately begin my first task."
+    },
+    {
+      "id": "b1-053",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "Or, consider this habit stack in the evening:",
+      "text": "Or, consider this habit stack in the evening:"
+    },
+    {
+      "id": "b1-054",
+      "tag": "p",
+      "css_class": "x07-List-Numbered-First",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "After I finish eating dinner, I will put my plate directly into the dishwasher.",
+      "text": "After I finish eating dinner, I will put my plate directly into the dishwasher."
+    },
+    {
+      "id": "b1-055",
+      "tag": "p",
+      "css_class": "x07-List-Numbered",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "After I put my dishes away, I will immediately wipe down the counter.",
+      "text": "After I put my dishes away, I will immediately wipe down the counter."
+    },
+    {
+      "id": "b1-056",
+      "tag": "p",
+      "css_class": "x07-List-Numbered-Last",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "After I wipe down the counter, I will set out my coffee mug for tomorrow morning.",
+      "text": "After I wipe down the counter, I will set out my coffee mug for tomorrow morning."
+    },
+    {
+      "id": "b1-057",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "You can also insert new behaviors into the middle of your current routines. For example, you may already have a morning routine that looks like this: Wake up > Make my bed > Take a shower. Let’s say you want to develop the habit of reading more each night. You can expand your habit stack and try something like: Wake up > Make my bed > <i>Place a book on my pillow</i> &gt; Take a shower. Now, when you climb into bed each night, a book will be sitting there waiting for you to enjoy.",
+      "text": "You can also insert new behaviors into the middle of your current routines. For example, you may already have a morning routine that looks like this: Wake up > Make my bed > Take a shower. Let’s say you want to develop the habit of reading more each night. You can expand your habit stack and try something like: Wake up > Make my bed > Place a book on my pillow > Take a shower. Now, when you climb into bed each night, a book will be sitting there waiting for you to enjoy."
+    },
+    {
+      "id": "b1-058",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "Overall, habit stacking allows you to create a set of simple rules that guide your future behavior. It’s like you always have a game plan for which action should come next. Once you get comfortable with this approach, you can develop general habit stacks to guide you whenever the situation is appropriate:",
+      "text": "Overall, habit stacking allows you to create a set of simple rules that guide your future behavior. It’s like you always have a game plan for which action should come next. Once you get comfortable with this approach, you can develop general habit stacks to guide you whenever the situation is appropriate:"
+    },
+    {
+      "id": "b1-059",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted-First",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "Exercise. When I see a set of stairs, I will take them instead of using the elevator.",
+      "text": "Exercise. When I see a set of stairs, I will take them instead of using the elevator."
+    },
+    {
+      "id": "b1-060",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "Social skills. When I walk into a party, I will introduce myself to someone I don’t know yet.",
+      "text": "Social skills. When I walk into a party, I will introduce myself to someone I don’t know yet."
+    },
+    {
+      "id": "b1-061",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "Finances. When I want to buy something over $100, I will wait twenty-four hours before purchasing.",
+      "text": "Finances. When I want to buy something over $100, I will wait twenty-four hours before purchasing."
+    },
+    {
+      "id": "b1-062",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "Healthy eating. When I serve myself a meal, I will always put veggies on my plate first.",
+      "text": "Healthy eating. When I serve myself a meal, I will always put veggies on my plate first."
+    },
+    {
+      "id": "b1-063",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "Minimalism. When I buy a new item, I will give something away. (“<span id=\"EndnotePhraseInText69\"></span>One in, one out.”)",
+      "text": "Minimalism. When I buy a new item, I will give something away. (“One in, one out.”)"
+    },
+    {
+      "id": "b1-064",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "Mood. When the phone rings, I will take one deep breath and smile before answering.",
+      "text": "Mood. When the phone rings, I will take one deep breath and smile before answering."
+    },
+    {
+      "id": "b1-065",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted-Last",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "Forgetfulness. When I leave a public place, I will check the table and chairs to make sure I don’t leave anything behind.",
+      "text": "Forgetfulness. When I leave a public place, I will check the table and chairs to make sure I don’t leave anything behind."
+    },
+    {
+      "id": "b1-066",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "No matter how you use this strategy, the secret to creating a successful habit stack is selecting the right cue to kick things off. Unlike an implementation intention, which specifically states the time and location for a given behavior, habit stacking implicitly has the time and location built into it. When and where you choose to insert a habit into your daily routine can make a big difference. If you’re trying to add meditation into your morning routine but mornings are chaotic and your kids keep running into the room, then that may be the wrong place and time. Consider when you are most likely to be successful. Don’t ask yourself to do a habit when you’re likely to be occupied with something else.",
+      "text": "No matter how you use this strategy, the secret to creating a successful habit stack is selecting the right cue to kick things off. Unlike an implementation intention, which specifically states the time and location for a given behavior, habit stacking implicitly has the time and location built into it. When and where you choose to insert a habit into your daily routine can make a big difference. If you’re trying to add meditation into your morning routine but mornings are chaotic and your kids keep running into the room, then that may be the wrong place and time. Consider when you are most likely to be successful. Don’t ask yourself to do a habit when you’re likely to be occupied with something else."
+    },
+    {
+      "id": "b1-067",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "Your cue should also have the same frequency as your desired habit. If you want to do a habit every day, but you stack it on top of a habit that only happens on Mondays, that’s not a good choice.",
+      "text": "Your cue should also have the same frequency as your desired habit. If you want to do a habit every day, but you stack it on top of a habit that only happens on Mondays, that’s not a good choice."
+    },
+    {
+      "id": "b1-068",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "One way to find the right trigger for your habit stack is by brainstorming a list of your current habits. You can use your Habits Scorecard from the last chapter as a starting point. Alternatively, you can create a list with two columns. In the first column, write down the habits you do each day without fail.<span id=\"footnote-009-backlink\"><a href=\"53_Footnote.xhtml#footnote_3\" role=\"doc-noteref\" data-epub-type=\"noteref\">*</a></span>",
+      "text": "One way to find the right trigger for your habit stack is by brainstorming a list of your current habits. You can use your Habits Scorecard from the last chapter as a starting point. Alternatively, you can create a list with two columns. In the first column, write down the habits you do each day without fail.*"
+    },
+    {
+      "id": "b1-069",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "For example:",
+      "text": "For example:"
+    },
+    {
+      "id": "b1-070",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted-First",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "Get out of bed.",
+      "text": "Get out of bed."
+    },
+    {
+      "id": "b1-071",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "Take a shower.",
+      "text": "Take a shower."
+    },
+    {
+      "id": "b1-072",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "Brush your teeth.",
+      "text": "Brush your teeth."
+    },
+    {
+      "id": "b1-073",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "Get dressed.",
+      "text": "Get dressed."
+    },
+    {
+      "id": "b1-074",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "Brew a cup of coffee.",
+      "text": "Brew a cup of coffee."
+    },
+    {
+      "id": "b1-075",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "Eat breakfast.",
+      "text": "Eat breakfast."
+    },
+    {
+      "id": "b1-076",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "Take the kids to school.",
+      "text": "Take the kids to school."
+    },
+    {
+      "id": "b1-077",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "Start the work day.",
+      "text": "Start the work day."
+    },
+    {
+      "id": "b1-078",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "Eat lunch.",
+      "text": "Eat lunch."
+    },
+    {
+      "id": "b1-079",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "End the work day.",
+      "text": "End the work day."
+    },
+    {
+      "id": "b1-080",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "Change out of work clothes.",
+      "text": "Change out of work clothes."
+    },
+    {
+      "id": "b1-081",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "Sit down for dinner.",
+      "text": "Sit down for dinner."
+    },
+    {
+      "id": "b1-082",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "Turn off the lights.",
+      "text": "Turn off the lights."
+    },
+    {
+      "id": "b1-083",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted-Last",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "Get into bed.",
+      "text": "Get into bed."
+    },
+    {
+      "id": "b1-084",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "Your list can be much longer, but you get the idea. In the second column, write down all of the things that happen to you each day without fail. For example:",
+      "text": "Your list can be much longer, but you get the idea. In the second column, write down all of the things that happen to you each day without fail. For example:"
+    },
+    {
+      "id": "b1-085",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted-First",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "The sun rises.",
+      "text": "The sun rises."
+    },
+    {
+      "id": "b1-086",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "You get a text message.",
+      "text": "You get a text message."
+    },
+    {
+      "id": "b1-087",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "The song you are listening to ends.",
+      "text": "The song you are listening to ends."
+    },
+    {
+      "id": "b1-088",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted-Last",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "The sun sets.",
+      "text": "The sun sets."
+    },
+    {
+      "id": "b1-089",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "Armed with these two lists, you can begin searching for the best place to layer your new habit into your lifestyle.",
+      "text": "Armed with these two lists, you can begin searching for the best place to layer your new habit into your lifestyle."
+    },
+    {
+      "id": "b1-090",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "Habit stacking works best when the cue is highly specific and immediately actionable. Many people select cues that are too vague. I made this mistake myself. When I wanted to start a push-up habit, my habit stack was “When I take a break for lunch, I will do ten push-ups.” At first glance, this sounded reasonable. But soon, I realized the trigger was unclear. Would I do my push-ups before I ate lunch? After I ate lunch? Where would I do them? After a few inconsistent days, I changed my habit stack to: “When I close my laptop for lunch, I will do ten push-ups next to my desk.” Ambiguity gone.",
+      "text": "Habit stacking works best when the cue is highly specific and immediately actionable. Many people select cues that are too vague. I made this mistake myself. When I wanted to start a push-up habit, my habit stack was “When I take a break for lunch, I will do ten push-ups.” At first glance, this sounded reasonable. But soon, I realized the trigger was unclear. Would I do my push-ups before I ate lunch? After I ate lunch? Where would I do them? After a few inconsistent days, I changed my habit stack to: “When I close my laptop for lunch, I will do ten push-ups next to my desk.” Ambiguity gone."
+    },
+    {
+      "id": "b1-091",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "Habits like “read more” or “eat better” are worthy causes, but these goals do not provide instruction on how and when to act. Be specific and clear: After I close the door. After I brush my teeth. After I sit down at the table. The specificity is important. The more tightly bound your new habit is to a specific cue, the better the odds are that you will notice when the time comes to act.",
+      "text": "Habits like “read more” or “eat better” are worthy causes, but these goals do not provide instruction on how and when to act. Be specific and clear: After I close the door. After I brush my teeth. After I sit down at the table. The specificity is important. The more tightly bound your new habit is to a specific cue, the better the odds are that you will notice when the time comes to act."
+    },
+    {
+      "id": "b1-092",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "The 1st Law of Behavior Change is to <i>make it obvious.</i> Strategies like implementation intentions and habit stacking are among the most practical ways to create obvious cues for your habits and design a clear plan for when and where to take action.",
+      "text": "The 1st Law of Behavior Change is to make it obvious. Strategies like implementation intentions and habit stacking are among the most practical ways to create obvious cues for your habits and design a clear plan for when and where to take action."
+    },
+    {
+      "id": "b1-093",
+      "tag": "p",
+      "css_class": "x06-Chapter-Summary-Head",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "Chapter Summary",
+      "text": "Chapter Summary"
+    },
+    {
+      "id": "b1-094",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "The 1st Law of Behavior Change is <i>make it obvious</i>.",
+      "text": "The 1st Law of Behavior Change is make it obvious."
+    },
+    {
+      "id": "b1-095",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "The two most common cues are time and location.",
+      "text": "The two most common cues are time and location."
+    },
+    {
+      "id": "b1-096",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "Creating an implementation intention is a strategy you can use to pair a new habit with a specific time and location.",
+      "text": "Creating an implementation intention is a strategy you can use to pair a new habit with a specific time and location."
+    },
+    {
+      "id": "b1-097",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "The implementation intention formula is: I will [BEHAVIOR] at [TIME] in [LOCATION].",
+      "text": "The implementation intention formula is: I will [BEHAVIOR] at [TIME] in [LOCATION]."
+    },
+    {
+      "id": "b1-098",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "Habit stacking is a strategy you can use to pair a new habit with a current habit.",
+      "text": "Habit stacking is a strategy you can use to pair a new habit with a current habit."
+    },
+    {
+      "id": "b1-099",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted-Last",
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "The habit stacking formula is: After I [CURRENT HABIT], I will [NEW HABIT].",
+      "text": "The habit stacking formula is: After I [CURRENT HABIT], I will [NEW HABIT]."
+    },
+    {
+      "id": "n1-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"13_5_The_Best_Way_to_Sta.xhtml#EndnotePhraseInText54\"><b>researchers in Great Britain began working</b></a><b>:</b> Sarah Milne, Sheina Orbell, and Paschal Sheeran, “Combining Motivational and Volitional Interventions to Promote Exercise Participation: Protection Motivation Theory and Implementation Intentions,” <i>British Journal of Health Psychology</i> 7 (May 2002): 163–184.",
+      "text": "researchers in Great Britain began working: Sarah Milne, Sheina Orbell, and Paschal Sheeran, “Combining Motivational and Volitional Interventions to Promote Exercise Participation: Protection Motivation Theory and Implementation Intentions,” British Journal of Health Psychology 7 (May 2002): 163–184."
+    },
+    {
+      "id": "n2-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"13_5_The_Best_Way_to_Sta.xhtml#EndnotePhraseInText55\"><b>implementation intentions are effective</b></a><b>:</b> Peter Gollwitzer and Paschal Sheeran, “Implementation Intentions and Goal Achievement: A Meta‐Analysis of Effects and Processes,” <i>Advances in Experimental Social Psychology</i> 38 (2006): 69–119.",
+      "text": "implementation intentions are effective: Peter Gollwitzer and Paschal Sheeran, “Implementation Intentions and Goal Achievement: A Meta‐Analysis of Effects and Processes,” Advances in Experimental Social Psychology 38 (2006): 69–119."
+    },
+    {
+      "id": "n3-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"13_5_The_Best_Way_to_Sta.xhtml#EndnotePhraseInText56\"><b>writing down the exact time and date of when you will get a flu shot</b></a><b>:</b> Katherine L. Milkman, John Beshears, James J. Choi, David Laibson, and Brigitte C. Madrian, “Using Implementation Intentions Prompts to Enhance Influenza Vaccination Rates,” <i>Proceedings of the National Academy of Sciences</i> 108, no. 26 (June 2011): 10415–10420.",
+      "text": "writing down the exact time and date of when you will get a flu shot: Katherine L. Milkman, John Beshears, James J. Choi, David Laibson, and Brigitte C. Madrian, “Using Implementation Intentions Prompts to Enhance Influenza Vaccination Rates,” Proceedings of the National Academy of Sciences 108, no. 26 (June 2011): 10415–10420."
+    },
+    {
+      "id": "n4-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"13_5_The_Best_Way_to_Sta.xhtml#EndnotePhraseInText57\"><b>recording the time of your colonoscopy appointment</b></a><b>:</b> Katherine L. Milkman, John Beshears, James J. Choi, David Laibson, and Brigitte C. Madrian, “Planning Prompts as a Means of Increasing Preventive Screening Rates,” <i>Preventive Medicine</i> 56, no. 1 (January 2013): 92–93.",
+      "text": "recording the time of your colonoscopy appointment: Katherine L. Milkman, John Beshears, James J. Choi, David Laibson, and Brigitte C. Madrian, “Planning Prompts as a Means of Increasing Preventive Screening Rates,” Preventive Medicine 56, no. 1 (January 2013): 92–93."
+    },
+    {
+      "id": "n5-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"13_5_The_Best_Way_to_Sta.xhtml#EndnotePhraseInText58\"><b>voter turnout increases</b></a><b>:</b> David W. Nickerson and Todd Rogers, “Do You Have a Voting Plan? Implementation Intentions, Voter Turnout, and Organic Plan Making,” <i>Psychological Science</i> 21, no. 2 (2010): 194–199.",
+      "text": "voter turnout increases: David W. Nickerson and Todd Rogers, “Do You Have a Voting Plan? Implementation Intentions, Voter Turnout, and Organic Plan Making,” Psychological Science 21, no. 2 (2010): 194–199."
+    },
+    {
+      "id": "n6-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"13_5_The_Best_Way_to_Sta.xhtml#EndnotePhraseInText59\"><b>Other successful government programs</b></a><b>: </b>“Policymakers around the World Are Embracing Behavioural Science,” <i>The Economist</i>, May 18, 2017, <a href=\"https://www.economist.com/news/international/21722163-experimental-iterative-data-driven-approach-gaining-ground-policymakers-around\">https://www.economist.com/news/international/21722163-experimental-iterative-data-driven-approach-gaining-ground-policymakers-around</a>.",
+      "text": "Other successful government programs: “Policymakers around the World Are Embracing Behavioural Science,” The Economist, May 18, 2017, https://www.economist.com/news/international/21722163-experimental-iterative-data-driven-approach-gaining-ground-policymakers-around."
+    },
+    {
+      "id": "n7-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"13_5_The_Best_Way_to_Sta.xhtml#EndnotePhraseInText60\"><b>people who make a specific plan for when and where</b></a><b>: </b>Edwin Locke and Gary Latham, “Building a Practically Useful Theory of Goal Setting and Task Motivation: A 35-Year Odyssey,” <i>American Psychologist</i> 57, no. 9 (2002): 705–717, doi:10.1037//0003–066x.57.9.705.",
+      "text": "people who make a specific plan for when and where: Edwin Locke and Gary Latham, “Building a Practically Useful Theory of Goal Setting and Task Motivation: A 35-Year Odyssey,” American Psychologist 57, no. 9 (2002): 705–717, doi:10.1037//0003–066x.57.9.705."
+    },
+    {
+      "id": "n8-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"13_5_The_Best_Way_to_Sta.xhtml#EndnotePhraseInText61\"><b>hope is usually higher</b></a><b>:</b> Hengchen Dai, Katherine L. Milkman, and Jason Riis, “The Fresh Start Effect: Temporal Landmarks Motivate Aspirational Behavior,” <i>PsycEXTRA Dataset</i>, 2014, doi:10.1037/e513702014–058.",
+      "text": "hope is usually higher: Hengchen Dai, Katherine L. Milkman, and Jason Riis, “The Fresh Start Effect: Temporal Landmarks Motivate Aspirational Behavior,” PsycEXTRA Dataset, 2014, doi:10.1037/e513702014–058."
+    },
+    {
+      "id": "n9-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"13_5_The_Best_Way_to_Sta.xhtml#EndnotePhraseInText62\"><b>writer Jason Zweig noted</b></a><b>: </b>Jason Zweig, “Elevate Your Financial IQ: A Value Packed Discussion with Jason Zweig,” interview by Shane Parrish, <i>The Knowledge Project</i>, Farnam Street, audio, <a href=\"https://www.fs.blog/2015/10/jason-zweig-knowledge-project\">https://www.fs.blog/2015/10/jason-zweig-knowledge-project</a>.",
+      "text": "writer Jason Zweig noted: Jason Zweig, “Elevate Your Financial IQ: A Value Packed Discussion with Jason Zweig,” interview by Shane Parrish, The Knowledge Project, Farnam Street, audio, https://www.fs.blog/2015/10/jason-zweig-knowledge-project."
+    },
+    {
+      "id": "n10-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"13_5_The_Best_Way_to_Sta.xhtml#EndnotePhraseInText63\"><b>many ways to use implementation intentions</b></a><b>: </b>For the term <i>habit stacking</i>, I am indebted to S. J. Scott, who wrote a book by the same name. From what I understand, his concept is slightly different, but I like the term and thought it appropriate to use in this chapter. Previous writers such as Courtney Carver and Julien Smith have also used the term <i>habit stacking</i>, but in different contexts.",
+      "text": "many ways to use implementation intentions: For the term habit stacking, I am indebted to S. J. Scott, who wrote a book by the same name. From what I understand, his concept is slightly different, but I like the term and thought it appropriate to use in this chapter. Previous writers such as Courtney Carver and Julien Smith have also used the term habit stacking, but in different contexts."
+    },
+    {
+      "id": "n11-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"13_5_The_Best_Way_to_Sta.xhtml#EndnotePhraseInText64\"><b>The French philosopher Denis Diderot</b></a><b>: </b>“Denis Diderot,” <i>New World Encyclopedia</i>, <a href=\"http://www.newworldencyclopedia.org/entry/Denis_Diderot\">http://www.newworldencyclopedia.org/entry/Denis_Diderot</a>, last modified October 26, 2017.",
+      "text": "The French philosopher Denis Diderot: “Denis Diderot,” New World Encyclopedia, http://www.newworldencyclopedia.org/entry/Denis_Diderot, last modified October 26, 2017."
+    },
+    {
+      "id": "n12-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"13_5_The_Best_Way_to_Sta.xhtml#EndnotePhraseInText65\"><b>acquired a scarlet robe</b></a><b>:</b> <i>Encyclopædia Britannica</i>, vol. 8 (1911), s.v. “Denis Diderot.” Diderot’s scarlet robe is frequently described as a gift from a friend. However, I could find no original source claiming it was a gift nor any mention of the friend who supplied the robe. If you happen to know any historians specializing in robe acquisitions, feel free to point them my way so we can clarify the mystery of the source of Diderot’s famous scarlet robe.",
+      "text": "acquired a scarlet robe: Encyclopædia Britannica, vol. 8 (1911), s.v. “Denis Diderot.” Diderot’s scarlet robe is frequently described as a gift from a friend. However, I could find no original source claiming it was a gift nor any mention of the friend who supplied the robe. If you happen to know any historians specializing in robe acquisitions, feel free to point them my way so we can clarify the mystery of the source of Diderot’s famous scarlet robe."
+    },
+    {
+      "id": "n13-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"13_5_The_Best_Way_to_Sta.xhtml#EndnotePhraseInText66\"><b>“no more coordination, no more unity, no more beauty”</b></a><b>:</b> Denis Diderot, “Regrets for My Old Dressing Gown,” trans. Mitchell Abidor, 2005, <a href=\"https://www.marxists.org/reference/archive/diderot/1769/regrets.htm\">https://www.marxists.org/reference/archive/diderot/1769/regrets.htm</a>.",
+      "text": "“no more coordination, no more unity, no more beauty”: Denis Diderot, “Regrets for My Old Dressing Gown,” trans. Mitchell Abidor, 2005, https://www.marxists.org/reference/archive/diderot/1769/regrets.htm."
+    },
+    {
+      "id": "n14-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"13_5_The_Best_Way_to_Sta.xhtml#EndnotePhraseInText67\"><b>The Diderot Effect states</b></a><b>: </b>Juliet Schor, <i>The Overspent American: Why We Want What We Don’t Need</i> (New York: HarperPerennial, 1999).",
+      "text": "The Diderot Effect states: Juliet Schor, The Overspent American: Why We Want What We Don’t Need (New York: HarperPerennial, 1999)."
+    },
+    {
+      "id": "n15-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"13_5_The_Best_Way_to_Sta.xhtml#EndnotePhraseInText68\"><b>which was created by BJ Fogg</b></a><b>:</b> In this chapter, I used the term <i>habit stacking</i> to refer to linking a new habit to an old one. For this idea, I give credit to BJ Fogg. In his work, Fogg uses the term <i>anchoring</i> to describe this approach because your old habit acts as an “anchor” that keeps the new one in place. No matter what term you prefer, I believe it is a very effective strategy. You can learn more about Fogg’s work and his Tiny Habits Method at <a href=\"https://www.tinyhabits.com\">https://www.tinyhabits.com</a>.",
+      "text": "which was created by BJ Fogg: In this chapter, I used the term habit stacking to refer to linking a new habit to an old one. For this idea, I give credit to BJ Fogg. In his work, Fogg uses the term anchoring to describe this approach because your old habit acts as an “anchor” that keeps the new one in place. No matter what term you prefer, I believe it is a very effective strategy. You can learn more about Fogg’s work and his Tiny Habits Method at https://www.tinyhabits.com."
+    },
+    {
+      "id": "n16-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"13_5_The_Best_Way_to_Sta.xhtml#EndnotePhraseInText69\"><b>“One in, one out”</b></a><b>:</b> Dev Basu (@devbasu), “Have a one-in-one-out policy when buying things,” Twitter, February 11, 2018, <a href=\"https://twitter.com/devbasu/status/962778141965000704\">https://twitter.com/devbasu/status/962778141965000704</a>.",
+      "text": "“One in, one out”: Dev Basu (@devbasu), “Have a one-in-one-out policy when buying things,” Twitter, February 11, 2018, https://twitter.com/devbasu/status/962778141965000704."
+    },
+    {
+      "id": "f1-001",
+      "tag": "p",
+      "css_class": "xFootnote-Text",
+      "source_file": "OEBPS/xhtml/51_Footnote.xhtml",
+      "html": "<a href=\"13_5_The_Best_Way_to_Sta.xhtml#footnote-011-backlink\">*</a> In addition to her payment for the library, Catherine the Great asked Diderot to keep the books until she needed them and offered to pay him a yearly salary to act as her librarian.",
+      "text": "* In addition to her payment for the library, Catherine the Great asked Diderot to keep the books until she needed them and offered to pay him a yearly salary to act as her librarian."
+    },
+    {
+      "id": "f2-001",
+      "tag": "p",
+      "css_class": "xFootnote-Text",
+      "source_file": "OEBPS/xhtml/52_Footnote.xhtml",
+      "html": "<a href=\"13_5_The_Best_Way_to_Sta.xhtml#footnote-010-backlink\">*</a> Fogg refers to this strategy as the “Tiny Habits recipe,” but I'll call it the habit stacking formula throughout the book.",
+      "text": "* Fogg refers to this strategy as the “Tiny Habits recipe,” but I'll call it the habit stacking formula throughout the book."
+    },
+    {
+      "id": "f3-001",
+      "tag": "p",
+      "css_class": "xFootnote-Text",
+      "source_file": "OEBPS/xhtml/53_Footnote.xhtml",
+      "html": "<a href=\"13_5_The_Best_Way_to_Sta.xhtml#footnote-009-backlink\">*</a> If you’re looking for more examples and guidance, you can download a Habit Stacking template at <a href=\"http://atomichabits.com/habitstacking\">atomichabits.com/habitstacking</a>.",
+      "text": "* If you’re looking for more examples and guidance, you can download a Habit Stacking template at atomichabits.com/habitstacking."
+    }
+  ],
+  "body": [
+    {
+      "source_file": "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml",
+      "html": "<body id=\"x9780735211308_EPUB-11\" lang=\"en-US\">\n\t\t<div class=\"w100\">\n\t\t\t<img alt=\"\" class=\"w100\" src=\"../images/Revised_dots.jpg\">\n\t\t</div>\n\t\t<h2 class=\"x03-Chapter-Number\" id=\"_idParaDest-19\" data-block-id=\"b1-001\"><span id=\"page_69\" role=\"doc-pagebreak\" title=\"69\" data-epub-type=\"pagebreak\"></span>5</h2>\n\t\t<h2 class=\"x03-Chapter-Title\" id=\"_idParaDest-20\" data-block-id=\"b1-002\">The Best Way to Start a New Habit</h2>\n\t\t<p class=\"x03-CO-Body-Text\" data-block-id=\"b1-003\">I<span class=\"RunIn\">N 2001</span>, <span id=\"EndnotePhraseInText54\"></span><span class=\"RunIn\">RESEARCHERS </span>in Great Britain began working with 248 people to build better exercise habits over the course of two weeks. The subjects were divided into three groups.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-004\">The first group was the control group. They were simply asked to track how often they exercised.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-005\">The second group was the “motivation” group. They were asked not only to track their workouts but also to read some material on the benefits of exercise. The researchers also explained to the group how exercise could reduce the risk of coronary heart disease and improve heart health.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-006\">Finally, there was the third group. These subjects received the same presentation as the second group, which ensured that they had equal levels of motivation. However, they were also asked to formulate a plan for when and where they would exercise over the following week. Specifically, each member of the third group completed the following sentence: “During the next week, I will partake in at least 20 minutes of vigorous exercise on [DAY] at [TIME] in [PLACE].”</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-007\">In the first and second groups, 35 to 38 percent of people exercised <span id=\"page_70\" role=\"doc-pagebreak\" title=\"70\" data-epub-type=\"pagebreak\"></span>at least once per week. (Interestingly, the motivational presentation given to the second group seemed to have no meaningful impact on behavior.) But 91 percent of the third group exercised at least once per week—more than double the normal rate.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-008\">The sentence they filled out is what researchers refer to as an <i>implementation intention</i>, which is a plan you make beforehand about when and where to act. That is, how you <i>intend</i> to <i>implement</i> a particular habit.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-009\">The cues that can trigger a habit come in a wide range of forms—the feel of your phone buzzing in your pocket, the smell of chocolate chip cookies, the sound of ambulance sirens—but the two most common cues are time and location. Implementation intentions leverage both of these cues.</p>\n\t\t<p class=\"x06-Extract-First\" data-block-id=\"b1-010\">Broadly speaking, the format for creating an implementation intention is:</p>\n\t\t<p class=\"x06-Extract-Last\" data-block-id=\"b1-011\">“When situation X arises, I will perform response Y.”</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-012\">Hundreds of studies have shown that <span id=\"EndnotePhraseInText55\"></span>implementation intentions are effective for sticking to our goals, whether it’s <span id=\"EndnotePhraseInText56\"></span>writing down the exact time and date of when you will get a flu shot or <span id=\"EndnotePhraseInText57\"></span>recording the time of your colonoscopy appointment. They increase the odds that people will stick with habits like recycling, studying, going to sleep early, and stopping smoking.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-013\">Researchers have even found that <span id=\"EndnotePhraseInText58\"></span>voter turnout increases when people are forced to create implementation intentions by answering questions like: “What route are you taking to the polling station? At what time are you planning to go? What bus will get you there?” <span id=\"EndnotePhraseInText59\"></span>Other successful government programs have prompted citizens to make a clear plan to send taxes in on time or provided directions on when and where to pay late traffic bills.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-014\">The punch line is clear: <span id=\"EndnotePhraseInText60\"></span>people who make a specific plan for when <span id=\"page_71\" role=\"doc-pagebreak\" title=\"71\" data-epub-type=\"pagebreak\"></span>and where they will perform a new habit are more likely to follow through. Too many people try to change their habits without these basic details figured out. We tell ourselves, “I’m going to eat healthier” or “I’m going to write more,” but we never say when and where these habits are going to happen. We leave it up to chance and hope that we will “just remember to do it” or feel motivated at the right time. An implementation intention sweeps away foggy notions like “I want to work out more” or “I want to be more productive” or “I should vote” and transforms them into a concrete plan of action.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-015\">Many people think they lack motivation when what they really lack is clarity. It is not always obvious when and where to take action. Some people spend their entire lives waiting for the time to be right to make an improvement.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-016\">Once an implementation intention has been set, you don’t have to wait for inspiration to strike. <i>Do I write a chapter today or not? Do I meditate this morning or at lunch?</i> When the moment of action occurs, there is no need to make a decision. Simply follow your predetermined plan.</p>\n\t\t<p class=\"x06-Extract-First\" data-block-id=\"b1-017\">The simple way to apply this strategy to your habits is to fill out this sentence:</p>\n\t\t<p class=\"x06-Extract-Last\" data-block-id=\"b1-018\">I will [BEHAVIOR] at [TIME] in [LOCATION].</p>\n\t\t<ul>\n\t\t\t<li class=\"x07-List-Bulleted\">\n\t\t\t\t<p class=\"x07-List-Bulleted\" data-block-id=\"b1-019\">Meditation. I will meditate for one minute at 7 a.m. in my kitchen.</p>\n\t\t\t</li>\n\t\t\t<li class=\"x07-List-Bulleted\">\n\t\t\t\t<p class=\"x07-List-Bulleted\" data-block-id=\"b1-020\">Studying. I will study Spanish for twenty minutes at 6 p.m. in my bedroom.</p>\n\t\t\t</li>\n\t\t\t<li class=\"x07-List-Bulleted\">\n\t\t\t\t<p class=\"x07-List-Bulleted\" data-block-id=\"b1-021\">Exercise. I will exercise for one hour at 5 p.m. in my local gym.</p>\n\t\t\t</li>\n\t\t\t<li class=\"x07-List-Bulleted-Last\">\n\t\t\t\t<p class=\"x07-List-Bulleted-Last\" data-block-id=\"b1-022\">Marriage. I will make my partner a cup of tea at 8 a.m. in the kitchen.</p>\n\t\t\t</li>\n\t\t</ul>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-023\">If you aren’t sure when to start your habit, try the first day of the week, month, or year. People are more likely to take action at those <span id=\"page_72\" role=\"doc-pagebreak\" title=\"72\" data-epub-type=\"pagebreak\"></span>times because <span id=\"EndnotePhraseInText61\"></span>hope is usually higher. If we have hope, we have a reason to take action. A fresh start feels motivating.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-024\">There is another benefit to implementation intentions. Being specific about what you want and how you will achieve it helps you say no to things that derail progress, distract your attention, and pull you off course. We often say yes to little requests because we are not clear enough about what we need to be doing instead. When your dreams are vague, it’s easy to rationalize little exceptions all day long and never get around to the specific things you need to do to succeed.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-025\">Give your habits a time and a space to live in the world. The goal is to make the time and location so obvious that, with enough repetition, you get an urge to do the right thing at the right time, even if you can’t say why. As the <span id=\"EndnotePhraseInText62\"></span>writer Jason Zweig noted, “Obviously you’re never going to just work out without conscious thought. But like a dog salivating at a bell, maybe you start to get antsy around the time of day you normally work out.”</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-026\">There are <span id=\"EndnotePhraseInText63\"></span>many ways to use implementation intentions in your life and work. My favorite approach is one I learned from Stanford professor BJ Fogg and it is a strategy I refer to as <i>habit stacking</i>.</p>\n\t\t<h3 class=\"x05-Head-A\" data-block-id=\"b1-027\">HABIT STACKING: A SIMPLE PLAN TO OVERHAUL YOUR HABITS</h3>\n\t\t<p class=\"x04-Body-Text-FL\" data-block-id=\"b1-028\"><span id=\"EndnotePhraseInText64\"></span>The French philosopher Denis Diderot lived nearly his entire life in poverty, but that all changed one day in 1765.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-029\">Diderot’s daughter was about to be married and he could not afford to pay for the wedding. Despite his lack of wealth, Diderot was well known for his role as the co-founder and writer of <i>Encyclopédie</i>, one of the most comprehensive encyclopedias of the time. When Catherine the Great, the Empress of Russia, heard of Diderot’s financial troubles, her heart went out to him. She was a book lover and greatly enjoyed his encyclopedia. She offered to buy Diderot’s personal library for <span id=\"page_73\" role=\"doc-pagebreak\" title=\"73\" data-epub-type=\"pagebreak\"></span>£1,000—more than $150,000 today.<span id=\"footnote-011-backlink\"><a href=\"51_Footnote.xhtml#footnote_1\" role=\"doc-noteref\" data-epub-type=\"noteref\">*</a></span> Suddenly, Diderot had money to spare. With his new wealth, he not only paid for the wedding but also <span id=\"EndnotePhraseInText65\"></span>acquired a scarlet robe for himself.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-030\">Diderot’s scarlet robe was beautiful. So beautiful, in fact, that he immediately noticed how out of place it seemed when surrounded by his more common possessions. He wrote that there was “<span id=\"EndnotePhraseInText66\"></span>no more coordination, no more unity, no more beauty” between his elegant robe and the rest of his stuff.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-031\">Diderot soon felt the urge to upgrade his possessions. He replaced his rug with one from Damascus. He decorated his home with expensive sculptures. He bought a mirror to place above the mantel, and a better kitchen table. He tossed aside his old straw chair for a leather one. Like falling dominoes, one purchase led to the next.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-032\">Diderot’s behavior is not uncommon. In fact, the tendency for one purchase to lead to another one has a name: the Diderot Effect. <span id=\"EndnotePhraseInText67\"></span>The Diderot Effect states that obtaining a new possession often creates a spiral of consumption that leads to additional purchases.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-033\">You can spot this pattern everywhere. You buy a dress and have to get new shoes and earrings to match. You buy a couch and suddenly question the layout of your entire living room. You buy a toy for your child and soon find yourself purchasing all of the accessories that go with it. It’s a chain reaction of purchases.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-034\">Many human behaviors follow this cycle. You often decide what to do next based on what you have just finished doing. Going to the bathroom leads to washing and drying your hands, which reminds you that you need to put the dirty towels in the laundry, so you add laundry detergent to the shopping list, and so on. No behavior happens in isolation. Each action becomes a cue that triggers the next behavior.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-035\">Why is this important?</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-036\"><span id=\"page_74\" role=\"doc-pagebreak\" title=\"74\" data-epub-type=\"pagebreak\"></span>When it comes to building new habits, you can use the connectedness of behavior to your advantage. One of the best ways to build a new habit is to identify a current habit you already do each day and then stack your new behavior on top. This is called <i>habit stacking</i>.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-037\">Habit stacking is a special form of an implementation intention. Rather than pairing your new habit with a particular time and location, you pair it with a current habit. This method, <span id=\"EndnotePhraseInText68\"></span>which was created by BJ Fogg as part of his Tiny Habits program, can be used to design an obvious cue for nearly any habit.<span id=\"footnote-010-backlink\"><a href=\"52_Footnote.xhtml#footnote_2\" role=\"doc-noteref\" data-epub-type=\"noteref\">*</a></span></p>\n\t\t<p class=\"x06-Extract-First\" data-block-id=\"b1-038\">Fogg’s habit stacking formula is:</p>\n\t\t<p class=\"x06-Extract-Last\" data-block-id=\"b1-039\">“After I [CURRENT HABIT], I will [NEW HABIT].”</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-040\">For example:</p>\n\t\t<ul>\n\t\t\t<li class=\"x07-List-Bulleted-First\">\n\t\t\t\t<p class=\"x07-List-Bulleted-First\" data-block-id=\"b1-041\">Meditation. After I pour my cup of coffee each morning, I will meditate for one minute.</p>\n\t\t\t</li>\n\t\t\t<li class=\"x07-List-Bulleted\">\n\t\t\t\t<p class=\"x07-List-Bulleted\" data-block-id=\"b1-042\">Exercise. After I take off my work shoes, I will immediately change into my workout clothes.</p>\n\t\t\t</li>\n\t\t\t<li class=\"x07-List-Bulleted\">\n\t\t\t\t<p class=\"x07-List-Bulleted\" data-block-id=\"b1-043\">Gratitude. After I sit down to dinner, I will say one thing I’m grateful for that happened today.</p>\n\t\t\t</li>\n\t\t\t<li class=\"x07-List-Bulleted\">\n\t\t\t\t<p class=\"x07-List-Bulleted\" data-block-id=\"b1-044\">Marriage. After I get into bed at night, I will give my partner a kiss.</p>\n\t\t\t</li>\n\t\t\t<li class=\"x07-List-Bulleted-Last\">\n\t\t\t\t<p class=\"x07-List-Bulleted-Last\" data-block-id=\"b1-045\">Safety. After I put on my running shoes, I will text a friend or family member where I am running and how long it will take.</p>\n\t\t\t</li>\n\t\t</ul>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-046\">The key is to tie your desired behavior into something you already do each day. Once you have mastered this basic structure, you can begin to create larger stacks by chaining small habits together. This allows you to <span id=\"page_75\" role=\"doc-pagebreak\" title=\"75\" data-epub-type=\"pagebreak\"></span>take advantage of the natural momentum that comes from one behavior leading into the next—a positive version of the Diderot Effect.</p>\n\t\t<h3 class=\"x05-Head-A\" data-block-id=\"b1-047\">HABIT STACKING</h3>\n\t\t<figure>\n\t\t\t<div class=\"w80c\">\n\t\t\t\t<img alt=\"\" class=\"w100\" src=\"../images/007_HabitStacking.jpg\">\n\t\t\t</div>\n\t\t\t<figcaption>\n\t\t\t\t<p class=\"x12-Caption\" data-block-id=\"b1-048\">FIGURE 7: Habit stacking increases the likelihood that you’ll stick with a habit by stacking your new behavior on top of an old one. This process can be repeated to chain numerous habits together, each one acting as the cue for the next.</p>\n\t\t\t</figcaption>\n\t\t</figure>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-049\">Your morning routine habit stack might look like this:</p>\n\t\t<ol>\n\t\t\t<li class=\"x07-List-Numbered-First\">\n\t\t\t\t<p class=\"x07-List-Numbered-First\" data-block-id=\"b1-050\">After I pour my morning cup of coffee, I will meditate for sixty seconds.</p>\n\t\t\t</li>\n\t\t\t<li class=\"x07-List-Numbered\">\n\t\t\t\t<p class=\"x07-List-Numbered\" data-block-id=\"b1-051\">After I meditate for sixty seconds, I will write my to-do list for the day.</p>\n\t\t\t</li>\n\t\t\t<li class=\"x07-List-Numbered-Last\">\n\t\t\t\t<p class=\"x07-List-Numbered-Last\" data-block-id=\"b1-052\"><span id=\"page_76\" role=\"doc-pagebreak\" title=\"76\" data-epub-type=\"pagebreak\"></span>After I write my to-do list for the day, I will immediately begin my first task.</p>\n\t\t\t</li>\n\t\t</ol>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-053\">Or, consider this habit stack in the evening:</p>\n\t\t<ol>\n\t\t\t<li class=\"x07-List-Numbered-First\">\n\t\t\t\t<p class=\"x07-List-Numbered-First\" data-block-id=\"b1-054\">After I finish eating dinner, I will put my plate directly into the dishwasher.</p>\n\t\t\t</li>\n\t\t\t<li class=\"x07-List-Numbered\">\n\t\t\t\t<p class=\"x07-List-Numbered\" data-block-id=\"b1-055\">After I put my dishes away, I will immediately wipe down the counter.</p>\n\t\t\t</li>\n\t\t\t<li class=\"x07-List-Numbered-Last\">\n\t\t\t\t<p class=\"x07-List-Numbered-Last\" data-block-id=\"b1-056\">After I wipe down the counter, I will set out my coffee mug for tomorrow morning.</p>\n\t\t\t</li>\n\t\t</ol>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-057\">You can also insert new behaviors into the middle of your current routines. For example, you may already have a morning routine that looks like this: Wake up &gt; Make my bed &gt; Take a shower. Let’s say you want to develop the habit of reading more each night. You can expand your habit stack and try something like: Wake up &gt; Make my bed &gt; <i>Place a book on my pillow</i> &gt; Take a shower. Now, when you climb into bed each night, a book will be sitting there waiting for you to enjoy.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-058\">Overall, habit stacking allows you to create a set of simple rules that guide your future behavior. It’s like you always have a game plan for which action should come next. Once you get comfortable with this approach, you can develop general habit stacks to guide you whenever the situation is appropriate:</p>\n\t\t<ul>\n\t\t\t<li class=\"x07-List-Bulleted-First\">\n\t\t\t\t<p class=\"x07-List-Bulleted-First\" data-block-id=\"b1-059\">Exercise. When I see a set of stairs, I will take them instead of using the elevator.</p>\n\t\t\t</li>\n\t\t\t<li class=\"x07-List-Bulleted\">\n\t\t\t\t<p class=\"x07-List-Bulleted\" data-block-id=\"b1-060\">Social skills. When I walk into a party, I will introduce myself to someone I don’t know yet.</p>\n\t\t\t</li>\n\t\t\t<li class=\"x07-List-Bulleted\">\n\t\t\t\t<p class=\"x07-List-Bulleted\" data-block-id=\"b1-061\">Finances. When I want to buy something over $100, I will wait twenty-four hours before purchasing.</p>\n\t\t\t</li>\n\t\t\t<li class=\"x07-List-Bulleted\">\n\t\t\t\t<p class=\"x07-List-Bulleted\" data-block-id=\"b1-062\"><span id=\"page_77\" role=\"doc-pagebreak\" title=\"77\" data-epub-type=\"pagebreak\"></span>Healthy eating. When I serve myself a meal, I will always put veggies on my plate first.</p>\n\t\t\t</li>\n\t\t\t<li class=\"x07-List-Bulleted\">\n\t\t\t\t<p class=\"x07-List-Bulleted\" data-block-id=\"b1-063\">Minimalism. When I buy a new item, I will give something away. (“<span id=\"EndnotePhraseInText69\"></span>One in, one out.”)</p>\n\t\t\t</li>\n\t\t\t<li class=\"x07-List-Bulleted\">\n\t\t\t\t<p class=\"x07-List-Bulleted\" data-block-id=\"b1-064\">Mood. When the phone rings, I will take one deep breath and smile before answering.</p>\n\t\t\t</li>\n\t\t\t<li class=\"x07-List-Bulleted-Last\">\n\t\t\t\t<p class=\"x07-List-Bulleted-Last\" data-block-id=\"b1-065\">Forgetfulness. When I leave a public place, I will check the table and chairs to make sure I don’t leave anything behind.</p>\n\t\t\t</li>\n\t\t</ul>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-066\">No matter how you use this strategy, the secret to creating a successful habit stack is selecting the right cue to kick things off. Unlike an implementation intention, which specifically states the time and location for a given behavior, habit stacking implicitly has the time and location built into it. When and where you choose to insert a habit into your daily routine can make a big difference. If you’re trying to add meditation into your morning routine but mornings are chaotic and your kids keep running into the room, then that may be the wrong place and time. Consider when you are most likely to be successful. Don’t ask yourself to do a habit when you’re likely to be occupied with something else.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-067\">Your cue should also have the same frequency as your desired habit. If you want to do a habit every day, but you stack it on top of a habit that only happens on Mondays, that’s not a good choice.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-068\">One way to find the right trigger for your habit stack is by brainstorming a list of your current habits. You can use your Habits Scorecard from the last chapter as a starting point. Alternatively, you can create a list with two columns. In the first column, write down the habits you do each day without fail.<span id=\"footnote-009-backlink\"><a href=\"53_Footnote.xhtml#footnote_3\" role=\"doc-noteref\" data-epub-type=\"noteref\">*</a></span></p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-069\">For example:</p>\n\t\t<ul>\n\t\t\t<li class=\"x07-List-Bulleted-First\">\n\t\t\t\t<p class=\"x07-List-Bulleted-First\" data-block-id=\"b1-070\"><span id=\"page_78\" role=\"doc-pagebreak\" title=\"78\" data-epub-type=\"pagebreak\"></span>Get out of bed.</p>\n\t\t\t</li>\n\t\t\t<li class=\"x07-List-Bulleted\">\n\t\t\t\t<p class=\"x07-List-Bulleted\" data-block-id=\"b1-071\">Take a shower.</p>\n\t\t\t</li>\n\t\t\t<li class=\"x07-List-Bulleted\">\n\t\t\t\t<p class=\"x07-List-Bulleted\" data-block-id=\"b1-072\">Brush your teeth.</p>\n\t\t\t</li>\n\t\t\t<li class=\"x07-List-Bulleted\">\n\t\t\t\t<p class=\"x07-List-Bulleted\" data-block-id=\"b1-073\">Get dressed.</p>\n\t\t\t</li>\n\t\t\t<li class=\"x07-List-Bulleted\">\n\t\t\t\t<p class=\"x07-List-Bulleted\" data-block-id=\"b1-074\">Brew a cup of coffee.</p>\n\t\t\t</li>\n\t\t\t<li class=\"x07-List-Bulleted\">\n\t\t\t\t<p class=\"x07-List-Bulleted\" data-block-id=\"b1-075\">Eat breakfast.</p>\n\t\t\t</li>\n\t\t\t<li class=\"x07-List-Bulleted\">\n\t\t\t\t<p class=\"x07-List-Bulleted\" data-block-id=\"b1-076\">Take the kids to school.</p>\n\t\t\t</li>\n\t\t\t<li class=\"x07-List-Bulleted\">\n\t\t\t\t<p class=\"x07-List-Bulleted\" data-block-id=\"b1-077\">Start the work day.</p>\n\t\t\t</li>\n\t\t\t<li class=\"x07-List-Bulleted\">\n\t\t\t\t<p class=\"x07-List-Bulleted\" data-block-id=\"b1-078\">Eat lunch.</p>\n\t\t\t</li>\n\t\t\t<li class=\"x07-List-Bulleted\">\n\t\t\t\t<p class=\"x07-List-Bulleted\" data-block-id=\"b1-079\">End the work day.</p>\n\t\t\t</li>\n\t\t\t<li class=\"x07-List-Bulleted\">\n\t\t\t\t<p class=\"x07-List-Bulleted\" data-block-id=\"b1-080\">Change out of work clothes.</p>\n\t\t\t</li>\n\t\t\t<li class=\"x07-List-Bulleted\">\n\t\t\t\t<p class=\"x07-List-Bulleted\" data-block-id=\"b1-081\">Sit down for dinner.</p>\n\t\t\t</li>\n\t\t\t<li class=\"x07-List-Bulleted\">\n\t\t\t\t<p class=\"x07-List-Bulleted\" data-block-id=\"b1-082\">Turn off the lights.</p>\n\t\t\t</li>\n\t\t\t<li class=\"x07-List-Bulleted-Last\">\n\t\t\t\t<p class=\"x07-List-Bulleted-Last\" data-block-id=\"b1-083\">Get into bed.</p>\n\t\t\t</li>\n\t\t</ul>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-084\">Your list can be much longer, but you get the idea. In the second column, write down all of the things that happen to you each day without fail. For example:</p>\n\t\t<ul>\n\t\t\t<li class=\"x07-List-Bulleted-First\">\n\t\t\t\t<p class=\"x07-List-Bulleted-First\" data-block-id=\"b1-085\">The sun rises.</p>\n\t\t\t</li>\n\t\t\t<li class=\"x07-List-Bulleted\">\n\t\t\t\t<p class=\"x07-List-Bulleted\" data-block-id=\"b1-086\">You get a text message.</p>\n\t\t\t</li>\n\t\t\t<li class=\"x07-List-Bulleted\">\n\t\t\t\t<p class=\"x07-List-Bulleted\" data-block-id=\"b1-087\">The song you are listening to ends.</p>\n\t\t\t</li>\n\t\t\t<li class=\"x07-List-Bulleted-Last\">\n\t\t\t\t<p class=\"x07-List-Bulleted-Last\" data-block-id=\"b1-088\">The sun sets.</p>\n\t\t\t</li>\n\t\t</ul>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-089\">Armed with these two lists, you can begin searching for the best place to layer your new habit into your lifestyle.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-090\">Habit stacking works best when the cue is highly specific and immediately actionable. Many people select cues that are too vague. I made this mistake myself. When I wanted to start a push-up habit, my habit stack was “When I take a break for lunch, I will do ten push-ups.” At first glance, this sounded reasonable. But soon, I realized the trigger was unclear. Would I do my push-ups before I ate lunch? After I ate lunch? Where would I do them? After a few inconsistent days, I changed my habit stack to: “When I close my laptop for lunch, I will do ten push-ups next to my desk.” Ambiguity gone.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-091\">Habits like “read more” or “eat better” are worthy causes, but these goals do not provide instruction on how and when to act. Be specific and clear: After I close the door. After I brush my teeth. After I sit <span id=\"page_79\" role=\"doc-pagebreak\" title=\"79\" data-epub-type=\"pagebreak\"></span>down at the table. The specificity is important. The more tightly bound your new habit is to a specific cue, the better the odds are that you will notice when the time comes to act.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-092\">The 1st Law of Behavior Change is to <i>make it obvious.</i> Strategies like implementation intentions and habit stacking are among the most practical ways to create obvious cues for your habits and design a clear plan for when and where to take action.</p>\n\t\t<p class=\"x06-Chapter-Summary-Head\" data-block-id=\"b1-093\">Chapter Summary</p>\n\t\t<ul>\n\t\t\t<li class=\"x07-List-Bulleted\">\n\t\t\t\t<p class=\"x07-List-Bulleted\" data-block-id=\"b1-094\">The 1st Law of Behavior Change is <i>make it obvious</i>.</p>\n\t\t\t</li>\n\t\t\t<li class=\"x07-List-Bulleted\">\n\t\t\t\t<p class=\"x07-List-Bulleted\" data-block-id=\"b1-095\">The two most common cues are time and location.</p>\n\t\t\t</li>\n\t\t\t<li class=\"x07-List-Bulleted\">\n\t\t\t\t<p class=\"x07-List-Bulleted\" data-block-id=\"b1-096\">Creating an implementation intention is a strategy you can use to pair a new habit with a specific time and location.</p>\n\t\t\t</li>\n\t\t\t<li class=\"x07-List-Bulleted\">\n\t\t\t\t<p class=\"x07-List-Bulleted\" data-block-id=\"b1-097\">The implementation intention formula is: I will [BEHAVIOR] at [TIME] in [LOCATION].</p>\n\t\t\t</li>\n\t\t\t<li class=\"x07-List-Bulleted\">\n\t\t\t\t<p class=\"x07-List-Bulleted\" data-block-id=\"b1-098\">Habit stacking is a strategy you can use to pair a new habit with a current habit.</p>\n\t\t\t</li>\n\t\t\t<li class=\"x07-List-Bulleted-Last\">\n\t\t\t\t<p class=\"x07-List-Bulleted-Last\" data-block-id=\"b1-099\">The habit stacking formula is: After I [CURRENT HABIT], I will [NEW <span id=\"page_80\" role=\"doc-pagebreak\" title=\"80\" data-epub-type=\"pagebreak\"></span>HABIT].</p>\n\t\t\t</li>\n\t\t</ul>\n\t</body>\n"
+    }
+  ],
+  "endnotes": [
+    "<div><p class=\"x13-BM-Endnotes\" data-block-id=\"n1-001\"><a href=\"13_5_The_Best_Way_to_Sta.xhtml#EndnotePhraseInText54\"><b>researchers in Great Britain began working</b></a><b>:</b> Sarah Milne, Sheina Orbell, and Paschal Sheeran, “Combining Motivational and Volitional Interventions to Promote Exercise Participation: Protection Motivation Theory and Implementation Intentions,” <i>British Journal of Health Psychology</i> 7 (May 2002): 163–184.</p>\n\t\t</div>",
+    "<div><p class=\"x13-BM-Endnotes\" data-block-id=\"n2-001\"><a href=\"13_5_The_Best_Way_to_Sta.xhtml#EndnotePhraseInText55\"><b>implementation intentions are effective</b></a><b>:</b> Peter Gollwitzer and Paschal Sheeran, “Implementation Intentions and Goal Achievement: A Meta‐Analysis of Effects and Processes,” <i>Advances in Experimental Social Psychology</i> 38 (2006): 69–119.</p>\n\t\t</div>",
+    "<div><p class=\"x13-BM-Endnotes\" data-block-id=\"n3-001\"><a href=\"13_5_The_Best_Way_to_Sta.xhtml#EndnotePhraseInText56\"><b>writing down the exact time and date of when you will get a flu shot</b></a><b>:</b> Katherine L. Milkman, John Beshears, James J. Choi, David Laibson, and Brigitte C. Madrian, “Using Implementation Intentions Prompts to Enhance Influenza Vaccination Rates,” <i>Proceedings of the National Academy of Sciences</i> 108, no. 26 (June 2011): 10415–10420.</p>\n\t\t</div>",
+    "<div><p class=\"x13-BM-Endnotes\" data-block-id=\"n4-001\"><span id=\"page_279\" role=\"doc-pagebreak\" title=\"279\" data-epub-type=\"pagebreak\"></span><a href=\"13_5_The_Best_Way_to_Sta.xhtml#EndnotePhraseInText57\"><b>recording the time of your colonoscopy appointment</b></a><b>:</b> Katherine L. Milkman, John Beshears, James J. Choi, David Laibson, and Brigitte C. Madrian, “Planning Prompts as a Means of Increasing Preventive Screening Rates,” <i>Preventive Medicine</i> 56, no. 1 (January 2013): 92–93.</p>\n\t\t</div>",
+    "<div><p class=\"x13-BM-Endnotes\" data-block-id=\"n5-001\"><a href=\"13_5_The_Best_Way_to_Sta.xhtml#EndnotePhraseInText58\"><b>voter turnout increases</b></a><b>:</b> David W. Nickerson and Todd Rogers, “Do You Have a Voting Plan? Implementation Intentions, Voter Turnout, and Organic Plan Making,” <i>Psychological Science</i> 21, no. 2 (2010): 194–199.</p>\n\t\t</div>",
+    "<div><p class=\"x13-BM-Endnotes\" data-block-id=\"n6-001\"><a href=\"13_5_The_Best_Way_to_Sta.xhtml#EndnotePhraseInText59\"><b>Other successful government programs</b></a><b>: </b>“Policymakers around the World Are Embracing Behavioural Science,” <i>The Economist</i>, May 18, 2017, <a href=\"https://www.economist.com/news/international/21722163-experimental-iterative-data-driven-approach-gaining-ground-policymakers-around\">https://www.economist.com/news/international/21722163-experimental-iterative-data-driven-approach-gaining-ground-policymakers-around</a>.</p>\n\t\t</div>",
+    "<div><p class=\"x13-BM-Endnotes\" data-block-id=\"n7-001\"><a href=\"13_5_The_Best_Way_to_Sta.xhtml#EndnotePhraseInText60\"><b>people who make a specific plan for when and where</b></a><b>: </b>Edwin Locke and Gary Latham, “Building a Practically Useful Theory of Goal Setting and Task Motivation: A 35-Year Odyssey,” <i>American Psychologist</i> 57, no. 9 (2002): 705–717, doi:10.1037//0003–066x.57.9.705.</p>\n\t\t</div>",
+    "<div><p class=\"x13-BM-Endnotes\" data-block-id=\"n8-001\"><a href=\"13_5_The_Best_Way_to_Sta.xhtml#EndnotePhraseInText61\"><b>hope is usually higher</b></a><b>:</b> Hengchen Dai, Katherine L. Milkman, and Jason Riis, “The Fresh Start Effect: Temporal Landmarks Motivate Aspirational Behavior,” <i>PsycEXTRA Dataset</i>, 2014, doi:10.1037/e513702014–058.</p>\n\t\t</div>",
+    "<div><p class=\"x13-BM-Endnotes\" data-block-id=\"n9-001\"><a href=\"13_5_The_Best_Way_to_Sta.xhtml#EndnotePhraseInText62\"><b>writer Jason Zweig noted</b></a><b>: </b>Jason Zweig, “Elevate Your Financial IQ: A Value Packed Discussion with Jason Zweig,” interview by Shane Parrish, <i>The Knowledge Project</i>, Farnam Street, audio, <a href=\"https://www.fs.blog/2015/10/jason-zweig-knowledge-project\">https://www.fs.blog/2015/10/jason-zweig-knowledge-project</a>.</p>\n\t\t</div>",
+    "<div><p class=\"x13-BM-Endnotes\" data-block-id=\"n10-001\"><a href=\"13_5_The_Best_Way_to_Sta.xhtml#EndnotePhraseInText63\"><b>many ways to use implementation intentions</b></a><b>: </b>For the term <i>habit stacking</i>, I am indebted to S. J. Scott, who wrote a book by the same name. From what I understand, his concept is slightly different, but I like the term and thought it appropriate to use in this chapter. Previous writers such as Courtney Carver and Julien Smith have also used the term <i>habit stacking</i>, but in different contexts.</p>\n\t\t</div>",
+    "<div><p class=\"x13-BM-Endnotes\" data-block-id=\"n11-001\"><a href=\"13_5_The_Best_Way_to_Sta.xhtml#EndnotePhraseInText64\"><b>The French philosopher Denis Diderot</b></a><b>: </b>“Denis Diderot,” <i>New World Encyclopedia</i>, <a href=\"http://www.newworldencyclopedia.org/entry/Denis_Diderot\">http://www.newworldencyclopedia.org/entry/Denis_Diderot</a>, last modified October 26, 2017.</p>\n\t\t</div>",
+    "<div><p class=\"x13-BM-Endnotes\" data-block-id=\"n12-001\"><a href=\"13_5_The_Best_Way_to_Sta.xhtml#EndnotePhraseInText65\"><b>acquired a scarlet robe</b></a><b>:</b> <i>Encyclopædia Britannica</i>, vol. 8 (1911), s.v. “Denis Diderot.” Diderot’s scarlet robe is frequently described as a gift from a friend. However, I could find no original source claiming it was a gift nor any mention of the friend who supplied the robe. If you happen to know any historians specializing in robe acquisitions, feel free to point them my way so we can clarify the mystery of the source of Diderot’s famous scarlet robe.</p>\n\t\t</div>",
+    "<div><p class=\"x13-BM-Endnotes\" data-block-id=\"n13-001\"><a href=\"13_5_The_Best_Way_to_Sta.xhtml#EndnotePhraseInText66\"><b>“no more coordination, no more unity, no more beauty”</b></a><b>:</b> Denis Diderot, “Regrets for My Old Dressing Gown,” trans. Mitchell Abidor, 2005, <a href=\"https://www.marxists.org/reference/archive/diderot/1769/regrets.htm\">https://www.marxists.org/reference/archive/diderot/1769/regrets.htm</a>.</p>\n\t\t</div>",
+    "<div><p class=\"x13-BM-Endnotes\" data-block-id=\"n14-001\"><a href=\"13_5_The_Best_Way_to_Sta.xhtml#EndnotePhraseInText67\"><b>The Diderot Effect states</b></a><b>: </b>Juliet Schor, <i>The Overspent American: Why We Want What We Don’t Need</i> (New York: HarperPerennial, 1999).</p>\n\t\t</div>",
+    "<div><p class=\"x13-BM-Endnotes\" data-block-id=\"n15-001\"><a href=\"13_5_The_Best_Way_to_Sta.xhtml#EndnotePhraseInText68\"><b>which was created by BJ Fogg</b></a><b>:</b> In this chapter, I used the term <i>habit stacking</i> to refer to linking a new habit to an old one. For this idea, I give credit to BJ Fogg. In his work, Fogg uses the term <i>anchoring</i> to describe this approach because your old habit acts as an “anchor” that keeps the new one in place. No matter what term you prefer, I believe it is a very effective strategy. You can learn more about Fogg’s work and his Tiny Habits Method at <a href=\"https://www.tinyhabits.com\">https://www.tinyhabits.com</a>.</p>\n\t\t</div>",
+    "<div><p class=\"x13-BM-Endnotes\" data-block-id=\"n16-001\"><span id=\"page_280\" role=\"doc-pagebreak\" title=\"280\" data-epub-type=\"pagebreak\"></span><a href=\"13_5_The_Best_Way_to_Sta.xhtml#EndnotePhraseInText69\"><b>“One in, one out”</b></a><b>:</b> Dev Basu (@devbasu), “Have a one-in-one-out policy when buying things,” Twitter, February 11, 2018, <a href=\"https://twitter.com/devbasu/status/962778141965000704\">https://twitter.com/devbasu/status/962778141965000704</a>.</p>\n\t\t</div>"
+  ],
+  "footnotes": [
+    {
+      "source_file": "OEBPS/xhtml/51_Footnote.xhtml",
+      "html": "<body lang=\"en-US\">\n\t\t<div class=\"footnote\" id=\"footnote_1\" role=\"doc-footnote\" data-epub-type=\"footnote\">\n\t\t\t<p class=\"xFootnote-Text\" data-block-id=\"f1-001\"><a href=\"13_5_The_Best_Way_to_Sta.xhtml#footnote-011-backlink\">*</a> In addition to her payment for the library, Catherine the Great asked Diderot to keep the books until she needed them and offered to pay him a yearly salary to act as her librarian.</p>\n\t\t</div>\n\t</body>\n"
+    },
+    {
+      "source_file": "OEBPS/xhtml/52_Footnote.xhtml",
+      "html": "<body lang=\"en-US\">\n\t\t<div class=\"footnote\" id=\"footnote_2\" role=\"doc-footnote\" data-epub-type=\"footnote\">\n\t\t\t<p class=\"xFootnote-Text\" data-block-id=\"f2-001\"><a href=\"13_5_The_Best_Way_to_Sta.xhtml#footnote-010-backlink\">*</a> Fogg refers to this strategy as the “Tiny Habits recipe,” but I'll call it the habit stacking formula throughout the book.</p>\n\t\t</div>\n\t</body>\n"
+    },
+    {
+      "source_file": "OEBPS/xhtml/53_Footnote.xhtml",
+      "html": "<body lang=\"en-US\">\n\t\t<div class=\"footnote\" id=\"footnote_3\" role=\"doc-footnote\" data-epub-type=\"footnote\">\n\t\t\t<p class=\"xFootnote-Text\" data-block-id=\"f3-001\"><a href=\"13_5_The_Best_Way_to_Sta.xhtml#footnote-009-backlink\">*</a> If you’re looking for more examples and guidance, you can download a Habit Stacking template at <a href=\"http://atomichabits.com/habitstacking\">atomichabits.com/habitstacking</a>.</p>\n\t\t</div>\n\t</body>\n"
+    }
+  ],
+  "images": [
+    "OEBPS/images/Revised_dots.jpg",
+    "OEBPS/images/007_HabitStacking.jpg"
+  ]
+}

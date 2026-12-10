@@ -26,5 +26,9 @@
   "006_HabitLoop.jpg": {
     "path": "assets/chapter-3/figure-6.svg",
     "alt": "习惯循环：提示、渴望、反应、奖赏按顺时针方向反复循环。"
+  },
+  "007_HabitStacking.jpg": {
+    "path": "assets/chapter-5/figure-7.svg",
+    "alt": "习惯叠加：每个习惯依次经过提示、渴望、反应、奖赏，上一个习惯的奖赏成为下一个习惯的提示；四个习惯依次连接。"
   }
 }
