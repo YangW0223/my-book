@@ -35,7 +35,7 @@
   const mobile = window.matchMedia('(max-width: 900px)');
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   const storageKey = 'conversationally-speaking:nav-collapsed';
-  const background = Array.from(document.querySelectorAll('main.main, .reader-topbar, #reader-return-hint, #reader-toast, #reader-end-actions'))
+  const background = Array.from(document.querySelectorAll('main.main, .reader-topbar, #reader-settings-panel, #reader-return-hint, #reader-toast, #reader-end-actions'))
     .filter(element => !nav.contains(element));
   const initialInert = new Map(background.map(element => [element, element.inert]));
 
@@ -150,10 +150,9 @@
     }
     body.classList.toggle('nav-open', drawerOpen);
     body.classList.toggle('nav-collapsed', !mobile.matches && desktopCollapsed);
-    const toolsOpen = body.classList.contains('reader-tools-open');
-    nav.inert = !expanded || toolsOpen;
+    nav.inert = !expanded;
     background.forEach(element => {
-      element.inert = drawerOpen || toolsOpen ? true : initialInert.get(element);
+      element.inert = drawerOpen ? true : initialInert.get(element);
     });
     if (toggle) {
       toggle.setAttribute('aria-expanded', String(expanded));
@@ -409,7 +408,8 @@
   document.addEventListener('keydown', () => { focusRequestVersion += 1; }, { capture: true });
 
   document.addEventListener('keydown', event => {
-    if (event.defaultPrevented || event.isComposing || document.getElementById('reader-tools-dialog')?.open) return;
+    if (event.defaultPrevented || event.isComposing) return;
+    if (event.key === 'Escape' && body.classList.contains('reader-settings-open') && !mobileOpen) return;
     if (event.key === '/' && !event.metaKey && !event.ctrlKey && !event.altKey && !event.shiftKey && !editable(event.target)) {
       event.preventDefault();
       openSidebar(true);
@@ -467,7 +467,6 @@
   if (article && 'ResizeObserver' in window) new ResizeObserver(scheduleReadingUpdate).observe(article);
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(scheduleReadingUpdate);
 
-  window.addEventListener('reader:tools-closed', renderSidebar);
   renderTree();
   renderSidebar();
   scheduleReadingUpdate();
@@ -825,9 +824,9 @@
   }
 
   const body = document.body;
-  const dialog = document.getElementById('reader-tools-dialog');
+  const settingsPanel = document.getElementById('reader-settings-panel');
   const tree = document.getElementById('book-nav-tree');
-  if (!body || !dialog || !tree) return;
+  if (!body || !settingsPanel || !tree) return;
   const article = document.querySelector('article.reader');
   const catalogue = Array.from(tree.querySelectorAll('.book-chapter')).map(item => ({
     id: item.dataset.chapterId,
@@ -851,15 +850,22 @@
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   const storageKey = 'conversationally-speaking:reader:v1';
   const systemTheme = window.matchMedia('(prefers-color-scheme: dark)');
-  const tabs = Array.from(dialog.querySelectorAll('[data-reader-tab]'));
+  const compactSettings = window.matchMedia('(max-width: 1200px)');
+  const settingsTabs = Array.from(settingsPanel.querySelectorAll('[data-reader-settings-tab]'));
+  const topbar = document.querySelector('.reader-topbar');
+  const root = document.documentElement;
+  const originalScrollPadding = root.style.getPropertyValue('scroll-padding-top');
+  const originalScrollPaddingPriority = root.style.getPropertyPriority('scroll-padding-top');
   const editor = document.getElementById('reader-bookmark-editor');
-  const editorHome = editor.parentElement;
+  const editorHome = editor?.parentElement;
   const nameInput = document.getElementById('reader-bookmark-name');
   const bookmarkList = document.getElementById('reader-bookmark-list');
+  const bookmarkSearch = document.getElementById('reader-bookmark-search');
+  const bookmarkChapter = document.getElementById('reader-bookmark-chapter');
+  const bookmarkSort = document.getElementById('reader-bookmark-sort');
   const importFile = document.getElementById('reader-import-file');
   let opener = null;
-  let selectedPanel = 'settings';
-  let modalInert = [];
+  let settingsResizeFrame = 0;
   let editingBookmarkId = '';
   let pendingImport = null;
   let pendingClear = '';
@@ -895,17 +901,18 @@
     return chapter.sections.find(section => section.id === id)?.title || '本章开篇';
   }
 
-  function notify(message, undo) {
+  function notify(message, undo, actionLabel = '撤销') {
     window.clearTimeout(notifyTimer);
     const outside = document.getElementById('reader-toast');
-    const inside = document.getElementById('reader-dialog-status');
-    outside.hidden = true;
-    inside.hidden = true;
+    const inside = document.getElementById('reader-page-status');
+    if (outside) outside.hidden = true;
+    if (inside) inside.hidden = true;
     if (returnHint) returnHint.hidden = true;
-    const target = dialog.open ? inside : outside;
+    const target = outside || inside;
+    if (!target) return;
     target.replaceChildren(make('span', '', message));
     if (undo) {
-      const button = make('button', 'reader-button', '撤销');
+      const button = make('button', 'reader-button', actionLabel);
       button.type = 'button';
       button.addEventListener('click', () => {
         window.clearTimeout(notifyTimer);
@@ -921,8 +928,10 @@
   function reportMutation(result, successMessage, undo) {
     renderPersonalState();
     renderStorageStatus();
+    setupPersonalNavigation();
     const saved = result && result.saved;
-    notify(saved ? successMessage : successMessage.replace(/已保存|已添加|已删除|已清除|已恢复|已更新|已合并/g, '已在本页应用') + '；尚未保存到浏览器，请导出备份。', undo);
+    if (saved) notify(successMessage, undo);
+    else notify('操作已在本页应用；当前浏览器无法保存，离开前请导出记录。', exportReadingData, '导出记录');
     return Boolean(saved);
   }
 
@@ -937,19 +946,13 @@
     else body.style.setProperty('--reader-user-font-size', preferences.fontSize + 'px');
     if (preferences.lineHeight === 'default') body.style.removeProperty('--reader-user-line-height');
     else body.style.setProperty('--reader-user-line-height', preferences.lineHeight === 'compact' ? '1.65' : '2.1');
-    dialog.querySelectorAll('[data-reader-preference]').forEach(button => {
+    settingsPanel.querySelectorAll('[data-reader-preference]').forEach(button => {
       button.setAttribute('aria-pressed', String(preferences[button.dataset.readerPreference] === button.dataset.value));
     });
   }
 
   function applyPreferencesPreservingPosition() {
-    const before = capturePosition();
-    const headerY = sectionTargets.length && window.scrollY < Math.max(0, geometry(sectionTargets[0])) ? window.scrollY : null;
-    const ticket = interactionVersion;
-    applyPreferences();
-    requestAnimationFrame(() => {
-      if (ticket === interactionVersion) restorePosition(before, false, headerY);
-    });
+    preserveReadingLayout(applyPreferences);
   }
 
   function renderPersonalState() {
@@ -1057,6 +1060,7 @@
   function renderStorageStatus() {
     const status = store.status();
     const element = document.getElementById('reader-storage-status');
+    if (!element) return;
     element.textContent = status.persistent ? '记录保存在此浏览器，不会上传。' : (status.message || '当前无法持久保存，记录仅在本次页面中有效。');
     if (location.protocol === 'file:') element.textContent += ' 本地 HTML 的记录可能按文件分开保存；需要跨章节共用记录时，请使用网站地址。';
     element.dataset.state = status.persistent ? 'saved' : 'unsaved';
@@ -1064,21 +1068,20 @@
     document.getElementById('reader-last-export').textContent = lastExport ? '最近导出：' + isoDate(lastExport) : '尚未导出备份。建议在积累书签后保存一份。';
   }
 
-  function updateBookmarkContext() {
-    const wrapper = dialog.querySelector('.reader-bookmark-current');
-    wrapper.hidden = !current;
-    if (!current) return;
-    const record = capturePosition();
-    document.getElementById('reader-bookmark-context').textContent = current.label + ' · ' + sectionName(current, record.sectionId);
-    const existing = store.snapshot().bookmarks.some(bookmark => bookmark.chapterId === current.id && bookmark.sectionId === record.sectionId);
-    document.getElementById('reader-add-bookmark').textContent = existing ? '当前小节已收藏' : '收藏当前小节';
-  }
-
   function renderBookmarks() {
+    if (!bookmarkList) return;
     stopEditingBookmark();
-    updateBookmarkContext();
-    const bookmarks = store.snapshot().bookmarks;
-    const order = document.getElementById('reader-bookmark-sort').value;
+    const allBookmarks = store.snapshot().bookmarks;
+    const normalize = value => String(value || '').normalize('NFKC').toLocaleLowerCase().replace(/\s+/g, ' ').trim();
+    const query = normalize(bookmarkSearch.value).split(' ').filter(Boolean);
+    const chapterFilter = bookmarkChapter.value;
+    const bookmarks = allBookmarks.filter(bookmark => {
+      if (chapterFilter !== 'all' && bookmark.chapterId !== chapterFilter) return false;
+      const chapter = chapterMap.get(bookmark.chapterId);
+      const text = normalize([bookmark.title, chapter.label, chapter.title, sectionName(chapter, bookmark.sectionId)].join(' '));
+      return query.every(word => text.includes(word));
+    });
+    const order = bookmarkSort.value;
     const chapterOrder = new Map(catalogue.map((chapter, index) => [chapter.id, index]));
     bookmarks.sort((left, right) => {
       if (order === 'recent') return right.createdAt - left.createdAt;
@@ -1108,63 +1111,85 @@
       item.append(link, meta, actions);
       bookmarkList.append(item);
     });
-    document.getElementById('reader-bookmark-count').textContent = bookmarks.length + ' 条书签';
-    document.getElementById('reader-bookmark-empty').hidden = bookmarks.length > 0;
+    document.getElementById('reader-bookmark-count').textContent = query.length || chapterFilter !== 'all' ? `找到 ${bookmarks.length} / ${allBookmarks.length} 条书签` : allBookmarks.length + ' 条书签';
+    document.getElementById('reader-bookmark-empty').hidden = allBookmarks.length > 0;
+    document.getElementById('reader-bookmark-no-results').hidden = allBookmarks.length === 0 || bookmarks.length > 0;
+    document.getElementById('reader-bookmark-search-clear').hidden = !bookmarkSearch.value;
   }
 
-  function selectPanel(name, moveFocus = false) {
-    if (!['settings', 'bookmarks', 'data'].includes(name)) return;
-    selectedPanel = name;
-    tabs.forEach(button => {
-      const selected = button.dataset.readerTab === name;
-      button.setAttribute('aria-selected', String(selected));
-      button.tabIndex = selected ? 0 : -1;
-      document.getElementById(button.getAttribute('aria-controls')).hidden = !selected;
-      if (selected && moveFocus) focus(button);
+  function updateReadingInsets() {
+    const topbarHeight = topbar && getComputedStyle(topbar).position === 'sticky' ? Math.ceil(topbar.getBoundingClientRect().height) : 0;
+    root.style.setProperty('--reader-topbar-height', topbarHeight + 'px');
+    if (!settingsPanel.hidden && compactSettings.matches) {
+      root.style.setProperty('scroll-padding-top', (topbarHeight + Math.ceil(settingsPanel.getBoundingClientRect().height) + 12) + 'px');
+    } else if (originalScrollPadding) {
+      root.style.setProperty('scroll-padding-top', originalScrollPadding, originalScrollPaddingPriority);
+    } else {
+      root.style.removeProperty('scroll-padding-top');
+    }
+  }
+
+  function preserveReadingLayout(change) {
+    const position = capturePosition();
+    const headerY = sectionTargets.length && window.scrollY < Math.max(0, geometry(sectionTargets[0])) ? window.scrollY : null;
+    change();
+    updateReadingInsets();
+    // Reflow synchronously so leaving the page never records an intermediate layout.
+    restorePosition(position, false, headerY);
+    updateQuickBookmark();
+  }
+
+  function selectSettingsCategory(name) {
+    if (!['theme', 'size', 'layout'].includes(name)) return;
+    preserveReadingLayout(() => {
+      settingsPanel.dataset.activeSettings = name;
+      settingsTabs.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.readerSettingsTab === name)));
     });
-    document.getElementById('reader-dialog-status').hidden = true;
-    if (name === 'bookmarks') renderBookmarks();
-    if (name === 'data') renderStorageStatus();
   }
 
-  function openTools(name, trigger) {
-    if (!dialog.open) {
-      interactionVersion += 1;
-      restorePending = false;
+  function setSettingsOpen(open, trigger, returnFocus = true) {
+    if (open === !settingsPanel.hidden) return;
+    interactionVersion += 1;
+    restorePending = false;
+    if (open) {
       savePosition();
       opener = trigger || document.activeElement;
       if (body.classList.contains('nav-open')) document.getElementById('book-nav-close').click();
-      if (returnHint) returnHint.hidden = true;
-      document.getElementById('reader-toast').hidden = true;
-      body.classList.add('reader-tools-open');
-      modalInert = Array.from(body.children).filter(element => element !== dialog && !['SCRIPT', 'STYLE'].includes(element.tagName)).map(element => ({ element, inert: element.inert }));
-      modalInert.forEach(({ element }) => { element.inert = true; });
-      if (typeof dialog.showModal === 'function') dialog.showModal();
-      else {
-        dialog.setAttribute('open', '');
-        dialog.setAttribute('role', 'dialog');
-        dialog.setAttribute('aria-modal', 'true');
-      }
     }
-    selectPanel(name);
-    focus(tabs.find(button => button.dataset.readerTab === name));
-  }
-
-  function closeTools(returnFocus = true) {
-    if (!dialog.open) return;
-    if (typeof dialog.close === 'function') dialog.close();
-    else dialog.removeAttribute('open');
-    body.classList.remove('reader-tools-open');
-    modalInert.forEach(({ element, inert }) => { element.inert = inert; });
-    modalInert = [];
-    window.dispatchEvent(new Event('reader:tools-closed'));
-    stopEditingBookmark();
-    cancelImport();
-    cancelClear();
-    if (returnFocus) {
+    preserveReadingLayout(() => {
+      settingsPanel.hidden = !open;
+      body.classList.toggle('reader-settings-open', open);
+      document.querySelectorAll('[data-reader-open="settings"]').forEach(button => {
+        button.setAttribute('aria-expanded', String(open));
+        button.setAttribute('aria-label', open ? '收起阅读设置' : '打开阅读设置');
+      });
+    });
+    if (returnHint) returnHint.hidden = true;
+    if (open) {
+      focus(compactSettings.matches ? settingsTabs.find(button => button.getAttribute('aria-pressed') === 'true') : settingsPanel.querySelector('[data-reader-settings-close]'));
+    } else if (returnFocus) {
       const usable = opener && !opener.closest('[hidden], [inert]') && opener.getClientRects().length;
       focus(usable ? opener : document.querySelector('.reader-tools-toggle'));
     }
+  }
+
+  function setupPersonalNavigation() {
+    const requested = new URL(location.href).searchParams.get('from');
+    const origin = requested === 'index' || chapterMap.has(requested) ? requested : 'index';
+    const from = current ? current.id : body.dataset.readerCurrent === 'index' ? 'index' : origin;
+    document.querySelectorAll('[data-reader-page]').forEach(link => {
+      const file = link.dataset.readerPage === 'bookmarks' ? './bookmarks.html' : './reading-data.html';
+      link.setAttribute('href', file + '?from=' + encodeURIComponent(from));
+      if (link.dataset.readerPage === body.dataset.readerCurrent) link.setAttribute('aria-current', 'page');
+    });
+    const back = document.getElementById('reader-personal-back');
+    if (!back) return;
+    const chapter = chapterMap.get(origin);
+    if (!chapter) { back.href = './index.html'; back.textContent = '返回全书目录'; return; }
+    const saved = store.snapshot().progress[chapter.id];
+    back.href = chapter.href + (saved ? '?reader-resume=1#' + encodeURIComponent(saved.sectionId) : '');
+    back.textContent = '返回阅读 · ' + chapter.label;
+    back.setAttribute('aria-label', '返回阅读：' + chapter.label + ' · ' + chapter.title);
   }
 
   function geometry(section) {
@@ -1222,10 +1247,10 @@
     if (returnHint) returnHint.hidden = true;
   }
 
-  function savePosition(force = false) {
+  function savePosition(force = false, allowDrawer = false) {
     window.clearTimeout(saveTimer);
     saveTimer = 0;
-    if (!current || !article || (!force && !progressDirty) || restorePending || dialog.open || body.classList.contains('nav-open')) return;
+    if (!current || !article || (!force && !progressDirty) || restorePending || (!allowDrawer && body.classList.contains('nav-open'))) return;
     const position = capturePosition();
     const signature = JSON.stringify([position.sectionId, Math.round(position.sectionFraction * 10000), position.percent]);
     progressDirty = false;
@@ -1235,19 +1260,19 @@
     renderPersonalState();
     if (!result.saved && !warnedAboutStorage) {
       warnedAboutStorage = true;
-      notify('当前无法保存阅读记录。可在阅读工具中导出本次记录。');
+      notify('当前浏览器无法保存阅读记录，离开前可直接导出本次记录。', exportReadingData, '导出记录');
     }
   }
 
   function scheduleSave() {
-    if (!current || !readingEngaged || restorePending || dialog.open || body.classList.contains('nav-open') || document.visibilityState !== 'visible' || performance.now() < suppressScrollUntil) return;
+    if (!current || !readingEngaged || restorePending || body.classList.contains('nav-open') || document.visibilityState !== 'visible' || performance.now() < suppressScrollUntil) return;
     progressDirty = true;
     window.clearTimeout(saveTimer);
     saveTimer = window.setTimeout(() => savePosition(), 1200);
   }
 
   function engage(event) {
-    if (!current || dialog.open || body.classList.contains('nav-open') || event.target?.closest?.('input, textarea, select, button, .book-nav, .reader-topbar, #reader-return-hint, #reader-end-actions, [contenteditable="true"]')) return;
+    if (!current || body.classList.contains('nav-open') || event.target?.closest?.('input, textarea, select, button, .book-nav, .reader-topbar, #reader-settings-panel, #reader-return-hint, #reader-end-actions, [contenteditable="true"]')) return;
     interactionVersion += 1;
     readingEngaged = true;
   }
@@ -1277,7 +1302,7 @@
     const ticket = interactionVersion;
     const finish = () => requestAnimationFrame(() => requestAnimationFrame(() => {
       restorePending = false;
-      if (interactionVersion === ticket && !dialog.open && !body.classList.contains('nav-open')) restorePosition(savedAtOpen);
+      if (interactionVersion === ticket && !body.classList.contains('nav-open')) restorePosition(savedAtOpen);
     }));
     if (document.readyState === 'complete') finish();
     else window.addEventListener('load', finish, { once: true });
@@ -1287,7 +1312,7 @@
     if (!current) { notify('请先打开一个章节，再收藏当前小节。'); return; }
     const position = capturePosition();
     const result = store.addBookmark(current.id, position.sectionId, sectionName(current, position.sectionId));
-    if (dialog.open && selectedPanel === 'bookmarks') renderBookmarks();
+    renderBookmarks();
     reportMutation(result, result.duplicate ? '这个小节已在书签中。' : '已添加书签。');
   }
 
@@ -1299,12 +1324,13 @@
     const result = store.removeBookmark(existing.id);
     reportMutation(result, '已取消收藏当前小节。', () => {
       const restored = store.restoreBookmark(existing);
-      if (dialog.open && selectedPanel === 'bookmarks') renderBookmarks();
+      renderBookmarks();
       reportMutation(restored, '已恢复书签。');
     });
   }
 
   function stopEditingBookmark() {
+    if (!editor) return;
     editor.hidden = true;
     editingBookmarkId = '';
     if (editor.parentElement !== editorHome) editorHome.append(editor);
@@ -1313,29 +1339,44 @@
   function focusBookmarkAction(id, action = 'rename-bookmark') {
     const item = Array.from(bookmarkList.children).find(element => element.dataset.bookmarkId === id);
     const control = item?.querySelector('[data-reader-action="' + action + '"]');
-    focus(control || document.getElementById('reader-tab-bookmarks'));
-    if (control) revealInPanel(control);
+    focus(control || bookmarkSearch);
+    if (control) revealOnPage(control);
   }
 
-  function revealInPanel(element) {
-    const panel = element.closest('.reader-tool-panel');
-    if (!panel) return;
+  function revealOnPage(element) {
     const rect = element.getBoundingClientRect();
-    const bounds = panel.getBoundingClientRect();
-    if (rect.top < bounds.top + 12) panel.scrollTop -= bounds.top + 12 - rect.top;
-    else if (rect.bottom > bounds.bottom - 12) panel.scrollTop += rect.bottom - bounds.bottom + 12;
+    const padding = parseFloat(getComputedStyle(root).scrollPaddingTop) || 12;
+    if (rect.top < padding || rect.bottom > innerHeight - 24) element.scrollIntoView({ block: 'nearest', behavior: reducedMotion.matches ? 'instant' : 'auto' });
   }
 
   function cancelImport() {
     pendingImport = null;
     importVersion += 1;
-    document.getElementById('reader-import-preview').hidden = true;
-    importFile.value = '';
+    const preview = document.getElementById('reader-import-preview');
+    if (preview) preview.hidden = true;
+    if (importFile) importFile.value = '';
   }
 
   function cancelClear() {
     pendingClear = '';
-    document.getElementById('reader-data-confirm').hidden = true;
+    const confirmation = document.getElementById('reader-data-confirm');
+    if (confirmation) confirmation.hidden = true;
+  }
+
+  function exportReadingData() {
+    savePosition();
+    const backup = store.exportData();
+    const blob = new Blob([JSON.stringify(backup, null, 2)], { type: 'application/json;charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    const link = make('a');
+    link.href = url;
+    link.download = 'conversationally-speaking-reading-' + new Date().toISOString().slice(0, 10) + '.json';
+    body.append(link);
+    link.click();
+    link.remove();
+    window.setTimeout(() => URL.revokeObjectURL(url), 30000);
+    renderStorageStatus();
+    notify('已生成备份文件，请保存浏览器下载的 JSON。');
   }
 
   document.addEventListener('click', event => {
@@ -1347,27 +1388,19 @@
       return;
     }
     const openButton = event.target.closest('[data-reader-open]');
-    if (openButton) { openTools(openButton.dataset.readerOpen, openButton); return; }
-    const tab = event.target.closest('[data-reader-tab]');
-    if (tab) { selectPanel(tab.dataset.readerTab); return; }
-    if (event.target.closest('[data-reader-close]')) { closeTools(); return; }
-    const bookmarkLink = event.target.closest('[data-reader-bookmark-link]');
-    if (bookmarkLink && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey && event.button === 0) {
-      closeTools(false);
-      readingEngaged = true;
-      interactionVersion += 1;
-      const destination = new URL(bookmarkLink.href, location.href);
-      if (destination.pathname === location.pathname) {
-        const target = document.getElementById(decodeURIComponent(destination.hash.slice(1)));
-        if (target) {
-          const hadTabindex = target.hasAttribute('tabindex');
-          if (!hadTabindex) {
-            target.tabIndex = -1;
-            target.addEventListener('blur', () => target.removeAttribute('tabindex'), { once: true });
-          }
-          focus(target);
-        }
-      }
+    if (openButton?.dataset.readerOpen === 'settings') { setSettingsOpen(settingsPanel.hidden, openButton); return; }
+    const tab = event.target.closest('[data-reader-settings-tab]');
+    if (tab) { selectSettingsCategory(tab.dataset.readerSettingsTab); return; }
+    if (event.target.closest('[data-reader-settings-close]')) { setSettingsOpen(false); return; }
+    if (event.target.closest('[data-reader-page]') && current) {
+      // Capture before navigation, including a scroll whose debounce has not run.
+      savePosition(true, true);
+      return;
+    }
+    if (event.target.closest('#reader-bookmark-search-clear')) {
+      bookmarkSearch.value = '';
+      renderBookmarks();
+      focus(bookmarkSearch);
       return;
     }
     const preference = event.target.closest('[data-reader-preference]');
@@ -1375,7 +1408,7 @@
       const result = store.setPreferences({ [preference.dataset.readerPreference]: preference.dataset.value });
       applyPreferencesPreservingPosition();
       renderStorageStatus();
-      if (!result.saved) notify('排印已在本页调整，但当前无法保存设置。');
+      if (!result.saved) notify('排印已在本页调整，但当前无法保存设置。', exportReadingData, '导出记录');
       return;
     }
     const button = event.target.closest('[data-reader-action]');
@@ -1399,7 +1432,7 @@
         addBookmark();
       } else if (action === 'toggle-bookmark') {
         toggleBookmark();
-      } else if (action === 'toggle-read') {
+      } else if (action === 'toggle-read' && current) {
         const completed = Boolean(store.snapshot().readState[current.id]?.completed);
         const result = store.setRead(current.id, !completed);
         reportMutation(result, completed ? '已取消已读标记。' : '已标记为读完。');
@@ -1412,7 +1445,7 @@
         editor.hidden = false;
         focus(nameInput);
         nameInput.select();
-        revealInPanel(nameInput);
+        revealOnPage(editor);
       } else if (action === 'cancel-rename') {
         const id = editingBookmarkId;
         stopEditingBookmark();
@@ -1421,29 +1454,25 @@
         const bookmark = store.snapshot().bookmarks.find(item => item.id === button.dataset.bookmarkId);
         if (!bookmark) return;
         const result = store.removeBookmark(bookmark.id);
-        editor.hidden = true;
-        editingBookmarkId = '';
+        const items = Array.from(bookmarkList.children);
+        const index = items.findIndex(item => item.dataset.bookmarkId === bookmark.id);
+        const nextId = (items[index + 1] || items[index - 1])?.dataset.bookmarkId;
         renderBookmarks();
-        focus(document.getElementById('reader-tab-bookmarks'));
+        if (nextId) focusBookmarkAction(nextId, 'remove-bookmark');
+        else focus(bookmarkSearch);
         reportMutation(result, '已删除书签。', () => {
           const restored = store.restoreBookmark(bookmark);
-          if (dialog.open && selectedPanel === 'bookmarks') renderBookmarks();
+          renderBookmarks();
+          focusBookmarkAction(bookmark.id);
           reportMutation(restored, '已恢复书签。');
         });
+      } else if (action === 'reset-bookmark-filter') {
+        bookmarkSearch.value = '';
+        bookmarkChapter.value = 'all';
+        renderBookmarks();
+        focus(bookmarkSearch);
       } else if (action === 'export') {
-        savePosition();
-        const backup = store.exportData();
-        const blob = new Blob([JSON.stringify(backup, null, 2)], { type: 'application/json;charset=utf-8' });
-        const url = URL.createObjectURL(blob);
-        const link = make('a');
-        link.href = url;
-        link.download = 'conversationally-speaking-reading-' + new Date().toISOString().slice(0, 10) + '.json';
-        dialog.append(link);
-        link.click();
-        link.remove();
-        window.setTimeout(() => URL.revokeObjectURL(url), 30000);
-        renderStorageStatus();
-        notify('已生成备份文件，请保存浏览器下载的 JSON。');
+        exportReadingData();
       } else if (action === 'cancel-import') {
         cancelImport();
         focus(importFile);
@@ -1459,11 +1488,13 @@
         pendingClear = action;
         document.getElementById('reader-data-confirm-text').textContent = action === 'clear-progress' ? '清除所有章节的阅读位置和已读状态？书签与排印设置会保留。建议先导出备份。' : '清空这本书的全部书签？阅读进度与排印设置会保留。建议先导出备份。';
         document.getElementById('reader-data-confirm').hidden = false;
-        focus(dialog.querySelector('[data-reader-action="cancel-clear"]'));
+        const cancel = document.querySelector('[data-reader-action="cancel-clear"]');
+        focus(cancel);
+        revealOnPage(document.getElementById('reader-data-confirm'));
       } else if (action === 'cancel-clear') {
         const previous = pendingClear;
         cancelClear();
-        focus(dialog.querySelector('[data-reader-action="' + previous + '"]'));
+        focus(document.querySelector('[data-reader-action="' + previous + '"]'));
       } else if (action === 'confirm-clear' && pendingClear) {
         const isProgress = pendingClear === 'clear-progress';
         const result = isProgress ? store.clearProgress() : store.clearBookmarks();
@@ -1484,7 +1515,7 @@
     }
   });
 
-  editor.addEventListener('submit', event => {
+  editor?.addEventListener('submit', event => {
     event.preventDefault();
     if (!editingBookmarkId) return;
     try {
@@ -1495,8 +1526,17 @@
       reportMutation(result, '已保存书签名称。');
     } catch (error) { notify(error.message); }
   });
-  document.getElementById('reader-bookmark-sort').addEventListener('change', renderBookmarks);
-  importFile.addEventListener('change', async () => {
+  if (bookmarkChapter) {
+    catalogue.forEach(chapter => {
+      const option = make('option', '', chapter.label + ' · ' + chapter.title);
+      option.value = chapter.id;
+      bookmarkChapter.append(option);
+    });
+    bookmarkChapter.addEventListener('change', renderBookmarks);
+    bookmarkSearch.addEventListener('input', renderBookmarks);
+    bookmarkSort.addEventListener('change', renderBookmarks);
+  }
+  importFile?.addEventListener('change', async () => {
     const file = importFile.files && importFile.files[0];
     pendingImport = null;
     cancelClear();
@@ -1511,34 +1551,23 @@
       const summary = preview.summary;
       document.getElementById('reader-import-summary').textContent = `此备份包含 ${summary.bookmarks} 条书签、${summary.progress} 篇阅读位置、${summary.completed} 篇已读标记。确认后合并，重复位置去重；本机较新的修改或删除记录将保留。`;
       document.getElementById('reader-import-preview').hidden = false;
-      focus(dialog.querySelector('[data-reader-action="confirm-import"]'));
+      const confirmation = document.querySelector('[data-reader-action="confirm-import"]');
+      focus(confirmation);
+      revealOnPage(document.getElementById('reader-import-preview'));
     } catch (error) { if (ticket === importVersion) notify(error.message || '无法读取这个备份文件。'); }
   });
 
-  dialog.addEventListener('cancel', event => { event.preventDefault(); closeTools(); });
-  dialog.addEventListener('click', event => {
-    if (event.target !== dialog) return;
-    const rect = dialog.getBoundingClientRect();
-    if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) closeTools();
-  });
-  dialog.addEventListener('keydown', event => {
-    if (event.isComposing) return;
-    if (event.key === 'Escape') { event.preventDefault(); event.stopPropagation(); closeTools(); return; }
-    const tab = event.target.closest('[data-reader-tab]');
+  document.addEventListener('keydown', event => {
+    if (event.isComposing || event.defaultPrevented || settingsPanel.hidden || body.classList.contains('nav-open')) return;
+    if (event.key === 'Escape') { event.preventDefault(); setSettingsOpen(false); return; }
+    const tab = event.target.closest('[data-reader-settings-tab]');
     if (tab && ['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(event.key)) {
       event.preventDefault();
-      const index = tabs.indexOf(tab);
-      const next = event.key === 'Home' ? 0 : event.key === 'End' ? tabs.length - 1 : (index + (event.key === 'ArrowRight' ? 1 : -1) + tabs.length) % tabs.length;
-      selectPanel(tabs[next].dataset.readerTab, true);
-      return;
+      const index = settingsTabs.indexOf(tab);
+      const next = event.key === 'Home' ? 0 : event.key === 'End' ? settingsTabs.length - 1 : (index + (event.key === 'ArrowRight' ? 1 : -1) + settingsTabs.length) % settingsTabs.length;
+      selectSettingsCategory(settingsTabs[next].dataset.readerSettingsTab);
+      focus(settingsTabs[next]);
     }
-    if (event.key !== 'Tab') return;
-    const controls = Array.from(dialog.querySelectorAll('button, a[href], input, select, textarea, [tabindex]')).filter(element => element.tabIndex >= 0 && !element.disabled && !element.closest('[hidden], [inert]') && element.getClientRects().length);
-    const first = controls[0];
-    const last = controls[controls.length - 1];
-    if (!first) { event.preventDefault(); return; }
-    if (event.shiftKey && (document.activeElement === first || !controls.includes(document.activeElement))) { event.preventDefault(); focus(last); }
-    else if (!event.shiftKey && (document.activeElement === last || !controls.includes(document.activeElement))) { event.preventDefault(); focus(first); }
   });
 
   window.addEventListener('wheel', engage, { passive: true });
@@ -1564,6 +1593,7 @@
   window.addEventListener('reader:before-navigation', () => {
     interactionVersion += 1;
     restorePending = false;
+    if (!settingsPanel.hidden && window.matchMedia('(max-width: 900px)').matches) setSettingsOpen(false, null, false);
     if (readingEngaged) progressDirty = true;
     savePosition();
   });
@@ -1583,6 +1613,9 @@
     store.refresh();
     if (beforePreferences !== JSON.stringify(store.snapshot().preferences)) applyPreferencesPreservingPosition();
     renderPersonalState();
+    renderBookmarks();
+    renderStorageStatus();
+    setupPersonalNavigation();
   });
   window.addEventListener('storage', event => {
     if (event.key !== storageKey) return;
@@ -1592,7 +1625,8 @@
     if (beforePreferences !== JSON.stringify(store.snapshot().preferences)) applyPreferencesPreservingPosition();
     renderPersonalState();
     renderStorageStatus();
-    if (dialog.open && selectedPanel === 'bookmarks' && !editingBookmarkId && beforeBookmarks !== JSON.stringify(store.snapshot().bookmarks)) {
+    setupPersonalNavigation();
+    if (bookmarkList && !editingBookmarkId && beforeBookmarks !== JSON.stringify(store.snapshot().bookmarks)) {
       const focused = document.activeElement;
       const previousId = focused?.closest('[data-bookmark-id]')?.dataset.bookmarkId;
       const previousAction = focused?.dataset.readerAction;
@@ -1600,21 +1634,34 @@
       if (previousId) {
         const item = Array.from(bookmarkList.children).find(node => node.dataset.bookmarkId === previousId);
         const destination = item && (previousAction ? Array.from(item.querySelectorAll('button')).find(button => button.dataset.readerAction === previousAction) : item.querySelector('a'));
-        focus(destination || document.getElementById('reader-tab-bookmarks'));
+        focus(destination || bookmarkSearch);
       }
     }
   });
 
+  window.addEventListener('resize', () => {
+    cancelAnimationFrame(settingsResizeFrame);
+    settingsResizeFrame = requestAnimationFrame(updateReadingInsets);
+  }, { passive: true });
+  if ('ResizeObserver' in window) {
+    const observer = new ResizeObserver(updateReadingInsets);
+    observer.observe(settingsPanel);
+    if (topbar) observer.observe(topbar);
+  }
+
   body.classList.add('reader-local-ready');
   applyPreferences();
+  updateReadingInsets();
   renderPersonalState();
+  renderBookmarks();
   renderStorageStatus();
+  setupPersonalNavigation();
   prepareResume();
   // A new chapter can be recorded after a short visible visit. Existing positions
   // are never overwritten merely by opening, resizing or returning via history.
   if (current && !savedAtOpen) initialVisitTimer = window.setTimeout(() => {
     store.refresh();
-    if (store.snapshot().progress[current.id] || document.visibilityState !== 'visible' || dialog.open || restorePending || body.classList.contains('nav-open')) return;
+    if (store.snapshot().progress[current.id] || document.visibilityState !== 'visible' || restorePending || body.classList.contains('nav-open')) return;
     savePosition(true);
   }, 5000);
 })();
