@@ -38,6 +38,7 @@ def icon(kind: str):
         'search': '<circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/>',
         'locate': '<circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/>',
         'settings': '<path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="3" fill="white"/><circle cx="15" cy="17" r="3" fill="white"/>',
+        'bookmark': '<path d="M6 4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v17l-6-4-6 4V4Z"/>',
     }
     return etree.fromstring((
         '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" '
@@ -106,6 +107,11 @@ def make_navigation(chapters, current_id):
     toggle.append(node('span', '目录', class_='nav-toggle-label'))
     topbar.append(toggle)
     topbar.append(node('span', (current['label'] + ' · ' + current['title']) if current else '谈话的力量', class_='reader-topbar-title'))
+    if current:
+        bookmark = node('button', type='button', class_='reader-quick-bookmark', data_reader_action='toggle-bookmark', aria_pressed='false', aria_label='收藏当前小节', title='收藏当前小节')
+        bookmark.append(icon('bookmark'))
+        bookmark.append(node('span', '收藏', class_='reader-quick-bookmark-label'))
+        topbar.append(bookmark)
     tools_toggle = node('button', type='button', class_='reader-tools-toggle', data_reader_open='settings', aria_label='打开阅读工具', aria_haspopup='dialog', aria_controls='reader-tools-dialog')
     tools_toggle.append(icon('settings'))
     tools_toggle.append(node('span', '阅读工具', class_='reader-tools-label'))
@@ -193,6 +199,10 @@ def make_navigation(chapters, current_id):
         locate.append(icon('locate'))
         locate.append(node('span', '定位当前小节'))
         footer.append(locate)
+        bookmark = node('button', type='button', class_='reader-quick-bookmark reader-sidebar-bookmark', data_reader_action='toggle-bookmark', aria_pressed='false', aria_label='收藏当前小节')
+        bookmark.append(icon('bookmark'))
+        bookmark.append(node('span', '收藏当前小节', class_='reader-quick-bookmark-label'))
+        footer.append(bookmark)
     shortcuts = node('div', class_='reader-local-shortcuts')
     for name, label in [('bookmarks', '我的书签'), ('settings', '阅读设置')]:
         shortcuts.append(node('button', label, type='button', data_reader_open=name, aria_haspopup='dialog', aria_controls='reader-tools-dialog'))
@@ -227,6 +237,7 @@ def make_reader_tools(current_id):
     settings = node('section', id='reader-panel-settings', class_='reader-tool-panel', role='tabpanel', aria_labelledby='reader-tab-settings', tabindex='0')
     settings.append(node('p', '按你的习惯调整排印，设置会应用到所有章节。', class_='reader-tool-description'))
     groups = [
+        ('theme', '阅读主题', [('light', '白天'), ('paper', '暖纸'), ('dark', '夜间'), ('system', '跟随系统')]),
         ('fontSize', '正文字号', [('default', '默认'), ('18', '18'), ('20', '20'), ('22', '22')]),
         ('lineHeight', '行距', [('compact', '紧凑'), ('default', '标准'), ('relaxed', '宽松')]),
         ('fontFamily', '正文字体', [('serif', '宋体 / 衬线'), ('sans', '黑体 / 无衬线')]),
@@ -240,7 +251,11 @@ def make_reader_tools(current_id):
             group.append(node('button', label, type='button', data_reader_preference=key, data_value=value, aria_pressed='false'))
         field.append(group)
         settings.append(field)
-    settings.append(node('p', '手机保持舒适的左右边距；阅读区始终使用白底。', class_='reader-help'))
+    preview = node('div', class_='reader-settings-preview', aria_label='排版预览')
+    preview.append(node('span', '排版预览', class_='reader-preview-label'))
+    preview.append(node('p', '从一句问候开始，给彼此留一点表达和倾听的时间。', class_='reader-preview-text'))
+    settings.append(preview)
+    settings.append(node('p', '手机自动保留阅读边距，桌面可调整阅读宽度。', class_='reader-help'))
     settings.append(node('button', '恢复默认排印', type='button', class_='reader-button', data_reader_action='reset-settings'))
     dialog.append(settings)
 
@@ -329,17 +344,21 @@ def install(page, current_id, chapters, css, script):
     classes = [c for c in body.get('class', '').split() if c not in {'reader-shell', 'nav-open', 'nav-collapsed', 'menu-open', 'nav-searching'}]
     body.set('class', ' '.join(classes + ['reader-shell']))
     body.set('data-reader-current', current_id)
-    body.set('data-reader-navigation-version', '2')
+    body.set('data-reader-navigation-version', '3')
     position = list(body).index(main)
     for offset, element in enumerate(make_navigation(chapters, current_id)):
         body.insert(position + offset, element)
     for element in make_reader_tools(current_id):
         body.append(element)
     head = page.find('head')
-    for previous in head.xpath('./style[@id="reader-navigation-style"]'):
+    for previous in head.xpath('./style[@id="reader-navigation-style"] | ./script[@id="reader-theme-script"]'):
         head.remove(previous)
+    theme_script, separator, main_script = script.partition('/* reader-theme-init:end */')
+    if not separator:
+        raise ValueError('Missing early theme boundary in reader-navigation.js')
+    head.insert(2, node('script', '\n' + theme_script.strip() + '\n', id='reader-theme-script'))
     head.append(node('style', '\n' + css.rstrip() + '\n', id='reader-navigation-style'))
-    body.append(node('script', '\n' + script.rstrip() + '\n', id='reader-navigation-script'))
+    body.append(node('script', '\n' + main_script.strip() + '\n', id='reader-navigation-script'))
     assert etree.tostring(main, method='html') == before_main, 'Article changed during navigation rebuild'
     return '<!DOCTYPE html>\n' + etree.tostring(page, encoding='unicode', method='html') + '\n'
 

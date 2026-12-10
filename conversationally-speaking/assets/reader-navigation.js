@@ -1,3 +1,16 @@
+/* Applied in the head before first paint; kept in this shared source. */
+(() => {
+  let theme = 'light';
+  try {
+    const data = JSON.parse(localStorage.getItem('conversationally-speaking:reader:v1') || 'null');
+    const saved = data?.bookId === 'conversationally-speaking' && data?.schemaVersion === 1 ? data.preferences?.theme : null;
+    if (['light', 'paper', 'dark', 'system'].includes(saved)) theme = saved;
+  } catch (_) { /* Storage and malformed records never block reading. */ }
+  document.documentElement.dataset.readerTheme = theme === 'system'
+    ? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme;
+})();
+/* reader-theme-init:end */
+
 (() => {
   'use strict';
 
@@ -128,6 +141,13 @@
   function renderSidebar() {
     const expanded = sidebarVisible();
     const drawerOpen = mobile.matches && mobileOpen;
+    if (drawerOpen) {
+      nav.setAttribute('role', 'dialog');
+      nav.setAttribute('aria-modal', 'true');
+    } else {
+      nav.removeAttribute('role');
+      nav.removeAttribute('aria-modal');
+    }
     body.classList.toggle('nav-open', drawerOpen);
     body.classList.toggle('nav-collapsed', !mobile.matches && desktopCollapsed);
     const toolsOpen = body.classList.contains('reader-tools-open');
@@ -153,6 +173,8 @@
   }
 
   function openSidebar(focusSearch = false) {
+    // Flush the visible article before the mobile drawer locks its background.
+    window.dispatchEvent(new Event('reader:before-navigation'));
     if (!sidebarVisible()) {
       const focused = document.activeElement;
       openingTrigger = focused && focused !== body && !nav.contains(focused) ? focused : toggle;
@@ -278,6 +300,7 @@
           if (active) entry.link.setAttribute('aria-current', 'location');
           else entry.link.removeAttribute('aria-current');
         });
+        window.dispatchEvent(new CustomEvent('reader:section-changed', { detail: { sectionId: activeId } }));
       }
     }
 
@@ -461,8 +484,9 @@
     const maxImportLength = 2 * 1024 * 1024;
     const maxBookmarks = 2000;
     const now = typeof options.now === 'function' ? options.now : Date.now;
-    const defaults = { fontSize: 'default', lineHeight: 'default', fontFamily: 'serif', width: 'normal' };
+    const defaults = { theme: 'light', fontSize: 'default', lineHeight: 'default', fontFamily: 'serif', width: 'normal' };
     const preferenceChoices = {
+      theme: ['light', 'paper', 'dark', 'system'],
       fontSize: ['default', '18', '20', '22'],
       lineHeight: ['default', 'compact', 'relaxed'],
       fontFamily: ['serif', 'sans'],
@@ -562,8 +586,10 @@
       const data = emptyState();
       fields(raw.preferences, Object.keys(defaults), '阅读设置');
       Object.keys(defaults).forEach(name => {
-        if (!preferenceChoices[name].includes(raw.preferences[name])) fail('阅读设置选项无效。');
-        data.preferences[name] = raw.preferences[name];
+        // Original v1 backups predate themes. Missing theme keeps their white page.
+        const value = name === 'theme' && raw.preferences[name] === undefined ? defaults.theme : raw.preferences[name];
+        if (!preferenceChoices[name].includes(value)) fail('阅读设置选项无效。');
+        data.preferences[name] = value;
       });
       data.preferencesUpdatedAt = time(raw.preferencesUpdatedAt, '阅读设置');
       data.lastExportAt = time(raw.lastExportAt, '备份');
@@ -824,8 +850,10 @@
   const returnHint = document.getElementById('reader-return-hint');
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   const storageKey = 'conversationally-speaking:reader:v1';
+  const systemTheme = window.matchMedia('(prefers-color-scheme: dark)');
   const tabs = Array.from(dialog.querySelectorAll('[data-reader-tab]'));
   const editor = document.getElementById('reader-bookmark-editor');
+  const editorHome = editor.parentElement;
   const nameInput = document.getElementById('reader-bookmark-name');
   const bookmarkList = document.getElementById('reader-bookmark-list');
   const importFile = document.getElementById('reader-import-file');
@@ -846,6 +874,7 @@
   let warnedAboutStorage = false;
   let interactionVersion = 0;
   let importVersion = 0;
+  let catalogueFilter = 'all';
 
   function make(tag, className, text) {
     const element = document.createElement(tag);
@@ -899,6 +928,9 @@
 
   function applyPreferences() {
     const preferences = store.snapshot().preferences;
+    const theme = preferences.theme === 'system' ? (systemTheme.matches ? 'dark' : 'light') : preferences.theme;
+    body.dataset.readerTheme = theme;
+    document.documentElement.dataset.readerTheme = theme;
     body.dataset.readerFont = preferences.fontFamily;
     body.dataset.readerWidth = preferences.width;
     if (preferences.fontSize === 'default') body.style.removeProperty('--reader-user-font-size');
@@ -926,15 +958,36 @@
       const recent = data.lastRead;
       const chapter = recent && chapterMap.get(recent.chapterId);
       const detail = document.getElementById('reader-resume-detail');
+      const title = document.getElementById('reader-resume-title');
+      const kicker = document.getElementById('reader-resume-kicker');
+      const meter = document.getElementById('reader-home-progress');
+      const meterText = document.getElementById('reader-home-progress-text');
       if (chapter) {
         homeStart.href = chapter.href + '?reader-resume=1#' + encodeURIComponent(recent.sectionId);
-        homeStart.textContent = '继续阅读 · ' + chapter.label + ' →';
-        detail.textContent = chapter.title + ' · ' + sectionName(chapter, recent.sectionId) + ' · 上次位置 ' + Math.round(recent.percent) + '%';
-        detail.hidden = false;
+        homeStart.textContent = '继续阅读 →';
+        homeStart.setAttribute('aria-label', '继续阅读' + chapter.label + '：' + chapter.title);
+        if (title) title.textContent = chapter.label + ' · ' + chapter.title;
+        if (kicker) kicker.textContent = '继续上次阅读';
+        if (detail) {
+          detail.textContent = '上次读到：' + sectionName(chapter, recent.sectionId);
+          detail.hidden = false;
+        }
+        if (meter) {
+          meter.hidden = false;
+          meter.value = Math.round(recent.percent);
+          meter.setAttribute('aria-label', chapter.label + '上次阅读位置');
+          meter.setAttribute('aria-valuetext', Math.round(recent.percent) + '%');
+        }
+        if (meterText) { meterText.hidden = false; meterText.textContent = '本篇 ' + Math.round(recent.percent) + '%'; }
       } else {
         homeStart.setAttribute('href', startHref);
         homeStart.textContent = startText;
+        homeStart.removeAttribute('aria-label');
+        if (title) title.textContent = '从序言开始';
+        if (kicker) kicker.textContent = '开始阅读';
         if (detail) detail.hidden = true;
+        if (meter) meter.hidden = true;
+        if (meterText) meterText.hidden = true;
       }
     }
     document.querySelectorAll('[data-chapter-state]').forEach(element => {
@@ -942,9 +995,15 @@
       const completed = data.readState[id]?.completed;
       const started = Boolean(data.progress[id]);
       element.hidden = !completed && !started;
-      element.textContent = completed ? '已读' : '阅读中';
+      element.textContent = completed ? '已读' : '阅读中 · ' + Math.round(data.progress[id]?.percent || 0) + '%';
       element.dataset.state = completed ? 'read' : 'reading';
     });
+    document.querySelectorAll('.chapter-card').forEach(card => {
+      const id = card.id === 'author-preface' ? 'preface' : card.id;
+      card.dataset.readingState = data.readState[id]?.completed ? 'read' : data.progress[id] ? 'reading' : 'unread';
+      card.classList.toggle('is-last-read', data.lastRead?.chapterId === id);
+    });
+    renderCatalogueFilter(data);
     const summary = document.getElementById('reader-book-summary');
     if (summary) {
       const numbered = catalogue.filter(chapter => chapter.id !== 'preface');
@@ -958,6 +1017,41 @@
       button.setAttribute('aria-pressed', String(completed));
       document.getElementById('reader-read-state-label').textContent = completed ? '这篇已标记为读完。需要时可以随时重读。' : '读完这一篇了吗？可手动记录你的阅读状态。';
     }
+    updateQuickBookmark();
+  }
+
+  function renderCatalogueFilter(data = store.snapshot()) {
+    const cards = Array.from(document.querySelectorAll('.chapter-card'));
+    let shown = 0;
+    cards.forEach(card => {
+      const id = card.id === 'author-preface' ? 'preface' : card.id;
+      const read = Boolean(data.readState[id]?.completed);
+      const matches = catalogueFilter === 'all' || (catalogueFilter === 'read' ? read : !read);
+      const item = card.closest('li') || card;
+      item.hidden = !matches;
+      if (matches) shown += 1;
+    });
+    document.querySelectorAll('.reader-catalogue-filters [data-catalogue-filter]').forEach(button => {
+      const value = button.dataset.catalogueFilter;
+      const count = catalogue.filter(chapter => value === 'all' || (value === 'read' ? Boolean(data.readState[chapter.id]?.completed) : !data.readState[chapter.id]?.completed)).length;
+      button.setAttribute('aria-pressed', String(value === catalogueFilter));
+      button.textContent = ({ all: '全部', unread: '未读', read: '已读' })[value] + ' ' + count;
+    });
+    const empty = document.getElementById('reader-catalogue-empty');
+    if (empty) empty.hidden = shown > 0;
+  }
+
+  function updateQuickBookmark() {
+    if (!current || !sectionTargets.length) return;
+    const position = capturePosition();
+    const saved = store.snapshot().bookmarks.some(bookmark => bookmark.chapterId === current.id && bookmark.sectionId === position.sectionId);
+    document.querySelectorAll('[data-reader-action="toggle-bookmark"]').forEach(button => {
+      button.setAttribute('aria-pressed', String(saved));
+      button.setAttribute('aria-label', (saved ? '取消收藏' : '收藏') + '当前小节：' + sectionName(current, position.sectionId));
+      button.title = saved ? '取消收藏当前小节' : '收藏当前小节';
+      const label = button.querySelector('.reader-quick-bookmark-label');
+      if (label) label.textContent = saved ? '已收藏' : button.classList.contains('reader-sidebar-bookmark') ? '收藏当前小节' : '收藏';
+    });
   }
 
   function renderStorageStatus() {
@@ -981,6 +1075,7 @@
   }
 
   function renderBookmarks() {
+    stopEditingBookmark();
     updateBookmarkContext();
     const bookmarks = store.snapshot().bookmarks;
     const order = document.getElementById('reader-bookmark-sort').value;
@@ -1034,6 +1129,8 @@
 
   function openTools(name, trigger) {
     if (!dialog.open) {
+      interactionVersion += 1;
+      restorePending = false;
       savePosition();
       opener = trigger || document.activeElement;
       if (body.classList.contains('nav-open')) document.getElementById('book-nav-close').click();
@@ -1061,8 +1158,9 @@
     modalInert.forEach(({ element, inert }) => { element.inert = inert; });
     modalInert = [];
     window.dispatchEvent(new Event('reader:tools-closed'));
-    editor.hidden = true;
-    editingBookmarkId = '';
+    stopEditingBookmark();
+    cancelImport();
+    cancelClear();
     if (returnFocus) {
       const usable = opener && !opener.closest('[hidden], [inert]') && opener.getClientRects().length;
       focus(usable ? opener : document.querySelector('.reader-tools-toggle'));
@@ -1179,7 +1277,7 @@
     const ticket = interactionVersion;
     const finish = () => requestAnimationFrame(() => requestAnimationFrame(() => {
       restorePending = false;
-      if (interactionVersion === ticket) restorePosition(savedAtOpen);
+      if (interactionVersion === ticket && !dialog.open && !body.classList.contains('nav-open')) restorePosition(savedAtOpen);
     }));
     if (document.readyState === 'complete') finish();
     else window.addEventListener('load', finish, { once: true });
@@ -1191,6 +1289,41 @@
     const result = store.addBookmark(current.id, position.sectionId, sectionName(current, position.sectionId));
     if (dialog.open && selectedPanel === 'bookmarks') renderBookmarks();
     reportMutation(result, result.duplicate ? '这个小节已在书签中。' : '已添加书签。');
+  }
+
+  function toggleBookmark() {
+    if (!current) return;
+    const position = capturePosition();
+    const existing = store.snapshot().bookmarks.find(bookmark => bookmark.chapterId === current.id && bookmark.sectionId === position.sectionId);
+    if (!existing) { addBookmark(); return; }
+    const result = store.removeBookmark(existing.id);
+    reportMutation(result, '已取消收藏当前小节。', () => {
+      const restored = store.restoreBookmark(existing);
+      if (dialog.open && selectedPanel === 'bookmarks') renderBookmarks();
+      reportMutation(restored, '已恢复书签。');
+    });
+  }
+
+  function stopEditingBookmark() {
+    editor.hidden = true;
+    editingBookmarkId = '';
+    if (editor.parentElement !== editorHome) editorHome.append(editor);
+  }
+
+  function focusBookmarkAction(id, action = 'rename-bookmark') {
+    const item = Array.from(bookmarkList.children).find(element => element.dataset.bookmarkId === id);
+    const control = item?.querySelector('[data-reader-action="' + action + '"]');
+    focus(control || document.getElementById('reader-tab-bookmarks'));
+    if (control) revealInPanel(control);
+  }
+
+  function revealInPanel(element) {
+    const panel = element.closest('.reader-tool-panel');
+    if (!panel) return;
+    const rect = element.getBoundingClientRect();
+    const bounds = panel.getBoundingClientRect();
+    if (rect.top < bounds.top + 12) panel.scrollTop -= bounds.top + 12 - rect.top;
+    else if (rect.bottom > bounds.bottom - 12) panel.scrollTop += rect.bottom - bounds.bottom + 12;
   }
 
   function cancelImport() {
@@ -1206,6 +1339,13 @@
   }
 
   document.addEventListener('click', event => {
+    const filter = event.target.closest('[data-catalogue-filter]');
+    if (filter && ['all', 'unread', 'read'].includes(filter.dataset.catalogueFilter)) {
+      catalogueFilter = filter.dataset.catalogueFilter;
+      renderCatalogueFilter();
+      if (filter.closest('#reader-catalogue-empty')) focus(document.querySelector('.reader-catalogue-filters [data-catalogue-filter="all"]'));
+      return;
+    }
     const openButton = event.target.closest('[data-reader-open]');
     if (openButton) { openTools(openButton.dataset.readerOpen, openButton); return; }
     const tab = event.target.closest('[data-reader-tab]');
@@ -1247,14 +1387,18 @@
         applyPreferencesPreservingPosition();
         reportMutation(result, '已恢复默认排印。');
       } else if (action === 'resume-here') {
-        const position = store.snapshot().progress[current.id] || savedAtOpen;
+        // The prompt names the position at entry, even if this visit has scrolled.
+        const position = savedAtOpen;
         interactionVersion += 1;
         readingEngaged = false;
         restorePosition(position, true);
+        savePosition(true);
       } else if (action === 'dismiss-resume') {
         returnHint.hidden = true;
       } else if (action === 'add-bookmark') {
         addBookmark();
+      } else if (action === 'toggle-bookmark') {
+        toggleBookmark();
       } else if (action === 'toggle-read') {
         const completed = Boolean(store.snapshot().readState[current.id]?.completed);
         const result = store.setRead(current.id, !completed);
@@ -1264,13 +1408,15 @@
         if (!bookmark) return;
         editingBookmarkId = bookmark.id;
         nameInput.value = bookmark.title;
+        button.closest('.reader-bookmark-item').append(editor);
         editor.hidden = false;
         focus(nameInput);
         nameInput.select();
+        revealInPanel(nameInput);
       } else if (action === 'cancel-rename') {
-        editor.hidden = true;
-        editingBookmarkId = '';
-        focus(document.getElementById('reader-tab-bookmarks'));
+        const id = editingBookmarkId;
+        stopEditingBookmark();
+        focusBookmarkAction(id);
       } else if (action === 'remove-bookmark') {
         const bookmark = store.snapshot().bookmarks.find(item => item.id === button.dataset.bookmarkId);
         if (!bookmark) return;
@@ -1303,6 +1449,7 @@
         focus(importFile);
       } else if (action === 'confirm-import' && pendingImport) {
         const result = store.mergeImport(pendingImport);
+        window.clearTimeout(initialVisitTimer);
         cancelImport();
         applyPreferencesPreservingPosition();
         reportMutation(result, `已合并备份，当前有 ${result.bookmarks} 条书签、${result.progress} 篇阅读位置。较新的修改和删除记录已保留。`);
@@ -1341,11 +1488,10 @@
     event.preventDefault();
     if (!editingBookmarkId) return;
     try {
+      const id = editingBookmarkId;
       const result = store.renameBookmark(editingBookmarkId, nameInput.value.trim());
-      editor.hidden = true;
-      editingBookmarkId = '';
       renderBookmarks();
-      focus(document.getElementById('reader-tab-bookmarks'));
+      focusBookmarkAction(id);
       reportMutation(result, '已保存书签名称。');
     } catch (error) { notify(error.message); }
   });
@@ -1415,6 +1561,16 @@
     }
   });
   window.addEventListener('scroll', scheduleSave, { passive: true });
+  window.addEventListener('reader:before-navigation', () => {
+    interactionVersion += 1;
+    restorePending = false;
+    if (readingEngaged) progressDirty = true;
+    savePosition();
+  });
+  window.addEventListener('reader:section-changed', updateQuickBookmark);
+  const handleSystemTheme = () => { if (store.snapshot().preferences.theme === 'system') applyPreferences(); };
+  if (systemTheme.addEventListener) systemTheme.addEventListener('change', handleSystemTheme);
+  else systemTheme.addListener(handleSystemTheme);
   window.addEventListener('pagehide', () => { window.clearTimeout(initialVisitTimer); savePosition(); });
   document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') savePosition(); });
   window.addEventListener('pageshow', event => {
@@ -1457,7 +1613,8 @@
   // A new chapter can be recorded after a short visible visit. Existing positions
   // are never overwritten merely by opening, resizing or returning via history.
   if (current && !savedAtOpen) initialVisitTimer = window.setTimeout(() => {
-    if (document.visibilityState !== 'visible' || dialog.open || restorePending || body.classList.contains('nav-open')) return;
+    store.refresh();
+    if (store.snapshot().progress[current.id] || document.visibilityState !== 'visible' || dialog.open || restorePending || body.classList.contains('nav-open')) return;
     savePosition(true);
   }, 5000);
 })();
