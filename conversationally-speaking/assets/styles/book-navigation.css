@@ -1,0 +1,15 @@
+
+.book-breadcrumb { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 24px; color: #7b8794; font-size: 12px; line-height: 1.8; }
+.book-breadcrumb a { text-decoration: none; }
+.sidebar-footer { display: flex; flex-direction: column; gap: 9px; }
+.sidebar-footer .book-index-link { font-size: 13px; color: #335d87; font-weight: 600; }
+.book-pagination { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 14px; margin-top: 42px; padding-top: 24px; border-top: 1px solid #e4e8ed; }
+.book-pagination a { text-decoration: none; font-size: 14px; line-height: 1.7; overflow-wrap: anywhere; }
+.book-pagination .book-home { grid-column: 1 / -1; text-align: center; padding: 5px; }
+.book-pagination .previous, .book-pagination .next { display: flex; flex-direction: column; gap: 4px; padding: 15px 16px; border: 1px solid #e4e8ed; border-radius: 7px; background: #f9fafc; }
+.book-pagination .previous { grid-column: 1; text-align: left; }
+.book-pagination .next { grid-column: 2; text-align: right; }
+.book-pagination a:hover { color: #1f476e; background: #eef3f8; }
+.book-pagination .direction { font-size: 12px; color: #748293; }
+@media (max-width: 520px) { .book-pagination { grid-template-columns: 1fr; } .book-pagination .previous, .book-pagination .next { grid-column: 1; text-align: left; } }
+@media print { .book-breadcrumb, .book-pagination { display: none !important; } }

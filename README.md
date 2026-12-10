@@ -54,11 +54,17 @@
 
 ### 网站离线、下载文件与记录保存
 
-**通过网站离线阅读：** 联网打开[离线阅读](https://yangw0223.github.io/my-book/offline.html)，为所需书籍点击“保存本书”，等到显示完整保存。保存范围是当前已发布章节及其阅读工具。之后在同一浏览器打开原来的网址即可断网阅读，关闭页面后重新打开也能使用已保存副本。全书目录、章节、正文搜索、书签、笔记、复习、练习和备份页一起保存；章节配图已经内嵌。英文 EPUB、Word 和图片源文件需要另外下载。
+**通过网站离线阅读：** 联网打开[离线阅读](https://yangw0223.github.io/my-book/offline.html)，为所需书籍点击“保存本书”，等到显示完整保存。保存范围是当前已发布章节及其阅读工具，包括页面所需的公共样式和脚本。之后在同一浏览器打开原来的网址即可断网阅读，关闭页面后重新打开也能使用已保存副本。全书目录、章节、正文搜索、书签、笔记、复习、练习和备份页一起保存；章节配图已经内嵌。英文 EPUB、Word 和图片源文件需要另外下载。
 
 网站有更新时，先在离线页检查并应用网站更新，再更新书籍副本。每次先完整下载与校验新版本，全部成功后才替换旧副本；失败或取消保留旧版。浏览器可能回收缓存，出发前可以检查副本状态。移除副本只清理网页，不删除个人阅读记录。
 
-**通过下载文件阅读：** 正文、配图、样式和脚本内嵌在 HTML 中，单独下载一章即可离线读该章。整书使用时，将该书目录下的所有 HTML（包括目录和 6 个个人页）保留在同一文件夹。全书搜索索引包含在 `search.html` 内，不需运行时联网。双击本地文件不启用 Service Worker，仍保留单文件阅读能力。
+**通过下载文件阅读：** 网站页面引用公共 CSS 和 JavaScript。下载整个仓库后，保留根目录、`shared/` 和书籍目录的相对结构，再双击 `index.html` 或章节 HTML；不需要运行构建工具。只下载原始章节 HTML 会缺少公共样式和交互。全书搜索索引仍包含在 `search.html` 内，不需运行时联网；`file://` 不启用 Service Worker。
+
+**只带走一章：** 用下列命令导出自包含 HTML，正文、配图、所需样式和脚本都保留在输出文件中。导出文件放在仓库外，不参与网站发布；其他章节与独立个人页仍需另行提供，单文件导出不会把整本书装进一章。
+
+```bash
+python3 tools/export_standalone.py atomic-habits/chapter-1.html --output ../exports/atomic-habits-chapter-1.html
+```
 
 **备份个人记录：** 进度、笔记、复习和练习保存在当前浏览器，不自动上传或跨设备同步。换设备可在书中导出／导入 JSON；网页离线副本不能代替这份备份。清理网站数据或使用无痕模式会影响记录保留。浏览器可能对 `file://` 文件分别隔离存储，因此跨章记录共享建议使用在线站点或本地静态服务器；单章阅读本身不受影响。存储不可用时，界面会提示，可在离开当前页面前导出记录。
 
@@ -74,21 +80,25 @@
 | `shared/reader/reader-store.js` | 按书隔离的数据、v1/v2/v3 兼容和备份合并 |
 | `shared/reader/reader-study-store.js` | 复习、练习目标与日志的数据校验、合并和删除规则 |
 | `shared/reader/reader-navigation.js`、`.css` | 目录、阅读位置、设置、书签与备份界面 |
+| `shared/reader/reader-theme.js` | 在正文渲染前恢复该书的阅读主题，避免主题闪烁 |
 | `shared/reader/reader-notes.js`、`.css` | 划线、笔记及原文定位 |
 | `shared/reader/reader-search.js`、`.css` | 本章／全书搜索和搜索结果定位 |
 | `shared/reader/reader-review.js`、`.css` | 复习来源入口、清单、参考展开和日期安排 |
 | `shared/reader/reader-practice.js`、`.css` | 练习目标、实践日志与历史管理 |
 | `shared/offline/` | 离线管理界面与 Service Worker 源模板 |
 | `tools/build_site.py` | 统一构建已接入书籍、根首页与离线发布文件 |
-| `tools/build_reader.py` | 从书籍配置和内容生成自包含阅读页面 |
+| `tools/build_reader.py` | 从书籍配置和内容生成阅读外壳，引用稳定的公共资源 |
+| `tools/export_standalone.py` | 按需把网站页面导出为单文件离线 HTML |
 | `tools/reader_search.py` | 从真实正文提取静态搜索索引 |
 | `tools/build_offline.py` | 生成离线管理页、带完整性摘要的清单与 Worker |
 | `offline-manifest.json`、`service-worker.js` | 全站构建生成的离线发布产物 |
 | `<书籍目录>/book.json` | 该书稳定 ID、标题、作者和少量展示文案 |
-| `<书籍目录>/assets/` | 该书插图及其源文件 |
+| `<书籍目录>/assets/` | 该书的正文样式、插图及其源文件 |
 | `design/prototypes/reading-v1/` | 已确认的高保真 HTML 原型及设计说明 |
 
-公共逻辑只维护一份源码，由构建器嵌入所有受影响的 HTML。这样既能复用，又保留单页离线阅读。不要分别编辑每个章节中内嵌的公共代码。
+公共样式与逻辑只维护一份，网站页面直接引用。例如，每章使用 `../shared/reader/reader-navigation.css` 和对应 JavaScript；书架使用 `./shared/shelf/bookshelf.css`。引用地址保持稳定，不随内容哈希变化。
+
+因此，**只修改公共 CSS／JavaScript 时，已有章节 HTML 不需要改变**。发布前仍运行全站构建，以更新离线清单、Worker 和离线管理页的版本信息。修改正文、页内结构、目录或书籍配置时，才重新生成受影响的 HTML。单文件离线能力由显式导出提供，不再让网站的每一章携带相同的公共代码。
 
 ## 构建与验证
 
@@ -97,6 +107,7 @@
 ```bash
 python3 tools/build_site.py
 python3 tools/check_site.py
+python3 tools/test_standalone.py
 node tools/test_reader_store.cjs
 node tools/test_reader_study.cjs
 ```
@@ -109,7 +120,7 @@ node tools/test_reader_study.cjs
 python3 tools/check_site.py --baseline <修改前提交>
 ```
 
-校验器检查全部已接入 HTML 的自包含资源、本地链接、锚点、重复 ID、内嵌源码一致性、搜索索引放置位置，以及离线清单的完整路径、文件字节数、SHA-256 与 Worker 一致性；指定基线时额外比对每一篇译文的正文区域。发布前还需要实际检查桌面、手机与真实断网场景。
+校验器检查全部已接入 HTML 的本地资源引用、加载顺序、本地链接、锚点、重复 ID、搜索索引放置位置，以及离线清单的依赖范围、完整路径、文件字节数、SHA-256 与 Worker 一致性；指定基线时额外比对每一篇译文的正文区域。调整构建策略时，还要验证修改公共 CSS／JavaScript 后章节 HTML 的字节不变，以及单文件导出在 `file://` 下可以阅读。发布前检查桌面、手机与真实断网场景。
 
 ## 新增一本书
 

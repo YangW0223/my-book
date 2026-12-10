@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build all configured books and the self-contained root bookshelf.
+"""Build all configured books and the static root bookshelf.
 
 Run from any directory: python3 tools/build_site.py (Python 3 + lxml).
 The catalogue is build-time data; the published website needs no server API.
@@ -16,7 +16,7 @@ import sys
 from urllib.parse import quote, unquote, urlsplit
 
 from lxml import html
-from site_ui import icon_notice, cover_data, icon, shell_navigation, site_css, site_script
+from site_ui import icon_notice, cover_data, icon, shell_navigation
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -27,6 +27,12 @@ def e(value: object) -> str:
 
 def has_class(name: str) -> str:
     return f"contains(concat(' ', normalize-space(@class), ' '), ' {name} ')"
+
+
+def write_if_changed(path: Path, text: str) -> None:
+    encoded = text.encode('utf-8')
+    if not path.exists() or path.read_bytes() != encoded:
+        path.write_bytes(encoded)
 
 
 def load_books() -> list[dict]:
@@ -132,16 +138,16 @@ def featured_book(book: dict | None) -> str:
     return f'''<div class="shelf-featured-cover" id="shelf-featured-cover">{book_cover(book)}</div><div class="shelf-featured-copy"><p class="shelf-featured-label" id="shelf-featured-label">{icon('book-open',14)}<span>从这里开始</span></p><h2 id="shelf-featured-title">{e(book['title'])}</h2><p class="shelf-featured-position" id="shelf-featured-position">{e(book['catalogue'][0]['label'])} · {e(book['catalogue'][0]['title'])}</p><div class="shelf-featured-progress" id="shelf-featured-progress" hidden><progress max="100" value="0" aria-label="当前篇章阅读进度"></progress><span></span></div><a class="site-button site-button-dark" id="shelf-featured-start" href="{first}">{icon('book-open',16)}<span>开始阅读</span></a><p class="shelf-featured-note" id="shelf-featured-note">{e(book.get('description',''))}</p></div>'''
 
 
-def embed_scripts(records: list[dict], mode: str) -> str:
+def page_scripts(records: list[dict], mode: str) -> str:
+    """Keep page data inline; load shared behavior from stable local URLs."""
     data = json.dumps({'version': 1, 'mode': mode, 'books': records}, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c').replace('>', '\\u003e').replace('&', '\\u0026')
-    modules = ''.join(f'<script id="reader-{module}-script">{(ROOT / "shared/reader" / ("reader-" + module + ".js")).read_text(encoding="utf-8")}</script>' for module in ['study-store', 'store'])
-    return f'''<script type="application/json" id="bookshelf-data">{data}</script>{modules}<script id="site-ui-script">{site_script()}</script><script id="bookshelf-script">{(ROOT / 'shared/shelf/bookshelf.js').read_text(encoding='utf-8')}</script><script type="application/json" id="offline-config">{{"root":"./"}}</script><script id="offline-client-script">{(ROOT / 'shared/offline/offline-client.js').read_text(encoding='utf-8')}</script>'''
+    modules = ''.join(f'<script id="reader-{module}-script" src="./shared/reader/reader-{module}.js"></script>' for module in ['study-store', 'store'])
+    return f'''<script type="application/json" id="bookshelf-data">{data}</script>{modules}<script id="site-ui-script" src="./shared/ui/site.js"></script><script id="bookshelf-script" src="./shared/shelf/bookshelf.js"></script><script type="application/json" id="offline-config">{{"root":"./"}}</script><script id="offline-client-script" src="./shared/offline/offline-client.js"></script>'''
 
 
 def document(content: str, records: list[dict], mode: str, title: str, description: str) -> str:
-    css = (ROOT / 'shared/shelf/bookshelf.css').read_text(encoding='utf-8')
     return f'''<!DOCTYPE html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="description" content="{e(description)}"><meta name="theme-color" content="#f7f7f5"><title>{e(title)}</title><style id="site-ui-style">{site_css()}</style><style id="bookshelf-style">{css}</style>{icon_notice()}</head><body class="site-shell site-{mode}" data-shelf-mode="{mode}">{shell_navigation(active=mode)}<main class="site-main"><div class="site-content">{content}</div></main>{embed_scripts(records, mode)}</body></html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="description" content="{e(description)}"><meta name="theme-color" content="#f7f7f5"><title>{e(title)}</title><link id="site-ui-style" rel="stylesheet" href="./shared/ui/site.css"><link id="bookshelf-style" rel="stylesheet" href="./shared/shelf/bookshelf.css">{icon_notice()}</head><body class="site-shell site-{mode}" data-shelf-mode="{mode}">{shell_navigation(active=mode)}<main class="site-main"><div class="site-content">{content}</div></main>{page_scripts(records, mode)}</body></html>
 '''
 
 
@@ -180,9 +186,9 @@ def main() -> None:
         for book in books:
             if book['status'] == 'ready':
                 subprocess.run([sys.executable, str(ROOT / 'tools/build_reader.py'), '--book', book['directory']], check=True)
-    (ROOT / 'index.html').write_text(build_shelf(books), encoding='utf-8')
+    write_if_changed(ROOT / 'index.html', build_shelf(books))
     for mode in ['notes', 'learn']:
-        (ROOT / (mode + '.html')).write_text(build_hub(books, mode), encoding='utf-8')
+        write_if_changed(ROOT / (mode + '.html'), build_hub(books, mode))
     print(f'Root shelf, notes and learning pages updated ({len(books)} entries)')
     from build_offline import build_offline
     build_offline(books)

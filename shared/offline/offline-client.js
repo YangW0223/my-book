@@ -164,8 +164,8 @@
       if (!active) {
         card.progress.hidden = true;
         card.status.textContent = item.complete
-          ? `已完整保存 ${item.savedTotal} 个页面 · ${new Date(item.savedAt).toLocaleString('zh-CN')} · 版本 ${item.savedVersion.slice(0, 8)}`
-          : item.savedVersion ? `可用 ${item.available} / ${item.savedTotal} 页。请联网重新保存，补齐丢失的页面。`
+          ? `已完整保存 ${item.savedPageCount ?? item.savedTotal} 个页面及阅读资源 · ${new Date(item.savedAt).toLocaleString('zh-CN')} · 版本 ${item.savedVersion.slice(0, 8)}`
+          : item.savedVersion ? `可用 ${item.available} / ${item.savedTotal} 个文件。请联网重新保存，补齐丢失的页面与资源。`
           : '保存后，断网也能打开已发布章节、正文搜索与个人阅读页面。';
       }
       if (mismatchedWorker) tell('网站已有新版本，请点击“应用更新”，再保存最新离线副本。');
@@ -179,16 +179,16 @@
     card.progress.hidden = false;
     card.progress.value = 0;
     card.progress.max = book.fileCount;
-    card.status.textContent = '准备保存，原有副本将在全部页面完成后替换。';
+    card.status.textContent = '准备保存，原有副本将在全部页面与资源完成后替换。';
     renderState();
     tell('');
     try {
       const saved = await rpc('download', book.id, progress => {
         card.progress.value = progress.done;
         card.progress.max = progress.total;
-        card.status.textContent = `已保存 ${progress.done} / ${progress.total} 页，请保持此页打开。`;
+        card.status.textContent = `已保存 ${progress.done} / ${progress.total} 个文件，请保持此页打开。`;
       });
-      if (!saved?.complete || !saved?.current) throw new Error('尚未确认全部页面可用，请检查副本后重新保存。');
+      if (!saved?.complete || !saved?.current) throw new Error('尚未确认全部页面与资源可用，请检查副本后重新保存。');
       tell(`《${book.title}》已完整保存，可以离线阅读。`, true);
     } catch (error) { tell(error.message); }
     finally { busy.delete(book.id); await refresh().catch(error => tell(error.message)); }
@@ -293,7 +293,7 @@
       item.dataset.selected = String(selected === book.id);
       const heading = make('div', 'offline-book-header');
       const title = make('div');
-      title.append(make('h2', '', book.title), make('p', 'offline-book-meta', `${book.fileCount} 个阅读页面 · 约 ${bytes(book.bytes)}`));
+      title.append(make('h2', '', book.title), make('p', 'offline-book-meta', `${book.pageCount ?? book.fileCount} 个阅读页面 · 含阅读资源约 ${bytes(book.bytes)}`));
       const tag = make('span', 'offline-tag', '正在检查');
       heading.append(title, tag);
       const status = make('p', 'offline-book-status', '正在检查浏览器中的离线副本…');
@@ -327,8 +327,8 @@
     if (!supported) {
       checkButton.disabled = true;
       tell(location.protocol === 'file:'
-        ? '你正在打开本地 HTML。它本身可以离线阅读；网站离线保存需要在 HTTPS 网站或 localhost 中使用。整书离线请把章节和个人页面保留在同一文件夹。'
-        : '当前浏览器或访问方式不支持网站离线保存。可以通过 HTTPS 打开网站，或下载自包含 HTML 阅读。');
+        ? '你正在打开本地 HTML。请保留整个站点目录及其资源，单文件阅读请使用独立导出的 HTML。网站离线保存需要在 HTTPS 网站或 localhost 中使用。'
+        : '当前浏览器或访问方式不支持网站离线保存。可以通过 HTTPS 打开网站，或使用独立导出的 HTML 阅读。');
       cards.forEach(card => { card.tag.textContent = '当前不可用'; card.status.textContent = '正文和本地记录功能仍可正常使用。'; });
     }
   }

@@ -1,0 +1,7 @@
+
+.chapter-header .author { margin-top: 16px; white-space: pre-wrap; }
+.chapter-title-separator { position: relative; color: transparent; }
+.chapter-title-separator::after { content: "·"; position: absolute; inset: 0; color: #1d2b3b; text-align: center; }
+.chapter-body .verbatim-numbered-list { list-style: none; padding-left: 0; margin: .4em 0 1.5em; }
+.chapter-body .verbatim-numbered-list > li { padding-left: 0; margin: 0 0 1.2em; }
+.endnotes > p { scroll-margin-top: 90px; }

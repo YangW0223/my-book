@@ -1,6 +1,6 @@
 /* Built with an immutable allowlist. Downloads commit only after every file verifies. */
 'use strict';
-const MANIFEST = {"books":[{"bytes":11730154,"directory":"conversationally-speaking","files":[{"bytes":466153,"path":"conversationally-speaking/bookmarks.html","sha256":"93e5d007bd48b05481c719890557fd43948c2efcb180fff5de18b3154bd9b7b7"},{"bytes":1075305,"path":"conversationally-speaking/index.html","sha256":"f8c8e31a0af1312a63a7d1543634e84cddae85a74fb090f1b0ec532c6c7b1677"},{"bytes":463908,"path":"conversationally-speaking/notes.html","sha256":"c2e9c4126b9abd54d4bd88cb53455be17f0b6ac757ea327e5e8a754b0fcfa38e"},{"bytes":463938,"path":"conversationally-speaking/practice.html","sha256":"35d1f813ceb847593d98246879fa4b7d4940a2ee7fe1f282bf1078b513788113"},{"bytes":466879,"path":"conversationally-speaking/reading-data.html","sha256":"a9779767f6f0c528873c823c9c14209d135f0df6c47e69b4eb1ff9eba87343ae"},{"bytes":463947,"path":"conversationally-speaking/review.html","sha256":"7d935280bf306de4492d422c2a03d5e956a23dca1dafc1806f401557703a648a"},{"bytes":774111,"path":"conversationally-speaking/search.html","sha256":"8676ff416f5162ce11cd8e890261e4c4e13e9a52de9788b38baff2d74765a0b1"},{"bytes":479036,"path":"conversationally-speaking/谈话的力量-作者序言-中文全译.html","sha256":"922cd5c228d08400c35fc49e2b6cbb1392e078a400e614d0a0a04be96f5a9688"},{"bytes":493403,"path":"conversationally-speaking/谈话的力量-第一章-中文全译.html","sha256":"e142464a1291bf14139b8d8f0c570f2eac820555f84b3578ed7dab0f5a5e81a6"},{"bytes":486556,"path":"conversationally-speaking/谈话的力量-第七章-中文全译.html","sha256":"eb44290e42af338005d36bcafd3157218816020882cef605481822ec8c86d307"},{"bytes":756813,"path":"conversationally-speaking/谈话的力量-第三章-中文全译.html","sha256":"f3abef77ee413f06f2df0068eeaf21147937f209955dcbee0033cdc6bd26b89f"},{"bytes":491061,"path":"conversationally-speaking/谈话的力量-第九章-中文全译.html","sha256":"deb85869a6a024cb865ef46a86045e85a0b85b231e8430f1f8718a1b8fb7b891"},{"bytes":547207,"path":"conversationally-speaking/谈话的力量-第二章-中文全译.html","sha256":"c2c02df5605dcdd8008b8a45c898e07e723827c59ed400b2e66c8e5620376ac4"},{"bytes":498840,"path":"conversationally-speaking/谈话的力量-第五章-中文全译.html","sha256":"a95c65b9f1d84aeb326f196db8a632d752b6e860a3e0b13953dcb5b015336898"},{"bytes":517964,"path":"conversationally-speaking/谈话的力量-第八章-中文全译.html","sha256":"dcd2f398f705e1eaca0959bde2d50eabe4a5008a4ab44bf08ef36636dad0c253"},{"bytes":487529,"path":"conversationally-speaking/谈话的力量-第六章-中文全译.html","sha256":"f4a891226406ba810195a7298d91c9f69b51c0ea269f38ab1c24b49f90bf85e2"},{"bytes":498952,"path":"conversationally-speaking/谈话的力量-第十一章-中文全译.html","sha256":"f0b2d1fa1896e56d357cc1dac124fa34895be0d7c13ce2330f0edfd50acd8f6d"},{"bytes":476704,"path":"conversationally-speaking/谈话的力量-第十三章-中文全译.html","sha256":"59d47190209756a439f7b77ce3d27279189f25f8d591351605046c4b81c42c5a"},{"bytes":842178,"path":"conversationally-speaking/谈话的力量-第十二章-中文全译.html","sha256":"6ff1ae814bec2f486afed4943000f34eebc72638308ede15c2d9d715b654c08b"},{"bytes":495903,"path":"conversationally-speaking/谈话的力量-第十章-中文全译.html","sha256":"43975c25d7ef2c6f685edbcef9c939fb4520d85a795b619f7d3400c70e07ab57"},{"bytes":483767,"path":"conversationally-speaking/谈话的力量-第四章-中文全译.html","sha256":"d46e4001597cdf118a5603aac6b657f3c15e702e63ba48f7805ae8fe561bc6dd"}],"id":"conversationally-speaking","title":"谈话的力量","version":"ab62b6572b6d9e05a9bb"},{"bytes":10438317,"directory":"atomic-habits","files":[{"bytes":428677,"path":"atomic-habits/bookmarks.html","sha256":"074e7a777a9ecd6a4e994e0c83c6d797b5dc0d4f6a1c5fc76f2f3110ae6b5142"},{"bytes":1146187,"path":"atomic-habits/chapter-1.html","sha256":"71c09658fad26c6e3b9295e9a91ebfa7e1d89cd2ec72d062da78e04802a656d8"},{"bytes":1720137,"path":"atomic-habits/chapter-2.html","sha256":"a95a5405c7d2d6857f8247e5626163e0e0b698e43f15576f690e12f4dffc012d"},{"bytes":1128077,"path":"atomic-habits/chapter-3.html","sha256":"81fba94fc4c540af8c5a580eb0522be000b16e7830bff11dffebd8c78acff200"},{"bytes":578882,"path":"atomic-habits/chapter-4.html","sha256":"2a65666ffe99f23f2f575f004ce2e3c8a487ce0c84bc7db00d16f5fc10dd8064"},{"bytes":902118,"path":"atomic-habits/chapter-5.html","sha256":"1c6bc613a06aad9673bcf302f6c35477b343d017bcb64a7d25ff18b7925634c5"},{"bytes":586896,"path":"atomic-habits/chapter-6.html","sha256":"9ab53eda34dd38883361e8077656a0c69ec9eb6aa545cb4d36a63a821bb7650a"},{"bytes":571796,"path":"atomic-habits/chapter-7.html","sha256":"03663fe520d96616009861b9469b92ea53d023207eb01693f1ab2877fa2fa64c"},{"bytes":582785,"path":"atomic-habits/index.html","sha256":"5b5b26623521c303990b93c2563c0fae346326a53d6578f639ed9fe07396477d"},{"bytes":437317,"path":"atomic-habits/introduction.html","sha256":"65de8aa7ee50892aba86f6fa014e1c31ab3bc661f712e0ee173b63a1e2a99a5a"},{"bytes":426432,"path":"atomic-habits/notes.html","sha256":"4e54cab22dd8bdd45d663cea22e0b951b9dd4da3b49cb56658c90470a7336fa1"},{"bytes":426462,"path":"atomic-habits/practice.html","sha256":"db556bf6f9e3fe07cff7ec8981dfc0cf4877492cdbb8f1893ce1f5098dc85aa8"},{"bytes":429403,"path":"atomic-habits/reading-data.html","sha256":"634fa7c83456f2832dec6259d4af662bf9143bf857305bbc23e2efce35b8fa52"},{"bytes":426471,"path":"atomic-habits/review.html","sha256":"13991b665801f299fc76635680b8b341f379bd743a1a2183c3ededeec43740f0"},{"bytes":646677,"path":"atomic-habits/search.html","sha256":"334595005f9459300a3838ddda7dd42559574fcbff96f3e0e7ecb96587f49319"}],"id":"atomic-habits","title":"原子习惯","version":"b8282da0561590256afa"}],"schema":1,"shell":[{"bytes":1457314,"path":"index.html","sha256":"77fc5a80a471fc5ce0fb70754cd5e691b2cf9da5d759d4acd3e154eeb6b37d7e"},{"bytes":875108,"path":"notes.html","sha256":"90a9bad48c77dc22b09cf22bc98dd7f4dea6fe2589c9f56bf753f81b4fec6135"},{"bytes":875099,"path":"learn.html","sha256":"5289a56144633a0feb21d270f1e9da5f79899c1d6a9a52465495d9750bfa4679"},{"bytes":771666,"path":"offline.html","sha256":"dc2535fc64acc524f7bb69af9ead2562cb9fa34a5c18c526ec3c6a837519658a"}],"version":"28b100c03389e5e86da2"};
+const MANIFEST = {"books":[{"bytes":4018700,"directory":"conversationally-speaking","files":[{"bytes":1396,"path":"conversationally-speaking/assets/styles/book-navigation.css","sha256":"42cd03a204508f2451ec80a74eeb2eab8079d2d62a5dd4e11568ffb5e205f726","type":"css"},{"bytes":5101,"path":"conversationally-speaking/assets/styles/catalogue.css","sha256":"f7a3537f2485019334ccf9908354777f37af535bf5eaffc888c29fccf5d45e76","type":"css"},{"bytes":149,"path":"conversationally-speaking/assets/styles/chapter-five.css","sha256":"75081c0b7db90a077aa7063ebb6a33f914fb65f6a4b01d40248e11c3243157d4","type":"css"},{"bytes":175,"path":"conversationally-speaking/assets/styles/chapter-four.css","sha256":"6da0d2b0625a6c12568684fedbf748fbabfb9f604b4f5f1e4a2baa45dbc53ca6","type":"css"},{"bytes":8159,"path":"conversationally-speaking/assets/styles/content-base.css","sha256":"8f8828254a459bb543c541d74b083dfe91a61bf082d60255afa7bd6da9176214","type":"css"},{"bytes":481,"path":"conversationally-speaking/assets/styles/content-chapter-13.css","sha256":"c9beed773c80d1c71623eb40fc2f2e6b5b38412d41136dda303a3cc4baa93478","type":"css"},{"bytes":738,"path":"conversationally-speaking/assets/styles/content-comparison.css","sha256":"aca630d231472fc929f71838f8ac72a715772b097c1927682179e6166f1661db","type":"css"},{"bytes":1803,"path":"conversationally-speaking/assets/styles/content-dialogue.css","sha256":"e0b94f26f3a412d52f9b8692bcf7426be02e3bd193e4e67fbf3f71d053fbaccb","type":"css"},{"bytes":518,"path":"conversationally-speaking/assets/styles/content-letters.css","sha256":"5bcc7457cc586ed5779b70380c83e43c6feb086b7ddda7d22f786f778d4d890e","type":"css"},{"bytes":520,"path":"conversationally-speaking/assets/styles/original-download.css","sha256":"686d7182a2dfab9fb7402078dd7a151d72ae8a64fe86f1502a6d4596886090b4","type":"css"},{"bytes":80838,"path":"conversationally-speaking/bookmarks.html","sha256":"aa794b29d2d4c7254da78714c1c9d2e007966f9f994ca2ec355992ccb4b66e19","type":"html"},{"bytes":684493,"path":"conversationally-speaking/index.html","sha256":"edc39d97342e5e769fdc8423f981b46ccbb5e49426fbeead28ca8a15e48e1ff0","type":"html"},{"bytes":78593,"path":"conversationally-speaking/notes.html","sha256":"3213307288d94c9ea4b289ea4a8fd0a1d23d9151a8f1ab37a139ad13d6131432","type":"html"},{"bytes":78623,"path":"conversationally-speaking/practice.html","sha256":"0bdeabf53b8dde3fb8d025cfa8acd1ad54d161f430c893b727248f2d4abcb43b","type":"html"},{"bytes":81564,"path":"conversationally-speaking/reading-data.html","sha256":"a1850d582834d2abd2ab6d80592b11f7da55c15543fec712ca91c07ee86326d4","type":"html"},{"bytes":78632,"path":"conversationally-speaking/review.html","sha256":"a6835b1dc80ef560bd1cf03ae96409e82e76e72cede3324f87a32f8df984dcbb","type":"html"},{"bytes":388796,"path":"conversationally-speaking/search.html","sha256":"ad1ae1b7a117454660f48387c5a3dc98511d6c683d4dbdbb536ae7c4be3abdd0","type":"html"},{"bytes":92835,"path":"conversationally-speaking/谈话的力量-作者序言-中文全译.html","sha256":"6fa030552a5be87448aad20dd1e88f52ae90caec21d4adb61b74355598a80eb7","type":"html"},{"bytes":107202,"path":"conversationally-speaking/谈话的力量-第一章-中文全译.html","sha256":"4e3b47c1583316dc5e211fd5f8bfc22bafbb9dbde5db154b6d11a697d1dcd674","type":"html"},{"bytes":99301,"path":"conversationally-speaking/谈话的力量-第七章-中文全译.html","sha256":"73e8d7b91f8753059c7e435499d5d15a4a41f67202019c19593d6805bfffcedb","type":"html"},{"bytes":369558,"path":"conversationally-speaking/谈话的力量-第三章-中文全译.html","sha256":"31f64304bfbc97f5775a594d73586ef81a0f3f39034e2e34f8491c71d97e9667","type":"html"},{"bytes":103806,"path":"conversationally-speaking/谈话的力量-第九章-中文全译.html","sha256":"4ef46337f42208fa62d80b8057b948a651e7e9f38cb76335d8380c7ee7039934","type":"html"},{"bytes":160372,"path":"conversationally-speaking/谈话的力量-第二章-中文全译.html","sha256":"cf871fb2b8632354f64e78990ec6ca468cd3a7c6da4e1df6804a1350ba7485e2","type":"html"},{"bytes":111484,"path":"conversationally-speaking/谈话的力量-第五章-中文全译.html","sha256":"a2472af4e8c447664bf11beb77ef2d4df603d15cd75c7668673501d93b0ee827","type":"html"},{"bytes":130709,"path":"conversationally-speaking/谈话的力量-第八章-中文全译.html","sha256":"fec36ef3bffc936ee8c73aa965e3c5b9fb71574471ea8454a20613de73144f5b","type":"html"},{"bytes":100274,"path":"conversationally-speaking/谈话的力量-第六章-中文全译.html","sha256":"4c072c4e2fe69dca0a4dfc41bea082d3eeb96024c926c314b4a5deed147230d3","type":"html"},{"bytes":111697,"path":"conversationally-speaking/谈话的力量-第十一章-中文全译.html","sha256":"1e39d5dec7117bd407e346bc0d7b35f8cae74576471e05552d93607d119a05f4","type":"html"},{"bytes":91829,"path":"conversationally-speaking/谈话的力量-第十三章-中文全译.html","sha256":"b1a2c2d410d096814e0f765705d398f5b34b301534f8872df2ec4b5e30c45953","type":"html"},{"bytes":457680,"path":"conversationally-speaking/谈话的力量-第十二章-中文全译.html","sha256":"12aefe0fd13b3d4bb5c65477420fe9052665e6058bd97148196e8a370acfec20","type":"html"},{"bytes":108648,"path":"conversationally-speaking/谈话的力量-第十章-中文全译.html","sha256":"8d60cc96a3598cf52f9456eeae7910a04c9ad202e34427d504eeeecc91a4f773","type":"html"},{"bytes":96385,"path":"conversationally-speaking/谈话的力量-第四章-中文全译.html","sha256":"7f655adcd7ab4824d8839353f8d5cc80a6f97aef14c11ebef57077652f1d7308","type":"html"},{"bytes":18377,"path":"shared/offline/offline-client.js","sha256":"b5b224d8ea90d54f85b3149ec048f30e7515a38fc66196dfe8a0069c3ad29b53","type":"script"},{"bytes":105897,"path":"shared/reader/reader-navigation.css","sha256":"ce3e9a381e22f6984738b3ce1783b763a6839f4b0e21a222253b66410e764b1a","type":"css"},{"bytes":65500,"path":"shared/reader/reader-navigation.js","sha256":"97817cf08461484a841fefc846f9d873078875e40a205255834dcb954060fe36","type":"script"},{"bytes":9017,"path":"shared/reader/reader-notes.css","sha256":"b4f520ee5c54186f75561c3cb0ead6fecd3a353db039b9d29d8bd562cade12db","type":"css"},{"bytes":28944,"path":"shared/reader/reader-notes.js","sha256":"86c0a0b887eab8a73b8a46da1f467cf7969831f9be877f4b79df521a66de654d","type":"script"},{"bytes":7520,"path":"shared/reader/reader-practice.css","sha256":"b69857c1f6307ee37b148cad868fac217269c5764ec34640c486065b0b520581","type":"css"},{"bytes":25914,"path":"shared/reader/reader-practice.js","sha256":"c3a9469f180111d2bab59031395ae1ed84fe3e011c1f370c95d50eb633c4532c","type":"script"},{"bytes":9973,"path":"shared/reader/reader-review.css","sha256":"2a793780d17f3c4abd3700da4832009f799aa948f6c1638ec3d22fba31a8eac2","type":"css"},{"bytes":30778,"path":"shared/reader/reader-review.js","sha256":"dbc8eddd319b46ad5384ad48a26ce0260372a3cb1ab837f6c055c86093b095ff","type":"script"},{"bytes":4439,"path":"shared/reader/reader-search.css","sha256":"1735be687a33d7a4a97a2282c6108ec9eb6227225042fb46a86d8819ef64cc93","type":"css"},{"bytes":18531,"path":"shared/reader/reader-search.js","sha256":"44de17ab4b80f4b41f0d41506348dea8620ccbaf51c173f8b2c7103d9c11fa93","type":"script"},{"bytes":28842,"path":"shared/reader/reader-store.js","sha256":"ecbf9470979a002012d55fe0297f4eb929e3b93679f2d2a4655e80a2c9ffdf88","type":"script"},{"bytes":21520,"path":"shared/reader/reader-study-store.js","sha256":"ea75693ed61bb97ae01073b9106a6dc18377839d06b7b36ecbb0f6f6dd8042b0","type":"script"},{"bytes":783,"path":"shared/reader/reader-theme.js","sha256":"f7652e7cb5fab1c7f0e079a461d30310b63b0dfbb957ab64a9385946319467b2","type":"script"},{"bytes":9585,"path":"shared/ui/site.css","sha256":"1090b5fb2ac39a0d40a1e5fa343afee72bdfe63fac84a36cffe258c958eba0a9","type":"css"},{"bytes":721,"path":"shared/ui/site.js","sha256":"f643d90f4e59365d5d10a6679ad9d56f72692b0dd10923f85a333fea76a15ab6","type":"script"}],"id":"conversationally-speaking","pageCount":21,"title":"谈话的力量","version":"2cefe3a21f20933cc2e1"},{"bytes":5100524,"directory":"atomic-habits","files":[{"bytes":3345,"path":"atomic-habits/assets/book-content.css","sha256":"9ea26d15d73686283fae8a2454a830f838a6a91dd0ceedc1b5ea1faadef91196","type":"css"},{"bytes":43362,"path":"atomic-habits/bookmarks.html","sha256":"ff764ce1e7320fec455a8d55580656e71a423f8f24ee45a63da16021bc0f8bc4","type":"html"},{"bytes":767812,"path":"atomic-habits/chapter-1.html","sha256":"ddc7067784be9e5a420ec2789446c43d843476bd04afa0de7309724a670cccb8","type":"html"},{"bytes":1341762,"path":"atomic-habits/chapter-2.html","sha256":"f7a5159fbc27a5d1cef37b796809276b46d5dca5a48f427929cf8c280b79bdae","type":"html"},{"bytes":749702,"path":"atomic-habits/chapter-3.html","sha256":"b9f61252cf8b00e4764abc185fc1e9cf410c519e41e5b629a336d200b3a3d1ea","type":"html"},{"bytes":200507,"path":"atomic-habits/chapter-4.html","sha256":"f3a5f687be2cb3c9ee496b0e7adb8394bdc99163908277e775d8a8e4aef23bcd","type":"html"},{"bytes":523743,"path":"atomic-habits/chapter-5.html","sha256":"4438591bdfdcac0715b85188aa7289a9b451d72e20b6b0658d86dfe7cd933546","type":"html"},{"bytes":208521,"path":"atomic-habits/chapter-6.html","sha256":"93eaa8fa93eb40c81e6c61be616eb5fef99ef88dcc95918480f45d167bf8f9ea","type":"html"},{"bytes":193421,"path":"atomic-habits/chapter-7.html","sha256":"9dfd155573af3d98a74f9fbecf234e7b33739a04d483a7ec7e9c0bf19e96f65d","type":"html"},{"bytes":194196,"path":"atomic-habits/index.html","sha256":"d699d566e9cc7e9b90a7a961d64d76bf57e84a539fd5927ea64eb4f10a535c35","type":"html"},{"bytes":58942,"path":"atomic-habits/introduction.html","sha256":"eeb7635217a757bebfeea91f30096b07b7ceadac7c0b493d6c53c66045bd952c","type":"html"},{"bytes":41117,"path":"atomic-habits/notes.html","sha256":"d3d4a648910475ea828aa9b97cf7341b63b4d2dd7f21001eadf3bbd1b7600ef9","type":"html"},{"bytes":41147,"path":"atomic-habits/practice.html","sha256":"b1a22464ed160b9333bfef10f2cbd77881b911641d36d151dfc5388ef9f3ec2f","type":"html"},{"bytes":44088,"path":"atomic-habits/reading-data.html","sha256":"25d375df442126ba936d4bd8e8e6d116aa95a9fad83fc46cf4dc6b43c42813c3","type":"html"},{"bytes":41156,"path":"atomic-habits/review.html","sha256":"6b55ad914962f7ae15ef98532747a107a63d263c4f07c70a7edbc2f3c4673490","type":"html"},{"bytes":261362,"path":"atomic-habits/search.html","sha256":"5766e2cf312c86781cb401fd38810b42445e5db9f5c7ed2bae7f2f4c2837fe21","type":"html"},{"bytes":18377,"path":"shared/offline/offline-client.js","sha256":"b5b224d8ea90d54f85b3149ec048f30e7515a38fc66196dfe8a0069c3ad29b53","type":"script"},{"bytes":105897,"path":"shared/reader/reader-navigation.css","sha256":"ce3e9a381e22f6984738b3ce1783b763a6839f4b0e21a222253b66410e764b1a","type":"css"},{"bytes":65500,"path":"shared/reader/reader-navigation.js","sha256":"97817cf08461484a841fefc846f9d873078875e40a205255834dcb954060fe36","type":"script"},{"bytes":9017,"path":"shared/reader/reader-notes.css","sha256":"b4f520ee5c54186f75561c3cb0ead6fecd3a353db039b9d29d8bd562cade12db","type":"css"},{"bytes":28944,"path":"shared/reader/reader-notes.js","sha256":"86c0a0b887eab8a73b8a46da1f467cf7969831f9be877f4b79df521a66de654d","type":"script"},{"bytes":7520,"path":"shared/reader/reader-practice.css","sha256":"b69857c1f6307ee37b148cad868fac217269c5764ec34640c486065b0b520581","type":"css"},{"bytes":25914,"path":"shared/reader/reader-practice.js","sha256":"c3a9469f180111d2bab59031395ae1ed84fe3e011c1f370c95d50eb633c4532c","type":"script"},{"bytes":9973,"path":"shared/reader/reader-review.css","sha256":"2a793780d17f3c4abd3700da4832009f799aa948f6c1638ec3d22fba31a8eac2","type":"css"},{"bytes":30778,"path":"shared/reader/reader-review.js","sha256":"dbc8eddd319b46ad5384ad48a26ce0260372a3cb1ab837f6c055c86093b095ff","type":"script"},{"bytes":4439,"path":"shared/reader/reader-search.css","sha256":"1735be687a33d7a4a97a2282c6108ec9eb6227225042fb46a86d8819ef64cc93","type":"css"},{"bytes":18531,"path":"shared/reader/reader-search.js","sha256":"44de17ab4b80f4b41f0d41506348dea8620ccbaf51c173f8b2c7103d9c11fa93","type":"script"},{"bytes":28842,"path":"shared/reader/reader-store.js","sha256":"ecbf9470979a002012d55fe0297f4eb929e3b93679f2d2a4655e80a2c9ffdf88","type":"script"},{"bytes":21520,"path":"shared/reader/reader-study-store.js","sha256":"ea75693ed61bb97ae01073b9106a6dc18377839d06b7b36ecbb0f6f6dd8042b0","type":"script"},{"bytes":783,"path":"shared/reader/reader-theme.js","sha256":"f7652e7cb5fab1c7f0e079a461d30310b63b0dfbb957ab64a9385946319467b2","type":"script"},{"bytes":9585,"path":"shared/ui/site.css","sha256":"1090b5fb2ac39a0d40a1e5fa343afee72bdfe63fac84a36cffe258c958eba0a9","type":"css"},{"bytes":721,"path":"shared/ui/site.js","sha256":"f643d90f4e59365d5d10a6679ad9d56f72692b0dd10923f85a333fea76a15ab6","type":"script"}],"id":"atomic-habits","pageCount":15,"title":"原子习惯","version":"b8ced9bc31aff132b4d7"}],"schema":1,"shell":[{"bytes":1331540,"path":"index.html","sha256":"f41bf14f475365d2eb33fdf3c30aabc66d0362aa8ec9b377079b9770db4721d6","type":"html"},{"bytes":749325,"path":"learn.html","sha256":"164c5993c246a67afd6c21a4061507f83bca0ff4ab45f263b10ae1a0e0809cce","type":"html"},{"bytes":749334,"path":"notes.html","sha256":"5c15467486941d1939583cdb945586c25e53335a7bb0a17efce035a5d3b40ca0","type":"html"},{"bytes":733181,"path":"offline.html","sha256":"3525e10a3ad8173d617d9762d68a3b8694494a2625229e695bdd29ad18a7dacd","type":"html"},{"bytes":10093,"path":"shared/offline/offline-client.css","sha256":"407c2ef8e736a4ac07e9de2097e315d4f5a02150de0532bfe07cc970758312a1","type":"css"},{"bytes":18377,"path":"shared/offline/offline-client.js","sha256":"b5b224d8ea90d54f85b3149ec048f30e7515a38fc66196dfe8a0069c3ad29b53","type":"script"},{"bytes":28842,"path":"shared/reader/reader-store.js","sha256":"ecbf9470979a002012d55fe0297f4eb929e3b93679f2d2a4655e80a2c9ffdf88","type":"script"},{"bytes":21520,"path":"shared/reader/reader-study-store.js","sha256":"ea75693ed61bb97ae01073b9106a6dc18377839d06b7b36ecbb0f6f6dd8042b0","type":"script"},{"bytes":20084,"path":"shared/shelf/bookshelf.css","sha256":"7b4ec4e23a501de2cd003f513a00d36ba22fbc79be0e374e13ae2443c876d26c","type":"css"},{"bytes":27017,"path":"shared/shelf/bookshelf.js","sha256":"6a34c4b8c44f5ddfdd2b77adcbab09927eb95b50e3734fd91ed1531fed17c04c","type":"script"},{"bytes":9585,"path":"shared/ui/site.css","sha256":"1090b5fb2ac39a0d40a1e5fa343afee72bdfe63fac84a36cffe258c958eba0a9","type":"css"},{"bytes":721,"path":"shared/ui/site.js","sha256":"f643d90f4e59365d5d10a6679ad9d56f72692b0dd10923f85a333fea76a15ab6","type":"script"}],"version":"a1ca2ae275b1982bb969"};
 const ROOT = new URL(self.registration.scope);
 const PREFIX = 'reader-offline-v1:' + encodeURIComponent(ROOT.pathname) + ':';
 const SHELL_CACHE = PREFIX + 'shell:' + MANIFEST.version;
@@ -119,11 +119,31 @@ function safePath(path, directory) {
     && !path.split('/').some(part => part === '..' || part === '.')
     && path.startsWith(directory + '/') && path.endsWith('.html');
 }
+function resourceKind(path) {
+  if (/\.html?$/.test(path)) return 'html';
+  if (/\.css$/.test(path)) return 'css';
+  if (/\.js$/.test(path)) return 'script';
+  if (/\.(?:woff2?|ttf|otf)$/.test(path)) return 'font';
+  if (/\.(?:png|jpe?g|gif|webp|avif|svg|ico)$/.test(path)) return 'media';
+  return null;
+}
+function safeResource(file, directory) {
+  const path = file?.path;
+  if (typeof path !== 'string' || /[?#\\]/.test(path) || path.startsWith('/')
+      || path.split('/').some(part => !part || part === '..' || part === '.')) return false;
+  const kind = resourceKind(path);
+  if (!kind || (file.type && file.type !== kind) || !Number.isSafeInteger(file.bytes) || file.bytes < 0
+      || !/^[a-f0-9]{64}$/.test(file.sha256)) return false;
+  if (kind === 'html') return directory ? safePath(path, directory) : shellPaths.has(path);
+  return path.startsWith('shared/') || Boolean(directory && path.startsWith(directory + '/'));
+}
 function validRecord(record, book) {
   return record && record.id === book.id && typeof record.cacheName === 'string'
     && record.cacheName.startsWith(PREFIX + 'book:' + book.id + ':')
     && Array.isArray(record.files) && record.files.length > 0
-    && record.files.every(file => safePath(file.path, book.directory) && /^[a-f0-9]{64}$/.test(file.sha256));
+    && record.files.every(file => safeResource(file, book.directory))
+    && record.files.some(file => safePath(file.path, book.directory))
+    && new Set(record.files.map(file => file.path)).size === record.files.length;
 }
 function relativePath(input) {
   const url = new URL(input);
@@ -153,9 +173,15 @@ async function verifiedResponse(file, signal) {
     buffer = await response.arrayBuffer();
   } catch (error) { if (timedOut) throw new Error('下载超时，请检查网络后重试。'); throw error; }
   finally { clearTimeout(timeout); signal?.removeEventListener('abort', abort); }
-  if (!response.ok || response.status !== 200 || response.redirected
-      || !response.headers.get('content-type')?.toLowerCase().includes('text/html')) {
-    throw new Error('页面未能正常下载，请联网后重试。');
+  const kind = resourceKind(file.path);
+  const mime = (response.headers.get('content-type') || '').toLowerCase().split(';')[0].trim();
+  const validMime = kind === 'html' ? mime === 'text/html'
+    : kind === 'css' ? mime === 'text/css'
+    : kind === 'script' ? /^(?:text|application)\/(?:javascript|ecmascript)$/.test(mime)
+    : kind === 'media' ? mime.startsWith('image/')
+    : kind === 'font' ? /^(?:font\/|application\/(?:font|x-font|vnd\.ms-fontobject|octet-stream))/.test(mime) : false;
+  if (!response.ok || response.status !== 200 || response.redirected || !validMime) {
+    throw new Error('页面或阅读资源未能正常下载，请联网后重试。');
   }
   if (buffer.byteLength !== file.bytes || await sha256(buffer) !== file.sha256) {
     throw new Error('网站内容已更新，请先检查更新，再重新保存离线副本。');
@@ -181,10 +207,19 @@ self.addEventListener('install', event => {
 });
 self.addEventListener('activate', event => {
   event.waitUntil((async () => {
+    const previous = await readRecord('__runtime__');
     await writeRecord({ id: '__runtime__', version: MANIFEST.version });
     await self.clients.claim();
-    const keys = await caches.keys();
-    await Promise.all(keys.filter(name => name.startsWith(PREFIX + 'shell:') && name !== SHELL_CACHE).map(name => caches.delete(name)));
+    // Keep the preceding shell for navigations that the old worker is finishing.
+    // Live documents can also pin older copies, even after this worker restarts.
+    try {
+      const pinned = await liveCacheNames();
+      pinned.add(SHELL_CACHE);
+      if (previous?.version) pinned.add(PREFIX + 'shell:' + previous.version);
+      const keys = await caches.keys();
+      await Promise.all(keys.filter(name => name.startsWith(PREFIX + 'shell:') && !pinned.has(name)).map(name => caches.delete(name)));
+      await pruneClientBindings();
+    } catch (_) { /* Uncertain client state must not remove a usable copy. */ }
   })());
 });
 async function bookStatus(book) {
@@ -200,9 +235,10 @@ async function bookStatus(book) {
     }
   }
   return {
-    id: book.id, version: book.version, total: book.files.length, bytes: book.bytes,
+    id: book.id, version: book.version, total: book.files.length, pageCount: book.pageCount, bytes: book.bytes,
     savedVersion: valid ? record.version : null, savedAt: valid ? record.savedAt : 0,
-    savedTotal: valid ? record.files.length : 0, available,
+    savedTotal: valid ? record.files.length : 0,
+    savedPageCount: valid ? record.files.filter(file => resourceKind(file.path) === 'html').length : 0, available,
     complete: Boolean(valid && available === record.files.length),
     current: Boolean(valid && record.version === book.version && available === record.files.length),
     downloading: Boolean(operation && operation.expiresAt > Date.now() && operation.kind === 'download'),
@@ -234,7 +270,9 @@ async function downloadBook(book, port) {
     await writeRecord({ id: book.id, version: book.version, cacheName: name, files: book.files,
       savedAt: Date.now(), bytes: book.bytes }, true, owner);
     committed = true;
-    if (validRecord(previous, book) && previous.cacheName !== name) await caches.delete(previous.cacheName).catch(() => {});
+    // Retain the previous complete copy for in-flight navigations. A later save
+    // can collect older copies only after checking all live client bindings.
+    await cleanupBookCopies(book, [name, validRecord(previous, book) ? previous.cacheName : '']).catch(() => {});
     return bookStatus(book);
   } catch (error) {
     if (!committed) await caches.delete(name).catch(() => {});
@@ -287,31 +325,125 @@ self.addEventListener('message', event => {
   })());
 });
 async function cachedNavigation(path) {
-  if (shellPaths.has(path)) return (await caches.open(SHELL_CACHE)).match(urlFor(path));
+  if (shellPaths.has(path)) {
+    const response = await cachedResource(SHELL_CACHE, MANIFEST.shell, path);
+    return response ? { response, cacheName: SHELL_CACHE, files: MANIFEST.shell, bookId: null } : null;
+  }
   const book = MANIFEST.books.find(book => safePath(path, book.directory));
   if (!book) return null;
   const record = await readRecord(book.id);
   if (!validRecord(record, book) || !record.files.some(file => file.path === path)) return null;
-  const cache = await caches.open(record.cacheName);
-  return cache.match(urlFor(path));
+  const response = await cachedResource(record.cacheName, record.files, path);
+  return response ? { response, cacheName: record.cacheName, files: record.files, bookId: book.id } : null;
+}
+async function cachedResource(cacheName, files, path) {
+  const file = files.find(file => file.path === path);
+  if (!file) return null;
+  const response = await (await caches.open(cacheName)).match(urlFor(path));
+  return response?.ok && response.headers.get('x-reader-content-sha256') === file.sha256 ? response : null;
+}
+async function bindClient(clientId, copy) {
+  if (!clientId) throw new Error('无法确认离线页面的资源版本。');
+  await writeRecord({ id: '__client__:' + clientId, cacheName: copy.cacheName,
+    bookId: copy.bookId, files: copy.files, savedAt: Date.now() });
+}
+async function clearClientBinding(clientId) {
+  if (!clientId) return;
+  const db = await database();
+  await new Promise((resolve, reject) => {
+    const transaction = db.transaction('books', 'readwrite');
+    transaction.objectStore('books').delete('__client__:' + clientId);
+    transaction.oncomplete = resolve;
+    transaction.onabort = transaction.onerror = () => reject(new Error('无法确认页面的资源版本。'));
+  });
+}
+function validBinding(record) {
+  if (!record || typeof record.cacheName !== 'string' || !Array.isArray(record.files) || !record.files.length) return false;
+  const book = record.bookId ? books.get(record.bookId) : null;
+  if (record.bookId && !book) return false;
+  const prefix = book ? PREFIX + 'book:' + book.id + ':' : PREFIX + 'shell:';
+  return record.cacheName.startsWith(prefix) && record.files.every(file => safeResource(file, book?.directory));
+}
+async function liveCacheNames() {
+  const clients = await self.clients.matchAll({ type: 'window', includeUncontrolled: true });
+  const records = await Promise.all(clients.map(client => readRecord('__client__:' + client.id)));
+  return new Set(records.filter(validBinding).map(record => record.cacheName));
+}
+async function cleanupBookCopies(book, retained) {
+  const pinned = await liveCacheNames();
+  retained.forEach(name => pinned.add(name));
+  const keys = await caches.keys();
+  await Promise.all(keys.filter(name => name.startsWith(PREFIX + 'book:' + book.id + ':') && !pinned.has(name)).map(name => caches.delete(name)));
+  await pruneClientBindings();
+}
+async function pruneClientBindings() {
+  const clients = new Set((await self.clients.matchAll({ type: 'window', includeUncontrolled: true })).map(client => '__client__:' + client.id));
+  const db = await database();
+  await new Promise((resolve, reject) => {
+    const transaction = db.transaction('books', 'readwrite');
+    const request = transaction.objectStore('books').openCursor();
+    request.onsuccess = () => {
+      const cursor = request.result;
+      if (!cursor) return;
+      const record = cursor.value;
+      // Recently created navigation clients may not yet appear in matchAll().
+      if (record.id.startsWith('__client__:') && !clients.has(record.id) && record.savedAt < Date.now() - 86400000) cursor.delete();
+      cursor.continue();
+    };
+    transaction.oncomplete = resolve;
+    transaction.onabort = transaction.onerror = reject;
+  });
+}
+function resourceUnavailable() {
+  return new Response('This resource is unavailable in the saved page version.', { status: 503,
+    headers: { 'Content-Type': 'text/plain;charset=utf-8', 'X-Content-Type-Options': 'nosniff', 'Cache-Control': 'no-store' } });
+}
+async function pageResource(event, path) {
+  try {
+    const binding = event.clientId ? await readRecord('__client__:' + event.clientId) : null;
+    if (binding) {
+      if (!validBinding(binding)) return resourceUnavailable();
+      // A saved HTML document always receives its own assets, including when
+      // another book has a newer copy of the same stable shared URL.
+      return await cachedResource(binding.cacheName, binding.files, path) || resourceUnavailable();
+    }
+    // A network HTML document must not silently combine with an older book's
+    // assets. The browser can use its HTTP cache; SW book caches are not mixed.
+    return await fetch(event.request);
+  } catch (_) { return resourceUnavailable(); }
 }
 function unavailable() {
   const root = ROOT.href.replace(/&/g, '&amp;').replace(/"/g, '&quot;');
   return new Response('<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>此页尚未保存 · 我的书架</title><style>body{margin:0;background:#f4f5f5;color:#263746;font:16px/1.8 system-ui,sans-serif}main{max-width:560px;margin:12vh auto;padding:28px}h1{font-size:25px}p{color:#637381}a{display:inline-block;margin:12px 18px 0 0;color:#315e88}a:focus-visible{outline:3px solid #8aaecf}</style><main data-offline-fallback><h1>这页尚未保存到离线副本</h1><p>当前无法取得网页。联网后，在“离线阅读”中保存整本书，就能在断网时继续打开章节、搜索和阅读记录。</p><a href="' + root + 'offline.html">查看离线阅读</a><a href="' + root + 'index.html">返回书架</a></main></html>', { status: 503, headers: { 'Content-Type': 'text/html;charset=utf-8', 'Cache-Control': 'no-store' } });
 }
 self.addEventListener('fetch', event => {
-  if (event.request.method !== 'GET' || event.request.mode !== 'navigate') return;
+  if (event.request.method !== 'GET') return;
   const path = relativePath(event.request.url);
-  if (path === null || !path.endsWith('.html')) return;
+  if (path === null) return;
+  if (event.request.mode !== 'navigate') {
+    if (resourceKind(path) && resourceKind(path) !== 'html') event.respondWith(pageResource(event, path));
+    return;
+  }
+  if (!path.endsWith('.html')) return;
   event.respondWith((async () => {
     const controller = new AbortController();
     const timeout = setTimeout(() => controller.abort(), 4000);
     try {
       const response = await fetch(event.request, { signal: controller.signal });
-      if (response.status < 500) return response;
+      if (response.status < 500) {
+        await clearClientBinding(event.resultingClientId);
+        return response;
+      }
     } catch (_) { /* Network failures fall back only to an explicitly saved copy. */ }
     finally { clearTimeout(timeout); }
-    try { return await cachedNavigation(path) || unavailable(); }
+    try {
+      const copy = await cachedNavigation(path);
+      if (!copy) return unavailable();
+      // Old self-contained copies remain readable. New pages bind their shared
+      // assets before the browser can start issuing subresource requests.
+      if (copy.files.some(file => resourceKind(file.path) !== 'html')) await bindClient(event.resultingClientId, copy);
+      return copy.response;
+    }
     catch (_) { return unavailable(); }
   })());
 });

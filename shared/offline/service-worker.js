@@ -119,11 +119,31 @@ function safePath(path, directory) {
     && !path.split('/').some(part => part === '..' || part === '.')
     && path.startsWith(directory + '/') && path.endsWith('.html');
 }
+function resourceKind(path) {
+  if (/\.html?$/.test(path)) return 'html';
+  if (/\.css$/.test(path)) return 'css';
+  if (/\.js$/.test(path)) return 'script';
+  if (/\.(?:woff2?|ttf|otf)$/.test(path)) return 'font';
+  if (/\.(?:png|jpe?g|gif|webp|avif|svg|ico)$/.test(path)) return 'media';
+  return null;
+}
+function safeResource(file, directory) {
+  const path = file?.path;
+  if (typeof path !== 'string' || /[?#\\]/.test(path) || path.startsWith('/')
+      || path.split('/').some(part => !part || part === '..' || part === '.')) return false;
+  const kind = resourceKind(path);
+  if (!kind || (file.type && file.type !== kind) || !Number.isSafeInteger(file.bytes) || file.bytes < 0
+      || !/^[a-f0-9]{64}$/.test(file.sha256)) return false;
+  if (kind === 'html') return directory ? safePath(path, directory) : shellPaths.has(path);
+  return path.startsWith('shared/') || Boolean(directory && path.startsWith(directory + '/'));
+}
 function validRecord(record, book) {
   return record && record.id === book.id && typeof record.cacheName === 'string'
     && record.cacheName.startsWith(PREFIX + 'book:' + book.id + ':')
     && Array.isArray(record.files) && record.files.length > 0
-    && record.files.every(file => safePath(file.path, book.directory) && /^[a-f0-9]{64}$/.test(file.sha256));
+    && record.files.every(file => safeResource(file, book.directory))
+    && record.files.some(file => safePath(file.path, book.directory))
+    && new Set(record.files.map(file => file.path)).size === record.files.length;
 }
 function relativePath(input) {
   const url = new URL(input);
@@ -153,9 +173,15 @@ async function verifiedResponse(file, signal) {
     buffer = await response.arrayBuffer();
   } catch (error) { if (timedOut) throw new Error('下载超时，请检查网络后重试。'); throw error; }
   finally { clearTimeout(timeout); signal?.removeEventListener('abort', abort); }
-  if (!response.ok || response.status !== 200 || response.redirected
-      || !response.headers.get('content-type')?.toLowerCase().includes('text/html')) {
-    throw new Error('页面未能正常下载，请联网后重试。');
+  const kind = resourceKind(file.path);
+  const mime = (response.headers.get('content-type') || '').toLowerCase().split(';')[0].trim();
+  const validMime = kind === 'html' ? mime === 'text/html'
+    : kind === 'css' ? mime === 'text/css'
+    : kind === 'script' ? /^(?:text|application)\/(?:javascript|ecmascript)$/.test(mime)
+    : kind === 'media' ? mime.startsWith('image/')
+    : kind === 'font' ? /^(?:font\/|application\/(?:font|x-font|vnd\.ms-fontobject|octet-stream))/.test(mime) : false;
+  if (!response.ok || response.status !== 200 || response.redirected || !validMime) {
+    throw new Error('页面或阅读资源未能正常下载，请联网后重试。');
   }
   if (buffer.byteLength !== file.bytes || await sha256(buffer) !== file.sha256) {
     throw new Error('网站内容已更新，请先检查更新，再重新保存离线副本。');
@@ -181,10 +207,19 @@ self.addEventListener('install', event => {
 });
 self.addEventListener('activate', event => {
   event.waitUntil((async () => {
+    const previous = await readRecord('__runtime__');
     await writeRecord({ id: '__runtime__', version: MANIFEST.version });
     await self.clients.claim();
-    const keys = await caches.keys();
-    await Promise.all(keys.filter(name => name.startsWith(PREFIX + 'shell:') && name !== SHELL_CACHE).map(name => caches.delete(name)));
+    // Keep the preceding shell for navigations that the old worker is finishing.
+    // Live documents can also pin older copies, even after this worker restarts.
+    try {
+      const pinned = await liveCacheNames();
+      pinned.add(SHELL_CACHE);
+      if (previous?.version) pinned.add(PREFIX + 'shell:' + previous.version);
+      const keys = await caches.keys();
+      await Promise.all(keys.filter(name => name.startsWith(PREFIX + 'shell:') && !pinned.has(name)).map(name => caches.delete(name)));
+      await pruneClientBindings();
+    } catch (_) { /* Uncertain client state must not remove a usable copy. */ }
   })());
 });
 async function bookStatus(book) {
@@ -200,9 +235,10 @@ async function bookStatus(book) {
     }
   }
   return {
-    id: book.id, version: book.version, total: book.files.length, bytes: book.bytes,
+    id: book.id, version: book.version, total: book.files.length, pageCount: book.pageCount, bytes: book.bytes,
     savedVersion: valid ? record.version : null, savedAt: valid ? record.savedAt : 0,
-    savedTotal: valid ? record.files.length : 0, available,
+    savedTotal: valid ? record.files.length : 0,
+    savedPageCount: valid ? record.files.filter(file => resourceKind(file.path) === 'html').length : 0, available,
     complete: Boolean(valid && available === record.files.length),
     current: Boolean(valid && record.version === book.version && available === record.files.length),
     downloading: Boolean(operation && operation.expiresAt > Date.now() && operation.kind === 'download'),
@@ -234,7 +270,9 @@ async function downloadBook(book, port) {
     await writeRecord({ id: book.id, version: book.version, cacheName: name, files: book.files,
       savedAt: Date.now(), bytes: book.bytes }, true, owner);
     committed = true;
-    if (validRecord(previous, book) && previous.cacheName !== name) await caches.delete(previous.cacheName).catch(() => {});
+    // Retain the previous complete copy for in-flight navigations. A later save
+    // can collect older copies only after checking all live client bindings.
+    await cleanupBookCopies(book, [name, validRecord(previous, book) ? previous.cacheName : '']).catch(() => {});
     return bookStatus(book);
   } catch (error) {
     if (!committed) await caches.delete(name).catch(() => {});
@@ -287,31 +325,125 @@ self.addEventListener('message', event => {
   })());
 });
 async function cachedNavigation(path) {
-  if (shellPaths.has(path)) return (await caches.open(SHELL_CACHE)).match(urlFor(path));
+  if (shellPaths.has(path)) {
+    const response = await cachedResource(SHELL_CACHE, MANIFEST.shell, path);
+    return response ? { response, cacheName: SHELL_CACHE, files: MANIFEST.shell, bookId: null } : null;
+  }
   const book = MANIFEST.books.find(book => safePath(path, book.directory));
   if (!book) return null;
   const record = await readRecord(book.id);
   if (!validRecord(record, book) || !record.files.some(file => file.path === path)) return null;
-  const cache = await caches.open(record.cacheName);
-  return cache.match(urlFor(path));
+  const response = await cachedResource(record.cacheName, record.files, path);
+  return response ? { response, cacheName: record.cacheName, files: record.files, bookId: book.id } : null;
+}
+async function cachedResource(cacheName, files, path) {
+  const file = files.find(file => file.path === path);
+  if (!file) return null;
+  const response = await (await caches.open(cacheName)).match(urlFor(path));
+  return response?.ok && response.headers.get('x-reader-content-sha256') === file.sha256 ? response : null;
+}
+async function bindClient(clientId, copy) {
+  if (!clientId) throw new Error('无法确认离线页面的资源版本。');
+  await writeRecord({ id: '__client__:' + clientId, cacheName: copy.cacheName,
+    bookId: copy.bookId, files: copy.files, savedAt: Date.now() });
+}
+async function clearClientBinding(clientId) {
+  if (!clientId) return;
+  const db = await database();
+  await new Promise((resolve, reject) => {
+    const transaction = db.transaction('books', 'readwrite');
+    transaction.objectStore('books').delete('__client__:' + clientId);
+    transaction.oncomplete = resolve;
+    transaction.onabort = transaction.onerror = () => reject(new Error('无法确认页面的资源版本。'));
+  });
+}
+function validBinding(record) {
+  if (!record || typeof record.cacheName !== 'string' || !Array.isArray(record.files) || !record.files.length) return false;
+  const book = record.bookId ? books.get(record.bookId) : null;
+  if (record.bookId && !book) return false;
+  const prefix = book ? PREFIX + 'book:' + book.id + ':' : PREFIX + 'shell:';
+  return record.cacheName.startsWith(prefix) && record.files.every(file => safeResource(file, book?.directory));
+}
+async function liveCacheNames() {
+  const clients = await self.clients.matchAll({ type: 'window', includeUncontrolled: true });
+  const records = await Promise.all(clients.map(client => readRecord('__client__:' + client.id)));
+  return new Set(records.filter(validBinding).map(record => record.cacheName));
+}
+async function cleanupBookCopies(book, retained) {
+  const pinned = await liveCacheNames();
+  retained.forEach(name => pinned.add(name));
+  const keys = await caches.keys();
+  await Promise.all(keys.filter(name => name.startsWith(PREFIX + 'book:' + book.id + ':') && !pinned.has(name)).map(name => caches.delete(name)));
+  await pruneClientBindings();
+}
+async function pruneClientBindings() {
+  const clients = new Set((await self.clients.matchAll({ type: 'window', includeUncontrolled: true })).map(client => '__client__:' + client.id));
+  const db = await database();
+  await new Promise((resolve, reject) => {
+    const transaction = db.transaction('books', 'readwrite');
+    const request = transaction.objectStore('books').openCursor();
+    request.onsuccess = () => {
+      const cursor = request.result;
+      if (!cursor) return;
+      const record = cursor.value;
+      // Recently created navigation clients may not yet appear in matchAll().
+      if (record.id.startsWith('__client__:') && !clients.has(record.id) && record.savedAt < Date.now() - 86400000) cursor.delete();
+      cursor.continue();
+    };
+    transaction.oncomplete = resolve;
+    transaction.onabort = transaction.onerror = reject;
+  });
+}
+function resourceUnavailable() {
+  return new Response('This resource is unavailable in the saved page version.', { status: 503,
+    headers: { 'Content-Type': 'text/plain;charset=utf-8', 'X-Content-Type-Options': 'nosniff', 'Cache-Control': 'no-store' } });
+}
+async function pageResource(event, path) {
+  try {
+    const binding = event.clientId ? await readRecord('__client__:' + event.clientId) : null;
+    if (binding) {
+      if (!validBinding(binding)) return resourceUnavailable();
+      // A saved HTML document always receives its own assets, including when
+      // another book has a newer copy of the same stable shared URL.
+      return await cachedResource(binding.cacheName, binding.files, path) || resourceUnavailable();
+    }
+    // A network HTML document must not silently combine with an older book's
+    // assets. The browser can use its HTTP cache; SW book caches are not mixed.
+    return await fetch(event.request);
+  } catch (_) { return resourceUnavailable(); }
 }
 function unavailable() {
   const root = ROOT.href.replace(/&/g, '&amp;').replace(/"/g, '&quot;');
   return new Response('<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>此页尚未保存 · 我的书架</title><style>body{margin:0;background:#f4f5f5;color:#263746;font:16px/1.8 system-ui,sans-serif}main{max-width:560px;margin:12vh auto;padding:28px}h1{font-size:25px}p{color:#637381}a{display:inline-block;margin:12px 18px 0 0;color:#315e88}a:focus-visible{outline:3px solid #8aaecf}</style><main data-offline-fallback><h1>这页尚未保存到离线副本</h1><p>当前无法取得网页。联网后，在“离线阅读”中保存整本书，就能在断网时继续打开章节、搜索和阅读记录。</p><a href="' + root + 'offline.html">查看离线阅读</a><a href="' + root + 'index.html">返回书架</a></main></html>', { status: 503, headers: { 'Content-Type': 'text/html;charset=utf-8', 'Cache-Control': 'no-store' } });
 }
 self.addEventListener('fetch', event => {
-  if (event.request.method !== 'GET' || event.request.mode !== 'navigate') return;
+  if (event.request.method !== 'GET') return;
   const path = relativePath(event.request.url);
-  if (path === null || !path.endsWith('.html')) return;
+  if (path === null) return;
+  if (event.request.mode !== 'navigate') {
+    if (resourceKind(path) && resourceKind(path) !== 'html') event.respondWith(pageResource(event, path));
+    return;
+  }
+  if (!path.endsWith('.html')) return;
   event.respondWith((async () => {
     const controller = new AbortController();
     const timeout = setTimeout(() => controller.abort(), 4000);
     try {
       const response = await fetch(event.request, { signal: controller.signal });
-      if (response.status < 500) return response;
+      if (response.status < 500) {
+        await clearClientBinding(event.resultingClientId);
+        return response;
+      }
     } catch (_) { /* Network failures fall back only to an explicitly saved copy. */ }
     finally { clearTimeout(timeout); }
-    try { return await cachedNavigation(path) || unavailable(); }
+    try {
+      const copy = await cachedNavigation(path);
+      if (!copy) return unavailable();
+      // Old self-contained copies remain readable. New pages bind their shared
+      // assets before the browser can start issuing subresource requests.
+      if (copy.files.some(file => resourceKind(file.path) !== 'html')) await bindClient(event.resultingClientId, copy);
+      return copy.response;
+    }
     catch (_) { return unavailable(); }
   })());
 });

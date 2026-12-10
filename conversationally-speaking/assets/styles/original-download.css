@@ -1,0 +1,6 @@
+
+.book-resources { display:flex; flex-wrap:wrap; gap:12px; margin-top:22px; }
+.source-download { display:inline-flex; flex-wrap:wrap; align-items:center; gap:12px; border:1px solid #d7e1ec; border-radius:6px; padding:10px 16px; background:#f5f8fc; color:#315e88; text-decoration:none; font-size:14px; font-weight:600; }
+.source-download:hover { background:#eaf1f8; border-color:#b7cce0; }
+.source-download .file-size { color:#79889a; font-size:12px; font-weight:400; }
+@media print { .book-resources { display:none; } }

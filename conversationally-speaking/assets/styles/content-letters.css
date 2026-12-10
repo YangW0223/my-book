@@ -1,0 +1,10 @@
+
+
+.chapter-body .letter-points { padding-left: 1.65em; margin: .75em 0 1.25em; }
+.letter-points > li { margin: .35em 0; padding-left: .2em; }
+.letter-points p { margin-bottom: .55em; }
+.numbered-points .dialogue { margin-top: .3em; }
+.dialogue p { margin-bottom: .7em; }
+.translator-note-ref { font: 11px/1 -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; padding-left: 3px; vertical-align: super; }
+.translator-note-ref a { text-decoration: none; }
+.communication-figure img { width: min(100%, 740px); }

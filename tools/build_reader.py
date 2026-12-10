@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Regenerate the shared book navigation, embedded in every standalone HTML.
+"""Regenerate book navigation with stable, local shared asset references.
 
 Run: python3 tools/build_reader.py --all  (requires lxml)
 The index chapter cards define the published chapter order. Section labels are
@@ -15,10 +15,9 @@ from pathlib import Path
 from urllib.parse import quote, unquote, urlsplit
 
 from lxml import etree, html
-from site_ui import cover_data, icon as site_icon, icon_notice, shell_navigation, site_css, site_script
+from site_ui import cover_data, icon as site_icon, icon_notice, shell_navigation
 
 ROOT = Path(__file__).resolve().parent.parent
-SHARED = ROOT / 'shared' / 'reader'
 BOOK = ROOT
 CONFIG = {}
 
@@ -547,7 +546,15 @@ def make_reader_feedback(current_id, chapters):
     return nodes
 
 
-def install(page, current_id, chapters, css, script):
+def resource_href(relative_path):
+    """Keep resource URLs stable so editing CSS/JS never rewrites chapter HTML."""
+    source = ROOT / relative_path
+    if not source.is_file():
+        raise ValueError(f'Missing reader asset: {relative_path}')
+    return CONFIG['shelfHref'].removesuffix('index.html') + relative_path
+
+
+def install(page, current_id, chapters):
     body = page.find('body')
     main = body.xpath(f'./main[{has_class("main")}]')[0]
     # Keep article, illustrations, notes and previous/next navigation unchanged.
@@ -561,7 +568,7 @@ def install(page, current_id, chapters, css, script):
     classes = [c for c in body.get('class', '').split() if c not in {'reader-shell', 'nav-open', 'nav-collapsed', 'menu-open', 'nav-searching', 'reader-settings-open', 'reader-chapter-page', 'site-shell', 'reader-book-page'}]
     body.set('class', ' '.join(classes + ['reader-shell'] + (['reader-chapter-page'] if is_chapter else ['site-shell', 'reader-book-page'])))
     body.set('data-reader-current', current_id)
-    body.set('data-reader-navigation-version', '7')
+    body.set('data-reader-navigation-version', '8')
     body.set('data-reader-book-id', CONFIG['id'])
     position = list(body).index(main)
     topbar, navigation, backdrop = make_navigation(chapters, current_id)
@@ -577,36 +584,34 @@ def install(page, current_id, chapters, css, script):
     for element in make_reader_feedback(current_id, chapters):
         body.append(element)
     head = page.find('head')
-    for previous in head.xpath('./style[@id="reader-navigation-style"] | ./style[@id="site-ui-style"] | ./script[@id="reader-theme-script"] | ./script[@id="reader-config"] | ./script[@id="site-icon-license"]'):
-        head.remove(previous)
-    theme_script, separator, main_script = script.partition('/* reader-theme-init:end */')
-    if not separator:
-        raise ValueError('Missing early theme boundary in reader-navigation.js')
+    asset_ids = {'reader-theme-script', 'reader-config', 'site-icon-license', 'site-ui-style'}
+    asset_ids.update(f'reader-{name}-style' for name in ['navigation', 'notes', 'search', 'review', 'practice'])
+    for previous in list(head):
+        if previous.get('id') in asset_ids:
+            head.remove(previous)
     config = {'bookId': CONFIG['id'], 'title': CONFIG['title'], 'author': CONFIG['author']}
     head.insert(2, node('script', json.dumps(config, ensure_ascii=False).replace('<', '\\u003c'), id='reader-config', type='application/json'))
-    head.insert(3, node('script', '\n' + theme_script.strip() + '\n', id='reader-theme-script'))
-    head.append(node('style', '\n' + css.rstrip() + '\n', id='reader-navigation-style'))
+    # This classic script runs before first paint; it only needs the JSON above.
+    head.insert(3, node('script', id='reader-theme-script', src=resource_href('shared/reader/reader-theme.js')))
+    for name in ['navigation', 'notes', 'search', 'review', 'practice']:
+        head.append(node('link', rel='stylesheet', href=resource_href(f'shared/reader/reader-{name}.css'), id=f'reader-{name}-style'))
     head.append(html.fragment_fromstring(icon_notice()))
     if not is_chapter:
-        head.append(node('style', '\n' + site_css().strip() + '\n', id='site-ui-style'))
+        head.append(node('link', rel='stylesheet', href=resource_href('shared/ui/site.css'), id='site-ui-style'))
     if current_id == 'search':
         from reader_search import build_search_index
         body.append(node('script', json.dumps(build_search_index(chapters), ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c'), id='reader-search-index', type='application/json'))
-    body.append(node('script', '\n' + (SHARED / 'reader-study-store.js').read_text(encoding='utf-8').strip() + '\n', id='reader-study-store-script'))
-    body.append(node('script', '\n' + (SHARED / 'reader-store.js').read_text(encoding='utf-8').strip() + '\n', id='reader-store-script'))
-    body.append(node('script', '\n' + main_script.strip() + '\n', id='reader-navigation-script'))
-    for name in ['notes', 'search', 'review', 'practice']:
-        source = SHARED / f'reader-{name}.js'
-        if not source.is_file():
-            raise ValueError(f'Missing shared reader module: {source.name}')
-        body.append(node('script', '\n' + source.read_text(encoding='utf-8').strip() + '\n', id=f'reader-{name}-script'))
+    # Classic scripts at the end of body retain their existing dependency order
+    # and also work when the complete site is opened through file://.
+    for name in ['study-store', 'store', 'navigation', 'notes', 'search', 'review', 'practice']:
+        body.append(node('script', id=f'reader-{name}-script', src=resource_href(f'shared/reader/reader-{name}.js')))
     if not is_chapter:
-        body.append(node('script', '\n' + site_script().strip() + '\n', id='site-ui-script'))
+        body.append(node('script', id='site-ui-script', src=resource_href('shared/ui/site.js')))
     offline_client = ROOT / 'shared/offline/offline-client.js'
     if offline_client.is_file():
         offline_config = {'root': CONFIG['shelfHref'].removesuffix('index.html'), 'bookId': CONFIG['id']}
         body.append(node('script', json.dumps(offline_config, ensure_ascii=False).replace('<', '\\u003c'), type='application/json', id='offline-config'))
-        body.append(node('script', '\n' + offline_client.read_text(encoding='utf-8').strip() + '\n', id='offline-client-script'))
+        body.append(node('script', id='offline-client-script', src=resource_href('shared/offline/offline-client.js')))
     assert etree.tostring(main, method='html') == before_main, 'Article changed during navigation rebuild'
     return '<!DOCTYPE html>\n' + etree.tostring(page, encoding='unicode', method='html') + '\n'
 
@@ -630,21 +635,20 @@ def build_book(directory):
     configure_book(directory)
     index, chapters = read_catalogue()
     decorate_index(index, chapters)
-    css = '\n'.join((SHARED / f'reader-{name}.css').read_text(encoding='utf-8') for name in ['navigation', 'notes', 'search', 'review', 'practice'])
-    script = (SHARED / 'reader-navigation.js').read_text(encoding='utf-8')
-    outputs = [(BOOK / 'index.html', install(index, 'index', chapters, css, script))]
+    outputs = [(BOOK / 'index.html', install(index, 'index', chapters))]
     for chapter in chapters:
-        outputs.append((BOOK / chapter['filename'], install(chapter['page'], chapter['id'], chapters, css, script)))
+        outputs.append((BOOK / chapter['filename'], install(chapter['page'], chapter['id'], chapters)))
     for current_id, filename in [('bookmarks', 'bookmarks.html'), ('data', 'reading-data.html'), ('notes', 'notes.html'), ('search', 'search.html'), ('review', 'review.html'), ('practice', 'practice.html')]:
-        outputs.append((BOOK / filename, install(make_personal_page(current_id, chapters), current_id, chapters, css, script)))
+        outputs.append((BOOK / filename, install(make_personal_page(current_id, chapters), current_id, chapters)))
     for path, content in outputs:
-        path.write_text(content, encoding='utf-8')
-        print(f'{path.relative_to(ROOT)}: reader updated')
+        if not path.is_file() or path.read_text(encoding='utf-8') != content:
+            path.write_text(content, encoding='utf-8')
+            print(f'{path.relative_to(ROOT)}: reader updated')
     return len(outputs)
 
 
 def main():
-    parser = argparse.ArgumentParser(description='Build offline, self-contained book readers from shared source')
+    parser = argparse.ArgumentParser(description='Build book readers using local shared CSS and JavaScript')
     group = parser.add_mutually_exclusive_group()
     group.add_argument('--book', help='Book directory relative to repository root')
     group.add_argument('--all', action='store_true', help='Rebuild all ready books in books.json (default)')

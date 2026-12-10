@@ -1,18 +1,4 @@
-/* Applied in the head before first paint; kept in this shared source. */
-(() => {
-  const config = JSON.parse(document.getElementById('reader-config')?.textContent || '{}');
-  window.ReaderConfig = Object.freeze(config);
-  let theme = 'light';
-  try {
-    const data = JSON.parse(localStorage.getItem(config.bookId + ':reader:v1') || 'null');
-    const saved = data?.bookId === config.bookId && [1, 2, 3].includes(data?.schemaVersion) ? data.preferences?.theme : null;
-    if (['light', 'paper', 'dark', 'system'].includes(saved)) theme = saved;
-  } catch (_) { /* Storage and malformed records never block reading. */ }
-  document.documentElement.dataset.readerTheme = theme === 'system'
-    ? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme;
-})();
-/* reader-theme-init:end */
-
+/* Shared navigation and personal reading tools; loaded after the page content. */
 (() => {
   'use strict';
 

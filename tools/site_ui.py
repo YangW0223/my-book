@@ -1,4 +1,8 @@
-"""Shared, embedded presentation for the shelf and personal reading pages."""
+"""Shared build-time markup and assets for the shelf and personal pages.
+
+Production pages reference CSS and JavaScript by stable relative URL. Covers
+and icon notices remain embedded so standalone exports preserve them too.
+"""
 from __future__ import annotations
 
 import base64
@@ -31,14 +35,6 @@ def cover_data(book: dict) -> str:
         if path.is_file():
             return 'data:' + mime + ';base64,' + base64.b64encode(path.read_bytes()).decode()
     return ''
-
-
-def site_css() -> str:
-    return (ROOT / 'shared/ui/site.css').read_text(encoding='utf-8')
-
-
-def site_script() -> str:
-    return (ROOT / 'shared/ui/site.js').read_text(encoding='utf-8')
 
 
 def icon_notice() -> str:
