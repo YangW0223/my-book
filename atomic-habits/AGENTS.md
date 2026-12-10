@@ -18,6 +18,8 @@
 | atomic habit | 原子习惯 |
 | identity / identity-based habits | 身份认同／基于身份认同的习惯 |
 | cue / craving / response / reward | 提示／渴望／反应／奖赏 |
+| nonconscious / unconscious / subconscious | 非意识／无意识／潜意识 |
+| feedback loop / habit loop | 反馈回路／习惯循环 |
 | system / goal | 系统／目标 |
 | habit stacking | 习惯叠加 |
 | Habits Scorecard | 习惯记分卡 |
