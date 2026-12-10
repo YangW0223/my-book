@@ -13,6 +13,11 @@
 @media(max-width:760px){.site-sidebar{display:none}.site-main{margin:0;max-width:100%;min-height:calc(100vh - 62px)}.site-content{padding:27px 24px calc(94px + env(safe-area-inset-bottom,0px))}.site-mobile-head{display:flex;height:62px;align-items:center;justify-content:space-between;padding:0 23px;border-bottom:1px solid #e6e9df;background:var(--site-bg);color:var(--site-text);font-family:var(--site-sans)}.site-mobile-head .site-brand{margin:0;padding:0;gap:9px}.site-mobile-head .site-brand-mark{width:28px;height:28px;border-radius:9px}.site-mobile-head .site-brand-mark svg{width:17px;height:17px}.site-mobile-head .site-brand strong{font-size:17px}.site-mobile-head .site-brand small{display:none}.site-mobile-nav{display:flex;align-items:stretch;justify-content:space-around;position:fixed;inset:auto 0 0;z-index:50;height:calc(64px + env(safe-area-inset-bottom,0px));padding-bottom:env(safe-area-inset-bottom,0px);border-top:1px solid var(--site-line);background:#fafbf7f2;backdrop-filter:blur(16px);font-family:var(--site-sans)}.site-mobile-nav a{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:3px;min-width:80px;color:#86917c!important;font-size:12px;line-height:1.5}.site-mobile-nav a.active{color:var(--site-accent)!important}.site-page-head{margin-bottom:25px;gap:12px}.site-page-title{font-size:28px}.site-page-description{font-size:14px}.site-heading-meta{font-size:12px;white-space:normal}.site-footer{align-items:flex-start;margin-top:28px;font-size:12px}.site-footer p{max-width:65%}.site-tabs{gap:24px}.site-tab{font-size:14px!important}.site-empty{padding:35px 5px}}
 @media(max-width:370px){.site-content{padding-left:18px;padding-right:18px}.site-mobile-head{padding-left:18px;padding-right:18px}.site-page-title{font-size:25px}.site-button{padding-left:13px;padding-right:13px}}
 @media(prefers-reduced-motion:reduce){.site-shell *{scroll-behavior:auto!important;transition:none!important}}
+
+/* Keyboard focus must stay above the fixed mobile navigation. */
+@media(max-width:760px){
+  html{scroll-padding-top:80px;scroll-padding-bottom:calc(100px + env(safe-area-inset-bottom,0px))}
+}
 </style><style id="offline-page-style">/* Offline management shares the shelf's quiet typography and real reading data. */
 .offline-wrap{max-width:1090px;margin:auto;padding:40px 48px 65px;color:var(--site-text,#262b31)}
 .offline-header{margin:0 0 32px}.offline-header .offline-kicker{margin:0 0 11px;font-size:12px;letter-spacing:.1em;color:var(--site-muted,#7e857d);font-weight:550}.offline-header h1{margin:0;font-size:32px;line-height:1.4;font-weight:650;letter-spacing:-.04em}.offline-header>p:last-child{margin:8px 0 0;color:var(--site-muted,#7e857d);font-size:14px;line-height:1.8}
@@ -109,13 +114,12 @@ SOFTWARE.
       const search = document.getElementById('shelf-search');
       if (search) {
         event.preventDefault();
-        search.scrollIntoView({block:'center',behavior:'smooth'});
-        search.focus({preventScroll:true});
+        search.dispatchEvent(new Event('reader:open-search'));
       }
     }
   });
 })();
-</script><script type="application/json" id="offline-config">{"root":"./"}</script><script type="application/json" id="offline-catalogue">{"books":[{"bytes":11684885,"directory":"conversationally-speaking","fileCount":21,"id":"conversationally-speaking","title":"谈话的力量","version":"e6038d8950e4c4c5e1c2"},{"bytes":10404619,"directory":"atomic-habits","fileCount":15,"id":"atomic-habits","title":"原子习惯","version":"9e099c0152deb4ba0ae4"}],"version":"2c09c58f10b375667f6d"}</script><script id="offline-client-script">/* Optional website cache. Ordinary HTML remains readable without this API. */
+</script><script type="application/json" id="offline-config">{"root":"./"}</script><script type="application/json" id="offline-catalogue">{"books":[{"bytes":11730154,"directory":"conversationally-speaking","fileCount":21,"id":"conversationally-speaking","title":"谈话的力量","version":"ab62b6572b6d9e05a9bb"},{"bytes":10437246,"directory":"atomic-habits","fileCount":15,"id":"atomic-habits","title":"原子习惯","version":"e86dd9b27e83daaa9afb"}],"version":"20bdd192540500849cb5"}</script><script id="offline-client-script">/* Optional website cache. Ordinary HTML remains readable without this API. */
 (() => {
   'use strict';
   let config;

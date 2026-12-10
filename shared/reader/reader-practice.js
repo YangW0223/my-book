@@ -8,8 +8,9 @@
   const chapterMap = new Map(catalogue.map(chapter => [chapter.id, chapter]));
   const ratings = [['none', '暂不评价'], ['difficult', '还需练习'], ['okay', '基本做到'], ['good', '比较顺利']];
   const params = new URL(location.href).searchParams;
+  const requestedFocusId = params.get('focus') || '';
   const expanded = new Set();
-  let search, chapterFilter, statusFilter, statusTabs, list, count, empty, editorSlot;
+  let search, chapterFilter, statusFilter, statusTabs, list, count, empty, editorSlot, focusNotice;
   let editor = null;
   let deletingId = '';
   let signature = '';
@@ -94,6 +95,10 @@
     count.setAttribute('role', 'status');
     intro.append(count, button('新建练习目标', 'new-goal', true));
     const help = make('p', 'reader-practice-guidance', '由你自己制定目标，记录每次真实尝试。完成状态由你手动确认。');
+    focusNotice = make('p', 'reader-notice');
+    focusNotice.id = 'reader-practice-focus-notice';
+    focusNotice.setAttribute('role', 'status');
+    focusNotice.hidden = true;
     const filters = make('div', 'reader-practice-filters');
     filters.setAttribute('role', 'search');
     filters.setAttribute('aria-label', '筛选练习目标');
@@ -121,10 +126,16 @@
     list.id = 'reader-practice-list';
     empty = make('section', 'reader-empty');
     empty.id = 'reader-practice-empty';
-    root.replaceChildren(intro, help, statusTabs, filters, editorSlot, empty, list);
+    root.replaceChildren(intro, help, focusNotice, statusTabs, filters, editorSlot, empty, list);
     search.addEventListener('input', renderList);
     chapterFilter.addEventListener('change', renderList);
+    const focused = state().goals.find(goal => goal.id === requestedFocusId);
+    if (focused) statusFilter.value = focused.status;
     renderList();
+    if (focused && params.get('create') !== '1') requestAnimationFrame(() => {
+      const card = Array.from(list.children).find(element => element.dataset.practiceId === focused.id);
+      if (card) { card.tabIndex = -1; focus(card, true); }
+    });
     if (params.get('create') === '1') {
       const chapterId = chapterMap.has(params.get('from')) ? params.get('from') : catalogue[0]?.id;
       const chapter = chapterMap.get(chapterId);
@@ -165,6 +176,10 @@
     if (!root) return;
     const editorFocus = editor?.form.contains(document.activeElement) ? document.activeElement : null;
     const { goals, logs } = state();
+    focusNotice.hidden = !requestedFocusId || goals.some(goal => goal.id === requestedFocusId);
+    focusNotice.textContent = focusNotice.hidden ? '' : store.status().persistent
+      ? '未找到这个练习目标。它可能已被删除，或保存在其他书籍或浏览器中。可以查看本书现有的练习。'
+      : '暂时无法定位这个练习目标。本地记录目前不可用，请在本书的数据页检查记录或恢复已有备份。';
     const query = normalize(search.value);
     const byGoal = new Map(goals.map(goal => [goal.id, []]));
     logs.forEach(log => byGoal.get(log.practiceId)?.push(log));

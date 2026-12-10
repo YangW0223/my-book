@@ -80,6 +80,73 @@ assert.equal(store.snapshot().bookmarks.length, 1, 'clearing notes must preserve
 
 console.log('PASS: v1 migration; stable keys; progress/read state/bookmarks retained; v2 notes round-trip; edit timestamps; deletion/clear tombstones; v1 merge; per-book isolation; invalid records rejected; corrupt storage protected; memory-only export.');
 
+// An editor keeps its original record while another page can change or delete it.
+// Validate the draft version after pulling that page's data, before any write.
+{
+  const firstPage = create('annotation-draft');
+  const original = firstPage.upsertAnnotation({chapterId: 'chapter-1', sectionId: 'section-1', note: '原来的笔记'}).annotation;
+  const otherPage = create('annotation-draft');
+  now += 100;
+  const newer = otherPage.upsertAnnotation({...original, note: '另一页保存的新内容'}).annotation;
+  const rawBefore = backing.get(firstPage.key);
+  assert.throws(() => firstPage.upsertAnnotation({...original, note: '旧编辑器中的草稿'}), /其他页面更新/);
+  assert.equal(backing.get(firstPage.key), rawBefore, 'a stale draft must not write to storage');
+  assert.deepEqual(create('annotation-draft').snapshot().annotations[0], newer);
+  firstPage.refresh();
+  now += 100;
+  const edited = firstPage.upsertAnnotation({...firstPage.snapshot().annotations[0], note: '根据最新版本修改'}).annotation;
+  assert.equal(edited.createdAt, original.createdAt);
+  assert(edited.updatedAt > newer.updatedAt);
+  assert.equal(create('annotation-draft').snapshot().annotations[0].note, edited.note);
+
+  now += 100;
+  otherPage.removeAnnotation(original.id);
+  const deletedRaw = backing.get(firstPage.key);
+  assert.throws(() => firstPage.upsertAnnotation({...edited, note: '删除前还在编辑的草稿'}), /不存在/);
+  assert.equal(backing.get(firstPage.key), deletedRaw, 'a stale editor must not revive a deleted note');
+  assert.equal(create('annotation-draft').snapshot().annotations.length, 0);
+  assert(create('annotation-draft').snapshot().deletedAnnotations[original.id] > edited.updatedAt);
+  firstPage.saveProgress('chapter-1', {sectionId: 'section-1', sectionFraction: 0.2, percent: 20});
+  assert.equal(create('annotation-draft').snapshot().annotations.length, 0, 'later ordinary writes must preserve the deletion');
+
+  const fresh = firstPage.upsertAnnotation({chapterId: 'chapter-1', sectionId: 'section-1', note: '明确新建的另一条笔记'}).annotation;
+  now += 100;
+  otherPage.clearAnnotations();
+  const clearedRaw = backing.get(firstPage.key);
+  assert.throws(() => firstPage.upsertAnnotation({...fresh, note: '清空前的旧草稿'}), /不存在/);
+  assert.equal(backing.get(firstPage.key), clearedRaw, 'a stale editor must not undo clearing notes');
+}
+
+// Undo in an older page must preserve a record already restored and edited.
+{
+  const firstPage = create('annotation-undo');
+  const original = firstPage.upsertAnnotation({chapterId: 'chapter-1', sectionId: 'section-1', note: '原来的笔记'}).annotation;
+  now += 100;
+  firstPage.removeAnnotation(original.id);
+  const otherPage = create('annotation-undo');
+  now += 100;
+  otherPage.restoreAnnotation(original);
+  const newer = otherPage.upsertAnnotation({...otherPage.snapshot().annotations[0], note: '恢复后又编辑的笔记', color: 'blue'}).annotation;
+  assert.deepEqual(firstPage.restoreAnnotation(original).annotation, newer);
+  assert.deepEqual(create('annotation-undo').snapshot().annotations[0], newer);
+  assert.equal(create('annotation-undo').snapshot().annotations.length, 1);
+}
+{
+  const firstPage = create('bookmark-undo');
+  const original = firstPage.addBookmark('chapter-1', 'section-1', '原来的名称').bookmark;
+  now += 100;
+  firstPage.removeBookmark(original.id);
+  const otherPage = create('bookmark-undo');
+  now += 100;
+  otherPage.restoreBookmark(original);
+  otherPage.renameBookmark(original.id, '另一页修改的新名称');
+  const newer = otherPage.snapshot().bookmarks[0];
+  assert.deepEqual(firstPage.restoreBookmark(original).bookmark, newer);
+  assert.deepEqual(create('bookmark-undo').snapshot().bookmarks[0], newer);
+  assert.equal(create('bookmark-undo').snapshot().bookmarks.length, 1);
+}
+console.log('PASS: annotation draft conflicts; concurrent deletion and clear protection; latest-version edits; annotation/bookmark undo preserves newer records.');
+
 // A valid file on each side does not imply their union is valid. Reject the
 // entire operation before either memory or storage changes; never truncate it.
 const wideCatalogue = [{...catalogue[0], sections: Array.from({length: 4000}, (_, index) => ({id: 's-' + index, title: '小节 ' + index}))}];

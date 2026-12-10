@@ -426,6 +426,15 @@
       const note = textarea.value.trim();
       if (!note && !record.quote) { error.textContent = '请写下笔记内容。'; focus(textarea); return; }
       try {
+        store.refresh();
+        const latest = record.id && records().find(item => item.id === record.id);
+        if (record.id && (!latest || latest.updatedAt !== record.updatedAt)) {
+          refresh();
+          error.textContent = latest
+            ? '这条笔记已在其他页面更新。草稿仍保留在这里，请先复制要保留的文字，再取消编辑，查看最新内容后修改。'
+            : '这条笔记已在其他页面删除。草稿仍保留在这里，请先复制要保留的文字，再取消编辑；需要保留时可新建笔记。';
+          return;
+        }
         const value = { ...record, note, color };
         if (chapterSelect) { value.chapterId = chapterSelect.value; value.sectionId = sectionSelect.value; }
         const result = store.upsertAnnotation(value);

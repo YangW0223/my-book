@@ -11,8 +11,7 @@
       const search = document.getElementById('shelf-search');
       if (search) {
         event.preventDefault();
-        search.scrollIntoView({block:'center',behavior:'smooth'});
-        search.focus({preventScroll:true});
+        search.dispatchEvent(new Event('reader:open-search'));
       }
     }
   });

@@ -2512,8 +2512,9 @@ SOFTWARE.
       restoreBookmark(value) {
         const record = bookmarkRecord(value);
         return change(updatedAt => {
+          const existing = state.bookmarks.find(item => item.id === record.id);
+          if (existing) return { bookmark: copy(existing) };
           const bookmark = { ...record, updatedAt };
-          state.bookmarks = state.bookmarks.filter(item => item.id !== bookmark.id);
           state.bookmarks.unshift(bookmark);
           delete state.deletedBookmarks[bookmark.id];
           return { bookmark: copy(bookmark) };
@@ -2531,6 +2532,8 @@ SOFTWARE.
         const id = value.id === undefined ? 'n-' + (typeof crypto !== 'undefined' && crypto.randomUUID ? crypto.randomUUID() : Date.now().toString(36) + '-' + Math.random().toString(36).slice(2)) : annotationId(value.id);
         return change(updatedAt => {
           const previous = state.annotations.find(item => item.id === id);
+          if (value.id && !previous) fail('这条笔记已不存在，请重新添加。');
+          if (previous && value.updatedAt !== undefined && time(value.updatedAt, '笔记修改') !== previous.updatedAt) fail('这条笔记已在其他页面更新。请先复制要保留的文字，再取消编辑，查看最新内容后修改。');
           if (!previous && state.annotations.length >= maxAnnotations) fail('笔记已达到 2000 条，请先整理或导出。');
           const annotation = {id, ...content, createdAt: previous ? previous.createdAt : updatedAt, updatedAt};
           state.annotations = state.annotations.filter(item => item.id !== id);
@@ -2551,9 +2554,10 @@ SOFTWARE.
       restoreAnnotation(value) {
         const record = annotationRecord(value);
         return change(updatedAt => {
-          if (!state.annotations.some(item => item.id === record.id) && state.annotations.length >= maxAnnotations) fail('笔记已达到 2000 条，请先整理或导出。');
+          const existing = state.annotations.find(item => item.id === record.id);
+          if (existing) return { annotation: copy(existing) };
+          if (state.annotations.length >= maxAnnotations) fail('笔记已达到 2000 条，请先整理或导出。');
           const annotation = {...record, updatedAt};
-          state.annotations = state.annotations.filter(item => item.id !== record.id);
           state.annotations.unshift(annotation);
           delete state.deletedAnnotations[record.id];
           return {annotation: copy(annotation)};
@@ -4360,6 +4364,15 @@ SOFTWARE.
       const note = textarea.value.trim();
       if (!note && !record.quote) { error.textContent = '请写下笔记内容。'; focus(textarea); return; }
       try {
+        store.refresh();
+        const latest = record.id && records().find(item => item.id === record.id);
+        if (record.id && (!latest || latest.updatedAt !== record.updatedAt)) {
+          refresh();
+          error.textContent = latest
+            ? '这条笔记已在其他页面更新。草稿仍保留在这里，请先复制要保留的文字，再取消编辑，查看最新内容后修改。'
+            : '这条笔记已在其他页面删除。草稿仍保留在这里，请先复制要保留的文字，再取消编辑；需要保留时可新建笔记。';
+          return;
+        }
         const value = { ...record, note, color };
         if (chapterSelect) { value.chapterId = chapterSelect.value; value.sectionId = sectionSelect.value; }
         const result = store.upsertAnnotation(value);
@@ -5373,8 +5386,9 @@ SOFTWARE.
   const chapterMap = new Map(catalogue.map(chapter => [chapter.id, chapter]));
   const ratings = [['none', '暂不评价'], ['difficult', '还需练习'], ['okay', '基本做到'], ['good', '比较顺利']];
   const params = new URL(location.href).searchParams;
+  const requestedFocusId = params.get('focus') || '';
   const expanded = new Set();
-  let search, chapterFilter, statusFilter, statusTabs, list, count, empty, editorSlot;
+  let search, chapterFilter, statusFilter, statusTabs, list, count, empty, editorSlot, focusNotice;
   let editor = null;
   let deletingId = '';
   let signature = '';
@@ -5459,6 +5473,10 @@ SOFTWARE.
     count.setAttribute('role', 'status');
     intro.append(count, button('新建练习目标', 'new-goal', true));
     const help = make('p', 'reader-practice-guidance', '由你自己制定目标，记录每次真实尝试。完成状态由你手动确认。');
+    focusNotice = make('p', 'reader-notice');
+    focusNotice.id = 'reader-practice-focus-notice';
+    focusNotice.setAttribute('role', 'status');
+    focusNotice.hidden = true;
     const filters = make('div', 'reader-practice-filters');
     filters.setAttribute('role', 'search');
     filters.setAttribute('aria-label', '筛选练习目标');
@@ -5486,10 +5504,16 @@ SOFTWARE.
     list.id = 'reader-practice-list';
     empty = make('section', 'reader-empty');
     empty.id = 'reader-practice-empty';
-    root.replaceChildren(intro, help, statusTabs, filters, editorSlot, empty, list);
+    root.replaceChildren(intro, help, focusNotice, statusTabs, filters, editorSlot, empty, list);
     search.addEventListener('input', renderList);
     chapterFilter.addEventListener('change', renderList);
+    const focused = state().goals.find(goal => goal.id === requestedFocusId);
+    if (focused) statusFilter.value = focused.status;
     renderList();
+    if (focused && params.get('create') !== '1') requestAnimationFrame(() => {
+      const card = Array.from(list.children).find(element => element.dataset.practiceId === focused.id);
+      if (card) { card.tabIndex = -1; focus(card, true); }
+    });
     if (params.get('create') === '1') {
       const chapterId = chapterMap.has(params.get('from')) ? params.get('from') : catalogue[0]?.id;
       const chapter = chapterMap.get(chapterId);
@@ -5530,6 +5554,10 @@ SOFTWARE.
     if (!root) return;
     const editorFocus = editor?.form.contains(document.activeElement) ? document.activeElement : null;
     const { goals, logs } = state();
+    focusNotice.hidden = !requestedFocusId || goals.some(goal => goal.id === requestedFocusId);
+    focusNotice.textContent = focusNotice.hidden ? '' : store.status().persistent
+      ? '未找到这个练习目标。它可能已被删除，或保存在其他书籍或浏览器中。可以查看本书现有的练习。'
+      : '暂时无法定位这个练习目标。本地记录目前不可用，请在本书的数据页检查记录或恢复已有备份。';
     const query = normalize(search.value);
     const byGoal = new Map(goals.map(goal => [goal.id, []]));
     logs.forEach(log => byGoal.get(log.practiceId)?.push(log));

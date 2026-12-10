@@ -19,7 +19,12 @@
   const sort = document.getElementById('shelf-sort');
   const initialOrder = new Map(books.map((book, index) => [book.id, index]));
   let filter = 'all';
-  let selectedTab = mode === 'notes' ? 'notes' : 'review';
+  const hubTabs = mode === 'notes' ? ['notes', 'bookmarks'] : ['review', 'practice'];
+  const tabFromURL = () => {
+    const requested = new URL(location.href).searchParams.get('tab');
+    return hubTabs.includes(requested) ? requested : hubTabs[0];
+  };
+  let selectedTab = tabFromURL();
   let unavailable = [];
   let signature = '';
 
@@ -261,11 +266,12 @@
     const article = make('article', 'hub-study-item');
     const copy = make('div', 'hub-record-copy');
     const logs = items(snapshots.get(book.id), 'practiceLogs').filter(log => log.practiceId === record.id);
+    const destination = base(book) + 'practice.html?focus=' + encodeURIComponent(record.id);
     const heading = make('h3');
-    heading.append(link(record.title, base(book) + 'practice.html'));
+    heading.append(link(record.title, destination));
     copy.append(heading, make('p', '', book.title + ' · ' + (record.status === 'completed' ? '已完成' : '进行中') + ' · ' + logs.length + ' 次记录'));
     if (record.description) copy.append(make('p', 'hub-record-note', record.description));
-    article.append(copy, link('查看练习', base(book) + 'practice.html', 'hub-record-action'));
+    article.append(copy, link('查看练习', destination, 'hub-record-action'));
     return article;
   }
 
@@ -365,8 +371,45 @@
   }
 
   if (search) {
+    const compact = window.matchMedia('(max-width: 760px)');
+    const searchTrigger = document.querySelector('.shelf-search-trigger');
+    const searchClose = byId('shelf-search-close');
+    let searchOpen = Boolean(search.value);
+    document.body.classList.add('shelf-search-ready');
+    function updateSearchDisclosure() {
+      const expanded = !compact.matches || searchOpen || Boolean(search.value);
+      document.body.classList.toggle('shelf-search-open', expanded);
+      searchTrigger?.setAttribute('aria-expanded', String(expanded));
+    }
+    function openSearch() {
+      searchOpen = true;
+      updateSearchDisclosure();
+      search.scrollIntoView({ block: 'center', behavior: 'instant' });
+      search.focus({ preventScroll: true });
+    }
+    function closeSearch() {
+      search.value = '';
+      searchOpen = false;
+      renderFilter();
+      updateSearchDisclosure();
+      searchTrigger?.focus();
+    }
     search.addEventListener('input', renderFilter);
     clear.addEventListener('click', () => { search.value = ''; renderFilter(); search.focus(); });
+    searchClose?.addEventListener('click', closeSearch);
+    search.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && !event.isComposing && compact.matches) {
+        event.preventDefault();
+        closeSearch();
+      }
+    });
+    compact.addEventListener('change', () => {
+      if (byId('shelf-controls')?.contains(document.activeElement)) searchOpen = true;
+      updateSearchDisclosure();
+    });
+    // Opening through the shared keyboard shortcut uses the same disclosure.
+    search.addEventListener('reader:open-search', openSearch);
+    updateSearchDisclosure();
     sort.addEventListener('change', renderFilter);
     document.querySelectorAll('[data-shelf-filter]').forEach(button => button.addEventListener('click', () => { filter = button.dataset.shelfFilter; renderFilter(); }));
     byId('shelf-reset').addEventListener('click', () => { filter = 'all'; search.value = ''; renderFilter(); search.focus(); });
@@ -377,15 +420,21 @@
     }));
     document.querySelector('.shelf-search-trigger')?.addEventListener('click', event => {
       event.preventDefault();
-      search.scrollIntoView({block:'center',behavior:'smooth'});
-      search.focus({preventScroll:true});
+      openSearch();
     });
   }
   const tabs = Array.from(document.querySelectorAll('[data-hub-tab]'));
   tabs.forEach((tab,index) => {
     tab.id = 'hub-tab-' + tab.dataset.hubTab;
     tab.setAttribute('aria-controls', 'hub-panel');
-    tab.addEventListener('click', () => { selectedTab = tab.dataset.hubTab; renderHub(); });
+    tab.addEventListener('click', () => {
+      selectedTab = tab.dataset.hubTab;
+      const url = new URL(location.href);
+      url.searchParams.set('tab', selectedTab);
+      // Keep the selected view in this history entry, including after a reload.
+      try { history.replaceState(history.state, '', url); } catch (_) { /* file:// may restrict history writes. */ }
+      renderHub();
+    });
     tab.addEventListener('keydown', event => {
       let next;
       if (event.key === 'ArrowRight') next = (index + 1) % tabs.length;
@@ -400,6 +449,7 @@
   });
   window.addEventListener('storage', event => { if (!event.key || Array.from(stores.values()).some(store => store.key === event.key)) refresh(); });
   window.addEventListener('pageshow', () => refresh());
+  window.addEventListener('popstate', () => { selectedTab = tabFromURL(); if (mode !== 'shelf') renderHub(); });
   window.addEventListener('reader:state-changed', () => refresh());
   document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') refresh(); });
   // Keep local-calendar due dates correct if an index remains open overnight.

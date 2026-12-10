@@ -424,8 +424,9 @@
       restoreBookmark(value) {
         const record = bookmarkRecord(value);
         return change(updatedAt => {
+          const existing = state.bookmarks.find(item => item.id === record.id);
+          if (existing) return { bookmark: copy(existing) };
           const bookmark = { ...record, updatedAt };
-          state.bookmarks = state.bookmarks.filter(item => item.id !== bookmark.id);
           state.bookmarks.unshift(bookmark);
           delete state.deletedBookmarks[bookmark.id];
           return { bookmark: copy(bookmark) };
@@ -443,6 +444,8 @@
         const id = value.id === undefined ? 'n-' + (typeof crypto !== 'undefined' && crypto.randomUUID ? crypto.randomUUID() : Date.now().toString(36) + '-' + Math.random().toString(36).slice(2)) : annotationId(value.id);
         return change(updatedAt => {
           const previous = state.annotations.find(item => item.id === id);
+          if (value.id && !previous) fail('这条笔记已不存在，请重新添加。');
+          if (previous && value.updatedAt !== undefined && time(value.updatedAt, '笔记修改') !== previous.updatedAt) fail('这条笔记已在其他页面更新。请先复制要保留的文字，再取消编辑，查看最新内容后修改。');
           if (!previous && state.annotations.length >= maxAnnotations) fail('笔记已达到 2000 条，请先整理或导出。');
           const annotation = {id, ...content, createdAt: previous ? previous.createdAt : updatedAt, updatedAt};
           state.annotations = state.annotations.filter(item => item.id !== id);
@@ -463,9 +466,10 @@
       restoreAnnotation(value) {
         const record = annotationRecord(value);
         return change(updatedAt => {
-          if (!state.annotations.some(item => item.id === record.id) && state.annotations.length >= maxAnnotations) fail('笔记已达到 2000 条，请先整理或导出。');
+          const existing = state.annotations.find(item => item.id === record.id);
+          if (existing) return { annotation: copy(existing) };
+          if (state.annotations.length >= maxAnnotations) fail('笔记已达到 2000 条，请先整理或导出。');
           const annotation = {...record, updatedAt};
-          state.annotations = state.annotations.filter(item => item.id !== record.id);
           state.annotations.unshift(annotation);
           delete state.deletedAnnotations[record.id];
           return {annotation: copy(annotation)};
