@@ -487,6 +487,7 @@
   const article = document.querySelector('article.reader');
   const catalogue = Array.from(tree.querySelectorAll('.book-chapter')).map(item => ({
     id: item.dataset.chapterId,
+    kind: item.dataset.chapterKind || (item.dataset.chapterId === 'preface' ? 'preface' : 'chapter'),
     label: item.dataset.chapterLabel,
     title: item.dataset.chapterTitle,
     href: item.dataset.chapterHref,
@@ -667,10 +668,10 @@
     renderCatalogueFilter(data);
     const summary = document.getElementById('reader-book-summary');
     if (summary) {
-      const numbered = catalogue.filter(chapter => chapter.id !== 'preface');
+      const numbered = catalogue.filter(chapter => chapter.kind === 'chapter');
       const count = numbered.filter(chapter => data.readState[chapter.id]?.completed).length;
-      const preface = catalogue.some(chapter => chapter.id === 'preface');
-      summary.textContent = count ? `已读 ${count} / ${numbered.length} 章${preface ? ' · 序言' + (data.readState.preface?.completed ? '已读' : '另计') : ''}` : `${numbered.length} 章${preface ? ' · 作者序言' : ''}`;
+      const other = catalogue.length - numbered.length;
+      summary.textContent = numbered.length ? (count ? `已读 ${count} / ${numbered.length} 章` : `${numbered.length} 章`) + (other ? ` · 另有 ${other} 篇` : '') : `${other} 篇已收录`;
     }
     if (current) {
       const completed = Boolean(data.readState[current.id]?.completed);

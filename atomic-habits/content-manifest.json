@@ -1,0 +1,457 @@
+{
+  "bookId": "atomic-habits",
+  "sourceFilename": "Atomic Habits (James Clear) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+  "sourceSha256": "8b5ed5c8f8c8bbacb5261678b6106239fe2f2cef8a69f9b29f7298d8dc1a0c16",
+  "entries": [
+    {
+      "id": "introduction",
+      "kind": "introduction",
+      "label": "导言",
+      "title": "我的故事",
+      "status": "published",
+      "filename": "introduction.html",
+      "sourceFiles": [
+        "OEBPS/xhtml/06_Introduction_My_Story.xhtml"
+      ],
+      "sourceImages": [],
+      "number": "引"
+    },
+    {
+      "id": "chapter-1",
+      "kind": "chapter",
+      "label": "第 1 章",
+      "title": "原子习惯的惊人力量",
+      "status": "planned",
+      "filename": "chapter-1.html",
+      "sourceFiles": [
+        "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml"
+      ],
+      "sourceImages": [
+        "OEBPS/images/Revised_dots.jpg",
+        "OEBPS/images/001_1PercentBetterEveryDay.jpg",
+        "OEBPS/images/002_LatentPotentialvsLinearProgress.jpg"
+      ],
+      "number": "1"
+    },
+    {
+      "id": "chapter-2",
+      "kind": "chapter",
+      "label": "第 2 章",
+      "title": "你的习惯如何塑造你的身份认同，反之亦然",
+      "status": "planned",
+      "filename": "chapter-2.html",
+      "sourceFiles": [
+        "OEBPS/xhtml/09_2_How_Your_Habits_Sha.xhtml"
+      ],
+      "sourceImages": [
+        "OEBPS/images/Revised_dots.jpg",
+        "OEBPS/images/003_IPOModel.jpg",
+        "OEBPS/images/004_OutcomeBasedvsIdentityBased_2.jpg",
+        "OEBPS/images/004_OutcomeBasedvsIdentityBased.jpg"
+      ],
+      "number": "2"
+    },
+    {
+      "id": "chapter-3",
+      "kind": "chapter",
+      "label": "第 3 章",
+      "title": "用四个简单步骤养成更好的习惯",
+      "status": "planned",
+      "filename": "chapter-3.html",
+      "sourceFiles": [
+        "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml"
+      ],
+      "sourceImages": [
+        "OEBPS/images/Revised_dots.jpg",
+        "OEBPS/images/005_FourStages.jpg",
+        "OEBPS/images/006_HabitLoop.jpg"
+      ],
+      "number": "3"
+    },
+    {
+      "id": "chapter-4",
+      "kind": "chapter",
+      "label": "第 4 章",
+      "title": "那个看起来不太对劲的人",
+      "status": "planned",
+      "filename": "chapter-4.html",
+      "sourceFiles": [
+        "OEBPS/xhtml/12_4_The_Man_Who_Didn_t_.xhtml"
+      ],
+      "sourceImages": [
+        "OEBPS/images/Revised_dots.jpg"
+      ],
+      "number": "4"
+    },
+    {
+      "id": "chapter-5",
+      "kind": "chapter",
+      "label": "第 5 章",
+      "title": "开始一个新习惯的最佳方法",
+      "status": "planned",
+      "filename": "chapter-5.html",
+      "sourceFiles": [
+        "OEBPS/xhtml/13_5_The_Best_Way_to_Sta.xhtml"
+      ],
+      "sourceImages": [
+        "OEBPS/images/Revised_dots.jpg",
+        "OEBPS/images/007_HabitStacking.jpg"
+      ],
+      "number": "5"
+    },
+    {
+      "id": "chapter-6",
+      "kind": "chapter",
+      "label": "第 6 章",
+      "title": "动力被高估了，环境往往更重要",
+      "status": "planned",
+      "filename": "chapter-6.html",
+      "sourceFiles": [
+        "OEBPS/xhtml/14_6_Motivation_Is_Overr.xhtml"
+      ],
+      "sourceImages": [
+        "OEBPS/images/Revised_dots.jpg",
+        "OEBPS/images/invalid_page_number.jpg"
+      ],
+      "number": "6"
+    },
+    {
+      "id": "chapter-7",
+      "kind": "chapter",
+      "label": "第 7 章",
+      "title": "自控力的秘密",
+      "status": "planned",
+      "filename": "chapter-7.html",
+      "sourceFiles": [
+        "OEBPS/xhtml/15_7_The_Secret_to_Self-.xhtml"
+      ],
+      "sourceImages": [
+        "OEBPS/images/Revised_dots.jpg"
+      ],
+      "number": "7"
+    },
+    {
+      "id": "chapter-8",
+      "kind": "chapter",
+      "label": "第 8 章",
+      "title": "如何让一个习惯令人难以抗拒",
+      "status": "planned",
+      "filename": "chapter-8.html",
+      "sourceFiles": [
+        "OEBPS/xhtml/17_8_How_to_Make_a_Habit.xhtml"
+      ],
+      "sourceImages": [
+        "OEBPS/images/Revised_dots.jpg",
+        "OEBPS/images/0088_DopamineSpike.jpg"
+      ],
+      "number": "8"
+    },
+    {
+      "id": "chapter-9",
+      "kind": "chapter",
+      "label": "第 9 章",
+      "title": "家人和朋友在塑造习惯中的作用",
+      "status": "planned",
+      "filename": "chapter-9.html",
+      "sourceFiles": [
+        "OEBPS/xhtml/18_9_The_Role_of_Family_.xhtml"
+      ],
+      "sourceImages": [
+        "OEBPS/images/Revised_dots.jpg",
+        "OEBPS/images/009_AschLines.jpg"
+      ],
+      "number": "9"
+    },
+    {
+      "id": "chapter-10",
+      "kind": "chapter",
+      "label": "第 10 章",
+      "title": "如何找到并改变坏习惯的根源",
+      "status": "planned",
+      "filename": "chapter-10.html",
+      "sourceFiles": [
+        "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml"
+      ],
+      "sourceImages": [
+        "OEBPS/images/Revised_dots.jpg"
+      ],
+      "number": "10"
+    },
+    {
+      "id": "chapter-11",
+      "kind": "chapter",
+      "label": "第 11 章",
+      "title": "走得慢一点，但绝不后退",
+      "status": "planned",
+      "filename": "chapter-11.html",
+      "sourceFiles": [
+        "OEBPS/xhtml/21_11_Walk_Slowly_but_Ne.xhtml"
+      ],
+      "sourceImages": [
+        "OEBPS/images/Revised_dots.jpg",
+        "OEBPS/images/010_HabitLine.jpg",
+        "OEBPS/images/011_AutomaticityCurve.jpg"
+      ],
+      "number": "11"
+    },
+    {
+      "id": "chapter-12",
+      "kind": "chapter",
+      "label": "第 12 章",
+      "title": "最小努力法则",
+      "status": "planned",
+      "filename": "chapter-12.html",
+      "sourceFiles": [
+        "OEBPS/xhtml/22_12_The_Law_of_Least_E.xhtml"
+      ],
+      "sourceImages": [
+        "OEBPS/images/Revised_dots.jpg",
+        "OEBPS/images/Fig12_071218.jpg"
+      ],
+      "number": "12"
+    },
+    {
+      "id": "chapter-13",
+      "kind": "chapter",
+      "label": "第 13 章",
+      "title": "如何用两分钟法则停止拖延",
+      "status": "planned",
+      "filename": "chapter-13.html",
+      "sourceFiles": [
+        "OEBPS/xhtml/23_13_How_to_Stop_Procra.xhtml"
+      ],
+      "sourceImages": [
+        "OEBPS/images/Revised_dots.jpg",
+        "OEBPS/images/013_DecisiveMomentsTree.jpg"
+      ],
+      "number": "13"
+    },
+    {
+      "id": "chapter-14",
+      "kind": "chapter",
+      "label": "第 14 章",
+      "title": "如何让好习惯成为必然，让坏习惯无从发生",
+      "status": "planned",
+      "filename": "chapter-14.html",
+      "sourceFiles": [
+        "OEBPS/xhtml/24_14_How_to_Make_Good_H.xhtml"
+      ],
+      "sourceImages": [
+        "OEBPS/images/Revised_dots.jpg"
+      ],
+      "number": "14"
+    },
+    {
+      "id": "chapter-15",
+      "kind": "chapter",
+      "label": "第 15 章",
+      "title": "行为改变的首要法则",
+      "status": "planned",
+      "filename": "chapter-15.html",
+      "sourceFiles": [
+        "OEBPS/xhtml/26_15_The_Cardinal_Rule_.xhtml"
+      ],
+      "sourceImages": [
+        "OEBPS/images/Revised_dots.jpg"
+      ],
+      "number": "15"
+    },
+    {
+      "id": "chapter-16",
+      "kind": "chapter",
+      "label": "第 16 章",
+      "title": "如何每天坚持好习惯",
+      "status": "planned",
+      "filename": "chapter-16.html",
+      "sourceFiles": [
+        "OEBPS/xhtml/27_16_How_to_Stick_with_.xhtml"
+      ],
+      "sourceImages": [
+        "OEBPS/images/Revised_dots.jpg"
+      ],
+      "number": "16"
+    },
+    {
+      "id": "chapter-17",
+      "kind": "chapter",
+      "label": "第 17 章",
+      "title": "责任伙伴如何改变一切",
+      "status": "planned",
+      "filename": "chapter-17.html",
+      "sourceFiles": [
+        "OEBPS/xhtml/28_17_How_an_Accountabil.xhtml"
+      ],
+      "sourceImages": [
+        "OEBPS/images/Revised_dots.jpg"
+      ],
+      "number": "17"
+    },
+    {
+      "id": "chapter-18",
+      "kind": "chapter",
+      "label": "第 18 章",
+      "title": "天赋的真相：基因何时重要，何时不重要",
+      "status": "planned",
+      "filename": "chapter-18.html",
+      "sourceFiles": [
+        "OEBPS/xhtml/30_18_The_Truth_About_Ta.xhtml"
+      ],
+      "sourceImages": [
+        "OEBPS/images/Revised_dots.jpg"
+      ],
+      "number": "18"
+    },
+    {
+      "id": "chapter-19",
+      "kind": "chapter",
+      "label": "第 19 章",
+      "title": "恰到好处法则：如何在生活和工作中保持动力",
+      "status": "planned",
+      "filename": "chapter-19.html",
+      "sourceFiles": [
+        "OEBPS/xhtml/31_19_The_Goldilocks_Rul.xhtml"
+      ],
+      "sourceImages": [
+        "OEBPS/images/Revised_dots.jpg",
+        "OEBPS/images/014_GoldilocksRule.jpg"
+      ],
+      "number": "19"
+    },
+    {
+      "id": "chapter-20",
+      "kind": "chapter",
+      "label": "第 20 章",
+      "title": "养成好习惯的弊端",
+      "status": "planned",
+      "filename": "chapter-20.html",
+      "sourceFiles": [
+        "OEBPS/xhtml/32_20_The_Downside_of_Cr.xhtml"
+      ],
+      "sourceImages": [
+        "OEBPS/images/Revised_dots.jpg",
+        "OEBPS/images/015_MasteryProcess-a.jpg",
+        "OEBPS/images/015_MasteryProcess-b.jpg"
+      ],
+      "number": "20"
+    },
+    {
+      "id": "conclusion",
+      "kind": "conclusion",
+      "label": "结语",
+      "title": "持久成果的秘密",
+      "status": "planned",
+      "filename": "conclusion.html",
+      "sourceFiles": [
+        "OEBPS/xhtml/33_Conclusion_The_Secret.xhtml"
+      ],
+      "sourceImages": [],
+      "number": "结"
+    },
+    {
+      "id": "appendix-lessons",
+      "kind": "supplement",
+      "label": "附录",
+      "title": "四大法则的补充心得",
+      "status": "planned",
+      "filename": "appendix-lessons.html",
+      "sourceFiles": [
+        "OEBPS/xhtml/36_Little_Lessons_from_t.xhtml"
+      ],
+      "sourceImages": [
+        "OEBPS/images/Revised_dots.jpg"
+      ],
+      "number": "附"
+    },
+    {
+      "id": "appendix-resources",
+      "kind": "supplement",
+      "label": "附录",
+      "title": "延伸阅读与应用资源",
+      "status": "planned",
+      "filename": "appendix-resources.html",
+      "sourceFiles": [
+        "OEBPS/xhtml/35_What_Should_You_Read_.xhtml",
+        "OEBPS/xhtml/37_How_to_Apply_These_Id.xhtml",
+        "OEBPS/xhtml/38_How_to_Apply_These_Id.xhtml"
+      ],
+      "sourceImages": [
+        "OEBPS/images/Revised_dots.jpg"
+      ],
+      "number": "附"
+    },
+    {
+      "id": "acknowledgments",
+      "kind": "supplement",
+      "label": "致谢",
+      "title": "致谢",
+      "status": "planned",
+      "filename": "acknowledgments.html",
+      "sourceFiles": [
+        "OEBPS/xhtml/39_Acknowledgments.xhtml"
+      ],
+      "sourceImages": [],
+      "number": "附"
+    },
+    {
+      "id": "source-notes",
+      "kind": "supplement",
+      "label": "原书说明",
+      "title": "注释与参考资料说明",
+      "status": "planned",
+      "filename": "source-notes.html",
+      "sourceFiles": [
+        "OEBPS/xhtml/40_Notes.xhtml"
+      ],
+      "sourceImages": [],
+      "number": "附"
+    },
+    {
+      "id": "subject-index",
+      "kind": "supplement",
+      "label": "索引",
+      "title": "原书索引",
+      "status": "planned",
+      "filename": "subject-index.html",
+      "sourceFiles": [
+        "OEBPS/xhtml/41_Index.xhtml"
+      ],
+      "sourceImages": [],
+      "number": "附"
+    },
+    {
+      "id": "front-matter",
+      "kind": "supplement",
+      "label": "书前资料",
+      "title": "书名、版权与题记",
+      "status": "planned",
+      "filename": "front-matter.html",
+      "sourceFiles": [
+        "OEBPS/xhtml/02_Title_Page.xhtml",
+        "OEBPS/xhtml/03_Copyright.xhtml",
+        "OEBPS/xhtml/04_Epigraph.xhtml"
+      ],
+      "sourceImages": [
+        "OEBPS/images/9780735211308_title_page.jpg",
+        "OEBPS/images/Avery_logo.jpg",
+        "OEBPS/images/penguin-logo-for-copyright.jpg"
+      ],
+      "number": "附"
+    },
+    {
+      "id": "about-author",
+      "kind": "supplement",
+      "label": "书后资料",
+      "title": "作者介绍与出版方说明",
+      "status": "planned",
+      "filename": "about-author.html",
+      "sourceFiles": [
+        "OEBPS/xhtml/77_About_the_Author.xhtml",
+        "OEBPS/xhtml/next-reads.xhtml"
+      ],
+      "sourceImages": [
+        "OEBPS/images/next-reads_logo.jpg"
+      ],
+      "number": "附"
+    }
+  ]
+}

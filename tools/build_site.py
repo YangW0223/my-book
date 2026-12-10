@@ -69,15 +69,17 @@ def catalogue_for(book: dict) -> list[dict]:
         if url.scheme or url.netloc or chapter_path.resolve().parent != directory or not chapter_path.is_file():
             raise ValueError(f'Invalid chapter link: {link.get("href")}')
         chapter_id = 'preface' if card.get('id') == 'author-preface' else card.get('id')
+        kind = card.get('data-chapter-kind', 'preface' if chapter_id == 'preface' else 'chapter')
         chapter = html.parse(str(chapter_path)).getroot()
         headings = chapter.xpath(f"//div[{has_class('chapter-body')}]//*[self::h2 or self::h3]")
-        sections = [{'id': 'chapter-start', 'title': '序言正文' if chapter_id == 'preface' else '本章开篇'}]
+        sections = [{'id': 'chapter-start', 'title': '序言正文' if chapter_id == 'preface' else ('本章开篇' if kind == 'chapter' else '本篇正文')}]
         for heading in headings:
             for sup in heading.xpath('.//sup'):
                 sup.drop_tree()
             sections.append({'id': heading.get('id'), 'title': ' '.join(heading.text_content().split())})
         catalogue.append({
             'id': chapter_id,
+            'kind': kind,
             'label': card.xpath(f"./p[{has_class('chapter-number')}]")[0].text_content().strip(),
             'title': link.text_content().strip(),
             'href': './' + quote(filename),
@@ -96,8 +98,9 @@ def book_card(book: dict) -> str:
     author = e(book.get('author') or '知识框架与阅读笔记')
     if ready:
         chapters = book['catalogue']
-        count = sum(chapter['id'] != 'preface' for chapter in chapters)
-        summary = f'{count} 章' + (' · 作者序言' if any(chapter['id'] == 'preface' for chapter in chapters) else '')
+        count = sum(chapter['kind'] == 'chapter' for chapter in chapters)
+        other = len(chapters) - count
+        summary = (f'{count} 章' + (f' · 另有 {other} 篇' if other else '')) if count else f'{other} 篇已收录'
         first = book_url + chapters[0]['href'].removeprefix('./')
         controls = f'''<div class="book-reading"><span data-book-summary>{summary}</span><progress class="book-progress" max="100" value="0" hidden></progress><span class="book-reading-detail" data-book-position hidden></span></div>
         <div class="book-actions"><a class="book-primary" data-book-start href="{first}"><span>开始阅读</span><span aria-hidden="true">→</span></a><a class="book-secondary" href="{book_url}index.html">全书目录</a><a class="book-secondary" data-book-review href="{book_url}review.html">复习清单</a><a class="book-secondary" href="{book_url}practice.html">练习记录</a></div>'''

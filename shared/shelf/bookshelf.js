@@ -40,13 +40,14 @@
       const recent = data.lastRead;
       const chapter = recent && book.catalogue.find(item => item.id === recent.chapterId);
       const section = chapter && chapter.sections.find(item => item.id === recent.sectionId);
-      const numbered = book.catalogue.filter(item => item.id !== 'preface');
+      const numbered = book.catalogue.filter(item => (item.kind || (item.id === 'preface' ? 'preface' : 'chapter')) === 'chapter');
       const completed = numbered.filter(item => data.readState[item.id]?.completed).length;
       const summary = card.querySelector('[data-book-summary]');
       const detail = card.querySelector('[data-book-position]');
       const meter = card.querySelector('progress');
       const primary = card.querySelector('[data-book-start]');
-      summary.textContent = completed ? `已读 ${completed} / ${numbered.length} 章` : `${numbered.length} 章 · ${book.catalogue.some(item => item.id === 'preface') ? '作者序言' : '已收录'}`;
+      const other = book.catalogue.length - numbered.length;
+      summary.textContent = numbered.length ? (completed ? `已读 ${completed} / ${numbered.length} 章` : `${numbered.length} 章`) + (other ? ` · 另有 ${other} 篇` : '') : `${other} 篇已收录`;
       if (chapter && section) {
         primary.href = './' + book.directory + '/' + chapter.href.replace(/^\.\//, '') + '?reader-resume=1#' + encodeURIComponent(recent.sectionId);
         primary.querySelector('span').textContent = '继续阅读';

@@ -1,0 +1,510 @@
+{
+  "id": "introduction",
+  "kind": "introduction",
+  "label": "导言",
+  "title": "我的故事",
+  "files": [
+    "OEBPS/xhtml/06_Introduction_My_Story.xhtml"
+  ],
+  "blocks": [
+    {
+      "id": "b1-001",
+      "tag": "h2",
+      "css_class": "x03-Chapter-Title-BRK1",
+      "source_file": "OEBPS/xhtml/06_Introduction_My_Story.xhtml",
+      "html": "Introduction",
+      "text": "Introduction"
+    },
+    {
+      "id": "b1-002",
+      "tag": "h2",
+      "css_class": "x03-Chapter-Subtitle",
+      "source_file": "OEBPS/xhtml/06_Introduction_My_Story.xhtml",
+      "html": "My Story",
+      "text": "My Story"
+    },
+    {
+      "id": "b1-003",
+      "tag": "p",
+      "css_class": "x03-CO-Body-Text",
+      "source_file": "OEBPS/xhtml/06_Introduction_My_Story.xhtml",
+      "html": "O<span>N THE FINAL </span>day of my sophomore year of high school, I was hit in the face with a baseball bat. As my classmate took a full swing, the bat slipped out of his hands and came flying toward me before striking me directly between the eyes. I have no memory of the moment of impact.",
+      "text": "ON THE FINAL day of my sophomore year of high school, I was hit in the face with a baseball bat. As my classmate took a full swing, the bat slipped out of his hands and came flying toward me before striking me directly between the eyes. I have no memory of the moment of impact."
+    },
+    {
+      "id": "b1-004",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/06_Introduction_My_Story.xhtml",
+      "html": "The bat smashed into my face with such force that it crushed my nose into a distorted U-shape. The collision sent the soft tissue of my brain slamming into the inside of my skull. Immediately, a wave of swelling surged throughout my head. In a fraction of a second, I had a broken nose, multiple skull fractures, and two shattered eye sockets.",
+      "text": "The bat smashed into my face with such force that it crushed my nose into a distorted U-shape. The collision sent the soft tissue of my brain slamming into the inside of my skull. Immediately, a wave of swelling surged throughout my head. In a fraction of a second, I had a broken nose, multiple skull fractures, and two shattered eye sockets."
+    },
+    {
+      "id": "b1-005",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/06_Introduction_My_Story.xhtml",
+      "html": "When I opened my eyes, I saw people staring at me and running over to help. I looked down and noticed spots of red on my clothes. One of my classmates took the shirt off his back and handed it to me. I used it to plug the stream of blood rushing from my broken nose. Shocked and confused, I was unaware of how seriously I had been injured.",
+      "text": "When I opened my eyes, I saw people staring at me and running over to help. I looked down and noticed spots of red on my clothes. One of my classmates took the shirt off his back and handed it to me. I used it to plug the stream of blood rushing from my broken nose. Shocked and confused, I was unaware of how seriously I had been injured."
+    },
+    {
+      "id": "b1-006",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/06_Introduction_My_Story.xhtml",
+      "html": "My teacher looped his arm around my shoulder and we began the long walk to the nurse’s office: across the field, down the hill, and back into school. Random hands touched my sides, holding me upright. We took our time and walked slowly. Nobody realized that every minute mattered.",
+      "text": "My teacher looped his arm around my shoulder and we began the long walk to the nurse’s office: across the field, down the hill, and back into school. Random hands touched my sides, holding me upright. We took our time and walked slowly. Nobody realized that every minute mattered."
+    },
+    {
+      "id": "b1-007",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/06_Introduction_My_Story.xhtml",
+      "html": "When we arrived at the nurse’s office, she asked me a series of questions.",
+      "text": "When we arrived at the nurse’s office, she asked me a series of questions."
+    },
+    {
+      "id": "b1-008",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/06_Introduction_My_Story.xhtml",
+      "html": "“What year is it?”",
+      "text": "“What year is it?”"
+    },
+    {
+      "id": "b1-009",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/06_Introduction_My_Story.xhtml",
+      "html": "“1998,” I answered. It was actually 2002.",
+      "text": "“1998,” I answered. It was actually 2002."
+    },
+    {
+      "id": "b1-010",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/06_Introduction_My_Story.xhtml",
+      "html": "“Who is the president of the United States?”",
+      "text": "“Who is the president of the United States?”"
+    },
+    {
+      "id": "b1-011",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/06_Introduction_My_Story.xhtml",
+      "html": "“Bill Clinton,” I said. The correct answer was George W. Bush.",
+      "text": "“Bill Clinton,” I said. The correct answer was George W. Bush."
+    },
+    {
+      "id": "b1-012",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/06_Introduction_My_Story.xhtml",
+      "html": "“What is your mom’s name?”",
+      "text": "“What is your mom’s name?”"
+    },
+    {
+      "id": "b1-013",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/06_Introduction_My_Story.xhtml",
+      "html": "“Uh. Um.” I stalled. Ten seconds passed.",
+      "text": "“Uh. Um.” I stalled. Ten seconds passed."
+    },
+    {
+      "id": "b1-014",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/06_Introduction_My_Story.xhtml",
+      "html": "“Patti,” I said casually, ignoring the fact that it had taken me ten seconds to remember my own mother’s name.",
+      "text": "“Patti,” I said casually, ignoring the fact that it had taken me ten seconds to remember my own mother’s name."
+    },
+    {
+      "id": "b1-015",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/06_Introduction_My_Story.xhtml",
+      "html": "That is the last question I remember. My body was unable to handle the rapid swelling in my brain and I lost consciousness before the ambulance arrived. Minutes later, I was carried out of school and taken to the local hospital.",
+      "text": "That is the last question I remember. My body was unable to handle the rapid swelling in my brain and I lost consciousness before the ambulance arrived. Minutes later, I was carried out of school and taken to the local hospital."
+    },
+    {
+      "id": "b1-016",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/06_Introduction_My_Story.xhtml",
+      "html": "Shortly after arriving, my body began shutting down. I struggled with basic functions like swallowing and breathing. I had my first seizure of the day. Then I stopped breathing entirely. As the doctors hurried to supply me with oxygen, they also decided the local hospital was unequipped to handle the situation and ordered a helicopter to fly me to a larger hospital in Cincinnati.",
+      "text": "Shortly after arriving, my body began shutting down. I struggled with basic functions like swallowing and breathing. I had my first seizure of the day. Then I stopped breathing entirely. As the doctors hurried to supply me with oxygen, they also decided the local hospital was unequipped to handle the situation and ordered a helicopter to fly me to a larger hospital in Cincinnati."
+    },
+    {
+      "id": "b1-017",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/06_Introduction_My_Story.xhtml",
+      "html": "I was rolled out of the emergency room doors and toward the helipad across the street. The stretcher rattled on a bumpy sidewalk as one nurse pushed me along while another pumped each breath into me by hand. My mother, who had arrived at the hospital a few moments before, climbed into the helicopter beside me. I remained unconscious and unable to breathe on my own as she held my hand during the flight.",
+      "text": "I was rolled out of the emergency room doors and toward the helipad across the street. The stretcher rattled on a bumpy sidewalk as one nurse pushed me along while another pumped each breath into me by hand. My mother, who had arrived at the hospital a few moments before, climbed into the helicopter beside me. I remained unconscious and unable to breathe on my own as she held my hand during the flight."
+    },
+    {
+      "id": "b1-018",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/06_Introduction_My_Story.xhtml",
+      "html": "While my mother rode with me in the helicopter, my father went home to check on my brother and sister and break the news to them. He choked back tears as he explained to my sister that he would miss her eighth-grade graduation ceremony that night. After passing my siblings off to family and friends, he drove to Cincinnati to meet my mother.",
+      "text": "While my mother rode with me in the helicopter, my father went home to check on my brother and sister and break the news to them. He choked back tears as he explained to my sister that he would miss her eighth-grade graduation ceremony that night. After passing my siblings off to family and friends, he drove to Cincinnati to meet my mother."
+    },
+    {
+      "id": "b1-019",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/06_Introduction_My_Story.xhtml",
+      "html": "When my mom and I landed on the roof of the hospital, a team of nearly twenty doctors and nurses sprinted onto the helipad and wheeled me into the trauma unit. By this time, the swelling in my brain had become so severe that I was having repeated post-traumatic seizures. My broken bones needed to be fixed, but I was in no condition to undergo surgery. After yet another seizure—my third of the day—I was put into a medically induced coma and placed on a ventilator.",
+      "text": "When my mom and I landed on the roof of the hospital, a team of nearly twenty doctors and nurses sprinted onto the helipad and wheeled me into the trauma unit. By this time, the swelling in my brain had become so severe that I was having repeated post-traumatic seizures. My broken bones needed to be fixed, but I was in no condition to undergo surgery. After yet another seizure—my third of the day—I was put into a medically induced coma and placed on a ventilator."
+    },
+    {
+      "id": "b1-020",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/06_Introduction_My_Story.xhtml",
+      "html": "My parents were no strangers to this hospital. Ten years earlier, they had entered the same building on the ground floor after my sister was diagnosed with leukemia at age three. I was five at the time. My brother was just six months old. After two and a half years of chemotherapy treatments, spinal taps, and bone marrow biopsies, my little sister finally walked out of the hospital happy, healthy, and cancer free. And now, after ten years of normal life, my parents found themselves back in the same place with a different child.",
+      "text": "My parents were no strangers to this hospital. Ten years earlier, they had entered the same building on the ground floor after my sister was diagnosed with leukemia at age three. I was five at the time. My brother was just six months old. After two and a half years of chemotherapy treatments, spinal taps, and bone marrow biopsies, my little sister finally walked out of the hospital happy, healthy, and cancer free. And now, after ten years of normal life, my parents found themselves back in the same place with a different child."
+    },
+    {
+      "id": "b1-021",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/06_Introduction_My_Story.xhtml",
+      "html": "While I slipped into a coma, the hospital sent a priest and a social worker to comfort my parents. It was the same priest who had met with them a decade earlier on the evening they found out my sister had cancer.",
+      "text": "While I slipped into a coma, the hospital sent a priest and a social worker to comfort my parents. It was the same priest who had met with them a decade earlier on the evening they found out my sister had cancer."
+    },
+    {
+      "id": "b1-022",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/06_Introduction_My_Story.xhtml",
+      "html": "As day faded into night, a series of machines kept me alive. My parents slept restlessly on a hospital mattress—one moment they would collapse from fatigue, the next they would be wide awake with worry. My mother would tell me later, “It was one of the worst nights I’ve ever had.”",
+      "text": "As day faded into night, a series of machines kept me alive. My parents slept restlessly on a hospital mattress—one moment they would collapse from fatigue, the next they would be wide awake with worry. My mother would tell me later, “It was one of the worst nights I’ve ever had.”"
+    },
+    {
+      "id": "b1-023",
+      "tag": "h3",
+      "css_class": "x05-Head-A",
+      "source_file": "OEBPS/xhtml/06_Introduction_My_Story.xhtml",
+      "html": "MY RECOVERY",
+      "text": "MY RECOVERY"
+    },
+    {
+      "id": "b1-024",
+      "tag": "p",
+      "css_class": "x04-Body-Text-FL",
+      "source_file": "OEBPS/xhtml/06_Introduction_My_Story.xhtml",
+      "html": "Mercifully, by the next morning my breathing had rebounded to the point where the doctors felt comfortable releasing me from the coma. When I finally regained consciousness, I discovered that I had lost my ability to smell. As a test, a nurse asked me to blow my nose and sniff an apple juice box. My sense of smell returned, but—to everyone’s surprise—the act of blowing my nose forced air through the fractures in my eye socket and pushed my left eye outward. My eyeball bulged out of the socket, held precariously in place by my eyelid and the optic nerve attaching my eye to my brain.",
+      "text": "Mercifully, by the next morning my breathing had rebounded to the point where the doctors felt comfortable releasing me from the coma. When I finally regained consciousness, I discovered that I had lost my ability to smell. As a test, a nurse asked me to blow my nose and sniff an apple juice box. My sense of smell returned, but—to everyone’s surprise—the act of blowing my nose forced air through the fractures in my eye socket and pushed my left eye outward. My eyeball bulged out of the socket, held precariously in place by my eyelid and the optic nerve attaching my eye to my brain."
+    },
+    {
+      "id": "b1-025",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/06_Introduction_My_Story.xhtml",
+      "html": "The ophthalmologist said my eye would gradually slide back into place as the air seeped out, but it was hard to tell how long this would take. I was scheduled for surgery one week later, which would allow me some additional time to heal. I looked like I had been on the wrong end of a boxing match, but I was cleared to leave the hospital. I returned home with a broken nose, half a dozen facial fractures, and a bulging left eye.",
+      "text": "The ophthalmologist said my eye would gradually slide back into place as the air seeped out, but it was hard to tell how long this would take. I was scheduled for surgery one week later, which would allow me some additional time to heal. I looked like I had been on the wrong end of a boxing match, but I was cleared to leave the hospital. I returned home with a broken nose, half a dozen facial fractures, and a bulging left eye."
+    },
+    {
+      "id": "b1-026",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/06_Introduction_My_Story.xhtml",
+      "html": "The following months were hard. It felt like everything in my life was on pause. I had double vision for weeks; I literally couldn’t see straight. It took more than a month, but my eyeball did eventually return to its normal location. Between the seizures and my vision problems, it was eight months before I could drive a car again. At physical therapy, I practiced basic motor patterns like walking in a straight line. I was determined not to let my injury get me down, but there were more than a few moments when I felt depressed and overwhelmed.",
+      "text": "The following months were hard. It felt like everything in my life was on pause. I had double vision for weeks; I literally couldn’t see straight. It took more than a month, but my eyeball did eventually return to its normal location. Between the seizures and my vision problems, it was eight months before I could drive a car again. At physical therapy, I practiced basic motor patterns like walking in a straight line. I was determined not to let my injury get me down, but there were more than a few moments when I felt depressed and overwhelmed."
+    },
+    {
+      "id": "b1-027",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/06_Introduction_My_Story.xhtml",
+      "html": "I became painfully aware of how far I had to go when I returned to the baseball field one year later. Baseball had always been a major part of my life. My dad had played minor league baseball for the St. Louis Cardinals, and I had a dream of playing professionally, too. After months of rehabilitation, what I wanted more than anything was to get back on the field.",
+      "text": "I became painfully aware of how far I had to go when I returned to the baseball field one year later. Baseball had always been a major part of my life. My dad had played minor league baseball for the St. Louis Cardinals, and I had a dream of playing professionally, too. After months of rehabilitation, what I wanted more than anything was to get back on the field."
+    },
+    {
+      "id": "b1-028",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/06_Introduction_My_Story.xhtml",
+      "html": "But my return to baseball was not smooth. When the season rolled around, I was the only junior to be cut from the varsity baseball team. I was sent down to play with the sophomores on junior varsity. I had been playing since age four, and for someone who had spent so much time and effort on the sport, getting cut was humiliating. I vividly remember the day it happened. I sat in my car and cried as I flipped through the radio, desperately searching for a song that would make me feel better.",
+      "text": "But my return to baseball was not smooth. When the season rolled around, I was the only junior to be cut from the varsity baseball team. I was sent down to play with the sophomores on junior varsity. I had been playing since age four, and for someone who had spent so much time and effort on the sport, getting cut was humiliating. I vividly remember the day it happened. I sat in my car and cried as I flipped through the radio, desperately searching for a song that would make me feel better."
+    },
+    {
+      "id": "b1-029",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/06_Introduction_My_Story.xhtml",
+      "html": "After a year of self-doubt, I managed to make the varsity team as a senior, but I rarely made it on the field. In total, I played eleven innings of high school varsity baseball, barely more than a single game.",
+      "text": "After a year of self-doubt, I managed to make the varsity team as a senior, but I rarely made it on the field. In total, I played eleven innings of high school varsity baseball, barely more than a single game."
+    },
+    {
+      "id": "b1-030",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/06_Introduction_My_Story.xhtml",
+      "html": "Despite my lackluster high school career, I still believed I could become a great player. And I knew that if things were going to improve, I was the one responsible for making it happen. The turning point came two years after my injury, when I began college at Denison University. It was a new beginning, and it was the place where I would discover the surprising power of small habits for the first time.",
+      "text": "Despite my lackluster high school career, I still believed I could become a great player. And I knew that if things were going to improve, I was the one responsible for making it happen. The turning point came two years after my injury, when I began college at Denison University. It was a new beginning, and it was the place where I would discover the surprising power of small habits for the first time."
+    },
+    {
+      "id": "b1-031",
+      "tag": "h3",
+      "css_class": "x05-Head-A",
+      "source_file": "OEBPS/xhtml/06_Introduction_My_Story.xhtml",
+      "html": "HOW I LEARNED ABOUT HABITS",
+      "text": "HOW I LEARNED ABOUT HABITS"
+    },
+    {
+      "id": "b1-032",
+      "tag": "p",
+      "css_class": "x04-Body-Text-FL",
+      "source_file": "OEBPS/xhtml/06_Introduction_My_Story.xhtml",
+      "html": "Attending Denison was one of the best decisions of my life. I earned a spot on the baseball team and, although I was at the bottom of the roster as a freshman, I was thrilled. Despite the chaos of my high school years, I had managed to become a college athlete.",
+      "text": "Attending Denison was one of the best decisions of my life. I earned a spot on the baseball team and, although I was at the bottom of the roster as a freshman, I was thrilled. Despite the chaos of my high school years, I had managed to become a college athlete."
+    },
+    {
+      "id": "b1-033",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/06_Introduction_My_Story.xhtml",
+      "html": "I wasn’t going to be starting on the baseball team anytime soon, so I focused on getting my life in order. While my peers stayed up late and played video games, I built good sleep habits and went to bed early each night. In the messy world of a college dorm, I made a point to keep my room neat and tidy. These improvements were minor, but they gave me a sense of control over my life. I started to feel confident again. And this growing belief in myself rippled into the classroom as I improved my study habits and managed to earn straight A’s during my first year.",
+      "text": "I wasn’t going to be starting on the baseball team anytime soon, so I focused on getting my life in order. While my peers stayed up late and played video games, I built good sleep habits and went to bed early each night. In the messy world of a college dorm, I made a point to keep my room neat and tidy. These improvements were minor, but they gave me a sense of control over my life. I started to feel confident again. And this growing belief in myself rippled into the classroom as I improved my study habits and managed to earn straight A’s during my first year."
+    },
+    {
+      "id": "b1-034",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/06_Introduction_My_Story.xhtml",
+      "html": "A habit is a routine or behavior that is performed regularly—and, in many cases, automatically. As each semester passed, I accumulated small but consistent habits that ultimately led to results that were unimaginable to me when I started. For example, for the first time in my life, I made it a habit to lift weights multiple times per week, and in the years that followed, my six-foot-four-inch frame bulked up from a featherweight 170 to a lean 200 pounds.",
+      "text": "A habit is a routine or behavior that is performed regularly—and, in many cases, automatically. As each semester passed, I accumulated small but consistent habits that ultimately led to results that were unimaginable to me when I started. For example, for the first time in my life, I made it a habit to lift weights multiple times per week, and in the years that followed, my six-foot-four-inch frame bulked up from a featherweight 170 to a lean 200 pounds."
+    },
+    {
+      "id": "b1-035",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/06_Introduction_My_Story.xhtml",
+      "html": "When my sophomore season arrived, I earned a starting role on the pitching staff. By my junior year, I was voted team captain and at the end of the season, I was selected for the all-conference team. But it was not until my senior season that my sleep habits, study habits, and strength-training habits really began to pay off.",
+      "text": "When my sophomore season arrived, I earned a starting role on the pitching staff. By my junior year, I was voted team captain and at the end of the season, I was selected for the all-conference team. But it was not until my senior season that my sleep habits, study habits, and strength-training habits really began to pay off."
+    },
+    {
+      "id": "b1-036",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/06_Introduction_My_Story.xhtml",
+      "html": "Six years after I had been hit in the face with a baseball bat, flown to the hospital, and placed into a coma, I was selected as the top male athlete at Denison University and named to the ESPN Academic All-America Team—an honor given to just thirty-three players across the country. By the time I graduated, I was listed in the school record books in eight different categories. That same year, I was awarded the university’s highest academic honor, the President’s Medal.",
+      "text": "Six years after I had been hit in the face with a baseball bat, flown to the hospital, and placed into a coma, I was selected as the top male athlete at Denison University and named to the ESPN Academic All-America Team—an honor given to just thirty-three players across the country. By the time I graduated, I was listed in the school record books in eight different categories. That same year, I was awarded the university’s highest academic honor, the President’s Medal."
+    },
+    {
+      "id": "b1-037",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/06_Introduction_My_Story.xhtml",
+      "html": "I hope you’ll forgive me if this sounds boastful. To be honest, there was nothing legendary or historic about my athletic career. I never ended up playing professionally. However, looking back on those years, I believe I accomplished something just as rare: I fulfilled my potential. And I believe the concepts in this book can help you fulfill your potential as well.",
+      "text": "I hope you’ll forgive me if this sounds boastful. To be honest, there was nothing legendary or historic about my athletic career. I never ended up playing professionally. However, looking back on those years, I believe I accomplished something just as rare: I fulfilled my potential. And I believe the concepts in this book can help you fulfill your potential as well."
+    },
+    {
+      "id": "b1-038",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/06_Introduction_My_Story.xhtml",
+      "html": "We all face challenges in life. This injury was one of mine, and the experience taught me a critical lesson: changes that seem small and unimportant at first will compound into remarkable results if you’re willing to stick with them for years. <span id=\"EndnotePhraseInText0\"></span>We all deal with setbacks but in the long run, the quality of our lives often depends on the quality of our habits. With the same habits, you’ll end up with the same results. But with better habits, anything is possible.",
+      "text": "We all face challenges in life. This injury was one of mine, and the experience taught me a critical lesson: changes that seem small and unimportant at first will compound into remarkable results if you’re willing to stick with them for years. We all deal with setbacks but in the long run, the quality of our lives often depends on the quality of our habits. With the same habits, you’ll end up with the same results. But with better habits, anything is possible."
+    },
+    {
+      "id": "b1-039",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/06_Introduction_My_Story.xhtml",
+      "html": "Maybe there are people who can achieve incredible success overnight. I don’t know any of them, and I’m certainly not one of them. There wasn’t one defining moment on my journey from medically induced coma to Academic All-American; there were many. It was a gradual evolution, a long series of small wins and tiny breakthroughs. The only way I made progress—the only choice I had—was to start small. And I employed this same strategy a few years later when I started my own business and began working on this book.",
+      "text": "Maybe there are people who can achieve incredible success overnight. I don’t know any of them, and I’m certainly not one of them. There wasn’t one defining moment on my journey from medically induced coma to Academic All-American; there were many. It was a gradual evolution, a long series of small wins and tiny breakthroughs. The only way I made progress—the only choice I had—was to start small. And I employed this same strategy a few years later when I started my own business and began working on this book."
+    },
+    {
+      "id": "b1-040",
+      "tag": "h3",
+      "css_class": "x05-Head-A",
+      "source_file": "OEBPS/xhtml/06_Introduction_My_Story.xhtml",
+      "html": "HOW AND WHY I WROTE THIS BOOK",
+      "text": "HOW AND WHY I WROTE THIS BOOK"
+    },
+    {
+      "id": "b1-041",
+      "tag": "p",
+      "css_class": "x04-Body-Text-FL",
+      "source_file": "OEBPS/xhtml/06_Introduction_My_Story.xhtml",
+      "html": "In November 2012, I began publishing articles at jamesclear.com. For years, I had been keeping notes about my personal experiments with habits and I was finally ready to share some of them publicly. I began by publishing a new article every Monday and Thursday. Within a few months, this simple writing habit led to my first one thousand email subscribers, and by the end of 2013 that number had grown to more than thirty thousand people.",
+      "text": "In November 2012, I began publishing articles at jamesclear.com. For years, I had been keeping notes about my personal experiments with habits and I was finally ready to share some of them publicly. I began by publishing a new article every Monday and Thursday. Within a few months, this simple writing habit led to my first one thousand email subscribers, and by the end of 2013 that number had grown to more than thirty thousand people."
+    },
+    {
+      "id": "b1-042",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/06_Introduction_My_Story.xhtml",
+      "html": "In 2014, my email list expanded to over one hundred thousand subscribers, which made it one of the fastest-growing newsletters on the internet. I had felt like an impostor when I began writing two years earlier, but now I was becoming known as an expert on habits—a new label that excited me but also felt uncomfortable. I had never considered myself a master of the topic, but rather someone who was experimenting alongside my readers.",
+      "text": "In 2014, my email list expanded to over one hundred thousand subscribers, which made it one of the fastest-growing newsletters on the internet. I had felt like an impostor when I began writing two years earlier, but now I was becoming known as an expert on habits—a new label that excited me but also felt uncomfortable. I had never considered myself a master of the topic, but rather someone who was experimenting alongside my readers."
+    },
+    {
+      "id": "b1-043",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/06_Introduction_My_Story.xhtml",
+      "html": "In 2015, I reached two hundred thousand email subscribers and signed a book deal with Penguin Random House to begin writing the book you are reading now. As my audience grew, so did my business opportunities. I was increasingly asked to speak at top companies about the science of habit formation, behavior change, and continuous improvement. I found myself delivering keynote speeches at conferences in the United States and Europe.",
+      "text": "In 2015, I reached two hundred thousand email subscribers and signed a book deal with Penguin Random House to begin writing the book you are reading now. As my audience grew, so did my business opportunities. I was increasingly asked to speak at top companies about the science of habit formation, behavior change, and continuous improvement. I found myself delivering keynote speeches at conferences in the United States and Europe."
+    },
+    {
+      "id": "b1-044",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/06_Introduction_My_Story.xhtml",
+      "html": "By 2016, my articles began to appear regularly in major publications like <i>Time</i>, <i>Entrepreneur</i>, and <i>Forbes</i>. Incredibly, my writing was read by over eight million people that year. Coaches in the NFL, NBA, and MLB began reading my work and sharing it with their teams.",
+      "text": "By 2016, my articles began to appear regularly in major publications like Time, Entrepreneur, and Forbes. Incredibly, my writing was read by over eight million people that year. Coaches in the NFL, NBA, and MLB began reading my work and sharing it with their teams."
+    },
+    {
+      "id": "b1-045",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/06_Introduction_My_Story.xhtml",
+      "html": "At the start of 2017, I launched the Habits Academy, which became the premier training platform for organizations and individuals interested in building better habits in life and work.<span id=\"footnote-000-backlink\"><a href=\"42_Footnote.xhtml#footnote_1\" role=\"doc-noteref\" data-epub-type=\"noteref\">*</a></span> Fortune 500 companies and growing start-ups began to enroll their leaders and train their staff. In total, over ten thousand leaders, managers, coaches, and teachers have graduated from the Habits Academy, and my work with them has taught me an incredible amount about what it takes to make habits work in the real world.",
+      "text": "At the start of 2017, I launched the Habits Academy, which became the premier training platform for organizations and individuals interested in building better habits in life and work.* Fortune 500 companies and growing start-ups began to enroll their leaders and train their staff. In total, over ten thousand leaders, managers, coaches, and teachers have graduated from the Habits Academy, and my work with them has taught me an incredible amount about what it takes to make habits work in the real world."
+    },
+    {
+      "id": "b1-046",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/06_Introduction_My_Story.xhtml",
+      "html": "As I put the finishing touches on this book in 2018, jamesclear.com is receiving millions of visitors per month and nearly five hundred thousand people subscribe to my weekly email newsletter—a number that is so far beyond my expectations when I began that I’m not even sure what to think of it.",
+      "text": "As I put the finishing touches on this book in 2018, jamesclear.com is receiving millions of visitors per month and nearly five hundred thousand people subscribe to my weekly email newsletter—a number that is so far beyond my expectations when I began that I’m not even sure what to think of it."
+    },
+    {
+      "id": "b1-047",
+      "tag": "h3",
+      "css_class": "x05-Head-A",
+      "source_file": "OEBPS/xhtml/06_Introduction_My_Story.xhtml",
+      "html": "HOW THIS BOOK WILL BENEFIT YOU",
+      "text": "HOW THIS BOOK WILL BENEFIT YOU"
+    },
+    {
+      "id": "b1-048",
+      "tag": "p",
+      "css_class": "x04-Body-Text-FL",
+      "source_file": "OEBPS/xhtml/06_Introduction_My_Story.xhtml",
+      "html": "<span id=\"EndnotePhraseInText1\"></span>The entrepreneur and investor Naval Ravikant has said, “To write a great book, you must first become the book.” I originally learned about the ideas mentioned here because I had to live them. I had to rely on small habits to rebound from my injury, to get stronger in the gym, to perform at a high level on the field, to become a writer, to build a successful business, and simply to develop into a responsible adult. Small habits helped me fulfill my potential, and since you picked up this book, I’m guessing you’d like to fulfill yours as well.",
+      "text": "The entrepreneur and investor Naval Ravikant has said, “To write a great book, you must first become the book.” I originally learned about the ideas mentioned here because I had to live them. I had to rely on small habits to rebound from my injury, to get stronger in the gym, to perform at a high level on the field, to become a writer, to build a successful business, and simply to develop into a responsible adult. Small habits helped me fulfill my potential, and since you picked up this book, I’m guessing you’d like to fulfill yours as well."
+    },
+    {
+      "id": "b1-049",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/06_Introduction_My_Story.xhtml",
+      "html": "In the pages that follow, I will share a step-by-step plan for building better habits—not for days or weeks, but for a lifetime. While science supports everything I’ve written, this book is not an academic research paper; it’s an operating manual. You’ll find wisdom and practical advice front and center as I explain the science of how to create and change your habits in a way that is easy to understand and apply.",
+      "text": "In the pages that follow, I will share a step-by-step plan for building better habits—not for days or weeks, but for a lifetime. While science supports everything I’ve written, this book is not an academic research paper; it’s an operating manual. You’ll find wisdom and practical advice front and center as I explain the science of how to create and change your habits in a way that is easy to understand and apply."
+    },
+    {
+      "id": "b1-050",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/06_Introduction_My_Story.xhtml",
+      "html": "The fields I draw on—biology, neuroscience, philosophy, psychology, and more—have been around for many years. What I offer you is a synthesis of the best ideas smart people figured out a long time ago as well as the most compelling discoveries scientists have made recently. My contribution, I hope, is to find the ideas that matter most and connect them in a way that is highly actionable. Anything wise in these pages you should credit to the many experts who preceded me. Anything foolish, assume it is my error.",
+      "text": "The fields I draw on—biology, neuroscience, philosophy, psychology, and more—have been around for many years. What I offer you is a synthesis of the best ideas smart people figured out a long time ago as well as the most compelling discoveries scientists have made recently. My contribution, I hope, is to find the ideas that matter most and connect them in a way that is highly actionable. Anything wise in these pages you should credit to the many experts who preceded me. Anything foolish, assume it is my error."
+    },
+    {
+      "id": "b1-051",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/06_Introduction_My_Story.xhtml",
+      "html": "The backbone of this book is my four-step model of habits—cue, craving, response, and reward—and the four laws of behavior change that evolve out of these steps. Readers with a psychology background may recognize some of these terms from operant conditioning, which was first proposed as “<span id=\"EndnotePhraseInText2\"></span>stimulus, response, reward” by B. F. Skinner in the 1930s and has been popularized more recently as “<span id=\"EndnotePhraseInText3\"></span>cue, routine, reward” in <i>The Power of Habit</i> by Charles Duhigg.",
+      "text": "The backbone of this book is my four-step model of habits—cue, craving, response, and reward—and the four laws of behavior change that evolve out of these steps. Readers with a psychology background may recognize some of these terms from operant conditioning, which was first proposed as “stimulus, response, reward” by B. F. Skinner in the 1930s and has been popularized more recently as “cue, routine, reward” in The Power of Habit by Charles Duhigg."
+    },
+    {
+      "id": "b1-052",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/06_Introduction_My_Story.xhtml",
+      "html": "Behavioral scientists like Skinner realized that if you offered the right reward or punishment, you could get people to act in a certain way. But while Skinner’s model did an excellent job of explaining how external stimuli influenced our habits, it lacked a good explanation for how our thoughts, feelings, and beliefs impact our behavior. Internal states—our moods and emotions—matter, too. In recent decades, scientists have begun to determine the connection between our thoughts, feelings, and behavior. This research will also be covered in these pages.",
+      "text": "Behavioral scientists like Skinner realized that if you offered the right reward or punishment, you could get people to act in a certain way. But while Skinner’s model did an excellent job of explaining how external stimuli influenced our habits, it lacked a good explanation for how our thoughts, feelings, and beliefs impact our behavior. Internal states—our moods and emotions—matter, too. In recent decades, scientists have begun to determine the connection between our thoughts, feelings, and behavior. This research will also be covered in these pages."
+    },
+    {
+      "id": "b1-053",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/06_Introduction_My_Story.xhtml",
+      "html": "In total, the framework I offer is an integrated model of the cognitive and behavioral sciences. I believe it is one of the first models of human behavior to accurately account for both the influence of external stimuli and internal emotions on our habits. While some of the language may be familiar, I am confident that the details—and the applications of the Four Laws of Behavior Change—will offer a new way to think about your habits.",
+      "text": "In total, the framework I offer is an integrated model of the cognitive and behavioral sciences. I believe it is one of the first models of human behavior to accurately account for both the influence of external stimuli and internal emotions on our habits. While some of the language may be familiar, I am confident that the details—and the applications of the Four Laws of Behavior Change—will offer a new way to think about your habits."
+    },
+    {
+      "id": "b1-054",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/06_Introduction_My_Story.xhtml",
+      "html": "Human behavior is always changing: situation to situation, moment to moment, second to second. But this book is about what <i>doesn’t</i> change. It’s about the fundamentals of human behavior. The lasting principles you can rely on year after year. The ideas you can build a business around, build a family around, build a life around.",
+      "text": "Human behavior is always changing: situation to situation, moment to moment, second to second. But this book is about what doesn’t change. It’s about the fundamentals of human behavior. The lasting principles you can rely on year after year. The ideas you can build a business around, build a family around, build a life around."
+    },
+    {
+      "id": "b1-055",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/06_Introduction_My_Story.xhtml",
+      "html": "There is no one right way to create better habits, but this book describes the best way I know—an approach that will be effective regardless of where you start or what you’re trying to change. The strategies I cover will be relevant to anyone looking for a step-by-step system for improvement, whether your goals center on health, money, productivity, relationships, or all of the above. As long as human behavior is involved, this book will be your guide.",
+      "text": "There is no one right way to create better habits, but this book describes the best way I know—an approach that will be effective regardless of where you start or what you’re trying to change. The strategies I cover will be relevant to anyone looking for a step-by-step system for improvement, whether your goals center on health, money, productivity, relationships, or all of the above. As long as human behavior is involved, this book will be your guide."
+    },
+    {
+      "id": "n1-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"06_Introduction_My_Story.xhtml#EndnotePhraseInText0\"><b>We all deal with setbacks</b></a><b>: </b>What about luck, you might ask? Luck matters, certainly. Habits are not the only thing that influence your success, but they are probably the most important factor that is within your control. And the only self-improvement strategy that makes any sense is to focus on what you can control.",
+      "text": "We all deal with setbacks: What about luck, you might ask? Luck matters, certainly. Habits are not the only thing that influence your success, but they are probably the most important factor that is within your control. And the only self-improvement strategy that makes any sense is to focus on what you can control."
+    },
+    {
+      "id": "n2-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"06_Introduction_My_Story.xhtml#EndnotePhraseInText1\"><b>The entrepreneur and investor Naval Ravikant</b></a><b>:</b> Naval Ravikant (@naval), “To write a great book, you must first become the book,” Twitter, May 15, 2018, <a href=\"https://twitter.com/naval/status/996460948029362176\">https://twitter.com/naval/status/996460948029362176</a>.",
+      "text": "The entrepreneur and investor Naval Ravikant: Naval Ravikant (@naval), “To write a great book, you must first become the book,” Twitter, May 15, 2018, https://twitter.com/naval/status/996460948029362176."
+    },
+    {
+      "id": "n3-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"06_Introduction_My_Story.xhtml#EndnotePhraseInText2\"><b>“</b><b>stimulus, response, reward”</b></a><b>:</b> B. F. Skinner, <i>The Behavior of Organisms</i> (New York: Appleton-Century-Crofts, 1938).",
+      "text": "“stimulus, response, reward”: B. F. Skinner, The Behavior of Organisms (New York: Appleton-Century-Crofts, 1938)."
+    },
+    {
+      "id": "n4-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"06_Introduction_My_Story.xhtml#EndnotePhraseInText3\"><b>“cue, routine, reward”</b></a><b>: </b>Charles Duhigg, <i>The Power of Habit: Why We Do What We Do in Life and Business</i> (New York: Random House, 2014).",
+      "text": "“cue, routine, reward”: Charles Duhigg, The Power of Habit: Why We Do What We Do in Life and Business (New York: Random House, 2014)."
+    },
+    {
+      "id": "f1-001",
+      "tag": "p",
+      "css_class": "xFootnote-Text",
+      "source_file": "OEBPS/xhtml/42_Footnote.xhtml",
+      "html": "<a href=\"06_Introduction_My_Story.xhtml#footnote-000-backlink\">*</a> Interested readers can learn more at habitsacademy.com.",
+      "text": "* Interested readers can learn more at habitsacademy.com."
+    }
+  ],
+  "body": [
+    {
+      "source_file": "OEBPS/xhtml/06_Introduction_My_Story.xhtml",
+      "html": "<body id=\"x9780735211308_EPUB-4\" lang=\"en-US\">\n\t\t<div role=\"doc-introduction\">\n\t\t\t<h2 class=\"x03-Chapter-Title-BRK1\" id=\"_idParaDest-5\" data-block-id=\"b1-001\"><span id=\"page_1\" role=\"doc-pagebreak\" title=\"1\" data-epub-type=\"pagebreak\"></span>Introduction</h2>\n\t\t\t<h2 class=\"x03-Chapter-Subtitle\" id=\"_idParaDest-6\" data-block-id=\"b1-002\">My Story</h2>\n\t\t\t<p class=\"x03-CO-Body-Text\" data-block-id=\"b1-003\">O<span class=\"RunIn\">N THE FINAL </span>day of my sophomore year of high school, I was hit in the face with a baseball bat. As my classmate took a full swing, the bat slipped out of his hands and came flying toward me before striking me directly between the eyes. I have no memory of the moment of impact.</p>\n\t\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-004\">The bat smashed into my face with such force that it crushed my nose into a distorted U-shape. The collision sent the soft tissue of my brain slamming into the inside of my skull. Immediately, a wave of swelling surged throughout my head. In a fraction of a second, I had a broken nose, multiple skull fractures, and two shattered eye sockets.</p>\n\t\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-005\">When I opened my eyes, I saw people staring at me and running over to help. I looked down and noticed spots of red on my clothes. One of my classmates took the shirt off his back and handed it to me. I used it to plug the stream of blood rushing from my broken nose. Shocked and confused, I was unaware of how seriously I had been injured.</p>\n\t\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-006\">My teacher looped his arm around my shoulder and we began the long walk to the nurse’s office: across the field, down the hill, and back <span id=\"page_2\" role=\"doc-pagebreak\" title=\"2\" data-epub-type=\"pagebreak\"></span>into school. Random hands touched my sides, holding me upright. We took our time and walked slowly. Nobody realized that every minute mattered.</p>\n\t\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-007\">When we arrived at the nurse’s office, she asked me a series of questions.</p>\n\t\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-008\">“What year is it?”</p>\n\t\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-009\">“1998,” I answered. It was actually 2002.</p>\n\t\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-010\">“Who is the president of the United States?”</p>\n\t\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-011\">“Bill Clinton,” I said. The correct answer was George W. Bush.</p>\n\t\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-012\">“What is your mom’s name?”</p>\n\t\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-013\">“Uh. Um.” I stalled. Ten seconds passed.</p>\n\t\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-014\">“Patti,” I said casually, ignoring the fact that it had taken me ten seconds to remember my own mother’s name.</p>\n\t\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-015\">That is the last question I remember. My body was unable to handle the rapid swelling in my brain and I lost consciousness before the ambulance arrived. Minutes later, I was carried out of school and taken to the local hospital.</p>\n\t\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-016\">Shortly after arriving, my body began shutting down. I struggled with basic functions like swallowing and breathing. I had my first seizure of the day. Then I stopped breathing entirely. As the doctors hurried to supply me with oxygen, they also decided the local hospital was unequipped to handle the situation and ordered a helicopter to fly me to a larger hospital in Cincinnati.</p>\n\t\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-017\">I was rolled out of the emergency room doors and toward the helipad across the street. The stretcher rattled on a bumpy sidewalk as one nurse pushed me along while another pumped each breath into me by hand. My mother, who had arrived at the hospital a few moments before, climbed into the helicopter beside me. I remained unconscious and unable to breathe on my own as she held my hand during the flight.</p>\n\t\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-018\"><span id=\"page_3\" role=\"doc-pagebreak\" title=\"3\" data-epub-type=\"pagebreak\"></span>While my mother rode with me in the helicopter, my father went home to check on my brother and sister and break the news to them. He choked back tears as he explained to my sister that he would miss her eighth-grade graduation ceremony that night. After passing my siblings off to family and friends, he drove to Cincinnati to meet my mother.</p>\n\t\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-019\">When my mom and I landed on the roof of the hospital, a team of nearly twenty doctors and nurses sprinted onto the helipad and wheeled me into the trauma unit. By this time, the swelling in my brain had become so severe that I was having repeated post-traumatic seizures. My broken bones needed to be fixed, but I was in no condition to undergo surgery. After yet another seizure—my third of the day—I was put into a medically induced coma and placed on a ventilator.</p>\n\t\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-020\">My parents were no strangers to this hospital. Ten years earlier, they had entered the same building on the ground floor after my sister was diagnosed with leukemia at age three. I was five at the time. My brother was just six months old. After two and a half years of chemotherapy treatments, spinal taps, and bone marrow biopsies, my little sister finally walked out of the hospital happy, healthy, and cancer free. And now, after ten years of normal life, my parents found themselves back in the same place with a different child.</p>\n\t\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-021\">While I slipped into a coma, the hospital sent a priest and a social worker to comfort my parents. It was the same priest who had met with them a decade earlier on the evening they found out my sister had cancer.</p>\n\t\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-022\">As day faded into night, a series of machines kept me alive. My parents slept restlessly on a hospital mattress—one moment they would collapse from fatigue, the next they would be wide awake with worry. My mother would tell me later, “It was one of the worst nights I’ve ever had.”</p>\n\t\t\t<h3 class=\"x05-Head-A\" data-block-id=\"b1-023\"><span id=\"page_4\" role=\"doc-pagebreak\" title=\"4\" data-epub-type=\"pagebreak\"></span>MY RECOVERY</h3>\n\t\t\t<p class=\"x04-Body-Text-FL\" data-block-id=\"b1-024\">Mercifully, by the next morning my breathing had rebounded to the point where the doctors felt comfortable releasing me from the coma. When I finally regained consciousness, I discovered that I had lost my ability to smell. As a test, a nurse asked me to blow my nose and sniff an apple juice box. My sense of smell returned, but—to everyone’s surprise—the act of blowing my nose forced air through the fractures in my eye socket and pushed my left eye outward. My eyeball bulged out of the socket, held precariously in place by my eyelid and the optic nerve attaching my eye to my brain.</p>\n\t\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-025\">The ophthalmologist said my eye would gradually slide back into place as the air seeped out, but it was hard to tell how long this would take. I was scheduled for surgery one week later, which would allow me some additional time to heal. I looked like I had been on the wrong end of a boxing match, but I was cleared to leave the hospital. I returned home with a broken nose, half a dozen facial fractures, and a bulging left eye.</p>\n\t\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-026\">The following months were hard. It felt like everything in my life was on pause. I had double vision for weeks; I literally couldn’t see straight. It took more than a month, but my eyeball did eventually return to its normal location. Between the seizures and my vision problems, it was eight months before I could drive a car again. At physical therapy, I practiced basic motor patterns like walking in a straight line. I was determined not to let my injury get me down, but there were more than a few moments when I felt depressed and overwhelmed.</p>\n\t\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-027\">I became painfully aware of how far I had to go when I returned to the baseball field one year later. Baseball had always been a major part of my life. My dad had played minor league baseball for the St. Louis Cardinals, and I had a dream of playing professionally, too. After <span id=\"page_5\" role=\"doc-pagebreak\" title=\"5\" data-epub-type=\"pagebreak\"></span>months of rehabilitation, what I wanted more than anything was to get back on the field.</p>\n\t\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-028\">But my return to baseball was not smooth. When the season rolled around, I was the only junior to be cut from the varsity baseball team. I was sent down to play with the sophomores on junior varsity. I had been playing since age four, and for someone who had spent so much time and effort on the sport, getting cut was humiliating. I vividly remember the day it happened. I sat in my car and cried as I flipped through the radio, desperately searching for a song that would make me feel better.</p>\n\t\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-029\">After a year of self-doubt, I managed to make the varsity team as a senior, but I rarely made it on the field. In total, I played eleven innings of high school varsity baseball, barely more than a single game.</p>\n\t\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-030\">Despite my lackluster high school career, I still believed I could become a great player. And I knew that if things were going to improve, I was the one responsible for making it happen. The turning point came two years after my injury, when I began college at Denison University. It was a new beginning, and it was the place where I would discover the surprising power of small habits for the first time.</p>\n\t\t\t<h3 class=\"x05-Head-A\" data-block-id=\"b1-031\">HOW I LEARNED ABOUT HABITS</h3>\n\t\t\t<p class=\"x04-Body-Text-FL\" data-block-id=\"b1-032\">Attending Denison was one of the best decisions of my life. I earned a spot on the baseball team and, although I was at the bottom of the roster as a freshman, I was thrilled. Despite the chaos of my high school years, I had managed to become a college athlete.</p>\n\t\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-033\">I wasn’t going to be starting on the baseball team anytime soon, so I focused on getting my life in order. While my peers stayed up late and played video games, I built good sleep habits and went to bed early each night. In the messy world of a college dorm, I made a point to <span id=\"page_6\" role=\"doc-pagebreak\" title=\"6\" data-epub-type=\"pagebreak\"></span>keep my room neat and tidy. These improvements were minor, but they gave me a sense of control over my life. I started to feel confident again. And this growing belief in myself rippled into the classroom as I improved my study habits and managed to earn straight A’s during my first year.</p>\n\t\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-034\">A habit is a routine or behavior that is performed regularly—and, in many cases, automatically. As each semester passed, I accumulated small but consistent habits that ultimately led to results that were unimaginable to me when I started. For example, for the first time in my life, I made it a habit to lift weights multiple times per week, and in the years that followed, my six-foot-four-inch frame bulked up from a featherweight 170 to a lean 200 pounds.</p>\n\t\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-035\">When my sophomore season arrived, I earned a starting role on the pitching staff. By my junior year, I was voted team captain and at the end of the season, I was selected for the all-conference team. But it was not until my senior season that my sleep habits, study habits, and strength-training habits really began to pay off.</p>\n\t\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-036\">Six years after I had been hit in the face with a baseball bat, flown to the hospital, and placed into a coma, I was selected as the top male athlete at Denison University and named to the ESPN Academic All-America Team—an honor given to just thirty-three players across the country. By the time I graduated, I was listed in the school record books in eight different categories. That same year, I was awarded the university’s highest academic honor, the President’s Medal.</p>\n\t\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-037\">I hope you’ll forgive me if this sounds boastful. To be honest, there was nothing legendary or historic about my athletic career. I never ended up playing professionally. However, looking back on those years, I believe I accomplished something just as rare: I fulfilled my potential. And I believe the concepts in this book can help you fulfill your potential as well.</p>\n\t\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-038\">We all face challenges in life. This injury was one of mine, and the <span id=\"page_7\" role=\"doc-pagebreak\" title=\"7\" data-epub-type=\"pagebreak\"></span>experience taught me a critical lesson: changes that seem small and unimportant at first will compound into remarkable results if you’re willing to stick with them for years. <span id=\"EndnotePhraseInText0\"></span>We all deal with setbacks but in the long run, the quality of our lives often depends on the quality of our habits. With the same habits, you’ll end up with the same results. But with better habits, anything is possible.</p>\n\t\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-039\">Maybe there are people who can achieve incredible success overnight. I don’t know any of them, and I’m certainly not one of them. There wasn’t one defining moment on my journey from medically induced coma to Academic All-American; there were many. It was a gradual evolution, a long series of small wins and tiny breakthroughs. The only way I made progress—the only choice I had—was to start small. And I employed this same strategy a few years later when I started my own business and began working on this book.</p>\n\t\t\t<h3 class=\"x05-Head-A\" data-block-id=\"b1-040\">HOW AND WHY I WROTE THIS BOOK</h3>\n\t\t\t<p class=\"x04-Body-Text-FL\" data-block-id=\"b1-041\">In November 2012, I began publishing articles at jamesclear.com. For years, I had been keeping notes about my personal experiments with habits and I was finally ready to share some of them publicly. I began by publishing a new article every Monday and Thursday. Within a few months, this simple writing habit led to my first one thousand email subscribers, and by the end of 2013 that number had grown to more than thirty thousand people.</p>\n\t\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-042\">In 2014, my email list expanded to over one hundred thousand subscribers, which made it one of the fastest-growing newsletters on the internet. I had felt like an impostor when I began writing two years earlier, but now I was becoming known as an expert on habits—a new label that excited me but also felt uncomfortable. I had never considered myself a master of the topic, but rather someone who was experimenting alongside my readers.</p>\n\t\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-043\"><span id=\"page_8\" role=\"doc-pagebreak\" title=\"8\" data-epub-type=\"pagebreak\"></span>In 2015, I reached two hundred thousand email subscribers and signed a book deal with Penguin Random House to begin writing the book you are reading now. As my audience grew, so did my business opportunities. I was increasingly asked to speak at top companies about the science of habit formation, behavior change, and continuous improvement. I found myself delivering keynote speeches at conferences in the United States and Europe.</p>\n\t\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-044\">By 2016, my articles began to appear regularly in major publications like <i>Time</i>, <i>Entrepreneur</i>, and <i>Forbes</i>. Incredibly, my writing was read by over eight million people that year. Coaches in the NFL, NBA, and MLB began reading my work and sharing it with their teams.</p>\n\t\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-045\">At the start of 2017, I launched the Habits Academy, which became the premier training platform for organizations and individuals interested in building better habits in life and work.<span id=\"footnote-000-backlink\"><a href=\"42_Footnote.xhtml#footnote_1\" role=\"doc-noteref\" data-epub-type=\"noteref\">*</a></span> Fortune 500 companies and growing start-ups began to enroll their leaders and train their staff. In total, over ten thousand leaders, managers, coaches, and teachers have graduated from the Habits Academy, and my work with them has taught me an incredible amount about what it takes to make habits work in the real world.</p>\n\t\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-046\">As I put the finishing touches on this book in 2018, jamesclear.com is receiving millions of visitors per month and nearly five hundred thousand people subscribe to my weekly email newsletter—a number that is so far beyond my expectations when I began that I’m not even sure what to think of it.</p>\n\t\t\t<h3 class=\"x05-Head-A\" data-block-id=\"b1-047\">HOW THIS BOOK WILL BENEFIT YOU</h3>\n\t\t\t<p class=\"x04-Body-Text-FL\" data-block-id=\"b1-048\"><span id=\"EndnotePhraseInText1\"></span>The entrepreneur and investor Naval Ravikant has said, “To write a great book, you must first become the book.” I originally learned about <span id=\"page_9\" role=\"doc-pagebreak\" title=\"9\" data-epub-type=\"pagebreak\"></span>the ideas mentioned here because I had to live them. I had to rely on small habits to rebound from my injury, to get stronger in the gym, to perform at a high level on the field, to become a writer, to build a successful business, and simply to develop into a responsible adult. Small habits helped me fulfill my potential, and since you picked up this book, I’m guessing you’d like to fulfill yours as well.</p>\n\t\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-049\">In the pages that follow, I will share a step-by-step plan for building better habits—not for days or weeks, but for a lifetime. While science supports everything I’ve written, this book is not an academic research paper; it’s an operating manual. You’ll find wisdom and practical advice front and center as I explain the science of how to create and change your habits in a way that is easy to understand and apply.</p>\n\t\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-050\">The fields I draw on—biology, neuroscience, philosophy, psychology, and more—have been around for many years. What I offer you is a synthesis of the best ideas smart people figured out a long time ago as well as the most compelling discoveries scientists have made recently. My contribution, I hope, is to find the ideas that matter most and connect them in a way that is highly actionable. Anything wise in these pages you should credit to the many experts who preceded me. Anything foolish, assume it is my error.</p>\n\t\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-051\">The backbone of this book is my four-step model of habits—cue, craving, response, and reward—and the four laws of behavior change that evolve out of these steps. Readers with a psychology background may recognize some of these terms from operant conditioning, which was first proposed as “<span id=\"EndnotePhraseInText2\"></span>stimulus, response, reward” by B. F. Skinner in the 1930s and has been popularized more recently as “<span id=\"EndnotePhraseInText3\"></span>cue, routine, reward” in <i>The Power of Habit</i> by Charles Duhigg.</p>\n\t\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-052\">Behavioral scientists like Skinner realized that if you offered the right reward or punishment, you could get people to act in a certain way. But while Skinner’s model did an excellent job of explaining how external stimuli influenced our habits, it lacked a good explanation <span id=\"page_10\" role=\"doc-pagebreak\" title=\"10\" data-epub-type=\"pagebreak\"></span>for how our thoughts, feelings, and beliefs impact our behavior. Internal states—our moods and emotions—matter, too. In recent decades, scientists have begun to determine the connection between our thoughts, feelings, and behavior. This research will also be covered in these pages.</p>\n\t\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-053\">In total, the framework I offer is an integrated model of the cognitive and behavioral sciences. I believe it is one of the first models of human behavior to accurately account for both the influence of external stimuli and internal emotions on our habits. While some of the language may be familiar, I am confident that the details—and the applications of the Four Laws of Behavior Change—will offer a new way to think about your habits.</p>\n\t\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-054\">Human behavior is always changing: situation to situation, moment to moment, second to second. But this book is about what <i>doesn’t</i> change. It’s about the fundamentals of human behavior. The lasting principles you can rely on year after year. The ideas you can build a business around, build a family around, build a life around.</p>\n\t\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-055\">There is no one right way to create better habits, but this book describes the best way I know—an approach that will be effective regardless of where you start or what you’re trying to change. The strategies I cover will be relevant to anyone looking for a step-by-step system for improvement, whether your goals center on health, money, productivity, relationships, or all of the above. As long as human behavior is involved, this book will be your guide.</p>\n\t\t</div>\n\t</body>\n"
+    }
+  ],
+  "endnotes": [
+    "<div><p class=\"x13-BM-Endnotes\" data-block-id=\"n1-001\"><a href=\"06_Introduction_My_Story.xhtml#EndnotePhraseInText0\"><b>We all deal with setbacks</b></a><b>: </b>What about luck, you might ask? Luck matters, certainly. Habits are not the only thing that influence your success, but they are probably the most important factor that is within your control. And the only self-improvement strategy that makes any sense is to focus on what you can control.</p>\n\t\t</div>",
+    "<div><p class=\"x13-BM-Endnotes\" data-block-id=\"n2-001\"><span id=\"page_274\" role=\"doc-pagebreak\" title=\"274\" data-epub-type=\"pagebreak\"></span><a href=\"06_Introduction_My_Story.xhtml#EndnotePhraseInText1\"><b>The entrepreneur and investor Naval Ravikant</b></a><b>:</b> Naval Ravikant (@naval), “To write a great book, you must first become the book,” Twitter, May 15, 2018, <a href=\"https://twitter.com/naval/status/996460948029362176\">https://twitter.com/naval/status/996460948029362176</a>.</p>\n\t\t</div>",
+    "<div><p class=\"x13-BM-Endnotes\" data-block-id=\"n3-001\"><a href=\"06_Introduction_My_Story.xhtml#EndnotePhraseInText2\"><b>“</b><b>stimulus, response, reward”</b></a><b>:</b> B. F. Skinner, <i>The Behavior of Organisms</i> (New York: Appleton-Century-Crofts, 1938).</p>\n\t\t</div>",
+    "<div><p class=\"x13-BM-Endnotes\" data-block-id=\"n4-001\"><a href=\"06_Introduction_My_Story.xhtml#EndnotePhraseInText3\"><b>“cue, routine, reward”</b></a><b>: </b>Charles Duhigg, <i>The Power of Habit: Why We Do What We Do in Life and Business</i> (New York: Random House, 2014).</p>\n\t\t</div>"
+  ],
+  "footnotes": [
+    {
+      "source_file": "OEBPS/xhtml/42_Footnote.xhtml",
+      "html": "<body lang=\"en-US\">\n\t\t<div class=\"footnote\" id=\"footnote_1\" role=\"doc-footnote\" data-epub-type=\"footnote\">\n\t\t\t<p class=\"xFootnote-Text\" data-block-id=\"f1-001\"><a href=\"06_Introduction_My_Story.xhtml#footnote-000-backlink\">*</a> Interested readers can learn more at habitsacademy.com.</p>\n\t\t</div>\n\t</body>\n"
+    }
+  ],
+  "images": []
+}

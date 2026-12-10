@@ -75,18 +75,20 @@ def read_catalogue():
         page = html.parse(str(path)).getroot()
         chapter_id = card.get('id')
         chapter_id = 'preface' if chapter_id == 'author-preface' else chapter_id
-        number = chapter_id.removeprefix('chapter-') if chapter_id != 'preface' else '序'
+        kind = card.get('data-chapter-kind', 'preface' if chapter_id == 'preface' else 'chapter')
+        number = card.get('data-chapter-number') or (chapter_id.removeprefix('chapter-') if chapter_id != 'preface' else '序')
         if number.isdigit():
             number = f'{int(number):02d}'
         chapter = {
             'id': chapter_id,
+            'kind': kind,
             'number': number,
             'label': card.xpath(f"./p[{has_class('chapter-number')}]")[0].text_content().strip(),
             'title': title_link.text_content().strip(),
             'filename': filename,
             'href': './' + quote(filename),
             'page': page,
-            'sections': [{'id': 'chapter-start', 'title': '序言正文' if chapter_id == 'preface' else '本章开篇', 'level': 1}],
+            'sections': [{'id': 'chapter-start', 'title': '序言正文' if chapter_id == 'preface' else ('本章开篇' if kind == 'chapter' else '本篇正文'), 'level': 1}],
         }
         for heading in page.xpath(f"//div[{has_class('chapter-body')}]//*[self::h2 or self::h3]"):
             section_id = heading.get('id')
@@ -163,7 +165,7 @@ def make_navigation(chapters, current_id):
     tree = node('ol', id='book-nav-tree', class_='book-chapters')
     for chapter in chapters:
         is_current = chapter['id'] == current_id
-        item = node('li', class_='book-chapter', data_chapter_id=chapter['id'], data_chapter_label=chapter['label'], data_chapter_title=chapter['title'], data_chapter_href=chapter['href'])
+        item = node('li', class_='book-chapter', data_chapter_id=chapter['id'], data_chapter_kind=chapter['kind'], data_chapter_label=chapter['label'], data_chapter_title=chapter['title'], data_chapter_href=chapter['href'])
         if is_current:
             item.set('data-current', 'true')
         row = node('div', class_='book-chapter-row')

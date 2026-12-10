@@ -24,6 +24,18 @@
       "status": "preparing",
       "statusLabel": "专题整理中",
       "accent": "sage"
+    },
+    {
+      "id": "atomic-habits",
+      "title": "原子习惯",
+      "originalTitle": "Atomic Habits",
+      "author": "James Clear · 詹姆斯·克利尔",
+      "description": "从提示、渴望、反应与奖赏出发，理解习惯如何形成，并通过微小行动持续改变。",
+      "directory": "atomic-habits",
+      "kind": "book",
+      "accent": "sage",
+      "status": "ready",
+      "statusLabel": "已译 0/20 章 · 1 篇资料"
     }
   ]
 }
