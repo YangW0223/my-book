@@ -5,7 +5,7 @@
   let theme = 'light';
   try {
     const data = JSON.parse(localStorage.getItem(config.bookId + ':reader:v1') || 'null');
-    const saved = data?.bookId === config.bookId && [1, 2].includes(data?.schemaVersion) ? data.preferences?.theme : null;
+    const saved = data?.bookId === config.bookId && [1, 2, 3].includes(data?.schemaVersion) ? data.preferences?.theme : null;
     if (['light', 'paper', 'dark', 'system'].includes(saved)) theme = saved;
   } catch (_) { /* Storage and malformed records never block reading. */ }
   document.documentElement.dataset.readerTheme = theme === 'system'
@@ -774,6 +774,7 @@
     document.getElementById('reader-bookmark-empty').hidden = allBookmarks.length > 0;
     document.getElementById('reader-bookmark-no-results').hidden = allBookmarks.length === 0 || bookmarks.length > 0;
     document.getElementById('reader-bookmark-search-clear').hidden = !bookmarkSearch.value;
+    window.dispatchEvent(new Event('reader:bookmarks-rendered'));
   }
 
   function updateReadingInsets() {
@@ -837,7 +838,7 @@
     const origin = requested === 'index' || chapterMap.has(requested) ? requested : 'index';
     const from = current ? current.id : body.dataset.readerCurrent === 'index' ? 'index' : origin;
     document.querySelectorAll('[data-reader-page]').forEach(link => {
-      const file = {bookmarks:'./bookmarks.html', data:'./reading-data.html', notes:'./notes.html', search:'./search.html'}[link.dataset.readerPage];
+      const file = {bookmarks:'./bookmarks.html', data:'./reading-data.html', notes:'./notes.html', search:'./search.html', review:'./review.html', practice:'./practice.html'}[link.dataset.readerPage];
       if (!file) return;
       link.setAttribute('href', file + '?from=' + encodeURIComponent(from));
       if (link.dataset.readerPage === body.dataset.readerCurrent) link.setAttribute('aria-current', 'page');
@@ -1141,15 +1142,17 @@
         window.clearTimeout(initialVisitTimer);
         cancelImport();
         applyPreferencesPreservingPosition();
-        reportMutation(result, `已合并备份，当前有 ${result.bookmarks} 条书签、${result.annotations} 条划线与笔记、${result.progress} 篇阅读位置。较新的修改和删除记录已保留。`);
+        reportMutation(result, `已合并备份：${result.bookmarks} 条书签、${result.annotations} 条划线笔记、${result.reviews} 条复习、${result.practices} 个练习目标与 ${result.practiceLogs} 次练习记录、${result.progress} 篇阅读位置。较新的修改和删除记录已保留。`);
         focus(importFile);
-      } else if (['clear-progress', 'clear-bookmarks', 'clear-annotations'].includes(action)) {
+      } else if (['clear-progress', 'clear-bookmarks', 'clear-annotations', 'clear-reviews', 'clear-practices'].includes(action)) {
         cancelImport();
         pendingClear = action;
         document.getElementById('reader-data-confirm-text').textContent = {
           'clear-progress': '清除本书所有章节的阅读位置和已读状态？书签、划线笔记与排印设置会保留。建议先导出备份。',
           'clear-bookmarks': '清空这本书的全部书签？阅读进度、划线笔记与排印设置会保留。建议先导出备份。',
-          'clear-annotations': '清空这本书的全部划线与笔记？阅读进度、书签与排印设置会保留。建议先导出备份。'
+          'clear-annotations': '清空这本书的全部划线与笔记？已加入复习的内容快照保留。建议先导出备份。',
+          'clear-reviews': '清空本书全部复习项目与复习安排？来源书签、笔记和练习记录保留。建议先导出备份。',
+          'clear-practices': '清空本书全部练习目标和每次练习记录？建议先导出备份。'
         }[action];
         document.getElementById('reader-data-confirm').hidden = false;
         const cancel = document.querySelector('[data-reader-action="cancel-clear"]');
@@ -1162,7 +1165,8 @@
       } else if (action === 'confirm-clear' && pendingClear) {
         const isProgress = pendingClear === 'clear-progress';
         const isAnnotations = pendingClear === 'clear-annotations';
-        const result = isProgress ? store.clearProgress() : isAnnotations ? store.clearAnnotations() : store.clearBookmarks();
+        const clearing = pendingClear;
+        const result = ({'clear-progress': () => store.clearProgress(), 'clear-bookmarks': () => store.clearBookmarks(), 'clear-annotations': () => store.clearAnnotations(), 'clear-reviews': () => store.clearReviews(), 'clear-practices': () => store.clearPractices()})[clearing]();
         if (isProgress) {
           readingEngaged = false;
           progressDirty = false;
@@ -1172,7 +1176,7 @@
           if (returnHint) returnHint.hidden = true;
         }
         cancelClear();
-        reportMutation(result, isProgress ? '已清除阅读进度。' : isAnnotations ? '已清除全部划线与笔记。' : '已清除全部书签。');
+        reportMutation(result, ({'clear-progress':'已清除阅读进度。', 'clear-bookmarks':'已清除全部书签。', 'clear-annotations':'已清除全部划线与笔记。', 'clear-reviews':'已清空复习清单。', 'clear-practices':'已清空练习目标与记录。'})[clearing]);
         focus(importFile);
       }
     } catch (error) {
@@ -1214,7 +1218,7 @@
       if (ticket !== importVersion) return;
       pendingImport = preview.data;
       const summary = preview.summary;
-      document.getElementById('reader-import-summary').textContent = `此备份包含 ${summary.bookmarks} 条书签、${summary.annotations} 条划线与笔记、${summary.progress} 篇阅读位置、${summary.completed} 篇已读标记。确认后合并，重复位置去重；本机较新的修改或删除记录将保留。`;
+      document.getElementById('reader-import-summary').textContent = `此备份包含 ${summary.bookmarks} 条书签、${summary.annotations} 条划线笔记、${summary.reviews} 条复习、${summary.practices} 个练习目标与 ${summary.practiceLogs} 次练习记录、${summary.progress} 篇阅读位置、${summary.completed} 篇已读标记。确认后合并，重复位置去重；本机较新的修改或删除记录将保留。`;
       document.getElementById('reader-import-preview').hidden = false;
       const confirmation = document.querySelector('[data-reader-action="confirm-import"]');
       focus(confirmation);

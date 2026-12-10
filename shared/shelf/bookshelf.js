@@ -30,6 +30,13 @@
       const status = store.status();
       if (!status.persistent) unavailable.push(book.title);
       const data = store.snapshot();
+      const reviewLink = card.querySelector('[data-book-review]');
+      if (reviewLink) {
+        const date = new Date();
+        const today = date.getFullYear() + '-' + String(date.getMonth() + 1).padStart(2, '0') + '-' + String(date.getDate()).padStart(2, '0');
+        const due = (data.reviewItems || []).filter(item => item.status === 'active' && item.dueDate <= today).length;
+        reviewLink.textContent = due ? '待复习 ' + due : '复习清单';
+      }
       const recent = data.lastRead;
       const chapter = recent && book.catalogue.find(item => item.id === recent.chapterId);
       const section = chapter && chapter.sections.find(item => item.id === recent.sectionId);

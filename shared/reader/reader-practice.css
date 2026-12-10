@@ -1,0 +1,60 @@
+/* Practice records are personal; forms remain in the normal page flow. */
+.reader-practice-intro{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:12px}
+.reader-practice-intro .reader-library-count{margin:0;line-height:1.7}
+.reader-practice-intro .reader-button{white-space:nowrap}
+.reader-practice-guidance{margin:0 0 22px;font-size:13px;line-height:1.8;color:var(--nav-muted,#64748b)}
+.reader-practice-filters{display:grid;grid-template-columns:minmax(180px,2fr) minmax(150px,1.5fr) minmax(120px,1fr);gap:12px;margin-bottom:24px}
+.reader-practice-field{display:flex;flex-direction:column;gap:7px;min-width:0}
+.reader-practice-field label{font-size:13px;font-weight:600;color:var(--nav-muted,#64748b)}
+.reader-practice-field input,.reader-practice-field select,.reader-practice-field textarea{box-sizing:border-box;min-width:0;width:100%;min-height:42px;padding:10px 11px;border:1px solid var(--nav-line,#dce4eb);border-radius:8px;background:var(--reader-surface,#fff);color:var(--ink,#253141);font:inherit;font-size:14px}
+.reader-practice-field textarea{line-height:1.8;min-height:120px;resize:vertical}
+.reader-practice-list{list-style:none;padding:0;margin:0;display:grid;gap:18px}
+.reader-practice-card{padding:20px;border:1px solid var(--nav-line,#dce4eb);border-radius:10px;background:var(--reader-surface,#fff);overflow-wrap:anywhere}
+.reader-practice-card-heading{display:flex;justify-content:space-between;align-items:baseline;gap:14px;margin-bottom:6px}
+.reader-practice-card-heading h2{margin:0;font-size:18px;line-height:1.7;font-weight:600;min-width:0}
+.reader-practice-badge{font-size:12px;white-space:nowrap;color:#426780;background:#edf3f7;border-radius:4px;padding:2px 7px;flex-shrink:0}
+.reader-practice-badge[data-status=completed]{color:#527262;background:#edf4ef}
+.reader-practice-source{display:inline-block;font-size:12px;line-height:1.7;text-decoration:none;color:var(--nav-accent,#315e88)}
+.reader-practice-source:hover{text-decoration:underline;text-underline-offset:3px}
+.reader-practice-description{margin:13px 0 0;font-size:15px;line-height:1.85;white-space:pre-wrap}
+.reader-practice-card-summary{font-size:12px;color:var(--nav-muted,#64748b);line-height:1.7;margin:12px 0}
+.reader-practice-history{border-top:1px solid var(--nav-line,#dce4eb);margin:14px 0;padding-top:11px}
+.reader-practice-history summary{font-size:13px;color:var(--nav-accent,#315e88);padding:4px 0;cursor:pointer;width:fit-content;max-width:100%;border-radius:3px}
+.reader-practice-history summary:focus-visible{outline:2px solid #729ab9;outline-offset:4px}
+.reader-practice-no-logs{font-size:13px;color:var(--nav-muted,#64748b);line-height:1.8;margin:12px 0}
+.reader-practice-logs{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:16px}
+.reader-practice-log{border-left:2px solid #c8d6e0;padding-left:14px}
+.reader-practice-log-meta{display:flex;gap:8px 14px;align-items:baseline;flex-wrap:wrap;font-size:12px;color:var(--nav-muted,#64748b);line-height:1.6}
+.reader-practice-log-note{font-size:14px;line-height:1.9;white-space:pre-wrap;margin:9px 0 10px;overflow-wrap:anywhere;max-height:420px;overflow:auto}
+.reader-practice-log-actions,.reader-practice-actions{display:flex;flex-wrap:wrap;gap:8px}
+.reader-practice-log-actions .reader-button{font-size:12px;min-height:32px;padding:5px 9px}
+.reader-practice-actions .reader-button{font-size:13px;min-height:36px;padding:7px 11px}
+.reader-practice-editor{box-sizing:border-box;padding:22px;border:1px solid var(--nav-line,#dce4eb);border-radius:10px;background:var(--reader-surface,#fff);margin:0 0 24px}
+.reader-practice-editor h2{margin:0 0 18px;font-size:18px;line-height:1.6}
+.reader-practice-editor>.reader-practice-field{margin-bottom:18px}
+.reader-practice-editor-context{font-size:15px;line-height:1.8;margin:-6px 0 18px;overflow-wrap:anywhere}
+.reader-practice-location{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:18px}
+.reader-practice-form-help{font-size:12px;color:var(--nav-muted,#64748b);line-height:1.8;margin:0 0 15px}
+.reader-practice-error{font-size:13px;line-height:1.7;color:#b13a43;white-space:pre-wrap;margin:0 0 14px}
+.reader-practice-error:empty{display:none}
+.reader-practice-delete-confirm{margin-top:16px;padding:14px;border:1px solid #e2c3c2;border-radius:8px;background:#fff8f7}
+.reader-practice-delete-confirm p{font-size:13px;line-height:1.8;margin:0 0 11px}
+.reader-practice-delete-confirm .reader-button{font-size:12px;padding:6px 10px;min-height:34px}
+.reader-practice-delete-confirm [data-practice-action=confirm-delete-goal]{color:#a33c43;border-color:#dbb8bb}
+html[data-reader-theme=dark] .reader-practice-badge{color:#bbd7eb;background:#283e4d}
+html[data-reader-theme=dark] .reader-practice-badge[data-status=completed]{color:#c0d9c9;background:#2a3f35}
+html[data-reader-theme=dark] .reader-practice-delete-confirm{background:#362b2e;border-color:#65494e}
+html[data-reader-theme=dark] .reader-practice-delete-confirm [data-practice-action=confirm-delete-goal]{color:#f0b3b8;border-color:#7a4c54}
+html[data-reader-theme=dark] .reader-practice-error{color:#f1a6ad}
+@media(max-width:1100px){.reader-practice-filters{grid-template-columns:1fr 1fr}.reader-practice-filters>.reader-practice-field:first-child{grid-column:1/-1}}
+@media(max-width:600px){
+ .reader-practice-intro{align-items:flex-start;gap:12px}
+ .reader-practice-intro .reader-library-count{font-size:12px}
+ .reader-practice-intro .reader-button{font-size:12px;padding:8px 10px}
+ .reader-practice-card{padding:16px}
+ .reader-practice-card-heading{gap:10px}.reader-practice-card-heading h2{font-size:17px}
+ .reader-practice-actions{gap:7px}.reader-practice-actions .reader-button{font-size:12px;padding:7px 9px}
+ .reader-practice-editor{padding:16px}.reader-practice-location{grid-template-columns:1fr}
+ .reader-practice-description{font-size:14px}
+}
+@media print{.reader-practice-filters,.reader-practice-actions,.reader-practice-log-actions,.reader-practice-editor,.reader-practice-delete-confirm,.reader-practice-intro>.reader-button{display:none!important}.reader-practice-card{break-inside:avoid}}

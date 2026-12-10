@@ -1,6 +1,7 @@
 /* Run: node tools/test_reader_store.cjs. No package installation required. */
 'use strict';
 const assert = require('node:assert/strict');
+require('../shared/reader/reader-study-store.js');
 require('../shared/reader/reader-store.js');
 
 const catalogue = [{id: 'chapter-1', label: '第一章', title: '测试', href: './chapter-1.html', sections: [
@@ -25,7 +26,7 @@ delete legacy.preferences.theme;
 backing.set(store.key, JSON.stringify(legacy));
 store = create();
 assert.equal(store.key, 'sample-book:reader:v1');
-assert.equal(store.snapshot().schemaVersion, 2);
+assert.equal(store.snapshot().schemaVersion, 3);
 assert.equal(store.snapshot().bookmarks.length, 1);
 assert.equal(store.snapshot().lastRead.percent, 40);
 assert.equal(store.snapshot().preferences.theme, 'light');

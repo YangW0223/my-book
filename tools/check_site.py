@@ -3,6 +3,8 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
+import json
 from pathlib import Path
 import re
 import subprocess
@@ -18,7 +20,7 @@ def main() -> None:
     parser.add_argument('--baseline', help='Optional git ref used to compare translated chapter main elements')
     args = parser.parse_args()
     books = load_books()
-    pages = [ROOT / 'index.html']
+    pages = [ROOT / 'index.html', ROOT / 'offline.html']
     chapters = []
     for book in books:
         if book['status'] != 'ready':
@@ -26,7 +28,7 @@ def main() -> None:
         directory = ROOT / book['directory']
         pages.extend(directory.glob('*.html'))
         chapters.extend(directory / unquote(urlsplit(chapter['href']).path) for chapter in catalogue_for(book))
-        for name in ['index.html', 'bookmarks.html', 'reading-data.html', 'notes.html', 'search.html']:
+        for name in ['index.html', 'bookmarks.html', 'reading-data.html', 'notes.html', 'search.html', 'review.html', 'practice.html']:
             assert (directory / name).is_file(), f'Missing page: {directory / name}'
     cache = {path.resolve(): html.parse(str(path)).getroot() for path in pages}
     link_count = 0
@@ -57,25 +59,41 @@ def main() -> None:
                     cache[target] = html.parse(str(target)).getroot()
                 assert unquote(url.fragment) in cache[target].xpath('//@id'), f'Broken anchor in {path.name}: {link.get("href")}'
             link_count += 1
+        offline = document.xpath('//script[@id="offline-client-script"]')
+        assert len(offline) == 1 and offline[0].text.strip() == (ROOT / 'shared/offline/offline-client.js').read_text(encoding='utf-8').strip(), f'Outdated offline client: {path.name}'
+        if path == ROOT / 'index.html':
+            for module in ['study-store', 'store']:
+                embedded = document.xpath(f'//script[@id="reader-{module}-script"]')
+                assert len(embedded) == 1 and embedded[0].text.strip() == (ROOT / f'shared/reader/reader-{module}.js').read_text(encoding='utf-8').strip(), f'Outdated shelf module: {module}'
         if path.parent != ROOT:
-            for module in ['store', 'notes', 'search']:
+            for module in ['study-store', 'store', 'notes', 'search', 'review', 'practice']:
                 embedded = document.xpath(f'//script[@id="reader-{module}-script"]')
                 source = (ROOT / f'shared/reader/reader-{module}.js').read_text(encoding='utf-8').strip()
                 assert len(embedded) == 1 and embedded[0].text.strip() == source, f'Outdated {module} in {path.name}'
-            expected_css = '\n'.join((ROOT / f'shared/reader/reader-{module}.css').read_text(encoding='utf-8') for module in ['navigation', 'notes', 'search']).strip()
+            expected_css = '\n'.join((ROOT / f'shared/reader/reader-{module}.css').read_text(encoding='utf-8') for module in ['navigation', 'notes', 'search', 'review', 'practice']).strip()
             assert document.xpath('//style[@id="reader-navigation-style"]')[0].text.strip() == expected_css, f'Outdated reader CSS: {path.name}'
             navigation = (ROOT / 'shared/reader/reader-navigation.js').read_text(encoding='utf-8')
             theme, separator, runtime = navigation.partition('/* reader-theme-init:end */')
             assert separator and document.xpath('//script[@id="reader-theme-script"]')[0].text.strip() == theme.strip()
             assert document.xpath('//script[@id="reader-navigation-script"]')[0].text.strip() == runtime.strip()
             assert bool(document.xpath('//script[@id="reader-search-index"]')) == (path.name == 'search.html'), f'Full book index embedded in the wrong page: {path.name}'
+    manifest = json.loads((ROOT / 'offline-manifest.json').read_text(encoding='utf-8'))
+    worker = (ROOT / 'service-worker.js').read_text(encoding='utf-8')
+    worker_manifest, _ = json.JSONDecoder().raw_decode(worker.split('const MANIFEST = ', 1)[1])
+    assert worker_manifest == manifest, 'Worker and offline manifest disagree'
+    resources = manifest['shell'] + [entry for book in manifest['books'] for entry in book['files']]
+    assert len(resources) == len({entry['path'] for entry in resources}), 'Duplicate offline paths'
+    assert {entry['path'] for entry in resources} == {str(path.relative_to(ROOT)) for path in pages}, 'Offline manifest does not cover exactly the published reading pages'
+    for entry in resources:
+        content = (ROOT / entry['path']).read_bytes()
+        assert len(content) == entry['bytes'] and hashlib.sha256(content).hexdigest() == entry['sha256'], f'Stale offline digest: {entry["path"]}'
     if args.baseline:
         for path in chapters:
             original = subprocess.run(['git', 'show', f'{args.baseline}:{path.relative_to(ROOT)}'], cwd=ROOT, capture_output=True, check=True).stdout
             before = html.fromstring(original).xpath('//main')[0]
             after = cache[path.resolve()].xpath('//main')[0]
             assert etree.tostring(before, method='html') == etree.tostring(after, method='html'), f'Translated content changed: {path.name}'
-    print(f'PASS: {len(pages)} self-contained HTML pages, {link_count} local links, {len(chapters)} chapters' + (' unchanged from ' + args.baseline if args.baseline else ''))
+    print(f'PASS: {len(pages)} self-contained HTML pages and exact offline digests, {link_count} local links, {len(chapters)} chapters' + (' unchanged from ' + args.baseline if args.baseline else ''))
 
 
 if __name__ == '__main__':

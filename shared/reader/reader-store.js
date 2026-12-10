@@ -1,4 +1,4 @@
-/* Shared per-book records. Keep v1 keys stable; accept v1 and v2 backups. */
+/* Shared per-book records. Keep v1 keys stable; accept v1, v2 and v3 backups. */
 (() => {
   'use strict';
   /* Local reader records. Kept dependency-free for standalone HTML exports. */
@@ -37,11 +37,12 @@
     let corrupt = false;
     let lastRaw = null;
     const copy = value => JSON.parse(JSON.stringify(value));
+    const study = globalThis.ReaderStudy.create({ now, location, fields, plain, time, fail, limitError });
     const emptyState = () => ({
-      bookId, schemaVersion: 2, preferences: { ...defaults }, preferencesUpdatedAt: 0,
+      bookId, schemaVersion: 3, preferences: { ...defaults }, preferencesUpdatedAt: 0,
       progress: {}, lastRead: null, readState: {}, bookmarks: [], lastExportAt: 0,
       progressClearedAt: 0, bookmarksClearedAt: 0, deletedBookmarks: {},
-      annotations: [], annotationsClearedAt: 0, deletedAnnotations: {}
+      annotations: [], annotationsClearedAt: 0, deletedAnnotations: {}, ...study.empty()
     });
     let state = emptyState();
 
@@ -53,6 +54,7 @@
     }
     function byteLength(text) { return new TextEncoder().encode(text).length; }
     function checkCapacity(data) {
+      study.checkCapacity(data);
       if (data.bookmarks.length > maxBookmarks) limitError('合并后的书签超过 2000 条，未保存本次更改。请先导出备份并整理书签。');
       if (data.annotations.length > maxAnnotations) limitError('合并后的划线与笔记超过 2000 条，未保存本次更改。请先导出备份并整理笔记。');
       if (Object.keys(data.deletedBookmarks).length > maxBookmarks) limitError('合并后的书签删除记录超过 2000 条，未保存本次更改。请先导出备份，再清空本书书签记录。');
@@ -153,9 +155,9 @@
         if (input.length > maxBackupBytes || byteLength(input) > maxBackupBytes) limitError('备份文件超过 8 MB，请选择本网站导出的阅读记录。');
         try { raw = JSON.parse(input); } catch (_) { fail('无法读取备份，请选择有效的 JSON 文件。'); }
       }
-      fields(raw, ['bookId', 'schemaVersion', 'preferences', 'preferencesUpdatedAt', 'progress', 'lastRead', 'readState', 'bookmarks', 'lastExportAt', 'progressClearedAt', 'bookmarksClearedAt', 'deletedBookmarks', 'annotations', 'annotationsClearedAt', 'deletedAnnotations', 'exportedAt'], '备份');
+      fields(raw, ['bookId', 'schemaVersion', 'preferences', 'preferencesUpdatedAt', 'progress', 'lastRead', 'readState', 'bookmarks', 'lastExportAt', 'progressClearedAt', 'bookmarksClearedAt', 'deletedBookmarks', 'annotations', 'annotationsClearedAt', 'deletedAnnotations', 'exportedAt', ...study.fields], '备份');
       if (raw.bookId !== bookId) fail('这份备份不属于《' + bookTitle + '》。');
-      if (![1, 2].includes(raw.schemaVersion)) fail('暂不支持这份备份的数据版本。');
+      if (![1, 2, 3].includes(raw.schemaVersion)) fail('暂不支持这份备份的数据版本。');
       const data = emptyState();
       fields(raw.preferences, Object.keys(defaults), '阅读设置');
       Object.keys(defaults).forEach(name => {
@@ -218,6 +220,7 @@
         const { chapterId, ...record } = raw.lastRead;
         progressRecord(chapterId, record);
       }
+      Object.assign(data, study.validate(raw));
       return mergeStates(emptyState(), data);
     }
     function mergeStates(left, right) {
@@ -256,6 +259,7 @@
             && (!previous || item.updatedAt > previous.updatedAt)) annotations.set(item.id, copy(item));
       }));
       data.annotations = Array.from(annotations.values()).sort((a, b) => b.updatedAt - a.updatedAt || a.id.localeCompare(b.id));
+      Object.assign(data, study.merge(left, right));
       data.lastRead = newestProgress(data);
       checkCapacity(data);
       return data;
@@ -264,8 +268,8 @@
       const times = [state.preferencesUpdatedAt, state.progressClearedAt, state.bookmarksClearedAt, state.lastExportAt,
         ...Object.values(state.progress).map(item => item.updatedAt), ...Object.values(state.readState).map(item => item.updatedAt),
         ...state.bookmarks.map(item => item.updatedAt), ...Object.values(state.deletedBookmarks),
-        state.annotationsClearedAt, ...state.annotations.map(item => item.updatedAt), ...Object.values(state.deletedAnnotations)];
-      return Math.max(Math.floor(now()), Math.max(...times) + 1);
+        state.annotationsClearedAt, ...state.annotations.map(item => item.updatedAt), ...Object.values(state.deletedAnnotations), ...study.timestamps(state)];
+      return Math.max(Math.floor(now()), times.reduce((maximum, value) => Math.max(maximum, value), 0) + 1);
     }
     function status() {
       if (corrupt) return { persistent: false, corrupt: true, message: '原有阅读记录无法读取，已保留原数据。当前更改仅在本次页面中有效；可导入有效备份恢复。' };
@@ -354,6 +358,7 @@
     pull();
 
     return {
+      ...study.methods(() => state, change),
       key,
       snapshot: () => copy(state),
       status,
@@ -484,6 +489,9 @@
         return { data: copy(data), summary: {
           bookmarks: data.bookmarks.length,
           annotations: data.annotations.length,
+          reviews: data.reviewItems.length,
+          practices: data.practiceItems.length,
+          practiceLogs: data.practiceLogs.length,
           progress: Object.keys(data.progress).length,
           completed: Object.values(data.readState).filter(item => item.completed).length,
           settings: data.preferencesUpdatedAt > 0,
@@ -494,7 +502,7 @@
         const imported = validate(input);
         return change(() => {
           state = mergeStates(state, imported);
-          return { bookmarks: state.bookmarks.length, annotations: state.annotations.length, progress: Object.keys(state.progress).length };
+          return { bookmarks: state.bookmarks.length, annotations: state.annotations.length, reviews: state.reviewItems.length, practices: state.practiceItems.length, practiceLogs: state.practiceLogs.length, progress: Object.keys(state.progress).length };
         }, true);
       }
     };

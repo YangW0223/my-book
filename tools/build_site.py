@@ -100,7 +100,7 @@ def book_card(book: dict) -> str:
         summary = f'{count} 章' + (' · 作者序言' if any(chapter['id'] == 'preface' for chapter in chapters) else '')
         first = book_url + chapters[0]['href'].removeprefix('./')
         controls = f'''<div class="book-reading"><span data-book-summary>{summary}</span><progress class="book-progress" max="100" value="0" hidden></progress><span class="book-reading-detail" data-book-position hidden></span></div>
-        <div class="book-actions"><a class="book-primary" data-book-start href="{first}"><span>开始阅读</span><span aria-hidden="true">→</span></a><a class="book-secondary" href="{book_url}index.html">全书目录</a></div>'''
+        <div class="book-actions"><a class="book-primary" data-book-start href="{first}"><span>开始阅读</span><span aria-hidden="true">→</span></a><a class="book-secondary" href="{book_url}index.html">全书目录</a><a class="book-secondary" data-book-review href="{book_url}review.html">复习清单</a><a class="book-secondary" href="{book_url}practice.html">练习记录</a></div>'''
     else:
         controls = '<p class="book-pending">已有知识框架，阅读页面整理中。</p>'
     return f'''<li><article class="book-card" data-book-id="{e(book['id'])}" data-status="{e(book['status'])}" data-accent="{e(book.get('accent', 'blue'))}" aria-labelledby="book-{e(book['id'])}">
@@ -117,11 +117,13 @@ def build_shelf(books: list[dict]) -> str:
     css = (ROOT / 'shared/shelf/bookshelf.css').read_text(encoding='utf-8')
     script = (ROOT / 'shared/shelf/bookshelf.js').read_text(encoding='utf-8')
     store = (ROOT / 'shared/reader/reader-store.js').read_text(encoding='utf-8')
+    study = (ROOT / 'shared/reader/reader-study-store.js').read_text(encoding='utf-8')
+    offline_client = (ROOT / 'shared/offline/offline-client.js').read_text(encoding='utf-8')
     data = json.dumps({'version': 1, 'books': records}, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c').replace('>', '\\u003e').replace('&', '\\u0026')
     summary = f'{ready} 本可阅读' + (f' · {pending} 项整理中' if pending else '')
     return f'''<!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="我的书架：阅读书籍、查看学习专题，从上次的位置继续。"><title>我的书架</title><style id="bookshelf-style">{css}</style></head>
-<body><header class="shelf-masthead"><div class="shelf-wrap"><span class="shelf-brand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6.5C9.5 4.7 6.5 4.2 3 5v14c3.5-.8 6.5-.3 9 1.5 2.5-1.8 5.5-2.3 9-1.5V5c-3.5-.8-6.5-.3-9 1.5Z"/><path d="M12 6.5v14"/></svg>我的书架</span><span class="shelf-label">A PLACE TO READ</span></div></header>
+<body><header class="shelf-masthead"><div class="shelf-wrap"><span class="shelf-brand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6.5C9.5 4.7 6.5 4.2 3 5v14c3.5-.8 6.5-.3 9 1.5 2.5-1.8 5.5-2.3 9-1.5V5c-3.5-.8-6.5-.3-9 1.5Z"/><path d="M12 6.5v14"/></svg>我的书架</span><a class="book-secondary" href="./offline.html">离线阅读</a></div></header>
 <main class="shelf-wrap shelf-main"><div class="shelf-intro"><div><h1>选一本，慢慢读。</h1><p class="shelf-description">书籍与学习专题，从这里开始，也从这里继续。</p></div><p class="shelf-total">{summary}</p></div>
 <div class="shelf-controls" id="shelf-controls" hidden><div class="shelf-tabs" role="group" aria-label="筛选书籍状态"><button type="button" data-shelf-filter="all" aria-pressed="true">全部 {len(books)}</button><button type="button" data-shelf-filter="ready" aria-pressed="false">可阅读 {ready}</button><button type="button" data-shelf-filter="preparing" aria-pressed="false">整理中 {pending}</button></div>
 <div class="shelf-search" role="search"><label class="sr-only" for="shelf-search">搜索书名、作者或简介</label><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input type="search" id="shelf-search" placeholder="搜索书名、作者" autocomplete="off" aria-controls="book-list"><button type="button" id="shelf-search-clear" aria-label="清除搜索" hidden>×</button></div></div>
@@ -130,7 +132,7 @@ def build_shelf(books: list[dict]) -> str:
 <section id="shelf-empty" class="shelf-empty" hidden><h2>没有找到匹配的书籍</h2><p>换个关键词，或看看全部内容。</p><button id="shelf-reset" type="button">清除筛选</button></section>
 <noscript><p class="shelf-notice">可直接打开书籍。筛选与本地阅读进度需要开启 JavaScript。</p></noscript>
 <footer class="shelf-footer"><p>阅读记录保存在当前浏览器；换设备可在书中导出、导入备份。</p><p>一点一点，读有所获。</p></footer></main>
-<script type="application/json" id="bookshelf-data">{data}</script><script id="reader-store-script">{store}</script><script id="bookshelf-script">{script}</script></body></html>
+<script type="application/json" id="bookshelf-data">{data}</script><script id="reader-study-store-script">{study}</script><script id="reader-store-script">{store}</script><script id="bookshelf-script">{script}</script><script type="application/json" id="offline-config">{{"root":"./"}}</script><script id="offline-client-script">{offline_client}</script></body></html>
 '''
 
 
@@ -146,6 +148,8 @@ def main() -> None:
     output = build_shelf(books)
     (ROOT / 'index.html').write_text(output, encoding='utf-8')
     print(f'index.html: bookshelf updated ({len(books)} entries)')
+    from build_offline import build_offline
+    build_offline(books)
 
 
 if __name__ == '__main__':

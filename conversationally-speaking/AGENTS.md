@@ -61,8 +61,11 @@
 
 ## 本书阅读功能维护
 
-- 本书稳定标识为 `conversationally-speaking`，已有存储键 `conversationally-speaking:reader:v1` 保持不变。数据结构升级为 v2，但必须兼容旧 v1 记录与备份。
-- `bookmarks.html`、`notes.html`、`search.html`、`reading-data.html` 是由根构建器生成的独立页面，不能恢复成模态弹窗，也不要分别手工维护它们的公共结构。
+- 本书稳定标识为 `conversationally-speaking`，已有存储键 `conversationally-speaking:reader:v1` 保持不变。数据结构升级为 v3，但必须兼容旧 v1、v2 记录与备份。
+- `bookmarks.html`、`notes.html`、`search.html`、`review.html`、`practice.html`、`reading-data.html` 是由根构建器生成的独立页面，不能恢复成模态弹窗，也不要分别手工维护它们的公共结构。
 - 全书正文索引仅嵌入本书 `search.html`，目录搜索仍限定为章节／小节标题；新增或修订正文后必须重新生成索引。
 - 划线和个人笔记只存在于用户浏览器及备份中，不写入译文源码、原书注释或正文图片。选文定位失败时回到对应小节并提示。
+- 复习问题、参考快照、练习目标和实践心得属于个人数据，不作为原书内容。复习可关联已有小节、书签或笔记；练习完成与复习掌握状态均由用户手动确认，同一天可以记录多次实践。
+- 根 `offline.html` 提供网站离线副本管理。本书清单包含全书目录、序言、13 章及 6 个个人页，共 21 个 HTML；英文 EPUB、Word 和图片源文件不包含在网页副本中。网站缓存不能替代个人 JSON 备份，也不能改变各章单文件离线阅读能力。
+- 本书单独构建后，发布前仍需在仓库根运行 `python3 tools/build_site.py`，重新生成包含完整性摘要的离线清单与 Worker；不能只上传单个生成页。
 - 修改公共功能后，逐章核对正文、注释、图片和相邻篇章导航保持一致；同时检查根书架与本书的返回路径、旧数据导入及手机操作。

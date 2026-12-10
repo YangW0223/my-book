@@ -5,7 +5,7 @@
 @media(prefers-reduced-motion:no-preference){.book-primary,.book-title-link{transition:background .15s,color .15s}}
 @media print{.shelf-controls,.shelf-footer,.book-actions,.book-reading{display:none}.shelf-wrap{width:100%}.book-card{break-inside:avoid}body{background:white}}
 </style></head>
-<body><header class="shelf-masthead"><div class="shelf-wrap"><span class="shelf-brand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6.5C9.5 4.7 6.5 4.2 3 5v14c3.5-.8 6.5-.3 9 1.5 2.5-1.8 5.5-2.3 9-1.5V5c-3.5-.8-6.5-.3-9 1.5Z"/><path d="M12 6.5v14"/></svg>我的书架</span><span class="shelf-label">A PLACE TO READ</span></div></header>
+<body><header class="shelf-masthead"><div class="shelf-wrap"><span class="shelf-brand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6.5C9.5 4.7 6.5 4.2 3 5v14c3.5-.8 6.5-.3 9 1.5 2.5-1.8 5.5-2.3 9-1.5V5c-3.5-.8-6.5-.3-9 1.5Z"/><path d="M12 6.5v14"/></svg>我的书架</span><a class="book-secondary" href="./offline.html">离线阅读</a></div></header>
 <main class="shelf-wrap shelf-main"><div class="shelf-intro"><div><h1>选一本，慢慢读。</h1><p class="shelf-description">书籍与学习专题，从这里开始，也从这里继续。</p></div><p class="shelf-total">1 本可阅读 · 1 项整理中</p></div>
 <div class="shelf-controls" id="shelf-controls" hidden><div class="shelf-tabs" role="group" aria-label="筛选书籍状态"><button type="button" data-shelf-filter="all" aria-pressed="true">全部 2</button><button type="button" data-shelf-filter="ready" aria-pressed="false">可阅读 1</button><button type="button" data-shelf-filter="preparing" aria-pressed="false">整理中 1</button></div>
 <div class="shelf-search" role="search"><label class="sr-only" for="shelf-search">搜索书名、作者或简介</label><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input type="search" id="shelf-search" placeholder="搜索书名、作者" autocomplete="off" aria-controls="book-list"><button type="button" id="shelf-search-clear" aria-label="清除搜索" hidden>×</button></div></div>
@@ -14,7 +14,7 @@
       <div class="book-cover" aria-hidden="true"><span class="book-cover-title">谈话的力量</span><span class="book-cover-subtitle">CONVERSATIONALLY SPEAKING</span></div>
       <div class="book-content"><div class="book-heading"><h2 id="book-conversationally-speaking"><a class="book-title-link" href="./conversationally-speaking/index.html">谈话的力量</a></h2><span class="book-status">全书已译</span></div>
       <p class="book-author">Alan Garner · 艾伦·加纳</p><p class="book-description">练习提问、倾听与表达，让日常交谈更自然，也更有回应。</p><div class="book-reading"><span data-book-summary>13 章 · 作者序言</span><progress class="book-progress" max="100" value="0" hidden></progress><span class="book-reading-detail" data-book-position hidden></span></div>
-        <div class="book-actions"><a class="book-primary" data-book-start href="./conversationally-speaking/%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E4%BD%9C%E8%80%85%E5%BA%8F%E8%A8%80-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html"><span>开始阅读</span><span aria-hidden="true">→</span></a><a class="book-secondary" href="./conversationally-speaking/index.html">全书目录</a></div></div>
+        <div class="book-actions"><a class="book-primary" data-book-start href="./conversationally-speaking/%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E4%BD%9C%E8%80%85%E5%BA%8F%E8%A8%80-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html"><span>开始阅读</span><span aria-hidden="true">→</span></a><a class="book-secondary" href="./conversationally-speaking/index.html">全书目录</a><a class="book-secondary" data-book-review href="./conversationally-speaking/review.html">复习清单</a><a class="book-secondary" href="./conversationally-speaking/practice.html">练习记录</a></div></div>
     </article></li><li><article class="book-card" data-book-id="marxist-philosophy" data-status="preparing" data-accent="sage" aria-labelledby="book-marxist-philosophy">
       <div class="book-cover" aria-hidden="true"><span class="book-cover-title">马克思主义哲学</span><span class="book-cover-subtitle">学习专题</span></div>
       <div class="book-content"><div class="book-heading"><h2 id="book-marxist-philosophy">马克思主义哲学</h2><span class="book-status">专题整理中</span></div>
@@ -23,7 +23,319 @@
 <section id="shelf-empty" class="shelf-empty" hidden><h2>没有找到匹配的书籍</h2><p>换个关键词，或看看全部内容。</p><button id="shelf-reset" type="button">清除筛选</button></section>
 <noscript><p class="shelf-notice">可直接打开书籍。筛选与本地阅读进度需要开启 JavaScript。</p></noscript>
 <footer class="shelf-footer"><p>阅读记录保存在当前浏览器；换设备可在书中导出、导入备份。</p><p>一点一点，读有所获。</p></footer></main>
-<script type="application/json" id="bookshelf-data">{"version":1,"books":[{"id":"conversationally-speaking","title":"谈话的力量","originalTitle":"Conversationally Speaking","author":"Alan Garner · 艾伦·加纳","description":"练习提问、倾听与表达，让日常交谈更自然，也更有回应。","directory":"conversationally-speaking","kind":"book","status":"ready","statusLabel":"全书已译","accent":"blue","catalogue":[{"id":"preface","label":"作者序言","title":"第三版序言","href":"./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E4%BD%9C%E8%80%85%E5%BA%8F%E8%A8%80-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html","sections":[{"id":"chapter-start","title":"序言正文"}]},{"id":"chapter-1","label":"第一章","title":"提出有助于交谈的问题","href":"./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E4%B8%80%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html","sections":[{"id":"chapter-start","title":"本章开篇"},{"id":"section-23","title":"封闭式问题"},{"id":"section-31","title":"开放式问题"},{"id":"section-49","title":"提问让你更能掌握谈话的方向"},{"id":"section-67","title":"提问时的常见错误"},{"id":"section-68","title":"提出过于宽泛的开放式问题"},{"id":"section-77","title":"一开始就问难以回答的问题"},{"id":"section-81","title":"提出引导性问题"},{"id":"section-87","title":"还没提问，就先表示不同意"},{"id":"section-89","title":"想不出该问什么"},{"id":"original-notes","title":"原书注释"},{"id":"translator-note","title":"译注"}]},{"id":"chapter-2","label":"第二章","title":"表达真诚的赞赏","href":"./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E4%BA%8C%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html","sections":[{"id":"chapter-start","title":"本章开篇"},{"id":"section-10","title":"被强化的反应会重复出现"},{"id":"section-28","title":"怎样有效地表达直接赞赏"},{"id":"section-44","title":"怎样帮助别人接受我们的直接赞赏"},{"id":"section-60","title":"把负面评价转化为直接赞赏"},{"id":"section-70","title":"怎样让你的直接赞赏令人信服"},{"id":"section-83","title":"你还可以运用的其他赞赏方式"},{"id":"section-96","title":"怎样恰当地接受赞赏"},{"id":"original-notes","title":"原书注释"}]},{"id":"chapter-3","label":"第三章","title":"倾听，让别人愿意说","href":"./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E4%B8%89%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html","sections":[{"id":"chapter-start","title":"本章开篇"},{"id":"section-4","title":"主动倾听"},{"id":"section-27","title":"什么时候、怎样运用主动倾听"},{"id":"section-42","title":"主动倾听能表达你的接纳"},{"id":"section-61","title":"主动倾听让交谈继续下去"},{"id":"section-65","title":"主动倾听中常见的错误"},{"id":"section-66","title":"鹦鹉学舌"},{"id":"section-75","title":"忽视或淡化感受"},{"id":"section-79","title":"主动倾听非语言信息"},{"id":"section-90","title":"让别人用自己的话复述你的意思"},{"id":"original-notes","title":"原书注释"},{"id":"translator-notes","title":"译注"}]},{"id":"chapter-4","label":"第四章","title":"善用额外信息","href":"./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E5%9B%9B%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html","sections":[{"id":"chapter-start","title":"本章开篇"},{"id":"section-16","title":"如何利用额外信息"},{"id":"translator-notes","title":"译注"}]},{"id":"chapter-5","label":"第五章","title":"让别人了解你","href":"./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E4%BA%94%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html","sections":[{"id":"chapter-start","title":"本章开篇"},{"id":"section-4","title":"自我表露"},{"id":"section-9","title":"逐步展现自己的过程"},{"id":"section-55","title":"如何让别人对你的自我表露感兴趣"},{"id":"section-65","title":"自我表露中的常见问题"},{"id":"section-66","title":"营造虚假形象"},{"id":"section-76","title":"别人不相信你"},{"id":"section-81","title":"没有明确表达这是自己的想法"},{"id":"section-85","title":"担心别人觉得无聊而有所保留"},{"id":"translator-notes","title":"译注"}]},{"id":"chapter-6","label":"第六章","title":"开始交谈","href":"./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E5%85%AD%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html","sections":[{"id":"chapter-start","title":"本章开篇"},{"id":"section-26","title":"谈谈眼前的情境"},{"id":"section-38","title":"谈谈对方"},{"id":"section-50","title":"谈谈你自己"}]},{"id":"chapter-7","label":"第七章","title":"发出更容易被接受的邀请","href":"./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E4%B8%83%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html","sections":[{"id":"chapter-start","title":"本章开篇"},{"id":"section-16","title":"运用双重视角"},{"id":"section-22","title":"直接一些"},{"id":"section-25","title":"从小小的邀请开始"},{"id":"section-29","title":"语气轻松些"},{"id":"section-35","title":"如果对方说“不”"},{"id":"section-40","title":"如果对方说“好”（你很可能会得到这样的回答）"}]},{"id":"chapter-8","label":"第八章","title":"建设性地应对批评","href":"./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E5%85%AB%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html","sections":[{"id":"chapter-start","title":"本章开篇"},{"id":"section-55","title":"一种建设性的替代办法"},{"id":"section-56","title":"第一步：问清具体情况"},{"id":"section-108","title":"第二步：认同批评"},{"id":"section-184","title":"综合运用你的技巧：两组示范对话"},{"id":"section-185","title":"对话一"},{"id":"section-200","title":"对话二"},{"id":"original-notes","title":"原书注释"},{"id":"translator-notes","title":"译注"}]},{"id":"chapter-9","label":"第九章","title":"抵制他人的操纵","href":"./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E4%B9%9D%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html","sections":[{"id":"chapter-start","title":"本章开篇"},{"id":"section-9","title":"对话一：斯坦请吉纳维芙为慈善事业募捐"},{"id":"section-33","title":"对话二：莎伦请玛吉照看孩子"},{"id":"section-47","title":"对话三：伯尼劝埃里卡破例中断节食"},{"id":"section-63","title":"如何教孩子抵制接触烟酒和毒品的压力"},{"id":"translator-notes","title":"译注"}]},{"id":"chapter-10","label":"第十章","title":"请求对方改变","href":"./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E5%8D%81%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html","sections":[{"id":"chapter-start","title":"本章开篇"},{"id":"section-7","title":"明确问题归属"},{"id":"section-15","title":"描述让你困扰的行为"},{"id":"section-30","title":"说明后果"},{"id":"section-36","title":"描述你的感受"},{"id":"section-45","title":"总结公式"},{"id":"section-47","title":"停下来"},{"id":"section-49","title":"直接表达要求"},{"id":"section-59","title":"重复表达要求"},{"id":"section-89","title":"达成解决方案"}]},{"id":"chapter-11","label":"第十一章","title":"用身体动作传达信息","href":"./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E5%8D%81%E4%B8%80%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html","sections":[{"id":"chapter-start","title":"本章开篇"},{"id":"section-59","title":"个人空间"},{"id":"section-69","title":"姿态"},{"id":"section-77","title":"触碰"},{"id":"section-82","title":"建立目光接触"},{"id":"section-87","title":"点头"},{"id":"section-89","title":"微笑"},{"id":"section-95","title":"表达好感：SOFTEN"},{"id":"original-notes","title":"原书注释"},{"id":"translator-notes","title":"译注"}]},{"id":"chapter-12","label":"第十二章","title":"减轻社交场合中的焦虑","href":"./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E5%8D%81%E4%BA%8C%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html","sections":[{"id":"chapter-start","title":"本章开篇"},{"id":"section-31","title":"把情绪归咎于外界"},{"id":"section-33","title":"质疑把情绪归咎于外界的信念"},{"id":"section-37","title":"灾难化"},{"id":"section-42","title":"质疑你的灾难化信念"},{"id":"section-48","title":"以偏概全"},{"id":"section-49","title":"对自己以偏概全"},{"id":"section-55","title":"失败是你为成功付出的代价"},{"id":"section-60","title":"标签会限制你"},{"id":"section-66","title":"对别人以偏概全"},{"id":"section-73","title":"质疑你的以偏概全"},{"id":"section-81","title":"绝对化要求"},{"id":"section-82","title":"要求自己遵守妨碍自己的规则"},{"id":"section-92","title":"要求完美"},{"id":"section-101","title":"要求别人完美"},{"id":"section-105","title":"要求别人遵守你的规则"},{"id":"section-111","title":"质疑你的绝对化要求"},{"id":"original-notes","title":"原书注释"},{"id":"translator-note","title":"译注"}]},{"id":"chapter-13","label":"第十三章","title":"安排你的练习","href":"./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E5%8D%81%E4%B8%89%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html","sections":[{"id":"chapter-start","title":"本章开篇"},{"id":"section-7","title":"设定具体目标"},{"id":"section-17","title":"把主动开口的目标按难度排个序"},{"id":"section-19","title":"把难目标拆成更多小步"},{"id":"section-24","title":"先在脑海里演练"},{"id":"section-30","title":"奖励自己"},{"id":"section-46","title":"真实生活中怎样用具体目标"},{"id":"section-52","title":"为练习沟通技巧设定具体目标"},{"id":"section-54","title":"非语言技巧"},{"id":"section-57","title":"语言技巧"},{"id":"original-notes","title":"原书尾注"}]}]},{"id":"marxist-philosophy","title":"马克思主义哲学","originalTitle":"学习专题","author":"","description":"从基础概念到知识框架，逐步整理原著笔记与实践中的问题。","directory":"marxist-philosophy","kind":"topic","status":"preparing","statusLabel":"专题整理中","accent":"sage","catalogue":[]}]}</script><script id="reader-store-script">/* Shared per-book records. Keep v1 keys stable; accept v1 and v2 backups. */
+<script type="application/json" id="bookshelf-data">{"version":1,"books":[{"id":"conversationally-speaking","title":"谈话的力量","originalTitle":"Conversationally Speaking","author":"Alan Garner · 艾伦·加纳","description":"练习提问、倾听与表达，让日常交谈更自然，也更有回应。","directory":"conversationally-speaking","kind":"book","status":"ready","statusLabel":"全书已译","accent":"blue","catalogue":[{"id":"preface","label":"作者序言","title":"第三版序言","href":"./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E4%BD%9C%E8%80%85%E5%BA%8F%E8%A8%80-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html","sections":[{"id":"chapter-start","title":"序言正文"}]},{"id":"chapter-1","label":"第一章","title":"提出有助于交谈的问题","href":"./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E4%B8%80%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html","sections":[{"id":"chapter-start","title":"本章开篇"},{"id":"section-23","title":"封闭式问题"},{"id":"section-31","title":"开放式问题"},{"id":"section-49","title":"提问让你更能掌握谈话的方向"},{"id":"section-67","title":"提问时的常见错误"},{"id":"section-68","title":"提出过于宽泛的开放式问题"},{"id":"section-77","title":"一开始就问难以回答的问题"},{"id":"section-81","title":"提出引导性问题"},{"id":"section-87","title":"还没提问，就先表示不同意"},{"id":"section-89","title":"想不出该问什么"},{"id":"original-notes","title":"原书注释"},{"id":"translator-note","title":"译注"}]},{"id":"chapter-2","label":"第二章","title":"表达真诚的赞赏","href":"./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E4%BA%8C%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html","sections":[{"id":"chapter-start","title":"本章开篇"},{"id":"section-10","title":"被强化的反应会重复出现"},{"id":"section-28","title":"怎样有效地表达直接赞赏"},{"id":"section-44","title":"怎样帮助别人接受我们的直接赞赏"},{"id":"section-60","title":"把负面评价转化为直接赞赏"},{"id":"section-70","title":"怎样让你的直接赞赏令人信服"},{"id":"section-83","title":"你还可以运用的其他赞赏方式"},{"id":"section-96","title":"怎样恰当地接受赞赏"},{"id":"original-notes","title":"原书注释"}]},{"id":"chapter-3","label":"第三章","title":"倾听，让别人愿意说","href":"./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E4%B8%89%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html","sections":[{"id":"chapter-start","title":"本章开篇"},{"id":"section-4","title":"主动倾听"},{"id":"section-27","title":"什么时候、怎样运用主动倾听"},{"id":"section-42","title":"主动倾听能表达你的接纳"},{"id":"section-61","title":"主动倾听让交谈继续下去"},{"id":"section-65","title":"主动倾听中常见的错误"},{"id":"section-66","title":"鹦鹉学舌"},{"id":"section-75","title":"忽视或淡化感受"},{"id":"section-79","title":"主动倾听非语言信息"},{"id":"section-90","title":"让别人用自己的话复述你的意思"},{"id":"original-notes","title":"原书注释"},{"id":"translator-notes","title":"译注"}]},{"id":"chapter-4","label":"第四章","title":"善用额外信息","href":"./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E5%9B%9B%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html","sections":[{"id":"chapter-start","title":"本章开篇"},{"id":"section-16","title":"如何利用额外信息"},{"id":"translator-notes","title":"译注"}]},{"id":"chapter-5","label":"第五章","title":"让别人了解你","href":"./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E4%BA%94%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html","sections":[{"id":"chapter-start","title":"本章开篇"},{"id":"section-4","title":"自我表露"},{"id":"section-9","title":"逐步展现自己的过程"},{"id":"section-55","title":"如何让别人对你的自我表露感兴趣"},{"id":"section-65","title":"自我表露中的常见问题"},{"id":"section-66","title":"营造虚假形象"},{"id":"section-76","title":"别人不相信你"},{"id":"section-81","title":"没有明确表达这是自己的想法"},{"id":"section-85","title":"担心别人觉得无聊而有所保留"},{"id":"translator-notes","title":"译注"}]},{"id":"chapter-6","label":"第六章","title":"开始交谈","href":"./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E5%85%AD%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html","sections":[{"id":"chapter-start","title":"本章开篇"},{"id":"section-26","title":"谈谈眼前的情境"},{"id":"section-38","title":"谈谈对方"},{"id":"section-50","title":"谈谈你自己"}]},{"id":"chapter-7","label":"第七章","title":"发出更容易被接受的邀请","href":"./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E4%B8%83%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html","sections":[{"id":"chapter-start","title":"本章开篇"},{"id":"section-16","title":"运用双重视角"},{"id":"section-22","title":"直接一些"},{"id":"section-25","title":"从小小的邀请开始"},{"id":"section-29","title":"语气轻松些"},{"id":"section-35","title":"如果对方说“不”"},{"id":"section-40","title":"如果对方说“好”（你很可能会得到这样的回答）"}]},{"id":"chapter-8","label":"第八章","title":"建设性地应对批评","href":"./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E5%85%AB%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html","sections":[{"id":"chapter-start","title":"本章开篇"},{"id":"section-55","title":"一种建设性的替代办法"},{"id":"section-56","title":"第一步：问清具体情况"},{"id":"section-108","title":"第二步：认同批评"},{"id":"section-184","title":"综合运用你的技巧：两组示范对话"},{"id":"section-185","title":"对话一"},{"id":"section-200","title":"对话二"},{"id":"original-notes","title":"原书注释"},{"id":"translator-notes","title":"译注"}]},{"id":"chapter-9","label":"第九章","title":"抵制他人的操纵","href":"./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E4%B9%9D%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html","sections":[{"id":"chapter-start","title":"本章开篇"},{"id":"section-9","title":"对话一：斯坦请吉纳维芙为慈善事业募捐"},{"id":"section-33","title":"对话二：莎伦请玛吉照看孩子"},{"id":"section-47","title":"对话三：伯尼劝埃里卡破例中断节食"},{"id":"section-63","title":"如何教孩子抵制接触烟酒和毒品的压力"},{"id":"translator-notes","title":"译注"}]},{"id":"chapter-10","label":"第十章","title":"请求对方改变","href":"./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E5%8D%81%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html","sections":[{"id":"chapter-start","title":"本章开篇"},{"id":"section-7","title":"明确问题归属"},{"id":"section-15","title":"描述让你困扰的行为"},{"id":"section-30","title":"说明后果"},{"id":"section-36","title":"描述你的感受"},{"id":"section-45","title":"总结公式"},{"id":"section-47","title":"停下来"},{"id":"section-49","title":"直接表达要求"},{"id":"section-59","title":"重复表达要求"},{"id":"section-89","title":"达成解决方案"}]},{"id":"chapter-11","label":"第十一章","title":"用身体动作传达信息","href":"./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E5%8D%81%E4%B8%80%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html","sections":[{"id":"chapter-start","title":"本章开篇"},{"id":"section-59","title":"个人空间"},{"id":"section-69","title":"姿态"},{"id":"section-77","title":"触碰"},{"id":"section-82","title":"建立目光接触"},{"id":"section-87","title":"点头"},{"id":"section-89","title":"微笑"},{"id":"section-95","title":"表达好感：SOFTEN"},{"id":"original-notes","title":"原书注释"},{"id":"translator-notes","title":"译注"}]},{"id":"chapter-12","label":"第十二章","title":"减轻社交场合中的焦虑","href":"./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E5%8D%81%E4%BA%8C%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html","sections":[{"id":"chapter-start","title":"本章开篇"},{"id":"section-31","title":"把情绪归咎于外界"},{"id":"section-33","title":"质疑把情绪归咎于外界的信念"},{"id":"section-37","title":"灾难化"},{"id":"section-42","title":"质疑你的灾难化信念"},{"id":"section-48","title":"以偏概全"},{"id":"section-49","title":"对自己以偏概全"},{"id":"section-55","title":"失败是你为成功付出的代价"},{"id":"section-60","title":"标签会限制你"},{"id":"section-66","title":"对别人以偏概全"},{"id":"section-73","title":"质疑你的以偏概全"},{"id":"section-81","title":"绝对化要求"},{"id":"section-82","title":"要求自己遵守妨碍自己的规则"},{"id":"section-92","title":"要求完美"},{"id":"section-101","title":"要求别人完美"},{"id":"section-105","title":"要求别人遵守你的规则"},{"id":"section-111","title":"质疑你的绝对化要求"},{"id":"original-notes","title":"原书注释"},{"id":"translator-note","title":"译注"}]},{"id":"chapter-13","label":"第十三章","title":"安排你的练习","href":"./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E5%8D%81%E4%B8%89%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html","sections":[{"id":"chapter-start","title":"本章开篇"},{"id":"section-7","title":"设定具体目标"},{"id":"section-17","title":"把主动开口的目标按难度排个序"},{"id":"section-19","title":"把难目标拆成更多小步"},{"id":"section-24","title":"先在脑海里演练"},{"id":"section-30","title":"奖励自己"},{"id":"section-46","title":"真实生活中怎样用具体目标"},{"id":"section-52","title":"为练习沟通技巧设定具体目标"},{"id":"section-54","title":"非语言技巧"},{"id":"section-57","title":"语言技巧"},{"id":"original-notes","title":"原书尾注"}]}]},{"id":"marxist-philosophy","title":"马克思主义哲学","originalTitle":"学习专题","author":"","description":"从基础概念到知识框架，逐步整理原著笔记与实践中的问题。","directory":"marxist-philosophy","kind":"topic","status":"preparing","statusLabel":"专题整理中","accent":"sage","catalogue":[]}]}</script><script id="reader-study-store-script">/* Review and practice records share the reader's transactional per-book store. */
+(() => {
+  'use strict';
+  const names = ['reviewItems', 'reviewsClearedAt', 'deletedReviews', 'deletedReviewSources', 'practiceItems', 'practiceLogs', 'practicesClearedAt', 'deletedPractices', 'deletedPracticeLogs'];
+  const deletionMaps = ['deletedReviews', 'deletedReviewSources', 'deletedPractices', 'deletedPracticeLogs'];
+  const limits = { reviewItems: 2000, practiceItems: 1000, practiceLogs: 10000 };
+  const forbidden = new Set(['__proto__', 'constructor', 'prototype']);
+  const copy = value => JSON.parse(JSON.stringify(value));
+  const empty = () => ({ reviewItems: [], reviewsClearedAt: 0, deletedReviews: {}, deletedReviewSources: {}, practiceItems: [], practiceLogs: [], practicesClearedAt: 0, deletedPractices: {}, deletedPracticeLogs: {} });
+  function create({ now, location, fields, plain, time, fail, limitError }) {
+    function id(value, label = '记录') {
+      if (typeof value !== 'string' || !/^[a-zA-Z0-9][a-zA-Z0-9_-]{0,99}$/.test(value) || forbidden.has(value)) fail(label + '标识无效。');
+      return value;
+    }
+    function newId(prefix) {
+      return prefix + '-' + (typeof crypto !== 'undefined' && crypto.randomUUID ? crypto.randomUUID() : Math.floor(now()).toString(36) + '-' + Math.random().toString(36).slice(2));
+    }
+    function text(value, max, label, required = false) {
+      if (typeof value !== 'string' || value.length > max || required && !value.trim()) fail(label + (required ? '需为 1–' : '不能超过 ') + max + ' 个字符。');
+      return value;
+    }
+    function localDate(offset = 0) {
+      const date = new Date(now());
+      date.setDate(date.getDate() + offset);
+      return String(date.getFullYear()).padStart(4, '0') + '-' + String(date.getMonth() + 1).padStart(2, '0') + '-' + String(date.getDate()).padStart(2, '0');
+    }
+    function date(value, label) {
+      if (typeof value !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(value)) fail(label + '日期无效。');
+      const [year, month, day] = value.split('-').map(Number);
+      const actual = new Date(year, month - 1, day, 12);
+      if (year < 1900 || year > 2200 || actual.getFullYear() !== year || actual.getMonth() !== month - 1 || actual.getDate() !== day) fail(label + '日期无效。');
+      return value;
+    }
+    function times(value, label) {
+      const createdAt = time(value.createdAt, label + '创建');
+      const updatedAt = time(value.updatedAt, label + '修改');
+      if (updatedAt < createdAt) fail(label + '修改时间早于创建时间。');
+      return { createdAt, updatedAt };
+    }
+    const reviewFields = ['id', 'chapterId', 'sectionId', 'source', 'sourceId', 'prompt', 'answer', 'quote', 'status', 'dueDate', 'reviewCount', 'lastReviewedAt', 'createdAt', 'updatedAt'];
+    const practiceFields = ['id', 'chapterId', 'sectionId', 'title', 'description', 'status', 'createdAt', 'updatedAt'];
+    const logFields = ['id', 'practiceId', 'date', 'note', 'rating', 'createdAt', 'updatedAt'];
+    function reviewContent(value, recordId) {
+      location(value.chapterId, value.sectionId);
+      if (!['section', 'bookmark', 'annotation', 'manual'].includes(value.source)) fail('复习来源无效。');
+      const sourceId = value.source === 'manual' && !value.sourceId ? recordId : value.sourceId;
+      if (['section', 'bookmark'].includes(value.source)) {
+        if (sourceId !== value.chapterId + ':' + value.sectionId) fail('复习来源与小节不一致。');
+      } else id(sourceId, '复习来源');
+      if (!['active', 'mastered'].includes(value.status)) fail('复习状态无效。');
+      if (!Number.isSafeInteger(value.reviewCount) || value.reviewCount < 0 || value.reviewCount > 1000000) fail('复习次数无效。');
+      return { chapterId: value.chapterId, sectionId: value.sectionId, source: value.source, sourceId,
+        prompt: text(value.prompt, 300, '复习问题', true), answer: text(value.answer, 10000, '参考内容'), quote: text(value.quote, 4000, '原文摘录'),
+        status: value.status, dueDate: date(value.dueDate, '下次复习'), reviewCount: value.reviewCount, lastReviewedAt: time(value.lastReviewedAt, '最近复习') };
+    }
+    function reviewRecord(value) {
+      fields(value, reviewFields, '复习记录');
+      const recordId = id(value.id, '复习');
+      const record = { id: recordId, ...reviewContent(value, recordId), ...times(value, '复习') };
+      if (record.lastReviewedAt > record.updatedAt) fail('最近复习时间不能晚于记录修改时间。');
+      return record;
+    }
+    function practiceContent(value) {
+      location(value.chapterId, value.sectionId);
+      if (!['active', 'completed'].includes(value.status)) fail('练习状态无效。');
+      return { chapterId: value.chapterId, sectionId: value.sectionId, title: text(value.title, 200, '练习目标', true), description: text(value.description, 4000, '练习说明'), status: value.status };
+    }
+    function practiceRecord(value) {
+      fields(value, practiceFields, '练习目标');
+      return { id: id(value.id, '练习'), ...practiceContent(value), ...times(value, '练习') };
+    }
+    function logContent(value) {
+      if (!['none', 'difficult', 'okay', 'good'].includes(value.rating)) fail('练习自评选项无效。');
+      return { practiceId: id(value.practiceId, '练习'), date: date(value.date, '练习'), note: text(value.note, 10000, '练习内容', true), rating: value.rating };
+    }
+    function logRecord(value) {
+      fields(value, logFields, '练习记录');
+      return { id: id(value.id, '练习记录'), ...logContent(value), ...times(value, '练习记录') };
+    }
+    function sourceKey(item) {
+      return ['section', 'bookmark'].includes(item.source) ? 'section:' + item.sourceId : item.source + ':' + item.sourceId;
+    }
+    function sourceDeletionKey(value) {
+      const separator = value.indexOf(':');
+      if (separator < 1) fail('复习来源删除记录格式无效。');
+      const source = value.slice(0, separator), sourceId = value.slice(separator + 1);
+      if (source === 'section') {
+        const sectionSeparator = sourceId.indexOf(':');
+        if (sectionSeparator < 1) fail('复习来源删除记录格式无效。');
+        location(sourceId.slice(0, sectionSeparator), sourceId.slice(sectionSeparator + 1));
+      } else if (source === 'annotation' || source === 'manual') id(sourceId, '复习来源');
+      else fail('复习来源删除记录格式无效。');
+      return value;
+    }
+    function validate(raw) {
+      const data = empty();
+      for (const [key, read] of [['reviewItems', reviewRecord], ['practiceItems', practiceRecord], ['practiceLogs', logRecord]]) {
+        const values = raw[key] === undefined ? [] : raw[key];
+        if (!Array.isArray(values) || values.length > limits[key]) fail('复习或练习记录列表无效或超过数量上限。');
+        const seen = new Map();
+        values.forEach(value => {
+          const item = read(value), prior = seen.get(item.id);
+          if (!prior || item.updatedAt > prior.updatedAt) seen.set(item.id, item);
+        });
+        data[key] = Array.from(seen.values());
+      }
+      for (const key of ['reviewsClearedAt', 'practicesClearedAt']) data[key] = time(raw[key] === undefined ? 0 : raw[key], '复习练习清除');
+      for (const key of deletionMaps) {
+        const values = raw[key] === undefined ? {} : raw[key];
+        plain(values, '复习练习删除记录');
+        if (Object.keys(values).length > 20000) fail('复习或练习删除记录超过 20000 条。');
+        Object.keys(values).forEach(recordId => { (key === 'deletedReviewSources' ? sourceDeletionKey : id)(recordId); data[key][recordId] = time(values[recordId], '删除'); });
+      }
+      const practices = new Set(data.practiceItems.map(item => item.id));
+      if (data.practiceLogs.some(log => !practices.has(log.practiceId) && !data.deletedPractices[log.practiceId])) fail('练习记录缺少所属练习目标。');
+      return data;
+    }
+    function merge(left, right) {
+      const data = empty();
+      data.reviewsClearedAt = Math.max(left.reviewsClearedAt, right.reviewsClearedAt);
+      data.practicesClearedAt = Math.max(left.practicesClearedAt, right.practicesClearedAt);
+      for (const name of deletionMaps) [left, right].forEach(source => {
+        Object.keys(source[name]).forEach(key => { data[name][key] = Math.max(data[name][key] || 0, source[name][key]); });
+      });
+      for (const [name, deleted, cleared] of [['reviewItems', 'deletedReviews', 'reviewsClearedAt'], ['practiceItems', 'deletedPractices', 'practicesClearedAt'], ['practiceLogs', 'deletedPracticeLogs', 'practicesClearedAt']]) {
+        const records = new Map();
+        [left, right].forEach(source => source[name].forEach(item => {
+          const previous = records.get(item.id);
+          const parentDeletedAt = name === 'practiceLogs' ? data.deletedPractices[item.practiceId] || 0 : 0;
+          const sourceDeletedAt = name === 'reviewItems' ? data.deletedReviewSources[sourceKey(item)] || 0 : 0;
+          if (item.updatedAt > Math.max(data[cleared], data[deleted][item.id] || 0, parentDeletedAt, sourceDeletedAt)
+              && (!previous || item.updatedAt > previous.updatedAt)) records.set(item.id, copy(item));
+        }));
+        data[name] = Array.from(records.values()).sort((a, b) => b.updatedAt - a.updatedAt || a.id.localeCompare(b.id));
+      }
+      // Concurrent additions of the same section/annotation remain one review.
+      const sources = new Set();
+      data.reviewItems = data.reviewItems.filter(item => {
+        const key = sourceKey(item);
+        if (sources.has(key)) { data.deletedReviews[item.id] = Math.max(data.deletedReviews[item.id] || 0, item.updatedAt); return false; }
+        sources.add(key); return true;
+      });
+      const practices = new Set(data.practiceItems.map(item => item.id));
+      data.practiceLogs = data.practiceLogs.filter(log => practices.has(log.practiceId));
+      return data;
+    }
+    function checkCapacity(data) {
+      for (const name of Object.keys(limits)) if (data[name].length > limits[name]) limitError('复习或练习记录合并后超过数量上限，已保留原记录。请先导出备份并整理。');
+      for (const name of deletionMaps) if (Object.keys(data[name]).length > 20000) limitError('复习或练习删除记录超过 20000 条，已保留原记录。请先备份并整理。');
+    }
+    function timestamps(data) {
+      return [data.reviewsClearedAt, data.practicesClearedAt,
+        ...data.reviewItems.map(item => item.updatedAt), ...data.practiceItems.map(item => item.updatedAt), ...data.practiceLogs.map(item => item.updatedAt),
+        ...deletionMaps.flatMap(name => Object.values(data[name]))];
+    }
+    function methods(getState, change) {
+      return {
+        upsertReview(value) {
+          fields(value, reviewFields, '复习记录');
+          const recordId = value.id === undefined ? newId('r') : id(value.id, '复习');
+          return change(updatedAt => {
+            const state = getState(), existing = state.reviewItems.find(item => item.id === recordId);
+            if (value.id && !existing) fail('这条复习已不存在，请重新添加。');
+            if (existing && value.updatedAt !== undefined && time(value.updatedAt, '复习修改') !== existing.updatedAt) fail('这条复习已在其他页面更新。请取消编辑，查看最新内容后再修改。');
+            const content = reviewContent({ source: 'manual', sourceId: '', prompt: '', answer: '', quote: '', status: 'active', dueDate: localDate(), reviewCount: 0, lastReviewedAt: 0, ...existing, ...value }, recordId);
+            const duplicate = state.reviewItems.find(item => item.id !== recordId && sourceKey(item) === sourceKey(content));
+            if (duplicate) return { review: copy(duplicate), duplicate: true };
+            const review = reviewRecord({ id: recordId, ...content, createdAt: existing ? existing.createdAt : updatedAt, updatedAt });
+            state.reviewItems = state.reviewItems.filter(item => item.id !== recordId);
+            state.reviewItems.unshift(review);
+            return { review: copy(review), duplicate: false };
+          });
+        },
+        scheduleReview(recordId, choice) {
+          id(recordId, '复习'); fields(choice, ['days', 'mastered'], '复习安排');
+          if (choice.days !== undefined && ![0, 1, 3, 7].includes(choice.days)) fail('请选择今天、明天、3 天后或 7 天后复习。');
+          if (choice.mastered !== undefined && typeof choice.mastered !== 'boolean') fail('复习状态无效。');
+          if (choice.days === undefined && choice.mastered !== true) fail('请选择下次复习时间。');
+          return change(updatedAt => {
+            const item = getState().reviewItems.find(review => review.id === recordId);
+            if (!item) fail('这条复习已不存在。');
+            item.status = choice.mastered ? 'mastered' : 'active';
+            item.dueDate = localDate(choice.days || 0);
+            if (choice.mastered || choice.days > 0) {
+              if (item.reviewCount >= 1000000) fail('复习次数已达到上限。');
+              item.reviewCount += 1; item.lastReviewedAt = updatedAt;
+            }
+            item.updatedAt = updatedAt;
+            return { review: copy(item) };
+          });
+        },
+        removeReview(recordId) {
+          id(recordId, '复习');
+          return change(updatedAt => {
+            const state = getState(), review = state.reviewItems.find(item => item.id === recordId);
+            state.reviewItems = state.reviewItems.filter(item => item.id !== recordId); state.deletedReviews[recordId] = updatedAt;
+            // IDs can differ across independent additions of the same source.
+            if (review) state.deletedReviewSources[sourceKey(review)] = updatedAt;
+            return { review: review ? copy(review) : null };
+          });
+        },
+        restoreReview(value) {
+          const record = reviewRecord(value);
+          return change(updatedAt => {
+            const state = getState(), existing = state.reviewItems.find(item => item.id === record.id);
+            if (existing) return { review: copy(existing) };
+            const duplicate = state.reviewItems.find(item => sourceKey(item) === sourceKey(record));
+            if (duplicate) return { review: copy(duplicate), duplicate: true };
+            const review = reviewRecord({ ...record, updatedAt });
+            state.reviewItems.unshift(review);
+            // Retain the source tombstone; this explicit undo only restores one item.
+            return { review: copy(review) };
+          });
+        },
+        clearReviews() {
+          return change(updatedAt => { const state = getState(); state.reviewItems = []; state.deletedReviews = {}; state.deletedReviewSources = {}; state.reviewsClearedAt = updatedAt; });
+        },
+        upsertPractice(value) {
+          fields(value, practiceFields, '练习目标');
+          const recordId = value.id === undefined ? newId('p') : id(value.id, '练习');
+          return change(updatedAt => {
+            const state = getState(), existing = state.practiceItems.find(item => item.id === recordId);
+            if (value.id && !existing) fail('这个练习已不存在，请重新创建。');
+            if (existing && value.updatedAt !== undefined && time(value.updatedAt, '练习修改') !== existing.updatedAt) fail('这个练习已在其他页面更新。请取消编辑，查看最新内容后再修改。');
+            const practice = practiceRecord({ id: recordId, ...practiceContent({ description: '', status: 'active', ...existing, ...value }), createdAt: existing ? existing.createdAt : updatedAt, updatedAt });
+            state.practiceItems = state.practiceItems.filter(item => item.id !== recordId); state.practiceItems.unshift(practice);
+            return { practice: copy(practice) };
+          });
+        },
+        setPracticeCompleted(recordId, completed) {
+          id(recordId, '练习'); if (typeof completed !== 'boolean') fail('练习完成状态无效。');
+          return change(updatedAt => {
+            const practice = getState().practiceItems.find(item => item.id === recordId);
+            if (!practice) fail('这个练习已不存在。');
+            practice.status = completed ? 'completed' : 'active'; practice.updatedAt = updatedAt;
+            return { practice: copy(practice) };
+          });
+        },
+        removePractice(recordId) {
+          id(recordId, '练习');
+          return change(updatedAt => {
+            const state = getState(), practice = state.practiceItems.find(item => item.id === recordId), logs = state.practiceLogs.filter(item => item.practiceId === recordId);
+            state.practiceItems = state.practiceItems.filter(item => item.id !== recordId); state.deletedPractices[recordId] = updatedAt;
+            state.practiceLogs = state.practiceLogs.filter(item => item.practiceId !== recordId);
+            logs.forEach(log => { state.deletedPracticeLogs[log.id] = updatedAt; });
+            return { practice: practice ? copy(practice) : null, logs: copy(logs) };
+          });
+        },
+        restorePractice(value) {
+          fields(value, ['practice', 'logs'], '恢复练习');
+          const record = practiceRecord(value.practice);
+          if (!Array.isArray(value.logs) || value.logs.length > limits.practiceLogs) fail('练习记录列表无效。');
+          const restoredLogs = value.logs.map(logRecord);
+          if (restoredLogs.some(log => log.practiceId !== record.id)) fail('练习记录与目标不一致。');
+          return change(updatedAt => {
+            const state = getState(), existing = state.practiceItems.find(item => item.id === record.id);
+            const practice = existing || practiceRecord({ ...record, updatedAt });
+            if (!existing) state.practiceItems.unshift(practice);
+            const currentLogs = new Map(state.practiceLogs.map(log => [log.id, log]));
+            restoredLogs.forEach(record => {
+              if (currentLogs.has(record.id)) return;
+              // An old target-level undo must not undo a later individual log deletion.
+              if (existing && (state.deletedPracticeLogs[record.id] || 0) > (state.deletedPractices[practice.id] || 0)) return;
+              const log = logRecord({ ...record, updatedAt });
+              state.practiceLogs.push(log); currentLogs.set(log.id, log);
+            });
+            // Keep the parent tombstone so older, previously unseen logs cannot return.
+            return { practice: copy(practice), logs: copy(state.practiceLogs.filter(log => log.practiceId === practice.id)) };
+          });
+        },
+        upsertPracticeLog(value) {
+          fields(value, logFields, '练习记录');
+          const recordId = value.id === undefined ? newId('l') : id(value.id, '练习记录');
+          return change(updatedAt => {
+            const state = getState(), existing = state.practiceLogs.find(item => item.id === recordId);
+            if (value.id && !existing) fail('这条练习记录已不存在，请重新记录。');
+            if (existing && value.updatedAt !== undefined && time(value.updatedAt, '练习记录修改') !== existing.updatedAt) fail('这条练习记录已在其他页面更新。请取消编辑，查看最新内容后再修改。');
+            const content = logContent({ rating: 'none', date: localDate(), ...existing, ...value });
+            if (!state.practiceItems.some(item => item.id === content.practiceId)) fail('所属练习已删除，请先恢复或创建练习。');
+            const log = logRecord({ id: recordId, ...content, createdAt: existing ? existing.createdAt : updatedAt, updatedAt });
+            state.practiceLogs = state.practiceLogs.filter(item => item.id !== recordId); state.practiceLogs.unshift(log);
+            return { log: copy(log) };
+          });
+        },
+        removePracticeLog(recordId) {
+          id(recordId, '练习记录');
+          return change(updatedAt => {
+            const state = getState(), log = state.practiceLogs.find(item => item.id === recordId);
+            state.practiceLogs = state.practiceLogs.filter(item => item.id !== recordId); state.deletedPracticeLogs[recordId] = updatedAt;
+            return { log: log ? copy(log) : null };
+          });
+        },
+        restorePracticeLog(value) {
+          const record = logRecord(value);
+          return change(updatedAt => {
+            const state = getState(), existing = state.practiceLogs.find(item => item.id === record.id);
+            if (existing) return { log: copy(existing) };
+            if (!state.practiceItems.some(item => item.id === record.practiceId)) fail('所属练习已删除，请先恢复练习。');
+            const log = logRecord({ ...record, updatedAt });
+            state.practiceLogs.unshift(log);
+            return { log: copy(log) };
+          });
+        },
+        clearPractices() {
+          return change(updatedAt => { const state = getState(); state.practiceItems = []; state.practiceLogs = []; state.deletedPractices = {}; state.deletedPracticeLogs = {}; state.practicesClearedAt = updatedAt; });
+        }
+      };
+    }
+    return { fields: names, empty, validate, merge, checkCapacity, timestamps, methods, localDate };
+  }
+  globalThis.ReaderStudy = Object.freeze({ create });
+})();
+</script><script id="reader-store-script">/* Shared per-book records. Keep v1 keys stable; accept v1, v2 and v3 backups. */
 (() => {
   'use strict';
   /* Local reader records. Kept dependency-free for standalone HTML exports. */
@@ -62,11 +374,12 @@
     let corrupt = false;
     let lastRaw = null;
     const copy = value => JSON.parse(JSON.stringify(value));
+    const study = globalThis.ReaderStudy.create({ now, location, fields, plain, time, fail, limitError });
     const emptyState = () => ({
-      bookId, schemaVersion: 2, preferences: { ...defaults }, preferencesUpdatedAt: 0,
+      bookId, schemaVersion: 3, preferences: { ...defaults }, preferencesUpdatedAt: 0,
       progress: {}, lastRead: null, readState: {}, bookmarks: [], lastExportAt: 0,
       progressClearedAt: 0, bookmarksClearedAt: 0, deletedBookmarks: {},
-      annotations: [], annotationsClearedAt: 0, deletedAnnotations: {}
+      annotations: [], annotationsClearedAt: 0, deletedAnnotations: {}, ...study.empty()
     });
     let state = emptyState();
 
@@ -78,6 +391,7 @@
     }
     function byteLength(text) { return new TextEncoder().encode(text).length; }
     function checkCapacity(data) {
+      study.checkCapacity(data);
       if (data.bookmarks.length > maxBookmarks) limitError('合并后的书签超过 2000 条，未保存本次更改。请先导出备份并整理书签。');
       if (data.annotations.length > maxAnnotations) limitError('合并后的划线与笔记超过 2000 条，未保存本次更改。请先导出备份并整理笔记。');
       if (Object.keys(data.deletedBookmarks).length > maxBookmarks) limitError('合并后的书签删除记录超过 2000 条，未保存本次更改。请先导出备份，再清空本书书签记录。');
@@ -178,9 +492,9 @@
         if (input.length > maxBackupBytes || byteLength(input) > maxBackupBytes) limitError('备份文件超过 8 MB，请选择本网站导出的阅读记录。');
         try { raw = JSON.parse(input); } catch (_) { fail('无法读取备份，请选择有效的 JSON 文件。'); }
       }
-      fields(raw, ['bookId', 'schemaVersion', 'preferences', 'preferencesUpdatedAt', 'progress', 'lastRead', 'readState', 'bookmarks', 'lastExportAt', 'progressClearedAt', 'bookmarksClearedAt', 'deletedBookmarks', 'annotations', 'annotationsClearedAt', 'deletedAnnotations', 'exportedAt'], '备份');
+      fields(raw, ['bookId', 'schemaVersion', 'preferences', 'preferencesUpdatedAt', 'progress', 'lastRead', 'readState', 'bookmarks', 'lastExportAt', 'progressClearedAt', 'bookmarksClearedAt', 'deletedBookmarks', 'annotations', 'annotationsClearedAt', 'deletedAnnotations', 'exportedAt', ...study.fields], '备份');
       if (raw.bookId !== bookId) fail('这份备份不属于《' + bookTitle + '》。');
-      if (![1, 2].includes(raw.schemaVersion)) fail('暂不支持这份备份的数据版本。');
+      if (![1, 2, 3].includes(raw.schemaVersion)) fail('暂不支持这份备份的数据版本。');
       const data = emptyState();
       fields(raw.preferences, Object.keys(defaults), '阅读设置');
       Object.keys(defaults).forEach(name => {
@@ -243,6 +557,7 @@
         const { chapterId, ...record } = raw.lastRead;
         progressRecord(chapterId, record);
       }
+      Object.assign(data, study.validate(raw));
       return mergeStates(emptyState(), data);
     }
     function mergeStates(left, right) {
@@ -281,6 +596,7 @@
             && (!previous || item.updatedAt > previous.updatedAt)) annotations.set(item.id, copy(item));
       }));
       data.annotations = Array.from(annotations.values()).sort((a, b) => b.updatedAt - a.updatedAt || a.id.localeCompare(b.id));
+      Object.assign(data, study.merge(left, right));
       data.lastRead = newestProgress(data);
       checkCapacity(data);
       return data;
@@ -289,8 +605,8 @@
       const times = [state.preferencesUpdatedAt, state.progressClearedAt, state.bookmarksClearedAt, state.lastExportAt,
         ...Object.values(state.progress).map(item => item.updatedAt), ...Object.values(state.readState).map(item => item.updatedAt),
         ...state.bookmarks.map(item => item.updatedAt), ...Object.values(state.deletedBookmarks),
-        state.annotationsClearedAt, ...state.annotations.map(item => item.updatedAt), ...Object.values(state.deletedAnnotations)];
-      return Math.max(Math.floor(now()), Math.max(...times) + 1);
+        state.annotationsClearedAt, ...state.annotations.map(item => item.updatedAt), ...Object.values(state.deletedAnnotations), ...study.timestamps(state)];
+      return Math.max(Math.floor(now()), times.reduce((maximum, value) => Math.max(maximum, value), 0) + 1);
     }
     function status() {
       if (corrupt) return { persistent: false, corrupt: true, message: '原有阅读记录无法读取，已保留原数据。当前更改仅在本次页面中有效；可导入有效备份恢复。' };
@@ -379,6 +695,7 @@
     pull();
 
     return {
+      ...study.methods(() => state, change),
       key,
       snapshot: () => copy(state),
       status,
@@ -509,6 +826,9 @@
         return { data: copy(data), summary: {
           bookmarks: data.bookmarks.length,
           annotations: data.annotations.length,
+          reviews: data.reviewItems.length,
+          practices: data.practiceItems.length,
+          practiceLogs: data.practiceLogs.length,
           progress: Object.keys(data.progress).length,
           completed: Object.values(data.readState).filter(item => item.completed).length,
           settings: data.preferencesUpdatedAt > 0,
@@ -519,7 +839,7 @@
         const imported = validate(input);
         return change(() => {
           state = mergeStates(state, imported);
-          return { bookmarks: state.bookmarks.length, annotations: state.annotations.length, progress: Object.keys(state.progress).length };
+          return { bookmarks: state.bookmarks.length, annotations: state.annotations.length, reviews: state.reviewItems.length, practices: state.practiceItems.length, practiceLogs: state.practiceLogs.length, progress: Object.keys(state.progress).length };
         }, true);
       }
     };
@@ -559,6 +879,13 @@
       const status = store.status();
       if (!status.persistent) unavailable.push(book.title);
       const data = store.snapshot();
+      const reviewLink = card.querySelector('[data-book-review]');
+      if (reviewLink) {
+        const date = new Date();
+        const today = date.getFullYear() + '-' + String(date.getMonth() + 1).padStart(2, '0') + '-' + String(date.getDate()).padStart(2, '0');
+        const due = (data.reviewItems || []).filter(item => item.status === 'active' && item.dueDate <= today).length;
+        reviewLink.textContent = due ? '待复习 ' + due : '复习清单';
+      }
       const recent = data.lastRead;
       const chapter = recent && book.catalogue.find(item => item.id === recent.chapterId);
       const section = chapter && chapter.sections.find(item => item.id === recent.sectionId);
@@ -615,5 +942,311 @@
   document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') refreshProgress(); });
   refreshProgress();
   renderFilter();
+})();
+</script><script type="application/json" id="offline-config">{"root":"./"}</script><script id="offline-client-script">/* Optional website cache. Ordinary HTML remains readable without this API. */
+(() => {
+  'use strict';
+  let config;
+  try { config = JSON.parse(document.getElementById('offline-config')?.textContent || 'null'); } catch (_) { return; }
+  if (!config || typeof config.root !== 'string') return;
+  const rootURL = new URL(config.root, location.href);
+  const workerURL = new URL('service-worker.js', rootURL);
+  const manageURL = new URL('offline.html', rootURL);
+  const root = document.getElementById('offline-root');
+  const channel = 'reader-offline-v1';
+  const supported = location.protocol !== 'file:' && window.isSecureContext && 'serviceWorker' in navigator && 'caches' in window;
+  let registration;
+  let catalogue = { books: [] };
+  let state;
+  let busy = new Set();
+  let refreshPromise = null;
+  let registrationError = '';
+  let activatedByUser = false;
+  let errorElement;
+  let waitingElement;
+  let checkButton;
+  let cards = new Map();
+  let storageStatus;
+  let notifiedUpdate = false;
+  const make = (tag, className, text) => {
+    const element = document.createElement(tag);
+    if (className) element.className = className;
+    if (text !== undefined) element.textContent = text;
+    return element;
+  };
+  function button(label, action, className = '') {
+    const element = make('button', 'offline-button ' + className, label);
+    element.type = 'button';
+    element.addEventListener('click', action);
+    return element;
+  }
+  function bytes(size) {
+    return size >= 1024 * 1024 ? (size / 1024 / 1024).toFixed(1) + ' MB' : Math.ceil(size / 1024) + ' KB';
+  }
+  function tell(message, success = false) {
+    if (!errorElement) return;
+    errorElement.textContent = message;
+    errorElement.dataset.tone = success ? 'success' : 'notice';
+    errorElement.hidden = !message;
+  }
+  function unavailable(message) {
+    state = null;
+    cards.forEach(card => {
+      card.tag.textContent = '暂时无法检查';
+      card.tag.dataset.state = 'unknown';
+      card.status.textContent = '暂时无法确认此浏览器中的离线副本。请检查网络和存储权限后重试。';
+      card.download.disabled = true;
+      card.remove.disabled = true;
+      card.progress.hidden = true;
+    });
+    tell(message);
+  }
+  function rpc(action, bookId, onProgress, worker) {
+    return new Promise((resolve, reject) => {
+      const target = worker || registration?.active;
+      if (!target) { reject(new Error('离线阅读尚未准备好，请联网后重试。')); return; }
+      const ports = new MessageChannel();
+      let timer;
+      const resetTimeout = () => {
+        clearTimeout(timer);
+        timer = setTimeout(() => { ports.port1.close(); reject(new Error('操作等待过久，请检查网络后重试。')); }, action === 'download' ? 120000 : 15000);
+      };
+      resetTimeout();
+      ports.port1.onmessage = event => {
+        const data = event.data;
+        if (data?.type === 'progress') { resetTimeout(); onProgress?.(data); return; }
+        clearTimeout(timer);
+        ports.port1.close();
+        if (data?.type === 'error') reject(new Error(data.message));
+        else if (data?.type === 'done') resolve(data.result);
+        else reject(new Error('无法读取离线操作结果，请刷新管理页重试。'));
+      };
+      try { target.postMessage({ channel, action, bookId }, [ports.port2]); }
+      catch (error) { clearTimeout(timer); reject(error); }
+    });
+  }
+  function showWaiting() {
+    if (waitingElement) waitingElement.hidden = !registration?.waiting;
+    if (registration?.waiting && !root && !notifiedUpdate) {
+      notifiedUpdate = true;
+      window.ReaderApp?.notify('离线阅读功能已有更新，可在管理页应用。', () => { location.href = manageURL.href; }, '查看更新');
+    }
+  }
+  function watchRegistration(reg) {
+    registration = reg;
+    showWaiting();
+    reg.addEventListener('updatefound', () => {
+      const worker = reg.installing;
+      worker?.addEventListener('statechange', () => {
+        showWaiting();
+        if (worker.state === 'activated' && root) refresh().catch(error => tell(error.message));
+      });
+    });
+  }
+  async function register() {
+    if (!supported) return null;
+    try {
+      // Existing registrations work offline; a failed update must not block them.
+      let reg = await navigator.serviceWorker.getRegistration(rootURL.href);
+      if (!reg || reg.scope !== rootURL.href) reg = await navigator.serviceWorker.register(workerURL.href, { scope: rootURL.pathname, updateViaCache: 'none' });
+      watchRegistration(reg);
+      if (!reg.active) {
+        await Promise.race([navigator.serviceWorker.ready, new Promise((_, reject) => setTimeout(() => reject(new Error('离线功能未能安装，请联网后刷新此页。')), 20000))]);
+        reg = await navigator.serviceWorker.getRegistration(rootURL.href);
+        watchRegistration(reg);
+      }
+      reg.update().catch(() => {});
+      registrationError = '';
+      return reg;
+    } catch (error) {
+      registrationError = error.message || '当前浏览器无法启用网站离线阅读。';
+      if (root) unavailable(registrationError);
+      return null;
+    }
+  }
+  async function applyUpdate() {
+    if (!registration?.waiting) return;
+    if (busy.size) { tell('请等待当前下载结束，再应用更新。'); return; }
+    activatedByUser = true;
+    tell('正在应用更新，完成后将重新打开管理页。');
+    await rpc('activate', null, null, registration.waiting).catch(error => { activatedByUser = false; tell(error.message); });
+  }
+  async function refresh() {
+    if (!registration?.active) throw new Error(registrationError || '离线功能尚未准备好，请联网后重试。');
+    if (refreshPromise) return refreshPromise;
+    refreshPromise = (async () => {
+      try {
+        state = await rpc('status');
+        renderState();
+        showWaiting();
+        if (navigator.storage?.estimate && storageStatus) {
+          try {
+            const estimate = await navigator.storage.estimate();
+            storageStatus.textContent = `本站所在域名的浏览器存储约使用 ${bytes(estimate.usage || 0)}。离线副本可能被浏览器清理，出发前可再次检查。`;
+          } catch (_) { storageStatus.textContent = '离线副本可能被浏览器清理，出发前可再次检查。'; }
+        }
+        return state;
+      } catch (error) { unavailable(error.message); throw error; }
+      finally { refreshPromise = null; }
+    })();
+    return refreshPromise;
+  }
+  function renderState() {
+    if (!state) return;
+    const mismatchedWorker = state.version !== catalogue.version;
+    for (const book of catalogue.books) {
+      const card = cards.get(book.id);
+      const item = state.books.find(item => item.id === book.id);
+      if (!card || !item) continue;
+      const active = busy.has(book.id) || item.downloading || item.removing;
+      card.download.disabled = active || !navigator.onLine || mismatchedWorker;
+      card.remove.disabled = active || !item.savedVersion;
+      card.cancel.hidden = !busy.has(book.id) && !item.downloading;
+      card.confirm.hidden = true;
+      card.download.textContent = item.current ? '重新检查并保存' : item.complete ? '更新离线副本' : item.savedVersion ? '重新保存整本书' : '保存整本书';
+      card.tag.dataset.state = item.current ? 'ready' : item.complete ? 'outdated' : item.savedVersion ? 'partial' : 'none';
+      card.tag.textContent = item.removing ? '正在移除' : active ? '正在保存' : item.current ? '已保存 · 最新版本' : item.complete ? '已有副本 · 可更新' : item.savedVersion ? '副本不完整' : '尚未保存';
+      if (!active) {
+        card.progress.hidden = true;
+        card.status.textContent = item.complete
+          ? `已完整保存 ${item.savedTotal} 个页面 · ${new Date(item.savedAt).toLocaleString('zh-CN')} · 版本 ${item.savedVersion.slice(0, 8)}`
+          : item.savedVersion ? `可用 ${item.available} / ${item.savedTotal} 页。请联网重新保存，补齐丢失的页面。`
+          : '保存后，断网也能打开整本书、正文搜索与个人阅读页面。';
+      }
+      if (mismatchedWorker) tell('网站已有新版本，请点击“应用更新”，再保存最新离线副本。');
+    }
+  }
+  async function saveBook(book) {
+    const card = cards.get(book.id);
+    if (!card || busy.has(book.id)) return;
+    busy.add(book.id);
+    card.confirm.hidden = true;
+    card.progress.hidden = false;
+    card.progress.value = 0;
+    card.progress.max = book.fileCount;
+    card.status.textContent = '准备保存，原有副本将在全部页面完成后替换。';
+    renderState();
+    tell('');
+    try {
+      const saved = await rpc('download', book.id, progress => {
+        card.progress.value = progress.done;
+        card.progress.max = progress.total;
+        card.status.textContent = `已保存 ${progress.done} / ${progress.total} 页，请保持此页打开。`;
+      });
+      if (!saved?.complete || !saved?.current) throw new Error('尚未确认全部页面可用，请检查副本后重新保存。');
+      tell(`《${book.title}》已完整保存，可以离线阅读。`, true);
+    } catch (error) { tell(error.message); }
+    finally { busy.delete(book.id); await refresh().catch(error => tell(error.message)); }
+  }
+  async function cancelBook(bookId) {
+    try {
+      const result = await rpc('cancel', bookId);
+      for (let attempt = 0; attempt < 30; attempt += 1) {
+        const checked = await refresh();
+        if (!checked?.books.find(item => item.id === bookId)?.downloading) {
+          tell(result.cancelled ? '保存已取消，原有离线副本仍保留。' : '当前没有正在进行的下载。');
+          return;
+        }
+        await new Promise(resolve => setTimeout(resolve, 150));
+      }
+      tell('取消指令已发送，正在等待当前页面下载停止。稍后可再次检查副本。');
+    } catch (error) { tell(error.message); }
+  }
+  function setupPage() {
+    if (!root) return;
+    try { catalogue = JSON.parse(document.getElementById('offline-catalogue').textContent); }
+    catch (_) { root.textContent = '无法读取离线书籍清单，请重新打开此页。'; return; }
+    const overview = make('section', 'offline-overview');
+    const network = make('p', 'offline-network');
+    network.id = 'offline-network';
+    const networkState = () => {
+      network.textContent = navigator.onLine ? '当前在线' : '当前离线 · 可阅读已保存的书籍';
+      renderState();
+    };
+    networkState();
+    window.addEventListener('online', () => { networkState(); refresh().catch(error => tell(error.message)); });
+    window.addEventListener('offline', networkState);
+    const actions = make('div', 'offline-global-actions');
+    checkButton = button('检查更新与副本', async () => {
+      checkButton.disabled = true;
+      try {
+        if (!registration?.active && !await register()) throw new Error(registrationError || '暂时无法启用离线功能，请联网后重试。');
+        let updateSucceeded = true;
+        try { await registration.update(); } catch (_) { updateSucceeded = false; }
+        const checked = await refresh();
+        if (!checked) throw new Error('还未取得副本检查结果，请稍后重试。');
+        if (!registration?.waiting) tell(updateSucceeded
+          ? '已检查当前副本。若网站刚发布，请稍后再次检查更新。'
+          : '已检查本地副本；暂时无法检查网站新版本，请联网后再试。', updateSucceeded);
+      } catch (error) { unavailable(error.message); }
+      finally { checkButton.disabled = !supported; }
+    });
+    actions.append(checkButton);
+    overview.append(network, actions);
+    errorElement = make('p', 'offline-message');
+    errorElement.id = 'offline-message';
+    errorElement.setAttribute('role', 'status');
+    errorElement.setAttribute('aria-live', 'polite');
+    errorElement.hidden = true;
+    waitingElement = make('section', 'offline-message offline-update');
+    waitingElement.id = 'offline-update';
+    waitingElement.hidden = true;
+    waitingElement.append(make('p', '', '离线阅读功能已有新版本。应用后会刷新此页，已保存的书籍和个人记录会保留。'), button('应用更新', applyUpdate, 'offline-button-primary'));
+    const list = make('ul', 'offline-books');
+    const selected = new URL(location.href).searchParams.get('book') || config.bookId;
+    for (const book of catalogue.books) {
+      const item = make('li', 'offline-book');
+      item.dataset.bookId = book.id;
+      item.dataset.selected = String(selected === book.id);
+      const heading = make('div', 'offline-book-header');
+      const title = make('div');
+      title.append(make('h2', '', book.title), make('p', 'offline-book-meta', `${book.fileCount} 个阅读页面 · 约 ${bytes(book.bytes)}`));
+      const tag = make('span', 'offline-tag', '正在检查');
+      heading.append(title, tag);
+      const status = make('p', 'offline-book-status', '正在检查浏览器中的离线副本…');
+      status.setAttribute('aria-live', 'polite');
+      const progress = make('progress', 'offline-progress');
+      progress.hidden = true; progress.max = book.fileCount; progress.value = 0;
+      progress.setAttribute('aria-label', book.title + '保存进度');
+      const controls = make('div', 'offline-book-actions');
+      const download = button('保存整本书', () => saveBook(book), 'offline-button-primary');
+      download.disabled = true;
+      const cancel = button('取消保存', () => cancelBook(book.id));
+      cancel.hidden = true;
+      const confirm = make('section', 'offline-confirm'); confirm.hidden = true;
+      const remove = button('移除副本', () => { confirm.hidden = false; confirm.querySelector('button').focus(); }, 'offline-button-danger');
+      remove.disabled = true;
+      confirm.append(make('p', '', '移除这本书的离线页面？书签、笔记、复习和练习记录会保留在当前浏览器中。'));
+      const confirmButtons = make('div', 'offline-global-actions');
+      confirmButtons.append(button('取消', () => { confirm.hidden = true; remove.focus(); }), button('确认移除', async () => {
+        try { await rpc('remove', book.id); tell(`已移除《${book.title}》的离线副本，个人阅读记录已保留。`, true); await refresh(); download.focus(); }
+        catch (error) { tell(error.message); }
+      }, 'offline-button-danger'));
+      confirm.append(confirmButtons);
+      const link = make('a', 'offline-book-link', '打开书籍'); link.href = './' + book.directory + '/index.html';
+      controls.append(download, cancel, remove, link);
+      item.append(heading, status, progress, controls, confirm);
+      list.append(item);
+      cards.set(book.id, { item, tag, status, progress, download, cancel, remove, confirm });
+    }
+    storageStatus = make('p', 'offline-storage');
+    root.replaceChildren(overview, waitingElement, errorElement, list, storageStatus);
+    if (!supported) {
+      checkButton.disabled = true;
+      tell(location.protocol === 'file:'
+        ? '你正在打开本地 HTML。它本身可以离线阅读；网站离线保存需要在 HTTPS 网站或 localhost 中使用。整书离线请把章节和个人页面保留在同一文件夹。'
+        : '当前浏览器或访问方式不支持网站离线保存。可以通过 HTTPS 打开网站，或下载自包含 HTML 阅读。');
+      cards.forEach(card => { card.tag.textContent = '当前不可用'; card.status.textContent = '正文和本地记录功能仍可正常使用。'; });
+    }
+  }
+  setupPage();
+  if (supported) navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (activatedByUser) { location.reload(); return; }
+    if (registration?.active) refresh().catch(error => tell(error.message));
+  });
+  const ready = register().then(async reg => { if (reg && root) await refresh().catch(error => tell(error.message)); return reg; });
+  window.ReaderOffline = Object.freeze({ ready, status: () => rpc('status'), refresh, applyUpdate,
+    download: (bookId, progress) => rpc('download', bookId, progress), cancel: bookId => rpc('cancel', bookId), remove: bookId => rpc('remove', bookId) });
+  document.addEventListener('visibilitychange', () => { if (root && document.visibilityState === 'visible') refresh().catch(() => {}); });
 })();
 </script></body></html>

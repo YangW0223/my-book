@@ -113,7 +113,7 @@ def make_navigation(chapters, current_id):
     toggle.append(icon('menu'))
     toggle.append(node('span', '目录', class_='nav-toggle-label'))
     topbar.append(toggle)
-    personal_titles = {'bookmarks': '我的书签', 'data': '备份与恢复', 'notes': '划线与笔记', 'search': '正文搜索'}
+    personal_titles = {'bookmarks': '我的书签', 'data': '备份与恢复', 'notes': '划线与笔记', 'search': '正文搜索', 'review': '复习清单', 'practice': '练习记录'}
     topbar.append(node('span', (current['label'] + ' · ' + current['title']) if current else personal_titles.get(current_id, CONFIG['title']), class_='reader-topbar-title'))
     if current:
         bookmark = node('button', type='button', class_='reader-quick-bookmark', data_reader_action='toggle-bookmark', aria_pressed='false', aria_label='收藏当前小节', title='收藏当前小节')
@@ -212,12 +212,13 @@ def make_navigation(chapters, current_id):
         bookmark.append(node('span', '收藏当前小节', class_='reader-quick-bookmark-label'))
         footer.append(bookmark)
     shortcuts = node('div', class_='reader-local-shortcuts')
-    for page_id, label, filename in [('bookmarks', '我的书签', 'bookmarks.html'), ('notes', '划线与笔记', 'notes.html'), ('search', '正文搜索', 'search.html'), ('data', '备份与恢复', 'reading-data.html')]:
+    for page_id, label, filename in [('bookmarks', '我的书签', 'bookmarks.html'), ('notes', '划线与笔记', 'notes.html'), ('review', '复习清单', 'review.html'), ('practice', '练习记录', 'practice.html'), ('search', '正文搜索', 'search.html'), ('data', '备份与恢复', 'reading-data.html')]:
         link = node('a', label, href='./' + filename, data_reader_page=page_id)
         if current_id == page_id:
             link.set('aria-current', 'page')
         shortcuts.append(link)
     shortcuts.append(node('a', '返回书架', href=CONFIG['shelfHref']))
+    shortcuts.append(node('a', '离线阅读', href=CONFIG['shelfHref'].removesuffix('index.html') + 'offline.html?book=' + CONFIG['id']))
     shortcuts.append(node('button', '阅读设置', type='button', data_reader_open='settings', aria_controls='reader-settings-panel', aria_expanded='false'))
     footer.append(shortcuts)
     meta = node('div', class_='book-nav-meta')
@@ -335,7 +336,7 @@ def make_data_content():
     data.append(storage)
     export = node('section', class_='reader-data-section', aria_labelledby='reader-export-title')
     export.append(node('h2', '导出备份', id='reader-export-title'))
-    export.append(node('p', '保存阅读位置、已读状态、书签、划线笔记与排印设置，方便换设备或留存副本。', class_='reader-tool-description'))
+    export.append(node('p', '保存阅读位置、书签、笔记、复习清单、练习目标与记录，以及已读和排印设置。', class_='reader-tool-description'))
     export.append(node('p', id='reader-last-export', class_='reader-help'))
     export.append(node('button', '导出备份 JSON', type='button', class_='reader-button reader-button-primary', data_reader_action='export'))
     data.append(export)
@@ -361,6 +362,8 @@ def make_data_content():
     actions.append(node('button', '清除阅读进度', type='button', class_='reader-button reader-button-danger', data_reader_action='clear-progress'))
     actions.append(node('button', '清空书签', type='button', class_='reader-button reader-button-danger', data_reader_action='clear-bookmarks'))
     actions.append(node('button', '清空划线与笔记', type='button', class_='reader-button reader-button-danger', data_reader_action='clear-annotations'))
+    actions.append(node('button', '清空复习清单', type='button', class_='reader-button reader-button-danger', data_reader_action='clear-reviews'))
+    actions.append(node('button', '清空练习记录', type='button', class_='reader-button reader-button-danger', data_reader_action='clear-practices'))
     clear.append(actions)
     confirm = node('section', id='reader-data-confirm', class_='reader-data-confirm', hidden='hidden', aria_label='确认清除')
     confirm.append(node('p', id='reader-data-confirm-text'))
@@ -380,6 +383,8 @@ def make_personal_page(current_id, chapters):
         'data': ('备份与恢复', '把阅读记录保存下来，也带到下一台设备。'),
         'notes': ('划线与笔记', '留住打动你的句子，写下自己的理解。'),
         'search': ('正文搜索', '从本书已收录的正文中，找到想再读的内容。'),
+        'review': ('复习清单', '先回想，再看参考。把读过的内容慢慢变成自己的理解。'),
+        'practice': ('练习记录', '给自己定一个小目标，把实际做过的练习记下来。'),
     }
     title, description = pages[current_id]
     page = node('html', lang='zh-CN')
@@ -412,6 +417,10 @@ def make_personal_page(current_id, chapters):
         article.append(make_data_content())
     elif current_id == 'notes':
         article.append(node('section', id='reader-notes-root', aria_label='划线与笔记管理'))
+    elif current_id == 'review':
+        article.append(node('section', id='reader-review-root', aria_label='复习清单管理'))
+    elif current_id == 'practice':
+        article.append(node('section', id='reader-practice-root', aria_label='练习目标与记录'))
     else:
         from reader_search import make_search_content
         article.append(make_search_content(node, chapters))
@@ -457,7 +466,7 @@ def install(page, current_id, chapters, css, script):
     classes = [c for c in body.get('class', '').split() if c not in {'reader-shell', 'nav-open', 'nav-collapsed', 'menu-open', 'nav-searching', 'reader-settings-open'}]
     body.set('class', ' '.join(classes + ['reader-shell']))
     body.set('data-reader-current', current_id)
-    body.set('data-reader-navigation-version', '5')
+    body.set('data-reader-navigation-version', '6')
     body.set('data-reader-book-id', CONFIG['id'])
     position = list(body).index(main)
     topbar, navigation, backdrop = make_navigation(chapters, current_id)
@@ -478,13 +487,19 @@ def install(page, current_id, chapters, css, script):
     if current_id == 'search':
         from reader_search import build_search_index
         body.append(node('script', json.dumps(build_search_index(chapters), ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c'), id='reader-search-index', type='application/json'))
+    body.append(node('script', '\n' + (SHARED / 'reader-study-store.js').read_text(encoding='utf-8').strip() + '\n', id='reader-study-store-script'))
     body.append(node('script', '\n' + (SHARED / 'reader-store.js').read_text(encoding='utf-8').strip() + '\n', id='reader-store-script'))
     body.append(node('script', '\n' + main_script.strip() + '\n', id='reader-navigation-script'))
-    for name in ['notes', 'search']:
+    for name in ['notes', 'search', 'review', 'practice']:
         source = SHARED / f'reader-{name}.js'
         if not source.is_file():
             raise ValueError(f'Missing shared reader module: {source.name}')
         body.append(node('script', '\n' + source.read_text(encoding='utf-8').strip() + '\n', id=f'reader-{name}-script'))
+    offline_client = ROOT / 'shared/offline/offline-client.js'
+    if offline_client.is_file():
+        offline_config = {'root': CONFIG['shelfHref'].removesuffix('index.html'), 'bookId': CONFIG['id']}
+        body.append(node('script', json.dumps(offline_config, ensure_ascii=False).replace('<', '\\u003c'), type='application/json', id='offline-config'))
+        body.append(node('script', '\n' + offline_client.read_text(encoding='utf-8').strip() + '\n', id='offline-client-script'))
     assert etree.tostring(main, method='html') == before_main, 'Article changed during navigation rebuild'
     return '<!DOCTYPE html>\n' + etree.tostring(page, encoding='unicode', method='html') + '\n'
 
@@ -507,12 +522,12 @@ def configure_book(directory):
 def build_book(directory):
     configure_book(directory)
     index, chapters = read_catalogue()
-    css = '\n'.join((SHARED / f'reader-{name}.css').read_text(encoding='utf-8') for name in ['navigation', 'notes', 'search'])
+    css = '\n'.join((SHARED / f'reader-{name}.css').read_text(encoding='utf-8') for name in ['navigation', 'notes', 'search', 'review', 'practice'])
     script = (SHARED / 'reader-navigation.js').read_text(encoding='utf-8')
     outputs = [(BOOK / 'index.html', install(index, 'index', chapters, css, script))]
     for chapter in chapters:
         outputs.append((BOOK / chapter['filename'], install(chapter['page'], chapter['id'], chapters, css, script)))
-    for current_id, filename in [('bookmarks', 'bookmarks.html'), ('data', 'reading-data.html'), ('notes', 'notes.html'), ('search', 'search.html')]:
+    for current_id, filename in [('bookmarks', 'bookmarks.html'), ('data', 'reading-data.html'), ('notes', 'notes.html'), ('search', 'search.html'), ('review', 'review.html'), ('practice', 'practice.html')]:
         outputs.append((BOOK / filename, install(make_personal_page(current_id, chapters), current_id, chapters, css, script)))
     for path, content in outputs:
         path.write_text(content, encoding='utf-8')
