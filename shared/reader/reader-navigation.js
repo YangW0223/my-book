@@ -1,9 +1,11 @@
 /* Applied in the head before first paint; kept in this shared source. */
 (() => {
+  const config = JSON.parse(document.getElementById('reader-config')?.textContent || '{}');
+  window.ReaderConfig = Object.freeze(config);
   let theme = 'light';
   try {
-    const data = JSON.parse(localStorage.getItem('conversationally-speaking:reader:v1') || 'null');
-    const saved = data?.bookId === 'conversationally-speaking' && data?.schemaVersion === 1 ? data.preferences?.theme : null;
+    const data = JSON.parse(localStorage.getItem(config.bookId + ':reader:v1') || 'null');
+    const saved = data?.bookId === config.bookId && [1, 2].includes(data?.schemaVersion) ? data.preferences?.theme : null;
     if (['light', 'paper', 'dark', 'system'].includes(saved)) theme = saved;
   } catch (_) { /* Storage and malformed records never block reading. */ }
   document.documentElement.dataset.readerTheme = theme === 'system'
@@ -34,10 +36,8 @@
   const progressValue = document.getElementById('reader-progress-value');
   const mobile = window.matchMedia('(max-width: 900px)');
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-  const storageKey = 'conversationally-speaking:nav-collapsed';
-  const background = Array.from(document.querySelectorAll('main.main, .reader-topbar, #reader-settings-panel, #reader-return-hint, #reader-toast, #reader-end-actions'))
-    .filter(element => !nav.contains(element));
-  const initialInert = new Map(background.map(element => [element, element.inert]));
+  const storageKey = window.ReaderConfig.bookId + ':nav-collapsed';
+  const initialInert = new Map();
 
   let desktopCollapsed = false;
   let mobileOpen = false;
@@ -151,7 +151,10 @@
     body.classList.toggle('nav-open', drawerOpen);
     body.classList.toggle('nav-collapsed', !mobile.matches && desktopCollapsed);
     nav.inert = !expanded;
-    background.forEach(element => {
+    // Add-on controls may be created after navigation initializes. Cover every
+    // current background sibling, preserving its previous inert state.
+    Array.from(body.children).filter(element => element !== nav && element !== backdrop && !['SCRIPT', 'STYLE'].includes(element.tagName)).forEach(element => {
+      if (!initialInert.has(element)) initialInert.set(element, element.inert);
       element.inert = drawerOpen ? true : initialInert.get(element);
     });
     if (toggle) {
@@ -476,352 +479,6 @@
 (() => {
   'use strict';
 
-  /* Local reader records. Kept dependency-free for standalone HTML exports. */
-  function createReaderStore(catalogue, options = {}) {
-    const key = 'conversationally-speaking:reader:v1';
-    const bookId = 'conversationally-speaking';
-    const maxImportLength = 2 * 1024 * 1024;
-    const maxBookmarks = 2000;
-    const now = typeof options.now === 'function' ? options.now : Date.now;
-    const defaults = { theme: 'light', fontSize: 'default', lineHeight: 'default', fontFamily: 'serif', width: 'normal' };
-    const preferenceChoices = {
-      theme: ['light', 'paper', 'dark', 'system'],
-      fontSize: ['default', '18', '20', '22'],
-      lineHeight: ['default', 'compact', 'relaxed'],
-      fontFamily: ['serif', 'sans'],
-      width: ['normal', 'narrow', 'wide']
-    };
-    const chapterMap = new Map();
-    const bookmarkIds = new Set();
-    const forbidden = new Set(['__proto__', 'prototype', 'constructor']);
-    catalogue.forEach(chapter => {
-      if (!chapter || typeof chapter.id !== 'string' || forbidden.has(chapter.id) || chapterMap.has(chapter.id)) {
-        throw new Error('书籍目录标识无效。');
-      }
-      const sections = new Map(chapter.sections.map(section => [section.id, section.title]));
-      chapterMap.set(chapter.id, { ...chapter, sections });
-      sections.forEach((_, sectionId) => bookmarkIds.add(chapter.id + ':' + sectionId));
-    });
-    let storage = null;
-    let readError = '';
-    let writeError = '';
-    let corrupt = false;
-    let lastRaw = null;
-    const copy = value => JSON.parse(JSON.stringify(value));
-    const emptyState = () => ({
-      bookId, schemaVersion: 1, preferences: { ...defaults }, preferencesUpdatedAt: 0,
-      progress: {}, lastRead: null, readState: {}, bookmarks: [], lastExportAt: 0,
-      progressClearedAt: 0, bookmarksClearedAt: 0, deletedBookmarks: {}
-    });
-    let state = emptyState();
-  
-    function fail(message) { throw new Error(message); }
-    function plain(value, label) {
-      if (!value || typeof value !== 'object' || Array.isArray(value)
-          || ![Object.prototype, null].includes(Object.getPrototypeOf(value))) fail(label + '格式不正确。');
-      if (Object.keys(value).some(name => forbidden.has(name))) fail('备份含有不允许的字段。');
-      return value;
-    }
-    function fields(value, allowed, label) {
-      plain(value, label);
-      if (Object.keys(value).some(name => !allowed.includes(name))) fail(label + '含有无法识别的字段。');
-    }
-    function time(value, label) {
-      if (!Number.isSafeInteger(value) || value < 0 || value > Math.max(0, now()) + 86400000) fail(label + '时间无效。');
-      return value;
-    }
-    function number(value, min, max, label) {
-      if (typeof value !== 'number' || !Number.isFinite(value) || value < min || value > max) fail(label + '超出范围。');
-      return value;
-    }
-    function location(chapterId, sectionId) {
-      const chapter = chapterMap.get(chapterId);
-      if (!chapter || typeof sectionId !== 'string' || !chapter.sections.has(sectionId)) fail('备份中的章节或小节不属于当前书籍版本。');
-      return chapter;
-    }
-    function title(value) {
-      if (typeof value !== 'string') fail('书签名称格式不正确。');
-      const clean = value.trim();
-      if (!clean || Array.from(clean).length > 200) fail('书签名称需为 1–200 个字符。');
-      return clean;
-    }
-    function progressRecord(chapterId, value) {
-      fields(value, ['sectionId', 'sectionFraction', 'percent', 'updatedAt'], '阅读进度');
-      location(chapterId, value.sectionId);
-      return {
-        sectionId: value.sectionId,
-        sectionFraction: number(value.sectionFraction, 0, 1, '小节位置'),
-        percent: number(value.percent, 0, 100, '阅读百分比'),
-        updatedAt: time(value.updatedAt, '阅读进度')
-      };
-    }
-    function bookmarkRecord(value) {
-      fields(value, ['id', 'chapterId', 'sectionId', 'title', 'createdAt', 'updatedAt'], '书签');
-      location(value.chapterId, value.sectionId);
-      const id = value.chapterId + ':' + value.sectionId;
-      if (value.id !== id) fail('书签标识与章节位置不一致。');
-      const createdAt = time(value.createdAt, '书签创建');
-      const updatedAt = time(value.updatedAt, '书签修改');
-      if (updatedAt < createdAt) fail('书签修改时间早于创建时间。');
-      return { id, chapterId: value.chapterId, sectionId: value.sectionId, title: title(value.title), createdAt, updatedAt };
-    }
-    function newestProgress(data) {
-      let latest = null;
-      Object.keys(data.progress).forEach(chapterId => {
-        const item = data.progress[chapterId];
-        if (!latest || item.updatedAt > latest.updatedAt) latest = { chapterId, ...item };
-      });
-      return latest;
-    }
-    function validate(input) {
-      let raw = input;
-      if (typeof input === 'string') {
-        if (input.length > maxImportLength) fail('备份文件过大，请选择本书导出的阅读记录。');
-        try { raw = JSON.parse(input); } catch (_) { fail('无法读取备份，请选择有效的 JSON 文件。'); }
-      }
-      fields(raw, ['bookId', 'schemaVersion', 'preferences', 'preferencesUpdatedAt', 'progress', 'lastRead', 'readState', 'bookmarks', 'lastExportAt', 'progressClearedAt', 'bookmarksClearedAt', 'deletedBookmarks', 'exportedAt'], '备份');
-      if (raw.bookId !== bookId) fail('这份备份不属于《谈话的力量》。');
-      if (raw.schemaVersion !== 1) fail('暂不支持这份备份的数据版本。');
-      const data = emptyState();
-      fields(raw.preferences, Object.keys(defaults), '阅读设置');
-      Object.keys(defaults).forEach(name => {
-        // Original v1 backups predate themes. Missing theme keeps their white page.
-        const value = name === 'theme' && raw.preferences[name] === undefined ? defaults.theme : raw.preferences[name];
-        if (!preferenceChoices[name].includes(value)) fail('阅读设置选项无效。');
-        data.preferences[name] = value;
-      });
-      data.preferencesUpdatedAt = time(raw.preferencesUpdatedAt, '阅读设置');
-      data.lastExportAt = time(raw.lastExportAt, '备份');
-      data.progressClearedAt = time(raw.progressClearedAt === undefined ? 0 : raw.progressClearedAt, '阅读记录清除');
-      data.bookmarksClearedAt = time(raw.bookmarksClearedAt === undefined ? 0 : raw.bookmarksClearedAt, '书签清除');
-      if (raw.exportedAt !== undefined) time(raw.exportedAt, '导出');
-      plain(raw.progress, '阅读进度');
-      Object.keys(raw.progress).forEach(chapterId => {
-        data.progress[chapterId] = progressRecord(chapterId, raw.progress[chapterId]);
-      });
-      plain(raw.readState, '已读状态');
-      Object.keys(raw.readState).forEach(chapterId => {
-        if (!chapterMap.has(chapterId)) fail('备份中包含未知章节。');
-        const value = raw.readState[chapterId];
-        fields(value, ['completed', 'updatedAt'], '已读状态');
-        if (typeof value.completed !== 'boolean') fail('已读状态格式不正确。');
-        data.readState[chapterId] = { completed: value.completed, updatedAt: time(value.updatedAt, '已读状态') };
-      });
-      if (!Array.isArray(raw.bookmarks) || raw.bookmarks.length > maxBookmarks) fail('书签列表无效或超过 2000 条。');
-      const unique = new Map();
-      raw.bookmarks.forEach(value => {
-        const item = bookmarkRecord(value);
-        const existing = unique.get(item.id);
-        if (!existing || item.updatedAt > existing.updatedAt) unique.set(item.id, item);
-      });
-      data.bookmarks = Array.from(unique.values());
-      const deleted = raw.deletedBookmarks === undefined ? {} : raw.deletedBookmarks;
-      plain(deleted, '书签删除记录');
-      if (Object.keys(deleted).length > maxBookmarks) fail('书签删除记录过多。');
-      Object.keys(deleted).forEach(id => {
-        if (!bookmarkIds.has(id)) fail('书签删除记录含有未知位置。');
-        data.deletedBookmarks[id] = time(deleted[id], '书签删除');
-      });
-      if (raw.lastRead !== null) {
-        fields(raw.lastRead, ['chapterId', 'sectionId', 'sectionFraction', 'percent', 'updatedAt'], '最近阅读');
-        const { chapterId, ...record } = raw.lastRead;
-        progressRecord(chapterId, record);
-      }
-      return mergeStates(emptyState(), data);
-    }
-    function mergeStates(left, right) {
-      const data = emptyState();
-      const pref = right.preferencesUpdatedAt > left.preferencesUpdatedAt ? right : left;
-      data.preferences = { ...pref.preferences };
-      data.preferencesUpdatedAt = pref.preferencesUpdatedAt;
-      data.progressClearedAt = Math.max(left.progressClearedAt, right.progressClearedAt);
-      data.bookmarksClearedAt = Math.max(left.bookmarksClearedAt, right.bookmarksClearedAt);
-      data.lastExportAt = Math.max(left.lastExportAt, right.lastExportAt);
-      ['progress', 'readState'].forEach(name => {
-        [left, right].forEach(source => Object.keys(source[name]).forEach(id => {
-          const value = source[name][id];
-          const previous = data[name][id];
-          if (value.updatedAt > data.progressClearedAt && (!previous || value.updatedAt > previous.updatedAt)) data[name][id] = { ...value };
-        }));
-      });
-      [left, right].forEach(source => Object.keys(source.deletedBookmarks).forEach(id => {
-        data.deletedBookmarks[id] = Math.max(data.deletedBookmarks[id] || 0, source.deletedBookmarks[id]);
-      }));
-      const bookmarks = new Map();
-      [left, right].forEach(source => source.bookmarks.forEach(item => {
-        const previous = bookmarks.get(item.id);
-        if (item.updatedAt > Math.max(data.bookmarksClearedAt, data.deletedBookmarks[item.id] || 0)
-            && (!previous || item.updatedAt > previous.updatedAt)) bookmarks.set(item.id, { ...item });
-      }));
-      data.bookmarks = Array.from(bookmarks.values()).sort((a, b) => b.createdAt - a.createdAt || a.id.localeCompare(b.id));
-      data.lastRead = newestProgress(data);
-      return data;
-    }
-    function stamp() {
-      const times = [state.preferencesUpdatedAt, state.progressClearedAt, state.bookmarksClearedAt, state.lastExportAt,
-        ...Object.values(state.progress).map(item => item.updatedAt), ...Object.values(state.readState).map(item => item.updatedAt),
-        ...state.bookmarks.map(item => item.updatedAt), ...Object.values(state.deletedBookmarks)];
-      return Math.max(Math.floor(now()), Math.max(...times) + 1);
-    }
-    function status() {
-      if (corrupt) return { persistent: false, corrupt: true, message: '原有阅读记录无法读取，已保留原数据。当前更改仅在本次页面中有效；可导入有效备份恢复。' };
-      return { persistent: Boolean(storage && !readError && !writeError), corrupt: false, message: writeError || readError || (storage ? '' : '浏览器暂不允许保存阅读记录，当前更改仅在本次页面中有效。') };
-    }
-    function pull() {
-      if (!storage) return false;
-      try {
-        const raw = storage.getItem(key);
-        if (raw === null) {
-          if (lastRaw !== null && !readError && !writeError) state = emptyState();
-          lastRaw = null;
-          corrupt = false;
-          readError = '';
-          return true;
-        }
-        if (typeof raw !== 'string') throw new Error('invalid storage response');
-        let remote;
-        try { remote = validate(raw); } catch (_) {
-          corrupt = true;
-          lastRaw = raw;
-          return false;
-        }
-        state = mergeStates(state, remote);
-        lastRaw = raw;
-        corrupt = false;
-        readError = '';
-        return true;
-      } catch (_) {
-        readError = '无法读取浏览器中的阅读记录，当前更改仅在本次页面中有效。';
-        return false;
-      }
-    }
-    function persist(allowRepair = false) {
-      if (!storage || readError || corrupt && !allowRepair) return false;
-      try {
-        const raw = JSON.stringify(state);
-        storage.setItem(key, raw);
-        lastRaw = raw;
-        readError = '';
-        writeError = '';
-        corrupt = false;
-        return true;
-      } catch (_) {
-        writeError = '未能保存到浏览器。请导出备份；当前更改仍保留在本次页面中。';
-        return false;
-      }
-    }
-    function change(action, allowRepair = false) {
-      pull();
-      const result = action(stamp()) || {};
-      state.lastRead = newestProgress(state);
-      const saved = persist(allowRepair);
-      return { ...result, saved, message: status().message };
-    }
-    try {
-      storage = Object.prototype.hasOwnProperty.call(options, 'storage') ? options.storage : window.localStorage;
-      if (!storage || typeof storage.getItem !== 'function' || typeof storage.setItem !== 'function') storage = null;
-    } catch (_) {
-      readError = '浏览器暂不允许保存阅读记录，当前更改仅在本次页面中有效。';
-    }
-    pull();
-  
-    return {
-      key,
-      snapshot: () => copy(state),
-      status,
-      refresh() {
-        const before = JSON.stringify(state);
-        pull();
-        return { changed: before !== JSON.stringify(state), ...status() };
-      },
-      saveProgress(chapterId, value) {
-        location(chapterId, value.sectionId);
-        number(value.sectionFraction, 0, 1, '小节位置');
-        number(value.percent, 0, 100, '阅读百分比');
-        return change(updatedAt => { state.progress[chapterId] = { sectionId: value.sectionId, sectionFraction: value.sectionFraction, percent: value.percent, updatedAt }; });
-      },
-      setRead(chapterId, completed) {
-        if (!chapterMap.has(chapterId) || typeof completed !== 'boolean') fail('已读状态无效。');
-        return change(updatedAt => { state.readState[chapterId] = { completed, updatedAt }; });
-      },
-      setPreferences(patch) {
-        fields(patch, Object.keys(defaults), '阅读设置');
-        Object.keys(patch).forEach(name => { if (!preferenceChoices[name].includes(patch[name])) fail('阅读设置选项无效。'); });
-        return change(updatedAt => { state.preferences = { ...state.preferences, ...patch }; state.preferencesUpdatedAt = updatedAt; });
-      },
-      resetPreferences() { return this.setPreferences(defaults); },
-      addBookmark(chapterId, sectionId, name) {
-        const chapter = location(chapterId, sectionId);
-        const label = title(name === undefined ? chapter.sections.get(sectionId) : name);
-        return change(updatedAt => {
-          const id = chapterId + ':' + sectionId;
-          const existing = state.bookmarks.find(item => item.id === id);
-          if (existing) return { duplicate: true, id, bookmark: copy(existing) };
-          if (state.bookmarks.length >= maxBookmarks) fail('书签已达到 2000 条，请先整理或导出。');
-          const bookmark = { id, chapterId, sectionId, title: label, createdAt: updatedAt, updatedAt };
-          state.bookmarks.unshift(bookmark);
-          delete state.deletedBookmarks[id];
-          return { duplicate: false, id, bookmark: copy(bookmark) };
-        });
-      },
-      renameBookmark(id, name) {
-        const label = title(name);
-        return change(updatedAt => {
-          const bookmark = state.bookmarks.find(item => item.id === id);
-          if (!bookmark) fail('这条书签已不存在。');
-          bookmark.title = label;
-          bookmark.updatedAt = updatedAt;
-          return { bookmark: copy(bookmark) };
-        });
-      },
-      removeBookmark(id) {
-        if (!bookmarkIds.has(id)) fail('书签位置无效。');
-        return change(updatedAt => {
-          const bookmark = state.bookmarks.find(item => item.id === id);
-          state.bookmarks = state.bookmarks.filter(item => item.id !== id);
-          state.deletedBookmarks[id] = updatedAt;
-          return { bookmark: bookmark ? copy(bookmark) : null };
-        });
-      },
-      restoreBookmark(value) {
-        const record = bookmarkRecord(value);
-        return change(updatedAt => {
-          const bookmark = { ...record, updatedAt };
-          state.bookmarks = state.bookmarks.filter(item => item.id !== bookmark.id);
-          state.bookmarks.unshift(bookmark);
-          delete state.deletedBookmarks[bookmark.id];
-          return { bookmark: copy(bookmark) };
-        });
-      },
-      clearProgress() {
-        return change(updatedAt => { state.progress = {}; state.readState = {}; state.lastRead = null; state.progressClearedAt = updatedAt; });
-      },
-      clearBookmarks() {
-        return change(updatedAt => { state.bookmarks = []; state.deletedBookmarks = {}; state.bookmarksClearedAt = updatedAt; });
-      },
-      exportData() {
-        change(updatedAt => { state.lastExportAt = updatedAt; });
-        return { ...copy(state), exportedAt: Math.floor(now()) };
-      },
-      previewImport(input) {
-        const data = validate(input);
-        return { data: copy(data), summary: {
-          bookmarks: data.bookmarks.length,
-          progress: Object.keys(data.progress).length,
-          completed: Object.values(data.readState).filter(item => item.completed).length,
-          settings: data.preferencesUpdatedAt > 0,
-          exportedAt: typeof input === 'string' ? JSON.parse(input).exportedAt || 0 : input.exportedAt || 0
-        } };
-      },
-      mergeImport(input) {
-        const imported = validate(input);
-        return change(() => {
-          state = mergeStates(state, imported);
-          return { bookmarks: state.bookmarks.length, progress: Object.keys(state.progress).length };
-        }, true);
-      }
-    };
-  }
 
   const body = document.body;
   const settingsPanel = document.getElementById('reader-settings-panel');
@@ -840,7 +497,8 @@
   }));
   const chapterMap = new Map(catalogue.map(chapter => [chapter.id, chapter]));
   const current = chapterMap.get(body.dataset.readerCurrent);
-  const store = createReaderStore(catalogue);
+  const config = window.ReaderConfig;
+  const store = window.ReaderStore.create(catalogue, {bookId: config.bookId, title: config.title});
   const sectionTargets = current ? current.sections.map(section => ({ ...section, target: document.getElementById(section.id) })).filter(section => section.target) : [];
   const savedAtOpen = current ? store.snapshot().progress[current.id] : null;
   const homeStart = document.getElementById('reader-start-reading');
@@ -848,7 +506,7 @@
   const startText = homeStart ? homeStart.textContent : '';
   const returnHint = document.getElementById('reader-return-hint');
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-  const storageKey = 'conversationally-speaking:reader:v1';
+  const storageKey = store.key;
   const systemTheme = window.matchMedia('(prefers-color-scheme: dark)');
   const compactSettings = window.matchMedia('(max-width: 1200px)');
   const settingsTabs = Array.from(settingsPanel.querySelectorAll('[data-reader-settings-tab]'));
@@ -1011,7 +669,8 @@
     if (summary) {
       const numbered = catalogue.filter(chapter => chapter.id !== 'preface');
       const count = numbered.filter(chapter => data.readState[chapter.id]?.completed).length;
-      summary.textContent = count ? `已读 ${count} / ${numbered.length} 章 · 序言${data.readState.preface?.completed ? '已读' : '另计'}` : `${numbered.length} 章 · 作者序言`;
+      const preface = catalogue.some(chapter => chapter.id === 'preface');
+      summary.textContent = count ? `已读 ${count} / ${numbered.length} 章${preface ? ' · 序言' + (data.readState.preface?.completed ? '已读' : '另计') : ''}` : `${numbered.length} 章${preface ? ' · 作者序言' : ''}`;
     }
     if (current) {
       const completed = Boolean(data.readState[current.id]?.completed);
@@ -1065,7 +724,7 @@
     if (location.protocol === 'file:') element.textContent += ' 本地 HTML 的记录可能按文件分开保存；需要跨章节共用记录时，请使用网站地址。';
     element.dataset.state = status.persistent ? 'saved' : 'unsaved';
     const lastExport = store.snapshot().lastExportAt;
-    document.getElementById('reader-last-export').textContent = lastExport ? '最近导出：' + isoDate(lastExport) : '尚未导出备份。建议在积累书签后保存一份。';
+    document.getElementById('reader-last-export').textContent = lastExport ? '最近导出：' + isoDate(lastExport) : '尚未导出备份。建议在积累书签或笔记后保存一份。';
   }
 
   function renderBookmarks() {
@@ -1178,7 +837,8 @@
     const origin = requested === 'index' || chapterMap.has(requested) ? requested : 'index';
     const from = current ? current.id : body.dataset.readerCurrent === 'index' ? 'index' : origin;
     document.querySelectorAll('[data-reader-page]').forEach(link => {
-      const file = link.dataset.readerPage === 'bookmarks' ? './bookmarks.html' : './reading-data.html';
+      const file = {bookmarks:'./bookmarks.html', data:'./reading-data.html', notes:'./notes.html', search:'./search.html'}[link.dataset.readerPage];
+      if (!file) return;
       link.setAttribute('href', file + '?from=' + encodeURIComponent(from));
       if (link.dataset.readerPage === body.dataset.readerCurrent) link.setAttribute('aria-current', 'page');
     });
@@ -1260,7 +920,7 @@
     renderPersonalState();
     if (!result.saved && !warnedAboutStorage) {
       warnedAboutStorage = true;
-      notify('当前浏览器无法保存阅读记录，离开前可直接导出本次记录。', exportReadingData, '导出记录');
+      notify(result.message || '当前浏览器无法保存阅读记录，离开前可直接导出本次记录。', exportReadingData, '导出记录');
     }
   }
 
@@ -1370,7 +1030,7 @@
     const url = URL.createObjectURL(blob);
     const link = make('a');
     link.href = url;
-    link.download = 'conversationally-speaking-reading-' + new Date().toISOString().slice(0, 10) + '.json';
+    link.download = config.bookId + '-reading-' + new Date().toISOString().slice(0, 10) + '.json';
     body.append(link);
     link.click();
     link.remove();
@@ -1481,12 +1141,16 @@
         window.clearTimeout(initialVisitTimer);
         cancelImport();
         applyPreferencesPreservingPosition();
-        reportMutation(result, `已合并备份，当前有 ${result.bookmarks} 条书签、${result.progress} 篇阅读位置。较新的修改和删除记录已保留。`);
+        reportMutation(result, `已合并备份，当前有 ${result.bookmarks} 条书签、${result.annotations} 条划线与笔记、${result.progress} 篇阅读位置。较新的修改和删除记录已保留。`);
         focus(importFile);
-      } else if (action === 'clear-progress' || action === 'clear-bookmarks') {
+      } else if (['clear-progress', 'clear-bookmarks', 'clear-annotations'].includes(action)) {
         cancelImport();
         pendingClear = action;
-        document.getElementById('reader-data-confirm-text').textContent = action === 'clear-progress' ? '清除所有章节的阅读位置和已读状态？书签与排印设置会保留。建议先导出备份。' : '清空这本书的全部书签？阅读进度与排印设置会保留。建议先导出备份。';
+        document.getElementById('reader-data-confirm-text').textContent = {
+          'clear-progress': '清除本书所有章节的阅读位置和已读状态？书签、划线笔记与排印设置会保留。建议先导出备份。',
+          'clear-bookmarks': '清空这本书的全部书签？阅读进度、划线笔记与排印设置会保留。建议先导出备份。',
+          'clear-annotations': '清空这本书的全部划线与笔记？阅读进度、书签与排印设置会保留。建议先导出备份。'
+        }[action];
         document.getElementById('reader-data-confirm').hidden = false;
         const cancel = document.querySelector('[data-reader-action="cancel-clear"]');
         focus(cancel);
@@ -1497,7 +1161,8 @@
         focus(document.querySelector('[data-reader-action="' + previous + '"]'));
       } else if (action === 'confirm-clear' && pendingClear) {
         const isProgress = pendingClear === 'clear-progress';
-        const result = isProgress ? store.clearProgress() : store.clearBookmarks();
+        const isAnnotations = pendingClear === 'clear-annotations';
+        const result = isProgress ? store.clearProgress() : isAnnotations ? store.clearAnnotations() : store.clearBookmarks();
         if (isProgress) {
           readingEngaged = false;
           progressDirty = false;
@@ -1507,7 +1172,7 @@
           if (returnHint) returnHint.hidden = true;
         }
         cancelClear();
-        reportMutation(result, isProgress ? '已清除阅读进度。' : '已清除全部书签。');
+        reportMutation(result, isProgress ? '已清除阅读进度。' : isAnnotations ? '已清除全部划线与笔记。' : '已清除全部书签。');
         focus(importFile);
       }
     } catch (error) {
@@ -1544,12 +1209,12 @@
     const ticket = ++importVersion;
     if (!file) return;
     try {
-      if (file.size > 2 * 1024 * 1024) throw new Error('备份文件超过 2 MB，请选择本网站导出的 JSON 文件。');
+      if (file.size > 8 * 1024 * 1024) throw new Error('备份文件超过 8 MB，请选择本网站导出的 JSON 文件。');
       const preview = store.previewImport(await file.text());
       if (ticket !== importVersion) return;
       pendingImport = preview.data;
       const summary = preview.summary;
-      document.getElementById('reader-import-summary').textContent = `此备份包含 ${summary.bookmarks} 条书签、${summary.progress} 篇阅读位置、${summary.completed} 篇已读标记。确认后合并，重复位置去重；本机较新的修改或删除记录将保留。`;
+      document.getElementById('reader-import-summary').textContent = `此备份包含 ${summary.bookmarks} 条书签、${summary.annotations} 条划线与笔记、${summary.progress} 篇阅读位置、${summary.completed} 篇已读标记。确认后合并，重复位置去重；本机较新的修改或删除记录将保留。`;
       document.getElementById('reader-import-preview').hidden = false;
       const confirmation = document.querySelector('[data-reader-action="confirm-import"]');
       focus(confirmation);
@@ -1611,6 +1276,7 @@
     readingEngaged = false;
     const beforePreferences = JSON.stringify(store.snapshot().preferences);
     store.refresh();
+    window.dispatchEvent(new CustomEvent('reader:state-changed', {detail: {bookId: config.bookId}}));
     if (beforePreferences !== JSON.stringify(store.snapshot().preferences)) applyPreferencesPreservingPosition();
     renderPersonalState();
     renderBookmarks();
@@ -1618,10 +1284,11 @@
     setupPersonalNavigation();
   });
   window.addEventListener('storage', event => {
-    if (event.key !== storageKey) return;
+    if (event.key !== null && event.key !== storageKey) return;
     const beforePreferences = JSON.stringify(store.snapshot().preferences);
     const beforeBookmarks = JSON.stringify(store.snapshot().bookmarks);
     store.refresh();
+    window.dispatchEvent(new CustomEvent('reader:state-changed', {detail: {bookId: config.bookId}}));
     if (beforePreferences !== JSON.stringify(store.snapshot().preferences)) applyPreferencesPreservingPosition();
     renderPersonalState();
     renderStorageStatus();
@@ -1648,6 +1315,12 @@
     observer.observe(settingsPanel);
     if (topbar) observer.observe(topbar);
   }
+
+  window.ReaderApp = Object.freeze({
+    bookId: config.bookId, bookTitle: config.title, catalogue, current, store,
+    notify, capturePosition, savePosition, exportReadingData, sectionName, make, focus
+  });
+  window.dispatchEvent(new Event('reader:ready'));
 
   body.classList.add('reader-local-ready');
   applyPreferences();

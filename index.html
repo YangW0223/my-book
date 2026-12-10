@@ -1,4 +1,619 @@
-<!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="refresh" content="0; url=./conversationally-speaking/index.html"><title>我的书架｜谈话的力量</title>
-<style>body{margin:0;background:#f3f5f7;color:#253141;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.8}main{max-width:560px;margin:12vh auto;padding:32px;background:#fff;border:1px solid #e2e8f0;border-radius:10px}h1{font-size:26px}a{color:#315e88;text-underline-offset:4px}p{color:#69798b}@media(max-width:620px){main{margin:8vh 16px;padding:24px}}</style></head>
-<body><main><h1>谈话的力量</h1><p>正在打开阅读目录。</p><a href="./conversationally-speaking/index.html">进入阅读目录 →</a></main></body></html>
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="我的书架：阅读书籍、查看学习专题，从上次的位置继续。"><title>我的书架</title><style id="bookshelf-style">:root{color-scheme:light;--bg:#f4f5f5;--paper:#fff;--ink:#263746;--muted:#637381;--line:#e0e6e9;--accent:#315e88;--tint:#edf3f8;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;font-synthesis:none}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);line-height:1.65}a{color:var(--accent);text-underline-offset:4px}button,input{font:inherit}button,a,input{-webkit-tap-highlight-color:transparent}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #8aaecf;outline-offset:4px}[hidden]{display:none!important}.shelf-wrap{width:min(1040px,calc(100% - 80px));margin:auto}.shelf-masthead{padding:22px 0;border-bottom:1px solid var(--line)}.shelf-masthead .shelf-wrap{display:flex;justify-content:space-between;align-items:center;gap:16px}.shelf-brand{display:inline-flex;align-items:center;gap:10px;font-size:15px;letter-spacing:.05em;font-weight:650}.shelf-brand svg{width:24px;height:24px;color:var(--accent)}.shelf-label{font-size:12px;letter-spacing:.16em;color:var(--muted)}.shelf-main{padding:32px 0 56px}.shelf-intro{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:25px}h1{font-size:30px;font-weight:650;letter-spacing:.025em;line-height:1.3;margin:0 0 8px}.shelf-description{font-size:14px;color:var(--muted);margin:0}.shelf-total{font-size:13px;white-space:nowrap;color:var(--muted);margin:0 0 2px}.shelf-controls{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:18px}.shelf-tabs{display:flex;gap:4px;flex-wrap:wrap}.shelf-tabs button{border:0;background:transparent;padding:8px 13px;color:var(--muted);border-radius:7px;font-size:13px;white-space:nowrap}.shelf-tabs button[aria-pressed=true]{background:#e3ebf1;color:#254d70;font-weight:600}.shelf-search{display:flex;align-items:center;position:relative;width:250px}.shelf-search svg{position:absolute;left:12px;width:16px;height:16px;color:var(--muted);pointer-events:none}.shelf-search input{min-width:0;width:100%;height:38px;border:1px solid #d7e0e6;border-radius:7px;background:#ffffffc9;padding:8px 33px 8px 37px;font-size:13px;color:var(--ink)}.shelf-search input::-webkit-search-cancel-button{display:none}.shelf-search button{border:0;background:transparent;color:var(--muted);font-size:20px;position:absolute;right:5px;top:2px;width:32px;height:34px;line-height:1}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}.book-list{display:grid;gap:16px;padding:0;margin:0;list-style:none}.book-card{display:grid;grid-template-columns:104px minmax(0,1fr);gap:26px;padding:26px 28px;background:var(--paper);border:1px solid var(--line);border-radius:12px}.book-cover{height:143px;align-self:start;position:relative;overflow:hidden;border-radius:2px 7px 7px 2px;background:#365a74;color:white;padding:15px 13px 13px 17px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:1px 3px 6px #233d4c12,inset 5px 0 #00000016}.book-cover::after{content:"";width:86px;height:86px;border:1px solid #ffffff2c;border-radius:50%;position:absolute;right:-24px;bottom:-29px}.book-cover-title{font-family:"Songti SC","Noto Serif CJK SC",serif;max-width:4em;line-height:1.5;font-size:20px;font-weight:600;letter-spacing:.1em}.book-cover-subtitle{font-size:8px;letter-spacing:.12em;opacity:.7;line-height:1.6;max-width:7em}.book-card[data-accent=sage] .book-cover{background:#65736a}.book-card[data-accent=sage] .book-cover-title{font-size:17px}.book-content{min-width:0}.book-heading{display:flex;align-items:center;justify-content:space-between;gap:12px}.book-heading h2{font-size:21px;font-weight:650;line-height:1.5;margin:0}.book-title-link{color:inherit;text-decoration:none}.book-title-link:hover{color:var(--accent);text-decoration:underline}.book-status{font-size:12px;white-space:nowrap;background:#eef3f1;color:#537467;padding:3px 8px;border-radius:4px}.book-card[data-status=preparing] .book-status{background:#f2f2ee;color:#777b70}.book-author{margin:4px 0 9px;color:var(--muted);font-size:12px}.book-description{font-size:14px;margin:0;color:#526371;line-height:1.8}.book-reading{display:flex;align-items:center;flex-wrap:wrap;gap:5px 12px;font-size:12px;color:var(--muted);margin-top:13px;min-height:22px}.book-progress-text{color:#52728b}.book-reading-detail{flex-basis:100%;line-height:1.6}.book-progress{appearance:none;width:90px;height:4px;border:0;border-radius:4px;overflow:hidden;background:#e6ecf1}.book-progress::-webkit-progress-bar{background:#e6ecf1}.book-progress::-webkit-progress-value{background:#6b8fae;border-radius:4px}.book-progress::-moz-progress-bar{background:#6b8fae}.book-actions{display:flex;align-items:center;flex-wrap:wrap;gap:10px 18px;margin-top:15px}.book-primary{display:inline-flex;align-items:center;gap:14px;font-size:13px;line-height:1.5;text-decoration:none;background:var(--accent);color:white;padding:9px 14px;border-radius:6px;font-weight:550}.book-primary:hover{background:#244f76}.book-secondary{font-size:13px;text-decoration:none}.book-secondary:hover{text-decoration:underline}.book-pending{font-size:12px;color:var(--muted);margin:14px 0 0}.shelf-empty{padding:38px 20px;background:var(--paper);border:1px dashed #ced8df;border-radius:10px;text-align:center}.shelf-empty h2{font-size:18px;margin:0 0 8px}.shelf-empty p{font-size:14px;color:var(--muted);margin:0 0 16px}.shelf-empty button{font-size:13px;color:var(--accent);border:1px solid var(--line);border-radius:6px;background:#fff;padding:7px 13px}.shelf-footer{font-size:12px;color:#73818b;margin-top:23px;padding-top:18px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:flex-start;gap:16px}.shelf-footer p{margin:0}.shelf-notice{padding:11px 14px;margin:0 0 15px;font-size:13px;color:#775d28;border:1px solid #e6dcc1;border-radius:7px;background:#faf7ef}.shelf-results{margin:0 0 12px;font-size:12px;color:var(--muted)}
+@media(max-width:650px){.shelf-wrap{width:calc(100% - 36px)}.shelf-masthead{padding:17px 0}.shelf-label{font-size:10px}.shelf-main{padding:25px 0 36px}.shelf-intro{display:block;margin-bottom:21px}h1{font-size:27px;margin-bottom:6px}.shelf-description{font-size:13px}.shelf-total{margin-top:10px;font-size:12px}.shelf-controls{gap:13px;align-items:stretch;flex-direction:column}.shelf-tabs{gap:5px}.shelf-tabs button{padding:7px 11px}.shelf-search{width:100%}.shelf-search input{height:40px}.book-list{gap:13px}.book-card{grid-template-columns:66px minmax(0,1fr);gap:15px;padding:18px 16px;border-radius:10px}.book-cover{height:96px;padding:11px 8px 9px 11px}.book-cover-title{font-size:14px;line-height:1.5}.book-card[data-accent=sage] .book-cover-title{font-size:12px}.book-cover-subtitle{font-size:6px}.book-heading{display:block}.book-heading h2{font-size:19px;line-height:1.4;margin-bottom:6px}.book-status{display:inline-block;font-size:11px;padding:1px 7px}.book-author{font-size:11px;line-height:1.6;margin-top:7px}.book-description{font-size:13px;line-height:1.75}.book-reading{font-size:11px;gap:5px 9px;margin-top:11px}.book-actions{gap:11px 15px;margin-top:13px}.book-primary{font-size:12px;padding:8px 11px;gap:12px}.book-secondary{font-size:12px}.book-pending{font-size:11px;line-height:1.8}.shelf-footer{display:block;font-size:11px;line-height:1.8}.shelf-footer p+p{margin-top:7px}}
+@media(prefers-reduced-motion:no-preference){.book-primary,.book-title-link{transition:background .15s,color .15s}}
+@media print{.shelf-controls,.shelf-footer,.book-actions,.book-reading{display:none}.shelf-wrap{width:100%}.book-card{break-inside:avoid}body{background:white}}
+</style></head>
+<body><header class="shelf-masthead"><div class="shelf-wrap"><span class="shelf-brand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6.5C9.5 4.7 6.5 4.2 3 5v14c3.5-.8 6.5-.3 9 1.5 2.5-1.8 5.5-2.3 9-1.5V5c-3.5-.8-6.5-.3-9 1.5Z"/><path d="M12 6.5v14"/></svg>我的书架</span><span class="shelf-label">A PLACE TO READ</span></div></header>
+<main class="shelf-wrap shelf-main"><div class="shelf-intro"><div><h1>选一本，慢慢读。</h1><p class="shelf-description">书籍与学习专题，从这里开始，也从这里继续。</p></div><p class="shelf-total">1 本可阅读 · 1 项整理中</p></div>
+<div class="shelf-controls" id="shelf-controls" hidden><div class="shelf-tabs" role="group" aria-label="筛选书籍状态"><button type="button" data-shelf-filter="all" aria-pressed="true">全部 2</button><button type="button" data-shelf-filter="ready" aria-pressed="false">可阅读 1</button><button type="button" data-shelf-filter="preparing" aria-pressed="false">整理中 1</button></div>
+<div class="shelf-search" role="search"><label class="sr-only" for="shelf-search">搜索书名、作者或简介</label><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input type="search" id="shelf-search" placeholder="搜索书名、作者" autocomplete="off" aria-controls="book-list"><button type="button" id="shelf-search-clear" aria-label="清除搜索" hidden>×</button></div></div>
+<p id="shelf-storage-notice" class="shelf-notice" role="status" hidden></p><p id="shelf-results" class="shelf-results" role="status" aria-live="polite" hidden></p>
+<ul class="book-list" id="book-list"><li><article class="book-card" data-book-id="conversationally-speaking" data-status="ready" data-accent="blue" aria-labelledby="book-conversationally-speaking">
+      <div class="book-cover" aria-hidden="true"><span class="book-cover-title">谈话的力量</span><span class="book-cover-subtitle">CONVERSATIONALLY SPEAKING</span></div>
+      <div class="book-content"><div class="book-heading"><h2 id="book-conversationally-speaking"><a class="book-title-link" href="./conversationally-speaking/index.html">谈话的力量</a></h2><span class="book-status">全书已译</span></div>
+      <p class="book-author">Alan Garner · 艾伦·加纳</p><p class="book-description">练习提问、倾听与表达，让日常交谈更自然，也更有回应。</p><div class="book-reading"><span data-book-summary>13 章 · 作者序言</span><progress class="book-progress" max="100" value="0" hidden></progress><span class="book-reading-detail" data-book-position hidden></span></div>
+        <div class="book-actions"><a class="book-primary" data-book-start href="./conversationally-speaking/%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E4%BD%9C%E8%80%85%E5%BA%8F%E8%A8%80-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html"><span>开始阅读</span><span aria-hidden="true">→</span></a><a class="book-secondary" href="./conversationally-speaking/index.html">全书目录</a></div></div>
+    </article></li><li><article class="book-card" data-book-id="marxist-philosophy" data-status="preparing" data-accent="sage" aria-labelledby="book-marxist-philosophy">
+      <div class="book-cover" aria-hidden="true"><span class="book-cover-title">马克思主义哲学</span><span class="book-cover-subtitle">学习专题</span></div>
+      <div class="book-content"><div class="book-heading"><h2 id="book-marxist-philosophy">马克思主义哲学</h2><span class="book-status">专题整理中</span></div>
+      <p class="book-author">知识框架与阅读笔记</p><p class="book-description">从基础概念到知识框架，逐步整理原著笔记与实践中的问题。</p><p class="book-pending">已有知识框架，阅读页面整理中。</p></div>
+    </article></li></ul>
+<section id="shelf-empty" class="shelf-empty" hidden><h2>没有找到匹配的书籍</h2><p>换个关键词，或看看全部内容。</p><button id="shelf-reset" type="button">清除筛选</button></section>
+<noscript><p class="shelf-notice">可直接打开书籍。筛选与本地阅读进度需要开启 JavaScript。</p></noscript>
+<footer class="shelf-footer"><p>阅读记录保存在当前浏览器；换设备可在书中导出、导入备份。</p><p>一点一点，读有所获。</p></footer></main>
+<script type="application/json" id="bookshelf-data">{"version":1,"books":[{"id":"conversationally-speaking","title":"谈话的力量","originalTitle":"Conversationally Speaking","author":"Alan Garner · 艾伦·加纳","description":"练习提问、倾听与表达，让日常交谈更自然，也更有回应。","directory":"conversationally-speaking","kind":"book","status":"ready","statusLabel":"全书已译","accent":"blue","catalogue":[{"id":"preface","label":"作者序言","title":"第三版序言","href":"./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E4%BD%9C%E8%80%85%E5%BA%8F%E8%A8%80-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html","sections":[{"id":"chapter-start","title":"序言正文"}]},{"id":"chapter-1","label":"第一章","title":"提出有助于交谈的问题","href":"./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E4%B8%80%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html","sections":[{"id":"chapter-start","title":"本章开篇"},{"id":"section-23","title":"封闭式问题"},{"id":"section-31","title":"开放式问题"},{"id":"section-49","title":"提问让你更能掌握谈话的方向"},{"id":"section-67","title":"提问时的常见错误"},{"id":"section-68","title":"提出过于宽泛的开放式问题"},{"id":"section-77","title":"一开始就问难以回答的问题"},{"id":"section-81","title":"提出引导性问题"},{"id":"section-87","title":"还没提问，就先表示不同意"},{"id":"section-89","title":"想不出该问什么"},{"id":"original-notes","title":"原书注释"},{"id":"translator-note","title":"译注"}]},{"id":"chapter-2","label":"第二章","title":"表达真诚的赞赏","href":"./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E4%BA%8C%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html","sections":[{"id":"chapter-start","title":"本章开篇"},{"id":"section-10","title":"被强化的反应会重复出现"},{"id":"section-28","title":"怎样有效地表达直接赞赏"},{"id":"section-44","title":"怎样帮助别人接受我们的直接赞赏"},{"id":"section-60","title":"把负面评价转化为直接赞赏"},{"id":"section-70","title":"怎样让你的直接赞赏令人信服"},{"id":"section-83","title":"你还可以运用的其他赞赏方式"},{"id":"section-96","title":"怎样恰当地接受赞赏"},{"id":"original-notes","title":"原书注释"}]},{"id":"chapter-3","label":"第三章","title":"倾听，让别人愿意说","href":"./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E4%B8%89%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html","sections":[{"id":"chapter-start","title":"本章开篇"},{"id":"section-4","title":"主动倾听"},{"id":"section-27","title":"什么时候、怎样运用主动倾听"},{"id":"section-42","title":"主动倾听能表达你的接纳"},{"id":"section-61","title":"主动倾听让交谈继续下去"},{"id":"section-65","title":"主动倾听中常见的错误"},{"id":"section-66","title":"鹦鹉学舌"},{"id":"section-75","title":"忽视或淡化感受"},{"id":"section-79","title":"主动倾听非语言信息"},{"id":"section-90","title":"让别人用自己的话复述你的意思"},{"id":"original-notes","title":"原书注释"},{"id":"translator-notes","title":"译注"}]},{"id":"chapter-4","label":"第四章","title":"善用额外信息","href":"./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E5%9B%9B%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html","sections":[{"id":"chapter-start","title":"本章开篇"},{"id":"section-16","title":"如何利用额外信息"},{"id":"translator-notes","title":"译注"}]},{"id":"chapter-5","label":"第五章","title":"让别人了解你","href":"./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E4%BA%94%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html","sections":[{"id":"chapter-start","title":"本章开篇"},{"id":"section-4","title":"自我表露"},{"id":"section-9","title":"逐步展现自己的过程"},{"id":"section-55","title":"如何让别人对你的自我表露感兴趣"},{"id":"section-65","title":"自我表露中的常见问题"},{"id":"section-66","title":"营造虚假形象"},{"id":"section-76","title":"别人不相信你"},{"id":"section-81","title":"没有明确表达这是自己的想法"},{"id":"section-85","title":"担心别人觉得无聊而有所保留"},{"id":"translator-notes","title":"译注"}]},{"id":"chapter-6","label":"第六章","title":"开始交谈","href":"./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E5%85%AD%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html","sections":[{"id":"chapter-start","title":"本章开篇"},{"id":"section-26","title":"谈谈眼前的情境"},{"id":"section-38","title":"谈谈对方"},{"id":"section-50","title":"谈谈你自己"}]},{"id":"chapter-7","label":"第七章","title":"发出更容易被接受的邀请","href":"./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E4%B8%83%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html","sections":[{"id":"chapter-start","title":"本章开篇"},{"id":"section-16","title":"运用双重视角"},{"id":"section-22","title":"直接一些"},{"id":"section-25","title":"从小小的邀请开始"},{"id":"section-29","title":"语气轻松些"},{"id":"section-35","title":"如果对方说“不”"},{"id":"section-40","title":"如果对方说“好”（你很可能会得到这样的回答）"}]},{"id":"chapter-8","label":"第八章","title":"建设性地应对批评","href":"./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E5%85%AB%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html","sections":[{"id":"chapter-start","title":"本章开篇"},{"id":"section-55","title":"一种建设性的替代办法"},{"id":"section-56","title":"第一步：问清具体情况"},{"id":"section-108","title":"第二步：认同批评"},{"id":"section-184","title":"综合运用你的技巧：两组示范对话"},{"id":"section-185","title":"对话一"},{"id":"section-200","title":"对话二"},{"id":"original-notes","title":"原书注释"},{"id":"translator-notes","title":"译注"}]},{"id":"chapter-9","label":"第九章","title":"抵制他人的操纵","href":"./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E4%B9%9D%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html","sections":[{"id":"chapter-start","title":"本章开篇"},{"id":"section-9","title":"对话一：斯坦请吉纳维芙为慈善事业募捐"},{"id":"section-33","title":"对话二：莎伦请玛吉照看孩子"},{"id":"section-47","title":"对话三：伯尼劝埃里卡破例中断节食"},{"id":"section-63","title":"如何教孩子抵制接触烟酒和毒品的压力"},{"id":"translator-notes","title":"译注"}]},{"id":"chapter-10","label":"第十章","title":"请求对方改变","href":"./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E5%8D%81%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html","sections":[{"id":"chapter-start","title":"本章开篇"},{"id":"section-7","title":"明确问题归属"},{"id":"section-15","title":"描述让你困扰的行为"},{"id":"section-30","title":"说明后果"},{"id":"section-36","title":"描述你的感受"},{"id":"section-45","title":"总结公式"},{"id":"section-47","title":"停下来"},{"id":"section-49","title":"直接表达要求"},{"id":"section-59","title":"重复表达要求"},{"id":"section-89","title":"达成解决方案"}]},{"id":"chapter-11","label":"第十一章","title":"用身体动作传达信息","href":"./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E5%8D%81%E4%B8%80%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html","sections":[{"id":"chapter-start","title":"本章开篇"},{"id":"section-59","title":"个人空间"},{"id":"section-69","title":"姿态"},{"id":"section-77","title":"触碰"},{"id":"section-82","title":"建立目光接触"},{"id":"section-87","title":"点头"},{"id":"section-89","title":"微笑"},{"id":"section-95","title":"表达好感：SOFTEN"},{"id":"original-notes","title":"原书注释"},{"id":"translator-notes","title":"译注"}]},{"id":"chapter-12","label":"第十二章","title":"减轻社交场合中的焦虑","href":"./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E5%8D%81%E4%BA%8C%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html","sections":[{"id":"chapter-start","title":"本章开篇"},{"id":"section-31","title":"把情绪归咎于外界"},{"id":"section-33","title":"质疑把情绪归咎于外界的信念"},{"id":"section-37","title":"灾难化"},{"id":"section-42","title":"质疑你的灾难化信念"},{"id":"section-48","title":"以偏概全"},{"id":"section-49","title":"对自己以偏概全"},{"id":"section-55","title":"失败是你为成功付出的代价"},{"id":"section-60","title":"标签会限制你"},{"id":"section-66","title":"对别人以偏概全"},{"id":"section-73","title":"质疑你的以偏概全"},{"id":"section-81","title":"绝对化要求"},{"id":"section-82","title":"要求自己遵守妨碍自己的规则"},{"id":"section-92","title":"要求完美"},{"id":"section-101","title":"要求别人完美"},{"id":"section-105","title":"要求别人遵守你的规则"},{"id":"section-111","title":"质疑你的绝对化要求"},{"id":"original-notes","title":"原书注释"},{"id":"translator-note","title":"译注"}]},{"id":"chapter-13","label":"第十三章","title":"安排你的练习","href":"./%E8%B0%88%E8%AF%9D%E7%9A%84%E5%8A%9B%E9%87%8F-%E7%AC%AC%E5%8D%81%E4%B8%89%E7%AB%A0-%E4%B8%AD%E6%96%87%E5%85%A8%E8%AF%91.html","sections":[{"id":"chapter-start","title":"本章开篇"},{"id":"section-7","title":"设定具体目标"},{"id":"section-17","title":"把主动开口的目标按难度排个序"},{"id":"section-19","title":"把难目标拆成更多小步"},{"id":"section-24","title":"先在脑海里演练"},{"id":"section-30","title":"奖励自己"},{"id":"section-46","title":"真实生活中怎样用具体目标"},{"id":"section-52","title":"为练习沟通技巧设定具体目标"},{"id":"section-54","title":"非语言技巧"},{"id":"section-57","title":"语言技巧"},{"id":"original-notes","title":"原书尾注"}]}]},{"id":"marxist-philosophy","title":"马克思主义哲学","originalTitle":"学习专题","author":"","description":"从基础概念到知识框架，逐步整理原著笔记与实践中的问题。","directory":"marxist-philosophy","kind":"topic","status":"preparing","statusLabel":"专题整理中","accent":"sage","catalogue":[]}]}</script><script id="reader-store-script">/* Shared per-book records. Keep v1 keys stable; accept v1 and v2 backups. */
+(() => {
+  'use strict';
+  /* Local reader records. Kept dependency-free for standalone HTML exports. */
+  function createReaderStore(catalogue, options = {}) {
+    const bookId = options.bookId;
+    if (typeof bookId !== 'string' || !/^[a-z0-9][a-z0-9-]{0,79}$/.test(bookId)) throw new Error('书籍标识无效。');
+    const bookTitle = typeof options.title === 'string' ? options.title : '当前书籍';
+    const key = bookId + ':reader:v1';
+    const maxBackupBytes = 8 * 1024 * 1024;
+    const maxAnnotations = 2000;
+    const maxBookmarks = 2000;
+    const now = typeof options.now === 'function' ? options.now : Date.now;
+    const defaults = { theme: 'light', fontSize: 'default', lineHeight: 'default', fontFamily: 'serif', width: 'normal' };
+    const preferenceChoices = {
+      theme: ['light', 'paper', 'dark', 'system'],
+      fontSize: ['default', '18', '20', '22'],
+      lineHeight: ['default', 'compact', 'relaxed'],
+      fontFamily: ['serif', 'sans'],
+      width: ['normal', 'narrow', 'wide']
+    };
+    const chapterMap = new Map();
+    const bookmarkIds = new Set();
+    const forbidden = new Set(['__proto__', 'prototype', 'constructor']);
+    catalogue.forEach(chapter => {
+      if (!chapter || typeof chapter.id !== 'string' || forbidden.has(chapter.id) || chapterMap.has(chapter.id)) {
+        throw new Error('书籍目录标识无效。');
+      }
+      const sections = new Map(chapter.sections.map(section => [section.id, section.title]));
+      chapterMap.set(chapter.id, { ...chapter, sections });
+      sections.forEach((_, sectionId) => bookmarkIds.add(chapter.id + ':' + sectionId));
+    });
+    let storage = null;
+    let readError = '';
+    let writeError = '';
+    let mergeError = '';
+    let corrupt = false;
+    let lastRaw = null;
+    const copy = value => JSON.parse(JSON.stringify(value));
+    const emptyState = () => ({
+      bookId, schemaVersion: 2, preferences: { ...defaults }, preferencesUpdatedAt: 0,
+      progress: {}, lastRead: null, readState: {}, bookmarks: [], lastExportAt: 0,
+      progressClearedAt: 0, bookmarksClearedAt: 0, deletedBookmarks: {},
+      annotations: [], annotationsClearedAt: 0, deletedAnnotations: {}
+    });
+    let state = emptyState();
+
+    function fail(message) { throw new Error(message); }
+    function limitError(message) {
+      const error = new Error(message);
+      error.code = 'READER_RECORD_LIMIT';
+      throw error;
+    }
+    function byteLength(text) { return new TextEncoder().encode(text).length; }
+    function checkCapacity(data) {
+      if (data.bookmarks.length > maxBookmarks) limitError('合并后的书签超过 2000 条，未保存本次更改。请先导出备份并整理书签。');
+      if (data.annotations.length > maxAnnotations) limitError('合并后的划线与笔记超过 2000 条，未保存本次更改。请先导出备份并整理笔记。');
+      if (Object.keys(data.deletedBookmarks).length > maxBookmarks) limitError('合并后的书签删除记录超过 2000 条，未保存本次更改。请先导出备份，再清空本书书签记录。');
+      if (Object.keys(data.deletedAnnotations).length > 20000) limitError('合并后的笔记删除记录超过 20000 条，未保存本次更改。请先导出备份，再清空本书笔记记录。');
+      // Match the exact download format, including UTF-8 bytes and indentation.
+      // Reserve a full timestamp so a later export is still importable.
+      const backup = {...data, exportedAt: Number.MAX_SAFE_INTEGER};
+      if (byteLength(JSON.stringify(backup, null, 2)) > maxBackupBytes) limitError('阅读记录导出后将超过 8 MB，未保存本次更改。请先导出备份并整理笔记后重试。');
+    }
+    function plain(value, label) {
+      if (!value || typeof value !== 'object' || Array.isArray(value)
+          || ![Object.prototype, null].includes(Object.getPrototypeOf(value))) fail(label + '格式不正确。');
+      if (Object.keys(value).some(name => forbidden.has(name))) fail('备份含有不允许的字段。');
+      return value;
+    }
+    function fields(value, allowed, label) {
+      plain(value, label);
+      if (Object.keys(value).some(name => !allowed.includes(name))) fail(label + '含有无法识别的字段。');
+    }
+    function time(value, label) {
+      if (!Number.isSafeInteger(value) || value < 0 || value > Math.max(0, now()) + 86400000) fail(label + '时间无效。');
+      return value;
+    }
+    function number(value, min, max, label) {
+      if (typeof value !== 'number' || !Number.isFinite(value) || value < min || value > max) fail(label + '超出范围。');
+      return value;
+    }
+    function location(chapterId, sectionId) {
+      const chapter = chapterMap.get(chapterId);
+      if (!chapter || typeof sectionId !== 'string' || !chapter.sections.has(sectionId)) fail('备份中的章节或小节不属于当前书籍版本。');
+      return chapter;
+    }
+    function title(value) {
+      if (typeof value !== 'string') fail('书签名称格式不正确。');
+      const clean = value.trim();
+      if (!clean || Array.from(clean).length > 200) fail('书签名称需为 1–200 个字符。');
+      return clean;
+    }
+    function progressRecord(chapterId, value) {
+      fields(value, ['sectionId', 'sectionFraction', 'percent', 'updatedAt'], '阅读进度');
+      location(chapterId, value.sectionId);
+      return {
+        sectionId: value.sectionId,
+        sectionFraction: number(value.sectionFraction, 0, 1, '小节位置'),
+        percent: number(value.percent, 0, 100, '阅读百分比'),
+        updatedAt: time(value.updatedAt, '阅读进度')
+      };
+    }
+    function bookmarkRecord(value) {
+      fields(value, ['id', 'chapterId', 'sectionId', 'title', 'createdAt', 'updatedAt'], '书签');
+      location(value.chapterId, value.sectionId);
+      const id = value.chapterId + ':' + value.sectionId;
+      if (value.id !== id) fail('书签标识与章节位置不一致。');
+      const createdAt = time(value.createdAt, '书签创建');
+      const updatedAt = time(value.updatedAt, '书签修改');
+      if (updatedAt < createdAt) fail('书签修改时间早于创建时间。');
+      return { id, chapterId: value.chapterId, sectionId: value.sectionId, title: title(value.title), createdAt, updatedAt };
+    }
+    function annotationId(value) {
+      if (typeof value !== 'string' || !/^[a-zA-Z0-9][a-zA-Z0-9_-]{0,99}$/.test(value) || forbidden.has(value)) fail('笔记标识无效。');
+      return value;
+    }
+    function annotationContent(value) {
+      location(value.chapterId, value.sectionId);
+      if (typeof value.quote !== 'string' || value.quote.length > 4000) fail('划线内容最多 4000 个字符。');
+      if (typeof value.note !== 'string' || value.note.length > 10000) fail('笔记内容最多 10000 个字符。');
+      if (!value.quote.trim() && !value.note.trim()) fail('请先选中文字或输入笔记。');
+      if (!['yellow', 'green', 'blue', 'pink'].includes(value.color)) fail('划线颜色无效。');
+      let locator = null;
+      if (value.locator !== null) {
+        fields(value.locator, ['start', 'end', 'prefix', 'suffix'], '划线位置');
+        const {start, end, prefix, suffix} = value.locator;
+        if (!Number.isSafeInteger(start) || !Number.isSafeInteger(end) || start < 0 || end <= start || end > 10000000) fail('划线位置无效。');
+        if (typeof prefix !== 'string' || typeof suffix !== 'string' || prefix.length > 80 || suffix.length > 80) fail('划线上下文无效。');
+        if (!value.quote || end - start !== value.quote.length) fail('划线长度与位置不一致。');
+        locator = {start, end, prefix, suffix};
+      } else if (value.quote) fail('划线缺少定位信息。');
+      return {chapterId: value.chapterId, sectionId: value.sectionId, quote: value.quote, note: value.note, color: value.color, locator};
+    }
+    function annotationRecord(value) {
+      fields(value, ['id', 'chapterId', 'sectionId', 'quote', 'note', 'locator', 'color', 'createdAt', 'updatedAt'], '笔记');
+      const createdAt = time(value.createdAt, '笔记创建');
+      const updatedAt = time(value.updatedAt, '笔记修改');
+      if (updatedAt < createdAt) fail('笔记修改时间早于创建时间。');
+      return {id: annotationId(value.id), ...annotationContent(value), createdAt, updatedAt};
+    }
+    function newestProgress(data) {
+      let latest = null;
+      Object.keys(data.progress).forEach(chapterId => {
+        const item = data.progress[chapterId];
+        if (!latest || item.updatedAt > latest.updatedAt) latest = { chapterId, ...item };
+      });
+      return latest;
+    }
+    function validate(input) {
+      let raw = input;
+      if (typeof input === 'string') {
+        if (input.length > maxBackupBytes || byteLength(input) > maxBackupBytes) limitError('备份文件超过 8 MB，请选择本网站导出的阅读记录。');
+        try { raw = JSON.parse(input); } catch (_) { fail('无法读取备份，请选择有效的 JSON 文件。'); }
+      }
+      fields(raw, ['bookId', 'schemaVersion', 'preferences', 'preferencesUpdatedAt', 'progress', 'lastRead', 'readState', 'bookmarks', 'lastExportAt', 'progressClearedAt', 'bookmarksClearedAt', 'deletedBookmarks', 'annotations', 'annotationsClearedAt', 'deletedAnnotations', 'exportedAt'], '备份');
+      if (raw.bookId !== bookId) fail('这份备份不属于《' + bookTitle + '》。');
+      if (![1, 2].includes(raw.schemaVersion)) fail('暂不支持这份备份的数据版本。');
+      const data = emptyState();
+      fields(raw.preferences, Object.keys(defaults), '阅读设置');
+      Object.keys(defaults).forEach(name => {
+        // Original v1 backups predate themes. Missing theme keeps their white page.
+        const value = name === 'theme' && raw.preferences[name] === undefined ? defaults.theme : raw.preferences[name];
+        if (!preferenceChoices[name].includes(value)) fail('阅读设置选项无效。');
+        data.preferences[name] = value;
+      });
+      data.preferencesUpdatedAt = time(raw.preferencesUpdatedAt, '阅读设置');
+      data.lastExportAt = time(raw.lastExportAt, '备份');
+      data.progressClearedAt = time(raw.progressClearedAt === undefined ? 0 : raw.progressClearedAt, '阅读记录清除');
+      data.bookmarksClearedAt = time(raw.bookmarksClearedAt === undefined ? 0 : raw.bookmarksClearedAt, '书签清除');
+      data.annotationsClearedAt = time(raw.annotationsClearedAt === undefined ? 0 : raw.annotationsClearedAt, '笔记清除');
+      if (raw.exportedAt !== undefined) time(raw.exportedAt, '导出');
+      plain(raw.progress, '阅读进度');
+      Object.keys(raw.progress).forEach(chapterId => {
+        data.progress[chapterId] = progressRecord(chapterId, raw.progress[chapterId]);
+      });
+      plain(raw.readState, '已读状态');
+      Object.keys(raw.readState).forEach(chapterId => {
+        if (!chapterMap.has(chapterId)) fail('备份中包含未知章节。');
+        const value = raw.readState[chapterId];
+        fields(value, ['completed', 'updatedAt'], '已读状态');
+        if (typeof value.completed !== 'boolean') fail('已读状态格式不正确。');
+        data.readState[chapterId] = { completed: value.completed, updatedAt: time(value.updatedAt, '已读状态') };
+      });
+      if (!Array.isArray(raw.bookmarks) || raw.bookmarks.length > maxBookmarks) fail('书签列表无效或超过 2000 条。');
+      const unique = new Map();
+      raw.bookmarks.forEach(value => {
+        const item = bookmarkRecord(value);
+        const existing = unique.get(item.id);
+        if (!existing || item.updatedAt > existing.updatedAt) unique.set(item.id, item);
+      });
+      data.bookmarks = Array.from(unique.values());
+      const deleted = raw.deletedBookmarks === undefined ? {} : raw.deletedBookmarks;
+      plain(deleted, '书签删除记录');
+      if (Object.keys(deleted).length > maxBookmarks) fail('书签删除记录过多。');
+      Object.keys(deleted).forEach(id => {
+        if (!bookmarkIds.has(id)) fail('书签删除记录含有未知位置。');
+        data.deletedBookmarks[id] = time(deleted[id], '书签删除');
+      });
+      const annotations = raw.annotations === undefined ? [] : raw.annotations;
+      if (!Array.isArray(annotations) || annotations.length > maxAnnotations) fail('笔记列表无效或超过 2000 条。');
+      const uniqueAnnotations = new Map();
+      annotations.forEach(value => {
+        const item = annotationRecord(value);
+        const existing = uniqueAnnotations.get(item.id);
+        if (!existing || item.updatedAt > existing.updatedAt) uniqueAnnotations.set(item.id, item);
+      });
+      data.annotations = Array.from(uniqueAnnotations.values());
+      const deletedAnnotations = raw.deletedAnnotations === undefined ? {} : raw.deletedAnnotations;
+      plain(deletedAnnotations, '笔记删除记录');
+      if (Object.keys(deletedAnnotations).length > 20000) fail('笔记删除记录过多。');
+      Object.keys(deletedAnnotations).forEach(id => {
+        annotationId(id);
+        data.deletedAnnotations[id] = time(deletedAnnotations[id], '笔记删除');
+      });
+      if (raw.lastRead !== null) {
+        fields(raw.lastRead, ['chapterId', 'sectionId', 'sectionFraction', 'percent', 'updatedAt'], '最近阅读');
+        const { chapterId, ...record } = raw.lastRead;
+        progressRecord(chapterId, record);
+      }
+      return mergeStates(emptyState(), data);
+    }
+    function mergeStates(left, right) {
+      const data = emptyState();
+      const pref = right.preferencesUpdatedAt > left.preferencesUpdatedAt ? right : left;
+      data.preferences = { ...pref.preferences };
+      data.preferencesUpdatedAt = pref.preferencesUpdatedAt;
+      data.progressClearedAt = Math.max(left.progressClearedAt, right.progressClearedAt);
+      data.bookmarksClearedAt = Math.max(left.bookmarksClearedAt, right.bookmarksClearedAt);
+      data.annotationsClearedAt = Math.max(left.annotationsClearedAt, right.annotationsClearedAt);
+      data.lastExportAt = Math.max(left.lastExportAt, right.lastExportAt);
+      ['progress', 'readState'].forEach(name => {
+        [left, right].forEach(source => Object.keys(source[name]).forEach(id => {
+          const value = source[name][id];
+          const previous = data[name][id];
+          if (value.updatedAt > data.progressClearedAt && (!previous || value.updatedAt > previous.updatedAt)) data[name][id] = { ...value };
+        }));
+      });
+      [left, right].forEach(source => Object.keys(source.deletedBookmarks).forEach(id => {
+        data.deletedBookmarks[id] = Math.max(data.deletedBookmarks[id] || 0, source.deletedBookmarks[id]);
+      }));
+      const bookmarks = new Map();
+      [left, right].forEach(source => source.bookmarks.forEach(item => {
+        const previous = bookmarks.get(item.id);
+        if (item.updatedAt > Math.max(data.bookmarksClearedAt, data.deletedBookmarks[item.id] || 0)
+            && (!previous || item.updatedAt > previous.updatedAt)) bookmarks.set(item.id, { ...item });
+      }));
+      data.bookmarks = Array.from(bookmarks.values()).sort((a, b) => b.createdAt - a.createdAt || a.id.localeCompare(b.id));
+      [left, right].forEach(source => Object.keys(source.deletedAnnotations).forEach(id => {
+        data.deletedAnnotations[id] = Math.max(data.deletedAnnotations[id] || 0, source.deletedAnnotations[id]);
+      }));
+      const annotations = new Map();
+      [left, right].forEach(source => source.annotations.forEach(item => {
+        const previous = annotations.get(item.id);
+        if (item.updatedAt > Math.max(data.annotationsClearedAt, data.deletedAnnotations[item.id] || 0)
+            && (!previous || item.updatedAt > previous.updatedAt)) annotations.set(item.id, copy(item));
+      }));
+      data.annotations = Array.from(annotations.values()).sort((a, b) => b.updatedAt - a.updatedAt || a.id.localeCompare(b.id));
+      data.lastRead = newestProgress(data);
+      checkCapacity(data);
+      return data;
+    }
+    function stamp() {
+      const times = [state.preferencesUpdatedAt, state.progressClearedAt, state.bookmarksClearedAt, state.lastExportAt,
+        ...Object.values(state.progress).map(item => item.updatedAt), ...Object.values(state.readState).map(item => item.updatedAt),
+        ...state.bookmarks.map(item => item.updatedAt), ...Object.values(state.deletedBookmarks),
+        state.annotationsClearedAt, ...state.annotations.map(item => item.updatedAt), ...Object.values(state.deletedAnnotations)];
+      return Math.max(Math.floor(now()), Math.max(...times) + 1);
+    }
+    function status() {
+      if (corrupt) return { persistent: false, corrupt: true, message: '原有阅读记录无法读取，已保留原数据。当前更改仅在本次页面中有效；可导入有效备份恢复。' };
+      return { persistent: Boolean(storage && !readError && !writeError && !mergeError), corrupt: false, message: mergeError || writeError || readError || (storage ? '' : '浏览器暂不允许保存阅读记录，当前更改仅在本次页面中有效。') };
+    }
+    function pull() {
+      if (!storage) return false;
+      try {
+        const raw = storage.getItem(key);
+        if (raw === null) {
+          if (lastRaw !== null && !readError && !writeError) state = emptyState();
+          lastRaw = null;
+          corrupt = false;
+          readError = '';
+          mergeError = '';
+          return true;
+        }
+        if (typeof raw !== 'string') throw new Error('invalid storage response');
+        let remote;
+        try { remote = validate(raw); } catch (_) {
+          corrupt = true;
+          mergeError = '';
+          lastRaw = raw;
+          return false;
+        }
+        let merged;
+        try { merged = mergeStates(state, remote); } catch (error) {
+          if (error.code !== 'READER_RECORD_LIMIT') throw error;
+          mergeError = '其他页面的记录暂时无法合并。' + error.message + '可先导出本页记录，再刷新页面整理。';
+          lastRaw = raw;
+          corrupt = false;
+          readError = '';
+          return false;
+        }
+        state = merged;
+        lastRaw = raw;
+        corrupt = false;
+        readError = '';
+        mergeError = '';
+        return true;
+      } catch (_) {
+        readError = '无法读取浏览器中的阅读记录，当前更改仅在本次页面中有效。';
+        return false;
+      }
+    }
+    function persist(allowRepair = false) {
+      if (!storage || readError || mergeError || corrupt && !allowRepair) return false;
+      try {
+        const raw = JSON.stringify(state);
+        storage.setItem(key, raw);
+        lastRaw = raw;
+        readError = '';
+        writeError = '';
+        corrupt = false;
+        return true;
+      } catch (_) {
+        writeError = '未能保存到浏览器。请导出备份；当前更改仍保留在本次页面中。';
+        return false;
+      }
+    }
+    function change(action, allowRepair = false) {
+      const previous = copy(state);
+      let result;
+      try {
+        pull();
+        if (mergeError) limitError(mergeError);
+        result = action(stamp()) || {};
+        state.lastRead = newestProgress(state);
+        checkCapacity(state);
+      } catch (error) {
+        // Neither a rejected import nor a rejected local edit may partially
+        // modify the in-memory records, or the next ordinary save could leak it.
+        state = previous;
+        throw error;
+      }
+      const saved = persist(allowRepair);
+      if (typeof window !== 'undefined' && typeof window.dispatchEvent === 'function') window.dispatchEvent(new CustomEvent('reader:state-changed', {detail: {bookId}}));
+      return { ...result, saved, message: status().message };
+    }
+    try {
+      storage = Object.prototype.hasOwnProperty.call(options, 'storage') ? options.storage : window.localStorage;
+      if (!storage || typeof storage.getItem !== 'function' || typeof storage.setItem !== 'function') storage = null;
+    } catch (_) {
+      readError = '浏览器暂不允许保存阅读记录，当前更改仅在本次页面中有效。';
+    }
+    pull();
+
+    return {
+      key,
+      snapshot: () => copy(state),
+      status,
+      refresh() {
+        const before = JSON.stringify(state);
+        pull();
+        return { changed: before !== JSON.stringify(state), ...status() };
+      },
+      saveProgress(chapterId, value) {
+        location(chapterId, value.sectionId);
+        number(value.sectionFraction, 0, 1, '小节位置');
+        number(value.percent, 0, 100, '阅读百分比');
+        try {
+          return change(updatedAt => { state.progress[chapterId] = { sectionId: value.sectionId, sectionFraction: value.sectionFraction, percent: value.percent, updatedAt }; });
+        } catch (error) {
+          if (error.code !== 'READER_RECORD_LIMIT') throw error;
+          return {saved: false, message: error.message};
+        }
+      },
+      setRead(chapterId, completed) {
+        if (!chapterMap.has(chapterId) || typeof completed !== 'boolean') fail('已读状态无效。');
+        return change(updatedAt => { state.readState[chapterId] = { completed, updatedAt }; });
+      },
+      setPreferences(patch) {
+        fields(patch, Object.keys(defaults), '阅读设置');
+        Object.keys(patch).forEach(name => { if (!preferenceChoices[name].includes(patch[name])) fail('阅读设置选项无效。'); });
+        return change(updatedAt => { state.preferences = { ...state.preferences, ...patch }; state.preferencesUpdatedAt = updatedAt; });
+      },
+      resetPreferences() { return this.setPreferences(defaults); },
+      addBookmark(chapterId, sectionId, name) {
+        const chapter = location(chapterId, sectionId);
+        const label = title(name === undefined ? chapter.sections.get(sectionId) : name);
+        return change(updatedAt => {
+          const id = chapterId + ':' + sectionId;
+          const existing = state.bookmarks.find(item => item.id === id);
+          if (existing) return { duplicate: true, id, bookmark: copy(existing) };
+          if (state.bookmarks.length >= maxBookmarks) fail('书签已达到 2000 条，请先整理或导出。');
+          const bookmark = { id, chapterId, sectionId, title: label, createdAt: updatedAt, updatedAt };
+          state.bookmarks.unshift(bookmark);
+          delete state.deletedBookmarks[id];
+          return { duplicate: false, id, bookmark: copy(bookmark) };
+        });
+      },
+      renameBookmark(id, name) {
+        const label = title(name);
+        return change(updatedAt => {
+          const bookmark = state.bookmarks.find(item => item.id === id);
+          if (!bookmark) fail('这条书签已不存在。');
+          bookmark.title = label;
+          bookmark.updatedAt = updatedAt;
+          return { bookmark: copy(bookmark) };
+        });
+      },
+      removeBookmark(id) {
+        if (!bookmarkIds.has(id)) fail('书签位置无效。');
+        return change(updatedAt => {
+          const bookmark = state.bookmarks.find(item => item.id === id);
+          state.bookmarks = state.bookmarks.filter(item => item.id !== id);
+          state.deletedBookmarks[id] = updatedAt;
+          return { bookmark: bookmark ? copy(bookmark) : null };
+        });
+      },
+      restoreBookmark(value) {
+        const record = bookmarkRecord(value);
+        return change(updatedAt => {
+          const bookmark = { ...record, updatedAt };
+          state.bookmarks = state.bookmarks.filter(item => item.id !== bookmark.id);
+          state.bookmarks.unshift(bookmark);
+          delete state.deletedBookmarks[bookmark.id];
+          return { bookmark: copy(bookmark) };
+        });
+      },
+      clearProgress() {
+        return change(updatedAt => { state.progress = {}; state.readState = {}; state.lastRead = null; state.progressClearedAt = updatedAt; });
+      },
+      clearBookmarks() {
+        return change(updatedAt => { state.bookmarks = []; state.deletedBookmarks = {}; state.bookmarksClearedAt = updatedAt; });
+      },
+      upsertAnnotation(value) {
+        fields(value, ['id', 'chapterId', 'sectionId', 'quote', 'note', 'locator', 'color', 'createdAt', 'updatedAt'], '笔记');
+        const content = annotationContent({quote: '', note: '', locator: null, color: 'yellow', ...value});
+        const id = value.id === undefined ? 'n-' + (typeof crypto !== 'undefined' && crypto.randomUUID ? crypto.randomUUID() : Date.now().toString(36) + '-' + Math.random().toString(36).slice(2)) : annotationId(value.id);
+        return change(updatedAt => {
+          const previous = state.annotations.find(item => item.id === id);
+          if (!previous && state.annotations.length >= maxAnnotations) fail('笔记已达到 2000 条，请先整理或导出。');
+          const annotation = {id, ...content, createdAt: previous ? previous.createdAt : updatedAt, updatedAt};
+          state.annotations = state.annotations.filter(item => item.id !== id);
+          state.annotations.unshift(annotation);
+          delete state.deletedAnnotations[id];
+          return {annotation: copy(annotation)};
+        });
+      },
+      removeAnnotation(id) {
+        annotationId(id);
+        return change(updatedAt => {
+          const annotation = state.annotations.find(item => item.id === id);
+          state.annotations = state.annotations.filter(item => item.id !== id);
+          state.deletedAnnotations[id] = updatedAt;
+          return {annotation: annotation ? copy(annotation) : null};
+        });
+      },
+      restoreAnnotation(value) {
+        const record = annotationRecord(value);
+        return change(updatedAt => {
+          if (!state.annotations.some(item => item.id === record.id) && state.annotations.length >= maxAnnotations) fail('笔记已达到 2000 条，请先整理或导出。');
+          const annotation = {...record, updatedAt};
+          state.annotations = state.annotations.filter(item => item.id !== record.id);
+          state.annotations.unshift(annotation);
+          delete state.deletedAnnotations[record.id];
+          return {annotation: copy(annotation)};
+        });
+      },
+      clearAnnotations() {
+        return change(updatedAt => { state.annotations = []; state.deletedAnnotations = {}; state.annotationsClearedAt = updatedAt; });
+      },
+      exportData() {
+        try { change(updatedAt => { state.lastExportAt = updatedAt; }); }
+        catch (error) {
+          // A full or conflicting store still needs a way to rescue this page's
+          // existing records. The rejected timestamp update is not essential.
+          if (error.code !== 'READER_RECORD_LIMIT') throw error;
+        }
+        checkCapacity(state);
+        return { ...copy(state), exportedAt: Math.floor(now()) };
+      },
+      previewImport(input) {
+        const data = validate(input);
+        return { data: copy(data), summary: {
+          bookmarks: data.bookmarks.length,
+          annotations: data.annotations.length,
+          progress: Object.keys(data.progress).length,
+          completed: Object.values(data.readState).filter(item => item.completed).length,
+          settings: data.preferencesUpdatedAt > 0,
+          exportedAt: typeof input === 'string' ? JSON.parse(input).exportedAt || 0 : input.exportedAt || 0
+        } };
+      },
+      mergeImport(input) {
+        const imported = validate(input);
+        return change(() => {
+          state = mergeStates(state, imported);
+          return { bookmarks: state.bookmarks.length, annotations: state.annotations.length, progress: Object.keys(state.progress).length };
+        }, true);
+      }
+    };
+  }
+
+  globalThis.ReaderStore = Object.freeze({create: createReaderStore});
+})();
+</script><script id="bookshelf-script">/* The shelf reads the same per-book records as the reader. It never writes them. */
+(() => {
+  'use strict';
+  const source = document.getElementById('bookshelf-data');
+  if (!source) return;
+  let books;
+  try { books = JSON.parse(source.textContent).books; } catch (_) { return; }
+  const search = document.getElementById('shelf-search');
+  const clear = document.getElementById('shelf-search-clear');
+  const results = document.getElementById('shelf-results');
+  const empty = document.getElementById('shelf-empty');
+  const warning = document.getElementById('shelf-storage-notice');
+  const cards = Array.from(document.querySelectorAll('[data-book-id]'));
+  const stores = new Map();
+  let filter = 'all';
+  document.getElementById('shelf-controls').hidden = false;
+  const normalize = value => String(value || '').normalize('NFKC').toLocaleLowerCase().replace(/\s+/g, ' ').trim();
+  if (window.ReaderStore) books.filter(book => book.status === 'ready').forEach(book => {
+    try {
+      stores.set(book.id, window.ReaderStore.create(book.catalogue, { bookId: book.id, title: book.title }));
+    } catch (_) { /* A malformed record never hides a book's static reading link. */ }
+  });
+  function refreshProgress() {
+    const unavailable = [];
+    books.forEach(book => {
+      const store = stores.get(book.id);
+      const card = cards.find(item => item.dataset.bookId === book.id);
+      if (!store || !card) return;
+      store.refresh();
+      const status = store.status();
+      if (!status.persistent) unavailable.push(book.title);
+      const data = store.snapshot();
+      const recent = data.lastRead;
+      const chapter = recent && book.catalogue.find(item => item.id === recent.chapterId);
+      const section = chapter && chapter.sections.find(item => item.id === recent.sectionId);
+      const numbered = book.catalogue.filter(item => item.id !== 'preface');
+      const completed = numbered.filter(item => data.readState[item.id]?.completed).length;
+      const summary = card.querySelector('[data-book-summary]');
+      const detail = card.querySelector('[data-book-position]');
+      const meter = card.querySelector('progress');
+      const primary = card.querySelector('[data-book-start]');
+      summary.textContent = completed ? `已读 ${completed} / ${numbered.length} 章` : `${numbered.length} 章 · ${book.catalogue.some(item => item.id === 'preface') ? '作者序言' : '已收录'}`;
+      if (chapter && section) {
+        primary.href = './' + book.directory + '/' + chapter.href.replace(/^\.\//, '') + '?reader-resume=1#' + encodeURIComponent(recent.sectionId);
+        primary.querySelector('span').textContent = '继续阅读';
+        primary.setAttribute('aria-label', `继续阅读《${book.title}》${chapter.label}：${section.title}`);
+        detail.textContent = `上次读到 ${chapter.label} · ${section.title} · 本篇 ${Math.round(recent.percent)}%`;
+        detail.hidden = false;
+        meter.value = recent.percent;
+        meter.hidden = false;
+        meter.setAttribute('aria-label', `${chapter.label}上次阅读进度`);
+      } else {
+        primary.href = './' + book.directory + '/' + book.catalogue[0].href.replace(/^\.\//, '');
+        primary.querySelector('span').textContent = '开始阅读';
+        primary.setAttribute('aria-label', `开始阅读《${book.title}》`);
+        detail.hidden = true;
+        meter.hidden = true;
+      }
+    });
+    if (warning) {
+      warning.hidden = unavailable.length === 0;
+      warning.textContent = unavailable.length ? `暂时无法读取或保存《${unavailable.join('》《')}》的本地记录，书籍正文仍可正常打开。` : '';
+    }
+  }
+  function renderFilter() {
+    const query = normalize(search.value);
+    let shown = 0;
+    cards.forEach(card => {
+      const book = books.find(item => item.id === card.dataset.bookId);
+      const matches = (filter === 'all' || book.status === filter) && (!query || normalize([book.title, book.originalTitle, book.author, book.description].join(' ')).includes(query));
+      card.closest('li').hidden = !matches;
+      if (matches) shown += 1;
+    });
+    clear.hidden = !search.value;
+    empty.hidden = shown !== 0;
+    results.hidden = !query && filter === 'all';
+    results.textContent = `显示 ${shown} / ${books.length} 项`;
+    document.querySelectorAll('[data-shelf-filter]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.shelfFilter === filter)));
+  }
+  search.addEventListener('input', renderFilter);
+  clear.addEventListener('click', () => { search.value = ''; renderFilter(); search.focus(); });
+  document.querySelectorAll('[data-shelf-filter]').forEach(button => button.addEventListener('click', () => { filter = button.dataset.shelfFilter; renderFilter(); }));
+  document.getElementById('shelf-reset').addEventListener('click', () => { filter = 'all'; search.value = ''; renderFilter(); search.focus(); });
+  window.addEventListener('storage', event => { if (!event.key || Array.from(stores.values()).some(store => store.key === event.key)) refreshProgress(); });
+  window.addEventListener('pageshow', refreshProgress);
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') refreshProgress(); });
+  refreshProgress();
+  renderFilter();
+})();
+</script></body></html>

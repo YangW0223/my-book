@@ -1185,3 +1185,10 @@ html[data-reader-theme="dark"] .reader-shell,
   .reader-shell .index-reader .chapter-card h3 { font-size: 15pt; }
   .reader-shell .index-reader .reading-note { background: var(--reader-surface); }
 }
+
+/* All book tools use explicit pages; keep this compact on narrow drawers. */
+.reader-shell .reader-local-shortcuts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 5px; }
+.reader-shell .reader-local-shortcuts :is(button, a) { min-height: 40px; padding: 6px 2px; font-size: 12px; }
+@media (max-width: 900px) and (max-height: 500px) {
+  .reader-shell .reader-local-shortcuts { grid-column: 1 / -1; grid-template-columns: repeat(6, minmax(0, 1fr)); }
+}

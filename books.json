@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "books": [
+    {
+      "id": "conversationally-speaking",
+      "title": "谈话的力量",
+      "originalTitle": "Conversationally Speaking",
+      "author": "Alan Garner · 艾伦·加纳",
+      "description": "练习提问、倾听与表达，让日常交谈更自然，也更有回应。",
+      "directory": "conversationally-speaking",
+      "kind": "book",
+      "status": "ready",
+      "statusLabel": "全书已译",
+      "accent": "blue"
+    },
+    {
+      "id": "marxist-philosophy",
+      "title": "马克思主义哲学",
+      "originalTitle": "学习专题",
+      "author": "",
+      "description": "从基础概念到知识框架，逐步整理原著笔记与实践中的问题。",
+      "directory": "marxist-philosophy",
+      "kind": "topic",
+      "status": "preparing",
+      "statusLabel": "专题整理中",
+      "accent": "sage"
+    }
+  ]
+}
