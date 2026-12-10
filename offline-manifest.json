@@ -1,29 +1,29 @@
 {
   "schema": 1,
-  "version": "a1ca2ae275b1982bb969",
+  "version": "61ad87213f06792a21b3",
   "shell": [
     {
       "path": "index.html",
-      "bytes": 1331540,
-      "sha256": "f41bf14f475365d2eb33fdf3c30aabc66d0362aa8ec9b377079b9770db4721d6",
+      "bytes": 1331583,
+      "sha256": "572b8a3538ce8ae2da720c48b37d1f7fc272a97e1299d7d5e14cb39810618c78",
       "type": "html"
     },
     {
       "path": "learn.html",
-      "bytes": 749325,
-      "sha256": "164c5993c246a67afd6c21a4061507f83bca0ff4ab45f263b10ae1a0e0809cce",
+      "bytes": 749368,
+      "sha256": "37dd7b4f06991f8e9545cec60b469259b6139faac708318f3688cb7182094071",
       "type": "html"
     },
     {
       "path": "notes.html",
-      "bytes": 749334,
-      "sha256": "5c15467486941d1939583cdb945586c25e53335a7bb0a17efce035a5d3b40ca0",
+      "bytes": 749377,
+      "sha256": "5c85f2d770e10ff384aca1e5c050f5043ac19f42639071d07fbcc5d0c6beb4c6",
       "type": "html"
     },
     {
       "path": "offline.html",
       "bytes": 733181,
-      "sha256": "3525e10a3ad8173d617d9762d68a3b8694494a2625229e695bdd29ad18a7dacd",
+      "sha256": "0efbcf6ea7f188576ead0d761a19d2ababca5a53837f69f8226b523937cdf741",
       "type": "html"
     },
     {
@@ -372,9 +372,9 @@
       "id": "atomic-habits",
       "title": "原子习惯",
       "directory": "atomic-habits",
-      "version": "b8ced9bc31aff132b4d7",
+      "version": "cf9ecb7c24deb027a040",
       "pageCount": 15,
-      "bytes": 5100524,
+      "bytes": 5104805,
       "files": [
         {
           "path": "atomic-habits/assets/book-content.css",
@@ -384,92 +384,92 @@
         },
         {
           "path": "atomic-habits/bookmarks.html",
-          "bytes": 43362,
-          "sha256": "ff764ce1e7320fec455a8d55580656e71a423f8f24ee45a63da16021bc0f8bc4",
+          "bytes": 43556,
+          "sha256": "3357d2f4be65315afc2e00eec8c5422fd17b1ae0d13ec708a49266d78f47c7fe",
           "type": "html"
         },
         {
           "path": "atomic-habits/chapter-1.html",
-          "bytes": 767812,
-          "sha256": "ddc7067784be9e5a420ec2789446c43d843476bd04afa0de7309724a670cccb8",
+          "bytes": 768006,
+          "sha256": "cb875cd1d299059d5251338ea333300bc4a9f19dec96f796b31601774f927460",
           "type": "html"
         },
         {
           "path": "atomic-habits/chapter-2.html",
-          "bytes": 1341762,
-          "sha256": "f7a5159fbc27a5d1cef37b796809276b46d5dca5a48f427929cf8c280b79bdae",
+          "bytes": 1342596,
+          "sha256": "f88edb01681ad025abb945b415b19903b336a7f535232efac894fdc258fa7c38",
           "type": "html"
         },
         {
           "path": "atomic-habits/chapter-3.html",
-          "bytes": 749702,
-          "sha256": "b9f61252cf8b00e4764abc185fc1e9cf410c519e41e5b629a336d200b3a3d1ea",
+          "bytes": 749896,
+          "sha256": "4ab98d39ccfd1d7f0fea2abf046c7ec4ed35fa438fa306c5631fb497019ed5ed",
           "type": "html"
         },
         {
           "path": "atomic-habits/chapter-4.html",
-          "bytes": 200507,
-          "sha256": "f3a5f687be2cb3c9ee496b0e7adb8394bdc99163908277e775d8a8e4aef23bcd",
+          "bytes": 200701,
+          "sha256": "54ab191ad1f4a1866eed9dcf8437b6c34b122c804b146840c92146479ea6aeeb",
           "type": "html"
         },
         {
           "path": "atomic-habits/chapter-5.html",
-          "bytes": 523743,
-          "sha256": "4438591bdfdcac0715b85188aa7289a9b451d72e20b6b0658d86dfe7cd933546",
+          "bytes": 523937,
+          "sha256": "4c6ea171dc30ca990f0fe75a0f83f72fbd3db0d6f6367f296eae37a8e9cf0d56",
           "type": "html"
         },
         {
           "path": "atomic-habits/chapter-6.html",
-          "bytes": 208521,
-          "sha256": "93eaa8fa93eb40c81e6c61be616eb5fef99ef88dcc95918480f45d167bf8f9ea",
+          "bytes": 208715,
+          "sha256": "e634e89ba9793f5e9bd3654df52cf7728e004028a59047a681dce71692588687",
           "type": "html"
         },
         {
           "path": "atomic-habits/chapter-7.html",
-          "bytes": 193421,
-          "sha256": "9dfd155573af3d98a74f9fbecf234e7b33739a04d483a7ec7e9c0bf19e96f65d",
+          "bytes": 193615,
+          "sha256": "7426fee61ec4c8a576de93a7a95cfe1b9265dc6995ed300085c2dafb6d0c6ff3",
           "type": "html"
         },
         {
           "path": "atomic-habits/index.html",
-          "bytes": 194196,
-          "sha256": "d699d566e9cc7e9b90a7a961d64d76bf57e84a539fd5927ea64eb4f10a535c35",
+          "bytes": 194390,
+          "sha256": "76a4ae6e096089eed2f967f34d7465664f275b2884aa156dbe6ad13cced6317d",
           "type": "html"
         },
         {
           "path": "atomic-habits/introduction.html",
-          "bytes": 58942,
-          "sha256": "eeb7635217a757bebfeea91f30096b07b7ceadac7c0b493d6c53c66045bd952c",
+          "bytes": 59136,
+          "sha256": "49e3a0ced1e514d510c99e501f0039ff261591cac165bbe770df6fe119654cc6",
           "type": "html"
         },
         {
           "path": "atomic-habits/notes.html",
-          "bytes": 41117,
-          "sha256": "d3d4a648910475ea828aa9b97cf7341b63b4d2dd7f21001eadf3bbd1b7600ef9",
+          "bytes": 41311,
+          "sha256": "319a346b99805f2199584415edef93cb8a5b71a85e84be47ca47e575b24320e2",
           "type": "html"
         },
         {
           "path": "atomic-habits/practice.html",
-          "bytes": 41147,
-          "sha256": "b1a22464ed160b9333bfef10f2cbd77881b911641d36d151dfc5388ef9f3ec2f",
+          "bytes": 41341,
+          "sha256": "0fe6ac92de648ada3c6d0ce294333240b4984982986dbc122614844a87958d37",
           "type": "html"
         },
         {
           "path": "atomic-habits/reading-data.html",
-          "bytes": 44088,
-          "sha256": "25d375df442126ba936d4bd8e8e6d116aa95a9fad83fc46cf4dc6b43c42813c3",
+          "bytes": 44282,
+          "sha256": "0a8557b1e6058119ae8c39846de884d24cffec70dd659e6ee86be9c49f4e835a",
           "type": "html"
         },
         {
           "path": "atomic-habits/review.html",
-          "bytes": 41156,
-          "sha256": "6b55ad914962f7ae15ef98532747a107a63d263c4f07c70a7edbc2f3c4673490",
+          "bytes": 41350,
+          "sha256": "162b0641192f66a42310f49d25db827967b530fbb8b40fb270b0a5912dc30089",
           "type": "html"
         },
         {
           "path": "atomic-habits/search.html",
-          "bytes": 261362,
-          "sha256": "5766e2cf312c86781cb401fd38810b42445e5db9f5c7ed2bae7f2f4c2837fe21",
+          "bytes": 262287,
+          "sha256": "0c7d32ddca7ca050534171f28abc7ab7c9892bac2a1688407ee1d4c24a41b298",
           "type": "html"
         },
         {

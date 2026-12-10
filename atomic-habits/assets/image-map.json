@@ -12,12 +12,14 @@
     "alt": "行为改变的三个层次：最外层为结果，中间层为过程，最内层为身份认同。"
   },
   "004_OutcomeBasedvsIdentityBased_2.jpg": {
-    "path": "assets/chapter-2/figure-4-identity.svg",
-    "alt": "基于身份认同的习惯：改变顺序由内向外，从身份认同（1）到过程（2），再到结果（3）。"
+    "path": "assets/chapter-2/figure-4-outcomes.svg",
+    "alt": "基于结果的习惯：改变顺序由外向内，从结果（1）到过程（2），再到身份认同（3）。",
+    "source_correction": "本版 EPUB 在“基于结果的习惯”标题下误配由内向外的图；依据正文、图 3 层次与图 4 图注，改用原图 004_OutcomeBasedvsIdentityBased.jpg。见第 2 章译注及审校记录。"
   },
   "004_OutcomeBasedvsIdentityBased.jpg": {
-    "path": "assets/chapter-2/figure-4-outcomes.svg",
-    "alt": "基于结果的习惯：改变顺序由外向内，从结果（1）到过程（2），再到身份认同（3）。"
+    "path": "assets/chapter-2/figure-4-identity.svg",
+    "alt": "基于身份认同的习惯：改变顺序由内向外，从身份认同（1）到过程（2），再到结果（3）。",
+    "source_correction": "本版 EPUB 在“基于身份认同的习惯”标题下误配由外向内的图；依据正文、图 3 层次与图 4 图注，改用原图 004_OutcomeBasedvsIdentityBased_2.jpg。见第 2 章译注及审校记录。"
   },
   "005_FourStages.jpg": {
     "path": "assets/chapter-3/figure-5.svg",
