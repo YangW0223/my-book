@@ -40,5 +40,9 @@
   "0088_DopamineSpike.jpg": {
     "path": "assets/chapter-8/figure-9-zh.jpg",
     "alt": "图9：多巴胺在提示、渴望、反应、奖赏四个阶段中的变化，A至D分别展示首次体验、奖赏预期、未获奖赏及延迟奖赏。"
+  },
+  "009_AschLines.jpg": {
+    "path": "assets/chapter-9/figure-10.jpg",
+    "alt": "图10：阿希从众实验中的两张线段对照卡片，左侧线段与右侧 C 线等长。"
   }
 }
