@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "version": "134d4052c757071f2aae",
+  "version": "6904df7618992acc9f36",
   "shell": [
     {
       "path": "index.html",
-      "bytes": 99744,
-      "sha256": "dce1693d7c83fa7323e916f2acef2b2e50c75a29b7dd4dd7ddbcbb2095d90fd0"
+      "bytes": 100237,
+      "sha256": "e8bcea46494a69810467753ecf24f046aca39462d264071d3c1989d3c873c821"
     },
     {
       "path": "offline.html",
       "bytes": 22839,
-      "sha256": "583888f09b6080aefe9350f3df27b1eef7c550bc38976428566480be8d52aff0"
+      "sha256": "631068e7819df0a3611ee65564462d0a55e3c276c2e97f5c3b779e69e0cf294d"
     }
   ],
   "books": [
@@ -132,58 +132,63 @@
       "id": "atomic-habits",
       "title": "原子习惯",
       "directory": "atomic-habits",
-      "version": "0895db3061e56b126b03",
-      "bytes": 5771060,
+      "version": "4403ca49a3a9229cddc1",
+      "bytes": 6905704,
       "files": [
         {
           "path": "atomic-habits/bookmarks.html",
-          "bytes": 361162,
-          "sha256": "fd0621b53ac40fd15b1e4bd024f89e67065d503f6a51614647e0cf917a20b7d9"
+          "bytes": 363538,
+          "sha256": "4e1c6517e53d56b63078a9d2ddfcf3695b62357358bc842f073a3aea555d90ec"
         },
         {
           "path": "atomic-habits/chapter-1.html",
-          "bytes": 1094758,
-          "sha256": "ff36165c139f25bd096781e3b801f3c13ef08aa4577d31ad30cb4713b2917d2e"
+          "bytes": 1097134,
+          "sha256": "dd1d03b8cb4131a5c04f4704483714a5b9681c3c8286cd0866c78e6278cf8dcf"
         },
         {
           "path": "atomic-habits/chapter-2.html",
-          "bytes": 1669098,
-          "sha256": "7f9f1944e35178bd90529c39f59e3b5f101d9c07809016e6854e187ae0b81db8"
+          "bytes": 1671578,
+          "sha256": "c7683e1f093e148ce6ef872b760735e7dbdb68dd63f5671cf9e117da9d33b60f"
+        },
+        {
+          "path": "atomic-habits/chapter-3.html",
+          "bytes": 1079423,
+          "sha256": "6cefabbb1824f865089e22de67aee4805e1c66abca3b4e72cb7c460181d033a6"
         },
         {
           "path": "atomic-habits/index.html",
-          "bytes": 368132,
-          "sha256": "f1271a5abd2df369418811a525ae1b3e2c719251c2b4b3520c795f9476f8f481"
+          "bytes": 370562,
+          "sha256": "99d1c26483ceade389c7dfcd5cceec275607b452510426cca9f1ee91cf6ab395"
         },
         {
           "path": "atomic-habits/introduction.html",
-          "bytes": 386384,
-          "sha256": "db5a7dfcf8b741bc357d6563f38bb75efd54581b9f7bc357324b9aba514dabe0"
+          "bytes": 388760,
+          "sha256": "a1ca818d88c17b5e5b2fe11d46199a4d5661ca4f4dcd5cd469af25cd3903ed17"
         },
         {
           "path": "atomic-habits/notes.html",
-          "bytes": 358925,
-          "sha256": "b2f976fab9c2a033516a823628c9b06030d52073251de2bf91aa1552ad155961"
+          "bytes": 361301,
+          "sha256": "427107393c5ae6e5fba44d0690eb7e46d1d388c1b118a72781cf2131dafb733e"
         },
         {
           "path": "atomic-habits/practice.html",
-          "bytes": 358955,
-          "sha256": "1dda16ba692c5e19bc2d334cd6324629eae1a0f741a4a5ddc29bb53a4559d547"
+          "bytes": 361331,
+          "sha256": "74a97a65a57c1afdb6f4ebb7729cae58e958ab441daaf4f4b7917dc3b50a9b86"
         },
         {
           "path": "atomic-habits/reading-data.html",
-          "bytes": 361885,
-          "sha256": "9c68b56c2b70c8612bf53e8743587da66cdb225c1300c1630542b24060a68eef"
+          "bytes": 364261,
+          "sha256": "6131dd867386b280b98a09f0b33a72cb4bae4204b95e9340d4a4376032702624"
         },
         {
           "path": "atomic-habits/review.html",
-          "bytes": 358964,
-          "sha256": "206a20215ce8fe15254308ad1236bb15cd3732330540860911d2be52dbc6b02a"
+          "bytes": 361340,
+          "sha256": "35642b6b9542b355516e212b10ef8b42779fc073a4f0ae407b8b41476ee6e58c"
         },
         {
           "path": "atomic-habits/search.html",
-          "bytes": 452797,
-          "sha256": "0b203cdf00c18122c0183aa729c336d23e1ccf0465713b9fe6da6daaa3eae304"
+          "bytes": 486476,
+          "sha256": "61fe38d07c65eba7208e04dc896dfb7f175162639e29b735dc1a059edb64698c"
         }
       ]
     }

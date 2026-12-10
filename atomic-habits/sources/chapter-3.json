@@ -1,0 +1,1053 @@
+{
+  "id": "chapter-3",
+  "kind": "chapter",
+  "label": "第 3 章",
+  "title": "用四个简单步骤养成更好的习惯",
+  "files": [
+    "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml"
+  ],
+  "blocks": [
+    {
+      "id": "b1-001",
+      "tag": "h2",
+      "css_class": "x03-Chapter-Number",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "3",
+      "text": "3"
+    },
+    {
+      "id": "b1-002",
+      "tag": "h2",
+      "css_class": "x03-Chapter-Title",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "How to Build Better Habits in 4 Simple Steps",
+      "text": "How to Build Better Habits in 4 Simple Steps"
+    },
+    {
+      "id": "b1-003",
+      "tag": "p",
+      "css_class": "x03-CO-Body-Text",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "I<span>N 1898</span>, <span>A </span>psychologist named <span id=\"EndnotePhraseInText32\"></span>Edward Thorndike conducted an experiment that would lay the foundation for our understanding of how habits form and the rules that guide our behavior. Thorndike was interested in studying the behavior of animals, and he started by working with cats.",
+      "text": "IN 1898, A psychologist named Edward Thorndike conducted an experiment that would lay the foundation for our understanding of how habits form and the rules that guide our behavior. Thorndike was interested in studying the behavior of animals, and he started by working with cats."
+    },
+    {
+      "id": "b1-004",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "He would place each cat inside a device known as a puzzle box. The box was designed so that the cat could escape through a door “<span id=\"EndnotePhraseInText33\"></span>by some simple act, such as pulling at a loop of cord, pressing a lever, or stepping on a platform.” For example, one box contained a lever that, when pressed, would open a door on the side of the box. Once the door had been opened, the cat could dart out and run over to a bowl of food.",
+      "text": "He would place each cat inside a device known as a puzzle box. The box was designed so that the cat could escape through a door “by some simple act, such as pulling at a loop of cord, pressing a lever, or stepping on a platform.” For example, one box contained a lever that, when pressed, would open a door on the side of the box. Once the door had been opened, the cat could dart out and run over to a bowl of food."
+    },
+    {
+      "id": "b1-005",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "Most cats wanted to escape as soon as they were placed inside the box. They would poke their nose into the corners, stick their paws through openings, and claw at loose objects. After a few minutes of exploration, the cats would happen to press the magical lever, the door would open, and they would escape.",
+      "text": "Most cats wanted to escape as soon as they were placed inside the box. They would poke their nose into the corners, stick their paws through openings, and claw at loose objects. After a few minutes of exploration, the cats would happen to press the magical lever, the door would open, and they would escape."
+    },
+    {
+      "id": "b1-006",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "Thorndike tracked the behavior of each cat across many trials. In the beginning, the animals moved around the box at random. But as soon as the lever had been pressed and the door opened, the process of learning began. Gradually, each cat learned to associate the action of pressing the lever with the reward of escaping the box and getting to the food.",
+      "text": "Thorndike tracked the behavior of each cat across many trials. In the beginning, the animals moved around the box at random. But as soon as the lever had been pressed and the door opened, the process of learning began. Gradually, each cat learned to associate the action of pressing the lever with the reward of escaping the box and getting to the food."
+    },
+    {
+      "id": "b1-007",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "After twenty to thirty trials, this behavior became so automatic and habitual that the cat could escape within a few seconds. For example, Thorndike noted, “Cat 12 took the following times to perform the act. 160 seconds, 30 seconds, 90 seconds, 60, 15, 28, 20, 30, 22, 11, 15, 20, 12, 10, 14, 10, 8, 8, 5, 10, 8, 6, 6, 7.”",
+      "text": "After twenty to thirty trials, this behavior became so automatic and habitual that the cat could escape within a few seconds. For example, Thorndike noted, “Cat 12 took the following times to perform the act. 160 seconds, 30 seconds, 90 seconds, 60, 15, 28, 20, 30, 22, 11, 15, 20, 12, 10, 14, 10, 8, 8, 5, 10, 8, 6, 6, 7.”"
+    },
+    {
+      "id": "b1-008",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "During the first three trials, the cat escaped in an average of 1.5 minutes. During the last three trials, it escaped in an average of 6.3 seconds. With practice, each cat made fewer errors and their actions became quicker and more automatic. Rather than repeat the same mistakes, the cat began to cut straight to the solution.",
+      "text": "During the first three trials, the cat escaped in an average of 1.5 minutes. During the last three trials, it escaped in an average of 6.3 seconds. With practice, each cat made fewer errors and their actions became quicker and more automatic. Rather than repeat the same mistakes, the cat began to cut straight to the solution."
+    },
+    {
+      "id": "b1-009",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "From his studies, Thorndike described the learning process by stating, “<span id=\"EndnotePhraseInText34\"></span>behaviors followed by satisfying consequences tend to be repeated and those that produce unpleasant consequences are less likely to be repeated.” His work provides the perfect starting point for discussing how habits form in our own lives. It also provides answers to some fundamental questions like: What are habits? And why does the brain bother building them at all?",
+      "text": "From his studies, Thorndike described the learning process by stating, “behaviors followed by satisfying consequences tend to be repeated and those that produce unpleasant consequences are less likely to be repeated.” His work provides the perfect starting point for discussing how habits form in our own lives. It also provides answers to some fundamental questions like: What are habits? And why does the brain bother building them at all?"
+    },
+    {
+      "id": "b1-010",
+      "tag": "h3",
+      "css_class": "x05-Head-A",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "WHY YOUR BRAIN BUILDS HABITS",
+      "text": "WHY YOUR BRAIN BUILDS HABITS"
+    },
+    {
+      "id": "b1-011",
+      "tag": "p",
+      "css_class": "x04-Body-Text-FL",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "A habit is a behavior that has been repeated enough times to become automatic. The process of habit formation begins with trial and error. Whenever you encounter a new situation in life, your brain has to make a decision. <i>How do I respond to this?</i> The first time you come across a problem, you’re not sure how to solve it. Like Thorndike’s cat, you’re just trying things out to see what works.",
+      "text": "A habit is a behavior that has been repeated enough times to become automatic. The process of habit formation begins with trial and error. Whenever you encounter a new situation in life, your brain has to make a decision. How do I respond to this? The first time you come across a problem, you’re not sure how to solve it. Like Thorndike’s cat, you’re just trying things out to see what works."
+    },
+    {
+      "id": "b1-012",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "<span id=\"EndnotePhraseInText35\"></span>Neurological activity in the brain is high during this period. You are carefully analyzing the situation and making conscious decisions about how to act. You’re taking in tons of new information and trying to make sense of it all. The brain is busy learning the most effective course of action.",
+      "text": "Neurological activity in the brain is high during this period. You are carefully analyzing the situation and making conscious decisions about how to act. You’re taking in tons of new information and trying to make sense of it all. The brain is busy learning the most effective course of action."
+    },
+    {
+      "id": "b1-013",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "Occasionally, like a cat pressing on a lever, you stumble across a solution. You’re feeling anxious, and you discover that going for a run calms you down. You’re mentally exhausted from a long day of work, and you learn that playing video games relaxes you. You’re exploring, exploring, exploring, and then—BAM—a reward.",
+      "text": "Occasionally, like a cat pressing on a lever, you stumble across a solution. You’re feeling anxious, and you discover that going for a run calms you down. You’re mentally exhausted from a long day of work, and you learn that playing video games relaxes you. You’re exploring, exploring, exploring, and then—BAM—a reward."
+    },
+    {
+      "id": "b1-014",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "After you stumble upon an unexpected reward, you alter your strategy for next time. Your brain immediately begins to catalog the events that preceded the reward. <i>Wait a minute—that felt good. What did I do right before that?</i>",
+      "text": "After you stumble upon an unexpected reward, you alter your strategy for next time. Your brain immediately begins to catalog the events that preceded the reward. Wait a minute—that felt good. What did I do right before that?"
+    },
+    {
+      "id": "b1-015",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "This is the feedback loop behind all human behavior: try, fail, learn, try differently. With practice, the useless movements fade away and the useful actions get reinforced. That’s a habit forming.",
+      "text": "This is the feedback loop behind all human behavior: try, fail, learn, try differently. With practice, the useless movements fade away and the useful actions get reinforced. That’s a habit forming."
+    },
+    {
+      "id": "b1-016",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "Whenever you face a problem repeatedly, your brain begins to automate the process of solving it. Your habits are just a series of automatic solutions that solve the problems and stresses you face regularly. As behavioral scientist Jason Hreha writes, “<span id=\"EndnotePhraseInText36\"></span>Habits are, simply, reliable solutions to recurring problems in our environment.”",
+      "text": "Whenever you face a problem repeatedly, your brain begins to automate the process of solving it. Your habits are just a series of automatic solutions that solve the problems and stresses you face regularly. As behavioral scientist Jason Hreha writes, “Habits are, simply, reliable solutions to recurring problems in our environment.”"
+    },
+    {
+      "id": "b1-017",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "<span id=\"EndnotePhraseInText37\"></span>As habits are created, the level of activity in the brain <i>decreases</i>. You learn to lock in on the cues that predict success and tune out everything else. When a similar situation arises in the future, you know exactly what to look for. There is no longer a need to analyze every angle of a situation. Your brain skips the process of trial and error and creates a mental rule: if this, then that. These cognitive scripts can be followed automatically whenever the situation is appropriate. Now, whenever you feel stressed, you get the itch to run. As soon as you walk in the door from work, you grab the video game controller. A choice that once required effort is now automatic. A habit has been created.",
+      "text": "As habits are created, the level of activity in the brain decreases. You learn to lock in on the cues that predict success and tune out everything else. When a similar situation arises in the future, you know exactly what to look for. There is no longer a need to analyze every angle of a situation. Your brain skips the process of trial and error and creates a mental rule: if this, then that. These cognitive scripts can be followed automatically whenever the situation is appropriate. Now, whenever you feel stressed, you get the itch to run. As soon as you walk in the door from work, you grab the video game controller. A choice that once required effort is now automatic. A habit has been created."
+    },
+    {
+      "id": "b1-018",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "Habits are mental shortcuts learned from experience. In a sense, a habit is just a memory of the steps you previously followed to solve a problem in the past. Whenever the conditions are right, you can draw on this memory and automatically apply the same solution. A major reason <span id=\"EndnotePhraseInText38\"></span>the brain remembers the past is to better predict what will work in the future.",
+      "text": "Habits are mental shortcuts learned from experience. In a sense, a habit is just a memory of the steps you previously followed to solve a problem in the past. Whenever the conditions are right, you can draw on this memory and automatically apply the same solution. A major reason the brain remembers the past is to better predict what will work in the future."
+    },
+    {
+      "id": "b1-019",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "Habit formation is incredibly useful because <span id=\"EndnotePhraseInText39\"></span>the conscious mind is the bottleneck of the brain. It can only pay attention to one problem at a time. As a result, your brain is always working to preserve your conscious attention for whatever task is most essential. Whenever possible, <span id=\"EndnotePhraseInText40\"></span>the conscious mind likes to pawn off tasks to the nonconscious mind to do automatically. This is precisely what happens when a habit is formed. <span id=\"EndnotePhraseInText41\"></span>Habits reduce cognitive load and free up mental capacity, so you can allocate your attention to other tasks.",
+      "text": "Habit formation is incredibly useful because the conscious mind is the bottleneck of the brain. It can only pay attention to one problem at a time. As a result, your brain is always working to preserve your conscious attention for whatever task is most essential. Whenever possible, the conscious mind likes to pawn off tasks to the nonconscious mind to do automatically. This is precisely what happens when a habit is formed. Habits reduce cognitive load and free up mental capacity, so you can allocate your attention to other tasks."
+    },
+    {
+      "id": "b1-020",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "Despite their efficiency, some people still wonder about the benefits of habits. The argument goes like this: “Will habits make my life dull? I don’t want to pigeonhole myself into a lifestyle I don’t enjoy. Doesn’t so much routine take away the vibrancy and spontaneity of life?” Hardly. Such questions set up a false dichotomy. They make you think that you have to choose between building habits and attaining freedom. In reality, the two complement each other.",
+      "text": "Despite their efficiency, some people still wonder about the benefits of habits. The argument goes like this: “Will habits make my life dull? I don’t want to pigeonhole myself into a lifestyle I don’t enjoy. Doesn’t so much routine take away the vibrancy and spontaneity of life?” Hardly. Such questions set up a false dichotomy. They make you think that you have to choose between building habits and attaining freedom. In reality, the two complement each other."
+    },
+    {
+      "id": "b1-021",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "Habits do not restrict freedom. They create it. In fact, the people who don’t have their habits handled are often the ones with the <i>least</i> amount of freedom. Without good financial habits, you will always be struggling for the next dollar. Without good health habits, you will always seem to be short on energy. Without good learning habits, you will always feel like you’re behind the curve. If you’re always being forced to make decisions about simple tasks—when should I work out, where do I go to write, when do I pay the bills—then you have less time for freedom. It’s only by making the fundamentals of life easier that you can create the mental space needed for free thinking and creativity.",
+      "text": "Habits do not restrict freedom. They create it. In fact, the people who don’t have their habits handled are often the ones with the least amount of freedom. Without good financial habits, you will always be struggling for the next dollar. Without good health habits, you will always seem to be short on energy. Without good learning habits, you will always feel like you’re behind the curve. If you’re always being forced to make decisions about simple tasks—when should I work out, where do I go to write, when do I pay the bills—then you have less time for freedom. It’s only by making the fundamentals of life easier that you can create the mental space needed for free thinking and creativity."
+    },
+    {
+      "id": "b1-022",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "Conversely, when you have your habits dialed in and the basics of life are handled and done, your mind is free to focus on new challenges and master the next set of problems. Building habits in the present allows you to do more of what you want in the future.",
+      "text": "Conversely, when you have your habits dialed in and the basics of life are handled and done, your mind is free to focus on new challenges and master the next set of problems. Building habits in the present allows you to do more of what you want in the future."
+    },
+    {
+      "id": "b1-023",
+      "tag": "h3",
+      "css_class": "x05-Head-A",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "THE SCIENCE OF HOW HABITS WORK",
+      "text": "THE SCIENCE OF HOW HABITS WORK"
+    },
+    {
+      "id": "b1-024",
+      "tag": "p",
+      "css_class": "x04-Body-Text-FL",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "The process of building a habit can be divided into four simple steps: cue, craving, response, and reward.<span id=\"footnote-006-backlink\"><a href=\"47_Footnote.xhtml#footnote_1\" role=\"doc-noteref\" data-epub-type=\"noteref\">*</a></span> Breaking it down into these fundamental parts can help us understand what a habit is, how it works, and how to improve it.",
+      "text": "The process of building a habit can be divided into four simple steps: cue, craving, response, and reward.* Breaking it down into these fundamental parts can help us understand what a habit is, how it works, and how to improve it."
+    },
+    {
+      "id": "b1-025",
+      "tag": "p",
+      "css_class": "x12-Caption",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "FIGURE 5: All habits proceed through four stages in the same order: cue, craving, response, and reward.",
+      "text": "FIGURE 5: All habits proceed through four stages in the same order: cue, craving, response, and reward."
+    },
+    {
+      "id": "b1-026",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "This four-step pattern is the backbone of every habit, and your brain runs through these steps in the same order each time.",
+      "text": "This four-step pattern is the backbone of every habit, and your brain runs through these steps in the same order each time."
+    },
+    {
+      "id": "b1-027",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "First, there is the cue. The cue triggers your brain to initiate a behavior. It is a bit of information that predicts a reward. Our prehistoric ancestors were paying attention to cues that signaled the location of primary rewards like food, water, and sex. Today, we spend most of our time learning cues that predict secondary rewards like money and fame, power and status, praise and approval, love and friendship, or a sense of personal satisfaction. (Of course, these pursuits also indirectly improve our odds of survival and reproduction, which is the deeper motive behind everything we do.)",
+      "text": "First, there is the cue. The cue triggers your brain to initiate a behavior. It is a bit of information that predicts a reward. Our prehistoric ancestors were paying attention to cues that signaled the location of primary rewards like food, water, and sex. Today, we spend most of our time learning cues that predict secondary rewards like money and fame, power and status, praise and approval, love and friendship, or a sense of personal satisfaction. (Of course, these pursuits also indirectly improve our odds of survival and reproduction, which is the deeper motive behind everything we do.)"
+    },
+    {
+      "id": "b1-028",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "Your mind is continuously analyzing your internal and external environment for hints of where rewards are located. Because the cue is the first indication that we’re close to a reward, it naturally leads to a craving.",
+      "text": "Your mind is continuously analyzing your internal and external environment for hints of where rewards are located. Because the cue is the first indication that we’re close to a reward, it naturally leads to a craving."
+    },
+    {
+      "id": "b1-029",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "Cravings are the second step, and they are the motivational force behind every habit. Without some level of motivation or desire—without craving a change—we have no reason to act. What you crave is not the habit itself but the change in state it delivers. You do not crave smoking a cigarette, you crave the feeling of relief it provides. You are not motivated by brushing your teeth but rather by the feeling of a clean mouth. You do not want to turn on the television, you want to be entertained. Every craving is linked to a desire to change your internal state. This is an important point that we will discuss in detail later.",
+      "text": "Cravings are the second step, and they are the motivational force behind every habit. Without some level of motivation or desire—without craving a change—we have no reason to act. What you crave is not the habit itself but the change in state it delivers. You do not crave smoking a cigarette, you crave the feeling of relief it provides. You are not motivated by brushing your teeth but rather by the feeling of a clean mouth. You do not want to turn on the television, you want to be entertained. Every craving is linked to a desire to change your internal state. This is an important point that we will discuss in detail later."
+    },
+    {
+      "id": "b1-030",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "Cravings differ from person to person. In theory, any piece of information could trigger a craving, but in practice, people are not motivated by the same cues. For a gambler, the sound of slot machines can be a potent trigger that sparks an intense wave of desire. For someone who rarely gambles, the jingles and chimes of the casino are just background noise. Cues are meaningless until they are interpreted. The thoughts, feelings, and emotions of the observer are what transform a cue into a craving.",
+      "text": "Cravings differ from person to person. In theory, any piece of information could trigger a craving, but in practice, people are not motivated by the same cues. For a gambler, the sound of slot machines can be a potent trigger that sparks an intense wave of desire. For someone who rarely gambles, the jingles and chimes of the casino are just background noise. Cues are meaningless until they are interpreted. The thoughts, feelings, and emotions of the observer are what transform a cue into a craving."
+    },
+    {
+      "id": "b1-031",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "The third step is the response. The response is the actual habit you perform, which can take the form of a thought or an action. Whether a response occurs depends on how motivated you are and how much friction is associated with the behavior. If a particular action requires more physical or mental effort than you are willing to expend, then you won’t do it. Your response also depends on your ability. It sounds simple, but a habit can occur only if you are capable of doing it. If you want to dunk a basketball but can’t jump high enough to reach the hoop, well, you’re out of luck.",
+      "text": "The third step is the response. The response is the actual habit you perform, which can take the form of a thought or an action. Whether a response occurs depends on how motivated you are and how much friction is associated with the behavior. If a particular action requires more physical or mental effort than you are willing to expend, then you won’t do it. Your response also depends on your ability. It sounds simple, but a habit can occur only if you are capable of doing it. If you want to dunk a basketball but can’t jump high enough to reach the hoop, well, you’re out of luck."
+    },
+    {
+      "id": "b1-032",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "Finally, the response delivers a reward. Rewards are the end goal of every habit. The cue is about noticing the reward. The craving is about wanting the reward. The response is about obtaining the reward. We chase rewards because they serve two purposes: (1) they satisfy us and (2) they teach us.",
+      "text": "Finally, the response delivers a reward. Rewards are the end goal of every habit. The cue is about noticing the reward. The craving is about wanting the reward. The response is about obtaining the reward. We chase rewards because they serve two purposes: (1) they satisfy us and (2) they teach us."
+    },
+    {
+      "id": "b1-033",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "The first purpose of rewards is to <i>satisfy your craving</i>. Yes, rewards provide benefits on their own. Food and water deliver the energy you need to survive. Getting a promotion brings more money and respect. Getting in shape improves your health and your dating prospects. But the more immediate benefit is that rewards satisfy your craving to eat or to gain status or to win approval. At least for a moment, rewards deliver contentment and relief from craving.",
+      "text": "The first purpose of rewards is to satisfy your craving. Yes, rewards provide benefits on their own. Food and water deliver the energy you need to survive. Getting a promotion brings more money and respect. Getting in shape improves your health and your dating prospects. But the more immediate benefit is that rewards satisfy your craving to eat or to gain status or to win approval. At least for a moment, rewards deliver contentment and relief from craving."
+    },
+    {
+      "id": "b1-034",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "Second, rewards teach us which actions are worth remembering in the future. Your brain is a reward detector. As you go about your life, your sensory nervous system is continuously monitoring which actions satisfy your desires and deliver pleasure. <span id=\"EndnotePhraseInText42\"></span>Feelings of pleasure and disappointment are part of the feedback mechanism that helps your brain distinguish useful actions from useless ones. Rewards close the feedback loop and complete the habit cycle.",
+      "text": "Second, rewards teach us which actions are worth remembering in the future. Your brain is a reward detector. As you go about your life, your sensory nervous system is continuously monitoring which actions satisfy your desires and deliver pleasure. Feelings of pleasure and disappointment are part of the feedback mechanism that helps your brain distinguish useful actions from useless ones. Rewards close the feedback loop and complete the habit cycle."
+    },
+    {
+      "id": "b1-035",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "If a behavior is insufficient in any of the four stages, it will not become a habit. Eliminate the cue and your habit will never start. Reduce the craving and you won’t experience enough motivation to act. Make the behavior difficult and you won’t be able to do it. And if the reward fails to satisfy your desire, then you’ll have no reason to do it again in the future. Without the first three steps, a behavior will not occur. Without all four, a behavior will not be repeated.",
+      "text": "If a behavior is insufficient in any of the four stages, it will not become a habit. Eliminate the cue and your habit will never start. Reduce the craving and you won’t experience enough motivation to act. Make the behavior difficult and you won’t be able to do it. And if the reward fails to satisfy your desire, then you’ll have no reason to do it again in the future. Without the first three steps, a behavior will not occur. Without all four, a behavior will not be repeated."
+    },
+    {
+      "id": "b1-036",
+      "tag": "h3",
+      "css_class": "x05-Head-A",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "THE HABIT LOOP",
+      "text": "THE HABIT LOOP"
+    },
+    {
+      "id": "b1-037",
+      "tag": "p",
+      "css_class": "x12-Caption",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "FIGURE 6: The four stages of habit are best described as a feedback loop. They form an endless cycle that is running every moment you are alive. This “habit loop” is continually scanning the environment, predicting what will happen next, trying out different responses, and learning from the results.<span id=\"footnote-005-backlink\"><a href=\"48_Footnote.xhtml#footnote_2\" role=\"doc-noteref\" data-epub-type=\"noteref\">*</a></span>",
+      "text": "FIGURE 6: The four stages of habit are best described as a feedback loop. They form an endless cycle that is running every moment you are alive. This “habit loop” is continually scanning the environment, predicting what will happen next, trying out different responses, and learning from the results.*"
+    },
+    {
+      "id": "b1-038",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "In summary, the cue triggers a craving, which motivates a response, which provides a reward, which satisfies the craving and, ultimately, becomes associated with the cue. Together, these four steps form a neurological feedback loop—cue, craving, response, reward; cue, craving, response, reward—that ultimately allows you to create automatic habits. This cycle is known as the habit loop.",
+      "text": "In summary, the cue triggers a craving, which motivates a response, which provides a reward, which satisfies the craving and, ultimately, becomes associated with the cue. Together, these four steps form a neurological feedback loop—cue, craving, response, reward; cue, craving, response, reward—that ultimately allows you to create automatic habits. This cycle is known as the habit loop."
+    },
+    {
+      "id": "b1-039",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "This four-step process is not something that happens occasionally, but rather it is an endless feedback loop that is running and active during every moment you are alive—even now. The brain is continually scanning the environment, predicting what will happen next, trying out different responses, and learning from the results. The entire process is completed in a split second, and we use it again and again without realizing everything that has been packed into the previous moment.",
+      "text": "This four-step process is not something that happens occasionally, but rather it is an endless feedback loop that is running and active during every moment you are alive—even now. The brain is continually scanning the environment, predicting what will happen next, trying out different responses, and learning from the results. The entire process is completed in a split second, and we use it again and again without realizing everything that has been packed into the previous moment."
+    },
+    {
+      "id": "b1-040",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "We can split these four steps into two phases: the problem phase and the solution phase. The problem phase includes the cue and the craving, and it is when you realize that something needs to change. The solution phase includes the response and the reward, and it is when you take action and achieve the change you desire.",
+      "text": "We can split these four steps into two phases: the problem phase and the solution phase. The problem phase includes the cue and the craving, and it is when you realize that something needs to change. The solution phase includes the response and the reward, and it is when you take action and achieve the change you desire."
+    },
+    {
+      "id": "b1-041",
+      "tag": "p",
+      "css_class": "x08-Table-Column-Head-3-First",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "Problem phase",
+      "text": "Problem phase"
+    },
+    {
+      "id": "b1-042",
+      "tag": "p",
+      "css_class": "x08-Table-Hang",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "<b>1. Cue</b>",
+      "text": "1. Cue"
+    },
+    {
+      "id": "b1-043",
+      "tag": "p",
+      "css_class": "x08-Table-Hang",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "<b>2. Craving</b>",
+      "text": "2. Craving"
+    },
+    {
+      "id": "b1-044",
+      "tag": "p",
+      "css_class": "x08-Table-Column-Head-3",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "Solution phase",
+      "text": "Solution phase"
+    },
+    {
+      "id": "b1-045",
+      "tag": "p",
+      "css_class": "x08-Table-Hang",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "<b>3. Response</b>",
+      "text": "3. Response"
+    },
+    {
+      "id": "b1-046",
+      "tag": "p",
+      "css_class": "x08-Table-Hang-Last",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "<b>4. Reward</b>",
+      "text": "4. Reward"
+    },
+    {
+      "id": "b1-047",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "All behavior is driven by the desire to solve a problem. Sometimes the problem is that you notice something good and you want to obtain it. Sometimes the problem is that you are experiencing pain and you want to relieve it. Either way, the purpose of every habit is to solve the problems you face.",
+      "text": "All behavior is driven by the desire to solve a problem. Sometimes the problem is that you notice something good and you want to obtain it. Sometimes the problem is that you are experiencing pain and you want to relieve it. Either way, the purpose of every habit is to solve the problems you face."
+    },
+    {
+      "id": "b1-048",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "In the table on the following page, you can see a few examples of what this looks like in real life.",
+      "text": "In the table on the following page, you can see a few examples of what this looks like in real life."
+    },
+    {
+      "id": "b1-049",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "Imagine walking into a dark room and flipping on the light switch. You have performed this simple habit so many times that it occurs without thinking. You proceed through all four stages in the fraction of a second. The urge to act strikes you without thinking.",
+      "text": "Imagine walking into a dark room and flipping on the light switch. You have performed this simple habit so many times that it occurs without thinking. You proceed through all four stages in the fraction of a second. The urge to act strikes you without thinking."
+    },
+    {
+      "id": "b1-050",
+      "tag": "p",
+      "css_class": "x08-Table-Column-Head-3-First",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "Problem phase",
+      "text": "Problem phase"
+    },
+    {
+      "id": "b1-051",
+      "tag": "p",
+      "css_class": "x08-Table-Hang",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "<b>1. Cue:</b> Your phone buzzes with a new text message.",
+      "text": "1. Cue: Your phone buzzes with a new text message."
+    },
+    {
+      "id": "b1-052",
+      "tag": "p",
+      "css_class": "x08-Table-Hang",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "<b>2. Craving:</b> You want to learn the contents of the message.",
+      "text": "2. Craving: You want to learn the contents of the message."
+    },
+    {
+      "id": "b1-053",
+      "tag": "p",
+      "css_class": "x08-Table-Column-Head-3",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "Solution phase",
+      "text": "Solution phase"
+    },
+    {
+      "id": "b1-054",
+      "tag": "p",
+      "css_class": "x08-Table-Hang",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "<b>3. Response:</b> You grab your phone and read the text.",
+      "text": "3. Response: You grab your phone and read the text."
+    },
+    {
+      "id": "b1-055",
+      "tag": "p",
+      "css_class": "x08-Table-Hang",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "<b>4. Reward:</b> You satisfy your craving to read the message. Grabbing your phone becomes associated with your phone buzzing.",
+      "text": "4. Reward: You satisfy your craving to read the message. Grabbing your phone becomes associated with your phone buzzing."
+    },
+    {
+      "id": "b1-056",
+      "tag": "p",
+      "css_class": "x08-Table-Column-Head-3-First",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "Problem phase",
+      "text": "Problem phase"
+    },
+    {
+      "id": "b1-057",
+      "tag": "p",
+      "css_class": "x08-Table-Hang",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "<b>1. Cue:</b> You are answering emails.",
+      "text": "1. Cue: You are answering emails."
+    },
+    {
+      "id": "b1-058",
+      "tag": "p",
+      "css_class": "x08-Table-Hang",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "<b>2. Craving:</b> You begin to feel stressed and overwhelmed by work. You want to feel in control.",
+      "text": "2. Craving: You begin to feel stressed and overwhelmed by work. You want to feel in control."
+    },
+    {
+      "id": "b1-059",
+      "tag": "p",
+      "css_class": "x08-Table-Column-Head-3",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "Solution phase",
+      "text": "Solution phase"
+    },
+    {
+      "id": "b1-060",
+      "tag": "p",
+      "css_class": "x08-Table-Hang",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "<b>3. Response:</b> You bite your nails.",
+      "text": "3. Response: You bite your nails."
+    },
+    {
+      "id": "b1-061",
+      "tag": "p",
+      "css_class": "x08-Table-Hang",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "<b>4. Reward:</b> You satisfy your craving to reduce stress. Biting your nails becomes associated with answering email.",
+      "text": "4. Reward: You satisfy your craving to reduce stress. Biting your nails becomes associated with answering email."
+    },
+    {
+      "id": "b1-062",
+      "tag": "p",
+      "css_class": "x08-Table-Column-Head-3-First",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "Problem phase",
+      "text": "Problem phase"
+    },
+    {
+      "id": "b1-063",
+      "tag": "p",
+      "css_class": "x08-Table-Hang",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "<b>1. Cue:</b> You wake up.",
+      "text": "1. Cue: You wake up."
+    },
+    {
+      "id": "b1-064",
+      "tag": "p",
+      "css_class": "x08-Table-Hang",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "<b>2. Craving:</b> You want to feel alert.",
+      "text": "2. Craving: You want to feel alert."
+    },
+    {
+      "id": "b1-065",
+      "tag": "p",
+      "css_class": "x08-Table-Column-Head-3",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "Solution phase",
+      "text": "Solution phase"
+    },
+    {
+      "id": "b1-066",
+      "tag": "p",
+      "css_class": "x08-Table-Hang",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "<b>3. Response:</b> You drink a cup of coffee.",
+      "text": "3. Response: You drink a cup of coffee."
+    },
+    {
+      "id": "b1-067",
+      "tag": "p",
+      "css_class": "x08-Table-Hang",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "<b>4. Reward:</b> You satisfy your craving to feel alert. Drinking coffee becomes associated with waking up.",
+      "text": "4. Reward: You satisfy your craving to feel alert. Drinking coffee becomes associated with waking up."
+    },
+    {
+      "id": "b1-068",
+      "tag": "p",
+      "css_class": "x08-Table-Column-Head-3-First",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "Problem phase",
+      "text": "Problem phase"
+    },
+    {
+      "id": "b1-069",
+      "tag": "p",
+      "css_class": "x08-Table-Hang",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "<b>1. Cue:</b> You smell a doughnut shop as you walk down the street near your office.",
+      "text": "1. Cue: You smell a doughnut shop as you walk down the street near your office."
+    },
+    {
+      "id": "b1-070",
+      "tag": "p",
+      "css_class": "x08-Table-Hang",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "<b>2. Craving:</b> You begin to crave a doughnut.",
+      "text": "2. Craving: You begin to crave a doughnut."
+    },
+    {
+      "id": "b1-071",
+      "tag": "p",
+      "css_class": "x08-Table-Column-Head-3",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "Solution phase",
+      "text": "Solution phase"
+    },
+    {
+      "id": "b1-072",
+      "tag": "p",
+      "css_class": "x08-Table-Hang",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "<b>3. Response:</b> You buy a doughnut and eat it.",
+      "text": "3. Response: You buy a doughnut and eat it."
+    },
+    {
+      "id": "b1-073",
+      "tag": "p",
+      "css_class": "x08-Table-Hang",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "<b>4. Reward:</b> You satisfy your craving to eat a doughnut. Buying a doughnut becomes associated with walking down the street near your office.",
+      "text": "4. Reward: You satisfy your craving to eat a doughnut. Buying a doughnut becomes associated with walking down the street near your office."
+    },
+    {
+      "id": "b1-074",
+      "tag": "p",
+      "css_class": "x08-Table-Column-Head-3-First",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "Problem phase",
+      "text": "Problem phase"
+    },
+    {
+      "id": "b1-075",
+      "tag": "p",
+      "css_class": "x08-Table-Hang",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "<b>1. Cue:</b> You hit a stumbling block on a project at work.",
+      "text": "1. Cue: You hit a stumbling block on a project at work."
+    },
+    {
+      "id": "b1-076",
+      "tag": "p",
+      "css_class": "x08-Table-Hang",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "<b>2. Craving:</b> You feel stuck and want to relieve your frustration.",
+      "text": "2. Craving: You feel stuck and want to relieve your frustration."
+    },
+    {
+      "id": "b1-077",
+      "tag": "p",
+      "css_class": "x08-Table-Column-Head-3",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "Solution phase",
+      "text": "Solution phase"
+    },
+    {
+      "id": "b1-078",
+      "tag": "p",
+      "css_class": "x08-Table-Hang",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "<b>3. Response:</b> You pull out your phone and check social media.",
+      "text": "3. Response: You pull out your phone and check social media."
+    },
+    {
+      "id": "b1-079",
+      "tag": "p",
+      "css_class": "x08-Table-Hang",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "<b>4. Reward:</b> You satisfy your craving to feel relieved. Checking social media becomes associated with feeling stalled at work.",
+      "text": "4. Reward: You satisfy your craving to feel relieved. Checking social media becomes associated with feeling stalled at work."
+    },
+    {
+      "id": "b1-080",
+      "tag": "p",
+      "css_class": "x08-Table-Column-Head-3-First",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "Problem phase",
+      "text": "Problem phase"
+    },
+    {
+      "id": "b1-081",
+      "tag": "p",
+      "css_class": "x08-Table-Hang",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "<b>1. Cue:</b> You walk into a dark room.",
+      "text": "1. Cue: You walk into a dark room."
+    },
+    {
+      "id": "b1-082",
+      "tag": "p",
+      "css_class": "x08-Table-Hang",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "<b>2. Craving:</b> You want to be able to see.",
+      "text": "2. Craving: You want to be able to see."
+    },
+    {
+      "id": "b1-083",
+      "tag": "p",
+      "css_class": "x08-Table-Column-Head-3",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "Solution phase",
+      "text": "Solution phase"
+    },
+    {
+      "id": "b1-084",
+      "tag": "p",
+      "css_class": "x08-Table-Hang",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "<b>3. Response:</b> You flip the light switch.",
+      "text": "3. Response: You flip the light switch."
+    },
+    {
+      "id": "b1-085",
+      "tag": "p",
+      "css_class": "x08-Table-Hang-Last",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "<b>4. Reward:</b> You satisfy your craving to see. Turning on the light switch becomes associated with being in a dark room.",
+      "text": "4. Reward: You satisfy your craving to see. Turning on the light switch becomes associated with being in a dark room."
+    },
+    {
+      "id": "b1-086",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "By the time we become adults, we rarely notice the habits that are running our lives. Most of us never give a second thought to the fact that we tie the same shoe first each morning, or unplug the toaster after each use, or always change into comfortable clothes after getting home from work. After decades of mental programming, we automatically slip into these patterns of thinking and acting.",
+      "text": "By the time we become adults, we rarely notice the habits that are running our lives. Most of us never give a second thought to the fact that we tie the same shoe first each morning, or unplug the toaster after each use, or always change into comfortable clothes after getting home from work. After decades of mental programming, we automatically slip into these patterns of thinking and acting."
+    },
+    {
+      "id": "b1-087",
+      "tag": "h3",
+      "css_class": "x05-Head-A",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "THE FOUR LAWS OF BEHAVIOR CHANGE",
+      "text": "THE FOUR LAWS OF BEHAVIOR CHANGE"
+    },
+    {
+      "id": "b1-088",
+      "tag": "p",
+      "css_class": "x04-Body-Text-FL",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "In the following chapters, we will see time and again how the four stages of cue, craving, response, and reward influence nearly everything we do each day. But before we do that, we need to transform these four steps into a practical framework that we can use to design good habits and eliminate bad ones.",
+      "text": "In the following chapters, we will see time and again how the four stages of cue, craving, response, and reward influence nearly everything we do each day. But before we do that, we need to transform these four steps into a practical framework that we can use to design good habits and eliminate bad ones."
+    },
+    {
+      "id": "b1-089",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "I refer to this framework as the <i>Four Laws of Behavior Change</i>, and it provides a simple set of rules for creating good habits and breaking bad ones. You can think of each law as a lever that influences human behavior. When the levers are in the right positions, creating good habits is effortless. When they are in the wrong positions, it is nearly impossible.",
+      "text": "I refer to this framework as the Four Laws of Behavior Change, and it provides a simple set of rules for creating good habits and breaking bad ones. You can think of each law as a lever that influences human behavior. When the levers are in the right positions, creating good habits is effortless. When they are in the wrong positions, it is nearly impossible."
+    },
+    {
+      "id": "b1-090",
+      "tag": "p",
+      "css_class": "x08-Table-Column-Head-3-First",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "How to Create a Good Habit",
+      "text": "How to Create a Good Habit"
+    },
+    {
+      "id": "b1-091",
+      "tag": "p",
+      "css_class": "x08-Table-Hang",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "<b>The 1st law (Cue):</b> Make it obvious.",
+      "text": "The 1st law (Cue): Make it obvious."
+    },
+    {
+      "id": "b1-092",
+      "tag": "p",
+      "css_class": "x08-Table-Hang",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "<b>The 2nd law (Craving):</b> Make it attractive.",
+      "text": "The 2nd law (Craving): Make it attractive."
+    },
+    {
+      "id": "b1-093",
+      "tag": "p",
+      "css_class": "x08-Table-Hang",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "<b>The 3rd law (Response):</b> Make it easy.",
+      "text": "The 3rd law (Response): Make it easy."
+    },
+    {
+      "id": "b1-094",
+      "tag": "p",
+      "css_class": "x08-Table-Hang-Last",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "<b>The 4th law (Reward):</b> Make it satisfying.",
+      "text": "The 4th law (Reward): Make it satisfying."
+    },
+    {
+      "id": "b1-095",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "We can invert these laws to learn how to break a bad habit.",
+      "text": "We can invert these laws to learn how to break a bad habit."
+    },
+    {
+      "id": "b1-096",
+      "tag": "p",
+      "css_class": "x08-Table-Column-Head-3-First",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "How to Break a Bad Habit",
+      "text": "How to Break a Bad Habit"
+    },
+    {
+      "id": "b1-097",
+      "tag": "p",
+      "css_class": "x08-Table-Hang",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "<b>Inversion of the 1st law (Cue):</b> Make it invisible.",
+      "text": "Inversion of the 1st law (Cue): Make it invisible."
+    },
+    {
+      "id": "b1-098",
+      "tag": "p",
+      "css_class": "x08-Table-Hang",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "<b>Inversion of the 2nd law (Craving):</b> Make it unattractive.",
+      "text": "Inversion of the 2nd law (Craving): Make it unattractive."
+    },
+    {
+      "id": "b1-099",
+      "tag": "p",
+      "css_class": "x08-Table-Hang",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "<b>Inversion of the 3rd law (Response):</b> Make it difficult.",
+      "text": "Inversion of the 3rd law (Response): Make it difficult."
+    },
+    {
+      "id": "b1-100",
+      "tag": "p",
+      "css_class": "x08-Table-Hang-Last",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "<b>Inversion of the 4th law (Reward):</b> Make it unsatisfying.",
+      "text": "Inversion of the 4th law (Reward): Make it unsatisfying."
+    },
+    {
+      "id": "b1-101",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "It would be irresponsible for me to claim that these four laws are an exhaustive framework for changing <i>any</i> human behavior, but I think they’re close. As you will soon see, the Four Laws of Behavior Change apply to nearly every field, from sports to politics, art to medicine, comedy to management. These laws can be used no matter what challenge you are facing. There is no need for completely different strategies for each habit.",
+      "text": "It would be irresponsible for me to claim that these four laws are an exhaustive framework for changing any human behavior, but I think they’re close. As you will soon see, the Four Laws of Behavior Change apply to nearly every field, from sports to politics, art to medicine, comedy to management. These laws can be used no matter what challenge you are facing. There is no need for completely different strategies for each habit."
+    },
+    {
+      "id": "b1-102",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "Whenever you want to change your behavior, you can simply ask yourself:",
+      "text": "Whenever you want to change your behavior, you can simply ask yourself:"
+    },
+    {
+      "id": "b1-103",
+      "tag": "p",
+      "css_class": "x07-List-Numbered-First",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "How can I make it obvious?",
+      "text": "How can I make it obvious?"
+    },
+    {
+      "id": "b1-104",
+      "tag": "p",
+      "css_class": "x07-List-Numbered",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "How can I make it attractive?",
+      "text": "How can I make it attractive?"
+    },
+    {
+      "id": "b1-105",
+      "tag": "p",
+      "css_class": "x07-List-Numbered",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "How can I make it easy?",
+      "text": "How can I make it easy?"
+    },
+    {
+      "id": "b1-106",
+      "tag": "p",
+      "css_class": "x07-List-Numbered-Last",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "How can I make it satisfying?",
+      "text": "How can I make it satisfying?"
+    },
+    {
+      "id": "b1-107",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "If you have ever wondered, “Why don’t I do what I say I’m going to do? Why don’t I lose the weight or stop smoking or save for retirement or start that side business? Why do I say something is important but never seem to make time for it?” The answers to those questions can be found somewhere in these four laws. The key to creating good habits and breaking bad ones is to understand these fundamental laws and how to alter them to your specifications. Every goal is doomed to fail if it goes against the grain of human nature.",
+      "text": "If you have ever wondered, “Why don’t I do what I say I’m going to do? Why don’t I lose the weight or stop smoking or save for retirement or start that side business? Why do I say something is important but never seem to make time for it?” The answers to those questions can be found somewhere in these four laws. The key to creating good habits and breaking bad ones is to understand these fundamental laws and how to alter them to your specifications. Every goal is doomed to fail if it goes against the grain of human nature."
+    },
+    {
+      "id": "b1-108",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "Your habits are shaped by the systems in your life. In the chapters that follow, we will discuss these laws one by one and show how you can use them to create a system in which good habits emerge naturally and bad habits wither away.",
+      "text": "Your habits are shaped by the systems in your life. In the chapters that follow, we will discuss these laws one by one and show how you can use them to create a system in which good habits emerge naturally and bad habits wither away."
+    },
+    {
+      "id": "b1-109",
+      "tag": "p",
+      "css_class": "x06-Chapter-Summary-Head",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "Chapter Summary",
+      "text": "Chapter Summary"
+    },
+    {
+      "id": "b1-110",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "A habit is a behavior that has been repeated enough times to become automatic.",
+      "text": "A habit is a behavior that has been repeated enough times to become automatic."
+    },
+    {
+      "id": "b1-111",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "The ultimate purpose of habits is to solve the problems of life with as little energy and effort as possible.",
+      "text": "The ultimate purpose of habits is to solve the problems of life with as little energy and effort as possible."
+    },
+    {
+      "id": "b1-112",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "Any habit can be broken down into a feedback loop that involves four steps: cue, craving, response, and reward.",
+      "text": "Any habit can be broken down into a feedback loop that involves four steps: cue, craving, response, and reward."
+    },
+    {
+      "id": "b1-113",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted-Last",
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "The Four Laws of Behavior Change are a simple set of rules we can use to build better habits. They are (1) make it obvious, (2) make it attractive, (3) make it easy, and (4) make it satisfying.",
+      "text": "The Four Laws of Behavior Change are a simple set of rules we can use to build better habits. They are (1) make it obvious, (2) make it attractive, (3) make it easy, and (4) make it satisfying."
+    },
+    {
+      "id": "n1-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"10_3_How_to_Build_Better.xhtml#EndnotePhraseInText32\"><b>Edward Thorndike conducted an experiment</b></a><b>: </b>Peter Gray, <i>Psychology</i>, 6th ed. (New York: Worth, 2011), 108–109.",
+      "text": "Edward Thorndike conducted an experiment: Peter Gray, Psychology, 6th ed. (New York: Worth, 2011), 108–109."
+    },
+    {
+      "id": "n2-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"10_3_How_to_Build_Better.xhtml#EndnotePhraseInText33\"><b>“by some simple act, such as pulling at a loop of cord”</b></a><b>:</b> Edward L. Thorndike, “Animal Intelligence: An Experimental Study of the Associative Processes in Animals,” <i>Psychological Review: Monograph Supplements</i> 2, no. 4 (1898), doi:10.1037/h0092987.",
+      "text": "“by some simple act, such as pulling at a loop of cord”: Edward L. Thorndike, “Animal Intelligence: An Experimental Study of the Associative Processes in Animals,” Psychological Review: Monograph Supplements 2, no. 4 (1898), doi:10.1037/h0092987."
+    },
+    {
+      "id": "n3-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"10_3_How_to_Build_Better.xhtml#EndnotePhraseInText34\"><b>“behaviors followed by satisfying consequences”</b></a><b>:</b> This is an abbreviated version of the original quote from Thorndike, which reads: “responses that produce a satisfying effect in a particular situation become more likely to occur again in that situation, and responses that produce a discomforting effect become less likely to occur again in that situation.” For more, see Peter Gray, <i>Psychology</i>, 6th ed. (New York: Worth, 2011), 108–109.",
+      "text": "“behaviors followed by satisfying consequences”: This is an abbreviated version of the original quote from Thorndike, which reads: “responses that produce a satisfying effect in a particular situation become more likely to occur again in that situation, and responses that produce a discomforting effect become less likely to occur again in that situation.” For more, see Peter Gray, Psychology, 6th ed. (New York: Worth, 2011), 108–109."
+    },
+    {
+      "id": "n4-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"10_3_How_to_Build_Better.xhtml#EndnotePhraseInText35\"><b>Neurological activity in the brain is high</b></a><b>:</b> Charles Duhigg, <i>The Power of Habit: Why We Do What We Do in Life and Business</i> (New York: Random House, 2014), 15; Ann M. Graybiel, “Network-Level Neuroplasticity in Cortico-Basal Ganglia Pathways,” <i>Parkinsonism and Related Disorders</i> 10, no. 5 (2004), doi:10.1016/j.parkreldis.2004.03.007.",
+      "text": "Neurological activity in the brain is high: Charles Duhigg, The Power of Habit: Why We Do What We Do in Life and Business (New York: Random House, 2014), 15; Ann M. Graybiel, “Network-Level Neuroplasticity in Cortico-Basal Ganglia Pathways,” Parkinsonism and Related Disorders 10, no. 5 (2004), doi:10.1016/j.parkreldis.2004.03.007."
+    },
+    {
+      "id": "n5-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"10_3_How_to_Build_Better.xhtml#EndnotePhraseInText36\"><b>“Habits are, simply, reliable solutions”</b></a><b>:</b> Jason Hreha, “Why Our Conscious Minds Are Suckers for Novelty,” <i>Revue</i>, <a href=\"https://www.getrevue.co/profile/jason/issues/why-our-conscious-minds-are-suckers-for-novelty-54131\">https://www.getrevue.co/profile/jason/issues/why-our-conscious-minds-are-suckers-for-novelty-54131</a>, accessed June 8, 2018.",
+      "text": "“Habits are, simply, reliable solutions”: Jason Hreha, “Why Our Conscious Minds Are Suckers for Novelty,” Revue, https://www.getrevue.co/profile/jason/issues/why-our-conscious-minds-are-suckers-for-novelty-54131, accessed June 8, 2018."
+    },
+    {
+      "id": "n6-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"10_3_How_to_Build_Better.xhtml#EndnotePhraseInText37\"><b>As habits are created</b></a><b>: </b>John R. Anderson, “Acquisition of Cognitive Skill,” <i>Psychological Review</i> 89, no. 4 (1982), doi:10.1037/0033–295X.89.4.369.",
+      "text": "As habits are created: John R. Anderson, “Acquisition of Cognitive Skill,” Psychological Review 89, no. 4 (1982), doi:10.1037/0033–295X.89.4.369."
+    },
+    {
+      "id": "n7-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"10_3_How_to_Build_Better.xhtml#EndnotePhraseInText38\"><b>the brain remembers the past</b></a><b>: </b>Shahram Heshmat, “Why Do We Remember Certain Things, But Forget Others,” <i>Psychology Today</i>, October 8, 2015, <a href=\"https://www.psychologytoday.com/us/blog/science-choice/201510/why-do-we-remember-certain-things-forget-others\">https://www.psychologytoday.com/us/blog/science-choice/201510/why-do-we-remember-certain-things-forget-others</a>.",
+      "text": "the brain remembers the past: Shahram Heshmat, “Why Do We Remember Certain Things, But Forget Others,” Psychology Today, October 8, 2015, https://www.psychologytoday.com/us/blog/science-choice/201510/why-do-we-remember-certain-things-forget-others."
+    },
+    {
+      "id": "n8-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"10_3_How_to_Build_Better.xhtml#EndnotePhraseInText39\"><b>the conscious mind is the bottleneck</b></a><b>: </b>William H. Gladstones, Michael A. Regan, and Robert B. Lee, “Division of Attention: The Single-Channel Hypothesis Revisited,” <i>Quarterly Journal of Experimental Psychology Section A</i> 41, no. 1 (1989), doi:10.1080/14640748908402350.",
+      "text": "the conscious mind is the bottleneck: William H. Gladstones, Michael A. Regan, and Robert B. Lee, “Division of Attention: The Single-Channel Hypothesis Revisited,” Quarterly Journal of Experimental Psychology Section A 41, no. 1 (1989), doi:10.1080/14640748908402350."
+    },
+    {
+      "id": "n9-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"10_3_How_to_Build_Better.xhtml#EndnotePhraseInText40\"><b>the conscious mind likes to pawn off tasks</b></a><b>:</b> Daniel Kahneman, <i>Thinking, Fast and Slow</i> (New York: Farrar, Straus and Giroux, 2015).",
+      "text": "the conscious mind likes to pawn off tasks: Daniel Kahneman, Thinking, Fast and Slow (New York: Farrar, Straus and Giroux, 2015)."
+    },
+    {
+      "id": "n10-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"10_3_How_to_Build_Better.xhtml#EndnotePhraseInText41\"><b>Habits reduce cognitive load</b></a><b>:</b> John R. Anderson, “Acquisition of Cognitive Skill,” <i>Psychological Review</i> 89, no. 4 (1982), doi:10.1037/0033–295X.89.4.369.",
+      "text": "Habits reduce cognitive load: John R. Anderson, “Acquisition of Cognitive Skill,” Psychological Review 89, no. 4 (1982), doi:10.1037/0033–295X.89.4.369."
+    },
+    {
+      "id": "n11-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"10_3_How_to_Build_Better.xhtml#EndnotePhraseInText42\"><b>Feelings of pleasure and disappointment</b></a><b>: </b>Antonio R. Damasio, <i>The Strange Order of Things: Life, Feeling, and the Making of Cultures</i> (New York: Pantheon Books, 2018); Lisa Feldman Barrett, <i>How Emotions Are Made</i> (London: Pan Books, 2018).",
+      "text": "Feelings of pleasure and disappointment: Antonio R. Damasio, The Strange Order of Things: Life, Feeling, and the Making of Cultures (New York: Pantheon Books, 2018); Lisa Feldman Barrett, How Emotions Are Made (London: Pan Books, 2018)."
+    },
+    {
+      "id": "f1-001",
+      "tag": "p",
+      "css_class": "xFootnote-Text",
+      "source_file": "OEBPS/xhtml/47_Footnote.xhtml",
+      "html": "<a href=\"10_3_How_to_Build_Better.xhtml#footnote-006-backlink\">*</a> Readers of<i> The Power of Habit</i> by Charles Duhigg will recognize these terms. Duhigg wrote a great book and my intention is to pick up where he left off by integrating these stages into four simple laws you can apply to build better habits in life and work.",
+      "text": "* Readers of The Power of Habit by Charles Duhigg will recognize these terms. Duhigg wrote a great book and my intention is to pick up where he left off by integrating these stages into four simple laws you can apply to build better habits in life and work."
+    },
+    {
+      "id": "f2-001",
+      "tag": "p",
+      "css_class": "xFootnote-Text",
+      "source_file": "OEBPS/xhtml/48_Footnote.xhtml",
+      "html": "<a href=\"10_3_How_to_Build_Better.xhtml#footnote-005-backlink\">*</a> Charles Duhigg and Nir Eyal deserve special recognition for their influence on this image. This representation of the habit loop is a combination of language that was popularized by Duhigg’s book, <i>The Power of Habit</i>, and a design that was popularized by Eyal’s book, <i>Hooked</i>.",
+      "text": "* Charles Duhigg and Nir Eyal deserve special recognition for their influence on this image. This representation of the habit loop is a combination of language that was popularized by Duhigg’s book, The Power of Habit, and a design that was popularized by Eyal’s book, Hooked."
+    }
+  ],
+  "body": [
+    {
+      "source_file": "OEBPS/xhtml/10_3_How_to_Build_Better.xhtml",
+      "html": "<body id=\"x9780735211308_EPUB-8\" lang=\"en-US\">\n\t\t<div class=\"w100\">\n\t\t\t<img alt=\"\" class=\"w100\" src=\"../images/Revised_dots.jpg\">\n\t\t</div>\n\t\t<h2 class=\"x03-Chapter-Number\" id=\"_idParaDest-13\" data-block-id=\"b1-001\"><span id=\"page_43\" role=\"doc-pagebreak\" title=\"43\" data-epub-type=\"pagebreak\"></span>3</h2>\n\t\t<h2 class=\"x03-Chapter-Title\" id=\"_idParaDest-14\" data-block-id=\"b1-002\">How to Build Better Habits in 4 Simple Steps</h2>\n\t\t<p class=\"x03-CO-Body-Text\" data-block-id=\"b1-003\">I<span class=\"RunIn\">N 1898</span>, <span class=\"RunIn\">A </span>psychologist named <span id=\"EndnotePhraseInText32\"></span>Edward Thorndike conducted an experiment that would lay the foundation for our understanding of how habits form and the rules that guide our behavior. Thorndike was interested in studying the behavior of animals, and he started by working with cats.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-004\">He would place each cat inside a device known as a puzzle box. The box was designed so that the cat could escape through a door “<span id=\"EndnotePhraseInText33\"></span>by some simple act, such as pulling at a loop of cord, pressing a lever, or stepping on a platform.” For example, one box contained a lever that, when pressed, would open a door on the side of the box. Once the door had been opened, the cat could dart out and run over to a bowl of food.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-005\">Most cats wanted to escape as soon as they were placed inside the box. They would poke their nose into the corners, stick their paws through openings, and claw at loose objects. After a few minutes of exploration, the cats would happen to press the magical lever, the door would open, and they would escape.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-006\">Thorndike tracked the behavior of each cat across many trials. In <span id=\"page_44\" role=\"doc-pagebreak\" title=\"44\" data-epub-type=\"pagebreak\"></span>the beginning, the animals moved around the box at random. But as soon as the lever had been pressed and the door opened, the process of learning began. Gradually, each cat learned to associate the action of pressing the lever with the reward of escaping the box and getting to the food.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-007\">After twenty to thirty trials, this behavior became so automatic and habitual that the cat could escape within a few seconds. For example, Thorndike noted, “Cat 12 took the following times to perform the act. 160 seconds, 30 seconds, 90 seconds, 60, 15, 28, 20, 30, 22, 11, 15, 20, 12, 10, 14, 10, 8, 8, 5, 10, 8, 6, 6, 7.”</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-008\">During the first three trials, the cat escaped in an average of 1.5 minutes. During the last three trials, it escaped in an average of 6.3 seconds. With practice, each cat made fewer errors and their actions became quicker and more automatic. Rather than repeat the same mistakes, the cat began to cut straight to the solution.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-009\">From his studies, Thorndike described the learning process by stating, “<span id=\"EndnotePhraseInText34\"></span>behaviors followed by satisfying consequences tend to be repeated and those that produce unpleasant consequences are less likely to be repeated.” His work provides the perfect starting point for discussing how habits form in our own lives. It also provides answers to some fundamental questions like: What are habits? And why does the brain bother building them at all?</p>\n\t\t<h3 class=\"x05-Head-A\" data-block-id=\"b1-010\">WHY YOUR BRAIN BUILDS HABITS</h3>\n\t\t<p class=\"x04-Body-Text-FL\" data-block-id=\"b1-011\">A habit is a behavior that has been repeated enough times to become automatic. The process of habit formation begins with trial and error. Whenever you encounter a new situation in life, your brain has to make a decision. <i>How do I respond to this?</i> The first time you come across a problem, you’re not sure how to solve it. Like Thorndike’s cat, you’re just trying things out to see what works.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-012\"><span id=\"page_45\" role=\"doc-pagebreak\" title=\"45\" data-epub-type=\"pagebreak\"></span><span id=\"EndnotePhraseInText35\"></span>Neurological activity in the brain is high during this period. You are carefully analyzing the situation and making conscious decisions about how to act. You’re taking in tons of new information and trying to make sense of it all. The brain is busy learning the most effective course of action.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-013\">Occasionally, like a cat pressing on a lever, you stumble across a solution. You’re feeling anxious, and you discover that going for a run calms you down. You’re mentally exhausted from a long day of work, and you learn that playing video games relaxes you. You’re exploring, exploring, exploring, and then—BAM—a reward.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-014\">After you stumble upon an unexpected reward, you alter your strategy for next time. Your brain immediately begins to catalog the events that preceded the reward. <i>Wait a minute—that felt good. What did I do right before that?</i></p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-015\">This is the feedback loop behind all human behavior: try, fail, learn, try differently. With practice, the useless movements fade away and the useful actions get reinforced. That’s a habit forming.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-016\">Whenever you face a problem repeatedly, your brain begins to automate the process of solving it. Your habits are just a series of automatic solutions that solve the problems and stresses you face regularly. As behavioral scientist Jason Hreha writes, “<span id=\"EndnotePhraseInText36\"></span>Habits are, simply, reliable solutions to recurring problems in our environment.”</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-017\"><span id=\"EndnotePhraseInText37\"></span>As habits are created, the level of activity in the brain <i>decreases</i>. You learn to lock in on the cues that predict success and tune out everything else. When a similar situation arises in the future, you know exactly what to look for. There is no longer a need to analyze every angle of a situation. Your brain skips the process of trial and error and creates a mental rule: if this, then that. These cognitive scripts can be followed automatically whenever the situation is appropriate. Now, whenever you feel stressed, you get the itch to run. As soon as you walk in the door from work, you grab the video game controller. A <span id=\"page_46\" role=\"doc-pagebreak\" title=\"46\" data-epub-type=\"pagebreak\"></span>choice that once required effort is now automatic. A habit has been created.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-018\">Habits are mental shortcuts learned from experience. In a sense, a habit is just a memory of the steps you previously followed to solve a problem in the past. Whenever the conditions are right, you can draw on this memory and automatically apply the same solution. A major reason <span id=\"EndnotePhraseInText38\"></span>the brain remembers the past is to better predict what will work in the future.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-019\">Habit formation is incredibly useful because <span id=\"EndnotePhraseInText39\"></span>the conscious mind is the bottleneck of the brain. It can only pay attention to one problem at a time. As a result, your brain is always working to preserve your conscious attention for whatever task is most essential. Whenever possible, <span id=\"EndnotePhraseInText40\"></span>the conscious mind likes to pawn off tasks to the nonconscious mind to do automatically. This is precisely what happens when a habit is formed. <span id=\"EndnotePhraseInText41\"></span>Habits reduce cognitive load and free up mental capacity, so you can allocate your attention to other tasks.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-020\">Despite their efficiency, some people still wonder about the benefits of habits. The argument goes like this: “Will habits make my life dull? I don’t want to pigeonhole myself into a lifestyle I don’t enjoy. Doesn’t so much routine take away the vibrancy and spontaneity of life?” Hardly. Such questions set up a false dichotomy. They make you think that you have to choose between building habits and attaining freedom. In reality, the two complement each other.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-021\">Habits do not restrict freedom. They create it. In fact, the people who don’t have their habits handled are often the ones with the <i>least</i> amount of freedom. Without good financial habits, you will always be struggling for the next dollar. Without good health habits, you will always seem to be short on energy. Without good learning habits, you will always feel like you’re behind the curve. If you’re always being forced to make decisions about simple tasks—when should I work out, where do <span id=\"page_47\" role=\"doc-pagebreak\" title=\"47\" data-epub-type=\"pagebreak\"></span>I go to write, when do I pay the bills—then you have less time for freedom. It’s only by making the fundamentals of life easier that you can create the mental space needed for free thinking and creativity.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-022\">Conversely, when you have your habits dialed in and the basics of life are handled and done, your mind is free to focus on new challenges and master the next set of problems. Building habits in the present allows you to do more of what you want in the future.</p>\n\t\t<h3 class=\"x05-Head-A\" data-block-id=\"b1-023\">THE SCIENCE OF HOW HABITS WORK</h3>\n\t\t<p class=\"x04-Body-Text-FL\" data-block-id=\"b1-024\">The process of building a habit can be divided into four simple steps: cue, craving, response, and reward.<span id=\"footnote-006-backlink\"><a href=\"47_Footnote.xhtml#footnote_1\" role=\"doc-noteref\" data-epub-type=\"noteref\">*</a></span> Breaking it down into these fundamental parts can help us understand what a habit is, how it works, and how to improve it.</p>\n\t\t<figure>\n\t\t\t<div class=\"w80c\">\n\t\t\t\t<img alt=\"\" class=\"w100\" src=\"../images/005_FourStages.jpg\">\n\t\t\t</div>\n\t\t\t<figcaption>\n\t\t\t\t<p class=\"x12-Caption\" data-block-id=\"b1-025\">FIGURE 5: All habits proceed through four stages in the same order: cue, craving, response, and reward.</p>\n\t\t\t</figcaption>\n\t\t</figure>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-026\">This four-step pattern is the backbone of every habit, and your brain runs through these steps in the same order each time.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-027\">First, there is the cue. The cue triggers your brain to initiate a <span id=\"page_48\" role=\"doc-pagebreak\" title=\"48\" data-epub-type=\"pagebreak\"></span>behavior. It is a bit of information that predicts a reward. Our prehistoric ancestors were paying attention to cues that signaled the location of primary rewards like food, water, and sex. Today, we spend most of our time learning cues that predict secondary rewards like money and fame, power and status, praise and approval, love and friendship, or a sense of personal satisfaction. (Of course, these pursuits also indirectly improve our odds of survival and reproduction, which is the deeper motive behind everything we do.)</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-028\">Your mind is continuously analyzing your internal and external environment for hints of where rewards are located. Because the cue is the first indication that we’re close to a reward, it naturally leads to a craving.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-029\">Cravings are the second step, and they are the motivational force behind every habit. Without some level of motivation or desire—without craving a change—we have no reason to act. What you crave is not the habit itself but the change in state it delivers. You do not crave smoking a cigarette, you crave the feeling of relief it provides. You are not motivated by brushing your teeth but rather by the feeling of a clean mouth. You do not want to turn on the television, you want to be entertained. Every craving is linked to a desire to change your internal state. This is an important point that we will discuss in detail later.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-030\">Cravings differ from person to person. In theory, any piece of information could trigger a craving, but in practice, people are not motivated by the same cues. For a gambler, the sound of slot machines can be a potent trigger that sparks an intense wave of desire. For someone who rarely gambles, the jingles and chimes of the casino are just background noise. Cues are meaningless until they are interpreted. The thoughts, feelings, and emotions of the observer are what transform a cue into a craving.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-031\">The third step is the response. The response is the actual habit you perform, which can take the form of a thought or an action. Whether <span id=\"page_49\" role=\"doc-pagebreak\" title=\"49\" data-epub-type=\"pagebreak\"></span>a response occurs depends on how motivated you are and how much friction is associated with the behavior. If a particular action requires more physical or mental effort than you are willing to expend, then you won’t do it. Your response also depends on your ability. It sounds simple, but a habit can occur only if you are capable of doing it. If you want to dunk a basketball but can’t jump high enough to reach the hoop, well, you’re out of luck.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-032\">Finally, the response delivers a reward. Rewards are the end goal of every habit. The cue is about noticing the reward. The craving is about wanting the reward. The response is about obtaining the reward. We chase rewards because they serve two purposes: (1) they satisfy us and (2) they teach us.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-033\">The first purpose of rewards is to <i>satisfy your craving</i>. Yes, rewards provide benefits on their own. Food and water deliver the energy you need to survive. Getting a promotion brings more money and respect. Getting in shape improves your health and your dating prospects. But the more immediate benefit is that rewards satisfy your craving to eat or to gain status or to win approval. At least for a moment, rewards deliver contentment and relief from craving.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-034\">Second, rewards teach us which actions are worth remembering in the future. Your brain is a reward detector. As you go about your life, your sensory nervous system is continuously monitoring which actions satisfy your desires and deliver pleasure. <span id=\"EndnotePhraseInText42\"></span>Feelings of pleasure and disappointment are part of the feedback mechanism that helps your brain distinguish useful actions from useless ones. Rewards close the feedback loop and complete the habit cycle.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-035\">If a behavior is insufficient in any of the four stages, it will not become a habit. Eliminate the cue and your habit will never start. Reduce the craving and you won’t experience enough motivation to act. Make the behavior difficult and you won’t be able to do it. And if the reward fails to satisfy your desire, then you’ll have no reason to do it again in <span id=\"page_50\" role=\"doc-pagebreak\" title=\"50\" data-epub-type=\"pagebreak\"></span>the future. Without the first three steps, a behavior will not occur. Without all four, a behavior will not be repeated.</p>\n\t\t<h3 class=\"x05-Head-A\" data-block-id=\"b1-036\">THE HABIT LOOP</h3>\n\t\t<figure>\n\t\t\t<div class=\"w60c\">\n\t\t\t\t<img alt=\"\" class=\"w100\" src=\"../images/006_HabitLoop.jpg\">\n\t\t\t</div>\n\t\t\t<figcaption>\n\t\t\t\t<p class=\"x12-Caption\" data-block-id=\"b1-037\">FIGURE 6: The four stages of habit are best described as a feedback loop. They form an endless cycle that is running every moment you are alive. This “habit loop” is continually scanning the environment, predicting what will happen next, trying out different responses, and learning from the results.<span id=\"footnote-005-backlink\"><a href=\"48_Footnote.xhtml#footnote_2\" role=\"doc-noteref\" data-epub-type=\"noteref\">*</a></span></p>\n\t\t\t</figcaption>\n\t\t</figure>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-038\">In summary, the cue triggers a craving, which motivates a response, which provides a reward, which satisfies the craving and, ultimately, becomes associated with the cue. Together, these four steps form a neurological feedback loop—cue, craving, response, reward; <span id=\"page_51\" role=\"doc-pagebreak\" title=\"51\" data-epub-type=\"pagebreak\"></span>cue, craving, response, reward—that ultimately allows you to create automatic habits. This cycle is known as the habit loop.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-039\">This four-step process is not something that happens occasionally, but rather it is an endless feedback loop that is running and active during every moment you are alive—even now. The brain is continually scanning the environment, predicting what will happen next, trying out different responses, and learning from the results. The entire process is completed in a split second, and we use it again and again without realizing everything that has been packed into the previous moment.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-040\">We can split these four steps into two phases: the problem phase and the solution phase. The problem phase includes the cue and the craving, and it is when you realize that something needs to change. The solution phase includes the response and the reward, and it is when you take action and achieve the change you desire.</p>\n\t\t<div class=\"table\">\n\t\t\t<p class=\"x08-Table-Column-Head-3-First\" data-block-id=\"b1-041\">Problem phase</p>\n\t\t\t<p class=\"x08-Table-Hang\" data-block-id=\"b1-042\"><b>1. Cue</b></p>\n\t\t\t<p class=\"x08-Table-Hang\" data-block-id=\"b1-043\"><b>2. Craving</b></p>\n\t\t\t<p class=\"x08-Table-Column-Head-3\" data-block-id=\"b1-044\">Solution phase</p>\n\t\t\t<p class=\"x08-Table-Hang\" data-block-id=\"b1-045\"><b>3. Response</b></p>\n\t\t\t<p class=\"x08-Table-Hang-Last\" data-block-id=\"b1-046\"><b>4. Reward</b></p>\n\t\t</div>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-047\">All behavior is driven by the desire to solve a problem. Sometimes the problem is that you notice something good and you want to obtain it. Sometimes the problem is that you are experiencing pain and you want to relieve it. Either way, the purpose of every habit is to solve the problems you face.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-048\">In the table on the following page, you can see a few examples of what this looks like in real life.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-049\">Imagine walking into a dark room and flipping on the light switch. You have performed this simple habit so many times that it occurs without thinking. You proceed through all four stages in the fraction of a second. The urge to act strikes you without thinking.</p>\n\t\t<div class=\"table\">\n\t\t\t<p class=\"x08-Table-Column-Head-3-First\" data-block-id=\"b1-050\"><span id=\"page_52\" role=\"doc-pagebreak\" title=\"52\" data-epub-type=\"pagebreak\"></span>Problem phase</p>\n\t\t\t<p class=\"x08-Table-Hang\" data-block-id=\"b1-051\"><b>1. Cue:</b> Your phone buzzes with a new text message.</p>\n\t\t\t<p class=\"x08-Table-Hang\" data-block-id=\"b1-052\"><b>2. Craving:</b> You want to learn the contents of the message.</p>\n\t\t\t<p class=\"x08-Table-Column-Head-3\" data-block-id=\"b1-053\">Solution phase</p>\n\t\t\t<p class=\"x08-Table-Hang\" data-block-id=\"b1-054\"><b>3. Response:</b> You grab your phone and read the text.</p>\n\t\t\t<p class=\"x08-Table-Hang\" data-block-id=\"b1-055\"><b>4. Reward:</b> You satisfy your craving to read the message. Grabbing your phone becomes associated with your phone buzzing.</p>\n\t\t</div>\n\t\t<div class=\"table\">\n\t\t\t<p class=\"x08-Table-Column-Head-3-First\" data-block-id=\"b1-056\">Problem phase</p>\n\t\t\t<p class=\"x08-Table-Hang\" data-block-id=\"b1-057\"><b>1. Cue:</b> You are answering emails.</p>\n\t\t\t<p class=\"x08-Table-Hang\" data-block-id=\"b1-058\"><b>2. Craving:</b> You begin to feel stressed and overwhelmed by work. You want to feel in control.</p>\n\t\t\t<p class=\"x08-Table-Column-Head-3\" data-block-id=\"b1-059\">Solution phase</p>\n\t\t\t<p class=\"x08-Table-Hang\" data-block-id=\"b1-060\"><b>3. Response:</b> You bite your nails.</p>\n\t\t\t<p class=\"x08-Table-Hang\" data-block-id=\"b1-061\"><b>4. Reward:</b> You satisfy your craving to reduce stress. Biting your nails becomes associated with answering email.</p>\n\t\t</div>\n\t\t<div class=\"table\">\n\t\t\t<p class=\"x08-Table-Column-Head-3-First\" data-block-id=\"b1-062\">Problem phase</p>\n\t\t\t<p class=\"x08-Table-Hang\" data-block-id=\"b1-063\"><b>1. Cue:</b> You wake up.</p>\n\t\t\t<p class=\"x08-Table-Hang\" data-block-id=\"b1-064\"><b>2. Craving:</b> You want to feel alert.</p>\n\t\t\t<p class=\"x08-Table-Column-Head-3\" data-block-id=\"b1-065\">Solution phase</p>\n\t\t\t<p class=\"x08-Table-Hang\" data-block-id=\"b1-066\"><b>3. Response:</b> You drink a cup of coffee.</p>\n\t\t\t<p class=\"x08-Table-Hang\" data-block-id=\"b1-067\"><b>4. Reward:</b> You satisfy your craving to feel alert. Drinking coffee becomes associated with waking up.</p>\n\t\t</div>\n\t\t<div class=\"table\">\n\t\t\t<p class=\"x08-Table-Column-Head-3-First\" data-block-id=\"b1-068\">Problem phase</p>\n\t\t\t<p class=\"x08-Table-Hang\" data-block-id=\"b1-069\"><b>1. Cue:</b> You smell a doughnut shop as you walk down the street near your office.</p>\n\t\t\t<p class=\"x08-Table-Hang\" data-block-id=\"b1-070\"><b>2. Craving:</b> You begin to crave a doughnut.</p>\n\t\t\t<p class=\"x08-Table-Column-Head-3\" data-block-id=\"b1-071\">Solution phase</p>\n\t\t\t<p class=\"x08-Table-Hang\" data-block-id=\"b1-072\"><b>3. Response:</b> You buy a doughnut and eat it.</p>\n\t\t\t<p class=\"x08-Table-Hang\" data-block-id=\"b1-073\"><b>4. Reward:</b> You satisfy your craving to eat a doughnut. Buying a doughnut becomes associated with walking down the street near your office.</p>\n\t\t</div>\n\t\t<div class=\"table\">\n\t\t\t<p class=\"x08-Table-Column-Head-3-First\" data-block-id=\"b1-074\"><span id=\"page_53\" role=\"doc-pagebreak\" title=\"53\" data-epub-type=\"pagebreak\"></span>Problem phase</p>\n\t\t\t<p class=\"x08-Table-Hang\" data-block-id=\"b1-075\"><b>1. Cue:</b> You hit a stumbling block on a project at work.</p>\n\t\t\t<p class=\"x08-Table-Hang\" data-block-id=\"b1-076\"><b>2. Craving:</b> You feel stuck and want to relieve your frustration.</p>\n\t\t\t<p class=\"x08-Table-Column-Head-3\" data-block-id=\"b1-077\">Solution phase</p>\n\t\t\t<p class=\"x08-Table-Hang\" data-block-id=\"b1-078\"><b>3. Response:</b> You pull out your phone and check social media.</p>\n\t\t\t<p class=\"x08-Table-Hang\" data-block-id=\"b1-079\"><b>4. Reward:</b> You satisfy your craving to feel relieved. Checking social media becomes associated with feeling stalled at work.</p>\n\t\t</div>\n\t\t<div class=\"table\">\n\t\t\t<p class=\"x08-Table-Column-Head-3-First\" data-block-id=\"b1-080\">Problem phase</p>\n\t\t\t<p class=\"x08-Table-Hang\" data-block-id=\"b1-081\"><b>1. Cue:</b> You walk into a dark room.</p>\n\t\t\t<p class=\"x08-Table-Hang\" data-block-id=\"b1-082\"><b>2. Craving:</b> You want to be able to see.</p>\n\t\t\t<p class=\"x08-Table-Column-Head-3\" data-block-id=\"b1-083\">Solution phase</p>\n\t\t\t<p class=\"x08-Table-Hang\" data-block-id=\"b1-084\"><b>3. Response:</b> You flip the light switch.</p>\n\t\t\t<p class=\"x08-Table-Hang-Last\" data-block-id=\"b1-085\"><b>4. Reward:</b> You satisfy your craving to see. Turning on the light switch becomes associated with being in a dark room.</p>\n\t\t</div>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-086\">By the time we become adults, we rarely notice the habits that are running our lives. Most of us never give a second thought to the fact that we tie the same shoe first each morning, or unplug the toaster after each use, or always change into comfortable clothes after getting home from work. After decades of mental programming, we automatically slip into these patterns of thinking and acting.</p>\n\t\t<h3 class=\"x05-Head-A\" data-block-id=\"b1-087\">THE FOUR LAWS OF BEHAVIOR CHANGE</h3>\n\t\t<p class=\"x04-Body-Text-FL\" data-block-id=\"b1-088\">In the following chapters, we will see time and again how the four stages of cue, craving, response, and reward influence nearly everything we do each day. But before we do that, we need to transform these four steps into a practical framework that we can use to design good habits and eliminate bad ones.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-089\">I refer to this framework as the <i>Four Laws of Behavior Change</i>, and it provides a simple set of rules for creating good habits and breaking bad <span id=\"page_54\" role=\"doc-pagebreak\" title=\"54\" data-epub-type=\"pagebreak\"></span>ones. You can think of each law as a lever that influences human behavior. When the levers are in the right positions, creating good habits is effortless. When they are in the wrong positions, it is nearly impossible.</p>\n\t\t<div class=\"table\">\n\t\t\t<p class=\"x08-Table-Column-Head-3-First\" data-block-id=\"b1-090\">How to Create a Good Habit</p>\n\t\t\t<p class=\"x08-Table-Hang\" data-block-id=\"b1-091\"><b>The 1st law (Cue):</b> Make it obvious.</p>\n\t\t\t<p class=\"x08-Table-Hang\" data-block-id=\"b1-092\"><b>The 2nd law (Craving):</b> Make it attractive.</p>\n\t\t\t<p class=\"x08-Table-Hang\" data-block-id=\"b1-093\"><b>The 3rd law (Response):</b> Make it easy.</p>\n\t\t\t<p class=\"x08-Table-Hang-Last\" data-block-id=\"b1-094\"><b>The 4th law (Reward):</b> Make it satisfying.</p>\n\t\t</div>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-095\">We can invert these laws to learn how to break a bad habit.</p>\n\t\t<div class=\"table\">\n\t\t\t<p class=\"x08-Table-Column-Head-3-First\" data-block-id=\"b1-096\">How to Break a Bad Habit</p>\n\t\t\t<p class=\"x08-Table-Hang\" data-block-id=\"b1-097\"><b>Inversion of the 1st law (Cue):</b> Make it invisible.</p>\n\t\t\t<p class=\"x08-Table-Hang\" data-block-id=\"b1-098\"><b>Inversion of the 2nd law (Craving):</b> Make it unattractive.</p>\n\t\t\t<p class=\"x08-Table-Hang\" data-block-id=\"b1-099\"><b>Inversion of the 3rd law (Response):</b> Make it difficult.</p>\n\t\t\t<p class=\"x08-Table-Hang-Last\" data-block-id=\"b1-100\"><b>Inversion of the 4th law (Reward):</b> Make it unsatisfying.</p>\n\t\t</div>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-101\">It would be irresponsible for me to claim that these four laws are an exhaustive framework for changing <i>any</i> human behavior, but I think they’re close. As you will soon see, the Four Laws of Behavior Change apply to nearly every field, from sports to politics, art to medicine, comedy to management. These laws can be used no matter what challenge you are facing. There is no need for completely different strategies for each habit.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-102\">Whenever you want to change your behavior, you can simply ask yourself:</p>\n\t\t<ol>\n\t\t\t<li class=\"x07-List-Numbered-First\">\n\t\t\t\t<p class=\"x07-List-Numbered-First\" data-block-id=\"b1-103\">How can I make it obvious?</p>\n\t\t\t</li>\n\t\t\t<li class=\"x07-List-Numbered\">\n\t\t\t\t<p class=\"x07-List-Numbered\" data-block-id=\"b1-104\">How can I make it attractive?</p>\n\t\t\t</li>\n\t\t\t<li class=\"x07-List-Numbered\">\n\t\t\t\t<p class=\"x07-List-Numbered\" data-block-id=\"b1-105\">How can I make it easy?</p>\n\t\t\t</li>\n\t\t\t<li class=\"x07-List-Numbered-Last\">\n\t\t\t\t<p class=\"x07-List-Numbered-Last\" data-block-id=\"b1-106\">How can I make it satisfying?</p>\n\t\t\t</li>\n\t\t</ol>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-107\"><span id=\"page_55\" role=\"doc-pagebreak\" title=\"55\" data-epub-type=\"pagebreak\"></span>If you have ever wondered, “Why don’t I do what I say I’m going to do? Why don’t I lose the weight or stop smoking or save for retirement or start that side business? Why do I say something is important but never seem to make time for it?” The answers to those questions can be found somewhere in these four laws. The key to creating good habits and breaking bad ones is to understand these fundamental laws and how to alter them to your specifications. Every goal is doomed to fail if it goes against the grain of human nature.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-108\">Your habits are shaped by the systems in your life. In the chapters that follow, we will discuss these laws one by one and show how you can use them to create a system in which good habits emerge naturally and bad habits wither away.</p>\n\t\t<p class=\"x06-Chapter-Summary-Head\" data-block-id=\"b1-109\">Chapter Summary</p>\n\t\t<ul>\n\t\t\t<li class=\"x07-List-Bulleted\">\n\t\t\t\t<p class=\"x07-List-Bulleted\" data-block-id=\"b1-110\">A habit is a behavior that has been repeated enough times to become automatic.</p>\n\t\t\t</li>\n\t\t\t<li class=\"x07-List-Bulleted\">\n\t\t\t\t<p class=\"x07-List-Bulleted\" data-block-id=\"b1-111\">The ultimate purpose of habits is to solve the problems of life with as little energy and effort as possible.</p>\n\t\t\t</li>\n\t\t\t<li class=\"x07-List-Bulleted\">\n\t\t\t\t<p class=\"x07-List-Bulleted\" data-block-id=\"b1-112\">Any habit can be broken down into a feedback loop that involves four steps: cue, craving, response, and reward.</p>\n\t\t\t</li>\n\t\t\t<li class=\"x07-List-Bulleted-Last\">\n\t\t\t\t<p class=\"x07-List-Bulleted-Last\" data-block-id=\"b1-113\">The Four Laws of Behavior Change are a simple set of rules we can use to build better habits. They are (1) make it obvious, (2) make it attractive, (3) make it easy, and (4) make it <span id=\"page_56\" role=\"doc-pagebreak\" title=\"56\" data-epub-type=\"pagebreak\"></span>satisfying.</p>\n\t\t\t</li>\n\t\t</ul>\n\t</body>\n"
+    }
+  ],
+  "endnotes": [
+    "<div><p class=\"x13-BM-Endnotes\" data-block-id=\"n1-001\"><a href=\"10_3_How_to_Build_Better.xhtml#EndnotePhraseInText32\"><b>Edward Thorndike conducted an experiment</b></a><b>: </b>Peter Gray, <i>Psychology</i>, 6th ed. (New York: Worth, 2011), 108–109.</p>\n\t\t</div>",
+    "<div><p class=\"x13-BM-Endnotes\" data-block-id=\"n2-001\"><a href=\"10_3_How_to_Build_Better.xhtml#EndnotePhraseInText33\"><b>“by some simple act, such as pulling at a loop of cord”</b></a><b>:</b> Edward L. Thorndike, “Animal Intelligence: An Experimental Study of the Associative Processes in Animals,” <i>Psychological Review: Monograph Supplements</i> 2, no. 4 (1898), doi:10.1037/h0092987.</p>\n\t\t</div>",
+    "<div><p class=\"x13-BM-Endnotes\" data-block-id=\"n3-001\"><a href=\"10_3_How_to_Build_Better.xhtml#EndnotePhraseInText34\"><b>“behaviors followed by satisfying consequences”</b></a><b>:</b> This is an abbreviated version of the original quote from Thorndike, which reads: “responses that produce a satisfying effect in a particular situation become more likely to occur again in that situation, and responses that produce a discomforting effect become less <span id=\"page_277\" role=\"doc-pagebreak\" title=\"277\" data-epub-type=\"pagebreak\"></span>likely to occur again in that situation.” For more, see Peter Gray, <i>Psychology</i>, 6th ed. (New York: Worth, 2011), 108–109.</p>\n\t\t</div>",
+    "<div><p class=\"x13-BM-Endnotes\" data-block-id=\"n4-001\"><a href=\"10_3_How_to_Build_Better.xhtml#EndnotePhraseInText35\"><b>Neurological activity in the brain is high</b></a><b>:</b> Charles Duhigg, <i>The Power of Habit: Why We Do What We Do in Life and Business</i> (New York: Random House, 2014), 15; Ann M. Graybiel, “Network-Level Neuroplasticity in Cortico-Basal Ganglia Pathways,” <i>Parkinsonism and Related Disorders</i> 10, no. 5 (2004), doi:10.1016/j.parkreldis.2004.03.007.</p>\n\t\t</div>",
+    "<div><p class=\"x13-BM-Endnotes\" data-block-id=\"n5-001\"><a href=\"10_3_How_to_Build_Better.xhtml#EndnotePhraseInText36\"><b>“Habits are, simply, reliable solutions”</b></a><b>:</b> Jason Hreha, “Why Our Conscious Minds Are Suckers for Novelty,” <i>Revue</i>, <a href=\"https://www.getrevue.co/profile/jason/issues/why-our-conscious-minds-are-suckers-for-novelty-54131\">https://www.getrevue.co/profile/jason/issues/why-our-conscious-minds-are-suckers-for-novelty-54131</a>, accessed June 8, 2018.</p>\n\t\t</div>",
+    "<div><p class=\"x13-BM-Endnotes\" data-block-id=\"n6-001\"><a href=\"10_3_How_to_Build_Better.xhtml#EndnotePhraseInText37\"><b>As habits are created</b></a><b>: </b>John R. Anderson, “Acquisition of Cognitive Skill,” <i>Psychological Review</i> 89, no. 4 (1982), doi:10.1037/0033–295X.89.4.369.</p>\n\t\t</div>",
+    "<div><p class=\"x13-BM-Endnotes\" data-block-id=\"n7-001\"><a href=\"10_3_How_to_Build_Better.xhtml#EndnotePhraseInText38\"><b>the brain remembers the past</b></a><b>: </b>Shahram Heshmat, “Why Do We Remember Certain Things, But Forget Others,” <i>Psychology Today</i>, October 8, 2015, <a href=\"https://www.psychologytoday.com/us/blog/science-choice/201510/why-do-we-remember-certain-things-forget-others\">https://www.psychologytoday.com/us/blog/science-choice/201510/why-do-we-remember-certain-things-forget-others</a>.</p>\n\t\t</div>",
+    "<div><p class=\"x13-BM-Endnotes\" data-block-id=\"n8-001\"><a href=\"10_3_How_to_Build_Better.xhtml#EndnotePhraseInText39\"><b>the conscious mind is the bottleneck</b></a><b>: </b>William H. Gladstones, Michael A. Regan, and Robert B. Lee, “Division of Attention: The Single-Channel Hypothesis Revisited,” <i>Quarterly Journal of Experimental Psychology Section A</i> 41, no. 1 (1989), doi:10.1080/14640748908402350.</p>\n\t\t</div>",
+    "<div><p class=\"x13-BM-Endnotes\" data-block-id=\"n9-001\"><a href=\"10_3_How_to_Build_Better.xhtml#EndnotePhraseInText40\"><b>the conscious mind likes to pawn off tasks</b></a><b>:</b> Daniel Kahneman, <i>Thinking, Fast and Slow</i> (New York: Farrar, Straus and Giroux, 2015).</p>\n\t\t</div>",
+    "<div><p class=\"x13-BM-Endnotes\" data-block-id=\"n10-001\"><a href=\"10_3_How_to_Build_Better.xhtml#EndnotePhraseInText41\"><b>Habits reduce cognitive load</b></a><b>:</b> John R. Anderson, “Acquisition of Cognitive Skill,” <i>Psychological Review</i> 89, no. 4 (1982), doi:10.1037/0033–295X.89.4.369.</p>\n\t\t</div>",
+    "<div><p class=\"x13-BM-Endnotes\" data-block-id=\"n11-001\"><a href=\"10_3_How_to_Build_Better.xhtml#EndnotePhraseInText42\"><b>Feelings of pleasure and disappointment</b></a><b>: </b>Antonio R. Damasio, <i>The Strange Order of Things: Life, Feeling, and the Making of Cultures</i> (New York: Pantheon Books, 2018); Lisa Feldman Barrett, <i>How Emotions Are Made</i> (London: Pan Books, 2018).</p>\n\t\t</div>"
+  ],
+  "footnotes": [
+    {
+      "source_file": "OEBPS/xhtml/47_Footnote.xhtml",
+      "html": "<body lang=\"en-US\">\n\t\t<div class=\"footnote\" id=\"footnote_1\" role=\"doc-footnote\" data-epub-type=\"footnote\">\n\t\t\t<p class=\"xFootnote-Text\" data-block-id=\"f1-001\"><a href=\"10_3_How_to_Build_Better.xhtml#footnote-006-backlink\">*</a> Readers of<i> The Power of Habit</i> by Charles Duhigg will recognize these terms. Duhigg wrote a great book and my intention is to pick up where he left off by integrating these stages into four simple laws you can apply to build better habits in life and work.</p>\n\t\t</div>\n\t</body>\n"
+    },
+    {
+      "source_file": "OEBPS/xhtml/48_Footnote.xhtml",
+      "html": "<body lang=\"en-US\">\n\t\t<div class=\"footnote\" id=\"footnote_2\" role=\"doc-footnote\" data-epub-type=\"footnote\">\n\t\t\t<p class=\"xFootnote-Text\" data-block-id=\"f2-001\"><a href=\"10_3_How_to_Build_Better.xhtml#footnote-005-backlink\">*</a> Charles Duhigg and Nir Eyal deserve special recognition for their influence on this image. This representation of the habit loop is a combination of language that was popularized by Duhigg’s book, <i>The Power of Habit</i>, and a design that was popularized by Eyal’s book, <i>Hooked</i>.</p>\n\t\t</div>\n\t</body>\n"
+    }
+  ],
+  "images": [
+    "OEBPS/images/Revised_dots.jpg",
+    "OEBPS/images/005_FourStages.jpg",
+    "OEBPS/images/006_HabitLoop.jpg"
+  ]
+}

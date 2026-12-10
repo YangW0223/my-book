@@ -18,5 +18,13 @@
   "004_OutcomeBasedvsIdentityBased.jpg": {
     "path": "assets/chapter-2/figure-4-outcomes.svg",
     "alt": "基于结果的习惯：改变顺序由外向内，从结果（1）到过程（2），再到身份认同（3）。"
+  },
+  "005_FourStages.jpg": {
+    "path": "assets/chapter-3/figure-5.svg",
+    "alt": "习惯的四个阶段随时间依次发生：1 提示，2 渴望，3 反应，4 奖赏。"
+  },
+  "006_HabitLoop.jpg": {
+    "path": "assets/chapter-3/figure-6.svg",
+    "alt": "习惯循环：提示、渴望、反应、奖赏按顺时针方向反复循环。"
   }
 }
