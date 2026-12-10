@@ -201,7 +201,7 @@ def make_navigation(chapters, current_id):
     footer = node('footer', class_='book-nav-footer')
     if current:
         progress_label = node('div', class_='reader-progress-label')
-        progress_label.append(node('span', '序言进度' if current_id == 'preface' else '本章进度'))
+        progress_label.append(node('span', '序言进度' if current_id == 'preface' else ('本章进度' if current['kind'] == 'chapter' else '本篇进度')))
         progress_label.append(node('output', '0%', id='reader-progress-value', for_='reader-progress'))
         footer.append(progress_label)
         footer.append(node('progress', id='reader-progress', max='100', value='0', aria_label='本篇阅读进度'))
@@ -224,8 +224,13 @@ def make_navigation(chapters, current_id):
     shortcuts.append(node('button', '阅读设置', type='button', data_reader_open='settings', aria_controls='reader-settings-panel', aria_expanded='false'))
     footer.append(shortcuts)
     meta = node('div', class_='book-nav-meta')
-    chapter_count = sum(c['id'] != 'preface' for c in chapters)
-    meta.append(node('span', f'{chapter_count} 章' + (' · 作者序言' if any(c['id'] == 'preface' for c in chapters) else '')))
+    chapter_count = sum(c['kind'] == 'chapter' for c in chapters)
+    other_count = len(chapters) - chapter_count
+    meta_label = f'{chapter_count} 章' if chapter_count else ''
+    if other_count:
+        other_label = '作者序言' if other_count == 1 and any(c['id'] == 'preface' for c in chapters) else f'{other_count} 篇资料'
+        meta_label += (' · ' if meta_label else '') + other_label
+    meta.append(node('span', meta_label))
     home = node('a', '全书目录', href='./index.html')
     if current_id == 'index':
         home.set('aria-current', 'page')

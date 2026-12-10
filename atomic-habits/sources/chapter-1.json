@@ -1,0 +1,1033 @@
+{
+  "id": "chapter-1",
+  "kind": "chapter",
+  "label": "第 1 章",
+  "title": "原子习惯的惊人力量",
+  "files": [
+    "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml"
+  ],
+  "blocks": [
+    {
+      "id": "b1-001",
+      "tag": "h2",
+      "css_class": "x03-Chapter-Number",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "1",
+      "text": "1"
+    },
+    {
+      "id": "b1-002",
+      "tag": "h2",
+      "css_class": "x03-Chapter-Title",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "The Surprising Power of Atomic Habits",
+      "text": "The Surprising Power of Atomic Habits"
+    },
+    {
+      "id": "b1-003",
+      "tag": "p",
+      "css_class": "x03-CO-Body-Text",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "T<span>HE FATE</span><span> OF </span>British Cycling changed one day in 2003. The organization, which was the governing body for professional cycling in Great Britain, had recently hired Dave Brailsford as its new performance director. At the time, professional cyclists in Great Britain had endured nearly one hundred years of mediocrity. Since 1908, British road cyclers had won <span id=\"EndnotePhraseInText4\"></span>just a single gold medal at the Olympic Games, and they had fared even worse in cycling’s biggest race, <span id=\"EndnotePhraseInText5\"></span>the Tour de France. In 110 years, no British cyclist had ever won the event.",
+      "text": "THE FATE OF British Cycling changed one day in 2003. The organization, which was the governing body for professional cycling in Great Britain, had recently hired Dave Brailsford as its new performance director. At the time, professional cyclists in Great Britain had endured nearly one hundred years of mediocrity. Since 1908, British road cyclers had won just a single gold medal at the Olympic Games, and they had fared even worse in cycling’s biggest race, the Tour de France. In 110 years, no British cyclist had ever won the event."
+    },
+    {
+      "id": "b1-004",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "In fact, the performance of British riders had been so underwhelming that <span id=\"EndnotePhraseInText6\"></span>one of the top bike manufacturers in Europe refused to sell bikes to the team because they were afraid that it would hurt sales if other professionals saw the Brits using their gear.",
+      "text": "In fact, the performance of British riders had been so underwhelming that one of the top bike manufacturers in Europe refused to sell bikes to the team because they were afraid that it would hurt sales if other professionals saw the Brits using their gear."
+    },
+    {
+      "id": "b1-005",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "Brailsford had been hired to put British Cycling on a new trajectory. What made him different from previous coaches was his relentless commitment to a strategy that he referred to as “the aggregation of marginal gains,” which was the philosophy of searching for a tiny margin of improvement in everything you do. Brailsford said, “<span id=\"EndnotePhraseInText7\"></span>The whole principle came from the idea that if you broke down everything you could think of that goes into riding a bike, and then improve it by 1 percent, you will get a significant increase when you put them all together.”",
+      "text": "Brailsford had been hired to put British Cycling on a new trajectory. What made him different from previous coaches was his relentless commitment to a strategy that he referred to as “the aggregation of marginal gains,” which was the philosophy of searching for a tiny margin of improvement in everything you do. Brailsford said, “The whole principle came from the idea that if you broke down everything you could think of that goes into riding a bike, and then improve it by 1 percent, you will get a significant increase when you put them all together.”"
+    },
+    {
+      "id": "b1-006",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "<span id=\"EndnotePhraseInText8\"></span>Brailsford and his coaches began by making small adjustments you might expect from a professional cycling team. They redesigned the bike seats to make them more comfortable and rubbed alcohol on the tires for a better grip. They asked riders to wear electrically heated overshorts to maintain ideal muscle temperature while riding and used biofeedback sensors to monitor how each athlete responded to a particular workout. The team tested various fabrics in a wind tunnel and had their outdoor riders switch to indoor racing suits, which proved to be lighter and more aerodynamic.",
+      "text": "Brailsford and his coaches began by making small adjustments you might expect from a professional cycling team. They redesigned the bike seats to make them more comfortable and rubbed alcohol on the tires for a better grip. They asked riders to wear electrically heated overshorts to maintain ideal muscle temperature while riding and used biofeedback sensors to monitor how each athlete responded to a particular workout. The team tested various fabrics in a wind tunnel and had their outdoor riders switch to indoor racing suits, which proved to be lighter and more aerodynamic."
+    },
+    {
+      "id": "b1-007",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "But they didn’t stop there. Brailsford and his team continued to find 1 percent improvements in overlooked and unexpected areas. They tested different types of massage gels to see which one led to the fastest muscle recovery. They hired a surgeon to teach each rider the best way to wash their hands to reduce the chances of catching a cold. They determined the type of pillow and mattress that led to the best night’s sleep for each rider. <span id=\"EndnotePhraseInText9\"></span>They even painted the inside of the team truck white, which helped them spot little bits of dust that would normally slip by unnoticed but could degrade the performance of the finely tuned bikes.",
+      "text": "But they didn’t stop there. Brailsford and his team continued to find 1 percent improvements in overlooked and unexpected areas. They tested different types of massage gels to see which one led to the fastest muscle recovery. They hired a surgeon to teach each rider the best way to wash their hands to reduce the chances of catching a cold. They determined the type of pillow and mattress that led to the best night’s sleep for each rider. They even painted the inside of the team truck white, which helped them spot little bits of dust that would normally slip by unnoticed but could degrade the performance of the finely tuned bikes."
+    },
+    {
+      "id": "b1-008",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "As these and hundreds of other small improvements accumulated, the results came faster than anyone could have imagined.",
+      "text": "As these and hundreds of other small improvements accumulated, the results came faster than anyone could have imagined."
+    },
+    {
+      "id": "b1-009",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "<span id=\"EndnotePhraseInText10\"></span>Just five years after Brailsford took over, the British Cycling team dominated the road and track cycling events at the 2008 Olympic Games in Beijing, where they won an astounding 60 percent of the gold medals available. Four years later, when the Olympic Games came to London, <span id=\"EndnotePhraseInText11\"></span>the Brits raised the bar as they set nine Olympic records and seven world records.",
+      "text": "Just five years after Brailsford took over, the British Cycling team dominated the road and track cycling events at the 2008 Olympic Games in Beijing, where they won an astounding 60 percent of the gold medals available. Four years later, when the Olympic Games came to London, the Brits raised the bar as they set nine Olympic records and seven world records."
+    },
+    {
+      "id": "b1-010",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "That same year, <span id=\"EndnotePhraseInText12\"></span>Bradley Wiggins became the first British cyclist to win the Tour de France. The next year, his teammate <span id=\"EndnotePhraseInText13\"></span>Chris Froome won the race, and he would go on to win again in 2015, 2016, and 2017, giving the British team five Tour de France victories in six years.",
+      "text": "That same year, Bradley Wiggins became the first British cyclist to win the Tour de France. The next year, his teammate Chris Froome won the race, and he would go on to win again in 2015, 2016, and 2017, giving the British team five Tour de France victories in six years."
+    },
+    {
+      "id": "b1-011",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "<span id=\"EndnotePhraseInText14\"></span>During the ten-year span from 2007 to 2017, British cyclists won 178 world championships and sixty-six Olympic or Paralympic gold medals and captured five Tour de France victories in what is widely regarded as the most successful run in cycling history.<span id=\"footnote-002-backlink\"><a href=\"43_Footnote.xhtml#footnote_1\" role=\"doc-noteref\" data-epub-type=\"noteref\">*</a></span>",
+      "text": "During the ten-year span from 2007 to 2017, British cyclists won 178 world championships and sixty-six Olympic or Paralympic gold medals and captured five Tour de France victories in what is widely regarded as the most successful run in cycling history.*"
+    },
+    {
+      "id": "b1-012",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "How does this happen? How does a team of previously ordinary athletes transform into world champions with tiny changes that, at first glance, would seem to make a modest difference at best? Why do small improvements accumulate into such remarkable results, and how can you replicate this approach in your own life?",
+      "text": "How does this happen? How does a team of previously ordinary athletes transform into world champions with tiny changes that, at first glance, would seem to make a modest difference at best? Why do small improvements accumulate into such remarkable results, and how can you replicate this approach in your own life?"
+    },
+    {
+      "id": "b1-013",
+      "tag": "h3",
+      "css_class": "x05-Head-A",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "WHY SMALL HABITS MAKE A BIG DIFFERENCE",
+      "text": "WHY SMALL HABITS MAKE A BIG DIFFERENCE"
+    },
+    {
+      "id": "b1-014",
+      "tag": "p",
+      "css_class": "x04-Body-Text-FL",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "It is so easy to overestimate the importance of one defining moment and underestimate the value of making small improvements on a daily basis. Too often, we convince ourselves that massive success requires massive action. Whether it is losing weight, building a business, writing a book, winning a championship, or achieving any other goal, we put pressure on ourselves to make some earth-shattering improvement that everyone will talk about.",
+      "text": "It is so easy to overestimate the importance of one defining moment and underestimate the value of making small improvements on a daily basis. Too often, we convince ourselves that massive success requires massive action. Whether it is losing weight, building a business, writing a book, winning a championship, or achieving any other goal, we put pressure on ourselves to make some earth-shattering improvement that everyone will talk about."
+    },
+    {
+      "id": "b1-015",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "Meanwhile, improving by 1 percent isn’t particularly notable—sometimes it isn’t even <i>noticeable</i>—but it can be far more meaningful, especially in the long run. The difference a tiny improvement can make over time is astounding. Here’s how the math works out: if you can get 1 percent better each day for one year, <span id=\"EndnotePhraseInText15\"></span>you’ll end up thirty-seven times better by the time you’re done. Conversely, if you get 1 percent worse each day for one year, you’ll decline nearly down to zero. What starts as a small win or a minor setback accumulates into something much more.",
+      "text": "Meanwhile, improving by 1 percent isn’t particularly notable—sometimes it isn’t even noticeable—but it can be far more meaningful, especially in the long run. The difference a tiny improvement can make over time is astounding. Here’s how the math works out: if you can get 1 percent better each day for one year, you’ll end up thirty-seven times better by the time you’re done. Conversely, if you get 1 percent worse each day for one year, you’ll decline nearly down to zero. What starts as a small win or a minor setback accumulates into something much more."
+    },
+    {
+      "id": "b1-016",
+      "tag": "h3",
+      "css_class": "x05-Head-A",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "1% BETTER EVERY DAY",
+      "text": "1% BETTER EVERY DAY"
+    },
+    {
+      "id": "b1-017",
+      "tag": "p",
+      "css_class": "x05-Subhead-A",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "1% worse every day for one year.  0.99<span class=\"SUP\">365</span> = 00.03",
+      "text": "1% worse every day for one year.  0.99365 = 00.03"
+    },
+    {
+      "id": "b1-018",
+      "tag": "p",
+      "css_class": "x05-Subhead-A",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "1% better every day for one year.  1.01<span class=\"SUP\">365</span> = 37.78",
+      "text": "1% better every day for one year.  1.01365 = 37.78"
+    },
+    {
+      "id": "b1-019",
+      "tag": "p",
+      "css_class": "x12-Caption",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "FIGURE 1: The effects of small habits compound over time. For example, if you can get just 1 percent better each day, you’ll end up with results that are over 37 times better after one year.",
+      "text": "FIGURE 1: The effects of small habits compound over time. For example, if you can get just 1 percent better each day, you’ll end up with results that are over 37 times better after one year."
+    },
+    {
+      "id": "b1-020",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "<span id=\"EndnotePhraseInText16\"></span>Habits are the compound interest of self-improvement. The same way that money multiplies through compound interest, the effects of your habits multiply as you repeat them. They seem to make little difference on any given day and yet the impact they deliver over the months and years can be enormous. It is only when looking back two, five, or perhaps ten years later that the value of good habits and the cost of bad ones becomes strikingly apparent.",
+      "text": "Habits are the compound interest of self-improvement. The same way that money multiplies through compound interest, the effects of your habits multiply as you repeat them. They seem to make little difference on any given day and yet the impact they deliver over the months and years can be enormous. It is only when looking back two, five, or perhaps ten years later that the value of good habits and the cost of bad ones becomes strikingly apparent."
+    },
+    {
+      "id": "b1-021",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "This can be a difficult concept to appreciate in daily life. We often dismiss small changes because they don’t seem to matter very much in the moment. If you save a little money now, you’re still not a millionaire. If you go to the gym three days in a row, you’re still out of shape. If you study Mandarin for an hour tonight, you still haven’t learned the language. We make a few changes, but the results never seem to come quickly and so we slide back into our previous routines.",
+      "text": "This can be a difficult concept to appreciate in daily life. We often dismiss small changes because they don’t seem to matter very much in the moment. If you save a little money now, you’re still not a millionaire. If you go to the gym three days in a row, you’re still out of shape. If you study Mandarin for an hour tonight, you still haven’t learned the language. We make a few changes, but the results never seem to come quickly and so we slide back into our previous routines."
+    },
+    {
+      "id": "b1-022",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "Unfortunately, the slow pace of transformation also makes it easy to let a bad habit slide. If you eat an unhealthy meal today, the scale doesn’t move much. If you work late tonight and ignore your family, they will forgive you. If you procrastinate and put your project off until tomorrow, there will usually be time to finish it later. A single decision is easy to dismiss.",
+      "text": "Unfortunately, the slow pace of transformation also makes it easy to let a bad habit slide. If you eat an unhealthy meal today, the scale doesn’t move much. If you work late tonight and ignore your family, they will forgive you. If you procrastinate and put your project off until tomorrow, there will usually be time to finish it later. A single decision is easy to dismiss."
+    },
+    {
+      "id": "b1-023",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "But when we repeat 1 percent errors, day after day, by replicating poor decisions, duplicating tiny mistakes, and rationalizing little excuses, our small choices compound into toxic results. It’s the accumulation of many missteps—a 1 percent decline here and there—that eventually leads to a problem.",
+      "text": "But when we repeat 1 percent errors, day after day, by replicating poor decisions, duplicating tiny mistakes, and rationalizing little excuses, our small choices compound into toxic results. It’s the accumulation of many missteps—a 1 percent decline here and there—that eventually leads to a problem."
+    },
+    {
+      "id": "b1-024",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "The impact created by a change in your habits is similar to the effect of shifting the route of an airplane by just a few degrees. Imagine you are flying from Los Angeles to New York City. If a pilot leaving from LAX adjusts the heading just 3.5 degrees south, you will land in Washington, D.C., instead of New York. Such a small change is barely noticeable at takeoff—the nose of the airplane moves just a few feet—but when magnified across the entire United States, you end up hundreds of miles apart.<span id=\"footnote-001-backlink\"><a href=\"44_Footnote.xhtml#footnote_2\" role=\"doc-noteref\" data-epub-type=\"noteref\">*</a></span>",
+      "text": "The impact created by a change in your habits is similar to the effect of shifting the route of an airplane by just a few degrees. Imagine you are flying from Los Angeles to New York City. If a pilot leaving from LAX adjusts the heading just 3.5 degrees south, you will land in Washington, D.C., instead of New York. Such a small change is barely noticeable at takeoff—the nose of the airplane moves just a few feet—but when magnified across the entire United States, you end up hundreds of miles apart.*"
+    },
+    {
+      "id": "b1-025",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "Similarly, a slight change in your daily habits can guide your life to a very different destination. Making a choice that is 1 percent better or 1 percent worse seems insignificant in the moment, but over the span of moments that make up a lifetime these choices determine the difference between who you are and who you could be. Success is the product of daily habits—not once-in-a-lifetime transformations.",
+      "text": "Similarly, a slight change in your daily habits can guide your life to a very different destination. Making a choice that is 1 percent better or 1 percent worse seems insignificant in the moment, but over the span of moments that make up a lifetime these choices determine the difference between who you are and who you could be. Success is the product of daily habits—not once-in-a-lifetime transformations."
+    },
+    {
+      "id": "b1-026",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "That said, it doesn’t matter how successful or unsuccessful you are right now. What matters is whether your habits are putting you on the path toward success. You should be far more concerned with your current trajectory than with your current results. If you’re a millionaire but you spend more than you earn each month, then you’re on a bad trajectory. If your spending habits don’t change, it’s not going to end well. Conversely, if you’re broke, but you save a little bit every month, then you’re on the path toward financial freedom—even if you’re moving slower than you’d like.",
+      "text": "That said, it doesn’t matter how successful or unsuccessful you are right now. What matters is whether your habits are putting you on the path toward success. You should be far more concerned with your current trajectory than with your current results. If you’re a millionaire but you spend more than you earn each month, then you’re on a bad trajectory. If your spending habits don’t change, it’s not going to end well. Conversely, if you’re broke, but you save a little bit every month, then you’re on the path toward financial freedom—even if you’re moving slower than you’d like."
+    },
+    {
+      "id": "b1-027",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "Your outcomes are a lagging measure of your habits. Your net worth is a lagging measure of your financial habits. Your weight is a lagging measure of your eating habits. Your knowledge is a lagging measure of your learning habits. Your clutter is a lagging measure of your cleaning habits. You get what you repeat.",
+      "text": "Your outcomes are a lagging measure of your habits. Your net worth is a lagging measure of your financial habits. Your weight is a lagging measure of your eating habits. Your knowledge is a lagging measure of your learning habits. Your clutter is a lagging measure of your cleaning habits. You get what you repeat."
+    },
+    {
+      "id": "b1-028",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "If you want to predict where you’ll end up in life, all you have to do is follow the curve of tiny gains or tiny losses, and see how your daily choices will compound ten or twenty years down the line. Are you spending less than you earn each month? Are you making it into the gym each week? Are you reading books and learning something new each day? Tiny battles like these are the ones that will define your future self.",
+      "text": "If you want to predict where you’ll end up in life, all you have to do is follow the curve of tiny gains or tiny losses, and see how your daily choices will compound ten or twenty years down the line. Are you spending less than you earn each month? Are you making it into the gym each week? Are you reading books and learning something new each day? Tiny battles like these are the ones that will define your future self."
+    },
+    {
+      "id": "b1-029",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "Time magnifies the margin between success and failure. It will multiply whatever you feed it. Good habits make time your ally. Bad habits make time your enemy.",
+      "text": "Time magnifies the margin between success and failure. It will multiply whatever you feed it. Good habits make time your ally. Bad habits make time your enemy."
+    },
+    {
+      "id": "b1-030",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "<span id=\"EndnotePhraseInText18\"></span>Habits are a double-edged sword. Bad habits can cut you down just as easily as good habits can build you up, which is why understanding the details is crucial. You need to know how habits work and how to design them to your liking, so you can avoid the dangerous half of the blade.",
+      "text": "Habits are a double-edged sword. Bad habits can cut you down just as easily as good habits can build you up, which is why understanding the details is crucial. You need to know how habits work and how to design them to your liking, so you can avoid the dangerous half of the blade."
+    },
+    {
+      "id": "b1-031",
+      "tag": "p",
+      "css_class": "x08-Table-Title",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "YOUR HABITS CAN COMPOUND FOR YOU OR AGAINST YOU",
+      "text": "YOUR HABITS CAN COMPOUND FOR YOU OR AGAINST YOU"
+    },
+    {
+      "id": "b1-032",
+      "tag": "p",
+      "css_class": "x08-Table-Column-Head-3-First",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "Positive Compounding",
+      "text": "Positive Compounding"
+    },
+    {
+      "id": "b1-033",
+      "tag": "p",
+      "css_class": "x08-Table-Body",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "<b>Productivity compounds. <span id=\"EndnotePhraseInText17\"></span></b>Accomplishing one extra task is a small feat on any given day, but it counts for a lot over an entire career. The effect of automating an old task or mastering a new skill can be even greater. <span id=\"EndnotePhraseInText19\"></span>The more tasks you can handle without thinking, the more your brain is free to focus on other areas.",
+      "text": "Productivity compounds. Accomplishing one extra task is a small feat on any given day, but it counts for a lot over an entire career. The effect of automating an old task or mastering a new skill can be even greater. The more tasks you can handle without thinking, the more your brain is free to focus on other areas."
+    },
+    {
+      "id": "b1-034",
+      "tag": "p",
+      "css_class": "x08-Table-Body",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "<b>Knowledge compounds. </b>Learning one new idea won’t make you a genius, but a commitment to lifelong learning can be transformative. Furthermore, <span id=\"EndnotePhraseInText20\"></span>each book you read not only teaches you something new but also opens up different ways of thinking about old ideas. As Warren Buffett says, “That’s how knowledge works. It builds up, like compound interest.”",
+      "text": "Knowledge compounds. Learning one new idea won’t make you a genius, but a commitment to lifelong learning can be transformative. Furthermore, each book you read not only teaches you something new but also opens up different ways of thinking about old ideas. As Warren Buffett says, “That’s how knowledge works. It builds up, like compound interest.”"
+    },
+    {
+      "id": "b1-035",
+      "tag": "p",
+      "css_class": "x08-Table-Body",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "<b>Relationships compound. </b>People reflect your behavior back to you. The more you help others, the more others want to help you. Being a little bit nicer in each interaction can result in a network of broad and strong connections over time.",
+      "text": "Relationships compound. People reflect your behavior back to you. The more you help others, the more others want to help you. Being a little bit nicer in each interaction can result in a network of broad and strong connections over time."
+    },
+    {
+      "id": "b1-036",
+      "tag": "p",
+      "css_class": "x08-Table-Column-Head-3",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "Negative Compounding",
+      "text": "Negative Compounding"
+    },
+    {
+      "id": "b1-037",
+      "tag": "p",
+      "css_class": "x08-Table-Body",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "<b>Stress compounds.</b> The frustration of a traffic jam. The weight of parenting responsibilities. The worry of making ends meet. The strain of slightly high blood pressure. By themselves, these common causes of stress are manageable. But when they persist for years, little stresses compound into serious health issues.",
+      "text": "Stress compounds. The frustration of a traffic jam. The weight of parenting responsibilities. The worry of making ends meet. The strain of slightly high blood pressure. By themselves, these common causes of stress are manageable. But when they persist for years, little stresses compound into serious health issues."
+    },
+    {
+      "id": "b1-038",
+      "tag": "p",
+      "css_class": "x08-Table-Body",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "<b>Negative thoughts compound. </b>The more you think of yourself as worthless, stupid, or ugly, the more you condition yourself to interpret life that way. You get trapped in a thought loop. The same is true for how you think about others. Once you fall into the habit of seeing people as angry, unjust, or selfish, you see those kind of people everywhere.",
+      "text": "Negative thoughts compound. The more you think of yourself as worthless, stupid, or ugly, the more you condition yourself to interpret life that way. You get trapped in a thought loop. The same is true for how you think about others. Once you fall into the habit of seeing people as angry, unjust, or selfish, you see those kind of people everywhere."
+    },
+    {
+      "id": "b1-039",
+      "tag": "p",
+      "css_class": "x08-Table-Body",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "<b>Outrage compounds. </b>Riots, protests, and mass movements are rarely the result of a single event. Instead, a long series of microaggressions and daily aggravations slowly multiply until one event tips the scales and outrage spreads like wildfire.",
+      "text": "Outrage compounds. Riots, protests, and mass movements are rarely the result of a single event. Instead, a long series of microaggressions and daily aggravations slowly multiply until one event tips the scales and outrage spreads like wildfire."
+    },
+    {
+      "id": "b1-040",
+      "tag": "h3",
+      "css_class": "x05-Head-A",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "WHAT PROGRESS IS REALLY LIKE",
+      "text": "WHAT PROGRESS IS REALLY LIKE"
+    },
+    {
+      "id": "b1-041",
+      "tag": "p",
+      "css_class": "x04-Body-Text-FL",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "Imagine that you have an ice cube sitting on the table in front of you. The room is cold and you can see your breath. It is currently twenty-five degrees. Ever so slowly, the room begins to heat up.",
+      "text": "Imagine that you have an ice cube sitting on the table in front of you. The room is cold and you can see your breath. It is currently twenty-five degrees. Ever so slowly, the room begins to heat up."
+    },
+    {
+      "id": "b1-042",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "Twenty-six degrees.",
+      "text": "Twenty-six degrees."
+    },
+    {
+      "id": "b1-043",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "Twenty-seven.",
+      "text": "Twenty-seven."
+    },
+    {
+      "id": "b1-044",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "Twenty-eight.",
+      "text": "Twenty-eight."
+    },
+    {
+      "id": "b1-045",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "The ice cube is still sitting on the table in front of you.",
+      "text": "The ice cube is still sitting on the table in front of you."
+    },
+    {
+      "id": "b1-046",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "Twenty-nine degrees.",
+      "text": "Twenty-nine degrees."
+    },
+    {
+      "id": "b1-047",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "Thirty.",
+      "text": "Thirty."
+    },
+    {
+      "id": "b1-048",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "Thirty-one.",
+      "text": "Thirty-one."
+    },
+    {
+      "id": "b1-049",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "Still, nothing has happened.",
+      "text": "Still, nothing has happened."
+    },
+    {
+      "id": "b1-050",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "Then, thirty-two degrees. The ice begins to melt. A one-degree shift, seemingly no different from the temperature increases before it, has unlocked a huge change.",
+      "text": "Then, thirty-two degrees. The ice begins to melt. A one-degree shift, seemingly no different from the temperature increases before it, has unlocked a huge change."
+    },
+    {
+      "id": "b1-051",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "Breakthrough moments are often the result of many previous actions, which build up the potential required to unleash a major change. This pattern shows up everywhere. <span id=\"EndnotePhraseInText21\"></span>Cancer can spend 80 percent of its life undetectable, then takes over the body in months. Bamboo can barely be seen for the first five years as it builds extensive root systems underground before exploding ninety feet into the air within six weeks.",
+      "text": "Breakthrough moments are often the result of many previous actions, which build up the potential required to unleash a major change. This pattern shows up everywhere. Cancer can spend 80 percent of its life undetectable, then takes over the body in months. Bamboo can barely be seen for the first five years as it builds extensive root systems underground before exploding ninety feet into the air within six weeks."
+    },
+    {
+      "id": "b1-052",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "Similarly, habits often appear to make no difference until you cross a critical threshold and unlock a new level of performance. In the early and middle stages of any quest, there is often a Valley of Disappointment. You expect to make progress in a linear fashion and it’s frustrating how ineffective changes can seem during the first days, weeks, and even months. It doesn’t feel like you are going anywhere. It’s a hallmark of any compounding process: the most powerful outcomes are delayed.",
+      "text": "Similarly, habits often appear to make no difference until you cross a critical threshold and unlock a new level of performance. In the early and middle stages of any quest, there is often a Valley of Disappointment. You expect to make progress in a linear fashion and it’s frustrating how ineffective changes can seem during the first days, weeks, and even months. It doesn’t feel like you are going anywhere. It’s a hallmark of any compounding process: the most powerful outcomes are delayed."
+    },
+    {
+      "id": "b1-053",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "This is one of the core reasons why it is so hard to build habits that last. People make a few small changes, fail to see a tangible result, and decide to stop. You think, “I’ve been running every day for a month, so why can’t I see any change in my body?” Once this kind of thinking takes over, it’s easy to let good habits fall by the wayside. But in order to make a meaningful difference, habits need to persist long enough to break through this plateau—what I call the<i> Plateau of Latent Potential</i>.",
+      "text": "This is one of the core reasons why it is so hard to build habits that last. People make a few small changes, fail to see a tangible result, and decide to stop. You think, “I’ve been running every day for a month, so why can’t I see any change in my body?” Once this kind of thinking takes over, it’s easy to let good habits fall by the wayside. But in order to make a meaningful difference, habits need to persist long enough to break through this plateau—what I call the Plateau of Latent Potential."
+    },
+    {
+      "id": "b1-054",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "If you find yourself struggling to build a good habit or break a bad one, it is not because you have lost your ability to improve. It is often because you have not yet crossed the Plateau of Latent Potential. Complaining about not achieving success despite working hard is like complaining about an ice cube not melting when you heated it from twenty-five to thirty-one degrees. Your work was not wasted; it is just being stored. All the action happens at thirty-two degrees.",
+      "text": "If you find yourself struggling to build a good habit or break a bad one, it is not because you have lost your ability to improve. It is often because you have not yet crossed the Plateau of Latent Potential. Complaining about not achieving success despite working hard is like complaining about an ice cube not melting when you heated it from twenty-five to thirty-one degrees. Your work was not wasted; it is just being stored. All the action happens at thirty-two degrees."
+    },
+    {
+      "id": "b1-055",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "When you finally break through the Plateau of Latent Potential, people will call it an overnight success. The outside world only sees the most dramatic event rather than all that preceded it. But you know that it’s the work you did long ago—when it seemed that you weren’t making any progress—that makes the jump today possible.",
+      "text": "When you finally break through the Plateau of Latent Potential, people will call it an overnight success. The outside world only sees the most dramatic event rather than all that preceded it. But you know that it’s the work you did long ago—when it seemed that you weren’t making any progress—that makes the jump today possible."
+    },
+    {
+      "id": "b1-056",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "It is the human equivalent of geological pressure. Two tectonic plates can grind against one another for millions of years, the tension slowly building all the while. Then, one day, they rub each other once again, in the same fashion they have for ages, but this time the tension is too great. An earthquake erupts. Change can take years—before it happens all at once.",
+      "text": "It is the human equivalent of geological pressure. Two tectonic plates can grind against one another for millions of years, the tension slowly building all the while. Then, one day, they rub each other once again, in the same fashion they have for ages, but this time the tension is too great. An earthquake erupts. Change can take years—before it happens all at once."
+    },
+    {
+      "id": "b1-057",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "Mastery requires patience. <span id=\"EndnotePhraseInText22\"></span>The San Antonio Spurs, one of the most successful teams in NBA history, have a quote from social reformer Jacob Riis hanging in their locker room: “When nothing seems to help, I go and look at the stonecutter hammering away at his rock, perhaps a hundred times without as much as a crack showing in it. Yet at the hundred and first blow it will split in two, and I know it was not that blow that did it—but all that had gone before.”",
+      "text": "Mastery requires patience. The San Antonio Spurs, one of the most successful teams in NBA history, have a quote from social reformer Jacob Riis hanging in their locker room: “When nothing seems to help, I go and look at the stonecutter hammering away at his rock, perhaps a hundred times without as much as a crack showing in it. Yet at the hundred and first blow it will split in two, and I know it was not that blow that did it—but all that had gone before.”"
+    },
+    {
+      "id": "b1-058",
+      "tag": "h3",
+      "css_class": "x05-Head-A",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "<span id=\"Endnote22\"></span>THE PLATEAU OF LATENT POTENTIAL",
+      "text": "THE PLATEAU OF LATENT POTENTIAL"
+    },
+    {
+      "id": "b1-059",
+      "tag": "p",
+      "css_class": "x12-Caption",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "FIGURE 2: We often expect progress to be linear. At the very least, we hope it will come quickly. In reality, the results of our efforts are often delayed. It is not until months or years later that we realize the true value of the previous work we have done. This can result in a “valley of disappointment” where people feel discouraged after putting in weeks or months of hard work without experiencing any results. However, this work was not wasted. It was simply being stored. It is not until much later that the full value of previous efforts is revealed.",
+      "text": "FIGURE 2: We often expect progress to be linear. At the very least, we hope it will come quickly. In reality, the results of our efforts are often delayed. It is not until months or years later that we realize the true value of the previous work we have done. This can result in a “valley of disappointment” where people feel discouraged after putting in weeks or months of hard work without experiencing any results. However, this work was not wasted. It was simply being stored. It is not until much later that the full value of previous efforts is revealed."
+    },
+    {
+      "id": "b1-060",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "All big things come from small beginnings. <span id=\"EndnotePhraseInText23\"></span>The seed of every habit is a single, tiny decision. But as that decision is repeated, a habit sprouts and grows stronger. Roots entrench themselves and branches grow. The task of breaking a bad habit is like uprooting a powerful oak within us. And the task of building a good habit is like cultivating a delicate flower one day at a time.",
+      "text": "All big things come from small beginnings. The seed of every habit is a single, tiny decision. But as that decision is repeated, a habit sprouts and grows stronger. Roots entrench themselves and branches grow. The task of breaking a bad habit is like uprooting a powerful oak within us. And the task of building a good habit is like cultivating a delicate flower one day at a time."
+    },
+    {
+      "id": "b1-061",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "But what determines whether we stick with a habit long enough to survive the Plateau of Latent Potential and break through to the other side? What is it that causes some people to slide into unwanted habits and enables others to enjoy the compounding effects of good ones?",
+      "text": "But what determines whether we stick with a habit long enough to survive the Plateau of Latent Potential and break through to the other side? What is it that causes some people to slide into unwanted habits and enables others to enjoy the compounding effects of good ones?"
+    },
+    {
+      "id": "b1-062",
+      "tag": "h3",
+      "css_class": "x05-Head-A",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "FORGET ABOUT GOALS, FOCUS ON SYSTEMS INSTEAD",
+      "text": "FORGET ABOUT GOALS, FOCUS ON SYSTEMS INSTEAD"
+    },
+    {
+      "id": "b1-063",
+      "tag": "p",
+      "css_class": "x04-Body-Text-FL",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "Prevailing wisdom claims that the best way to achieve what we want in life—getting into better shape, building a successful business, relaxing more and worrying less, spending more time with friends and family—is to set specific, actionable goals.",
+      "text": "Prevailing wisdom claims that the best way to achieve what we want in life—getting into better shape, building a successful business, relaxing more and worrying less, spending more time with friends and family—is to set specific, actionable goals."
+    },
+    {
+      "id": "b1-064",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "For many years, this was how I approached my habits, too. Each one was a goal to be reached. I set goals for the grades I wanted to get in school, for the weights I wanted to lift in the gym, for the profits I wanted to earn in business. I succeeded at a few, but I failed at a lot of them. Eventually, I began to realize that my results had very little to do with the goals I set and nearly everything to do with the systems I followed.",
+      "text": "For many years, this was how I approached my habits, too. Each one was a goal to be reached. I set goals for the grades I wanted to get in school, for the weights I wanted to lift in the gym, for the profits I wanted to earn in business. I succeeded at a few, but I failed at a lot of them. Eventually, I began to realize that my results had very little to do with the goals I set and nearly everything to do with the systems I followed."
+    },
+    {
+      "id": "b1-065",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "What’s the difference between systems and goals? It’s a distinction I first learned from Scott Adams, the cartoonist behind the <i>Dilbert</i> comic. Goals are about the results you want to achieve. Systems are about the processes that lead to those results.",
+      "text": "What’s the difference between systems and goals? It’s a distinction I first learned from Scott Adams, the cartoonist behind the Dilbert comic. Goals are about the results you want to achieve. Systems are about the processes that lead to those results."
+    },
+    {
+      "id": "b1-066",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted-First",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "If you’re a coach, your goal might be to win a championship. Your system is the way you recruit players, manage your assistant coaches, and conduct practice.",
+      "text": "If you’re a coach, your goal might be to win a championship. Your system is the way you recruit players, manage your assistant coaches, and conduct practice."
+    },
+    {
+      "id": "b1-067",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "If you’re an entrepreneur, your goal might be to build a million-dollar business. Your system is how you test product ideas, hire employees, and run marketing campaigns.",
+      "text": "If you’re an entrepreneur, your goal might be to build a million-dollar business. Your system is how you test product ideas, hire employees, and run marketing campaigns."
+    },
+    {
+      "id": "b1-068",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted-Last",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "If you’re a musician, your goal might be to play a new piece. Your system is how often you practice, how you break down and tackle difficult measures, and your method for receiving feedback from your instructor.",
+      "text": "If you’re a musician, your goal might be to play a new piece. Your system is how often you practice, how you break down and tackle difficult measures, and your method for receiving feedback from your instructor."
+    },
+    {
+      "id": "b1-069",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "Now for the interesting question: If you completely ignored your goals and focused only on your system, would you still succeed? For example, if you were a basketball coach and you ignored your goal to win a championship and focused only on what your team does at practice each day, would you still get results?",
+      "text": "Now for the interesting question: If you completely ignored your goals and focused only on your system, would you still succeed? For example, if you were a basketball coach and you ignored your goal to win a championship and focused only on what your team does at practice each day, would you still get results?"
+    },
+    {
+      "id": "b1-070",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "I think you would.",
+      "text": "I think you would."
+    },
+    {
+      "id": "b1-071",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "The goal in any sport is to finish with the best score, but it would be ridiculous to spend the whole game staring at the scoreboard. The only way to actually win is to get better each day. In the words of three-time Super Bowl winner Bill Walsh, “The score takes care of itself.” The same is true for other areas of life. If you want better results, then forget about setting goals. Focus on your system instead.",
+      "text": "The goal in any sport is to finish with the best score, but it would be ridiculous to spend the whole game staring at the scoreboard. The only way to actually win is to get better each day. In the words of three-time Super Bowl winner Bill Walsh, “The score takes care of itself.” The same is true for other areas of life. If you want better results, then forget about setting goals. Focus on your system instead."
+    },
+    {
+      "id": "b1-072",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "What do I mean by this? Are goals completely useless? Of course not. Goals are good for setting a direction, but systems are best for making progress. A handful of problems arise when you spend too much time thinking about your goals and not enough time designing your systems.",
+      "text": "What do I mean by this? Are goals completely useless? Of course not. Goals are good for setting a direction, but systems are best for making progress. A handful of problems arise when you spend too much time thinking about your goals and not enough time designing your systems."
+    },
+    {
+      "id": "b1-073",
+      "tag": "h4",
+      "css_class": "x05-Head-B",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "Problem #1: Winners and losers have the same goals.",
+      "text": "Problem #1: Winners and losers have the same goals."
+    },
+    {
+      "id": "b1-074",
+      "tag": "p",
+      "css_class": "x04-Body-Text-FL",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "Goal setting suffers from a serious case of survivorship bias. We concentrate on the people who end up winning—the survivors—and mistakenly assume that ambitious goals led to their success while overlooking all of the people who had the same objective but didn’t succeed.",
+      "text": "Goal setting suffers from a serious case of survivorship bias. We concentrate on the people who end up winning—the survivors—and mistakenly assume that ambitious goals led to their success while overlooking all of the people who had the same objective but didn’t succeed."
+    },
+    {
+      "id": "b1-075",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "Every Olympian wants to win a gold medal. Every candidate wants to get the job. And if successful and unsuccessful people share the same goals, then <span id=\"EndnotePhraseInText24\"></span>the goal cannot be what differentiates the winners from the losers. It wasn’t the <i>goal</i> of winning the Tour de France that propelled the British cyclists to the top of the sport. Presumably, they had wanted to win the race every year before—just like every other professional team. The goal had always been there. It was only when they implemented a <i>system</i> of continuous small improvements that they achieved a different outcome.",
+      "text": "Every Olympian wants to win a gold medal. Every candidate wants to get the job. And if successful and unsuccessful people share the same goals, then the goal cannot be what differentiates the winners from the losers. It wasn’t the goal of winning the Tour de France that propelled the British cyclists to the top of the sport. Presumably, they had wanted to win the race every year before—just like every other professional team. The goal had always been there. It was only when they implemented a system of continuous small improvements that they achieved a different outcome."
+    },
+    {
+      "id": "b1-076",
+      "tag": "h4",
+      "css_class": "x05-Head-B",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "Problem #2: Achieving a goal is only a momentary change.",
+      "text": "Problem #2: Achieving a goal is only a momentary change."
+    },
+    {
+      "id": "b1-077",
+      "tag": "p",
+      "css_class": "x04-Body-Text-FL",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "Imagine you have a messy room and you set a goal to clean it. If you summon the energy to tidy up, then you will have a clean room—for now. But if you maintain the same sloppy, pack-rat habits that led to a messy room in the first place, soon you’ll be looking at a new pile of clutter and hoping for another burst of motivation. You’re left chasing the same outcome because you never changed the system behind it. You treated a symptom without addressing the cause.",
+      "text": "Imagine you have a messy room and you set a goal to clean it. If you summon the energy to tidy up, then you will have a clean room—for now. But if you maintain the same sloppy, pack-rat habits that led to a messy room in the first place, soon you’ll be looking at a new pile of clutter and hoping for another burst of motivation. You’re left chasing the same outcome because you never changed the system behind it. You treated a symptom without addressing the cause."
+    },
+    {
+      "id": "b1-078",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "Achieving a goal only changes your life <i>for the moment</i>. That’s the counterintuitive thing about improvement. We think we need to change our results, but the results are not the problem. What we really need to change are the systems that cause those results. When you solve problems at the results level, you only solve them temporarily. In order to improve for good, you need to solve problems at the systems level. Fix the inputs and the outputs will fix themselves.",
+      "text": "Achieving a goal only changes your life for the moment. That’s the counterintuitive thing about improvement. We think we need to change our results, but the results are not the problem. What we really need to change are the systems that cause those results. When you solve problems at the results level, you only solve them temporarily. In order to improve for good, you need to solve problems at the systems level. Fix the inputs and the outputs will fix themselves."
+    },
+    {
+      "id": "b1-079",
+      "tag": "h4",
+      "css_class": "x05-Head-B",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "Problem #3: Goals restrict your happiness.",
+      "text": "Problem #3: Goals restrict your happiness."
+    },
+    {
+      "id": "b1-080",
+      "tag": "p",
+      "css_class": "x04-Body-Text-FL",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "The implicit assumption behind any goal is this: “Once I reach my goal, then I’ll be happy.” The problem with a goals-first mentality is that you’re continually putting happiness off until the next milestone. I’ve slipped into this trap so many times I’ve lost count. For years, happiness was always something for my future self to enjoy. I promised myself that once I gained twenty pounds of muscle or after my business was featured in the <i>New York Times</i>, then I could finally relax.",
+      "text": "The implicit assumption behind any goal is this: “Once I reach my goal, then I’ll be happy.” The problem with a goals-first mentality is that you’re continually putting happiness off until the next milestone. I’ve slipped into this trap so many times I’ve lost count. For years, happiness was always something for my future self to enjoy. I promised myself that once I gained twenty pounds of muscle or after my business was featured in the New York Times, then I could finally relax."
+    },
+    {
+      "id": "b1-081",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "Furthermore, goals create an “either-or” conflict: either you achieve your goal and are successful or you fail and you are a disappointment. You mentally box yourself into a narrow version of happiness. This is misguided. It is unlikely that your actual path through life will match the exact journey you had in mind when you set out. It makes no sense to restrict your satisfaction to one scenario when there are many paths to success.",
+      "text": "Furthermore, goals create an “either-or” conflict: either you achieve your goal and are successful or you fail and you are a disappointment. You mentally box yourself into a narrow version of happiness. This is misguided. It is unlikely that your actual path through life will match the exact journey you had in mind when you set out. It makes no sense to restrict your satisfaction to one scenario when there are many paths to success."
+    },
+    {
+      "id": "b1-082",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "A systems-first mentality provides the antidote. When you fall in love with the process rather than the product, you don’t have to wait to give yourself permission to be happy. You can be satisfied anytime your system is running. And a system can be successful in many different forms, not just the one you first envision.",
+      "text": "A systems-first mentality provides the antidote. When you fall in love with the process rather than the product, you don’t have to wait to give yourself permission to be happy. You can be satisfied anytime your system is running. And a system can be successful in many different forms, not just the one you first envision."
+    },
+    {
+      "id": "b1-083",
+      "tag": "h4",
+      "css_class": "x05-Head-B",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "Problem #4: Goals are at odds with long-term progress.",
+      "text": "Problem #4: Goals are at odds with long-term progress."
+    },
+    {
+      "id": "b1-084",
+      "tag": "p",
+      "css_class": "x04-Body-Text-FL",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "Finally, a goal-oriented mind-set can create a “yo-yo” effect. Many runners work hard for months, but as soon as they cross the finish line, they stop training. The race is no longer there to motivate them. When all of your hard work is focused on a particular goal, what is left to push you forward after you achieve it? This is why many people find themselves reverting to their old habits after accomplishing a goal.",
+      "text": "Finally, a goal-oriented mind-set can create a “yo-yo” effect. Many runners work hard for months, but as soon as they cross the finish line, they stop training. The race is no longer there to motivate them. When all of your hard work is focused on a particular goal, what is left to push you forward after you achieve it? This is why many people find themselves reverting to their old habits after accomplishing a goal."
+    },
+    {
+      "id": "b1-085",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "The purpose of setting goals is to win the game. The purpose of building systems is to continue playing the game. True long-term thinking is goal-less thinking. It’s not about any single accomplishment. It is about the cycle of endless refinement and continuous improvement. Ultimately, it is your commitment to the <i>process</i> that will determine your <i>progress</i>.",
+      "text": "The purpose of setting goals is to win the game. The purpose of building systems is to continue playing the game. True long-term thinking is goal-less thinking. It’s not about any single accomplishment. It is about the cycle of endless refinement and continuous improvement. Ultimately, it is your commitment to the process that will determine your progress."
+    },
+    {
+      "id": "b1-086",
+      "tag": "h3",
+      "css_class": "x05-Head-A",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "A SYSTEM OF ATOMIC HABITS",
+      "text": "A SYSTEM OF ATOMIC HABITS"
+    },
+    {
+      "id": "b1-087",
+      "tag": "p",
+      "css_class": "x04-Body-Text-FL",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "If you’re having trouble changing your habits, the problem isn’t you. The problem is your system. Bad habits repeat themselves again and again not because you don’t want to change, but because you have the wrong system for change.",
+      "text": "If you’re having trouble changing your habits, the problem isn’t you. The problem is your system. Bad habits repeat themselves again and again not because you don’t want to change, but because you have the wrong system for change."
+    },
+    {
+      "id": "b1-088",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "You do not rise to the level of your goals. <span id=\"EndnotePhraseInText25\"></span>You fall to the level of your systems.",
+      "text": "You do not rise to the level of your goals. You fall to the level of your systems."
+    },
+    {
+      "id": "b1-089",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "Focusing on the overall system, rather than a single goal, is one of the core themes of this book. It is also one of the deeper meanings behind the word <i>atomic</i>. By now, you’ve probably realized that an atomic habit refers to a tiny change, a marginal gain, a 1 percent improvement. But atomic habits are not just any old habits, however small. They are little habits that are part of a larger system. Just as atoms are the building blocks of molecules, atomic habits are the building blocks of remarkable results.",
+      "text": "Focusing on the overall system, rather than a single goal, is one of the core themes of this book. It is also one of the deeper meanings behind the word atomic. By now, you’ve probably realized that an atomic habit refers to a tiny change, a marginal gain, a 1 percent improvement. But atomic habits are not just any old habits, however small. They are little habits that are part of a larger system. Just as atoms are the building blocks of molecules, atomic habits are the building blocks of remarkable results."
+    },
+    {
+      "id": "b1-090",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "Habits are like the atoms of our lives. Each one is a fundamental unit that contributes to your overall improvement. At first, these tiny routines seem insignificant, but soon they build on each other and fuel bigger wins that multiply to a degree that far outweighs the cost of their initial investment. They are both small and mighty. This is the meaning of the phrase <i>atomic habits</i>—a regular practice or routine that is not only small and easy to do, but also the source of incredible power; a component of the system of compound growth.",
+      "text": "Habits are like the atoms of our lives. Each one is a fundamental unit that contributes to your overall improvement. At first, these tiny routines seem insignificant, but soon they build on each other and fuel bigger wins that multiply to a degree that far outweighs the cost of their initial investment. They are both small and mighty. This is the meaning of the phrase atomic habits—a regular practice or routine that is not only small and easy to do, but also the source of incredible power; a component of the system of compound growth."
+    },
+    {
+      "id": "b1-091",
+      "tag": "p",
+      "css_class": "x06-Chapter-Summary-Head",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "Chapter Summary",
+      "text": "Chapter Summary"
+    },
+    {
+      "id": "b1-092",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "Habits are the compound interest of self-improvement. Getting 1 percent better every day counts for a lot in the long-run.",
+      "text": "Habits are the compound interest of self-improvement. Getting 1 percent better every day counts for a lot in the long-run."
+    },
+    {
+      "id": "b1-093",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "Habits are a double-edged sword. They can work for you or against you, which is why understanding the details is essential.",
+      "text": "Habits are a double-edged sword. They can work for you or against you, which is why understanding the details is essential."
+    },
+    {
+      "id": "b1-094",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "Small changes often appear to make no difference until you cross a critical threshold. The most powerful outcomes of any compounding process are delayed. You need to be patient.",
+      "text": "Small changes often appear to make no difference until you cross a critical threshold. The most powerful outcomes of any compounding process are delayed. You need to be patient."
+    },
+    {
+      "id": "b1-095",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "An atomic habit is a little habit that is part of a larger system. Just as atoms are the building blocks of molecules, atomic habits are the building blocks of remarkable results.",
+      "text": "An atomic habit is a little habit that is part of a larger system. Just as atoms are the building blocks of molecules, atomic habits are the building blocks of remarkable results."
+    },
+    {
+      "id": "b1-096",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "If you want better results, then forget about setting goals. Focus on your system instead.",
+      "text": "If you want better results, then forget about setting goals. Focus on your system instead."
+    },
+    {
+      "id": "b1-097",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted-Last",
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "You do not rise to the level of your goals. You fall to the level of your systems.",
+      "text": "You do not rise to the level of your goals. You fall to the level of your systems."
+    },
+    {
+      "id": "n1-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"08_1_The_Surprising_Powe.xhtml#EndnotePhraseInText4\"><b>just a single gold medal at the Olympic Games</b></a><b>: </b>Matt Slater, “How GB Cycling Went from Tragic to Magic,” BBC Sport, April 14, 2008, <a href=\"http://news.bbc.co.uk/sport2/hi/olympics/cycling/7534073.stm\">http://news.bbc.co.uk/sport2/hi/olympics/cycling/7534073.stm</a>.",
+      "text": "just a single gold medal at the Olympic Games: Matt Slater, “How GB Cycling Went from Tragic to Magic,” BBC Sport, April 14, 2008, http://news.bbc.co.uk/sport2/hi/olympics/cycling/7534073.stm."
+    },
+    {
+      "id": "n2-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"08_1_The_Surprising_Powe.xhtml#EndnotePhraseInText5\"><b>the Tour de France</b></a><b>: </b>Tom Fordyce, “Tour de France 2017: Is Chris Froome Britain’s Least Loved Great Sportsman?” BBC Sport, July 23, 2017, <a href=\"https://www.bbc.com/sport/cycling/40692045\">https://www.bbc.com/sport/cycling/40692045</a>.",
+      "text": "the Tour de France: Tom Fordyce, “Tour de France 2017: Is Chris Froome Britain’s Least Loved Great Sportsman?” BBC Sport, July 23, 2017, https://www.bbc.com/sport/cycling/40692045."
+    },
+    {
+      "id": "n3-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"08_1_The_Surprising_Powe.xhtml#EndnotePhraseInText6\"><b>one of the top bike manufacturers in Europe refused to sell bikes</b></a><b>:</b> Richard Moore, <i>Mastermind: How Dave Brailsford Reinvented the Wheel</i> (Glasgow: BackPage Press, 2013).",
+      "text": "one of the top bike manufacturers in Europe refused to sell bikes: Richard Moore, Mastermind: How Dave Brailsford Reinvented the Wheel (Glasgow: BackPage Press, 2013)."
+    },
+    {
+      "id": "n4-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"08_1_The_Surprising_Powe.xhtml#EndnotePhraseInText7\"><b>“The whole principle came from the idea”</b></a><b>: </b>Matt Slater, “Olympics Cycling: Marginal Gains Underpin Team GB Dominance,” BBC, August 8, 2012, <a href=\"https://www.bbc.com/sport/olympics/19174302\">https://www.bbc.com/sport/olympics/19174302</a>.",
+      "text": "“The whole principle came from the idea”: Matt Slater, “Olympics Cycling: Marginal Gains Underpin Team GB Dominance,” BBC, August 8, 2012, https://www.bbc.com/sport/olympics/19174302."
+    },
+    {
+      "id": "n5-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"08_1_The_Surprising_Powe.xhtml#EndnotePhraseInText8\"><b>Brailsford and his coaches began by making small adjustments</b></a><b>:</b> Tim Harford, “Marginal Gains Matter but Gamechangers Transform,” Tim Harford, April 2017, <a href=\"http://timharford.com/2017/04/marginal-gains-matter-but-gamechangers-transform\">http://timharford.com/2017/04/marginal-gains-matter-but-gamechangers-transform</a>.",
+      "text": "Brailsford and his coaches began by making small adjustments: Tim Harford, “Marginal Gains Matter but Gamechangers Transform,” Tim Harford, April 2017, http://timharford.com/2017/04/marginal-gains-matter-but-gamechangers-transform."
+    },
+    {
+      "id": "n6-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"08_1_The_Surprising_Powe.xhtml#EndnotePhraseInText9\"><b>they even painted the inside of the team truck white</b></a><b>: </b>Eben Harrell, “How 1% Performance Improvements Led to Olympic Gold,” <i>Harvard Business Review</i>, October 30, 2015, <a href=\"https://hbr.org/2015/10/how-1-performance-improvements-led-to-olympic-gold\">https://hbr.org/2015/10/how-1-performance-improvements-led-to-olympic-gold</a>; Kevin Clark, “How a Cycling Team Turned the Falcons Into NFC Champions,” The Ringer, September 12, 2017, <a href=\"https://www.theringer.com/nfl/2017/9/12/16293216/atlanta-falcons-thomas-dimitroff-cycling-team-sky\">https://www.theringer.com/nfl/2017/9/12/16293216/atlanta-falcons-thomas-dimitroff-cycling-team-sky</a>.",
+      "text": "they even painted the inside of the team truck white: Eben Harrell, “How 1% Performance Improvements Led to Olympic Gold,” Harvard Business Review, October 30, 2015, https://hbr.org/2015/10/how-1-performance-improvements-led-to-olympic-gold; Kevin Clark, “How a Cycling Team Turned the Falcons Into NFC Champions,” The Ringer, September 12, 2017, https://www.theringer.com/nfl/2017/9/12/16293216/atlanta-falcons-thomas-dimitroff-cycling-team-sky."
+    },
+    {
+      "id": "n7-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"08_1_The_Surprising_Powe.xhtml#EndnotePhraseInText10\"><b>Just five years after Brailsford took over</b></a><b>:</b> Technically, the British riders won 57 percent of the road and track cycling medals at the 2008 Olympics. Fourteen gold medals were available in road and track cycling events. The Brits won eight of them.",
+      "text": "Just five years after Brailsford took over: Technically, the British riders won 57 percent of the road and track cycling medals at the 2008 Olympics. Fourteen gold medals were available in road and track cycling events. The Brits won eight of them."
+    },
+    {
+      "id": "n8-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"08_1_The_Surprising_Powe.xhtml#EndnotePhraseInText11\"><b>the Brits raised the bar</b></a><b>:</b> “World and Olympic Records Set at the 2012 Summer Olympics,” Wikipedia, December 8, 2017, <a href=\"https://en.wikipedia.org/wiki/World_and_Olympic_records_set_at_the_2012_Summer_Olympics#Cycling\">https://en.wikipedia.org/wiki/World_and_Olympic_records_set_at_the_2012_Summer_Olympics#Cycling</a>.",
+      "text": "the Brits raised the bar: “World and Olympic Records Set at the 2012 Summer Olympics,” Wikipedia, December 8, 2017, https://en.wikipedia.org/wiki/World_and_Olympic_records_set_at_the_2012_Summer_Olympics#Cycling."
+    },
+    {
+      "id": "n9-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"08_1_The_Surprising_Powe.xhtml#EndnotePhraseInText12\"><b>Bradley Wiggins became the first British cyclist</b></a><b>: </b>Andrew Longmore, “Bradley Wiggins,” <i>Encyclopaedia Britannica</i>, <a href=\"https://www.britannica.com/biography/Bradley-Wiggins\">https://www.britannica.com/biography/Bradley-Wiggins</a>, last modified April 21, 2018.",
+      "text": "Bradley Wiggins became the first British cyclist: Andrew Longmore, “Bradley Wiggins,” Encyclopaedia Britannica, https://www.britannica.com/biography/Bradley-Wiggins, last modified April 21, 2018."
+    },
+    {
+      "id": "n10-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"08_1_The_Surprising_Powe.xhtml#EndnotePhraseInText13\"><b>Chris Froome won</b></a><b>: </b>Karen Sparks, “Chris Froome,” <i>Encyclopaedia Britannica</i>, <a href=\"https://www.britannica.com/biography/Chris-Froome\">https://www.britannica.com/biography/Chris-Froome</a>, last modified October 23, 2017.",
+      "text": "Chris Froome won: Karen Sparks, “Chris Froome,” Encyclopaedia Britannica, https://www.britannica.com/biography/Chris-Froome, last modified October 23, 2017."
+    },
+    {
+      "id": "n11-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"08_1_The_Surprising_Powe.xhtml#EndnotePhraseInText14\"><b>During the ten-year span from 2007 to 2017</b></a><b>: </b>“Medals won by the Great Britain Cycling Team at world championships, Olympic Games and Paralympic Games since 2000,” British Cycling, https://www.britishcycling.org.uk/gbcyclingteam/article/Gbrst_gb-cyclingteam-GB-Cycling-Team-Medal-History—0?c=EN#K0dWAPjq84CV8Wzw.99 [inactive], accessed June 8, 2018.",
+      "text": "During the ten-year span from 2007 to 2017: “Medals won by the Great Britain Cycling Team at world championships, Olympic Games and Paralympic Games since 2000,” British Cycling, https://www.britishcycling.org.uk/gbcyclingteam/article/Gbrst_gb-cyclingteam-GB-Cycling-Team-Medal-History—0?c=EN#K0dWAPjq84CV8Wzw.99 [inactive], accessed June 8, 2018."
+    },
+    {
+      "id": "n12-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"08_1_The_Surprising_Powe.xhtml#EndnotePhraseInText15\"><b>you’ll end up thirty-seven times better</b></a><b>: </b>Jason Shen, an entrepreneur and writer, received an early look at this book. After reading this chapter, he remarked: “If the gains were linear, you’d predict to be 3.65x better off. But because it is exponential, the improvement is actually 10x greater.” April 3, 2018.",
+      "text": "you’ll end up thirty-seven times better: Jason Shen, an entrepreneur and writer, received an early look at this book. After reading this chapter, he remarked: “If the gains were linear, you’d predict to be 3.65x better off. But because it is exponential, the improvement is actually 10x greater.” April 3, 2018."
+    },
+    {
+      "id": "n13-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"08_1_The_Surprising_Powe.xhtml#EndnotePhraseInText16\"><b>Habits are the compound interest</b></a><b>: </b>Many people have noted how habits multiply over time. Here are some of my favorite articles and books on the subject: Leo Babauta, “The Power of Habit Investments,” Zen Habits, January 28, 2013, <a href=\"https://zenhabits.net/bank\">https://zenhabits.net/bank</a>; Morgan Housel, “The Freakishly Strong Base,” Collaborative Fund, October 31, 2017, <a href=\"http://www.collaborativefund.com/blog/the-freakishly-strong-base\">http://www.collaborativefund.com/blog/the-freakishly-strong-base</a>; Darren Hardy, <i>The Compound Effect</i> (New York: Vanguard Press, 2012).",
+      "text": "Habits are the compound interest: Many people have noted how habits multiply over time. Here are some of my favorite articles and books on the subject: Leo Babauta, “The Power of Habit Investments,” Zen Habits, January 28, 2013, https://zenhabits.net/bank; Morgan Housel, “The Freakishly Strong Base,” Collaborative Fund, October 31, 2017, http://www.collaborativefund.com/blog/the-freakishly-strong-base; Darren Hardy, The Compound Effect (New York: Vanguard Press, 2012)."
+    },
+    {
+      "id": "n14-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"08_1_The_Surprising_Powe.xhtml#EndnotePhraseInText17\"><b>Accomplishing one extra task</b></a><b>: </b>As Sam Altman says, “A small productivity gain, compounded over 50 years, is worth a lot.” “Productivity,” Sam Altman. April 10, 2018, <a href=\"http://blog.samaltman.com/productivity\">http://blog.samaltman.com/productivity</a>.",
+      "text": "Accomplishing one extra task: As Sam Altman says, “A small productivity gain, compounded over 50 years, is worth a lot.” “Productivity,” Sam Altman. April 10, 2018, http://blog.samaltman.com/productivity."
+    },
+    {
+      "id": "n15-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"08_1_The_Surprising_Powe.xhtml#EndnotePhraseInText18\"><b>Habits are a double-edged sword</b></a><b>: </b>I’d like to credit Jason Hreha with originally describing habits to me in this way. Jason Hreha (@jhreha), “They’re a double edged sword,” Twitter, February 21, 2018, https://twitter.com/jhreha/status/966430907371433984 [inactive].",
+      "text": "Habits are a double-edged sword: I’d like to credit Jason Hreha with originally describing habits to me in this way. Jason Hreha (@jhreha), “They’re a double edged sword,” Twitter, February 21, 2018, https://twitter.com/jhreha/status/966430907371433984 [inactive]."
+    },
+    {
+      "id": "n16-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"08_1_The_Surprising_Powe.xhtml#EndnotePhraseInText19\"><b>The more tasks you can handle without thinking</b></a><b>:</b> Michael (@mmay3r), “The foundation of productivity is habits. The more you do automatically, the more you’re subsequently freed to do. This effect compounds,” Twitter, April 10, 2018, <a href=\"https://twitter.com/mmay3r/status/983837519274889216\">https://twitter.com/mmay3r/status/983837519274889216</a>.",
+      "text": "The more tasks you can handle without thinking: Michael (@mmay3r), “The foundation of productivity is habits. The more you do automatically, the more you’re subsequently freed to do. This effect compounds,” Twitter, April 10, 2018, https://twitter.com/mmay3r/status/983837519274889216."
+    },
+    {
+      "id": "n17-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"08_1_The_Surprising_Powe.xhtml#EndnotePhraseInText20\"><b>each book you read not only teaches</b></a><b>:</b> This idea—that learning new ideas increases the value of your old ideas—is something I first heard about from Patrick O’Shaughnessy, who writes, “This is why knowledge compounds. Old stuff that was a 4/10 in value can become a 10/10, unlocked by another book in the future.” <a href=\"http://investorfieldguide.com/reading-tweet-storm\">http://investorfieldguide.com/reading-tweet-storm</a>.",
+      "text": "each book you read not only teaches: This idea—that learning new ideas increases the value of your old ideas—is something I first heard about from Patrick O’Shaughnessy, who writes, “This is why knowledge compounds. Old stuff that was a 4/10 in value can become a 10/10, unlocked by another book in the future.” http://investorfieldguide.com/reading-tweet-storm."
+    },
+    {
+      "id": "n18-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"08_1_The_Surprising_Powe.xhtml#EndnotePhraseInText21\"><b>Cancer spends 80 percent of its life undetectable</b></a><b>:</b> “How to Live a Longer, Higher Quality Life, with Peter Attia, M.D.,” Investor’s Field Guide, March 7, 2017, <a href=\"http://investorfieldguide.com/attia\">http://investorfieldguide.com/attia</a>.",
+      "text": "Cancer spends 80 percent of its life undetectable: “How to Live a Longer, Higher Quality Life, with Peter Attia, M.D.,” Investor’s Field Guide, March 7, 2017, http://investorfieldguide.com/attia."
+    },
+    {
+      "id": "n19-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"08_1_The_Surprising_Powe.xhtml#EndnotePhraseInText22\"><b>The San Antonio Spurs</b></a><b>: </b>Matt Moore, “NBA Finals: A Rock, Hammer and Cracking of Spurs’ Majesty in Game 7,” CBS Sports, June 21, 2013, <a href=\"https://www.cbssports.com/nba/news/nba-finals-a-rock-hammer-and-cracking-of-spurs-majesty-in-game-7\">https://www.cbssports.com/nba/news/nba-finals-a-rock-hammer-and-cracking-of-spurs-majesty-in-game-7</a>.",
+      "text": "The San Antonio Spurs: Matt Moore, “NBA Finals: A Rock, Hammer and Cracking of Spurs’ Majesty in Game 7,” CBS Sports, June 21, 2013, https://www.cbssports.com/nba/news/nba-finals-a-rock-hammer-and-cracking-of-spurs-majesty-in-game-7."
+    },
+    {
+      "id": "n20-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "Inspiration for <a href=\"08_1_The_Surprising_Powe.xhtml#Endnote22\">this drawing</a> came from a tweet titled “Deception of linear vs exponential” by @MlichaelW. May 19, 2018. https://twitter.com/MlichaelW/status/997878086132817920 [inactive].",
+      "text": "Inspiration for this drawing came from a tweet titled “Deception of linear vs exponential” by @MlichaelW. May 19, 2018. https://twitter.com/MlichaelW/status/997878086132817920 [inactive]."
+    },
+    {
+      "id": "n21-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"08_1_The_Surprising_Powe.xhtml#EndnotePhraseInText23\"><b>The seed of every habit</b></a><b>:</b> This paragraph was inspired by a quote from Mr. Mircea, an account on Twitter, who wrote, “each habit began its life as a single decision.” <a href=\"https://twitter.com/mistermircea\">https://twitter.com/mistermircea</a>.",
+      "text": "The seed of every habit: This paragraph was inspired by a quote from Mr. Mircea, an account on Twitter, who wrote, “each habit began its life as a single decision.” https://twitter.com/mistermircea."
+    },
+    {
+      "id": "n22-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"08_1_The_Surprising_Powe.xhtml#EndnotePhraseInText24\"><b>the goal cannot be what differentiates the winners from the losers</b></a><b>:</b> Hat tip to CrossFit coach Ben Bergeron for inspiring this quote during a conversation I had with him on February 28, 2017.",
+      "text": "the goal cannot be what differentiates the winners from the losers: Hat tip to CrossFit coach Ben Bergeron for inspiring this quote during a conversation I had with him on February 28, 2017."
+    },
+    {
+      "id": "n23-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"08_1_The_Surprising_Powe.xhtml#EndnotePhraseInText25\"><b>You fall to the level of your systems</b></a><b>:</b> This line was inspired by the following quote from Archilochus: “We don’t rise to the level of our expectations, we fall to the level of our training.”",
+      "text": "You fall to the level of your systems: This line was inspired by the following quote from Archilochus: “We don’t rise to the level of our expectations, we fall to the level of our training.”"
+    },
+    {
+      "id": "f1-001",
+      "tag": "p",
+      "css_class": "xFootnote-Text",
+      "source_file": "OEBPS/xhtml/43_Footnote.xhtml",
+      "html": "<a href=\"08_1_The_Surprising_Powe.xhtml#footnote-002-backlink\">*</a> As this book was going to print, new information about the British Cycling team has come out. You can see my thoughts at <a href=\"http://atomichabits.com/cycling\">atomichabits.com/cycling</a>.",
+      "text": "* As this book was going to print, new information about the British Cycling team has come out. You can see my thoughts at atomichabits.com/cycling."
+    },
+    {
+      "id": "f2-001",
+      "tag": "p",
+      "css_class": "xFootnote-Text",
+      "source_file": "OEBPS/xhtml/44_Footnote.xhtml",
+      "html": "<a href=\"08_1_The_Surprising_Powe.xhtml#footnote-001-backlink\">*</a> I geeked out and actually calculated this. Washington, D.C., is about 225 miles from New York City. Assuming you are flying on a 747 or an Airbus A380, changing the heading by 3.5 degrees as you leave Los Angeles likely causes the nose of the airplane to shift between 7.2 to 7.6 feet, or about 86 to 92 inches. A very small shift in direction can lead to a very meaningful change in destination.",
+      "text": "* I geeked out and actually calculated this. Washington, D.C., is about 225 miles from New York City. Assuming you are flying on a 747 or an Airbus A380, changing the heading by 3.5 degrees as you leave Los Angeles likely causes the nose of the airplane to shift between 7.2 to 7.6 feet, or about 86 to 92 inches. A very small shift in direction can lead to a very meaningful change in destination."
+    }
+  ],
+  "body": [
+    {
+      "source_file": "OEBPS/xhtml/08_1_The_Surprising_Powe.xhtml",
+      "html": "<body id=\"x9780735211308_EPUB-6\" lang=\"en-US\">\n\t\t<div class=\"w100\">\n\t\t\t<img alt=\"\" class=\"w100\" src=\"../images/Revised_dots.jpg\">\n\t\t</div>\n\t\t<h2 class=\"x03-Chapter-Number\" id=\"_idParaDest-9\" data-block-id=\"b1-001\"><span id=\"page_13\" role=\"doc-pagebreak\" title=\"13\" data-epub-type=\"pagebreak\"></span>1</h2>\n\t\t<h2 class=\"x03-Chapter-Title\" id=\"_idParaDest-10\" data-block-id=\"b1-002\">The Surprising Power of Atomic Habits</h2>\n\t\t<p class=\"x03-CO-Body-Text\" data-block-id=\"b1-003\">T<span class=\"RunIn\">HE FATE</span><span class=\"RunIn\"> OF </span>British Cycling changed one day in 2003. The organization, which was the governing body for professional cycling in Great Britain, had recently hired Dave Brailsford as its new performance director. At the time, professional cyclists in Great Britain had endured nearly one hundred years of mediocrity. Since 1908, British road cyclers had won <span id=\"EndnotePhraseInText4\"></span>just a single gold medal at the Olympic Games, and they had fared even worse in cycling’s biggest race, <span id=\"EndnotePhraseInText5\"></span>the Tour de France. In 110 years, no British cyclist had ever won the event.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-004\">In fact, the performance of British riders had been so underwhelming that <span id=\"EndnotePhraseInText6\"></span>one of the top bike manufacturers in Europe refused to sell bikes to the team because they were afraid that it would hurt sales if other professionals saw the Brits using their gear.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-005\">Brailsford had been hired to put British Cycling on a new trajectory. What made him different from previous coaches was his relentless commitment to a strategy that he referred to as “the aggregation of marginal gains,” which was the philosophy of searching for a tiny margin of improvement in everything you do. Brailsford said, “<span id=\"EndnotePhraseInText7\"></span>The whole principle came from the idea that if you broke down everything you <span id=\"page_14\" role=\"doc-pagebreak\" title=\"14\" data-epub-type=\"pagebreak\"></span>could think of that goes into riding a bike, and then improve it by 1 percent, you will get a significant increase when you put them all together.”</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-006\"><span id=\"EndnotePhraseInText8\"></span>Brailsford and his coaches began by making small adjustments you might expect from a professional cycling team. They redesigned the bike seats to make them more comfortable and rubbed alcohol on the tires for a better grip. They asked riders to wear electrically heated overshorts to maintain ideal muscle temperature while riding and used biofeedback sensors to monitor how each athlete responded to a particular workout. The team tested various fabrics in a wind tunnel and had their outdoor riders switch to indoor racing suits, which proved to be lighter and more aerodynamic.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-007\">But they didn’t stop there. Brailsford and his team continued to find 1 percent improvements in overlooked and unexpected areas. They tested different types of massage gels to see which one led to the fastest muscle recovery. They hired a surgeon to teach each rider the best way to wash their hands to reduce the chances of catching a cold. They determined the type of pillow and mattress that led to the best night’s sleep for each rider. <span id=\"EndnotePhraseInText9\"></span>They even painted the inside of the team truck white, which helped them spot little bits of dust that would normally slip by unnoticed but could degrade the performance of the finely tuned bikes.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-008\">As these and hundreds of other small improvements accumulated, the results came faster than anyone could have imagined.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-009\"><span id=\"EndnotePhraseInText10\"></span>Just five years after Brailsford took over, the British Cycling team dominated the road and track cycling events at the 2008 Olympic Games in Beijing, where they won an astounding 60 percent of the gold medals available. Four years later, when the Olympic Games came to London, <span id=\"EndnotePhraseInText11\"></span>the Brits raised the bar as they set nine Olympic records and seven world records.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-010\">That same year, <span id=\"EndnotePhraseInText12\"></span>Bradley Wiggins became the first British cyclist to win the Tour de France. The next year, his teammate <span id=\"EndnotePhraseInText13\"></span>Chris Froome won the race, and he would go on to win again in 2015, 2016, and 2017, giving the British team five Tour de France victories in six years.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-011\"><span id=\"page_15\" role=\"doc-pagebreak\" title=\"15\" data-epub-type=\"pagebreak\"></span><span id=\"EndnotePhraseInText14\"></span>During the ten-year span from 2007 to 2017, British cyclists won 178 world championships and sixty-six Olympic or Paralympic gold medals and captured five Tour de France victories in what is widely regarded as the most successful run in cycling history.<span id=\"footnote-002-backlink\"><a href=\"43_Footnote.xhtml#footnote_1\" role=\"doc-noteref\" data-epub-type=\"noteref\">*</a></span></p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-012\">How does this happen? How does a team of previously ordinary athletes transform into world champions with tiny changes that, at first glance, would seem to make a modest difference at best? Why do small improvements accumulate into such remarkable results, and how can you replicate this approach in your own life?</p>\n\t\t<h3 class=\"x05-Head-A\" data-block-id=\"b1-013\">WHY SMALL HABITS MAKE A BIG DIFFERENCE</h3>\n\t\t<p class=\"x04-Body-Text-FL\" data-block-id=\"b1-014\">It is so easy to overestimate the importance of one defining moment and underestimate the value of making small improvements on a daily basis. Too often, we convince ourselves that massive success requires massive action. Whether it is losing weight, building a business, writing a book, winning a championship, or achieving any other goal, we put pressure on ourselves to make some earth-shattering improvement that everyone will talk about.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-015\">Meanwhile, improving by 1 percent isn’t particularly notable—sometimes it isn’t even <i>noticeable</i>—but it can be far more meaningful, especially in the long run. The difference a tiny improvement can make over time is astounding. Here’s how the math works out: if you can get 1 percent better each day for one year, <span id=\"EndnotePhraseInText15\"></span>you’ll end up thirty-seven times better by the time you’re done. Conversely, if you get 1 percent worse each day for one year, you’ll decline nearly down to zero. What starts as a small win or a minor setback accumulates into something much more.</p>\n\t\t<h3 class=\"x05-Head-A\" data-block-id=\"b1-016\">1% BETTER EVERY DAY</h3>\n\t\t<p class=\"x05-Subhead-A\" data-block-id=\"b1-017\">1% worse every day for one year.  0.99<span class=\"SUP\">365</span> = 00.03</p>\n\t\t<p class=\"x05-Subhead-A\" data-block-id=\"b1-018\">1% better every day for one year.  1.01<span class=\"SUP\">365</span> = 37.78</p>\n\t\t<figure>\n\t\t\t<div class=\"w100\">\n\t\t\t\t<img alt=\"\" class=\"w100\" src=\"../images/001_1PercentBetterEveryDay.jpg\">\n\t\t\t</div>\n\t\t\t<figcaption>\n\t\t\t\t<p class=\"x12-Caption\" data-block-id=\"b1-019\">FIGURE 1: The effects of small habits compound over time. For example, if you can get just 1 percent better each day, you’ll end up with results that are over 37 times better after one year.</p>\n\t\t\t</figcaption>\n\t\t</figure>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-020\"><span id=\"page_16\" role=\"doc-pagebreak\" title=\"16\" data-epub-type=\"pagebreak\"></span><span id=\"EndnotePhraseInText16\"></span>Habits are the compound interest of self-improvement. The same way that money multiplies through compound interest, the effects of your habits multiply as you repeat them. They seem to make little difference on any given day and yet the impact they deliver over the months and years can be enormous. It is only when looking back two, five, or perhaps ten years later that the value of good habits and the cost of bad ones becomes strikingly apparent.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-021\">This can be a difficult concept to appreciate in daily life. We often <span id=\"page_17\" role=\"doc-pagebreak\" title=\"17\" data-epub-type=\"pagebreak\"></span>dismiss small changes because they don’t seem to matter very much in the moment. If you save a little money now, you’re still not a millionaire. If you go to the gym three days in a row, you’re still out of shape. If you study Mandarin for an hour tonight, you still haven’t learned the language. We make a few changes, but the results never seem to come quickly and so we slide back into our previous routines.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-022\">Unfortunately, the slow pace of transformation also makes it easy to let a bad habit slide. If you eat an unhealthy meal today, the scale doesn’t move much. If you work late tonight and ignore your family, they will forgive you. If you procrastinate and put your project off until tomorrow, there will usually be time to finish it later. A single decision is easy to dismiss.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-023\">But when we repeat 1 percent errors, day after day, by replicating poor decisions, duplicating tiny mistakes, and rationalizing little excuses, our small choices compound into toxic results. It’s the accumulation of many missteps—a 1 percent decline here and there—that eventually leads to a problem.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-024\">The impact created by a change in your habits is similar to the effect of shifting the route of an airplane by just a few degrees. Imagine you are flying from Los Angeles to New York City. If a pilot leaving from LAX adjusts the heading just 3.5 degrees south, you will land in Washington, D.C., instead of New York. Such a small change is barely noticeable at takeoff—the nose of the airplane moves just a few feet—but when magnified across the entire United States, you end up hundreds of miles apart.<span id=\"footnote-001-backlink\"><a href=\"44_Footnote.xhtml#footnote_2\" role=\"doc-noteref\" data-epub-type=\"noteref\">*</a></span></p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-025\">Similarly, a slight change in your daily habits can guide your life to a very different destination. Making a choice that is 1 percent better or 1 percent worse seems insignificant in the moment, but over the span <span id=\"page_18\" role=\"doc-pagebreak\" title=\"18\" data-epub-type=\"pagebreak\"></span>of moments that make up a lifetime these choices determine the difference between who you are and who you could be. Success is the product of daily habits—not once-in-a-lifetime transformations.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-026\">That said, it doesn’t matter how successful or unsuccessful you are right now. What matters is whether your habits are putting you on the path toward success. You should be far more concerned with your current trajectory than with your current results. If you’re a millionaire but you spend more than you earn each month, then you’re on a bad trajectory. If your spending habits don’t change, it’s not going to end well. Conversely, if you’re broke, but you save a little bit every month, then you’re on the path toward financial freedom—even if you’re moving slower than you’d like.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-027\">Your outcomes are a lagging measure of your habits. Your net worth is a lagging measure of your financial habits. Your weight is a lagging measure of your eating habits. Your knowledge is a lagging measure of your learning habits. Your clutter is a lagging measure of your cleaning habits. You get what you repeat.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-028\">If you want to predict where you’ll end up in life, all you have to do is follow the curve of tiny gains or tiny losses, and see how your daily choices will compound ten or twenty years down the line. Are you spending less than you earn each month? Are you making it into the gym each week? Are you reading books and learning something new each day? Tiny battles like these are the ones that will define your future self.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-029\">Time magnifies the margin between success and failure. It will multiply whatever you feed it. Good habits make time your ally. Bad habits make time your enemy.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-030\"><span id=\"EndnotePhraseInText18\"></span>Habits are a double-edged sword. Bad habits can cut you down just as easily as good habits can build you up, which is why understanding the details is crucial. You need to know how habits work and how to design them to your liking, so you can avoid the dangerous half of the blade.</p>\n\t\t<p class=\"x08-Table-Title\" data-block-id=\"b1-031\"><span id=\"page_19\" role=\"doc-pagebreak\" title=\"19\" data-epub-type=\"pagebreak\"></span>YOUR HABITS CAN COMPOUND FOR YOU OR AGAINST YOU</p>\n\t\t<div class=\"table\">\n\t\t\t<p class=\"x08-Table-Column-Head-3-First\" data-block-id=\"b1-032\">Positive Compounding</p>\n\t\t\t<p class=\"x08-Table-Body\" data-block-id=\"b1-033\"><b>Productivity compounds. <span id=\"EndnotePhraseInText17\"></span></b>Accomplishing one extra task is a small feat on any given day, but it counts for a lot over an entire career. The effect of automating an old task or mastering a new skill can be even greater. <span id=\"EndnotePhraseInText19\"></span>The more tasks you can handle without thinking, the more your brain is free to focus on other areas.</p>\n\t\t\t<p class=\"x08-Table-Body\" data-block-id=\"b1-034\"><b>Knowledge compounds. </b>Learning one new idea won’t make you a genius, but a commitment to lifelong learning can be transformative. Furthermore, <span id=\"EndnotePhraseInText20\"></span>each book you read not only teaches you something new but also opens up different ways of thinking about old ideas. As Warren Buffett says, “That’s how knowledge works. It builds up, like compound interest.”</p>\n\t\t\t<p class=\"x08-Table-Body\" data-block-id=\"b1-035\"><b>Relationships compound. </b>People reflect your behavior back to you. The more you help others, the more others want to help you. Being a little bit nicer in each interaction can result in a network of broad and strong connections over time.</p>\n\t\t\t<p class=\"x08-Table-Column-Head-3\" data-block-id=\"b1-036\">Negative Compounding</p>\n\t\t\t<p class=\"x08-Table-Body\" data-block-id=\"b1-037\"><b>Stress compounds.</b> The frustration of a traffic jam. The weight of parenting responsibilities. The worry of making ends meet. The strain of slightly high blood pressure. By themselves, these common causes of stress are manageable. But when they persist for years, little stresses compound into serious health issues.</p>\n\t\t\t<p class=\"x08-Table-Body\" data-block-id=\"b1-038\"><b>Negative thoughts compound. </b>The more you think of yourself as worthless, stupid, or ugly, the more you condition yourself to interpret life that way. You get trapped in a thought loop. The same is true for how you think about others. Once you fall into the habit of seeing people as angry, unjust, or selfish, you see those kind of people everywhere.</p>\n\t\t\t<p class=\"x08-Table-Body\" data-block-id=\"b1-039\"><b>Outrage compounds. </b>Riots, protests, and mass movements are rarely the result of a single event. Instead, a long series of microaggressions and daily aggravations slowly multiply until one event tips the scales and outrage spreads like wildfire.</p>\n\t\t</div>\n\t\t<h3 class=\"x05-Head-A\" data-block-id=\"b1-040\"><span id=\"page_20\" role=\"doc-pagebreak\" title=\"20\" data-epub-type=\"pagebreak\"></span>WHAT PROGRESS IS REALLY LIKE</h3>\n\t\t<p class=\"x04-Body-Text-FL\" data-block-id=\"b1-041\">Imagine that you have an ice cube sitting on the table in front of you. The room is cold and you can see your breath. It is currently twenty-five degrees. Ever so slowly, the room begins to heat up.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-042\">Twenty-six degrees.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-043\">Twenty-seven.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-044\">Twenty-eight.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-045\">The ice cube is still sitting on the table in front of you.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-046\">Twenty-nine degrees.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-047\">Thirty.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-048\">Thirty-one.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-049\">Still, nothing has happened.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-050\">Then, thirty-two degrees. The ice begins to melt. A one-degree shift, seemingly no different from the temperature increases before it, has unlocked a huge change.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-051\">Breakthrough moments are often the result of many previous actions, which build up the potential required to unleash a major change. This pattern shows up everywhere. <span id=\"EndnotePhraseInText21\"></span>Cancer can spend 80 percent of its life undetectable, then takes over the body in months. Bamboo can barely be seen for the first five years as it builds extensive root systems underground before exploding ninety feet into the air within six weeks.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-052\">Similarly, habits often appear to make no difference until you cross a critical threshold and unlock a new level of performance. In the early and middle stages of any quest, there is often a Valley of Disappointment. You expect to make progress in a linear fashion and it’s frustrating how ineffective changes can seem during the first days, weeks, and even months. It doesn’t feel like you are going anywhere. It’s a hallmark of any compounding process: the most powerful outcomes are delayed.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-053\">This is one of the core reasons why it is so hard to build habits that <span id=\"page_21\" role=\"doc-pagebreak\" title=\"21\" data-epub-type=\"pagebreak\"></span>last. People make a few small changes, fail to see a tangible result, and decide to stop. You think, “I’ve been running every day for a month, so why can’t I see any change in my body?” Once this kind of thinking takes over, it’s easy to let good habits fall by the wayside. But in order to make a meaningful difference, habits need to persist long enough to break through this plateau—what I call the<i> Plateau of Latent Potential</i>.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-054\">If you find yourself struggling to build a good habit or break a bad one, it is not because you have lost your ability to improve. It is often because you have not yet crossed the Plateau of Latent Potential. Complaining about not achieving success despite working hard is like complaining about an ice cube not melting when you heated it from twenty-five to thirty-one degrees. Your work was not wasted; it is just being stored. All the action happens at thirty-two degrees.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-055\">When you finally break through the Plateau of Latent Potential, people will call it an overnight success. The outside world only sees the most dramatic event rather than all that preceded it. But you know that it’s the work you did long ago—when it seemed that you weren’t making any progress—that makes the jump today possible.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-056\">It is the human equivalent of geological pressure. Two tectonic plates can grind against one another for millions of years, the tension slowly building all the while. Then, one day, they rub each other once again, in the same fashion they have for ages, but this time the tension is too great. An earthquake erupts. Change can take years—before it happens all at once.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-057\">Mastery requires patience. <span id=\"EndnotePhraseInText22\"></span>The San Antonio Spurs, one of the most successful teams in NBA history, have a quote from social reformer Jacob Riis hanging in their locker room: “When nothing seems to help, I go and look at the stonecutter hammering away at his rock, perhaps a hundred times without as much as a crack showing in it. Yet at the hundred and first blow it will split in two, and I know it was not that blow that did it—but all that had gone before.”</p>\n\t\t<h3 class=\"x05-Head-A\" data-block-id=\"b1-058\"><span id=\"Endnote22\"></span>THE PLATEAU OF LATENT POTENTIAL</h3>\n\t\t<figure>\n\t\t\t<div class=\"w80c\">\n\t\t\t\t<img alt=\"\" class=\"w100\" src=\"../images/002_LatentPotentialvsLinearProgress.jpg\">\n\t\t\t</div>\n\t\t\t<figcaption>\n\t\t\t\t<p class=\"x12-Caption\" data-block-id=\"b1-059\"><span id=\"page_22\" role=\"doc-pagebreak\" title=\"22\" data-epub-type=\"pagebreak\"></span>FIGURE 2: We often expect progress to be linear. At the very least, we hope it will come quickly. In reality, the results of our efforts are often delayed. It is not until months or years later that we realize the true value of the previous work we have done. This can result in a “valley of disappointment” where people feel discouraged after putting in weeks or months of hard work without experiencing any results. However, this work was not wasted. It was simply being stored. It is not until much later that the full value of previous efforts is revealed.</p>\n\t\t\t</figcaption>\n\t\t</figure>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-060\">All big things come from small beginnings. <span id=\"EndnotePhraseInText23\"></span>The seed of every habit is a single, tiny decision. But as that decision is repeated, a habit sprouts and grows stronger. Roots entrench themselves and branches grow. The task of breaking a bad habit is like uprooting a powerful oak within <span id=\"page_23\" role=\"doc-pagebreak\" title=\"23\" data-epub-type=\"pagebreak\"></span>us. And the task of building a good habit is like cultivating a delicate flower one day at a time.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-061\">But what determines whether we stick with a habit long enough to survive the Plateau of Latent Potential and break through to the other side? What is it that causes some people to slide into unwanted habits and enables others to enjoy the compounding effects of good ones?</p>\n\t\t<h3 class=\"x05-Head-A\" data-block-id=\"b1-062\">FORGET ABOUT GOALS, FOCUS ON SYSTEMS INSTEAD</h3>\n\t\t<p class=\"x04-Body-Text-FL\" data-block-id=\"b1-063\">Prevailing wisdom claims that the best way to achieve what we want in life—getting into better shape, building a successful business, relaxing more and worrying less, spending more time with friends and family—is to set specific, actionable goals.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-064\">For many years, this was how I approached my habits, too. Each one was a goal to be reached. I set goals for the grades I wanted to get in school, for the weights I wanted to lift in the gym, for the profits I wanted to earn in business. I succeeded at a few, but I failed at a lot of them. Eventually, I began to realize that my results had very little to do with the goals I set and nearly everything to do with the systems I followed.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-065\">What’s the difference between systems and goals? It’s a distinction I first learned from Scott Adams, the cartoonist behind the <i>Dilbert</i> comic. Goals are about the results you want to achieve. Systems are about the processes that lead to those results.</p>\n\t\t<ul>\n\t\t\t<li class=\"x07-List-Bulleted-First\">\n\t\t\t\t<p class=\"x07-List-Bulleted-First\" data-block-id=\"b1-066\">If you’re a coach, your goal might be to win a championship. Your system is the way you recruit players, manage your assistant coaches, and conduct practice.</p>\n\t\t\t</li>\n\t\t\t<li class=\"x07-List-Bulleted\">\n\t\t\t\t<p class=\"x07-List-Bulleted\" data-block-id=\"b1-067\"><span id=\"page_24\" role=\"doc-pagebreak\" title=\"24\" data-epub-type=\"pagebreak\"></span>If you’re an entrepreneur, your goal might be to build a million-dollar business. Your system is how you test product ideas, hire employees, and run marketing campaigns.</p>\n\t\t\t</li>\n\t\t\t<li class=\"x07-List-Bulleted-Last\">\n\t\t\t\t<p class=\"x07-List-Bulleted-Last\" data-block-id=\"b1-068\">If you’re a musician, your goal might be to play a new piece. Your system is how often you practice, how you break down and tackle difficult measures, and your method for receiving feedback from your instructor.</p>\n\t\t\t</li>\n\t\t</ul>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-069\">Now for the interesting question: If you completely ignored your goals and focused only on your system, would you still succeed? For example, if you were a basketball coach and you ignored your goal to win a championship and focused only on what your team does at practice each day, would you still get results?</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-070\">I think you would.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-071\">The goal in any sport is to finish with the best score, but it would be ridiculous to spend the whole game staring at the scoreboard. The only way to actually win is to get better each day. In the words of three-time Super Bowl winner Bill Walsh, “The score takes care of itself.” The same is true for other areas of life. If you want better results, then forget about setting goals. Focus on your system instead.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-072\">What do I mean by this? Are goals completely useless? Of course not. Goals are good for setting a direction, but systems are best for making progress. A handful of problems arise when you spend too much time thinking about your goals and not enough time designing your systems.</p>\n\t\t<h4 class=\"x05-Head-B\" data-block-id=\"b1-073\">Problem #1: Winners and losers have the same goals.</h4>\n\t\t<p class=\"x04-Body-Text-FL\" data-block-id=\"b1-074\">Goal setting suffers from a serious case of survivorship bias. We concentrate on the people who end up winning—the survivors—and <span id=\"page_25\" role=\"doc-pagebreak\" title=\"25\" data-epub-type=\"pagebreak\"></span>mistakenly assume that ambitious goals led to their success while overlooking all of the people who had the same objective but didn’t succeed.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-075\">Every Olympian wants to win a gold medal. Every candidate wants to get the job. And if successful and unsuccessful people share the same goals, then <span id=\"EndnotePhraseInText24\"></span>the goal cannot be what differentiates the winners from the losers. It wasn’t the <i>goal</i> of winning the Tour de France that propelled the British cyclists to the top of the sport. Presumably, they had wanted to win the race every year before—just like every other professional team. The goal had always been there. It was only when they implemented a <i>system</i> of continuous small improvements that they achieved a different outcome.</p>\n\t\t<h4 class=\"x05-Head-B\" data-block-id=\"b1-076\">Problem #2: Achieving a goal is only a momentary change.</h4>\n\t\t<p class=\"x04-Body-Text-FL\" data-block-id=\"b1-077\">Imagine you have a messy room and you set a goal to clean it. If you summon the energy to tidy up, then you will have a clean room—for now. But if you maintain the same sloppy, pack-rat habits that led to a messy room in the first place, soon you’ll be looking at a new pile of clutter and hoping for another burst of motivation. You’re left chasing the same outcome because you never changed the system behind it. You treated a symptom without addressing the cause.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-078\">Achieving a goal only changes your life <i>for the moment</i>. That’s the counterintuitive thing about improvement. We think we need to change our results, but the results are not the problem. What we really need to change are the systems that cause those results. When you solve problems at the results level, you only solve them temporarily. In order to improve for good, you need to solve problems at the systems level. Fix the inputs and the outputs will fix themselves.</p>\n\t\t<h4 class=\"x05-Head-B\" data-block-id=\"b1-079\"><span id=\"page_26\" role=\"doc-pagebreak\" title=\"26\" data-epub-type=\"pagebreak\"></span>Problem #3: Goals restrict your happiness.</h4>\n\t\t<p class=\"x04-Body-Text-FL\" data-block-id=\"b1-080\">The implicit assumption behind any goal is this: “Once I reach my goal, then I’ll be happy.” The problem with a goals-first mentality is that you’re continually putting happiness off until the next milestone. I’ve slipped into this trap so many times I’ve lost count. For years, happiness was always something for my future self to enjoy. I promised myself that once I gained twenty pounds of muscle or after my business was featured in the <i>New York Times</i>, then I could finally relax.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-081\">Furthermore, goals create an “either-or” conflict: either you achieve your goal and are successful or you fail and you are a disappointment. You mentally box yourself into a narrow version of happiness. This is misguided. It is unlikely that your actual path through life will match the exact journey you had in mind when you set out. It makes no sense to restrict your satisfaction to one scenario when there are many paths to success.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-082\">A systems-first mentality provides the antidote. When you fall in love with the process rather than the product, you don’t have to wait to give yourself permission to be happy. You can be satisfied anytime your system is running. And a system can be successful in many different forms, not just the one you first envision.</p>\n\t\t<h4 class=\"x05-Head-B\" data-block-id=\"b1-083\">Problem #4: Goals are at odds with long-term progress.</h4>\n\t\t<p class=\"x04-Body-Text-FL\" data-block-id=\"b1-084\">Finally, a goal-oriented mind-set can create a “yo-yo” effect. Many runners work hard for months, but as soon as they cross the finish line, they stop training. The race is no longer there to motivate them. When all of your hard work is focused on a particular goal, what is left to push you forward after you achieve it? This is why many people find themselves reverting to their old habits after accomplishing a goal.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-085\"><span id=\"page_27\" role=\"doc-pagebreak\" title=\"27\" data-epub-type=\"pagebreak\"></span>The purpose of setting goals is to win the game. The purpose of building systems is to continue playing the game. True long-term thinking is goal-less thinking. It’s not about any single accomplishment. It is about the cycle of endless refinement and continuous improvement. Ultimately, it is your commitment to the <i>process</i> that will determine your <i>progress</i>.</p>\n\t\t<h3 class=\"x05-Head-A\" data-block-id=\"b1-086\">A SYSTEM OF ATOMIC HABITS</h3>\n\t\t<p class=\"x04-Body-Text-FL\" data-block-id=\"b1-087\">If you’re having trouble changing your habits, the problem isn’t you. The problem is your system. Bad habits repeat themselves again and again not because you don’t want to change, but because you have the wrong system for change.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-088\">You do not rise to the level of your goals. <span id=\"EndnotePhraseInText25\"></span>You fall to the level of your systems.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-089\">Focusing on the overall system, rather than a single goal, is one of the core themes of this book. It is also one of the deeper meanings behind the word <i>atomic</i>. By now, you’ve probably realized that an atomic habit refers to a tiny change, a marginal gain, a 1 percent improvement. But atomic habits are not just any old habits, however small. They are little habits that are part of a larger system. Just as atoms are the building blocks of molecules, atomic habits are the building blocks of remarkable results.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-090\">Habits are like the atoms of our lives. Each one is a fundamental unit that contributes to your overall improvement. At first, these tiny routines seem insignificant, but soon they build on each other and fuel bigger wins that multiply to a degree that far outweighs the cost of their initial investment. They are both small and mighty. This is the meaning of the phrase <i>atomic habits</i>—a regular practice or routine that is not only small and easy to do, but also the source of incredible power; a component of the system of compound growth.</p>\n\t\t<p class=\"x06-Chapter-Summary-Head\" data-block-id=\"b1-091\"><span id=\"page_28\" role=\"doc-pagebreak\" title=\"28\" data-epub-type=\"pagebreak\"></span>Chapter Summary</p>\n\t\t<ul>\n\t\t\t<li class=\"x07-List-Bulleted\">\n\t\t\t\t<p class=\"x07-List-Bulleted\" data-block-id=\"b1-092\">Habits are the compound interest of self-improvement. Getting 1 percent better every day counts for a lot in the long-run.</p>\n\t\t\t</li>\n\t\t\t<li class=\"x07-List-Bulleted\">\n\t\t\t\t<p class=\"x07-List-Bulleted\" data-block-id=\"b1-093\">Habits are a double-edged sword. They can work for you or against you, which is why understanding the details is essential.</p>\n\t\t\t</li>\n\t\t\t<li class=\"x07-List-Bulleted\">\n\t\t\t\t<p class=\"x07-List-Bulleted\" data-block-id=\"b1-094\">Small changes often appear to make no difference until you cross a critical threshold. The most powerful outcomes of any compounding process are delayed. You need to be patient.</p>\n\t\t\t</li>\n\t\t\t<li class=\"x07-List-Bulleted\">\n\t\t\t\t<p class=\"x07-List-Bulleted\" data-block-id=\"b1-095\">An atomic habit is a little habit that is part of a larger system. Just as atoms are the building blocks of molecules, atomic habits are the building blocks of remarkable results.</p>\n\t\t\t</li>\n\t\t\t<li class=\"x07-List-Bulleted\">\n\t\t\t\t<p class=\"x07-List-Bulleted\" data-block-id=\"b1-096\">If you want better results, then forget about setting goals. Focus on your system instead.</p>\n\t\t\t</li>\n\t\t\t<li class=\"x07-List-Bulleted-Last\">\n\t\t\t\t<p class=\"x07-List-Bulleted-Last\" data-block-id=\"b1-097\">You do not rise to the level of your goals. You fall to the level of your systems.</p>\n\t\t\t</li>\n\t\t</ul>\n\t</body>\n"
+    }
+  ],
+  "endnotes": [
+    "<div><p class=\"x13-BM-Endnotes\" data-block-id=\"n1-001\"><a href=\"08_1_The_Surprising_Powe.xhtml#EndnotePhraseInText4\"><b>just a single gold medal at the Olympic Games</b></a><b>: </b>Matt Slater, “How GB Cycling Went from Tragic to Magic,” BBC Sport, April 14, 2008, <a href=\"http://news.bbc.co.uk/sport2/hi/olympics/cycling/7534073.stm\">http://news.bbc.co.uk/sport2/hi/olympics/cycling/7534073.stm</a>.</p>\n\t\t</div>",
+    "<div><p class=\"x13-BM-Endnotes\" data-block-id=\"n2-001\"><a href=\"08_1_The_Surprising_Powe.xhtml#EndnotePhraseInText5\"><b>the Tour de France</b></a><b>: </b>Tom Fordyce, “Tour de France 2017: Is Chris Froome Britain’s Least Loved Great Sportsman?” BBC Sport, July 23, 2017, <a href=\"https://www.bbc.com/sport/cycling/40692045\">https://www.bbc.com/sport/cycling/40692045</a>.</p>\n\t\t</div>",
+    "<div><p class=\"x13-BM-Endnotes\" data-block-id=\"n3-001\"><a href=\"08_1_The_Surprising_Powe.xhtml#EndnotePhraseInText6\"><b>one of the top bike manufacturers in Europe refused to sell bikes</b></a><b>:</b> Richard Moore, <i>Mastermind: How Dave Brailsford Reinvented the Wheel</i> (Glasgow: BackPage Press, 2013).</p>\n\t\t</div>",
+    "<div><p class=\"x13-BM-Endnotes\" data-block-id=\"n4-001\"><a href=\"08_1_The_Surprising_Powe.xhtml#EndnotePhraseInText7\"><b>“The whole principle came from the idea”</b></a><b>: </b>Matt Slater, “Olympics Cycling: Marginal Gains Underpin Team GB Dominance,” BBC, August 8, 2012, <a href=\"https://www.bbc.com/sport/olympics/19174302\">https://www.bbc.com/sport/olympics/19174302</a>.</p>\n\t\t</div>",
+    "<div><p class=\"x13-BM-Endnotes\" data-block-id=\"n5-001\"><a href=\"08_1_The_Surprising_Powe.xhtml#EndnotePhraseInText8\"><b>Brailsford and his coaches began by making small adjustments</b></a><b>:</b> Tim Harford, “Marginal Gains Matter but Gamechangers Transform,” Tim Harford, April 2017, <a href=\"http://timharford.com/2017/04/marginal-gains-matter-but-gamechangers-transform\">http://timharford.com/2017/04/marginal-gains-matter-but-gamechangers-transform</a>.</p>\n\t\t</div>",
+    "<div><p class=\"x13-BM-Endnotes\" data-block-id=\"n6-001\"><a href=\"08_1_The_Surprising_Powe.xhtml#EndnotePhraseInText9\"><b>they even painted the inside of the team truck white</b></a><b>: </b>Eben Harrell, “How 1% Performance Improvements Led to Olympic Gold,” <i>Harvard Business Review</i>, October 30, 2015, <a href=\"https://hbr.org/2015/10/how-1-performance-improvements-led-to-olympic-gold\">https://hbr.org/2015/10/how-1-performance-improvements-led-to-olympic-gold</a>; Kevin Clark, “How a Cycling Team Turned the Falcons Into NFC Champions,” The Ringer, September 12, 2017, <a href=\"https://www.theringer.com/nfl/2017/9/12/16293216/atlanta-falcons-thomas-dimitroff-cycling-team-sky\">https://www.theringer.com/nfl/2017/9/12/16293216/atlanta-falcons-thomas-dimitroff-cycling-team-sky</a>.</p>\n\t\t</div>",
+    "<div><p class=\"x13-BM-Endnotes\" data-block-id=\"n7-001\"><a href=\"08_1_The_Surprising_Powe.xhtml#EndnotePhraseInText10\"><b>Just five years after Brailsford took over</b></a><b>:</b> Technically, the British riders won 57 percent of the road and track cycling medals at the 2008 Olympics. Fourteen gold medals were available in road and track cycling events. The Brits won eight of them.</p>\n\t\t</div>",
+    "<div><p class=\"x13-BM-Endnotes\" data-block-id=\"n8-001\"><a href=\"08_1_The_Surprising_Powe.xhtml#EndnotePhraseInText11\"><b>the Brits raised the bar</b></a><b>:</b> “World and Olympic Records Set at the 2012 Summer Olympics,” Wikipedia, December 8, 2017, <a href=\"https://en.wikipedia.org/wiki/World_and_Olympic_records_set_at_the_2012_Summer_Olympics#Cycling\">https://en.wikipedia.org/wiki/World_and_Olympic_records_set_at_the_2012_Summer_Olympics#Cycling</a>.</p>\n\t\t</div>",
+    "<div><p class=\"x13-BM-Endnotes\" data-block-id=\"n9-001\"><a href=\"08_1_The_Surprising_Powe.xhtml#EndnotePhraseInText12\"><b>Bradley Wiggins became the first British cyclist</b></a><b>: </b>Andrew Longmore, “Bradley Wiggins,” <i>Encyclopaedia Britannica</i>, <a href=\"https://www.britannica.com/biography/Bradley-Wiggins\">https://www.britannica.com/biography/Bradley-Wiggins</a>, last modified April 21, 2018.</p>\n\t\t</div>",
+    "<div><p class=\"x13-BM-Endnotes\" data-block-id=\"n10-001\"><a href=\"08_1_The_Surprising_Powe.xhtml#EndnotePhraseInText13\"><b>Chris Froome won</b></a><b>: </b>Karen Sparks, “Chris Froome,” <i>Encyclopaedia Britannica</i>, <a href=\"https://www.britannica.com/biography/Chris-Froome\">https://www.britannica.com/biography/Chris-Froome</a>, last modified October 23, 2017.</p>\n\t\t</div>",
+    "<div><p class=\"x13-BM-Endnotes\" data-block-id=\"n11-001\"><span id=\"page_275\" role=\"doc-pagebreak\" title=\"275\" data-epub-type=\"pagebreak\"></span><a href=\"08_1_The_Surprising_Powe.xhtml#EndnotePhraseInText14\"><b>During the ten-year span from 2007 to 2017</b></a><b>: </b>“Medals won by the Great Britain Cycling Team at world championships, Olympic Games and Paralympic Games since 2000,” British Cycling, https://www.britishcycling.org.uk/gbcyclingteam/article/Gbrst_gb-cyclingteam-GB-Cycling-Team-Medal-History—0?c=EN#K0dWAPjq84CV8Wzw.99 [inactive], accessed June 8, 2018.</p>\n\t\t</div>",
+    "<div><p class=\"x13-BM-Endnotes\" data-block-id=\"n12-001\"><a href=\"08_1_The_Surprising_Powe.xhtml#EndnotePhraseInText15\"><b>you’ll end up thirty-seven times better</b></a><b>: </b>Jason Shen, an entrepreneur and writer, received an early look at this book. After reading this chapter, he remarked: “If the gains were linear, you’d predict to be 3.65x better off. But because it is exponential, the improvement is actually 10x greater.” April 3, 2018.</p>\n\t\t</div>",
+    "<div><p class=\"x13-BM-Endnotes\" data-block-id=\"n13-001\"><a href=\"08_1_The_Surprising_Powe.xhtml#EndnotePhraseInText16\"><b>Habits are the compound interest</b></a><b>: </b>Many people have noted how habits multiply over time. Here are some of my favorite articles and books on the subject: Leo Babauta, “The Power of Habit Investments,” Zen Habits, January 28, 2013, <a href=\"https://zenhabits.net/bank\">https://zenhabits.net/bank</a>; Morgan Housel, “The Freakishly Strong Base,” Collaborative Fund, October 31, 2017, <a href=\"http://www.collaborativefund.com/blog/the-freakishly-strong-base\">http://www.collaborativefund.com/blog/the-freakishly-strong-base</a>; Darren Hardy, <i>The Compound Effect</i> (New York: Vanguard Press, 2012).</p>\n\t\t</div>",
+    "<div><p class=\"x13-BM-Endnotes\" data-block-id=\"n14-001\"><a href=\"08_1_The_Surprising_Powe.xhtml#EndnotePhraseInText17\"><b>Accomplishing one extra task</b></a><b>: </b>As Sam Altman says, “A small productivity gain, compounded over 50 years, is worth a lot.” “Productivity,” Sam Altman. April 10, 2018, <a href=\"http://blog.samaltman.com/productivity\">http://blog.samaltman.com/productivity</a>.</p>\n\t\t</div>",
+    "<div><p class=\"x13-BM-Endnotes\" data-block-id=\"n15-001\"><a href=\"08_1_The_Surprising_Powe.xhtml#EndnotePhraseInText18\"><b>Habits are a double-edged sword</b></a><b>: </b>I’d like to credit Jason Hreha with originally describing habits to me in this way. Jason Hreha (@jhreha), “They’re a double edged sword,” Twitter, February 21, 2018, https://twitter.com/jhreha/status/966430907371433984 [inactive].</p>\n\t\t</div>",
+    "<div><p class=\"x13-BM-Endnotes\" data-block-id=\"n16-001\"><a href=\"08_1_The_Surprising_Powe.xhtml#EndnotePhraseInText19\"><b>The more tasks you can handle without thinking</b></a><b>:</b> Michael (@mmay3r), “The foundation of productivity is habits. The more you do automatically, the more you’re subsequently freed to do. This effect compounds,” Twitter, April 10, 2018, <a href=\"https://twitter.com/mmay3r/status/983837519274889216\">https://twitter.com/mmay3r/status/983837519274889216</a>.</p>\n\t\t</div>",
+    "<div><p class=\"x13-BM-Endnotes\" data-block-id=\"n17-001\"><a href=\"08_1_The_Surprising_Powe.xhtml#EndnotePhraseInText20\"><b>each book you read not only teaches</b></a><b>:</b> This idea—that learning new ideas increases the value of your old ideas—is something I first heard about from Patrick O’Shaughnessy, who writes, “This is why knowledge compounds. Old stuff that was a 4/10 in value can become a 10/10, unlocked by another book in the future.” <a href=\"http://investorfieldguide.com/reading-tweet-storm\">http://investorfieldguide.com/reading-tweet-storm</a>.</p>\n\t\t</div>",
+    "<div><p class=\"x13-BM-Endnotes\" data-block-id=\"n18-001\"><a href=\"08_1_The_Surprising_Powe.xhtml#EndnotePhraseInText21\"><b>Cancer spends 80 percent of its life undetectable</b></a><b>:</b> “How to Live a Longer, Higher Quality Life, with Peter Attia, M.D.,” Investor’s Field Guide, March 7, 2017, <a href=\"http://investorfieldguide.com/attia\">http://investorfieldguide.com/attia</a>.</p>\n\t\t</div>",
+    "<div><p class=\"x13-BM-Endnotes\" data-block-id=\"n19-001\"><a href=\"08_1_The_Surprising_Powe.xhtml#EndnotePhraseInText22\"><b>The San Antonio Spurs</b></a><b>: </b>Matt Moore, “NBA Finals: A Rock, Hammer and Cracking of Spurs’ Majesty in Game 7,” CBS Sports, June 21, 2013, <a href=\"https://www.cbssports.com/nba/news/nba-finals-a-rock-hammer-and-cracking-of-spurs-majesty-in-game-7\">https://www.cbssports.com/nba/news/nba-finals-a-rock-hammer-and-cracking-of-spurs-majesty-in-game-7</a>.</p>\n\t\t</div>",
+    "<div><p class=\"x13-BM-Endnotes\" data-block-id=\"n20-001\">Inspiration for <a href=\"08_1_The_Surprising_Powe.xhtml#Endnote22\">this drawing</a> came from a tweet titled “Deception of linear vs exponential” by @MlichaelW. May 19, 2018. https://twitter.com/MlichaelW/status/997878086132817920 [inactive].</p>\n\t\t</div>",
+    "<div><p class=\"x13-BM-Endnotes\" data-block-id=\"n21-001\"><a href=\"08_1_The_Surprising_Powe.xhtml#EndnotePhraseInText23\"><b>The seed of every habit</b></a><b>:</b> This paragraph was inspired by a quote from Mr. Mircea, an account on Twitter, who wrote, “each habit began its life as a single decision.” <a href=\"https://twitter.com/mistermircea\">https://twitter.com/mistermircea</a>.</p>\n\t\t</div>",
+    "<div><p class=\"x13-BM-Endnotes\" data-block-id=\"n22-001\"><span id=\"page_276\" role=\"doc-pagebreak\" title=\"276\" data-epub-type=\"pagebreak\"></span><a href=\"08_1_The_Surprising_Powe.xhtml#EndnotePhraseInText24\"><b>the goal cannot be what differentiates the winners from the losers</b></a><b>:</b> Hat tip to CrossFit coach Ben Bergeron for inspiring this quote during a conversation I had with him on February 28, 2017.</p>\n\t\t</div>",
+    "<div><p class=\"x13-BM-Endnotes\" data-block-id=\"n23-001\"><a href=\"08_1_The_Surprising_Powe.xhtml#EndnotePhraseInText25\"><b>You fall to the level of your systems</b></a><b>:</b> This line was inspired by the following quote from Archilochus: “We don’t rise to the level of our expectations, we fall to the level of our training.”</p>\n\t\t</div>"
+  ],
+  "footnotes": [
+    {
+      "source_file": "OEBPS/xhtml/43_Footnote.xhtml",
+      "html": "<body lang=\"en-US\">\n\t\t<div class=\"footnote\" id=\"footnote_1\" role=\"doc-footnote\" data-epub-type=\"footnote\">\n\t\t\t<p class=\"xFootnote-Text\" data-block-id=\"f1-001\"><a href=\"08_1_The_Surprising_Powe.xhtml#footnote-002-backlink\">*</a> As this book was going to print, new information about the British Cycling team has come out. You can see my thoughts at <a href=\"http://atomichabits.com/cycling\">atomichabits.com/cycling</a>.</p>\n\t\t</div>\n\t</body>\n"
+    },
+    {
+      "source_file": "OEBPS/xhtml/44_Footnote.xhtml",
+      "html": "<body lang=\"en-US\">\n\t\t<div class=\"footnote\" id=\"footnote_2\" role=\"doc-footnote\" data-epub-type=\"footnote\">\n\t\t\t<p class=\"xFootnote-Text\" data-block-id=\"f2-001\"><a href=\"08_1_The_Surprising_Powe.xhtml#footnote-001-backlink\">*</a> I geeked out and actually calculated this. Washington, D.C., is about 225 miles from New York City. Assuming you are flying on a 747 or an Airbus A380, changing the heading by 3.5 degrees as you leave Los Angeles likely causes the nose of the airplane to shift between 7.2 to 7.6 feet, or about 86 to 92 inches. A very small shift in direction can lead to a very meaningful change in destination.</p>\n\t\t</div>\n\t</body>\n"
+    }
+  ],
+  "images": [
+    "OEBPS/images/Revised_dots.jpg",
+    "OEBPS/images/001_1PercentBetterEveryDay.jpg",
+    "OEBPS/images/002_LatentPotentialvsLinearProgress.jpg"
+  ]
+}

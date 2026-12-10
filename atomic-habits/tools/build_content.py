@@ -156,7 +156,7 @@ def build():
     groups=[('导言','从作者的经历开始',['introduction']),('基础','为什么微小改变能带来巨大影响',[f'chapter-{i}' for i in range(1,4)]),('第一法则','让它显而易见',[f'chapter-{i}' for i in range(4,8)]),('第二法则','让它有吸引力',[f'chapter-{i}' for i in range(8,11)]),('第三法则','让它简便易行',[f'chapter-{i}' for i in range(11,15)]),('第四法则','让它令人满足',[f'chapter-{i}' for i in range(15,18)]),('进阶策略','如何从做得不错走向真正卓越',[f'chapter-{i}' for i in range(18,21)]),('结语','让改变持续下去',['conclusion']),('附录与其他资料','保留原书的补充内容、来源说明及索引',[e['id'] for e in entries if e['kind']=='supplement'])]
     byid={e['id']:e for e in entries};count=sum(e['kind']=='chapter' for e in published)
     overview=f'已译 {count} / 20 章，另有 {len(published)-count} 篇。'
-    contents=f'<article class="index-reader"><header class="chapter-header"><nav class="book-breadcrumb"><a href="../index.html">返回书架</a></nav><p class="eyebrow">ATOMIC HABITS · JAMES CLEAR</p><h1 id="chapter-start">原子习惯</h1><p class="reading-intro">从微小、可重复的行动开始，让习惯成为长期改变的一部分。</p><p id="reader-book-summary">{overview}</p><a id="reader-start-reading" href="./{published[0]["filename"]}">开始阅读</a></header>'
+    contents=f'<article class="index-reader"><header class="chapter-header"><nav class="book-breadcrumb"><a href="../index.html">返回书架</a></nav><p class="eyebrow">ATOMIC HABITS · JAMES CLEAR</p><h1 id="chapter-start">原子习惯</h1><p class="reading-intro">从微小、可重复的行动开始，让习惯成为长期改变的一部分。</p><p class="translation-status">{overview}</p><p id="reader-book-summary">当前可读 {len(published)} 篇</p><a id="reader-start-reading" href="./{published[0]["filename"]}">开始阅读</a></header>'
     for title,subtitle,ids in groups:
         contents+=f'<section class="catalogue-group"><h2>{esc(title)}</h2><p>{esc(subtitle)}</p><div class="chapter-list">'
         for ident in ids:

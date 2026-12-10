@@ -1,0 +1,10 @@
+{
+  "001_1PercentBetterEveryDay.jpg": {
+    "path": "assets/chapter-1/figure-1.svg",
+    "alt": "每天微小改善与退步的累积效果：向上的复利曲线与向下衰减曲线。"
+  },
+  "002_LatentPotentialvsLinearProgress.jpg": {
+    "path": "assets/chapter-1/figure-2.svg",
+    "alt": "潜能积累平台期：实际成果曲线先低于线性预期，之后突破；两者早期落差形成失望之谷。"
+  }
+}
