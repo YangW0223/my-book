@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "20bdd192540500849cb5",
+  "version": "3e7569e81496f98acd0c",
   "shell": [
     {
       "path": "index.html",
@@ -20,7 +20,7 @@
     {
       "path": "offline.html",
       "bytes": 771666,
-      "sha256": "dc90e25c23533baa2b388dcd87189df410e9aebbe067c76dbbc65a1578efecf0"
+      "sha256": "180c3c36a585fae5e30501a119680f51923d4c80758aec6c5656e26cdea1f87c"
     }
   ],
   "books": [
@@ -142,8 +142,8 @@
       "id": "atomic-habits",
       "title": "原子习惯",
       "directory": "atomic-habits",
-      "version": "e86dd9b27e83daaa9afb",
-      "bytes": 10437246,
+      "version": "3eecaf4bc1be98f16f75",
+      "bytes": 10437258,
       "files": [
         {
           "path": "atomic-habits/bookmarks.html",
@@ -192,8 +192,8 @@
         },
         {
           "path": "atomic-habits/introduction.html",
-          "bytes": 437311,
-          "sha256": "89465af47806586d2b385beb9506cef54bc22f5a0a9365a0a720557275f5dae3"
+          "bytes": 437317,
+          "sha256": "65de8aa7ee50892aba86f6fa014e1c31ab3bc661f712e0ee173b63a1e2a99a5a"
         },
         {
           "path": "atomic-habits/notes.html",
@@ -217,8 +217,8 @@
         },
         {
           "path": "atomic-habits/search.html",
-          "bytes": 646103,
-          "sha256": "09af2ad7be2325a44b040404110a55b6b48dc54a91f8803f39797ecbfe66f425"
+          "bytes": 646109,
+          "sha256": "9a5f554e4a48f91c507efd654fa5d7bbcbd4ab55f5af94f328aba9497a6b2d64"
         }
       ]
     }
