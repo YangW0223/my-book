@@ -37,6 +37,7 @@ def icon(kind: str):
         'chevron': '<path d="m9 5 7 7-7 7"/>',
         'search': '<circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/>',
         'locate': '<circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/>',
+        'settings': '<path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="3" fill="white"/><circle cx="15" cy="17" r="3" fill="white"/>',
     }
     return etree.fromstring((
         '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" '
@@ -105,6 +106,10 @@ def make_navigation(chapters, current_id):
     toggle.append(node('span', '目录', class_='nav-toggle-label'))
     topbar.append(toggle)
     topbar.append(node('span', (current['label'] + ' · ' + current['title']) if current else '谈话的力量', class_='reader-topbar-title'))
+    tools_toggle = node('button', type='button', class_='reader-tools-toggle', data_reader_open='settings', aria_label='打开阅读工具', aria_haspopup='dialog', aria_controls='reader-tools-dialog')
+    tools_toggle.append(icon('settings'))
+    tools_toggle.append(node('span', '阅读工具', class_='reader-tools-label'))
+    topbar.append(tools_toggle)
 
     aside = node('aside', id='book-nav', class_='book-nav', tabindex='-1', aria_label='阅读目录')
     brand_row = node('div', class_='book-nav-brand-row')
@@ -144,7 +149,7 @@ def make_navigation(chapters, current_id):
     tree = node('ol', id='book-nav-tree', class_='book-chapters')
     for chapter in chapters:
         is_current = chapter['id'] == current_id
-        item = node('li', class_='book-chapter', data_chapter_id=chapter['id'], data_chapter_label=chapter['label'], data_chapter_title=chapter['title'])
+        item = node('li', class_='book-chapter', data_chapter_id=chapter['id'], data_chapter_label=chapter['label'], data_chapter_title=chapter['title'], data_chapter_href=chapter['href'])
         if is_current:
             item.set('data-current', 'true')
         row = node('div', class_='book-chapter-row')
@@ -188,6 +193,10 @@ def make_navigation(chapters, current_id):
         locate.append(icon('locate'))
         locate.append(node('span', '定位当前小节'))
         footer.append(locate)
+    shortcuts = node('div', class_='reader-local-shortcuts')
+    for name, label in [('bookmarks', '我的书签'), ('settings', '阅读设置')]:
+        shortcuts.append(node('button', label, type='button', data_reader_open=name, aria_haspopup='dialog', aria_controls='reader-tools-dialog'))
+    footer.append(shortcuts)
     meta = node('div', class_='book-nav-meta')
     chapter_count = sum(c['id'] != 'preface' for c in chapters)
     meta.append(node('span', f'{chapter_count} 章 · 作者序言'))
@@ -201,6 +210,112 @@ def make_navigation(chapters, current_id):
     return topbar, aside, backdrop
 
 
+def make_reader_tools(current_id):
+    """Personal controls stay outside main so the translated book is immutable."""
+    dialog = node('dialog', id='reader-tools-dialog', class_='reader-tools-dialog', aria_labelledby='reader-tools-title')
+    header = node('header', class_='reader-dialog-header')
+    header.append(node('h2', '阅读工具', id='reader-tools-title'))
+    close = node('button', type='button', class_='nav-icon-button', data_reader_close='true', aria_label='关闭阅读工具')
+    close.append(icon('close'))
+    header.append(close)
+    dialog.append(header)
+    tabs = node('div', class_='reader-tool-tabs', role='tablist', aria_label='阅读工具分类')
+    for name, label in [('settings', '阅读设置'), ('bookmarks', '我的书签'), ('data', '备份与恢复')]:
+        tabs.append(node('button', label, id='reader-tab-' + name, type='button', role='tab', data_reader_tab=name, aria_controls='reader-panel-' + name, aria_selected='true' if name == 'settings' else 'false', tabindex='0' if name == 'settings' else '-1'))
+    dialog.append(tabs)
+
+    settings = node('section', id='reader-panel-settings', class_='reader-tool-panel', role='tabpanel', aria_labelledby='reader-tab-settings', tabindex='0')
+    settings.append(node('p', '按你的习惯调整排印，设置会应用到所有章节。', class_='reader-tool-description'))
+    groups = [
+        ('fontSize', '正文字号', [('default', '默认'), ('18', '18'), ('20', '20'), ('22', '22')]),
+        ('lineHeight', '行距', [('compact', '紧凑'), ('default', '标准'), ('relaxed', '宽松')]),
+        ('fontFamily', '正文字体', [('serif', '宋体 / 衬线'), ('sans', '黑体 / 无衬线')]),
+        ('width', '桌面阅读宽度', [('narrow', '窄'), ('normal', '标准'), ('wide', '宽')]),
+    ]
+    for key, title, choices in groups:
+        field = node('fieldset', class_='reader-setting')
+        field.append(node('legend', title))
+        group = node('div', class_='reader-choice-group')
+        for value, label in choices:
+            group.append(node('button', label, type='button', data_reader_preference=key, data_value=value, aria_pressed='false'))
+        field.append(group)
+        settings.append(field)
+    settings.append(node('p', '手机保持舒适的左右边距；阅读区始终使用白底。', class_='reader-help'))
+    settings.append(node('button', '恢复默认排印', type='button', class_='reader-button', data_reader_action='reset-settings'))
+    dialog.append(settings)
+
+    bookmarks = node('section', id='reader-panel-bookmarks', class_='reader-tool-panel', role='tabpanel', aria_labelledby='reader-tab-bookmarks', tabindex='0', hidden='hidden')
+    context = node('div', class_='reader-bookmark-current', hidden='hidden')
+    context.append(node('p', id='reader-bookmark-context'))
+    context.append(node('button', '收藏当前小节', type='button', id='reader-add-bookmark', class_='reader-button reader-button-primary', data_reader_action='add-bookmark'))
+    bookmarks.append(context)
+    sort_row = node('div', class_='reader-panel-actions')
+    sort_row.append(node('label', '排序', for_='reader-bookmark-sort'))
+    sort_select = node('select', id='reader-bookmark-sort')
+    sort_select.append(node('option', '最近添加', value='recent'))
+    sort_select.append(node('option', '按章节顺序', value='chapter'))
+    sort_row.append(sort_select)
+    sort_row.append(node('span', '0 条书签', id='reader-bookmark-count'))
+    bookmarks.append(sort_row)
+    bookmarks.append(node('p', '还没有书签。阅读时打开这里，收藏想再看的小节。', id='reader-bookmark-empty', class_='reader-empty'))
+    bookmarks.append(node('ul', id='reader-bookmark-list', class_='reader-bookmarks'))
+    editor = node('form', id='reader-bookmark-editor', class_='reader-bookmark-editor', hidden='hidden')
+    editor.append(node('label', '书签名称', for_='reader-bookmark-name'))
+    editor.append(node('input', id='reader-bookmark-name', type='text', maxlength='200', required='required', autocomplete='off'))
+    actions = node('div', class_='reader-panel-actions')
+    actions.append(node('button', '保存名称', type='submit', class_='reader-button reader-button-primary'))
+    actions.append(node('button', '取消', type='button', class_='reader-button', data_reader_action='cancel-rename'))
+    editor.append(actions)
+    bookmarks.append(editor)
+    dialog.append(bookmarks)
+
+    data = node('section', id='reader-panel-data', class_='reader-tool-panel', role='tabpanel', aria_labelledby='reader-tab-data', tabindex='0', hidden='hidden')
+    data.append(node('p', '备份包含阅读位置、已读状态、书签与排印设置。导入时合并记录，保留较新的内容。', class_='reader-tool-description'))
+    data.append(node('p', id='reader-storage-status', class_='reader-storage-status', role='status'))
+    data.append(node('p', id='reader-last-export', class_='reader-help'))
+    data.append(node('button', '导出备份 JSON', type='button', class_='reader-button reader-button-primary', data_reader_action='export'))
+    file_field = node('div', class_='reader-import-field')
+    file_field.append(node('label', '选择备份文件', for_='reader-import-file'))
+    file_field.append(node('input', id='reader-import-file', type='file', accept='.json,application/json'))
+    data.append(file_field)
+    preview = node('section', id='reader-import-preview', class_='reader-import-preview', hidden='hidden', aria_label='导入预览')
+    preview.append(node('p', id='reader-import-summary'))
+    actions = node('div', class_='reader-panel-actions')
+    actions.append(node('button', '确认合并', type='button', class_='reader-button reader-button-primary', data_reader_action='confirm-import'))
+    actions.append(node('button', '取消', type='button', class_='reader-button', data_reader_action='cancel-import'))
+    preview.append(actions)
+    data.append(preview)
+    data.append(node('p', '记录保存在当前浏览器。清理网站数据或使用无痕模式可能丢失记录；换设备时可手动导入备份。', class_='reader-help'))
+    actions = node('div', class_='reader-panel-actions')
+    actions.append(node('button', '清除阅读进度', type='button', class_='reader-button reader-button-danger', data_reader_action='clear-progress'))
+    actions.append(node('button', '清空书签', type='button', class_='reader-button reader-button-danger', data_reader_action='clear-bookmarks'))
+    data.append(actions)
+    confirm = node('section', id='reader-data-confirm', class_='reader-data-confirm', hidden='hidden', aria_label='确认清除')
+    confirm.append(node('p', id='reader-data-confirm-text'))
+    actions = node('div', class_='reader-panel-actions')
+    actions.append(node('button', '确认清除', type='button', class_='reader-button reader-button-danger', data_reader_action='confirm-clear'))
+    actions.append(node('button', '取消', type='button', class_='reader-button', data_reader_action='cancel-clear'))
+    confirm.append(actions)
+    data.append(confirm)
+    dialog.append(data)
+    feedback = node('div', id='reader-dialog-status', class_='reader-notice', role='status', aria_live='polite', hidden='hidden')
+    dialog.append(feedback)
+
+    hint = node('div', id='reader-return-hint', class_='reader-return-hint', hidden='hidden')
+    hint.append(node('span', id='reader-return-text'))
+    hint.append(node('button', '回到上次位置', type='button', class_='reader-button', data_reader_action='resume-here'))
+    hint.append(node('button', '关闭', type='button', class_='reader-button', data_reader_action='dismiss-resume', aria_label='关闭上次阅读位置提示'))
+    toast = node('div', id='reader-toast', class_='reader-toast', role='status', aria_live='polite', hidden='hidden')
+    nodes = [dialog, hint, toast]
+    if current_id != 'index':
+        end = node('section', id='reader-end-actions', class_='reader-end-actions', aria_label='本章阅读记录')
+        end.append(node('p', '读完这一篇了吗？可手动记录你的阅读状态。', id='reader-read-state-label'))
+        end.append(node('button', '标记本篇已读', type='button', class_='reader-button reader-button-primary', data_reader_action='toggle-read', aria_pressed='false'))
+        end.append(node('button', '收藏当前小节', type='button', class_='reader-button', data_reader_action='add-bookmark'))
+        nodes.append(end)
+    return nodes
+
+
 def install(page, current_id, chapters, css, script):
     body = page.find('body')
     main = body.xpath(f'./main[{has_class("main")}]')[0]
@@ -208,16 +323,18 @@ def install(page, current_id, chapters, css, script):
     before_main = etree.tostring(main, method='html')
     for old in list(body):
         if (old.tag == 'aside' or old.tag == 'script'
-                or old.get('id') in {'book-nav-backdrop', 'menu-overlay'}
+                or old.get('id') in {'book-nav-backdrop', 'menu-overlay', 'reader-tools-dialog', 'reader-return-hint', 'reader-toast', 'reader-end-actions'}
                 or any(cls in old.get('class', '').split() for cls in ['mobile-bar', 'reader-topbar'])):
             body.remove(old)
     classes = [c for c in body.get('class', '').split() if c not in {'reader-shell', 'nav-open', 'nav-collapsed', 'menu-open', 'nav-searching'}]
     body.set('class', ' '.join(classes + ['reader-shell']))
     body.set('data-reader-current', current_id)
-    body.set('data-reader-navigation-version', '1')
+    body.set('data-reader-navigation-version', '2')
     position = list(body).index(main)
     for offset, element in enumerate(make_navigation(chapters, current_id)):
         body.insert(position + offset, element)
+    for element in make_reader_tools(current_id):
+        body.append(element)
     head = page.find('head')
     for previous in head.xpath('./style[@id="reader-navigation-style"]'):
         head.remove(previous)
