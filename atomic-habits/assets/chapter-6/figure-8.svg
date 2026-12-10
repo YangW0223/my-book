@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1193" height="733" viewBox="0 0 2386 1466" role="img" aria-labelledby="figure-8-title figure-8-desc">
+  <title id="figure-8-title">调整环境前后的自助餐厅布局</title>
+  <desc id="figure-8-desc">左图为调整前，右图为调整后。灰色区域表示供应瓶装水的位置。调整后保留原有的两个灰色小方块，左墙的两个区域和右上墙的一个区域也变为灰色，并在餐厅中增加五个灰色圆形位置。两图均保留原有的收银台、入口和其他布局。</desc>
+  <!-- Source: OEBPS/images/invalid_page_number.jpg, Figure 8 in the supplied EPUB.
+       Geometry is redrawn as vectors; only the printed labels are translated. -->
+  <rect width="2386" height="1466" fill="#fff"/>
+  <g fill="#fff" stroke="#252525" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <g id="before" aria-label="调整前">
+      <path d="M40 32 H1105 V1377 H40 Z"/>
+      <rect x="110" y="102" width="76" height="72" fill="#d2d2d2"/>
+      <path d="M683 32 V169 H896 V32"/>
+      <path d="M40 243 H187 V454 H40"/>
+      <path d="M40 523 H188 V805 H40"/>
+      <path d="M40 876 H189 V1085 H40"/>
+      <path d="M1105 181 H1035 V460 H1105"/>
+      <path d="M1105 525 H898 V805 H1105"/>
+      <path d="M1105 878 H968 V1088 H1105"/>
+      <path d="M474 178 L543 251 L474 320 L399 245 Z"/>
+      <path d="M535 468 C597 456 635 483 660 544 C680 593 690 654 681 710 C674 773 639 835 586 862 C551 880 503 863 474 841 C428 805 408 757 404 701 C393 608 431 527 491 485 C506 474 520 469 535 468 Z"/>
+      <path d="M70 1195 L173 1138 L263 1303 L153 1357 Z"/>
+      <path d="M331 1377 V1305 H403 V1377 Z" fill="#d2d2d2"/>
+      <path d="M688 1300 V1430 M1033 1300 V1446" fill="none"/>
+    </g>
+    <g id="after" aria-label="调整后">
+      <path d="M1300 32 H2340 V1363 H1300 Z"/>
+      <rect x="1360" y="97" width="76" height="72" fill="#d2d2d2"/>
+      <path d="M1922 32 V171 H2129 V32"/>
+      <path d="M1300 239 H1438 V451 H1300 Z" fill="#d2d2d2"/>
+      <path d="M1300 519 H1438 V800 H1300"/>
+      <path d="M1300 871 H1438 V1080 H1300 Z" fill="#d2d2d2"/>
+      <path d="M2340 171 H2267 V455 H2340 Z" fill="#d2d2d2"/>
+      <path d="M2340 525 H2131 V800 H2340"/>
+      <path d="M2340 867 H2198 V1080 H2340"/>
+      <path d="M1716 177 L1785 247 L1717 318 L1645 246 Z"/>
+      <path d="M1777 465 C1808 454 1840 475 1867 493 C1915 532 1933 589 1932 651 C1939 714 1917 776 1885 819 C1864 847 1831 871 1803 876 C1763 879 1715 849 1688 813 C1655 771 1642 721 1643 671 C1638 594 1683 520 1743 480 C1754 472 1765 468 1777 465 Z"/>
+      <path d="M1330 1191 L1438 1141 L1516 1289 L1412 1339 Z"/>
+      <path d="M1577 1363 V1289 H1649 V1363 Z" fill="#d2d2d2"/>
+      <circle cx="1963" cy="234" r="41" fill="#d2d2d2"/>
+      <circle cx="1719" cy="387" r="41" fill="#d2d2d2"/>
+      <circle cx="2066" cy="659" r="41" fill="#d2d2d2"/>
+      <circle cx="2139" cy="935" r="41" fill="#d2d2d2"/>
+      <circle cx="1515" cy="1149" r="42" fill="#d2d2d2"/>
+      <path d="M1930 1293 V1421 M2273 1293 V1436" fill="none"/>
+    </g>
+  </g>
+  <g fill="#252525" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-weight="400" text-anchor="middle">
+    <text x="115" y="665" font-size="70" dominant-baseline="middle" transform="rotate(-90 115 665)">收银台</text>
+    <text x="1370" y="660" font-size="70" dominant-baseline="middle" transform="rotate(-90 1370 660)">收银台</text>
+    <text x="861" y="1434" font-size="67">入口</text>
+    <text x="2102" y="1420" font-size="67">入口</text>
+  </g>
+</svg>

@@ -30,5 +30,9 @@
   "007_HabitStacking.jpg": {
     "path": "assets/chapter-5/figure-7.svg",
     "alt": "习惯叠加：每个习惯依次经过提示、渴望、反应、奖赏，上一个习惯的奖赏成为下一个习惯的提示；四个习惯依次连接。"
+  },
+  "invalid_page_number.jpg": {
+    "path": "assets/chapter-6/figure-8.svg",
+    "alt": "图 8：食堂环境调整前后对比。阴影表示可取用瓶装水的位置；调整后，更多原有区域提供瓶装水，并新增五个取水点。收银台、入口及其他区域的相对布局保持不变。"
   }
 }
