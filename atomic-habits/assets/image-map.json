@@ -36,5 +36,9 @@
   "invalid_page_number.jpg": {
     "path": "assets/chapter-6/figure-8.svg",
     "alt": "图 8：食堂环境调整前后对比。阴影表示可取用瓶装水的位置；调整后，更多原有区域提供瓶装水，并新增五个取水点。收银台、入口及其他区域的相对布局保持不变。"
+  },
+  "0088_DopamineSpike.jpg": {
+    "path": "assets/chapter-8/figure-9-zh.jpg",
+    "alt": "图9：多巴胺在提示、渴望、反应、奖赏四个阶段中的变化，A至D分别展示首次体验、奖赏预期、未获奖赏及延迟奖赏。"
   }
 }
