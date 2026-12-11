@@ -1,12 +1,12 @@
-# 序言（Preface）· 三遍对校与验收记录
+# 序言（Preface）· 译者三遍自检记录（待独立审校）
 
 ## 原件与范围
 - 原书：M. Neil Browne / Stuart M. Keeley, *Asking the Right Questions*, 8th Edition。
 - 来源文件：`Asking the Right Questions A Guide to Critical Thinking 8th Edition (M. Neil Browne, Stuart M. Keeley) (z-library.sk, 1lib.sk, z-lib.sk).pdf`，PDF 第 **1–3** 物理页；整本文件 SHA-256 `9e46a5e5ac8a493aab16c5ae1915fe058e5ce54c292f1da76712b6e178726ee4`。
 - 来源结构：`sources/preface.json`，29 块（第 1 页 12、第 2 页 11、第 3 页 6），SHA-256 `83f7b478a189ad0facadb62c04f4bc8da8e4982adc073c6c396348d45eae0871`。
-- 最终对校译文：`translations/preface.json`，29 块逐 ID 对应，SHA-256 `858ec604d56b252ff163f7a3747a69f8b07a7ec1dc3146496adbbf67f6d3a198`。
+- 译者自检草稿：`drafts/preface.json`，29 块逐 ID 对应，SHA-256 `858ec604d56b252ff163f7a3747a69f8b07a7ec1dc3146496adbbf67f6d3a198`。
 - 第 1–3 页均已目视检查：包含正文、四条新版修订说明、致谢名单与署名；无原书插图、图表、练习、脚注或章末答案。
-- **发布边界**：仅完成翻译与本次自检；正式 `preface.html`、目录、全站构建及浏览器测试尚未完成，本篇仍为**待发布**。
+- **审核与发布边界**：目前仅完成译者三遍自检，**独立审校尚未执行，G2 未通过**；稿件位于 `drafts/preface.json`，正式译文、HTML、目录、构建和发布均未完成。
 
 ## 第一遍 · 英中对照
 逐块对照全文 29 块，检查漏译、增译、否定、程度、数字、作者口吻及论证对象。对 `critical thinking` 统一采用“批判性思维”；保留 `not primarily` 限定、65 年教学经历、前七版适用领域、配套网站功能和审稿人员名录。
@@ -34,6 +34,6 @@
 
 ## 检查结论
 - **原文对照、中文通读、修订后复核**：译者已按序言全篇执行，覆盖 29 块。
-- **独立复核**：未实施，不能称为独立审校。
+- **独立复核**：**未实施**。尚无第二审校者的全篇对校、整改复核或明确通过结论；待审草稿 SHA-256 为 `858ec604d56b252ff163f7a3747a69f8b07a7ec1dc3146496adbbf67f6d3a198`，以后修订须重新计算哈希。
 - **来源问题**：第 3 页原文书名错拼已明确记录；致谢校名的可疑拼写保留原样，后续若有确切来源再核查。
 - **技术检查/网站发布**：尚未执行，G3–G5 保持未完成。

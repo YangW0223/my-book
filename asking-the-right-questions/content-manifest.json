@@ -22,13 +22,15 @@
         1,
         3
       ],
-      "status": "reviewed",
+      "status": "draft",
       "filename": "preface.html",
       "reviewedSourcePath": "sources/preface.json",
-      "reviewedTranslationPath": "translations/preface.json",
       "proofreadingReportPath": "proofreading/preface.md",
       "sourceBlockCount": 29,
-      "note": "29 source/translation blocks self-reviewed across PDF pages 1–3; formal HTML and site build pending"
+      "note": "29 blocks, translator three-pass self-review complete, independent review pending; G2 not approved, no formal HTML.",
+      "draftPath": "drafts/preface.json",
+      "selfReviewStatus": "completed",
+      "independentReviewStatus": "pending"
     },
     {
       "id": "chapter-1",
@@ -285,5 +287,5 @@
     }
   ],
   "lastPlanningAudit": "2026-12-11 (source PDF metadata and table of contents reviewed; full page-level proofing not completed)",
-  "lastContentProgressAudit": "2026-12-11 (preface G0-G2, not published)"
+  "lastContentProgressAudit": "2026-12-11 (preface draft pending independent review)"
 }
