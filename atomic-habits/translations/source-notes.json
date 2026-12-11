@@ -1,0 +1,16 @@
+{
+  "id": "source-notes",
+  "translations": {
+    "b1-001": "注释",
+    "b1-002": "这一部分列出了本书各章的详细注释、参考资料和引文出处。我相信，对大多数读者来说，这份清单已经足够。不过，我也知道，科学文献会随时间变化，本书列出的参考资料可能需要更新。我想书中一定还有错漏，或许我把某个想法错归给了别人，或许漏掉了某位本应注明的贡献者。（如果你发现了这样的情况，请发邮件告诉我，好让我尽快更正。<a href=\"mailto:james@jamesclear.com\">james@jamesclear.com</a>）",
+    "b1-003": "除书中所列的注释外，你还可以查阅更新后的完整尾注和勘误。<a href=\"http://atomichabits.com/endnotes\">atomichabits.com/endnotes</a>"
+  },
+  "translator_notes": [
+    {
+      "id": "notes-placement",
+      "block": "b1-002",
+      "title": "网页中的原注",
+      "text": "集中尾注可在对应篇章末尾的“原书来源注释”查阅。原书脚注也随各篇收录。"
+    }
+  ]
+}
