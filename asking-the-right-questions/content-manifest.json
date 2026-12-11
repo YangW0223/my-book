@@ -83,8 +83,14 @@
         18,
         24
       ],
-      "status": "not_started",
-      "filename": "chapter-3.html"
+      "status": "draft",
+      "filename": "chapter-3.html",
+      "sourcePath": "sources/chapter-3.json",
+      "draftPath": "drafts/chapter-3.json",
+      "sourceBlockCount": 88,
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started",
+      "note": "Full chapter initial draft from PDF pages 18–24; no self-review, independent review, HTML or publication."
     },
     {
       "id": "chapter-4",
@@ -299,5 +305,5 @@
     }
   ],
   "lastPlanningAudit": "2026-12-11 (source PDF metadata and table of contents reviewed; full page-level proofing not completed)",
-  "lastContentProgressAudit": "2026-12-11 (chapter 2 draft)"
+  "lastContentProgressAudit": "2026-12-11 (chapter 3 initial draft)"
 }
