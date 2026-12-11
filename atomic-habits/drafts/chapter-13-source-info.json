@@ -1,0 +1,815 @@
+{
+  "id": "chapter-13",
+  "sourceBook": "Atomic Habits",
+  "epubSha256": "8b5ed5c8f8c8bbacb5261678b6106239fe2f2cef8a69f9b29f7298d8dc1a0c16",
+  "chapter": "OEBPS/xhtml/23_13_How_to_Stop_Procra.xhtml",
+  "sourceBodySha256": "5ca7ca777665a32c51c9e4274082cdbed372ad2f1d128e957dbcdaadb57c9d3f",
+  "sourceNotes": "OEBPS/xhtml/40_Notes.xhtml",
+  "sourceNotesSha256": "ec4cf734cec35357c31a5597fd70723a84e000e8ce07f27affc0a6157bd18f77",
+  "sourceNotesIndexRange": [
+    173,
+    180
+  ],
+  "footnotes": [
+    {
+      "path": "OEBPS/xhtml/60_Footnote.xhtml",
+      "anchor": "footnote_1",
+      "sha256": "9817372ff4ce14843c2173de0ef40adcb43cd0c73a5f9909a68c0cc843d16875"
+    },
+    {
+      "path": "OEBPS/xhtml/61_Footnote.xhtml",
+      "anchor": "footnote_2",
+      "sha256": "c5709349a475be525c7ab6e4796f601e2f678fd55272d0af3388504de65c1bde"
+    }
+  ],
+  "images": [
+    {
+      "source_file": "OEBPS/images/013_DecisiveMomentsTree.jpg",
+      "sha256": "f38b4cb78b372061827a8630565ade6acd08010c1957be85c261e80a246a7a5d",
+      "asset": "assets/chapter-13/figure-14.svg",
+      "localizedSha256": "fa70a185b80b21548ec6f4d5e71b2d6ff9dce1e8d90dcd1accf7df6e6cc51a6b",
+      "method": "根据原图分支节点逐级描绘五层二叉选择树，保留32个末端、原选择路径箭头、好/坏一天方向；近似原节点像素坐标，无新增数值或关系。"
+    }
+  ],
+  "bodyBlockCount": 82,
+  "noteBlockCount": 8,
+  "footnoteBlockCount": 2,
+  "sourceBlockMapping": [
+    {
+      "id": "b1-001",
+      "pos": "1",
+      "kind": "chapterNumber",
+      "ids": [
+        "_idParaDest-39",
+        "page_159"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-002",
+      "pos": "2",
+      "kind": "chapterTitle",
+      "ids": [
+        "_idParaDest-40"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-003",
+      "pos": "3",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-004",
+      "pos": "4",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-005",
+      "pos": "5",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-006",
+      "pos": "6",
+      "kind": "p",
+      "ids": [
+        "EndnotePhraseInText154"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-007",
+      "pos": "7",
+      "kind": "p",
+      "ids": [
+        "page_160"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-008",
+      "pos": "8",
+      "kind": "p",
+      "ids": [
+        "EndnotePhraseInText155"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-009",
+      "pos": "9",
+      "kind": "p",
+      "ids": [
+        "EndnotePhraseInText156"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-010",
+      "pos": "10",
+      "kind": "p",
+      "ids": [
+        "footnote-019-backlink"
+      ],
+      "hrefs": [
+        "60_Footnote.xhtml#footnote_1"
+      ]
+    },
+    {
+      "id": "b1-011",
+      "pos": "11",
+      "kind": "p",
+      "ids": [
+        "EndnotePhraseInText157"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-012",
+      "pos": "12",
+      "kind": "figureTitle",
+      "ids": [
+        "page_161"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-013",
+      "pos": "13",
+      "kind": "caption",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-014",
+      "pos": "14",
+      "kind": "p",
+      "ids": [
+        "page_162"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-015",
+      "pos": "15",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-016",
+      "pos": "16",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-017",
+      "pos": "17",
+      "kind": "h2",
+      "ids": [
+        "EndnotePhraseInText158"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-018",
+      "pos": "18",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-019",
+      "pos": "19",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-020",
+      "pos": "20.0",
+      "kind": "li",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-021",
+      "pos": "20.1",
+      "kind": "li",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-022",
+      "pos": "20.2",
+      "kind": "li",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-023",
+      "pos": "20.3",
+      "kind": "li",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-024",
+      "pos": "20.4",
+      "kind": "li",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-025",
+      "pos": "21",
+      "kind": "p",
+      "ids": [
+        "page_163"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-026",
+      "pos": "22",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-027",
+      "pos": "23.0",
+      "kind": "table",
+      "ids": [
+        "table001"
+      ],
+      "hrefs": [],
+      "tableGroup": "table001",
+      "row": 0,
+      "header": true
+    },
+    {
+      "id": "b1-028",
+      "pos": "23.1",
+      "kind": "table",
+      "ids": [],
+      "hrefs": [],
+      "tableGroup": "table001",
+      "row": 0,
+      "header": true
+    },
+    {
+      "id": "b1-029",
+      "pos": "23.2",
+      "kind": "table",
+      "ids": [],
+      "hrefs": [],
+      "tableGroup": "table001",
+      "row": 0,
+      "header": true
+    },
+    {
+      "id": "b1-030",
+      "pos": "23.3",
+      "kind": "table",
+      "ids": [],
+      "hrefs": [],
+      "tableGroup": "table001",
+      "row": 0,
+      "header": true
+    },
+    {
+      "id": "b1-031",
+      "pos": "23.4",
+      "kind": "table",
+      "ids": [],
+      "hrefs": [],
+      "tableGroup": "table001",
+      "row": 0,
+      "header": true
+    },
+    {
+      "id": "b1-032",
+      "pos": "23.5",
+      "kind": "table",
+      "ids": [],
+      "hrefs": [],
+      "tableGroup": "table001",
+      "row": 1,
+      "header": false
+    },
+    {
+      "id": "b1-033",
+      "pos": "23.6",
+      "kind": "table",
+      "ids": [],
+      "hrefs": [],
+      "tableGroup": "table001",
+      "row": 1,
+      "header": false
+    },
+    {
+      "id": "b1-034",
+      "pos": "23.7",
+      "kind": "table",
+      "ids": [],
+      "hrefs": [],
+      "tableGroup": "table001",
+      "row": 1,
+      "header": false
+    },
+    {
+      "id": "b1-035",
+      "pos": "23.8",
+      "kind": "table",
+      "ids": [],
+      "hrefs": [],
+      "tableGroup": "table001",
+      "row": 1,
+      "header": false
+    },
+    {
+      "id": "b1-036",
+      "pos": "23.9",
+      "kind": "table",
+      "ids": [],
+      "hrefs": [],
+      "tableGroup": "table001",
+      "row": 1,
+      "header": false
+    },
+    {
+      "id": "b1-037",
+      "pos": "23.10",
+      "kind": "table",
+      "ids": [],
+      "hrefs": [],
+      "tableGroup": "table001",
+      "row": 2,
+      "header": false
+    },
+    {
+      "id": "b1-038",
+      "pos": "23.11",
+      "kind": "table",
+      "ids": [],
+      "hrefs": [],
+      "tableGroup": "table001",
+      "row": 2,
+      "header": false
+    },
+    {
+      "id": "b1-039",
+      "pos": "23.12",
+      "kind": "table",
+      "ids": [],
+      "hrefs": [],
+      "tableGroup": "table001",
+      "row": 2,
+      "header": false
+    },
+    {
+      "id": "b1-040",
+      "pos": "23.13",
+      "kind": "table",
+      "ids": [],
+      "hrefs": [],
+      "tableGroup": "table001",
+      "row": 2,
+      "header": false
+    },
+    {
+      "id": "b1-041",
+      "pos": "23.14",
+      "kind": "table",
+      "ids": [],
+      "hrefs": [],
+      "tableGroup": "table001",
+      "row": 2,
+      "header": false
+    },
+    {
+      "id": "b1-042",
+      "pos": "23.15",
+      "kind": "table",
+      "ids": [],
+      "hrefs": [],
+      "tableGroup": "table001",
+      "row": 3,
+      "header": false
+    },
+    {
+      "id": "b1-043",
+      "pos": "23.16",
+      "kind": "table",
+      "ids": [],
+      "hrefs": [],
+      "tableGroup": "table001",
+      "row": 3,
+      "header": false
+    },
+    {
+      "id": "b1-044",
+      "pos": "23.17",
+      "kind": "table",
+      "ids": [],
+      "hrefs": [],
+      "tableGroup": "table001",
+      "row": 3,
+      "header": false
+    },
+    {
+      "id": "b1-045",
+      "pos": "23.18",
+      "kind": "table",
+      "ids": [],
+      "hrefs": [],
+      "tableGroup": "table001",
+      "row": 3,
+      "header": false
+    },
+    {
+      "id": "b1-046",
+      "pos": "23.19",
+      "kind": "table",
+      "ids": [],
+      "hrefs": [],
+      "tableGroup": "table001",
+      "row": 3,
+      "header": false
+    },
+    {
+      "id": "b1-047",
+      "pos": "24",
+      "kind": "p",
+      "ids": [
+        "page_164"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-048",
+      "pos": "25",
+      "kind": "p",
+      "ids": [
+        "EndnotePhraseInText159"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-049",
+      "pos": "26",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-050",
+      "pos": "27",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-051",
+      "pos": "28",
+      "kind": "p",
+      "ids": [
+        "page_165"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-052",
+      "pos": "29",
+      "kind": "p",
+      "ids": [
+        "footnote-018-backlink",
+        "EndnotePhraseInText160"
+      ],
+      "hrefs": [
+        "61_Footnote.xhtml#footnote_2"
+      ]
+    },
+    {
+      "id": "b1-053",
+      "pos": "30",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-054",
+      "pos": "31",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-055",
+      "pos": "32",
+      "kind": "p",
+      "ids": [
+        "EndnotePhraseInText161",
+        "page_167"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-056",
+      "pos": "33",
+      "kind": "h2",
+      "ids": [
+        "page_166"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-057",
+      "pos": "34.0",
+      "kind": "h3",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-058",
+      "pos": "34.1",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-059",
+      "pos": "34.2",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-060",
+      "pos": "34.3",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-061",
+      "pos": "34.4",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-062",
+      "pos": "34.5",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-063",
+      "pos": "35.0",
+      "kind": "h3",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-064",
+      "pos": "35.1",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-065",
+      "pos": "35.2",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-066",
+      "pos": "35.3",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-067",
+      "pos": "35.4",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-068",
+      "pos": "35.5",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-069",
+      "pos": "36.0",
+      "kind": "h3",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-070",
+      "pos": "36.1",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-071",
+      "pos": "36.2",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-072",
+      "pos": "36.3",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-073",
+      "pos": "36.4",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-074",
+      "pos": "36.5",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-075",
+      "pos": "37",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-076",
+      "pos": "38",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-077",
+      "pos": "39",
+      "kind": "summary",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-078",
+      "pos": "40.0",
+      "kind": "li",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-079",
+      "pos": "40.1",
+      "kind": "li",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-080",
+      "pos": "40.2",
+      "kind": "li",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-081",
+      "pos": "40.3",
+      "kind": "li",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-082",
+      "pos": "40.4",
+      "kind": "li",
+      "ids": [
+        "page_168"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "n1-001",
+      "pos": "173",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "23_13_How_to_Stop_Procra.xhtml#EndnotePhraseInText154"
+      ]
+    },
+    {
+      "id": "n2-001",
+      "pos": "174",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "23_13_How_to_Stop_Procra.xhtml#EndnotePhraseInText155",
+        "https://www.researchgate.net/publication/315552294_Habits_Across_the_Lifespan"
+      ]
+    },
+    {
+      "id": "n3-001",
+      "pos": "175",
+      "kind": "note",
+      "ids": [
+        "page_289"
+      ],
+      "hrefs": [
+        "23_13_How_to_Stop_Procra.xhtml#EndnotePhraseInText156"
+      ]
+    },
+    {
+      "id": "n4-001",
+      "pos": "176",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "23_13_How_to_Stop_Procra.xhtml#EndnotePhraseInText157"
+      ]
+    },
+    {
+      "id": "n5-001",
+      "pos": "177",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "23_13_How_to_Stop_Procra.xhtml#EndnotePhraseInText158"
+      ]
+    },
+    {
+      "id": "n6-001",
+      "pos": "178",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "23_13_How_to_Stop_Procra.xhtml#EndnotePhraseInText159"
+      ]
+    },
+    {
+      "id": "n7-001",
+      "pos": "179",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "23_13_How_to_Stop_Procra.xhtml#EndnotePhraseInText160"
+      ]
+    },
+    {
+      "id": "n8-001",
+      "pos": "180",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "23_13_How_to_Stop_Procra.xhtml#EndnotePhraseInText161"
+      ]
+    },
+    {
+      "id": "f1-001",
+      "pos": "0.0",
+      "kind": "foot",
+      "ids": [],
+      "hrefs": [
+        "23_13_How_to_Stop_Procra.xhtml#footnote-019-backlink"
+      ]
+    },
+    {
+      "id": "f2-001",
+      "pos": "0.0",
+      "kind": "foot",
+      "ids": [],
+      "hrefs": [
+        "23_13_How_to_Stop_Procra.xhtml#footnote-018-backlink",
+        "http://atomichabits.com/journal"
+      ]
+    }
+  ],
+  "status": "draft; source positions are 0-based XHTML body-child indices, with subpositions for nested blocks."
+}
