@@ -44,5 +44,13 @@
   "009_AschLines.jpg": {
     "path": "assets/chapter-9/figure-10.jpg",
     "alt": "图10：阿希从众实验中的两张线段对照卡片，左侧线段与右侧 C 线等长。"
+  },
+  "010_HabitLine.jpg": {
+    "path": "assets/chapter-11/figure-11.svg",
+    "alt": "图11 习惯线：自动化程度随重复次数增加；A、B低于习惯线，C高于习惯线"
+  },
+  "011_AutomaticityCurve.jpg": {
+    "path": "assets/chapter-11/figure-12.svg",
+    "alt": "图12 每天步行十分钟的原始散点学习曲线，横轴为第10至100天，自动化程度先升高后趋于稳定"
   }
 }
