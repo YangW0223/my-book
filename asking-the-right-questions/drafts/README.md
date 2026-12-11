@@ -12,6 +12,8 @@
 
 - [chapter-4.json](./chapter-4.json)：第 4 章《哪些词语或短语含义不清？》，PDF 第 25–33 页，共 112 个来源块；**仅为未审校初稿**。英文来源：[sources/chapter-4.json](../sources/chapter-4.json)；[TODO](../todo/chapter-4.md)。
 
+- [chapter-5.json](./chapter-5.json)：第 5 章《有哪些价值观冲突与假设？》，PDF 第 34–43 页，107 个来源块；**仅为未审校初稿**。[来源](../sources/chapter-5.json) · [TODO](../todo/chapter-5.md)。
+
 只有另一审校者／独立代理逐块对照原文、留下身份和范围、具体问题、整改与复核通过结论，以及最终哈希，才允许晋级 [translations/](../translations/README.md)。否则不得制作正式 HTML。
 
 统一准则：[TRANSLATION_STANDARDS.md](../../TRANSLATION_STANDARDS.md)。

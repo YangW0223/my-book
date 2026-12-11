@@ -123,8 +123,14 @@
         34,
         43
       ],
-      "status": "not_started",
-      "filename": "chapter-5.html"
+      "status": "draft",
+      "filename": "chapter-5.html",
+      "sourcePath": "sources/chapter-5.json",
+      "draftPath": "drafts/chapter-5.json",
+      "sourceBlockCount": 107,
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started",
+      "note": "Initial full Chinese draft from PDF pages 34–43, unreviewed; possible value list omission needs validation."
     },
     {
       "id": "chapter-6",
@@ -311,5 +317,5 @@
     }
   ],
   "lastPlanningAudit": "2026-12-11 (source PDF metadata and table of contents reviewed; full page-level proofing not completed)",
-  "lastContentProgressAudit": "2026-12-11 (chapter 4 draft)"
+  "lastContentProgressAudit": "2026-12-11 (chapter 5 draft)"
 }
