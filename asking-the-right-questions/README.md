@@ -2,7 +2,7 @@
 
 作者：M. Neil Browne、Stuart M. Keeley。英文副标题：*A Guide to Critical Thinking*。
 
-> **状态：序言自检草稿已移入 `drafts/`，正等待独立审校；正式译文与正式发布尚未开始，正文第 1–3 章已有未审校草稿，其余 11 章尚未翻译。** 这是根据本次上传的英文 PDF 建立的翻译工作目录，不是已发布的中文译本。中文书名与下列章节工作译名供本项目使用，章节标题在逐章对校后定稿。
+> **状态：序言自检草稿已移入 `drafts/`，正等待独立审校；正式译文与正式发布尚未开始，正文第 1–4 章已有未审校草稿，其余 10 章尚未翻译。** 这是根据本次上传的英文 PDF 建立的翻译工作目录，不是已发布的中文译本。中文书名与下列章节工作译名供本项目使用，章节标题在逐章对校后定稿。
 
 ## 英文版本与来源核验
 
@@ -23,7 +23,7 @@
 | 第 1 章 | THE BENEFIT OF ASKING THE RIGHT QUESTIONS | 正确提问的益处 | 4–10 | 草稿完成，未审校 |
 | 第 2 章 | WHAT ARE THE ISSUE AND THE CONCLUSION? | 争议问题与结论是什么？ | 11–17 | 草稿完成，未审校 |
 | 第 3 章 | WHAT ARE THE REASONS? | 理由是什么？ | 18–24 | 草稿完成，未审校 |
-| 第 4 章 | WHAT WORDS OR PHRASES ARE AMBIGUOUS? | 哪些词语或短语含义不清？ | 25–33 | 待译 |
+| 第 4 章 | WHAT WORDS OR PHRASES ARE AMBIGUOUS? | 哪些词语或短语含义不清？ | 25–33 | 草稿完成，未审校 |
 | 第 5 章 | WHAT ARE THE VALUE CONFLICTS AND ASSUMPTIONS? | 有哪些价值观冲突与假设？ | 34–43 | 待译 |
 | 第 6 章 | WHAT ARE THE DESCRIPTIVE ASSUMPTIONS? | 有哪些描述性假设？ | 44–50 | 待译 |
 | 第 7 章 | ARE THERE ANY FALLACIES IN THE REASONING? | 推理中是否存在谬误？ | 51–64 | 待译 |

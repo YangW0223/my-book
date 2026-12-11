@@ -10,6 +10,8 @@
 
 - [chapter-3.json](./chapter-3.json)：第 3 章《理由是什么？》，PDF 第 18–24 页，88 个来源块，**仅翻译初稿，未审校**。英文来源：[sources/chapter-3.json](../sources/chapter-3.json)；[TODO](../todo/chapter-3.md)。
 
+- [chapter-4.json](./chapter-4.json)：第 4 章《哪些词语或短语含义不清？》，PDF 第 25–33 页，共 112 个来源块；**仅为未审校初稿**。英文来源：[sources/chapter-4.json](../sources/chapter-4.json)；[TODO](../todo/chapter-4.md)。
+
 只有另一审校者／独立代理逐块对照原文、留下身份和范围、具体问题、整改与复核通过结论，以及最终哈希，才允许晋级 [translations/](../translations/README.md)。否则不得制作正式 HTML。
 
 统一准则：[TRANSLATION_STANDARDS.md](../../TRANSLATION_STANDARDS.md)。
