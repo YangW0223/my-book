@@ -142,7 +142,27 @@ def build():
                 found[0].addprevious(marker)
         if translated.get('translator_notes'):
             notes=node('section',class_='translator-notes');notes.append(node('h2','译注',id='translator-notes'))
-            for note in translated['translator_notes']:notes.append(node('p',note))
+            for note in translated['translator_notes']:
+                if isinstance(note,str):
+                    notes.append(node('p',note))
+                    continue
+                ident=note['id']
+                assert re.fullmatch(r'[A-Za-z][A-Za-z0-9_-]*',ident), ident
+                assert not body.xpath('.//*[@id=$i]',i=ident) and not notes.xpath('.//*[@id=$i]',i=ident), ident
+                targets=body.xpath('.//*[@data-source-block=$b]',b=note['block'])
+                assert len(targets)==1, (e['id'],note['block'])
+                marker=node('a','[译注]',id=ident+'-ref',href='#'+ident,class_='note-link',aria_label='查看译注：'+note['title'])
+                targets[0].append(marker)
+                paragraph=node('p',note['title']+'：'+note['text'],id=ident)
+                for link in note.get('links',[]):
+                    assert urlsplit(link['href']).scheme in ('http','https'), link
+                    a=node('a',link['label'],href=link['href'])
+                    a.tail='；'
+                    if len(paragraph): paragraph[-1].tail=(paragraph[-1].tail or '')+' '
+                    else: paragraph.text+=' '
+                    paragraph.append(a)
+                paragraph.append(node('a','返回原文',href='#'+ident+'-ref',class_='note-link'))
+                notes.append(paragraph)
             body.append(notes)
         prev=published[index-1] if index else None;nxt=published[index+1] if index+1<len(published) else None
         navigation='<nav class="book-pagination" aria-label="篇章导航">'

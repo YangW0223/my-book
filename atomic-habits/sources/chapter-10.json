@@ -1,0 +1,855 @@
+{
+  "id": "chapter-10",
+  "kind": "chapter",
+  "label": "第 10 章",
+  "title": "如何找到并改变坏习惯的根源",
+  "files": [
+    "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml"
+  ],
+  "blocks": [
+    {
+      "id": "b1-001",
+      "tag": "h2",
+      "css_class": "x03-Chapter-Number",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "<span epub:type=\"pagebreak\" id=\"page_125\" role=\"doc-pagebreak\" title=\"125\"></span>10",
+      "text": "10"
+    },
+    {
+      "id": "b1-002",
+      "tag": "h2",
+      "css_class": "x03-Chapter-Title",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "How to Find and Fix the Causes of Your Bad Habits",
+      "text": "How to Find and Fix the Causes of Your Bad Habits"
+    },
+    {
+      "id": "b1-003",
+      "tag": "p",
+      "css_class": "x03-CO-Body-Text",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "I<span class=\"RunIn\">N</span> <span class=\"RunIn\">LATE</span><span class=\"RunIn\"> 2012</span>, I was sitting in an old apartment just a few blocks from Istanbul’s most famous street, Istiklal Caddesi. I was in the middle of a four-day trip to Turkey and my guide, Mike, was relaxing in a worn-out armchair a few feet away.",
+      "text": "IN LATE 2012, I was sitting in an old apartment just a few blocks from Istanbul’s most famous street, Istiklal Caddesi. I was in the middle of a four-day trip to Turkey and my guide, Mike, was relaxing in a worn-out armchair a few feet away."
+    },
+    {
+      "id": "b1-004",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "Mike wasn’t really a guide. He was just a guy from Maine who had been living in Turkey for five years, but he offered to show me around while I was visiting the country and I took him up on it. On this particular night, I had been invited to dinner with him and a handful of his Turkish friends.",
+      "text": "Mike wasn’t really a guide. He was just a guy from Maine who had been living in Turkey for five years, but he offered to show me around while I was visiting the country and I took him up on it. On this particular night, I had been invited to dinner with him and a handful of his Turkish friends."
+    },
+    {
+      "id": "b1-005",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "There were seven of us, and I was the only one who hadn’t, at some point, smoked at least one pack of cigarettes per day. I asked one of the Turks how he got started. “Friends,” he said. “It always starts with your friends. One friend smokes, then you try it.”",
+      "text": "There were seven of us, and I was the only one who hadn’t, at some point, smoked at least one pack of cigarettes per day. I asked one of the Turks how he got started. “Friends,” he said. “It always starts with your friends. One friend smokes, then you try it.”"
+    },
+    {
+      "id": "b1-006",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "What was truly fascinating was that half of the people in the room had managed to <i>quit</i> smoking. Mike had been smoke-free for a few years at that point, and he swore up and down that he broke the habit because of a book called <i>Allen Carr’s Easy Way to Stop Smoking</i>.",
+      "text": "What was truly fascinating was that half of the people in the room had managed to quit smoking. Mike had been smoke-free for a few years at that point, and he swore up and down that he broke the habit because of a book called Allen Carr’s Easy Way to Stop Smoking."
+    },
+    {
+      "id": "b1-007",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "“It frees you from the mental burden of smoking,” he said. “It tells <span epub:type=\"pagebreak\" id=\"page_126\" role=\"doc-pagebreak\" title=\"126\"></span>you: ‘Stop lying to yourself. You know you don’t actually want to smoke. You know you don’t really enjoy this.’ It helps you feel like you’re not the victim anymore. You start to realize that you don’t <i>need</i> to smoke.”",
+      "text": "“It frees you from the mental burden of smoking,” he said. “It tells you: ‘Stop lying to yourself. You know you don’t actually want to smoke. You know you don’t really enjoy this.’ It helps you feel like you’re not the victim anymore. You start to realize that you don’t need to smoke.”"
+    },
+    {
+      "id": "b1-008",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "I had never tried a cigarette, but I took a look at the book afterward out of curiosity. The author employs an interesting strategy to help smokers eliminate their cravings. He systematically reframes each cue associated with smoking and gives it a new meaning.",
+      "text": "I had never tried a cigarette, but I took a look at the book afterward out of curiosity. The author employs an interesting strategy to help smokers eliminate their cravings. He systematically reframes each cue associated with smoking and gives it a new meaning."
+    },
+    {
+      "id": "b1-009",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "He says things like:",
+      "text": "He says things like:"
+    },
+    {
+      "id": "b1-010",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted-First",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "You think you are quitting something, but you’re not quitting anything because cigarettes do nothing for you.",
+      "text": "You think you are quitting something, but you’re not quitting anything because cigarettes do nothing for you."
+    },
+    {
+      "id": "b1-011",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "You think smoking is something you need to do to be social, but it’s not. You can be social without smoking at all.",
+      "text": "You think smoking is something you need to do to be social, but it’s not. You can be social without smoking at all."
+    },
+    {
+      "id": "b1-012",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted-Last",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "You think smoking is about relieving stress, but it’s not. Smoking does not relieve your nerves, it destroys them.",
+      "text": "You think smoking is about relieving stress, but it’s not. Smoking does not relieve your nerves, it destroys them."
+    },
+    {
+      "id": "b1-013",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "Over and over, he repeats these phrases and others like them. “Get it clearly into your mind,” he says. “You are losing nothing and you are making marvelous positive gains not only in health, energy and money but also in confidence, self-respect, freedom and, most important of all, in the length and quality of your future life.”",
+      "text": "Over and over, he repeats these phrases and others like them. “Get it clearly into your mind,” he says. “You are losing nothing and you are making marvelous positive gains not only in health, energy and money but also in confidence, self-respect, freedom and, most important of all, in the length and quality of your future life.”"
+    },
+    {
+      "id": "b1-014",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "By the time you get to the end of the book, smoking seems like the most ridiculous thing in the world to do. And if you no longer expect smoking to bring you any benefits, you have no reason to smoke. It is an inversion of the 2nd Law of Behavior Change: <i>make it unattractive</i>.",
+      "text": "By the time you get to the end of the book, smoking seems like the most ridiculous thing in the world to do. And if you no longer expect smoking to bring you any benefits, you have no reason to smoke. It is an inversion of the 2nd Law of Behavior Change: make it unattractive."
+    },
+    {
+      "id": "b1-015",
+      "tag": "p",
+      "css_class": "x04-Body-Text-FL",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "Now, I know this idea might sound overly simplistic. Just change your mind and you can quit smoking. But stick with me for a minute.",
+      "text": "Now, I know this idea might sound overly simplistic. Just change your mind and you can quit smoking. But stick with me for a minute."
+    },
+    {
+      "id": "b1-016",
+      "tag": "h3",
+      "css_class": "x05-Head-A",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "<span epub:type=\"pagebreak\" id=\"page_127\" role=\"doc-pagebreak\" title=\"127\"></span>WHERE CRAVINGS COME FROM",
+      "text": "WHERE CRAVINGS COME FROM"
+    },
+    {
+      "id": "b1-017",
+      "tag": "p",
+      "css_class": "x04-Body-Text-FL",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "Every behavior has a surface level craving and a deeper, underlying motive. I often have a craving that goes something like this: “I want to eat tacos.” If you were to ask me why I want to eat tacos, <span id=\"EndnotePhraseInText127\"></span>I wouldn’t say, “Because I need food to survive.” But the truth is, somewhere deep down, I am motivated to eat tacos because I have to eat to survive. The underlying motive is to obtain food and water even if my specific craving is for a taco.",
+      "text": "Every behavior has a surface level craving and a deeper, underlying motive. I often have a craving that goes something like this: “I want to eat tacos.” If you were to ask me why I want to eat tacos, I wouldn’t say, “Because I need food to survive.” But the truth is, somewhere deep down, I am motivated to eat tacos because I have to eat to survive. The underlying motive is to obtain food and water even if my specific craving is for a taco."
+    },
+    {
+      "id": "b1-018",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "Some of our underlying motives include:<span id=\"footnote-014-backlink\"><a epub:type=\"noteref\" href=\"56_Footnote.xhtml#footnote_1\" role=\"doc-noteref\">*</a></span>",
+      "text": "Some of our underlying motives include:*"
+    },
+    {
+      "id": "b1-019",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted-First",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "Conserve energy",
+      "text": "Conserve energy"
+    },
+    {
+      "id": "b1-020",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "Obtain food and water",
+      "text": "Obtain food and water"
+    },
+    {
+      "id": "b1-021",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "Find love and reproduce",
+      "text": "Find love and reproduce"
+    },
+    {
+      "id": "b1-022",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "Connect and bond with others",
+      "text": "Connect and bond with others"
+    },
+    {
+      "id": "b1-023",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "Win social acceptance and approval",
+      "text": "Win social acceptance and approval"
+    },
+    {
+      "id": "b1-024",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "Reduce uncertainty",
+      "text": "Reduce uncertainty"
+    },
+    {
+      "id": "b1-025",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted-Last",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "Achieve status and prestige",
+      "text": "Achieve status and prestige"
+    },
+    {
+      "id": "b1-026",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "A craving is just a specific manifestation of a deeper underlying motive. Your brain did not evolve with a desire to smoke cigarettes or to check Instagram or to play video games. At a deep level, you simply want to reduce uncertainty and relieve anxiety, to win social acceptance and approval, or to achieve status.",
+      "text": "A craving is just a specific manifestation of a deeper underlying motive. Your brain did not evolve with a desire to smoke cigarettes or to check Instagram or to play video games. At a deep level, you simply want to reduce uncertainty and relieve anxiety, to win social acceptance and approval, or to achieve status."
+    },
+    {
+      "id": "b1-027",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "Look at nearly any product that is habit-forming and you’ll see that it does not create a new motivation, but rather latches onto the underlying motives of human nature.",
+      "text": "Look at nearly any product that is habit-forming and you’ll see that it does not create a new motivation, but rather latches onto the underlying motives of human nature."
+    },
+    {
+      "id": "b1-028",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted-First",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "Find love and reproduce = using Tinder",
+      "text": "Find love and reproduce = using Tinder"
+    },
+    {
+      "id": "b1-029",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "Connect and bond with others = browsing Facebook",
+      "text": "Connect and bond with others = browsing Facebook"
+    },
+    {
+      "id": "b1-030",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "<span epub:type=\"pagebreak\" id=\"page_128\" role=\"doc-pagebreak\" title=\"128\"></span>Win social acceptance and approval = posting on Instagram",
+      "text": "Win social acceptance and approval = posting on Instagram"
+    },
+    {
+      "id": "b1-031",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "Reduce uncertainty = searching on Google",
+      "text": "Reduce uncertainty = searching on Google"
+    },
+    {
+      "id": "b1-032",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted-Last",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "Achieve status and prestige = playing video games",
+      "text": "Achieve status and prestige = playing video games"
+    },
+    {
+      "id": "b1-033",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "Your habits are modern-day solutions to ancient desires. New versions of old vices. The underlying motives behind human behavior remain the same. The specific habits we perform differ based on the period of history.",
+      "text": "Your habits are modern-day solutions to ancient desires. New versions of old vices. The underlying motives behind human behavior remain the same. The specific habits we perform differ based on the period of history."
+    },
+    {
+      "id": "b1-034",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "Here’s the powerful part: there are many different ways to address the same underlying motive. One person might learn to reduce stress by smoking a cigarette. Another person learns to ease their anxiety by going for a run. Your current habits are not necessarily the best way to solve the problems you face; they are just the methods you learned to use. Once you associate a solution with the problem you need to solve, you keep coming back to it.",
+      "text": "Here’s the powerful part: there are many different ways to address the same underlying motive. One person might learn to reduce stress by smoking a cigarette. Another person learns to ease their anxiety by going for a run. Your current habits are not necessarily the best way to solve the problems you face; they are just the methods you learned to use. Once you associate a solution with the problem you need to solve, you keep coming back to it."
+    },
+    {
+      "id": "b1-035",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "Habits are all about associations. These associations determine whether we predict a habit to be worth repeating or not. As we covered in our discussion of the 1st Law, your brain is continually absorbing information and noticing cues in the environment. Every time you perceive a cue, your brain runs a simulation and makes a prediction about what to do in the next moment.",
+      "text": "Habits are all about associations. These associations determine whether we predict a habit to be worth repeating or not. As we covered in our discussion of the 1st Law, your brain is continually absorbing information and noticing cues in the environment. Every time you perceive a cue, your brain runs a simulation and makes a prediction about what to do in the next moment."
+    },
+    {
+      "id": "b1-036",
+      "tag": "p",
+      "css_class": "x06-Cue",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "Cue: You notice that the stove is hot.",
+      "text": "Cue: You notice that the stove is hot."
+    },
+    {
+      "id": "b1-037",
+      "tag": "p",
+      "css_class": "x04-Body-Text-FL",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "Prediction: <i>If I touch it I’ll get burned, so I should avoid touching it.</i>",
+      "text": "Prediction: If I touch it I’ll get burned, so I should avoid touching it."
+    },
+    {
+      "id": "b1-038",
+      "tag": "p",
+      "css_class": "x06-Cue",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "Cue: You see that the traffic light turned green.",
+      "text": "Cue: You see that the traffic light turned green."
+    },
+    {
+      "id": "b1-039",
+      "tag": "p",
+      "css_class": "x04-Body-Text-FL",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "Prediction: <i>If I step on the gas, I’ll make it safely through the intersection and get closer to my destination, so I should step on the gas.</i>",
+      "text": "Prediction: If I step on the gas, I’ll make it safely through the intersection and get closer to my destination, so I should step on the gas."
+    },
+    {
+      "id": "b1-040",
+      "tag": "p",
+      "css_class": "x06-Cue",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "You see a cue, categorize it based on past experience, and determine the appropriate response.",
+      "text": "You see a cue, categorize it based on past experience, and determine the appropriate response."
+    },
+    {
+      "id": "b1-041",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "<span epub:type=\"pagebreak\" id=\"page_129\" role=\"doc-pagebreak\" title=\"129\"></span>This all happens in an instant, but it plays a crucial role in your habits because every action is preceded by a prediction. Life feels reactive, but it is actually predictive. All day long, you are making your best guess of how to act given what you’ve just seen and what has worked for you in the past. You are endlessly predicting what will happen in the next moment.",
+      "text": "This all happens in an instant, but it plays a crucial role in your habits because every action is preceded by a prediction. Life feels reactive, but it is actually predictive. All day long, you are making your best guess of how to act given what you’ve just seen and what has worked for you in the past. You are endlessly predicting what will happen in the next moment."
+    },
+    {
+      "id": "b1-042",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "Our behavior is heavily dependent on these predictions. Put another way, our behavior is heavily dependent on how we interpret the events that happen to us, not necessarily the objective reality of the events themselves. Two people can look at the same cigarette, and one feels the urge to smoke while the other is repulsed by the smell. The same cue can spark a good habit or a bad habit depending on your prediction. The cause of your habits is actually the prediction that precedes them.",
+      "text": "Our behavior is heavily dependent on these predictions. Put another way, our behavior is heavily dependent on how we interpret the events that happen to us, not necessarily the objective reality of the events themselves. Two people can look at the same cigarette, and one feels the urge to smoke while the other is repulsed by the smell. The same cue can spark a good habit or a bad habit depending on your prediction. The cause of your habits is actually the prediction that precedes them."
+    },
+    {
+      "id": "b1-043",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "These predictions lead to feelings, which is how we typically describe a craving—a feeling, a desire, an urge. Feelings and emotions transform the cues we perceive and the predictions we make into a signal that we can apply. They help explain what we are currently sensing. For instance, whether or not you realize it, you are noticing how warm or cold you feel right now. If the temperature drops by one degree, you probably won’t do anything. If the temperature drops ten degrees, however, you’ll feel cold and put on another layer of clothing. Feeling cold was the signal that prompted you to act. You have been sensing the cues the entire time, but it is only when you predict that you would be better off in a different state that you take action.",
+      "text": "These predictions lead to feelings, which is how we typically describe a craving—a feeling, a desire, an urge. Feelings and emotions transform the cues we perceive and the predictions we make into a signal that we can apply. They help explain what we are currently sensing. For instance, whether or not you realize it, you are noticing how warm or cold you feel right now. If the temperature drops by one degree, you probably won’t do anything. If the temperature drops ten degrees, however, you’ll feel cold and put on another layer of clothing. Feeling cold was the signal that prompted you to act. You have been sensing the cues the entire time, but it is only when you predict that you would be better off in a different state that you take action."
+    },
+    {
+      "id": "b1-044",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "A craving is the sense that something is missing. It is the desire to change your internal state. When the temperature falls, there is a gap between what your body is currently sensing and what it <i>wants</i> to be sensing. This gap between your current state and your desired state provides a reason to act.",
+      "text": "A craving is the sense that something is missing. It is the desire to change your internal state. When the temperature falls, there is a gap between what your body is currently sensing and what it wants to be sensing. This gap between your current state and your desired state provides a reason to act."
+    },
+    {
+      "id": "b1-045",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "Desire is the difference between where you are now and where you <span epub:type=\"pagebreak\" id=\"page_130\" role=\"doc-pagebreak\" title=\"130\"></span>want to be in the future. Even the tiniest action is tinged with the motivation to feel differently than you do in the moment. When you binge-eat or light up or browse social media, what you really want is <i>not</i> a potato chip or a cigarette or a bunch of likes. What you really want is to <i>feel</i> different.",
+      "text": "Desire is the difference between where you are now and where you want to be in the future. Even the tiniest action is tinged with the motivation to feel differently than you do in the moment. When you binge-eat or light up or browse social media, what you really want is not a potato chip or a cigarette or a bunch of likes. What you really want is to feel different."
+    },
+    {
+      "id": "b1-046",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "Our feelings and emotions tell us whether to hold steady in our current state or to make a change. They help us decide the best course of action. Neurologists have discovered that <span id=\"EndnotePhraseInText128\"></span>when emotions and feelings are impaired, we actually lose the ability to make decisions. We have no signal of what to pursue and what to avoid. <span id=\"EndnotePhraseInText129\"></span>As the neuroscientist Antonio Damasio explains, “It is emotion that allows you to mark things as good, bad, or indifferent.”",
+      "text": "Our feelings and emotions tell us whether to hold steady in our current state or to make a change. They help us decide the best course of action. Neurologists have discovered that when emotions and feelings are impaired, we actually lose the ability to make decisions. We have no signal of what to pursue and what to avoid. As the neuroscientist Antonio Damasio explains, “It is emotion that allows you to mark things as good, bad, or indifferent.”"
+    },
+    {
+      "id": "b1-047",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "To summarize, the specific cravings you feel and habits you perform are really an attempt to address your fundamental underlying motives. Whenever a habit successfully addresses a motive, you develop a craving to do it again. In time, you learn to predict that checking social media will help you feel loved or that watching YouTube will allow you to forget your fears. Habits are attractive when we associate them with positive feelings, and we can use this insight to our advantage rather than to our detriment.",
+      "text": "To summarize, the specific cravings you feel and habits you perform are really an attempt to address your fundamental underlying motives. Whenever a habit successfully addresses a motive, you develop a craving to do it again. In time, you learn to predict that checking social media will help you feel loved or that watching YouTube will allow you to forget your fears. Habits are attractive when we associate them with positive feelings, and we can use this insight to our advantage rather than to our detriment."
+    },
+    {
+      "id": "b1-048",
+      "tag": "h3",
+      "css_class": "x05-Head-A",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "HOW TO REPROGRAM YOUR BRAIN TO ENJOY HARD HABITS",
+      "text": "HOW TO REPROGRAM YOUR BRAIN TO ENJOY HARD HABITS"
+    },
+    {
+      "id": "b1-049",
+      "tag": "p",
+      "css_class": "x04-Body-Text-FL",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "You can make hard habits more attractive if you can learn to associate them with a positive experience. Sometimes, all you need is a slight mind-set shift. For instance, we often talk about everything we have to do in a given day. You have to wake up early for work. You have to make another sales call for your business. You have to cook dinner for your family.",
+      "text": "You can make hard habits more attractive if you can learn to associate them with a positive experience. Sometimes, all you need is a slight mind-set shift. For instance, we often talk about everything we have to do in a given day. You have to wake up early for work. You have to make another sales call for your business. You have to cook dinner for your family."
+    },
+    {
+      "id": "b1-050",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "<span epub:type=\"pagebreak\" id=\"page_131\" role=\"doc-pagebreak\" title=\"131\"></span>Now, imagine changing just one word: <span id=\"EndnotePhraseInText130\"></span>You don’t “have” to. You “get” to.",
+      "text": "Now, imagine changing just one word: You don’t “have” to. You “get” to."
+    },
+    {
+      "id": "b1-051",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "You <i>get</i> to wake up early for work. You <i>get</i> to make another sales call for your business. You <i>get</i> to cook dinner for your family. By simply changing one word, you shift the way you view each event. You transition from seeing these behaviors as burdens and turn them into opportunities.",
+      "text": "You get to wake up early for work. You get to make another sales call for your business. You get to cook dinner for your family. By simply changing one word, you shift the way you view each event. You transition from seeing these behaviors as burdens and turn them into opportunities."
+    },
+    {
+      "id": "b1-052",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "The key point is that both versions of reality are true. You <i>have</i> to do those things, and you also <i>get</i> to do them. We can find evidence for whatever mind-set we choose.",
+      "text": "The key point is that both versions of reality are true. You have to do those things, and you also get to do them. We can find evidence for whatever mind-set we choose."
+    },
+    {
+      "id": "b1-053",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "I once heard a story about a man who uses a wheelchair. When asked if it was difficult being confined, he responded, “<span id=\"EndnotePhraseInText131\"></span>I’m not confined to my wheelchair—I am liberated by it. If it wasn’t for my wheelchair, I would be bed-bound and never able to leave my house.” This shift in perspective completely transformed how he lived each day.",
+      "text": "I once heard a story about a man who uses a wheelchair. When asked if it was difficult being confined, he responded, “I’m not confined to my wheelchair—I am liberated by it. If it wasn’t for my wheelchair, I would be bed-bound and never able to leave my house.” This shift in perspective completely transformed how he lived each day."
+    },
+    {
+      "id": "b1-054",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "Reframing your habits to highlight their <i>benefits</i> rather than their drawbacks is a fast and lightweight way to reprogram your mind and make a habit seem more attractive.",
+      "text": "Reframing your habits to highlight their benefits rather than their drawbacks is a fast and lightweight way to reprogram your mind and make a habit seem more attractive."
+    },
+    {
+      "id": "b1-055",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "<b>Exercise. </b>Many people associate exercise with being a challenging task that drains energy and wears you down. You can just as easily view it as a way to develop skills and build you up. Instead of telling yourself “I need to go run in the morning,” say “<span id=\"EndnotePhraseInText132\"></span>It’s time to build endurance and get fast.”",
+      "text": "Exercise. Many people associate exercise with being a challenging task that drains energy and wears you down. You can just as easily view it as a way to develop skills and build you up. Instead of telling yourself “I need to go run in the morning,” say “It’s time to build endurance and get fast.”"
+    },
+    {
+      "id": "b1-056",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "<b>Finance.</b> Saving money is often associated with sacrifice. However, you can associate it with freedom rather than limitation if you realize one simple truth: living below your current means <i>increases</i> your future means. The money you save this month increases your purchasing power next month.",
+      "text": "Finance. Saving money is often associated with sacrifice. However, you can associate it with freedom rather than limitation if you realize one simple truth: living below your current means increases your future means. The money you save this month increases your purchasing power next month."
+    },
+    {
+      "id": "b1-057",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "<b>Meditation.</b> Anyone who has tried meditation for more than three seconds knows how frustrating it can be when the next distraction <span epub:type=\"pagebreak\" id=\"page_132\" role=\"doc-pagebreak\" title=\"132\"></span>inevitably pops into your mind. You can transform frustration into delight when you realize that each interruption gives you a chance to practice returning to your breath. Distraction is a good thing because you need distractions to practice meditation.",
+      "text": "Meditation. Anyone who has tried meditation for more than three seconds knows how frustrating it can be when the next distraction inevitably pops into your mind. You can transform frustration into delight when you realize that each interruption gives you a chance to practice returning to your breath. Distraction is a good thing because you need distractions to practice meditation."
+    },
+    {
+      "id": "b1-058",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "<b>Pregame jitters.</b> Many people feel anxious before delivering a big presentation or competing in an important event. They experience quicker breathing, a faster heart rate, heightened arousal. If we interpret these feelings negatively, then we feel threatened and tense up. If we interpret these feelings positively, then we can respond with fluidity and grace. You can reframe “I am nervous” to “I am excited and <span id=\"EndnotePhraseInText133\"></span>I’m getting an adrenaline rush to help me concentrate.”",
+      "text": "Pregame jitters. Many people feel anxious before delivering a big presentation or competing in an important event. They experience quicker breathing, a faster heart rate, heightened arousal. If we interpret these feelings negatively, then we feel threatened and tense up. If we interpret these feelings positively, then we can respond with fluidity and grace. You can reframe “I am nervous” to “I am excited and I’m getting an adrenaline rush to help me concentrate.”"
+    },
+    {
+      "id": "b1-059",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "These little mind-set shifts aren’t magic, but they can help change the feelings you associate with a particular habit or situation.",
+      "text": "These little mind-set shifts aren’t magic, but they can help change the feelings you associate with a particular habit or situation."
+    },
+    {
+      "id": "b1-060",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "If you want to take it a step further, you can create a <i>motivation ritual</i>. You simply practice associating your habits with something you enjoy, then you can use that cue whenever you need a bit of motivation. For instance, if you always play the same song before having sex, then you’ll begin to link the music with the act. Whenever you want to get in the mood, just press play.",
+      "text": "If you want to take it a step further, you can create a motivation ritual. You simply practice associating your habits with something you enjoy, then you can use that cue whenever you need a bit of motivation. For instance, if you always play the same song before having sex, then you’ll begin to link the music with the act. Whenever you want to get in the mood, just press play."
+    },
+    {
+      "id": "b1-061",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "<span id=\"EndnotePhraseInText134\"></span>Ed Latimore, a boxer and writer from Pittsburgh, benefited from a similar strategy without knowing it. “Odd realization,” he wrote. “My focus and concentration goes up just by putting my headphones [on] while writing. I don’t even have to play any music.” Without realizing it, he was conditioning himself. In the beginning, he put his headphones on, played some music he enjoyed, and did focused work. After doing it five, ten, twenty times, putting his headphones on became a cue that he automatically associated with increased focus. The craving followed naturally.",
+      "text": "Ed Latimore, a boxer and writer from Pittsburgh, benefited from a similar strategy without knowing it. “Odd realization,” he wrote. “My focus and concentration goes up just by putting my headphones [on] while writing. I don’t even have to play any music.” Without realizing it, he was conditioning himself. In the beginning, he put his headphones on, played some music he enjoyed, and did focused work. After doing it five, ten, twenty times, putting his headphones on became a cue that he automatically associated with increased focus. The craving followed naturally."
+    },
+    {
+      "id": "b1-062",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "Athletes use similar strategies to get themselves in the mind-set to perform. During my baseball career, I developed a specific ritual of stretching and throwing before each game. The whole sequence took about ten minutes, and I did it the same way every single time. While <span epub:type=\"pagebreak\" id=\"page_133\" role=\"doc-pagebreak\" title=\"133\"></span>it physically warmed me up to play, more importantly, it put me in the right mental state. I began to associate my pregame ritual with feeling competitive and focused. Even if I wasn’t motivated beforehand, by the time I was done with my ritual, I was in “game mode.”",
+      "text": "Athletes use similar strategies to get themselves in the mind-set to perform. During my baseball career, I developed a specific ritual of stretching and throwing before each game. The whole sequence took about ten minutes, and I did it the same way every single time. While it physically warmed me up to play, more importantly, it put me in the right mental state. I began to associate my pregame ritual with feeling competitive and focused. Even if I wasn’t motivated beforehand, by the time I was done with my ritual, I was in “game mode.”"
+    },
+    {
+      "id": "b1-063",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "You can adapt this strategy for nearly any purpose. Say you want to feel happier in general. Find something that makes you truly happy—like petting your dog or taking a bubble bath—and then create a short routine that you perform every time <i>before</i> you do the thing you love. Maybe you take three deep breaths and smile.",
+      "text": "You can adapt this strategy for nearly any purpose. Say you want to feel happier in general. Find something that makes you truly happy—like petting your dog or taking a bubble bath—and then create a short routine that you perform every time before you do the thing you love. Maybe you take three deep breaths and smile."
+    },
+    {
+      "id": "b1-064",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "Three deep breaths. Smile. Pet the dog. Repeat.",
+      "text": "Three deep breaths. Smile. Pet the dog. Repeat."
+    },
+    {
+      "id": "b1-065",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "Eventually, you’ll begin to associate this breathe-and-smile routine with being in a good mood. It becomes a cue that <i>means</i> feeling happy. Once established, you can break it out anytime you need to change your emotional state. Stressed at work? Take three deep breaths and smile. Sad about life? Three deep breaths and smile. Once a habit has been built, the cue can prompt a craving, even if it has little to do with the original situation.",
+      "text": "Eventually, you’ll begin to associate this breathe-and-smile routine with being in a good mood. It becomes a cue that means feeling happy. Once established, you can break it out anytime you need to change your emotional state. Stressed at work? Take three deep breaths and smile. Sad about life? Three deep breaths and smile. Once a habit has been built, the cue can prompt a craving, even if it has little to do with the original situation."
+    },
+    {
+      "id": "b1-066",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "The key to finding and fixing the causes of your bad habits is to reframe the associations you have about them. It’s not easy, but if you can reprogram your predictions, you can transform a hard habit into an attractive one.",
+      "text": "The key to finding and fixing the causes of your bad habits is to reframe the associations you have about them. It’s not easy, but if you can reprogram your predictions, you can transform a hard habit into an attractive one."
+    },
+    {
+      "id": "b1-067",
+      "tag": "p",
+      "css_class": "x06-Chapter-Summary-Head",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "Chapter Summary",
+      "text": "Chapter Summary"
+    },
+    {
+      "id": "b1-068",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "The inversion of the 2nd Law of Behavior Change is <i>make it unattractive</i>.",
+      "text": "The inversion of the 2nd Law of Behavior Change is make it unattractive."
+    },
+    {
+      "id": "b1-069",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "Every behavior has a surface level craving and a deeper underlying motive.",
+      "text": "Every behavior has a surface level craving and a deeper underlying motive."
+    },
+    {
+      "id": "b1-070",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "Your habits are modern-day solutions to ancient desires.",
+      "text": "Your habits are modern-day solutions to ancient desires."
+    },
+    {
+      "id": "b1-071",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "The cause of your habits is actually the prediction that precedes them. The prediction leads to a feeling.",
+      "text": "The cause of your habits is actually the prediction that precedes them. The prediction leads to a feeling."
+    },
+    {
+      "id": "b1-072",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "<span epub:type=\"pagebreak\" id=\"page_134\" role=\"doc-pagebreak\" title=\"134\"></span>Highlight the benefits of avoiding a bad habit to make it seem unattractive.",
+      "text": "Highlight the benefits of avoiding a bad habit to make it seem unattractive."
+    },
+    {
+      "id": "b1-073",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted-Last",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "Habits are attractive when we associate them with positive feelings and unattractive when we associate them with negative feelings. Create a motivation ritual by doing something you enjoy immediately before a difficult <span epub:type=\"pagebreak\" id=\"page_135\" role=\"doc-pagebreak\" title=\"135\"></span>habit.",
+      "text": "Habits are attractive when we associate them with positive feelings and unattractive when we associate them with negative feelings. Create a motivation ritual by doing something you enjoy immediately before a difficult habit."
+    },
+    {
+      "id": "b1-074",
+      "tag": "p",
+      "css_class": "x08-Table-Title",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "<span epub:type=\"pagebreak\" id=\"page_136\" role=\"doc-pagebreak\" title=\"136\"></span>HOW TO CREATE A GOOD HABIT",
+      "text": "HOW TO CREATE A GOOD HABIT"
+    },
+    {
+      "id": "b1-075",
+      "tag": "p",
+      "css_class": "x08-Table-Column-Head-3-First",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "The 1st Law: Make It Obvious",
+      "text": "The 1st Law: Make It Obvious"
+    },
+    {
+      "id": "b1-076",
+      "tag": "p",
+      "css_class": "x08-Table-Body-Hang-Small",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "<b>1.1: </b>Fill out the Habits Scorecard. Write down your current habits to become aware of them.",
+      "text": "1.1: Fill out the Habits Scorecard. Write down your current habits to become aware of them."
+    },
+    {
+      "id": "b1-077",
+      "tag": "p",
+      "css_class": "x08-Table-Body-Hang-Small",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "<b>1.2: </b>Use implementation intentions:  “I will [BEHAVIOR] at [TIME] in [LOCATION].”",
+      "text": "1.2: Use implementation intentions: “I will [BEHAVIOR] at [TIME] in [LOCATION].”"
+    },
+    {
+      "id": "b1-078",
+      "tag": "p",
+      "css_class": "x08-Table-Body-Hang-Small",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "<b>1.3: </b>Use habit stacking:  “After I [CURRENT HABIT], I will [NEW HABIT].”",
+      "text": "1.3: Use habit stacking: “After I [CURRENT HABIT], I will [NEW HABIT].”"
+    },
+    {
+      "id": "b1-079",
+      "tag": "p",
+      "css_class": "x08-Table-Body-Hang-Small",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "<b>1.4: </b>Design your environment. Make the cues of good habits obvious and visible.",
+      "text": "1.4: Design your environment. Make the cues of good habits obvious and visible."
+    },
+    {
+      "id": "b1-080",
+      "tag": "p",
+      "css_class": "x08-Table-Column-Head-3",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "The 2nd Law: Make It Attractive",
+      "text": "The 2nd Law: Make It Attractive"
+    },
+    {
+      "id": "b1-081",
+      "tag": "p",
+      "css_class": "x08-Table-Body-Hang-Small",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "<b>2.1: </b>Use temptation bundling. Pair an action you <i>want</i> to do with an action you <i>need</i> to do.",
+      "text": "2.1: Use temptation bundling. Pair an action you want to do with an action you need to do."
+    },
+    {
+      "id": "b1-082",
+      "tag": "p",
+      "css_class": "x08-Table-Body-Hang-Small",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "<b>2.2: </b>Join a culture where your desired behavior is the normal behavior.",
+      "text": "2.2: Join a culture where your desired behavior is the normal behavior."
+    },
+    {
+      "id": "b1-083",
+      "tag": "p",
+      "css_class": "x08-Table-Body-Hang-Small",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "<b>2.3: </b>Create a motivation ritual. Do something you enjoy immediately before a difficult habit.",
+      "text": "2.3: Create a motivation ritual. Do something you enjoy immediately before a difficult habit."
+    },
+    {
+      "id": "b1-084",
+      "tag": "p",
+      "css_class": "x08-Table-Column-Head-3",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "The 3rd Law: Make It Easy",
+      "text": "The 3rd Law: Make It Easy"
+    },
+    {
+      "id": "b1-085",
+      "tag": "p",
+      "css_class": "x08-Table-Column-Head-3",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "The 4th Law: Make It Satisfying",
+      "text": "The 4th Law: Make It Satisfying"
+    },
+    {
+      "id": "b1-086",
+      "tag": "p",
+      "css_class": "x08-Table-Title",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "<span epub:type=\"pagebreak\" id=\"page_137\" role=\"doc-pagebreak\" title=\"137\"></span>HOW TO BREAK A BAD HABIT",
+      "text": "HOW TO BREAK A BAD HABIT"
+    },
+    {
+      "id": "b1-087",
+      "tag": "p",
+      "css_class": "x08-Table-Column-Head-3-First",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "Inversion of the 1st Law: Make It Invisible",
+      "text": "Inversion of the 1st Law: Make It Invisible"
+    },
+    {
+      "id": "b1-088",
+      "tag": "p",
+      "css_class": "x08-Table-Body-Hang-Small",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "<b>1.5: </b>Reduce exposure. Remove the cues of your bad habits from your environment.",
+      "text": "1.5: Reduce exposure. Remove the cues of your bad habits from your environment."
+    },
+    {
+      "id": "b1-089",
+      "tag": "p",
+      "css_class": "x08-Table-Column-Head-3",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "Inversion of the 2nd Law: Make It Unattractive",
+      "text": "Inversion of the 2nd Law: Make It Unattractive"
+    },
+    {
+      "id": "b1-090",
+      "tag": "p",
+      "css_class": "x08-Table-Body-Hang-Small",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "<b>2.4: </b>Reframe your mind-set. Highlight the benefits of avoiding your bad habits.",
+      "text": "2.4: Reframe your mind-set. Highlight the benefits of avoiding your bad habits."
+    },
+    {
+      "id": "b1-091",
+      "tag": "p",
+      "css_class": "x08-Table-Column-Head-3",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "Inversion of the 3rd Law: Make It Difficult",
+      "text": "Inversion of the 3rd Law: Make It Difficult"
+    },
+    {
+      "id": "b1-092",
+      "tag": "p",
+      "css_class": "x08-Table-Column-Head-3",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "Inversion of the 4th Law: Make It Unsatisfying",
+      "text": "Inversion of the 4th Law: Make It Unsatisfying"
+    },
+    {
+      "id": "b1-093",
+      "tag": "p",
+      "css_class": "x08-Table-Caption",
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "You can download a printable version of this habits cheat sheet at: <a href=\"http://atomichabits.com/cheatsheet\">atomichabits.com/cheatsheet</a><span epub:type=\"pagebreak\" id=\"page_138\" role=\"doc-pagebreak\" title=\"138\"></span>",
+      "text": "You can download a printable version of this habits cheat sheet at: atomichabits.com/cheatsheet"
+    },
+    {
+      "id": "n1-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"19_10_How_to_Find_and_Fi.xhtml#EndnotePhraseInText127\"><b>I wouldn’t say, “Because I need food to survive”</b></a><b>: </b>I heard a similar example from the Twitter account, simpolism (@simpolism), “Let’s extend this metaphor. If society is a human body, then the state is the brain. Humans are unaware of their motives. If asked ‘why do you eat?’ you might say ‘bc food tastes good’ and not ‘bc I need food to survive.’ What might a state’s food be? (hint: are pills food?),” Twitter, May 7, 2018, <a href=\"https://twitter.com/simpolism/status/993632142700826624\">https://twitter.com/simpolism/status/993632142700826624</a>.",
+      "text": "I wouldn’t say, “Because I need food to survive”: I heard a similar example from the Twitter account, simpolism (@simpolism), “Let’s extend this metaphor. If society is a human body, then the state is the brain. Humans are unaware of their motives. If asked ‘why do you eat?’ you might say ‘bc food tastes good’ and not ‘bc I need food to survive.’ What might a state’s food be? (hint: are pills food?),” Twitter, May 7, 2018, https://twitter.com/simpolism/status/993632142700826624."
+    },
+    {
+      "id": "n2-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"19_10_How_to_Find_and_Fi.xhtml#EndnotePhraseInText128\"><b>when emotions and feelings are impaired</b></a><b>:</b> Antoine Bechara et al., “Insensitivity to Future Consequences following Damage to Human Prefrontal Cortex,” <i>Cognition</i> 50, no. 1–3 (1994), doi:10.1016/0010–0277(94)90018–3.",
+      "text": "when emotions and feelings are impaired: Antoine Bechara et al., “Insensitivity to Future Consequences following Damage to Human Prefrontal Cortex,” Cognition 50, no. 1–3 (1994), doi:10.1016/0010–0277(94)90018–3."
+    },
+    {
+      "id": "n3-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"19_10_How_to_Find_and_Fi.xhtml#EndnotePhraseInText129\"><b>As the neuroscientist Antonio Damasio</b></a><b>: “</b>When Emotions Make Better Decisions—Antonio Damasio,” August 11, 2009. <a href=\"https://www.youtube.com/watch?v=1wup_K2WN0I\">https://www.youtube.com/watch?v=1wup_K2WN0I</a>",
+      "text": "As the neuroscientist Antonio Damasio: “When Emotions Make Better Decisions—Antonio Damasio,” August 11, 2009. https://www.youtube.com/watch?v=1wup_K2WN0I"
+    },
+    {
+      "id": "n4-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"19_10_How_to_Find_and_Fi.xhtml#EndnotePhraseInText130\"><b>You don’t “have” to. You “get” to</b></a><b>: </b>I am indebted to my college strength and conditioning coach, Mark Watts, who originally shared this simple mind-set shift with me.",
+      "text": "You don’t “have” to. You “get” to: I am indebted to my college strength and conditioning coach, Mark Watts, who originally shared this simple mind-set shift with me."
+    },
+    {
+      "id": "n5-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"19_10_How_to_Find_and_Fi.xhtml#EndnotePhraseInText131\">“<b>I’m not confined to my wheelchair”</b></a><b>:</b> RedheadBanshee, “What Is Something Someone Said That Forever Changed Your Way of Thinking,” Reddit, October 22, 2014, <a href=\"https://www.reddit.com/r/AskReddit/comments/2jzn0j/what_is_something_someone_said_that_forever/clgm4s2\">https://www.reddit.com/r/AskReddit/comments/2jzn0j/what_is_something_someone_said_that_forever/clgm4s2</a>.",
+      "text": "“I’m not confined to my wheelchair”: RedheadBanshee, “What Is Something Someone Said That Forever Changed Your Way of Thinking,” Reddit, October 22, 2014, https://www.reddit.com/r/AskReddit/comments/2jzn0j/what_is_something_someone_said_that_forever/clgm4s2."
+    },
+    {
+      "id": "n6-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"19_10_How_to_Find_and_Fi.xhtml#EndnotePhraseInText132\"><b>“It’s time to build endurance and get fast”</b></a><b>:</b> WingedAdventurer, “Instead of Thinking ‘Go Run in the Morning,’ Think ‘Go Build Endurance and Get Fast.’ Make Your Habit a Benefit, Not a Task,” Reddit, January 19, 2017, <a href=\"https://www.reddit.com/r/selfimprovement/comments/5ovrqf/instead_of_thinking_go_run_in_the_morning_think/?st=izmz9pks&amp;sh=059312db\">https://www.reddit.com/r/selfimprovement/comments/5ovrqf/instead_of_thinking_go_run_in_the_morning_think/?st=izmz9pks&amp;sh=059312db</a>.",
+      "text": "“It’s time to build endurance and get fast”: WingedAdventurer, “Instead of Thinking ‘Go Run in the Morning,’ Think ‘Go Build Endurance and Get Fast.’ Make Your Habit a Benefit, Not a Task,” Reddit, January 19, 2017, https://www.reddit.com/r/selfimprovement/comments/5ovrqf/instead_of_thinking_go_run_in_the_morning_think/?st=izmz9pks&sh=059312db."
+    },
+    {
+      "id": "n7-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"19_10_How_to_Find_and_Fi.xhtml#EndnotePhraseInText133\"><b>“I’m getting an adrenaline rush to help me concentrate”</b></a><b>:</b> Alison Wood Brooks, “Get Excited: Reappraising Pre-Performance Anxiety as Excitement with Minimal Cues,” <i>PsycEXTRA Dataset</i>, June 2014, doi:10.1037/e578192014–321; Caroline Webb, <i>How to Have a Good Day</i> (London: Pan Books, 2017), 238. “Wendy Berry Mendes and Jeremy Jamieson have conducted a number of studies [that] show that people perform better when they decide to interpret their fast heartbeat and breathing as ‘a resource that aids performance.’”",
+      "text": "“I’m getting an adrenaline rush to help me concentrate”: Alison Wood Brooks, “Get Excited: Reappraising Pre-Performance Anxiety as Excitement with Minimal Cues,” PsycEXTRA Dataset, June 2014, doi:10.1037/e578192014–321; Caroline Webb, How to Have a Good Day (London: Pan Books, 2017), 238. “Wendy Berry Mendes and Jeremy Jamieson have conducted a number of studies [that] show that people perform better when they decide to interpret their fast heartbeat and breathing as ‘a resource that aids performance.’”"
+    },
+    {
+      "id": "n8-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"19_10_How_to_Find_and_Fi.xhtml#EndnotePhraseInText134\"><b>Ed Latimore, a boxer and writer</b></a><b>: </b>Ed Latimore (@EdLatimore), “Odd realization: My focus and concentration goes up just by putting my headphones [on] while writing. I don’t even have to play any music,” Twitter, May 7, 2018, https://twitter.com/EdLatimore/status/993496493171662849 [inactive].",
+      "text": "Ed Latimore, a boxer and writer: Ed Latimore (@EdLatimore), “Odd realization: My focus and concentration goes up just by putting my headphones [on] while writing. I don’t even have to play any music,” Twitter, May 7, 2018, https://twitter.com/EdLatimore/status/993496493171662849 [inactive]."
+    },
+    {
+      "id": "f1-001",
+      "tag": "p",
+      "css_class": "xFootnote-Text",
+      "source_file": "OEBPS/xhtml/56_Footnote.xhtml",
+      "html": "<a href=\"19_10_How_to_Find_and_Fi.xhtml#footnote-014-backlink\">*</a> This is just a partial list of underlying motives. I offer a more complete list and more examples of how to apply them to business at <a href=\"http://atomichabits.com/business\">atomichabits.com/business</a>.",
+      "text": "* This is just a partial list of underlying motives. I offer a more complete list and more examples of how to apply them to business at atomichabits.com/business."
+    }
+  ],
+  "body": [
+    {
+      "source_file": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+      "html": "<body id=\"x9780735211308_EPUB-17\" lang=\"en-US\" xml:lang=\"en-US\">\n<div class=\"w100\"><img alt=\"\" class=\"w100\" src=\"../images/Revised_dots.jpg\"></div>\n<h2 class=\"x03-Chapter-Number\" id=\"_idParaDest-31\" data-block-id=\"b1-001\"><span epub:type=\"pagebreak\" id=\"page_125\" role=\"doc-pagebreak\" title=\"125\"></span>10</h2>\n<h2 class=\"x03-Chapter-Title\" id=\"_idParaDest-32\" data-block-id=\"b1-002\">How to Find and Fix the Causes of Your Bad Habits</h2>\n<p class=\"x03-CO-Body-Text\" data-block-id=\"b1-003\">I<span class=\"RunIn\">N</span> <span class=\"RunIn\">LATE</span><span class=\"RunIn\"> 2012</span>, I was sitting in an old apartment just a few blocks from Istanbul’s most famous street, Istiklal Caddesi. I was in the middle of a four-day trip to Turkey and my guide, Mike, was relaxing in a worn-out armchair a few feet away.</p>\n<p class=\"x04-Body-Text\" data-block-id=\"b1-004\">Mike wasn’t really a guide. He was just a guy from Maine who had been living in Turkey for five years, but he offered to show me around while I was visiting the country and I took him up on it. On this particular night, I had been invited to dinner with him and a handful of his Turkish friends.</p>\n<p class=\"x04-Body-Text\" data-block-id=\"b1-005\">There were seven of us, and I was the only one who hadn’t, at some point, smoked at least one pack of cigarettes per day. I asked one of the Turks how he got started. “Friends,” he said. “It always starts with your friends. One friend smokes, then you try it.”</p>\n<p class=\"x04-Body-Text\" data-block-id=\"b1-006\">What was truly fascinating was that half of the people in the room had managed to <i>quit</i> smoking. Mike had been smoke-free for a few years at that point, and he swore up and down that he broke the habit because of a book called <i>Allen Carr’s Easy Way to Stop Smoking</i>.</p>\n<p class=\"x04-Body-Text\" data-block-id=\"b1-007\">“It frees you from the mental burden of smoking,” he said. “It tells <span epub:type=\"pagebreak\" id=\"page_126\" role=\"doc-pagebreak\" title=\"126\"></span>you: ‘Stop lying to yourself. You know you don’t actually want to smoke. You know you don’t really enjoy this.’ It helps you feel like you’re not the victim anymore. You start to realize that you don’t <i>need</i> to smoke.”</p>\n<p class=\"x04-Body-Text\" data-block-id=\"b1-008\">I had never tried a cigarette, but I took a look at the book afterward out of curiosity. The author employs an interesting strategy to help smokers eliminate their cravings. He systematically reframes each cue associated with smoking and gives it a new meaning.</p>\n<p class=\"x04-Body-Text\" data-block-id=\"b1-009\">He says things like:</p>\n<ul>\n<li class=\"x07-List-Bulleted-First\"><p class=\"x07-List-Bulleted-First\" data-block-id=\"b1-010\">You think you are quitting something, but you’re not quitting anything because cigarettes do nothing for you.</p></li>\n<li class=\"x07-List-Bulleted\"><p class=\"x07-List-Bulleted\" data-block-id=\"b1-011\">You think smoking is something you need to do to be social, but it’s not. You can be social without smoking at all.</p></li>\n<li class=\"x07-List-Bulleted-Last\"><p class=\"x07-List-Bulleted-Last\" data-block-id=\"b1-012\">You think smoking is about relieving stress, but it’s not. Smoking does not relieve your nerves, it destroys them.</p></li>\n</ul>\n<p class=\"x04-Body-Text\" data-block-id=\"b1-013\">Over and over, he repeats these phrases and others like them. “Get it clearly into your mind,” he says. “You are losing nothing and you are making marvelous positive gains not only in health, energy and money but also in confidence, self-respect, freedom and, most important of all, in the length and quality of your future life.”</p>\n<p class=\"x04-Body-Text\" data-block-id=\"b1-014\">By the time you get to the end of the book, smoking seems like the most ridiculous thing in the world to do. And if you no longer expect smoking to bring you any benefits, you have no reason to smoke. It is an inversion of the 2nd Law of Behavior Change: <i>make it unattractive</i>.</p>\n<p class=\"x04-Body-Text-FL\" data-block-id=\"b1-015\">Now, I know this idea might sound overly simplistic. Just change your mind and you can quit smoking. But stick with me for a minute.</p>\n<h3 class=\"x05-Head-A\" data-block-id=\"b1-016\"><span epub:type=\"pagebreak\" id=\"page_127\" role=\"doc-pagebreak\" title=\"127\"></span>WHERE CRAVINGS COME FROM</h3>\n<p class=\"x04-Body-Text-FL\" data-block-id=\"b1-017\">Every behavior has a surface level craving and a deeper, underlying motive. I often have a craving that goes something like this: “I want to eat tacos.” If you were to ask me why I want to eat tacos, <span id=\"EndnotePhraseInText127\"></span>I wouldn’t say, “Because I need food to survive.” But the truth is, somewhere deep down, I am motivated to eat tacos because I have to eat to survive. The underlying motive is to obtain food and water even if my specific craving is for a taco.</p>\n<p class=\"x04-Body-Text\" data-block-id=\"b1-018\">Some of our underlying motives include:<span id=\"footnote-014-backlink\"><a epub:type=\"noteref\" href=\"56_Footnote.xhtml#footnote_1\" role=\"doc-noteref\">*</a></span></p>\n<ul>\n<li class=\"x07-List-Bulleted-First\"><p class=\"x07-List-Bulleted-First\" data-block-id=\"b1-019\">Conserve energy</p></li>\n<li class=\"x07-List-Bulleted\"><p class=\"x07-List-Bulleted\" data-block-id=\"b1-020\">Obtain food and water</p></li>\n<li class=\"x07-List-Bulleted\"><p class=\"x07-List-Bulleted\" data-block-id=\"b1-021\">Find love and reproduce</p></li>\n<li class=\"x07-List-Bulleted\"><p class=\"x07-List-Bulleted\" data-block-id=\"b1-022\">Connect and bond with others</p></li>\n<li class=\"x07-List-Bulleted\"><p class=\"x07-List-Bulleted\" data-block-id=\"b1-023\">Win social acceptance and approval</p></li>\n<li class=\"x07-List-Bulleted\"><p class=\"x07-List-Bulleted\" data-block-id=\"b1-024\">Reduce uncertainty</p></li>\n<li class=\"x07-List-Bulleted-Last\"><p class=\"x07-List-Bulleted-Last\" data-block-id=\"b1-025\">Achieve status and prestige</p></li>\n</ul>\n<p class=\"x04-Body-Text\" data-block-id=\"b1-026\">A craving is just a specific manifestation of a deeper underlying motive. Your brain did not evolve with a desire to smoke cigarettes or to check Instagram or to play video games. At a deep level, you simply want to reduce uncertainty and relieve anxiety, to win social acceptance and approval, or to achieve status.</p>\n<p class=\"x04-Body-Text\" data-block-id=\"b1-027\">Look at nearly any product that is habit-forming and you’ll see that it does not create a new motivation, but rather latches onto the underlying motives of human nature.</p>\n<ul>\n<li class=\"x07-List-Bulleted-First\"><p class=\"x07-List-Bulleted-First\" data-block-id=\"b1-028\">Find love and reproduce = using Tinder</p></li>\n<li class=\"x07-List-Bulleted\"><p class=\"x07-List-Bulleted\" data-block-id=\"b1-029\">Connect and bond with others = browsing Facebook</p></li>\n<li class=\"x07-List-Bulleted\"><p class=\"x07-List-Bulleted\" data-block-id=\"b1-030\"><span epub:type=\"pagebreak\" id=\"page_128\" role=\"doc-pagebreak\" title=\"128\"></span>Win social acceptance and approval = posting on Instagram</p></li>\n<li class=\"x07-List-Bulleted\"><p class=\"x07-List-Bulleted\" data-block-id=\"b1-031\">Reduce uncertainty = searching on Google</p></li>\n<li class=\"x07-List-Bulleted-Last\"><p class=\"x07-List-Bulleted-Last\" data-block-id=\"b1-032\">Achieve status and prestige = playing video games</p></li>\n</ul>\n<p class=\"x04-Body-Text\" data-block-id=\"b1-033\">Your habits are modern-day solutions to ancient desires. New versions of old vices. The underlying motives behind human behavior remain the same. The specific habits we perform differ based on the period of history.</p>\n<p class=\"x04-Body-Text\" data-block-id=\"b1-034\">Here’s the powerful part: there are many different ways to address the same underlying motive. One person might learn to reduce stress by smoking a cigarette. Another person learns to ease their anxiety by going for a run. Your current habits are not necessarily the best way to solve the problems you face; they are just the methods you learned to use. Once you associate a solution with the problem you need to solve, you keep coming back to it.</p>\n<p class=\"x04-Body-Text\" data-block-id=\"b1-035\">Habits are all about associations. These associations determine whether we predict a habit to be worth repeating or not. As we covered in our discussion of the 1st Law, your brain is continually absorbing information and noticing cues in the environment. Every time you perceive a cue, your brain runs a simulation and makes a prediction about what to do in the next moment.</p>\n<p class=\"x06-Cue\" data-block-id=\"b1-036\">Cue: You notice that the stove is hot.</p>\n<p class=\"x04-Body-Text-FL\" data-block-id=\"b1-037\">Prediction: <i>If I touch it I’ll get burned, so I should avoid touching it.</i></p>\n<p class=\"x06-Cue\" data-block-id=\"b1-038\">Cue: You see that the traffic light turned green.</p>\n<p class=\"x04-Body-Text-FL\" data-block-id=\"b1-039\">Prediction: <i>If I step on the gas, I’ll make it safely through the intersection and get closer to my destination, so I should step on the gas.</i></p>\n<p class=\"x06-Cue\" data-block-id=\"b1-040\">You see a cue, categorize it based on past experience, and determine the appropriate response.</p>\n<p class=\"x04-Body-Text\" data-block-id=\"b1-041\"><span epub:type=\"pagebreak\" id=\"page_129\" role=\"doc-pagebreak\" title=\"129\"></span>This all happens in an instant, but it plays a crucial role in your habits because every action is preceded by a prediction. Life feels reactive, but it is actually predictive. All day long, you are making your best guess of how to act given what you’ve just seen and what has worked for you in the past. You are endlessly predicting what will happen in the next moment.</p>\n<p class=\"x04-Body-Text\" data-block-id=\"b1-042\">Our behavior is heavily dependent on these predictions. Put another way, our behavior is heavily dependent on how we interpret the events that happen to us, not necessarily the objective reality of the events themselves. Two people can look at the same cigarette, and one feels the urge to smoke while the other is repulsed by the smell. The same cue can spark a good habit or a bad habit depending on your prediction. The cause of your habits is actually the prediction that precedes them.</p>\n<p class=\"x04-Body-Text\" data-block-id=\"b1-043\">These predictions lead to feelings, which is how we typically describe a craving—a feeling, a desire, an urge. Feelings and emotions transform the cues we perceive and the predictions we make into a signal that we can apply. They help explain what we are currently sensing. For instance, whether or not you realize it, you are noticing how warm or cold you feel right now. If the temperature drops by one degree, you probably won’t do anything. If the temperature drops ten degrees, however, you’ll feel cold and put on another layer of clothing. Feeling cold was the signal that prompted you to act. You have been sensing the cues the entire time, but it is only when you predict that you would be better off in a different state that you take action.</p>\n<p class=\"x04-Body-Text\" data-block-id=\"b1-044\">A craving is the sense that something is missing. It is the desire to change your internal state. When the temperature falls, there is a gap between what your body is currently sensing and what it <i>wants</i> to be sensing. This gap between your current state and your desired state provides a reason to act.</p>\n<p class=\"x04-Body-Text\" data-block-id=\"b1-045\">Desire is the difference between where you are now and where you <span epub:type=\"pagebreak\" id=\"page_130\" role=\"doc-pagebreak\" title=\"130\"></span>want to be in the future. Even the tiniest action is tinged with the motivation to feel differently than you do in the moment. When you binge-eat or light up or browse social media, what you really want is <i>not</i> a potato chip or a cigarette or a bunch of likes. What you really want is to <i>feel</i> different.</p>\n<p class=\"x04-Body-Text\" data-block-id=\"b1-046\">Our feelings and emotions tell us whether to hold steady in our current state or to make a change. They help us decide the best course of action. Neurologists have discovered that <span id=\"EndnotePhraseInText128\"></span>when emotions and feelings are impaired, we actually lose the ability to make decisions. We have no signal of what to pursue and what to avoid. <span id=\"EndnotePhraseInText129\"></span>As the neuroscientist Antonio Damasio explains, “It is emotion that allows you to mark things as good, bad, or indifferent.”</p>\n<p class=\"x04-Body-Text\" data-block-id=\"b1-047\">To summarize, the specific cravings you feel and habits you perform are really an attempt to address your fundamental underlying motives. Whenever a habit successfully addresses a motive, you develop a craving to do it again. In time, you learn to predict that checking social media will help you feel loved or that watching YouTube will allow you to forget your fears. Habits are attractive when we associate them with positive feelings, and we can use this insight to our advantage rather than to our detriment.</p>\n<h3 class=\"x05-Head-A\" data-block-id=\"b1-048\">HOW TO REPROGRAM YOUR BRAIN TO ENJOY HARD HABITS</h3>\n<p class=\"x04-Body-Text-FL\" data-block-id=\"b1-049\">You can make hard habits more attractive if you can learn to associate them with a positive experience. Sometimes, all you need is a slight mind-set shift. For instance, we often talk about everything we have to do in a given day. You have to wake up early for work. You have to make another sales call for your business. You have to cook dinner for your family.</p>\n<p class=\"x04-Body-Text\" data-block-id=\"b1-050\"><span epub:type=\"pagebreak\" id=\"page_131\" role=\"doc-pagebreak\" title=\"131\"></span>Now, imagine changing just one word: <span id=\"EndnotePhraseInText130\"></span>You don’t “have” to. You “get” to.</p>\n<p class=\"x04-Body-Text\" data-block-id=\"b1-051\">You <i>get</i> to wake up early for work. You <i>get</i> to make another sales call for your business. You <i>get</i> to cook dinner for your family. By simply changing one word, you shift the way you view each event. You transition from seeing these behaviors as burdens and turn them into opportunities.</p>\n<p class=\"x04-Body-Text\" data-block-id=\"b1-052\">The key point is that both versions of reality are true. You <i>have</i> to do those things, and you also <i>get</i> to do them. We can find evidence for whatever mind-set we choose.</p>\n<p class=\"x04-Body-Text\" data-block-id=\"b1-053\">I once heard a story about a man who uses a wheelchair. When asked if it was difficult being confined, he responded, “<span id=\"EndnotePhraseInText131\"></span>I’m not confined to my wheelchair—I am liberated by it. If it wasn’t for my wheelchair, I would be bed-bound and never able to leave my house.” This shift in perspective completely transformed how he lived each day.</p>\n<p class=\"x04-Body-Text\" data-block-id=\"b1-054\">Reframing your habits to highlight their <i>benefits</i> rather than their drawbacks is a fast and lightweight way to reprogram your mind and make a habit seem more attractive.</p>\n<p class=\"x04-Body-Text\" data-block-id=\"b1-055\"><b>Exercise. </b>Many people associate exercise with being a challenging task that drains energy and wears you down. You can just as easily view it as a way to develop skills and build you up. Instead of telling yourself “I need to go run in the morning,” say “<span id=\"EndnotePhraseInText132\"></span>It’s time to build endurance and get fast.”</p>\n<p class=\"x04-Body-Text\" data-block-id=\"b1-056\"><b>Finance.</b> Saving money is often associated with sacrifice. However, you can associate it with freedom rather than limitation if you realize one simple truth: living below your current means <i>increases</i> your future means. The money you save this month increases your purchasing power next month.</p>\n<p class=\"x04-Body-Text\" data-block-id=\"b1-057\"><b>Meditation.</b> Anyone who has tried meditation for more than three seconds knows how frustrating it can be when the next distraction <span epub:type=\"pagebreak\" id=\"page_132\" role=\"doc-pagebreak\" title=\"132\"></span>inevitably pops into your mind. You can transform frustration into delight when you realize that each interruption gives you a chance to practice returning to your breath. Distraction is a good thing because you need distractions to practice meditation.</p>\n<p class=\"x04-Body-Text\" data-block-id=\"b1-058\"><b>Pregame jitters.</b> Many people feel anxious before delivering a big presentation or competing in an important event. They experience quicker breathing, a faster heart rate, heightened arousal. If we interpret these feelings negatively, then we feel threatened and tense up. If we interpret these feelings positively, then we can respond with fluidity and grace. You can reframe “I am nervous” to “I am excited and <span id=\"EndnotePhraseInText133\"></span>I’m getting an adrenaline rush to help me concentrate.”</p>\n<p class=\"x04-Body-Text\" data-block-id=\"b1-059\">These little mind-set shifts aren’t magic, but they can help change the feelings you associate with a particular habit or situation.</p>\n<p class=\"x04-Body-Text\" data-block-id=\"b1-060\">If you want to take it a step further, you can create a <i>motivation ritual</i>. You simply practice associating your habits with something you enjoy, then you can use that cue whenever you need a bit of motivation. For instance, if you always play the same song before having sex, then you’ll begin to link the music with the act. Whenever you want to get in the mood, just press play.</p>\n<p class=\"x04-Body-Text\" data-block-id=\"b1-061\"><span id=\"EndnotePhraseInText134\"></span>Ed Latimore, a boxer and writer from Pittsburgh, benefited from a similar strategy without knowing it. “Odd realization,” he wrote. “My focus and concentration goes up just by putting my headphones [on] while writing. I don’t even have to play any music.” Without realizing it, he was conditioning himself. In the beginning, he put his headphones on, played some music he enjoyed, and did focused work. After doing it five, ten, twenty times, putting his headphones on became a cue that he automatically associated with increased focus. The craving followed naturally.</p>\n<p class=\"x04-Body-Text\" data-block-id=\"b1-062\">Athletes use similar strategies to get themselves in the mind-set to perform. During my baseball career, I developed a specific ritual of stretching and throwing before each game. The whole sequence took about ten minutes, and I did it the same way every single time. While <span epub:type=\"pagebreak\" id=\"page_133\" role=\"doc-pagebreak\" title=\"133\"></span>it physically warmed me up to play, more importantly, it put me in the right mental state. I began to associate my pregame ritual with feeling competitive and focused. Even if I wasn’t motivated beforehand, by the time I was done with my ritual, I was in “game mode.”</p>\n<p class=\"x04-Body-Text\" data-block-id=\"b1-063\">You can adapt this strategy for nearly any purpose. Say you want to feel happier in general. Find something that makes you truly happy—like petting your dog or taking a bubble bath—and then create a short routine that you perform every time <i>before</i> you do the thing you love. Maybe you take three deep breaths and smile.</p>\n<p class=\"x04-Body-Text\" data-block-id=\"b1-064\">Three deep breaths. Smile. Pet the dog. Repeat.</p>\n<p class=\"x04-Body-Text\" data-block-id=\"b1-065\">Eventually, you’ll begin to associate this breathe-and-smile routine with being in a good mood. It becomes a cue that <i>means</i> feeling happy. Once established, you can break it out anytime you need to change your emotional state. Stressed at work? Take three deep breaths and smile. Sad about life? Three deep breaths and smile. Once a habit has been built, the cue can prompt a craving, even if it has little to do with the original situation.</p>\n<p class=\"x04-Body-Text\" data-block-id=\"b1-066\">The key to finding and fixing the causes of your bad habits is to reframe the associations you have about them. It’s not easy, but if you can reprogram your predictions, you can transform a hard habit into an attractive one.</p>\n<p class=\"x06-Chapter-Summary-Head\" data-block-id=\"b1-067\">Chapter Summary</p>\n<ul>\n<li class=\"x07-List-Bulleted\"><p class=\"x07-List-Bulleted\" data-block-id=\"b1-068\">The inversion of the 2nd Law of Behavior Change is <i>make it unattractive</i>.</p></li>\n<li class=\"x07-List-Bulleted\"><p class=\"x07-List-Bulleted\" data-block-id=\"b1-069\">Every behavior has a surface level craving and a deeper underlying motive.</p></li>\n<li class=\"x07-List-Bulleted\"><p class=\"x07-List-Bulleted\" data-block-id=\"b1-070\">Your habits are modern-day solutions to ancient desires.</p></li>\n<li class=\"x07-List-Bulleted\"><p class=\"x07-List-Bulleted\" data-block-id=\"b1-071\">The cause of your habits is actually the prediction that precedes them. The prediction leads to a feeling.</p></li>\n<li class=\"x07-List-Bulleted\"><p class=\"x07-List-Bulleted\" data-block-id=\"b1-072\"><span epub:type=\"pagebreak\" id=\"page_134\" role=\"doc-pagebreak\" title=\"134\"></span>Highlight the benefits of avoiding a bad habit to make it seem unattractive.</p></li>\n<li class=\"x07-List-Bulleted-Last\"><p class=\"x07-List-Bulleted-Last\" data-block-id=\"b1-073\">Habits are attractive when we associate them with positive feelings and unattractive when we associate them with negative feelings. Create a motivation ritual by doing something you enjoy immediately before a difficult <span epub:type=\"pagebreak\" id=\"page_135\" role=\"doc-pagebreak\" title=\"135\"></span>habit.</p></li>\n</ul>\n<p class=\"x08-Table-Title\" data-block-id=\"b1-074\"><span epub:type=\"pagebreak\" id=\"page_136\" role=\"doc-pagebreak\" title=\"136\"></span>HOW TO CREATE A GOOD HABIT</p>\n<div class=\"table\">\n<p class=\"x08-Table-Column-Head-3-First\" data-block-id=\"b1-075\">The 1st Law: Make It Obvious</p>\n<p class=\"x08-Table-Body-Hang-Small\" data-block-id=\"b1-076\"><b>1.1: </b>Fill out the Habits Scorecard. Write down your current habits to become aware of them.</p>\n<p class=\"x08-Table-Body-Hang-Small\" data-block-id=\"b1-077\"><b>1.2: </b>Use implementation intentions:  “I will [BEHAVIOR] at [TIME] in [LOCATION].”</p>\n<p class=\"x08-Table-Body-Hang-Small\" data-block-id=\"b1-078\"><b>1.3: </b>Use habit stacking:  “After I [CURRENT HABIT], I will [NEW HABIT].”</p>\n<p class=\"x08-Table-Body-Hang-Small\" data-block-id=\"b1-079\"><b>1.4: </b>Design your environment. Make the cues of good habits obvious and visible.</p>\n<p class=\"x08-Table-Column-Head-3\" data-block-id=\"b1-080\">The 2nd Law: Make It Attractive</p>\n<p class=\"x08-Table-Body-Hang-Small\" data-block-id=\"b1-081\"><b>2.1: </b>Use temptation bundling. Pair an action you <i>want</i> to do with an action you <i>need</i> to do.</p>\n<p class=\"x08-Table-Body-Hang-Small\" data-block-id=\"b1-082\"><b>2.2: </b>Join a culture where your desired behavior is the normal behavior.</p>\n<p class=\"x08-Table-Body-Hang-Small\" data-block-id=\"b1-083\"><b>2.3: </b>Create a motivation ritual. Do something you enjoy immediately before a difficult habit.</p>\n<p class=\"x08-Table-Column-Head-3\" data-block-id=\"b1-084\">The 3rd Law: Make It Easy</p>\n<p class=\"x08-Table-Column-Head-3\" data-block-id=\"b1-085\">The 4th Law: Make It Satisfying</p>\n</div>\n<p class=\"x08-Table-Title\" data-block-id=\"b1-086\"><span epub:type=\"pagebreak\" id=\"page_137\" role=\"doc-pagebreak\" title=\"137\"></span>HOW TO BREAK A BAD HABIT</p>\n<div class=\"table\">\n<p class=\"x08-Table-Column-Head-3-First\" data-block-id=\"b1-087\">Inversion of the 1st Law: Make It Invisible</p>\n<p class=\"x08-Table-Body-Hang-Small\" data-block-id=\"b1-088\"><b>1.5: </b>Reduce exposure. Remove the cues of your bad habits from your environment.</p>\n<p class=\"x08-Table-Column-Head-3\" data-block-id=\"b1-089\">Inversion of the 2nd Law: Make It Unattractive</p>\n<p class=\"x08-Table-Body-Hang-Small\" data-block-id=\"b1-090\"><b>2.4: </b>Reframe your mind-set. Highlight the benefits of avoiding your bad habits.</p>\n<p class=\"x08-Table-Column-Head-3\" data-block-id=\"b1-091\">Inversion of the 3rd Law: Make It Difficult</p>\n<p class=\"x08-Table-Column-Head-3\" data-block-id=\"b1-092\">Inversion of the 4th Law: Make It Unsatisfying</p>\n</div>\n<p class=\"x08-Table-Caption\" data-block-id=\"b1-093\">You can download a printable version of this habits cheat sheet at: <a href=\"http://atomichabits.com/cheatsheet\">atomichabits.com/cheatsheet</a><span epub:type=\"pagebreak\" id=\"page_138\" role=\"doc-pagebreak\" title=\"138\"></span></p>\n</body>\n"
+    }
+  ],
+  "endnotes": [
+    "<p class=\"x13-BM-Endnotes\" data-block-id=\"n1-001\"><a href=\"19_10_How_to_Find_and_Fi.xhtml#EndnotePhraseInText127\"><b>I wouldn’t say, “Because I need food to survive”</b></a><b>: </b>I heard a similar example from the Twitter account, simpolism (@simpolism), “Let’s extend this metaphor. If society is a human body, then the state is the brain. Humans are unaware of their motives. If asked ‘why do you eat?’ you might say ‘bc food tastes good’ and not ‘bc I need food to survive.’ What might a state’s food be? (hint: are pills food?),” Twitter, May 7, 2018, <a href=\"https://twitter.com/simpolism/status/993632142700826624\">https://twitter.com/simpolism/status/993632142700826624</a>.</p>",
+    "<p class=\"x13-BM-Endnotes\" data-block-id=\"n2-001\"><a href=\"19_10_How_to_Find_and_Fi.xhtml#EndnotePhraseInText128\"><b>when emotions and feelings are impaired</b></a><b>:</b> Antoine Bechara et al., “Insensitivity to Future Consequences following Damage to Human Prefrontal Cortex,” <i>Cognition</i> 50, no. 1–3 (1994), doi:10.1016/0010–0277(94)90018–3.</p>",
+    "<p class=\"x13-BM-Endnotes\" data-block-id=\"n3-001\"><a href=\"19_10_How_to_Find_and_Fi.xhtml#EndnotePhraseInText129\"><b>As the neuroscientist Antonio Damasio</b></a><b>: “</b>When Emotions Make Better Decisions—Antonio Damasio,” August 11, 2009. <a href=\"https://www.youtube.com/watch?v=1wup_K2WN0I\">https://www.youtube.com/watch?v=1wup_K2WN0I</a></p>",
+    "<p class=\"x13-BM-Endnotes\" data-block-id=\"n4-001\"><a href=\"19_10_How_to_Find_and_Fi.xhtml#EndnotePhraseInText130\"><b>You don’t “have” to. You “get” to</b></a><b>: </b>I am indebted to my college strength and conditioning coach, Mark Watts, who originally shared this simple mind-set shift with me.</p>",
+    "<p class=\"x13-BM-Endnotes\" data-block-id=\"n5-001\"><a href=\"19_10_How_to_Find_and_Fi.xhtml#EndnotePhraseInText131\">“<b>I’m not confined to my wheelchair”</b></a><b>:</b> RedheadBanshee, “What Is Something Someone Said That Forever Changed Your Way of Thinking,” Reddit, October 22, 2014, <a href=\"https://www.reddit.com/r/AskReddit/comments/2jzn0j/what_is_something_someone_said_that_forever/clgm4s2\">https://www.reddit.com/r/AskReddit/comments/2jzn0j/what_is_something_someone_said_that_forever/clgm4s2</a>.</p>",
+    "<p class=\"x13-BM-Endnotes\" data-block-id=\"n6-001\"><a href=\"19_10_How_to_Find_and_Fi.xhtml#EndnotePhraseInText132\"><b>“It’s time to build endurance and get fast”</b></a><b>:</b> WingedAdventurer, “Instead of Thinking ‘Go Run in the Morning,’ Think ‘Go Build Endurance and Get Fast.’ Make Your Habit a Benefit, Not a Task,” Reddit, January 19, 2017, <a href=\"https://www.reddit.com/r/selfimprovement/comments/5ovrqf/instead_of_thinking_go_run_in_the_morning_think/?st=izmz9pks&amp;sh=059312db\">https://www.reddit.com/r/selfimprovement/comments/5ovrqf/instead_of_thinking_go_run_in_the_morning_think/?st=izmz9pks&amp;sh=059312db</a>.</p>",
+    "<p class=\"x13-BM-Endnotes\" data-block-id=\"n7-001\"><a href=\"19_10_How_to_Find_and_Fi.xhtml#EndnotePhraseInText133\"><b>“I’m getting an adrenaline rush to help me concentrate”</b></a><b>:</b> Alison Wood Brooks, “Get Excited: Reappraising Pre-Performance Anxiety as Excitement with Minimal Cues,” <i>PsycEXTRA Dataset</i>, June 2014, doi:10.1037/e578192014–321; Caroline Webb, <i>How to Have a Good Day</i> (London: Pan Books, 2017), 238. “Wendy Berry Mendes and Jeremy Jamieson have conducted a number of studies [that] show that people perform better when they decide to interpret their fast heartbeat and breathing as ‘a resource that aids performance.’”</p>",
+    "<p class=\"x13-BM-Endnotes\" data-block-id=\"n8-001\"><a href=\"19_10_How_to_Find_and_Fi.xhtml#EndnotePhraseInText134\"><b>Ed Latimore, a boxer and writer</b></a><b>: </b>Ed Latimore (@EdLatimore), “Odd realization: My focus and concentration goes up just by putting my headphones [on] while writing. I don’t even have to play any music,” Twitter, May 7, 2018, https://twitter.com/EdLatimore/status/993496493171662849 [inactive].</p>"
+  ],
+  "footnotes": [
+    {
+      "source_file": "OEBPS/xhtml/56_Footnote.xhtml",
+      "html": "<div class=\"footnote\" epub:type=\"footnote\" id=\"footnote_1\" role=\"doc-footnote\"><p class=\"xFootnote-Text\" data-block-id=\"f1-001\"><a href=\"19_10_How_to_Find_and_Fi.xhtml#footnote-014-backlink\">*</a> This is just a partial list of underlying motives. I offer a more complete list and more examples of how to apply them to business at <a href=\"http://atomichabits.com/business\">atomichabits.com/business</a>.</p></div>"
+    }
+  ],
+  "images": [
+    {
+      "source_file": "OEBPS/images/Revised_dots.jpg",
+      "kind": "ornament"
+    }
+  ]
+}
