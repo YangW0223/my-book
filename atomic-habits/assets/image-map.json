@@ -44,5 +44,33 @@
   "009_AschLines.jpg": {
     "path": "assets/chapter-9/figure-10.jpg",
     "alt": "图10：阿希从众实验中的两张线段对照卡片，左侧线段与右侧 C 线等长。"
+  },
+  "010_HabitLine.jpg": {
+    "path": "assets/chapter-11/figure-11.svg",
+    "alt": "图11 习惯线：自动化程度随重复次数增加；A、B低于习惯线，C高于习惯线"
+  },
+  "011_AutomaticityCurve.jpg": {
+    "path": "assets/chapter-11/figure-12.svg",
+    "alt": "图12 每天步行十分钟的原始散点学习曲线，横轴为第10至100天，自动化程度先升高后趋于稳定"
+  },
+  "Fig12_071218.jpg": {
+    "path": "assets/chapter-12/figure-13.svg",
+    "alt": "图13：欧亚大陆主要为东西走向，美洲和非洲主要为南北走向"
+  },
+  "013_DecisiveMomentsTree.jpg": {
+    "path": "assets/chapter-13/figure-14.svg",
+    "alt": "图14：每次选择都产生新的分支，连续选择使一天走向不同结果"
+  },
+  "014_GoldilocksRule.jpg": {
+    "path": "assets/chapter-19/figure-15.svg",
+    "alt": "图15：随难度增加，动力先上升后下降，峰值附近为恰到好处的区间，较低难度导致无聊，较高难度导致失败。"
+  },
+  "015_MasteryProcess-a.jpg": {
+    "path": "assets/chapter-20/figure-16-a.svg",
+    "alt": "图16上：精通一个习惯。重复次数增加时，自动化程度先快速提高，之后逐渐趋缓，曲线穿过习惯线。"
+  },
+  "015_MasteryProcess-b.jpg": {
+    "path": "assets/chapter-20/figure-16-b.svg",
+    "alt": "图16下：精通一个领域。三个连续上升且逐渐趋缓的技能提升阶段，后一阶段建立在前一阶段之上，各阶段分别穿过对应的虚线。"
   }
 }

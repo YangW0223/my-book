@@ -7,4 +7,6 @@
 - [原文位置与校验信息](./chapter-14-source-info.json)
 - [审校记录](../proofreading/chapter-14.md)
 
- 章首装饰图使用仓库已有本地资源。独立代理复核和实际浏览器测试未执行，正式发布前另行验收。
+章首装饰图使用仓库已有本地资源。已据英文 EPUB 完成独立复审、中文通读和静态检查。
+
+> 已转换为正式章节源文件；原审校草稿保留用于追溯。正式维护源：`../sources/chapter-14.json`、`../translations/chapter-14.json`。阅读页面及导航待合并 main 后统一构建。

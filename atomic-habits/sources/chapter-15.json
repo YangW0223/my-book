@@ -1,0 +1,675 @@
+{
+  "id": "chapter-15",
+  "kind": "chapter",
+  "label": "第 15 章",
+  "title": "行为改变的首要法则",
+  "files": [
+    "OEBPS/xhtml/26_15_The_Cardinal_Rule_.xhtml"
+  ],
+  "blocks": [
+    {
+      "id": "b1-001",
+      "tag": "h2",
+      "css_class": "x03-Chapter-Number",
+      "source_file": "OEBPS/xhtml/26_15_The_Cardinal_Rule_.xhtml",
+      "html": "<span xmlns:epub=\"http://www.idpf.org/2007/ops\" epub:type=\"pagebreak\" id=\"page_183\" role=\"doc-pagebreak\" title=\"183\"></span>15",
+      "text": "15"
+    },
+    {
+      "id": "b1-002",
+      "tag": "h2",
+      "css_class": "x03-Chapter-Title",
+      "source_file": "OEBPS/xhtml/26_15_The_Cardinal_Rule_.xhtml",
+      "html": "The Cardinal Rule of Behavior Change",
+      "text": "The Cardinal Rule of Behavior Change"
+    },
+    {
+      "id": "b1-003",
+      "tag": "p",
+      "css_class": "x03-CO-Body-Text",
+      "source_file": "OEBPS/xhtml/26_15_The_Cardinal_Rule_.xhtml",
+      "html": "I<span xmlns:epub=\"http://www.idpf.org/2007/ops\" class=\"RunIn\">N THE LATE </span><span xmlns:epub=\"http://www.idpf.org/2007/ops\" class=\"RunIn\">1990</span><span xmlns:epub=\"http://www.idpf.org/2007/ops\" class=\"RunIn\">S</span><span xmlns:epub=\"http://www.idpf.org/2007/ops\" class=\"RunIn\">,</span> a public health worker named Stephen Luby left his hometown of Omaha, Nebraska, and bought a one-way ticket to Karachi, Pakistan.",
+      "text": "IN THE LATE 1990S, a public health worker named Stephen Luby left his hometown of Omaha, Nebraska, and bought a one-way ticket to Karachi, Pakistan."
+    },
+    {
+      "id": "b1-004",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/26_15_The_Cardinal_Rule_.xhtml",
+      "html": "Karachi was one of the most populous cities in the world. By 1998, <span xmlns:epub=\"http://www.idpf.org/2007/ops\" id=\"EndnotePhraseInText170\"></span>over nine million people called it home. It was the economic center of Pakistan and a transportation hub, with some of the most active airports and seaports in the region. In the commercial parts of town, you could find all of the standard urban amenities and bustling downtown streets. But Karachi was also one of the <i xmlns:epub=\"http://www.idpf.org/2007/ops\">least</i> livable cities in the world.",
+      "text": "Karachi was one of the most populous cities in the world. By 1998, over nine million people called it home. It was the economic center of Pakistan and a transportation hub, with some of the most active airports and seaports in the region. In the commercial parts of town, you could find all of the standard urban amenities and bustling downtown streets. But Karachi was also one of the least livable cities in the world."
+    },
+    {
+      "id": "b1-005",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/26_15_The_Cardinal_Rule_.xhtml",
+      "html": "<span xmlns:epub=\"http://www.idpf.org/2007/ops\" id=\"EndnotePhraseInText171\"></span>Over 60 percent of Karachi’s residents lived in squatter settlements and slums. These densely packed neighborhoods were filled with makeshift houses cobbled together from old boards, cinder blocks, and other discarded materials. There was no waste removal system, no electricity grid, no clean water supply. When dry, the streets were a combination of dust and trash. When wet, they became a muddy pit of sewage. Mosquito colonies thrived in pools of stagnant water, and children played among the garbage.",
+      "text": "Over 60 percent of Karachi’s residents lived in squatter settlements and slums. These densely packed neighborhoods were filled with makeshift houses cobbled together from old boards, cinder blocks, and other discarded materials. There was no waste removal system, no electricity grid, no clean water supply. When dry, the streets were a combination of dust and trash. When wet, they became a muddy pit of sewage. Mosquito colonies thrived in pools of stagnant water, and children played among the garbage."
+    },
+    {
+      "id": "b1-006",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/26_15_The_Cardinal_Rule_.xhtml",
+      "html": "The unsanitary conditions lead to widespread illness and disease. <span xmlns:epub=\"http://www.idpf.org/2007/ops\" epub:type=\"pagebreak\" id=\"page_184\" role=\"doc-pagebreak\" title=\"184\"></span>Contaminated water sources caused epidemics of diarrhea, vomiting, and abdominal pain. Nearly one third of the children living there were malnourished. With so many people crammed into such a small space, viruses and bacterial infections spread rapidly. <span xmlns:epub=\"http://www.idpf.org/2007/ops\" id=\"EndnotePhraseInText172\"></span>It was this public health crisis that had brought Stephen Luby to Pakistan.",
+      "text": "The unsanitary conditions lead to widespread illness and disease. Contaminated water sources caused epidemics of diarrhea, vomiting, and abdominal pain. Nearly one third of the children living there were malnourished. With so many people crammed into such a small space, viruses and bacterial infections spread rapidly. It was this public health crisis that had brought Stephen Luby to Pakistan."
+    },
+    {
+      "id": "b1-007",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/26_15_The_Cardinal_Rule_.xhtml",
+      "html": "Luby and his team realized that in an environment with poor sanitation, the simple habit of washing your hands could make a real difference in the health of the residents. But they soon discovered that many people were already aware that handwashing was important.",
+      "text": "Luby and his team realized that in an environment with poor sanitation, the simple habit of washing your hands could make a real difference in the health of the residents. But they soon discovered that many people were already aware that handwashing was important."
+    },
+    {
+      "id": "b1-008",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/26_15_The_Cardinal_Rule_.xhtml",
+      "html": "And yet, despite this knowledge, many residents were washing their hands in a haphazard fashion. Some people would just run their hands under the water quickly. Others would only wash one hand. Many would simply forget to wash their hands before preparing food. Everyone <i xmlns:epub=\"http://www.idpf.org/2007/ops\">said</i> handwashing was important, but few people made a habit out of it. The problem wasn’t knowledge. The problem was consistency.",
+      "text": "And yet, despite this knowledge, many residents were washing their hands in a haphazard fashion. Some people would just run their hands under the water quickly. Others would only wash one hand. Many would simply forget to wash their hands before preparing food. Everyone said handwashing was important, but few people made a habit out of it. The problem wasn’t knowledge. The problem was consistency."
+    },
+    {
+      "id": "b1-009",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/26_15_The_Cardinal_Rule_.xhtml",
+      "html": "That was when Luby and his team partnered with Procter &amp; Gamble to supply the neighborhood with Safeguard soap. Compared to your standard bar of soap, using Safeguard was a more enjoyable experience.",
+      "text": "That was when Luby and his team partnered with Procter & Gamble to supply the neighborhood with Safeguard soap. Compared to your standard bar of soap, using Safeguard was a more enjoyable experience."
+    },
+    {
+      "id": "b1-010",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/26_15_The_Cardinal_Rule_.xhtml",
+      "html": "“<span xmlns:epub=\"http://www.idpf.org/2007/ops\" id=\"EndnotePhraseInText173\"></span>In Pakistan, Safeguard was a premium soap,” Luby told me. “The study participants commonly mentioned how much they liked it.” The soap foamed easily, and people were able to lather their hands with suds. It smelled great. Instantly, handwashing became slightly more pleasurable.",
+      "text": "“In Pakistan, Safeguard was a premium soap,” Luby told me. “The study participants commonly mentioned how much they liked it.” The soap foamed easily, and people were able to lather their hands with suds. It smelled great. Instantly, handwashing became slightly more pleasurable."
+    },
+    {
+      "id": "b1-011",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/26_15_The_Cardinal_Rule_.xhtml",
+      "html": "“I see the goal of handwashing promotion not as behavior change but as habit adoption,” Luby said. “It is a lot easier for people to adopt a product that provides a strong positive sensory signal, for example the mint taste of toothpaste, than it is to adopt a habit that does not provide pleasurable sensory feedback, like flossing one’s teeth. The marketing team at Procter &amp; Gamble talked about trying to create a positive handwashing experience.”",
+      "text": "“I see the goal of handwashing promotion not as behavior change but as habit adoption,” Luby said. “It is a lot easier for people to adopt a product that provides a strong positive sensory signal, for example the mint taste of toothpaste, than it is to adopt a habit that does not provide pleasurable sensory feedback, like flossing one’s teeth. The marketing team at Procter & Gamble talked about trying to create a positive handwashing experience.”"
+    },
+    {
+      "id": "b1-012",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/26_15_The_Cardinal_Rule_.xhtml",
+      "html": "<span xmlns:epub=\"http://www.idpf.org/2007/ops\" epub:type=\"pagebreak\" id=\"page_185\" role=\"doc-pagebreak\" title=\"185\"></span>Within months, the researchers saw a rapid shift in the health of children in the neighborhood. <span xmlns:epub=\"http://www.idpf.org/2007/ops\" id=\"EndnotePhraseInText174\"></span>The rate of diarrhea fell by 53 percent; pneumonia by 50 percent; and impetigo, a bacterial skin infection, by 34 percent.",
+      "text": "Within months, the researchers saw a rapid shift in the health of children in the neighborhood. The rate of diarrhea fell by 53 percent; pneumonia by 50 percent; and impetigo, a bacterial skin infection, by 34 percent."
+    },
+    {
+      "id": "b1-013",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/26_15_The_Cardinal_Rule_.xhtml",
+      "html": "The long-term effects were even better. “We went back to some of the households in Karachi six years after,” Luby told me. “<span xmlns:epub=\"http://www.idpf.org/2007/ops\" id=\"EndnotePhraseInText175\"></span>Over 95 percent of households who had been given the soap for free and encouraged to wash their hands had a handwashing station with soap and water available when our study team visited. . . . We had not given any soap to the intervention group for over five years, but during the trial they had become so habituated to wash their hands, that they had maintained the practice.” It was a powerful example of the fourth and final Law of Behavior Change: <i xmlns:epub=\"http://www.idpf.org/2007/ops\">make it satisfying.</i>",
+      "text": "The long-term effects were even better. “We went back to some of the households in Karachi six years after,” Luby told me. “Over 95 percent of households who had been given the soap for free and encouraged to wash their hands had a handwashing station with soap and water available when our study team visited. . . . We had not given any soap to the intervention group for over five years, but during the trial they had become so habituated to wash their hands, that they had maintained the practice.” It was a powerful example of the fourth and final Law of Behavior Change: make it satisfying."
+    },
+    {
+      "id": "b1-014",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/26_15_The_Cardinal_Rule_.xhtml",
+      "html": "We are more likely to repeat a behavior when the experience is satisfying. This is entirely logical. Feelings of pleasure—even minor ones like washing your hands with soap that smells nice and lathers well—are signals that tell the brain: “This feels good. Do this again, next time.” Pleasure teaches your brain that a behavior is worth remembering and repeating.",
+      "text": "We are more likely to repeat a behavior when the experience is satisfying. This is entirely logical. Feelings of pleasure—even minor ones like washing your hands with soap that smells nice and lathers well—are signals that tell the brain: “This feels good. Do this again, next time.” Pleasure teaches your brain that a behavior is worth remembering and repeating."
+    },
+    {
+      "id": "b1-015",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/26_15_The_Cardinal_Rule_.xhtml",
+      "html": "Take the story of chewing gum. <span xmlns:epub=\"http://www.idpf.org/2007/ops\" id=\"EndnotePhraseInText176\"></span>Chewing gum had been sold commercially throughout the 1800s, but it wasn’t until Wrigley launched in 1891 that it became a worldwide habit. Early versions were made from relatively bland resins—chewy, but not tasty. <span xmlns:epub=\"http://www.idpf.org/2007/ops\" id=\"EndnotePhraseInText177\"></span>Wrigley revolutionized the industry by adding flavors like Spearmint and Juicy Fruit, which made the product flavorful and fun to use. Then they went a step further and began pushing chewing gum as a pathway to a clean mouth. Advertisements told readers to “Refresh Your Taste.”",
+      "text": "Take the story of chewing gum. Chewing gum had been sold commercially throughout the 1800s, but it wasn’t until Wrigley launched in 1891 that it became a worldwide habit. Early versions were made from relatively bland resins—chewy, but not tasty. Wrigley revolutionized the industry by adding flavors like Spearmint and Juicy Fruit, which made the product flavorful and fun to use. Then they went a step further and began pushing chewing gum as a pathway to a clean mouth. Advertisements told readers to “Refresh Your Taste.”"
+    },
+    {
+      "id": "b1-016",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/26_15_The_Cardinal_Rule_.xhtml",
+      "html": "Tasty flavors and the feeling of a fresh mouth provided little bits of immediate reinforcement and made the product satisfying to use. Consumption skyrocketed, and <span xmlns:epub=\"http://www.idpf.org/2007/ops\" id=\"EndnotePhraseInText178\"></span>Wrigley became the largest chewing gum company in the world.",
+      "text": "Tasty flavors and the feeling of a fresh mouth provided little bits of immediate reinforcement and made the product satisfying to use. Consumption skyrocketed, and Wrigley became the largest chewing gum company in the world."
+    },
+    {
+      "id": "b1-017",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/26_15_The_Cardinal_Rule_.xhtml",
+      "html": "<span xmlns:epub=\"http://www.idpf.org/2007/ops\" epub:type=\"pagebreak\" id=\"page_186\" role=\"doc-pagebreak\" title=\"186\"></span><span xmlns:epub=\"http://www.idpf.org/2007/ops\" id=\"EndnotePhraseInText179\"></span>Toothpaste had a similar trajectory. Manufacturers enjoyed great success when they added flavors like spearmint, peppermint, and cinnamon to their products. These flavors don’t improve the effectiveness of toothpaste. They simply create a “clean mouth” feel and make the experience of brushing your teeth more pleasurable. My wife actually stopped using Sensodyne because she didn’t like the aftertaste. She switched to a brand with a stronger mint flavor, which proved to be more satisfying.",
+      "text": "Toothpaste had a similar trajectory. Manufacturers enjoyed great success when they added flavors like spearmint, peppermint, and cinnamon to their products. These flavors don’t improve the effectiveness of toothpaste. They simply create a “clean mouth” feel and make the experience of brushing your teeth more pleasurable. My wife actually stopped using Sensodyne because she didn’t like the aftertaste. She switched to a brand with a stronger mint flavor, which proved to be more satisfying."
+    },
+    {
+      "id": "b1-018",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/26_15_The_Cardinal_Rule_.xhtml",
+      "html": "Conversely, if an experience is not satisfying, we have little reason to repeat it. In my research, I came across the story of a woman who had a narcissistic relative who drove her nuts. In an attempt to spend less time with this egomaniac, she acted as dull and as boring as possible whenever he was around. Within a few encounters, <span xmlns:epub=\"http://www.idpf.org/2007/ops\" id=\"EndnotePhraseInText180\"></span><i xmlns:epub=\"http://www.idpf.org/2007/ops\">he</i> started avoiding <i xmlns:epub=\"http://www.idpf.org/2007/ops\">her</i> because he found her so uninteresting.",
+      "text": "Conversely, if an experience is not satisfying, we have little reason to repeat it. In my research, I came across the story of a woman who had a narcissistic relative who drove her nuts. In an attempt to spend less time with this egomaniac, she acted as dull and as boring as possible whenever he was around. Within a few encounters, he started avoiding her because he found her so uninteresting."
+    },
+    {
+      "id": "b1-019",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/26_15_The_Cardinal_Rule_.xhtml",
+      "html": "Stories like these are evidence of the Cardinal Rule of Behavior Change: <i xmlns:epub=\"http://www.idpf.org/2007/ops\">What is rewarded is repeated. What is punished is avoided.</i> You learn what to do in the future based on what you were rewarded for doing (or punished for doing) in the past. Positive emotions cultivate habits. Negative emotions destroy them.",
+      "text": "Stories like these are evidence of the Cardinal Rule of Behavior Change: What is rewarded is repeated. What is punished is avoided. You learn what to do in the future based on what you were rewarded for doing (or punished for doing) in the past. Positive emotions cultivate habits. Negative emotions destroy them."
+    },
+    {
+      "id": "b1-020",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/26_15_The_Cardinal_Rule_.xhtml",
+      "html": "The first three laws of behavior change—<i xmlns:epub=\"http://www.idpf.org/2007/ops\">make it obvious, make it attractive, </i>and<i xmlns:epub=\"http://www.idpf.org/2007/ops\"> make it easy</i>—increase the odds that a behavior will be performed <i xmlns:epub=\"http://www.idpf.org/2007/ops\">this</i> time. The fourth law of behavior change—<i xmlns:epub=\"http://www.idpf.org/2007/ops\">make it satisfying</i>—increases the odds that a behavior will be repeated <i xmlns:epub=\"http://www.idpf.org/2007/ops\">next</i> time. It completes the habit loop.",
+      "text": "The first three laws of behavior change—make it obvious, make it attractive, and make it easy—increase the odds that a behavior will be performed this time. The fourth law of behavior change—make it satisfying—increases the odds that a behavior will be repeated next time. It completes the habit loop."
+    },
+    {
+      "id": "b1-021",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/26_15_The_Cardinal_Rule_.xhtml",
+      "html": "But there is a trick. We are not looking for just any type of satisfaction. We are looking for immediate satisfaction.",
+      "text": "But there is a trick. We are not looking for just any type of satisfaction. We are looking for immediate satisfaction."
+    },
+    {
+      "id": "b1-022",
+      "tag": "h3",
+      "css_class": "x05-Head-A",
+      "source_file": "OEBPS/xhtml/26_15_The_Cardinal_Rule_.xhtml",
+      "html": "<span xmlns:epub=\"http://www.idpf.org/2007/ops\" epub:type=\"pagebreak\" id=\"page_187\" role=\"doc-pagebreak\" title=\"187\"></span>THE MISMATCH BETWEEN IMMEDIATE AND DELAYED REWARDS",
+      "text": "THE MISMATCH BETWEEN IMMEDIATE AND DELAYED REWARDS"
+    },
+    {
+      "id": "b1-023",
+      "tag": "p",
+      "css_class": "x04-Body-Text-FL",
+      "source_file": "OEBPS/xhtml/26_15_The_Cardinal_Rule_.xhtml",
+      "html": "Imagine you’re an animal roaming the plains of Africa—a giraffe or an elephant or a lion. On any given day, most of your decisions have an immediate impact. You are always thinking about what to eat or where to sleep or how to avoid a predator. You are constantly focused on the present or the very near future. You live in what scientists call an <i xmlns:epub=\"http://www.idpf.org/2007/ops\">immediate-return environment</i> because your actions instantly deliver clear and immediate outcomes.",
+      "text": "Imagine you’re an animal roaming the plains of Africa—a giraffe or an elephant or a lion. On any given day, most of your decisions have an immediate impact. You are always thinking about what to eat or where to sleep or how to avoid a predator. You are constantly focused on the present or the very near future. You live in what scientists call an immediate-return environment because your actions instantly deliver clear and immediate outcomes."
+    },
+    {
+      "id": "b1-024",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/26_15_The_Cardinal_Rule_.xhtml",
+      "html": "Now switch back to your human self. In modern society, many of the choices you make today will <i xmlns:epub=\"http://www.idpf.org/2007/ops\">not</i> benefit you immediately. If you do a good job at work, you’ll get a paycheck in a few weeks. If you exercise today, perhaps you won’t be overweight next year. If you save money now, maybe you’ll have enough for retirement decades from now. You live in what scientists call a <i xmlns:epub=\"http://www.idpf.org/2007/ops\">delayed-return environment</i> because you can work for years before your actions deliver the intended payoff.",
+      "text": "Now switch back to your human self. In modern society, many of the choices you make today will not benefit you immediately. If you do a good job at work, you’ll get a paycheck in a few weeks. If you exercise today, perhaps you won’t be overweight next year. If you save money now, maybe you’ll have enough for retirement decades from now. You live in what scientists call a delayed-return environment because you can work for years before your actions deliver the intended payoff."
+    },
+    {
+      "id": "b1-025",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/26_15_The_Cardinal_Rule_.xhtml",
+      "html": "The human brain did not evolve for life in a delayed-return environment. <span xmlns:epub=\"http://www.idpf.org/2007/ops\" id=\"EndnotePhraseInText181\"></span>The earliest remains of modern humans, known as <i xmlns:epub=\"http://www.idpf.org/2007/ops\">Homo sapiens sapiens</i>, are approximately two hundred thousand years old. These were the first humans to have a brain relatively similar to ours. In particular, <span xmlns:epub=\"http://www.idpf.org/2007/ops\" id=\"EndnotePhraseInText182\"></span>the neocortex—the newest part of the brain and the region responsible for higher functions like language—was roughly the same size two hundred thousand years ago as today. You are walking around with the same hardware as your Paleolithic ancestors.",
+      "text": "The human brain did not evolve for life in a delayed-return environment. The earliest remains of modern humans, known as Homo sapiens sapiens, are approximately two hundred thousand years old. These were the first humans to have a brain relatively similar to ours. In particular, the neocortex—the newest part of the brain and the region responsible for higher functions like language—was roughly the same size two hundred thousand years ago as today. You are walking around with the same hardware as your Paleolithic ancestors."
+    },
+    {
+      "id": "b1-026",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/26_15_The_Cardinal_Rule_.xhtml",
+      "html": "It is only recently—during the last five hundred years or so—that <span xmlns:epub=\"http://www.idpf.org/2007/ops\" id=\"EndnotePhraseInText183\"></span>society has shifted to a predominantly delayed-return environment.<span xmlns:epub=\"http://www.idpf.org/2007/ops\" id=\"footnote-024-backlink\"><a epub:type=\"noteref\" href=\"64_Footnote.xhtml#footnote_1\" role=\"doc-noteref\">*</a></span> <span xmlns:epub=\"http://www.idpf.org/2007/ops\" epub:type=\"pagebreak\" id=\"page_188\" role=\"doc-pagebreak\" title=\"188\"></span>Compared to the age of the brain, modern society is brand-new. In the last one hundred years, we have seen the rise of the car, the airplane, the television, the personal computer, the internet, the smartphone, and Beyoncé. <span xmlns:epub=\"http://www.idpf.org/2007/ops\" id=\"EndnotePhraseInText184\"></span>The world has changed much in recent years, but human nature has changed little.",
+      "text": "It is only recently—during the last five hundred years or so—that society has shifted to a predominantly delayed-return environment.* Compared to the age of the brain, modern society is brand-new. In the last one hundred years, we have seen the rise of the car, the airplane, the television, the personal computer, the internet, the smartphone, and Beyoncé. The world has changed much in recent years, but human nature has changed little."
+    },
+    {
+      "id": "b1-027",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/26_15_The_Cardinal_Rule_.xhtml",
+      "html": "Similar to other animals on the African savannah, our ancestors spent their days responding to grave threats, securing the next meal, and taking shelter from a storm. It made sense to place a high value on instant gratification. The distant future was less of a concern. And after thousands of generations in an immediate-return environment, <span xmlns:epub=\"http://www.idpf.org/2007/ops\" id=\"EndnotePhraseInText185\"></span>our brains evolved to prefer quick payoffs to long-term ones.",
+      "text": "Similar to other animals on the African savannah, our ancestors spent their days responding to grave threats, securing the next meal, and taking shelter from a storm. It made sense to place a high value on instant gratification. The distant future was less of a concern. And after thousands of generations in an immediate-return environment, our brains evolved to prefer quick payoffs to long-term ones."
+    },
+    {
+      "id": "b1-028",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/26_15_The_Cardinal_Rule_.xhtml",
+      "html": "Behavioral economists refer to this tendency as <i xmlns:epub=\"http://www.idpf.org/2007/ops\">time inconsistency</i>. That is, the way your brain evaluates rewards is inconsistent across time.<span xmlns:epub=\"http://www.idpf.org/2007/ops\" id=\"footnote-023-backlink\"><a epub:type=\"noteref\" href=\"65_Footnote.xhtml#footnote_2\" role=\"doc-noteref\">*</a></span> You value the present more than the future. Usually, this tendency serves us well. A reward that is <i xmlns:epub=\"http://www.idpf.org/2007/ops\">certain</i> right now is typically worth more than one that is merely <i xmlns:epub=\"http://www.idpf.org/2007/ops\">possible</i> in the future. But occasionally, our bias toward instant gratification causes problems.",
+      "text": "Behavioral economists refer to this tendency as time inconsistency. That is, the way your brain evaluates rewards is inconsistent across time.* You value the present more than the future. Usually, this tendency serves us well. A reward that is certain right now is typically worth more than one that is merely possible in the future. But occasionally, our bias toward instant gratification causes problems."
+    },
+    {
+      "id": "b1-029",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/26_15_The_Cardinal_Rule_.xhtml",
+      "html": "Why would someone smoke if they know it increases the risk of lung cancer? Why would someone overeat when they know it increases their risk of obesity? Why would someone have unsafe sex if they know it can result in sexually transmitted disease? Once you understand how the brain prioritizes rewards, the answers become clear: the consequences of bad habits are delayed while the rewards are immediate. Smoking might kill you in ten years, but it reduces stress and eases your nicotine cravings <i xmlns:epub=\"http://www.idpf.org/2007/ops\">now</i>. Overeating is harmful in the long run but appetizing in the moment. Sex—safe or not—provides pleasure right away. <span xmlns:epub=\"http://www.idpf.org/2007/ops\" id=\"EndnotePhraseInText186\"></span>Disease and infection won’t show up for days or weeks, even years.",
+      "text": "Why would someone smoke if they know it increases the risk of lung cancer? Why would someone overeat when they know it increases their risk of obesity? Why would someone have unsafe sex if they know it can result in sexually transmitted disease? Once you understand how the brain prioritizes rewards, the answers become clear: the consequences of bad habits are delayed while the rewards are immediate. Smoking might kill you in ten years, but it reduces stress and eases your nicotine cravings now. Overeating is harmful in the long run but appetizing in the moment. Sex—safe or not—provides pleasure right away. Disease and infection won’t show up for days or weeks, even years."
+    },
+    {
+      "id": "b1-030",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/26_15_The_Cardinal_Rule_.xhtml",
+      "html": "Every habit produces multiple outcomes across time. Unfortunately, <span xmlns:epub=\"http://www.idpf.org/2007/ops\" epub:type=\"pagebreak\" id=\"page_189\" role=\"doc-pagebreak\" title=\"189\"></span>these outcomes are often misaligned. With our bad habits, the immediate outcome usually feels good, but the ultimate outcome feels bad. With good habits, it is the reverse: the immediate outcome is unenjoyable, but the ultimate outcome feels good. The French economist <span xmlns:epub=\"http://www.idpf.org/2007/ops\" id=\"EndnotePhraseInText187\"></span>Frédéric Bastiat explained the problem clearly when he wrote, “It almost always happens that when the immediate consequence is favorable, the later consequences are disastrous, and vice versa. . . . Often, the sweeter the first fruit of a habit, the more bitter are its later fruits.”",
+      "text": "Every habit produces multiple outcomes across time. Unfortunately, these outcomes are often misaligned. With our bad habits, the immediate outcome usually feels good, but the ultimate outcome feels bad. With good habits, it is the reverse: the immediate outcome is unenjoyable, but the ultimate outcome feels good. The French economist Frédéric Bastiat explained the problem clearly when he wrote, “It almost always happens that when the immediate consequence is favorable, the later consequences are disastrous, and vice versa. . . . Often, the sweeter the first fruit of a habit, the more bitter are its later fruits.”"
+    },
+    {
+      "id": "b1-031",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/26_15_The_Cardinal_Rule_.xhtml",
+      "html": "Put another way, the costs of your good habits are in the present. The costs of your bad habits are in the future.",
+      "text": "Put another way, the costs of your good habits are in the present. The costs of your bad habits are in the future."
+    },
+    {
+      "id": "b1-032",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/26_15_The_Cardinal_Rule_.xhtml",
+      "html": "The brain’s tendency to prioritize the present moment means you can’t rely on good intentions. When you make a plan—to lose weight, write a book, or learn a language—you are actually making plans for your future self. And when you envision what you want your life to be like, it is easy to see the value in taking actions with long-term benefits. We all want better lives for our future selves. However, when the moment of decision arrives, instant gratification usually wins. You are no longer making a choice for <span xmlns:epub=\"http://www.idpf.org/2007/ops\" id=\"EndnotePhraseInText188\"></span>Future You, who dreams of being fitter or wealthier or happier. You are choosing for Present You, who wants to be full, pampered, and entertained. As a general rule, the more immediate pleasure you get from an action, the more strongly you should question whether it aligns with your long-term goals.<span xmlns:epub=\"http://www.idpf.org/2007/ops\" id=\"footnote-022-backlink\"><a epub:type=\"noteref\" href=\"66_Footnote.xhtml#footnote_3\" role=\"doc-noteref\">*</a></span>",
+      "text": "The brain’s tendency to prioritize the present moment means you can’t rely on good intentions. When you make a plan—to lose weight, write a book, or learn a language—you are actually making plans for your future self. And when you envision what you want your life to be like, it is easy to see the value in taking actions with long-term benefits. We all want better lives for our future selves. However, when the moment of decision arrives, instant gratification usually wins. You are no longer making a choice for Future You, who dreams of being fitter or wealthier or happier. You are choosing for Present You, who wants to be full, pampered, and entertained. As a general rule, the more immediate pleasure you get from an action, the more strongly you should question whether it aligns with your long-term goals.*"
+    },
+    {
+      "id": "b1-033",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/26_15_The_Cardinal_Rule_.xhtml",
+      "html": "With a fuller understanding of what causes our brain to repeat some behaviors and avoid others, let’s update the Cardinal Rule of Behavior Change: What is <i xmlns:epub=\"http://www.idpf.org/2007/ops\">immediately</i> rewarded is repeated. What is <i xmlns:epub=\"http://www.idpf.org/2007/ops\">immediately</i> punished is avoided.",
+      "text": "With a fuller understanding of what causes our brain to repeat some behaviors and avoid others, let’s update the Cardinal Rule of Behavior Change: What is immediately rewarded is repeated. What is immediately punished is avoided."
+    },
+    {
+      "id": "b1-034",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/26_15_The_Cardinal_Rule_.xhtml",
+      "html": "<span xmlns:epub=\"http://www.idpf.org/2007/ops\" epub:type=\"pagebreak\" id=\"page_190\" role=\"doc-pagebreak\" title=\"190\"></span>Our preference for instant gratification reveals an important truth about success: because of how we are wired, most people will spend all day chasing quick hits of satisfaction. The road less traveled is the road of delayed gratification. If you’re willing to wait for the rewards, you’ll face less competition and often get a bigger payoff. As the saying goes, the last mile is always the least crowded.",
+      "text": "Our preference for instant gratification reveals an important truth about success: because of how we are wired, most people will spend all day chasing quick hits of satisfaction. The road less traveled is the road of delayed gratification. If you’re willing to wait for the rewards, you’ll face less competition and often get a bigger payoff. As the saying goes, the last mile is always the least crowded."
+    },
+    {
+      "id": "b1-035",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/26_15_The_Cardinal_Rule_.xhtml",
+      "html": "This is precisely what research has shown. <span xmlns:epub=\"http://www.idpf.org/2007/ops\" id=\"EndnotePhraseInText189\"></span>People who are better at delaying gratification have higher SAT scores, lower levels of substance abuse, lower likelihood of obesity, better responses to stress, and superior social skills. We’ve all seen this play out in our own lives. If you delay watching television and get your homework done, you’ll generally learn more and get better grades. If you don’t buy desserts and chips at the store, you’ll often eat healthier food when you get home. At some point, success in nearly every field requires you to ignore an immediate reward in favor of a delayed reward.",
+      "text": "This is precisely what research has shown. People who are better at delaying gratification have higher SAT scores, lower levels of substance abuse, lower likelihood of obesity, better responses to stress, and superior social skills. We’ve all seen this play out in our own lives. If you delay watching television and get your homework done, you’ll generally learn more and get better grades. If you don’t buy desserts and chips at the store, you’ll often eat healthier food when you get home. At some point, success in nearly every field requires you to ignore an immediate reward in favor of a delayed reward."
+    },
+    {
+      "id": "b1-036",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/26_15_The_Cardinal_Rule_.xhtml",
+      "html": "Here’s the problem: most people <i xmlns:epub=\"http://www.idpf.org/2007/ops\">know</i> that delaying gratification is the wise approach. They want the benefits of good habits: to be healthy, productive, at peace. But these outcomes are seldom top-of-mind at the decisive moment. Thankfully, it’s possible to train yourself to delay gratification—but you need to work with the grain of human nature, not against it. The best way to do this is to add a little bit of immediate pleasure to the habits that pay off in the long-run and a little bit of immediate pain to ones that don’t.",
+      "text": "Here’s the problem: most people know that delaying gratification is the wise approach. They want the benefits of good habits: to be healthy, productive, at peace. But these outcomes are seldom top-of-mind at the decisive moment. Thankfully, it’s possible to train yourself to delay gratification—but you need to work with the grain of human nature, not against it. The best way to do this is to add a little bit of immediate pleasure to the habits that pay off in the long-run and a little bit of immediate pain to ones that don’t."
+    },
+    {
+      "id": "b1-037",
+      "tag": "h3",
+      "css_class": "x05-Head-A",
+      "source_file": "OEBPS/xhtml/26_15_The_Cardinal_Rule_.xhtml",
+      "html": "HOW TO TURN INSTANT GRATIFICATION TO YOUR ADVANTAGE",
+      "text": "HOW TO TURN INSTANT GRATIFICATION TO YOUR ADVANTAGE"
+    },
+    {
+      "id": "b1-038",
+      "tag": "p",
+      "css_class": "x04-Body-Text-FL",
+      "source_file": "OEBPS/xhtml/26_15_The_Cardinal_Rule_.xhtml",
+      "html": "The vital thing in getting a habit to stick is to feel successful—even if it’s in a small way. The feeling of success is a signal that your habit paid off and that the work was worth the effort.",
+      "text": "The vital thing in getting a habit to stick is to feel successful—even if it’s in a small way. The feeling of success is a signal that your habit paid off and that the work was worth the effort."
+    },
+    {
+      "id": "b1-039",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/26_15_The_Cardinal_Rule_.xhtml",
+      "html": "In a perfect world, the reward for a good habit is the habit itself. In <span xmlns:epub=\"http://www.idpf.org/2007/ops\" epub:type=\"pagebreak\" id=\"page_191\" role=\"doc-pagebreak\" title=\"191\"></span>the real world, good habits tend to feel worthwhile only after they have provided you with something. Early on, it’s all sacrifice. You’ve gone to the gym a few times, but you’re not stronger or fitter or faster—at least, not in any noticeable sense. It’s only months later, once you shed a few pounds or your arms gain some definition, that it becomes easier to exercise for its own sake. In the beginning, you need a reason to stay on track. This is why immediate rewards are essential. They keep you excited while the delayed rewards accumulate in the background.",
+      "text": "In a perfect world, the reward for a good habit is the habit itself. In the real world, good habits tend to feel worthwhile only after they have provided you with something. Early on, it’s all sacrifice. You’ve gone to the gym a few times, but you’re not stronger or fitter or faster—at least, not in any noticeable sense. It’s only months later, once you shed a few pounds or your arms gain some definition, that it becomes easier to exercise for its own sake. In the beginning, you need a reason to stay on track. This is why immediate rewards are essential. They keep you excited while the delayed rewards accumulate in the background."
+    },
+    {
+      "id": "b1-040",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/26_15_The_Cardinal_Rule_.xhtml",
+      "html": "What we’re really talking about here—when we’re discussing immediate rewards—is the ending of a behavior. The ending of any experience is vital because we tend to remember it more than other phases. You want the ending of your habit to be satisfying. The best approach is to use <i xmlns:epub=\"http://www.idpf.org/2007/ops\">reinforcement</i>, which refers to the process of using an immediate reward to increase the rate of a behavior. Habit stacking, which we covered in Chapter 5, ties your habit to an immediate cue, which makes it obvious when to start. Reinforcement ties your habit to an immediate reward, which makes it satisfying when you finish.",
+      "text": "What we’re really talking about here—when we’re discussing immediate rewards—is the ending of a behavior. The ending of any experience is vital because we tend to remember it more than other phases. You want the ending of your habit to be satisfying. The best approach is to use reinforcement, which refers to the process of using an immediate reward to increase the rate of a behavior. Habit stacking, which we covered in Chapter 5, ties your habit to an immediate cue, which makes it obvious when to start. Reinforcement ties your habit to an immediate reward, which makes it satisfying when you finish."
+    },
+    {
+      "id": "b1-041",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/26_15_The_Cardinal_Rule_.xhtml",
+      "html": "Immediate reinforcement can be especially helpful when dealing with <i xmlns:epub=\"http://www.idpf.org/2007/ops\">habits of avoidance</i>, which are behaviors you want to stop doing. It can be challenging to stick with habits like “no frivolous purchases” or “no alcohol this month” because nothing happens when you skip happy hour drinks or don’t buy that pair of shoes. It can be hard to feel satisfied when there is no action in the first place. All you’re doing is resisting temptation, and there isn’t much satisfying about that.",
+      "text": "Immediate reinforcement can be especially helpful when dealing with habits of avoidance, which are behaviors you want to stop doing. It can be challenging to stick with habits like “no frivolous purchases” or “no alcohol this month” because nothing happens when you skip happy hour drinks or don’t buy that pair of shoes. It can be hard to feel satisfied when there is no action in the first place. All you’re doing is resisting temptation, and there isn’t much satisfying about that."
+    },
+    {
+      "id": "b1-042",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/26_15_The_Cardinal_Rule_.xhtml",
+      "html": "One solution is to turn the situation on its head. You want to make avoidance visible. Open a savings account and label it for something you want—maybe “Leather Jacket.” Whenever you pass on a purchase, put the same amount of money in the account. Skip your morning latte? Transfer $5. Pass on another month of Netflix? Move $10 over. It’s like creating a loyalty program for yourself. The immediate reward of seeing yourself save money toward the leather jacket feels <span xmlns:epub=\"http://www.idpf.org/2007/ops\" epub:type=\"pagebreak\" id=\"page_192\" role=\"doc-pagebreak\" title=\"192\"></span>a lot better than being deprived. You are making it satisfying to do nothing.",
+      "text": "One solution is to turn the situation on its head. You want to make avoidance visible. Open a savings account and label it for something you want—maybe “Leather Jacket.” Whenever you pass on a purchase, put the same amount of money in the account. Skip your morning latte? Transfer $5. Pass on another month of Netflix? Move $10 over. It’s like creating a loyalty program for yourself. The immediate reward of seeing yourself save money toward the leather jacket feels a lot better than being deprived. You are making it satisfying to do nothing."
+    },
+    {
+      "id": "b1-043",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/26_15_The_Cardinal_Rule_.xhtml",
+      "html": "One of my readers and his wife used a similar setup. They wanted to stop eating out so much and start cooking together more. They labeled their savings account “Trip to Europe.” Whenever they skipped going out to eat, they transferred $50 into the account. At the end of the year, they put the money toward the vacation.",
+      "text": "One of my readers and his wife used a similar setup. They wanted to stop eating out so much and start cooking together more. They labeled their savings account “Trip to Europe.” Whenever they skipped going out to eat, they transferred $50 into the account. At the end of the year, they put the money toward the vacation."
+    },
+    {
+      "id": "b1-044",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/26_15_The_Cardinal_Rule_.xhtml",
+      "html": "It is worth noting that it is important to select short-term rewards that reinforce your identity rather than ones that conflict with it. Buying a new jacket is fine if you’re trying to lose weight or read more books, but it doesn’t work if you’re trying to budget and save money. Instead, taking a bubble bath or going on a leisurely walk are good examples of rewarding yourself with free time, which aligns with your ultimate goal of more freedom and financial independence. Similarly, if your reward for exercising is eating a bowl of ice cream, then you’re casting votes for conflicting identities, and it ends up being a wash. Instead, maybe your reward is a massage, which is both a luxury and a vote toward taking care of your body. Now the short-term reward is aligned with your long-term vision of being a healthy person.",
+      "text": "It is worth noting that it is important to select short-term rewards that reinforce your identity rather than ones that conflict with it. Buying a new jacket is fine if you’re trying to lose weight or read more books, but it doesn’t work if you’re trying to budget and save money. Instead, taking a bubble bath or going on a leisurely walk are good examples of rewarding yourself with free time, which aligns with your ultimate goal of more freedom and financial independence. Similarly, if your reward for exercising is eating a bowl of ice cream, then you’re casting votes for conflicting identities, and it ends up being a wash. Instead, maybe your reward is a massage, which is both a luxury and a vote toward taking care of your body. Now the short-term reward is aligned with your long-term vision of being a healthy person."
+    },
+    {
+      "id": "b1-045",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/26_15_The_Cardinal_Rule_.xhtml",
+      "html": "Eventually, as intrinsic rewards like a better mood, more energy, and reduced stress kick in, you’ll become less concerned with chasing the secondary reward. The identity itself becomes the reinforcer. You do it because it’s who you are and it feels good to be you. The more a habit becomes part of your life, the less you need outside encouragement to follow through. Incentives can start a habit. Identity sustains a habit.",
+      "text": "Eventually, as intrinsic rewards like a better mood, more energy, and reduced stress kick in, you’ll become less concerned with chasing the secondary reward. The identity itself becomes the reinforcer. You do it because it’s who you are and it feels good to be you. The more a habit becomes part of your life, the less you need outside encouragement to follow through. Incentives can start a habit. Identity sustains a habit."
+    },
+    {
+      "id": "b1-046",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/26_15_The_Cardinal_Rule_.xhtml",
+      "html": "That said, it takes time for the evidence to accumulate and a new identity to emerge. Immediate reinforcement helps maintain motivation in the short term while you’re waiting for the long-term rewards to arrive.",
+      "text": "That said, it takes time for the evidence to accumulate and a new identity to emerge. Immediate reinforcement helps maintain motivation in the short term while you’re waiting for the long-term rewards to arrive."
+    },
+    {
+      "id": "b1-047",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/26_15_The_Cardinal_Rule_.xhtml",
+      "html": "In summary, a habit needs to be enjoyable for it to last. Simple bits <span xmlns:epub=\"http://www.idpf.org/2007/ops\" epub:type=\"pagebreak\" id=\"page_193\" role=\"doc-pagebreak\" title=\"193\"></span>of reinforcement—like soap that smells great or toothpaste that has a refreshing mint flavor or seeing $50 hit your savings account—can offer the immediate pleasure you need to enjoy a habit. And change is easy when it is enjoyable.",
+      "text": "In summary, a habit needs to be enjoyable for it to last. Simple bits of reinforcement—like soap that smells great or toothpaste that has a refreshing mint flavor or seeing $50 hit your savings account—can offer the immediate pleasure you need to enjoy a habit. And change is easy when it is enjoyable."
+    },
+    {
+      "id": "b1-048",
+      "tag": "p",
+      "css_class": "x06-Chapter-Summary-Head",
+      "source_file": "OEBPS/xhtml/26_15_The_Cardinal_Rule_.xhtml",
+      "html": "Chapter Summary",
+      "text": "Chapter Summary"
+    },
+    {
+      "id": "b1-049",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted",
+      "source_file": "OEBPS/xhtml/26_15_The_Cardinal_Rule_.xhtml",
+      "html": "The 4th Law of Behavior Change is <i xmlns:epub=\"http://www.idpf.org/2007/ops\">make it satisfying</i>.",
+      "text": "The 4th Law of Behavior Change is make it satisfying."
+    },
+    {
+      "id": "b1-050",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted",
+      "source_file": "OEBPS/xhtml/26_15_The_Cardinal_Rule_.xhtml",
+      "html": "We are more likely to repeat a behavior when the experience is satisfying.",
+      "text": "We are more likely to repeat a behavior when the experience is satisfying."
+    },
+    {
+      "id": "b1-051",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted",
+      "source_file": "OEBPS/xhtml/26_15_The_Cardinal_Rule_.xhtml",
+      "html": "The human brain evolved to prioritize immediate rewards over delayed rewards.",
+      "text": "The human brain evolved to prioritize immediate rewards over delayed rewards."
+    },
+    {
+      "id": "b1-052",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted",
+      "source_file": "OEBPS/xhtml/26_15_The_Cardinal_Rule_.xhtml",
+      "html": "The Cardinal Rule of Behavior Change: <i xmlns:epub=\"http://www.idpf.org/2007/ops\">What is immediately rewarded is repeated. What is immediately punished is avoided.</i>",
+      "text": "The Cardinal Rule of Behavior Change: What is immediately rewarded is repeated. What is immediately punished is avoided."
+    },
+    {
+      "id": "b1-053",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted",
+      "source_file": "OEBPS/xhtml/26_15_The_Cardinal_Rule_.xhtml",
+      "html": "To get a habit to stick you need to feel immediately successful—even if it’s in a small way.",
+      "text": "To get a habit to stick you need to feel immediately successful—even if it’s in a small way."
+    },
+    {
+      "id": "b1-054",
+      "tag": "p",
+      "css_class": "x07-List-Bulleted-Last",
+      "source_file": "OEBPS/xhtml/26_15_The_Cardinal_Rule_.xhtml",
+      "html": "The first three laws of behavior change—<i xmlns:epub=\"http://www.idpf.org/2007/ops\">make it obvious, make it attractive, </i>and<i xmlns:epub=\"http://www.idpf.org/2007/ops\"> make it easy</i>—increase the odds that a behavior will be performed this time. The fourth law of behavior change—<i xmlns:epub=\"http://www.idpf.org/2007/ops\">make it satisfying</i>—increases the odds that a behavior will be repeated next <span xmlns:epub=\"http://www.idpf.org/2007/ops\" epub:type=\"pagebreak\" id=\"page_194\" role=\"doc-pagebreak\" title=\"194\"></span>time.",
+      "text": "The first three laws of behavior change—make it obvious, make it attractive, and make it easy—increase the odds that a behavior will be performed this time. The fourth law of behavior change—make it satisfying—increases the odds that a behavior will be repeated next time."
+    },
+    {
+      "id": "n1-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"26_15_The_Cardinal_Rule_.xhtml#EndnotePhraseInText170\"><b>over nine million people called it home</b></a><b>:</b> “Population Size and Growth of Major Cities, 1998 Census,” Population Census Organization, <a href=\"http://www.pbs.gov.pk/sites/default/files//tables/POPULATION%20SIZE%20AND%20GROWTH%20OF%20MAJOR%20CITIES.pdf\">http://www.pbs.gov.pk/sites/default/files//tables/POPULATION%20SIZE%20AND%20GROWTH%20OF%20MAJOR%20CITIES.pdf</a>.",
+      "text": "over nine million people called it home: “Population Size and Growth of Major Cities, 1998 Census,” Population Census Organization, http://www.pbs.gov.pk/sites/default/files//tables/POPULATION%20SIZE%20AND%20GROWTH%20OF%20MAJOR%20CITIES.pdf."
+    },
+    {
+      "id": "n2-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"26_15_The_Cardinal_Rule_.xhtml#EndnotePhraseInText171\"><b>Over 60 percent of Karachi’s residents</b></a><b>:</b> Sabiah Askari, <i>Studies on Karachi: Papers Presented at the Karachi Conference 2013</i> (Newcastle upon Tyne, UK: Cambridge Scholars, 2015).",
+      "text": "Over 60 percent of Karachi’s residents: Sabiah Askari, Studies on Karachi: Papers Presented at the Karachi Conference 2013 (Newcastle upon Tyne, UK: Cambridge Scholars, 2015)."
+    },
+    {
+      "id": "n3-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"26_15_The_Cardinal_Rule_.xhtml#EndnotePhraseInText172\"><b>It was this public health crisis that had brought Stephen Luby to Pakistan</b></a><b>:</b> Atul Gawande, <i>The Checklist Manifesto: How to Get Things Right</i> (Gurgaon, India: Penguin Random House, 2014).",
+      "text": "It was this public health crisis that had brought Stephen Luby to Pakistan: Atul Gawande, The Checklist Manifesto: How to Get Things Right (Gurgaon, India: Penguin Random House, 2014)."
+    },
+    {
+      "id": "n4-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"26_15_The_Cardinal_Rule_.xhtml#EndnotePhraseInText173\"><b>“In Pakistan, Safeguard was a premium soap”</b></a><b>: </b>All quotes in this section are from an email conversation with Stephen Luby on May 28, 2018.",
+      "text": "“In Pakistan, Safeguard was a premium soap”: All quotes in this section are from an email conversation with Stephen Luby on May 28, 2018."
+    },
+    {
+      "id": "n5-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"26_15_The_Cardinal_Rule_.xhtml#EndnotePhraseInText174\"><b>The rate of diarrhea fell by 53 percent</b></a><b>:</b> Stephen P. Luby et al., “Effect of Handwashing on Child Health: A Randomised Controlled Trial,” <i>Lancet</i> 366, no. 9481 (2005), doi:10.1016/s0140–6736(05)66912–7.",
+      "text": "The rate of diarrhea fell by 53 percent: Stephen P. Luby et al., “Effect of Handwashing on Child Health: A Randomised Controlled Trial,” Lancet 366, no. 9481 (2005), doi:10.1016/s0140–6736(05)66912–7."
+    },
+    {
+      "id": "n6-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"26_15_The_Cardinal_Rule_.xhtml#EndnotePhraseInText175\"><b>“Over 95 percent of households”</b></a><b>:</b> Anna Bowen, Mubina Agboatwalla, Tracy Ayers, Timothy Tobery, Maria Tariq, and Stephen P. Luby. “Sustained improvements in handwashing indicators more than 5 years after a cluster‐randomised, community‐based trial of handwashing promotion in Karachi, Pakistan,” <i>Tropical Medicine &amp; International Health</i> 18, no. 3 (2013): 259–267. <a href=\"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4626884/\">https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4626884/</a>",
+      "text": "“Over 95 percent of households”: Anna Bowen, Mubina Agboatwalla, Tracy Ayers, Timothy Tobery, Maria Tariq, and Stephen P. Luby. “Sustained improvements in handwashing indicators more than 5 years after a cluster‐randomised, community‐based trial of handwashing promotion in Karachi, Pakistan,” Tropical Medicine & International Health 18, no. 3 (2013): 259–267. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4626884/"
+    },
+    {
+      "id": "n7-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"26_15_The_Cardinal_Rule_.xhtml#EndnotePhraseInText176\"><b>Chewing gum had been sold commercially throughout the 1800s</b></a><b>:</b> Mary Bellis, “How We Have Bubble Gum Today,” ThoughtCo, October 16, 2017, <a href=\"https://www.thoughtco.com/history-of-bubble-and-chewing-gum-1991856\">https://www.thoughtco.com/history-of-bubble-and-chewing-gum-1991856</a>.",
+      "text": "Chewing gum had been sold commercially throughout the 1800s: Mary Bellis, “How We Have Bubble Gum Today,” ThoughtCo, October 16, 2017, https://www.thoughtco.com/history-of-bubble-and-chewing-gum-1991856."
+    },
+    {
+      "id": "n8-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"26_15_The_Cardinal_Rule_.xhtml#EndnotePhraseInText177\"><b>Wrigley revolutionized the industry</b></a><b>:</b> Jennifer P. Mathews, <i>Chicle: The Chewing Gum of the Americas, from the Ancient Maya to William Wrigley</i> (Tucson: University of Arizona Press, 2009), 44–46.",
+      "text": "Wrigley revolutionized the industry: Jennifer P. Mathews, Chicle: The Chewing Gum of the Americas, from the Ancient Maya to William Wrigley (Tucson: University of Arizona Press, 2009), 44–46."
+    },
+    {
+      "id": "n9-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"26_15_The_Cardinal_Rule_.xhtml#EndnotePhraseInText178\"><b>Wrigley became the largest chewing gum company</b></a><b>:</b> “William Wrigley, Jr.,” <i>Encyclopædia Britannica</i>, <a href=\"https://www.britannica.com/biography/William-Wrigley-Jr\">https://www.britannica.com/biography/William-Wrigley-Jr</a>, accessed June 8, 2018.",
+      "text": "Wrigley became the largest chewing gum company: “William Wrigley, Jr.,” Encyclopædia Britannica, https://www.britannica.com/biography/William-Wrigley-Jr, accessed June 8, 2018."
+    },
+    {
+      "id": "n10-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"26_15_The_Cardinal_Rule_.xhtml#EndnotePhraseInText179\"><b>Toothpaste had a similar trajectory</b></a><b>:</b> Charles Duhigg, <i>The Power of Habit: Why We Do What We Do in Life and Business </i>(New York: Random House, 2014), chap. 2.",
+      "text": "Toothpaste had a similar trajectory: Charles Duhigg, The Power of Habit: Why We Do What We Do in Life and Business (New York: Random House, 2014), chap. 2."
+    },
+    {
+      "id": "n11-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"26_15_The_Cardinal_Rule_.xhtml#EndnotePhraseInText180\"><span class=\"BOLD_ITAL\">he</span><b> started avoiding </b><span class=\"BOLD_ITAL\">her</span></a><b>:</b> Sparkly_alpaca, “What Are the Coolest Psychology Tricks That You Know or Have Used?” Reddit, November 11, 2016, <a href=\"https://www.reddit.com/r/AskReddit/comments/5cgqbj/what_are_the_coolest_psychology_tricks_that_you/d9wcqsr/\">https://www.reddit.com/r/AskReddit/comments/5cgqbj/what_are_the_coolest_psychology_tricks_that_you/d9wcqsr/</a>.",
+      "text": "he started avoiding her: Sparkly_alpaca, “What Are the Coolest Psychology Tricks That You Know or Have Used?” Reddit, November 11, 2016, https://www.reddit.com/r/AskReddit/comments/5cgqbj/what_are_the_coolest_psychology_tricks_that_you/d9wcqsr/."
+    },
+    {
+      "id": "n12-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"26_15_The_Cardinal_Rule_.xhtml#EndnotePhraseInText181\"><b>The earliest remains of modern humans</b></a><b>: </b>Ian Mcdougall, Francis H. Brown, and John G. Fleagle, “Stratigraphic Placement and Age of Modern Humans from Kibish, Ethiopia,” <i>Nature</i> 433, no. 7027 (2005), doi:10.1038/nature03258.",
+      "text": "The earliest remains of modern humans: Ian Mcdougall, Francis H. Brown, and John G. Fleagle, “Stratigraphic Placement and Age of Modern Humans from Kibish, Ethiopia,” Nature 433, no. 7027 (2005), doi:10.1038/nature03258."
+    },
+    {
+      "id": "n13-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a xmlns:epub=\"http://www.idpf.org/2007/ops\" href=\"26_15_The_Cardinal_Rule_.xhtml#EndnotePhraseInText182\"><b>the neocortex . . . was roughly the same</b></a><b xmlns:epub=\"http://www.idpf.org/2007/ops\">:</b> Some research indicates that the size of the human brain reached modern proportions around three hundred thousand years ago. Evolution never stops, of course, and the shape of the structure appears to have continued to evolve in meaningful ways until it reached both modern size and shape sometime between one hundred thousand and thirty-five <span xmlns:epub=\"http://www.idpf.org/2007/ops\" epub:type=\"pagebreak\" id=\"page_291\" role=\"doc-pagebreak\" title=\"291\"></span>thousand years ago. Simon Neubauer, Jean-Jacques Hublin, and Philipp Gunz, “The Evolution of Modern Human Brain Shape,” <i xmlns:epub=\"http://www.idpf.org/2007/ops\">Science Advances</i> 4, no. 1 (2018): eaao5961.",
+      "text": "the neocortex . . . was roughly the same: Some research indicates that the size of the human brain reached modern proportions around three hundred thousand years ago. Evolution never stops, of course, and the shape of the structure appears to have continued to evolve in meaningful ways until it reached both modern size and shape sometime between one hundred thousand and thirty-five thousand years ago. Simon Neubauer, Jean-Jacques Hublin, and Philipp Gunz, “The Evolution of Modern Human Brain Shape,” Science Advances 4, no. 1 (2018): eaao5961."
+    },
+    {
+      "id": "n14-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"26_15_The_Cardinal_Rule_.xhtml#EndnotePhraseInText183\"><b>society has shifted to a predominantly delayed-return environment</b></a><b>:</b> The original research on this topic used the terms <i>delayed-return societies</i> and <i>immediate-return societies</i>. James Woodburn, “Egalitarian Societies,” <i>Man</i> 17, no. 3 (1982), doi:10.2307/2801707. I first heard of the difference between immediate-return environments and delayed-return environments in a lecture from Mark Leary. Mark Leary, <i>Understanding the Mysteries of Human Behavior</i> (Chantilly, VA: Teaching, 2012).",
+      "text": "society has shifted to a predominantly delayed-return environment: The original research on this topic used the terms delayed-return societies and immediate-return societies. James Woodburn, “Egalitarian Societies,” Man 17, no. 3 (1982), doi:10.2307/2801707. I first heard of the difference between immediate-return environments and delayed-return environments in a lecture from Mark Leary. Mark Leary, Understanding the Mysteries of Human Behavior (Chantilly, VA: Teaching, 2012)."
+    },
+    {
+      "id": "n15-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"26_15_The_Cardinal_Rule_.xhtml#EndnotePhraseInText184\"><b>The world has changed much in recent years</b></a><b>:</b> The rapid environmental changes of recent centuries have far outpaced our biological ability to adapt. On average, it takes about twenty-five thousand years for meaningful genetic changes to be selected for in a human population. For more, see Edward O. Wilson, <i>Sociobiology</i> (Cambridge, MA: Belknap Press, 1980), 151.",
+      "text": "The world has changed much in recent years: The rapid environmental changes of recent centuries have far outpaced our biological ability to adapt. On average, it takes about twenty-five thousand years for meaningful genetic changes to be selected for in a human population. For more, see Edward O. Wilson, Sociobiology (Cambridge, MA: Belknap Press, 1980), 151."
+    },
+    {
+      "id": "n16-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"26_15_The_Cardinal_Rule_.xhtml#EndnotePhraseInText185\"><b>our brains evolved to prefer quick payoffs to long-term ones</b></a><b>:</b> Daniel Gilbert, “Humans Wired to Respond to Short-Term Problems,” interview by Neal Conan, <i>Talk of the Nation</i>, NPR, July 3, 2006, <a href=\"https://www.npr.org/templates/story/story.php?storyId=5530483\">https://www.npr.org/templates/story/story.php?storyId=5530483</a>.",
+      "text": "our brains evolved to prefer quick payoffs to long-term ones: Daniel Gilbert, “Humans Wired to Respond to Short-Term Problems,” interview by Neal Conan, Talk of the Nation, NPR, July 3, 2006, https://www.npr.org/templates/story/story.php?storyId=5530483."
+    },
+    {
+      "id": "n17-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"26_15_The_Cardinal_Rule_.xhtml#EndnotePhraseInText186\"><b>Disease and infection won’t show up for days or weeks, even years</b></a><b>:</b> The topics of irrational behavior and cognitive biases have become quite popular in recent years. However, many actions that <i>seem</i> irrational on the whole have rational origins if you consider their immediate outcome.",
+      "text": "Disease and infection won’t show up for days or weeks, even years: The topics of irrational behavior and cognitive biases have become quite popular in recent years. However, many actions that seem irrational on the whole have rational origins if you consider their immediate outcome."
+    },
+    {
+      "id": "n18-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"26_15_The_Cardinal_Rule_.xhtml#EndnotePhraseInText187\"><b>Frédéric Bastiat</b></a><b>:</b> Frédéric Bastiat and W. B. Hodgson, <i>What Is Seen and What Is Not Seen: Or Political Economy in One Lesson </i>(London: Smith, 1859).",
+      "text": "Frédéric Bastiat: Frédéric Bastiat and W. B. Hodgson, What Is Seen and What Is Not Seen: Or Political Economy in One Lesson (London: Smith, 1859)."
+    },
+    {
+      "id": "n19-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a href=\"26_15_The_Cardinal_Rule_.xhtml#EndnotePhraseInText188\"><b>Future You</b></a><b>: </b>Hat tip to behavioral economist Daniel Goldstein, who said, “It’s an unequal battle between the present self and the future self. I mean, let’s face it, the present self is present. It’s in control. It’s in power right now. It has these strong, heroic arms that can lift doughnuts into your mouth. And the future self is not even around. It’s off in the future. It’s weak. It doesn’t even have a lawyer present. There’s nobody to stick up for the future self. And so the present self can trounce all over its dreams.” For more, see Daniel Goldstein, “The Battle between Your Present and Future Self,” TEDSalon NY2011, November 2011, video, <a href=\"https://www.ted.com/talks/daniel_goldstein_the_battle_between_your_present_and_future_self\">https://www.ted.com/talks/daniel_goldstein_the_battle_between_your_present_and_future_self</a>.",
+      "text": "Future You: Hat tip to behavioral economist Daniel Goldstein, who said, “It’s an unequal battle between the present self and the future self. I mean, let’s face it, the present self is present. It’s in control. It’s in power right now. It has these strong, heroic arms that can lift doughnuts into your mouth. And the future self is not even around. It’s off in the future. It’s weak. It doesn’t even have a lawyer present. There’s nobody to stick up for the future self. And so the present self can trounce all over its dreams.” For more, see Daniel Goldstein, “The Battle between Your Present and Future Self,” TEDSalon NY2011, November 2011, video, https://www.ted.com/talks/daniel_goldstein_the_battle_between_your_present_and_future_self."
+    },
+    {
+      "id": "n20-001",
+      "tag": "p",
+      "css_class": "x13-BM-Endnotes",
+      "source_file": "OEBPS/xhtml/40_Notes.xhtml",
+      "html": "<a xmlns:epub=\"http://www.idpf.org/2007/ops\" href=\"26_15_The_Cardinal_Rule_.xhtml#EndnotePhraseInText189\"><b>People who are better at delaying gratification have higher SAT scores</b></a><b xmlns:epub=\"http://www.idpf.org/2007/ops\">:</b> Walter Mischel, Ebbe B. Ebbesen, and Antonette Raskoff Zeiss, “Cognitive and Attentional Mechanisms in Delay of Gratification,” <i xmlns:epub=\"http://www.idpf.org/2007/ops\">Journal of Personality and Social Psychology</i> 21, no. 2 (1972), doi:10.1037/h0032198; W. Mischel, Y. Shoda, and M. Rodriguez, “Delay of Gratification in Children,” <i xmlns:epub=\"http://www.idpf.org/2007/ops\">Science</i> 244, no. 4907 (1989), doi:10.1126/science.2658056; Walter Mischel, Yuichi Shoda, and Philip K. Peake, “The Nature of Adolescent Competencies Predicted by Preschool Delay of Gratification,” <i xmlns:epub=\"http://www.idpf.org/2007/ops\">Journal of Personality and Social Psychology</i> 54, no. 4 (1988), doi:10.1037//0022–3514.54.4.687; Yuichi Shoda, Walter Mischel, and Philip K. Peake, “Predicting Adolescent Cognitive and Self-Regulatory Competencies from Preschool Delay of Gratification: Identifying Diagnostic <span xmlns:epub=\"http://www.idpf.org/2007/ops\" epub:type=\"pagebreak\" id=\"page_292\" role=\"doc-pagebreak\" title=\"292\"></span>Conditions,” <i xmlns:epub=\"http://www.idpf.org/2007/ops\">Developmental Psychology</i> 26, no. 6 (1990), doi:10.1037//0012–1649.26.6.978.",
+      "text": "People who are better at delaying gratification have higher SAT scores: Walter Mischel, Ebbe B. Ebbesen, and Antonette Raskoff Zeiss, “Cognitive and Attentional Mechanisms in Delay of Gratification,” Journal of Personality and Social Psychology 21, no. 2 (1972), doi:10.1037/h0032198; W. Mischel, Y. Shoda, and M. Rodriguez, “Delay of Gratification in Children,” Science 244, no. 4907 (1989), doi:10.1126/science.2658056; Walter Mischel, Yuichi Shoda, and Philip K. Peake, “The Nature of Adolescent Competencies Predicted by Preschool Delay of Gratification,” Journal of Personality and Social Psychology 54, no. 4 (1988), doi:10.1037//0022–3514.54.4.687; Yuichi Shoda, Walter Mischel, and Philip K. Peake, “Predicting Adolescent Cognitive and Self-Regulatory Competencies from Preschool Delay of Gratification: Identifying Diagnostic Conditions,” Developmental Psychology 26, no. 6 (1990), doi:10.1037//0012–1649.26.6.978."
+    },
+    {
+      "id": "f1-001",
+      "tag": "p",
+      "css_class": "xFootnote-Text",
+      "source_file": "OEBPS/xhtml/64_Footnote.xhtml",
+      "html": "<a xmlns:epub=\"http://www.idpf.org/2007/ops\" href=\"26_15_The_Cardinal_Rule_.xhtml#footnote-024-backlink\">*</a> The shift to a delayed-return environment likely began around the advent of agriculture ten thousand years ago when farmers began planting crops in anticipation of a harvest months later. However, it was not until recent centuries that our lives became filled with delayed-return choices: career planning, retirement planning, vacation planning, and everything else that occupies our calendars.",
+      "text": "* The shift to a delayed-return environment likely began around the advent of agriculture ten thousand years ago when farmers began planting crops in anticipation of a harvest months later. However, it was not until recent centuries that our lives became filled with delayed-return choices: career planning, retirement planning, vacation planning, and everything else that occupies our calendars."
+    },
+    {
+      "id": "f2-001",
+      "tag": "p",
+      "css_class": "xFootnote-Text",
+      "source_file": "OEBPS/xhtml/65_Footnote.xhtml",
+      "html": "<a xmlns:epub=\"http://www.idpf.org/2007/ops\" href=\"26_15_The_Cardinal_Rule_.xhtml#footnote-023-backlink\">*</a> Time inconsistency is also referred to as <i xmlns:epub=\"http://www.idpf.org/2007/ops\">hyperbolic discounting</i>.",
+      "text": "* Time inconsistency is also referred to as hyperbolic discounting."
+    },
+    {
+      "id": "f3-001",
+      "tag": "p",
+      "css_class": "xFootnote-Text",
+      "source_file": "OEBPS/xhtml/66_Footnote.xhtml",
+      "html": "<a xmlns:epub=\"http://www.idpf.org/2007/ops\" href=\"26_15_The_Cardinal_Rule_.xhtml#footnote-022-backlink\">*</a> This can derail our decision making as well. The brain overestimates the danger of anything that seems like an immediate threat but has almost no likelihood of actually occurring: your plane crashing during a bit of turbulence, a burglar breaking in while you’re home alone, a terrorist blowing up the bus you’re on. Meanwhile, it underestimates what appears to be a distant threat but is actually very likely: the steady accumulation of fat from eating unhealthy food, the gradual decay of your muscles from sitting at a desk, the slow creep of clutter when you fail to tidy up.",
+      "text": "* This can derail our decision making as well. The brain overestimates the danger of anything that seems like an immediate threat but has almost no likelihood of actually occurring: your plane crashing during a bit of turbulence, a burglar breaking in while you’re home alone, a terrorist blowing up the bus you’re on. Meanwhile, it underestimates what appears to be a distant threat but is actually very likely: the steady accumulation of fat from eating unhealthy food, the gradual decay of your muscles from sitting at a desk, the slow creep of clutter when you fail to tidy up."
+    }
+  ],
+  "body": [
+    {
+      "source_file": "OEBPS/xhtml/26_15_The_Cardinal_Rule_.xhtml",
+      "html": "<body xmlns:epub=\"http://www.idpf.org/2007/ops\" id=\"x9780735211308_EPUB-24\" lang=\"en-US\" xml:lang=\"en-US\">\n\t\t<div class=\"w100\">\n\t\t\t<img alt=\"\" class=\"w100\" src=\"../images/Revised_dots.jpg\">\n\t\t</div>\n\t\t<h2 class=\"x03-Chapter-Number\" id=\"_idParaDest-45\" data-block-id=\"b1-001\"><span epub:type=\"pagebreak\" id=\"page_183\" role=\"doc-pagebreak\" title=\"183\"></span>15</h2>\n\t\t<h2 class=\"x03-Chapter-Title\" id=\"_idParaDest-46\" data-block-id=\"b1-002\">The Cardinal Rule of Behavior Change</h2>\n\t\t<p class=\"x03-CO-Body-Text\" data-block-id=\"b1-003\">I<span class=\"RunIn\">N THE LATE </span><span class=\"RunIn\">1990</span><span class=\"RunIn\">S</span><span class=\"RunIn\">,</span> a public health worker named Stephen Luby left his hometown of Omaha, Nebraska, and bought a one-way ticket to Karachi, Pakistan.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-004\">Karachi was one of the most populous cities in the world. By 1998, <span id=\"EndnotePhraseInText170\"></span>over nine million people called it home. It was the economic center of Pakistan and a transportation hub, with some of the most active airports and seaports in the region. In the commercial parts of town, you could find all of the standard urban amenities and bustling downtown streets. But Karachi was also one of the <i>least</i> livable cities in the world.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-005\"><span id=\"EndnotePhraseInText171\"></span>Over 60 percent of Karachi’s residents lived in squatter settlements and slums. These densely packed neighborhoods were filled with makeshift houses cobbled together from old boards, cinder blocks, and other discarded materials. There was no waste removal system, no electricity grid, no clean water supply. When dry, the streets were a combination of dust and trash. When wet, they became a muddy pit of sewage. Mosquito colonies thrived in pools of stagnant water, and children played among the garbage.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-006\">The unsanitary conditions lead to widespread illness and disease. <span epub:type=\"pagebreak\" id=\"page_184\" role=\"doc-pagebreak\" title=\"184\"></span>Contaminated water sources caused epidemics of diarrhea, vomiting, and abdominal pain. Nearly one third of the children living there were malnourished. With so many people crammed into such a small space, viruses and bacterial infections spread rapidly. <span id=\"EndnotePhraseInText172\"></span>It was this public health crisis that had brought Stephen Luby to Pakistan.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-007\">Luby and his team realized that in an environment with poor sanitation, the simple habit of washing your hands could make a real difference in the health of the residents. But they soon discovered that many people were already aware that handwashing was important.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-008\">And yet, despite this knowledge, many residents were washing their hands in a haphazard fashion. Some people would just run their hands under the water quickly. Others would only wash one hand. Many would simply forget to wash their hands before preparing food. Everyone <i>said</i> handwashing was important, but few people made a habit out of it. The problem wasn’t knowledge. The problem was consistency.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-009\">That was when Luby and his team partnered with Procter &amp; Gamble to supply the neighborhood with Safeguard soap. Compared to your standard bar of soap, using Safeguard was a more enjoyable experience.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-010\">“<span id=\"EndnotePhraseInText173\"></span>In Pakistan, Safeguard was a premium soap,” Luby told me. “The study participants commonly mentioned how much they liked it.” The soap foamed easily, and people were able to lather their hands with suds. It smelled great. Instantly, handwashing became slightly more pleasurable.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-011\">“I see the goal of handwashing promotion not as behavior change but as habit adoption,” Luby said. “It is a lot easier for people to adopt a product that provides a strong positive sensory signal, for example the mint taste of toothpaste, than it is to adopt a habit that does not provide pleasurable sensory feedback, like flossing one’s teeth. The marketing team at Procter &amp; Gamble talked about trying to create a positive handwashing experience.”</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-012\"><span epub:type=\"pagebreak\" id=\"page_185\" role=\"doc-pagebreak\" title=\"185\"></span>Within months, the researchers saw a rapid shift in the health of children in the neighborhood. <span id=\"EndnotePhraseInText174\"></span>The rate of diarrhea fell by 53 percent; pneumonia by 50 percent; and impetigo, a bacterial skin infection, by 34 percent.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-013\">The long-term effects were even better. “We went back to some of the households in Karachi six years after,” Luby told me. “<span id=\"EndnotePhraseInText175\"></span>Over 95 percent of households who had been given the soap for free and encouraged to wash their hands had a handwashing station with soap and water available when our study team visited. . . . We had not given any soap to the intervention group for over five years, but during the trial they had become so habituated to wash their hands, that they had maintained the practice.” It was a powerful example of the fourth and final Law of Behavior Change: <i>make it satisfying.</i></p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-014\">We are more likely to repeat a behavior when the experience is satisfying. This is entirely logical. Feelings of pleasure—even minor ones like washing your hands with soap that smells nice and lathers well—are signals that tell the brain: “This feels good. Do this again, next time.” Pleasure teaches your brain that a behavior is worth remembering and repeating.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-015\">Take the story of chewing gum. <span id=\"EndnotePhraseInText176\"></span>Chewing gum had been sold commercially throughout the 1800s, but it wasn’t until Wrigley launched in 1891 that it became a worldwide habit. Early versions were made from relatively bland resins—chewy, but not tasty. <span id=\"EndnotePhraseInText177\"></span>Wrigley revolutionized the industry by adding flavors like Spearmint and Juicy Fruit, which made the product flavorful and fun to use. Then they went a step further and began pushing chewing gum as a pathway to a clean mouth. Advertisements told readers to “Refresh Your Taste.”</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-016\">Tasty flavors and the feeling of a fresh mouth provided little bits of immediate reinforcement and made the product satisfying to use. Consumption skyrocketed, and <span id=\"EndnotePhraseInText178\"></span>Wrigley became the largest chewing gum company in the world.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-017\"><span epub:type=\"pagebreak\" id=\"page_186\" role=\"doc-pagebreak\" title=\"186\"></span><span id=\"EndnotePhraseInText179\"></span>Toothpaste had a similar trajectory. Manufacturers enjoyed great success when they added flavors like spearmint, peppermint, and cinnamon to their products. These flavors don’t improve the effectiveness of toothpaste. They simply create a “clean mouth” feel and make the experience of brushing your teeth more pleasurable. My wife actually stopped using Sensodyne because she didn’t like the aftertaste. She switched to a brand with a stronger mint flavor, which proved to be more satisfying.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-018\">Conversely, if an experience is not satisfying, we have little reason to repeat it. In my research, I came across the story of a woman who had a narcissistic relative who drove her nuts. In an attempt to spend less time with this egomaniac, she acted as dull and as boring as possible whenever he was around. Within a few encounters, <span id=\"EndnotePhraseInText180\"></span><i>he</i> started avoiding <i>her</i> because he found her so uninteresting.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-019\">Stories like these are evidence of the Cardinal Rule of Behavior Change: <i>What is rewarded is repeated. What is punished is avoided.</i> You learn what to do in the future based on what you were rewarded for doing (or punished for doing) in the past. Positive emotions cultivate habits. Negative emotions destroy them.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-020\">The first three laws of behavior change—<i>make it obvious, make it attractive, </i>and<i> make it easy</i>—increase the odds that a behavior will be performed <i>this</i> time. The fourth law of behavior change—<i>make it satisfying</i>—increases the odds that a behavior will be repeated <i>next</i> time. It completes the habit loop.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-021\">But there is a trick. We are not looking for just any type of satisfaction. We are looking for immediate satisfaction.</p>\n\t\t<h3 class=\"x05-Head-A\" data-block-id=\"b1-022\"><span epub:type=\"pagebreak\" id=\"page_187\" role=\"doc-pagebreak\" title=\"187\"></span>THE MISMATCH BETWEEN IMMEDIATE AND DELAYED REWARDS</h3>\n\t\t<p class=\"x04-Body-Text-FL\" data-block-id=\"b1-023\">Imagine you’re an animal roaming the plains of Africa—a giraffe or an elephant or a lion. On any given day, most of your decisions have an immediate impact. You are always thinking about what to eat or where to sleep or how to avoid a predator. You are constantly focused on the present or the very near future. You live in what scientists call an <i>immediate-return environment</i> because your actions instantly deliver clear and immediate outcomes.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-024\">Now switch back to your human self. In modern society, many of the choices you make today will <i>not</i> benefit you immediately. If you do a good job at work, you’ll get a paycheck in a few weeks. If you exercise today, perhaps you won’t be overweight next year. If you save money now, maybe you’ll have enough for retirement decades from now. You live in what scientists call a <i>delayed-return environment</i> because you can work for years before your actions deliver the intended payoff.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-025\">The human brain did not evolve for life in a delayed-return environment. <span id=\"EndnotePhraseInText181\"></span>The earliest remains of modern humans, known as <i>Homo sapiens sapiens</i>, are approximately two hundred thousand years old. These were the first humans to have a brain relatively similar to ours. In particular, <span id=\"EndnotePhraseInText182\"></span>the neocortex—the newest part of the brain and the region responsible for higher functions like language—was roughly the same size two hundred thousand years ago as today. You are walking around with the same hardware as your Paleolithic ancestors.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-026\">It is only recently—during the last five hundred years or so—that <span id=\"EndnotePhraseInText183\"></span>society has shifted to a predominantly delayed-return environment.<span id=\"footnote-024-backlink\"><a epub:type=\"noteref\" href=\"64_Footnote.xhtml#footnote_1\" role=\"doc-noteref\">*</a></span> <span epub:type=\"pagebreak\" id=\"page_188\" role=\"doc-pagebreak\" title=\"188\"></span>Compared to the age of the brain, modern society is brand-new. In the last one hundred years, we have seen the rise of the car, the airplane, the television, the personal computer, the internet, the smartphone, and Beyoncé. <span id=\"EndnotePhraseInText184\"></span>The world has changed much in recent years, but human nature has changed little.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-027\">Similar to other animals on the African savannah, our ancestors spent their days responding to grave threats, securing the next meal, and taking shelter from a storm. It made sense to place a high value on instant gratification. The distant future was less of a concern. And after thousands of generations in an immediate-return environment, <span id=\"EndnotePhraseInText185\"></span>our brains evolved to prefer quick payoffs to long-term ones.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-028\">Behavioral economists refer to this tendency as <i>time inconsistency</i>. That is, the way your brain evaluates rewards is inconsistent across time.<span id=\"footnote-023-backlink\"><a epub:type=\"noteref\" href=\"65_Footnote.xhtml#footnote_2\" role=\"doc-noteref\">*</a></span> You value the present more than the future. Usually, this tendency serves us well. A reward that is <i>certain</i> right now is typically worth more than one that is merely <i>possible</i> in the future. But occasionally, our bias toward instant gratification causes problems.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-029\">Why would someone smoke if they know it increases the risk of lung cancer? Why would someone overeat when they know it increases their risk of obesity? Why would someone have unsafe sex if they know it can result in sexually transmitted disease? Once you understand how the brain prioritizes rewards, the answers become clear: the consequences of bad habits are delayed while the rewards are immediate. Smoking might kill you in ten years, but it reduces stress and eases your nicotine cravings <i>now</i>. Overeating is harmful in the long run but appetizing in the moment. Sex—safe or not—provides pleasure right away. <span id=\"EndnotePhraseInText186\"></span>Disease and infection won’t show up for days or weeks, even years.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-030\">Every habit produces multiple outcomes across time. Unfortunately, <span epub:type=\"pagebreak\" id=\"page_189\" role=\"doc-pagebreak\" title=\"189\"></span>these outcomes are often misaligned. With our bad habits, the immediate outcome usually feels good, but the ultimate outcome feels bad. With good habits, it is the reverse: the immediate outcome is unenjoyable, but the ultimate outcome feels good. The French economist <span id=\"EndnotePhraseInText187\"></span>Frédéric Bastiat explained the problem clearly when he wrote, “It almost always happens that when the immediate consequence is favorable, the later consequences are disastrous, and vice versa. . . . Often, the sweeter the first fruit of a habit, the more bitter are its later fruits.”</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-031\">Put another way, the costs of your good habits are in the present. The costs of your bad habits are in the future.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-032\">The brain’s tendency to prioritize the present moment means you can’t rely on good intentions. When you make a plan—to lose weight, write a book, or learn a language—you are actually making plans for your future self. And when you envision what you want your life to be like, it is easy to see the value in taking actions with long-term benefits. We all want better lives for our future selves. However, when the moment of decision arrives, instant gratification usually wins. You are no longer making a choice for <span id=\"EndnotePhraseInText188\"></span>Future You, who dreams of being fitter or wealthier or happier. You are choosing for Present You, who wants to be full, pampered, and entertained. As a general rule, the more immediate pleasure you get from an action, the more strongly you should question whether it aligns with your long-term goals.<span id=\"footnote-022-backlink\"><a epub:type=\"noteref\" href=\"66_Footnote.xhtml#footnote_3\" role=\"doc-noteref\">*</a></span></p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-033\">With a fuller understanding of what causes our brain to repeat some behaviors and avoid others, let’s update the Cardinal Rule of Behavior Change: What is <i>immediately</i> rewarded is repeated. What is <i>immediately</i> punished is avoided.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-034\"><span epub:type=\"pagebreak\" id=\"page_190\" role=\"doc-pagebreak\" title=\"190\"></span>Our preference for instant gratification reveals an important truth about success: because of how we are wired, most people will spend all day chasing quick hits of satisfaction. The road less traveled is the road of delayed gratification. If you’re willing to wait for the rewards, you’ll face less competition and often get a bigger payoff. As the saying goes, the last mile is always the least crowded.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-035\">This is precisely what research has shown. <span id=\"EndnotePhraseInText189\"></span>People who are better at delaying gratification have higher SAT scores, lower levels of substance abuse, lower likelihood of obesity, better responses to stress, and superior social skills. We’ve all seen this play out in our own lives. If you delay watching television and get your homework done, you’ll generally learn more and get better grades. If you don’t buy desserts and chips at the store, you’ll often eat healthier food when you get home. At some point, success in nearly every field requires you to ignore an immediate reward in favor of a delayed reward.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-036\">Here’s the problem: most people <i>know</i> that delaying gratification is the wise approach. They want the benefits of good habits: to be healthy, productive, at peace. But these outcomes are seldom top-of-mind at the decisive moment. Thankfully, it’s possible to train yourself to delay gratification—but you need to work with the grain of human nature, not against it. The best way to do this is to add a little bit of immediate pleasure to the habits that pay off in the long-run and a little bit of immediate pain to ones that don’t.</p>\n\t\t<h3 class=\"x05-Head-A\" data-block-id=\"b1-037\">HOW TO TURN INSTANT GRATIFICATION TO YOUR ADVANTAGE</h3>\n\t\t<p class=\"x04-Body-Text-FL\" data-block-id=\"b1-038\">The vital thing in getting a habit to stick is to feel successful—even if it’s in a small way. The feeling of success is a signal that your habit paid off and that the work was worth the effort.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-039\">In a perfect world, the reward for a good habit is the habit itself. In <span epub:type=\"pagebreak\" id=\"page_191\" role=\"doc-pagebreak\" title=\"191\"></span>the real world, good habits tend to feel worthwhile only after they have provided you with something. Early on, it’s all sacrifice. You’ve gone to the gym a few times, but you’re not stronger or fitter or faster—at least, not in any noticeable sense. It’s only months later, once you shed a few pounds or your arms gain some definition, that it becomes easier to exercise for its own sake. In the beginning, you need a reason to stay on track. This is why immediate rewards are essential. They keep you excited while the delayed rewards accumulate in the background.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-040\">What we’re really talking about here—when we’re discussing immediate rewards—is the ending of a behavior. The ending of any experience is vital because we tend to remember it more than other phases. You want the ending of your habit to be satisfying. The best approach is to use <i>reinforcement</i>, which refers to the process of using an immediate reward to increase the rate of a behavior. Habit stacking, which we covered in Chapter 5, ties your habit to an immediate cue, which makes it obvious when to start. Reinforcement ties your habit to an immediate reward, which makes it satisfying when you finish.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-041\">Immediate reinforcement can be especially helpful when dealing with <i>habits of avoidance</i>, which are behaviors you want to stop doing. It can be challenging to stick with habits like “no frivolous purchases” or “no alcohol this month” because nothing happens when you skip happy hour drinks or don’t buy that pair of shoes. It can be hard to feel satisfied when there is no action in the first place. All you’re doing is resisting temptation, and there isn’t much satisfying about that.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-042\">One solution is to turn the situation on its head. You want to make avoidance visible. Open a savings account and label it for something you want—maybe “Leather Jacket.” Whenever you pass on a purchase, put the same amount of money in the account. Skip your morning latte? Transfer $5. Pass on another month of Netflix? Move $10 over. It’s like creating a loyalty program for yourself. The immediate reward of seeing yourself save money toward the leather jacket feels <span epub:type=\"pagebreak\" id=\"page_192\" role=\"doc-pagebreak\" title=\"192\"></span>a lot better than being deprived. You are making it satisfying to do nothing.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-043\">One of my readers and his wife used a similar setup. They wanted to stop eating out so much and start cooking together more. They labeled their savings account “Trip to Europe.” Whenever they skipped going out to eat, they transferred $50 into the account. At the end of the year, they put the money toward the vacation.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-044\">It is worth noting that it is important to select short-term rewards that reinforce your identity rather than ones that conflict with it. Buying a new jacket is fine if you’re trying to lose weight or read more books, but it doesn’t work if you’re trying to budget and save money. Instead, taking a bubble bath or going on a leisurely walk are good examples of rewarding yourself with free time, which aligns with your ultimate goal of more freedom and financial independence. Similarly, if your reward for exercising is eating a bowl of ice cream, then you’re casting votes for conflicting identities, and it ends up being a wash. Instead, maybe your reward is a massage, which is both a luxury and a vote toward taking care of your body. Now the short-term reward is aligned with your long-term vision of being a healthy person.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-045\">Eventually, as intrinsic rewards like a better mood, more energy, and reduced stress kick in, you’ll become less concerned with chasing the secondary reward. The identity itself becomes the reinforcer. You do it because it’s who you are and it feels good to be you. The more a habit becomes part of your life, the less you need outside encouragement to follow through. Incentives can start a habit. Identity sustains a habit.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-046\">That said, it takes time for the evidence to accumulate and a new identity to emerge. Immediate reinforcement helps maintain motivation in the short term while you’re waiting for the long-term rewards to arrive.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-047\">In summary, a habit needs to be enjoyable for it to last. Simple bits <span epub:type=\"pagebreak\" id=\"page_193\" role=\"doc-pagebreak\" title=\"193\"></span>of reinforcement—like soap that smells great or toothpaste that has a refreshing mint flavor or seeing $50 hit your savings account—can offer the immediate pleasure you need to enjoy a habit. And change is easy when it is enjoyable.</p>\n\t\t<h2 class=\"source-summary-heading\" data-block-id=\"b1-048\">Chapter Summary</h2>\n\t\t<ul>\n\t\t\t<li class=\"x07-List-Bulleted\">\n\t\t\t\t<p class=\"x07-List-Bulleted\" data-block-id=\"b1-049\">The 4th Law of Behavior Change is <i>make it satisfying</i>.</p>\n\t\t\t</li>\n\t\t\t<li class=\"x07-List-Bulleted\">\n\t\t\t\t<p class=\"x07-List-Bulleted\" data-block-id=\"b1-050\">We are more likely to repeat a behavior when the experience is satisfying.</p>\n\t\t\t</li>\n\t\t\t<li class=\"x07-List-Bulleted\">\n\t\t\t\t<p class=\"x07-List-Bulleted\" data-block-id=\"b1-051\">The human brain evolved to prioritize immediate rewards over delayed rewards.</p>\n\t\t\t</li>\n\t\t\t<li class=\"x07-List-Bulleted\">\n\t\t\t\t<p class=\"x07-List-Bulleted\" data-block-id=\"b1-052\">The Cardinal Rule of Behavior Change: <i>What is immediately rewarded is repeated. What is immediately punished is avoided.</i></p>\n\t\t\t</li>\n\t\t\t<li class=\"x07-List-Bulleted\">\n\t\t\t\t<p class=\"x07-List-Bulleted\" data-block-id=\"b1-053\">To get a habit to stick you need to feel immediately successful—even if it’s in a small way.</p>\n\t\t\t</li>\n\t\t\t<li class=\"x07-List-Bulleted-Last\">\n\t\t\t\t<p class=\"x07-List-Bulleted-Last\" data-block-id=\"b1-054\">The first three laws of behavior change—<i>make it obvious, make it attractive, </i>and<i> make it easy</i>—increase the odds that a behavior will be performed this time. The fourth law of behavior change—<i>make it satisfying</i>—increases the odds that a behavior will be repeated next <span epub:type=\"pagebreak\" id=\"page_194\" role=\"doc-pagebreak\" title=\"194\"></span>time.</p>\n\t\t\t</li>\n\t\t</ul>\n\t</body>"
+    }
+  ],
+  "endnotes": [
+    "<p class=\"x13-BM-Endnotes\" data-block-id=\"n1-001\"><a href=\"26_15_The_Cardinal_Rule_.xhtml#EndnotePhraseInText170\"><b>over nine million people called it home</b></a><b>:</b> “Population Size and Growth of Major Cities, 1998 Census,” Population Census Organization, <a href=\"http://www.pbs.gov.pk/sites/default/files//tables/POPULATION%20SIZE%20AND%20GROWTH%20OF%20MAJOR%20CITIES.pdf\">http://www.pbs.gov.pk/sites/default/files//tables/POPULATION%20SIZE%20AND%20GROWTH%20OF%20MAJOR%20CITIES.pdf</a>.</p>",
+    "<p class=\"x13-BM-Endnotes\" data-block-id=\"n2-001\"><a href=\"26_15_The_Cardinal_Rule_.xhtml#EndnotePhraseInText171\"><b>Over 60 percent of Karachi’s residents</b></a><b>:</b> Sabiah Askari, <i>Studies on Karachi: Papers Presented at the Karachi Conference 2013</i> (Newcastle upon Tyne, UK: Cambridge Scholars, 2015).</p>",
+    "<p class=\"x13-BM-Endnotes\" data-block-id=\"n3-001\"><a href=\"26_15_The_Cardinal_Rule_.xhtml#EndnotePhraseInText172\"><b>It was this public health crisis that had brought Stephen Luby to Pakistan</b></a><b>:</b> Atul Gawande, <i>The Checklist Manifesto: How to Get Things Right</i> (Gurgaon, India: Penguin Random House, 2014).</p>",
+    "<p class=\"x13-BM-Endnotes\" data-block-id=\"n4-001\"><a href=\"26_15_The_Cardinal_Rule_.xhtml#EndnotePhraseInText173\"><b>“In Pakistan, Safeguard was a premium soap”</b></a><b>: </b>All quotes in this section are from an email conversation with Stephen Luby on May 28, 2018.</p>",
+    "<p class=\"x13-BM-Endnotes\" data-block-id=\"n5-001\"><a href=\"26_15_The_Cardinal_Rule_.xhtml#EndnotePhraseInText174\"><b>The rate of diarrhea fell by 53 percent</b></a><b>:</b> Stephen P. Luby et al., “Effect of Handwashing on Child Health: A Randomised Controlled Trial,” <i>Lancet</i> 366, no. 9481 (2005), doi:10.1016/s0140–6736(05)66912–7.</p>",
+    "<p class=\"x13-BM-Endnotes\" data-block-id=\"n6-001\"><a href=\"26_15_The_Cardinal_Rule_.xhtml#EndnotePhraseInText175\"><b>“Over 95 percent of households”</b></a><b>:</b> Anna Bowen, Mubina Agboatwalla, Tracy Ayers, Timothy Tobery, Maria Tariq, and Stephen P. Luby. “Sustained improvements in handwashing indicators more than 5 years after a cluster‐randomised, community‐based trial of handwashing promotion in Karachi, Pakistan,” <i>Tropical Medicine &amp; International Health</i> 18, no. 3 (2013): 259–267. <a href=\"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4626884/\">https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4626884/</a></p>",
+    "<p class=\"x13-BM-Endnotes\" data-block-id=\"n7-001\"><a href=\"26_15_The_Cardinal_Rule_.xhtml#EndnotePhraseInText176\"><b>Chewing gum had been sold commercially throughout the 1800s</b></a><b>:</b> Mary Bellis, “How We Have Bubble Gum Today,” ThoughtCo, October 16, 2017, <a href=\"https://www.thoughtco.com/history-of-bubble-and-chewing-gum-1991856\">https://www.thoughtco.com/history-of-bubble-and-chewing-gum-1991856</a>.</p>",
+    "<p class=\"x13-BM-Endnotes\" data-block-id=\"n8-001\"><a href=\"26_15_The_Cardinal_Rule_.xhtml#EndnotePhraseInText177\"><b>Wrigley revolutionized the industry</b></a><b>:</b> Jennifer P. Mathews, <i>Chicle: The Chewing Gum of the Americas, from the Ancient Maya to William Wrigley</i> (Tucson: University of Arizona Press, 2009), 44–46.</p>",
+    "<p class=\"x13-BM-Endnotes\" data-block-id=\"n9-001\"><a href=\"26_15_The_Cardinal_Rule_.xhtml#EndnotePhraseInText178\"><b>Wrigley became the largest chewing gum company</b></a><b>:</b> “William Wrigley, Jr.,” <i>Encyclopædia Britannica</i>, <a href=\"https://www.britannica.com/biography/William-Wrigley-Jr\">https://www.britannica.com/biography/William-Wrigley-Jr</a>, accessed June 8, 2018.</p>",
+    "<p class=\"x13-BM-Endnotes\" data-block-id=\"n10-001\"><a href=\"26_15_The_Cardinal_Rule_.xhtml#EndnotePhraseInText179\"><b>Toothpaste had a similar trajectory</b></a><b>:</b> Charles Duhigg, <i>The Power of Habit: Why We Do What We Do in Life and Business </i>(New York: Random House, 2014), chap. 2.</p>",
+    "<p class=\"x13-BM-Endnotes\" data-block-id=\"n11-001\"><a href=\"26_15_The_Cardinal_Rule_.xhtml#EndnotePhraseInText180\"><span class=\"BOLD_ITAL\">he</span><b> started avoiding </b><span class=\"BOLD_ITAL\">her</span></a><b>:</b> Sparkly_alpaca, “What Are the Coolest Psychology Tricks That You Know or Have Used?” Reddit, November 11, 2016, <a href=\"https://www.reddit.com/r/AskReddit/comments/5cgqbj/what_are_the_coolest_psychology_tricks_that_you/d9wcqsr/\">https://www.reddit.com/r/AskReddit/comments/5cgqbj/what_are_the_coolest_psychology_tricks_that_you/d9wcqsr/</a>.</p>",
+    "<p class=\"x13-BM-Endnotes\" data-block-id=\"n12-001\"><a href=\"26_15_The_Cardinal_Rule_.xhtml#EndnotePhraseInText181\"><b>The earliest remains of modern humans</b></a><b>: </b>Ian Mcdougall, Francis H. Brown, and John G. Fleagle, “Stratigraphic Placement and Age of Modern Humans from Kibish, Ethiopia,” <i>Nature</i> 433, no. 7027 (2005), doi:10.1038/nature03258.</p>",
+    "<p xmlns:epub=\"http://www.idpf.org/2007/ops\" class=\"x13-BM-Endnotes\" data-block-id=\"n13-001\"><a href=\"26_15_The_Cardinal_Rule_.xhtml#EndnotePhraseInText182\"><b>the neocortex . . . was roughly the same</b></a><b>:</b> Some research indicates that the size of the human brain reached modern proportions around three hundred thousand years ago. Evolution never stops, of course, and the shape of the structure appears to have continued to evolve in meaningful ways until it reached both modern size and shape sometime between one hundred thousand and thirty-five <span epub:type=\"pagebreak\" id=\"page_291\" role=\"doc-pagebreak\" title=\"291\"></span>thousand years ago. Simon Neubauer, Jean-Jacques Hublin, and Philipp Gunz, “The Evolution of Modern Human Brain Shape,” <i>Science Advances</i> 4, no. 1 (2018): eaao5961.</p>",
+    "<p class=\"x13-BM-Endnotes\" data-block-id=\"n14-001\"><a href=\"26_15_The_Cardinal_Rule_.xhtml#EndnotePhraseInText183\"><b>society has shifted to a predominantly delayed-return environment</b></a><b>:</b> The original research on this topic used the terms <i>delayed-return societies</i> and <i>immediate-return societies</i>. James Woodburn, “Egalitarian Societies,” <i>Man</i> 17, no. 3 (1982), doi:10.2307/2801707. I first heard of the difference between immediate-return environments and delayed-return environments in a lecture from Mark Leary. Mark Leary, <i>Understanding the Mysteries of Human Behavior</i> (Chantilly, VA: Teaching, 2012).</p>",
+    "<p class=\"x13-BM-Endnotes\" data-block-id=\"n15-001\"><a href=\"26_15_The_Cardinal_Rule_.xhtml#EndnotePhraseInText184\"><b>The world has changed much in recent years</b></a><b>:</b> The rapid environmental changes of recent centuries have far outpaced our biological ability to adapt. On average, it takes about twenty-five thousand years for meaningful genetic changes to be selected for in a human population. For more, see Edward O. Wilson, <i>Sociobiology</i> (Cambridge, MA: Belknap Press, 1980), 151.</p>",
+    "<p class=\"x13-BM-Endnotes\" data-block-id=\"n16-001\"><a href=\"26_15_The_Cardinal_Rule_.xhtml#EndnotePhraseInText185\"><b>our brains evolved to prefer quick payoffs to long-term ones</b></a><b>:</b> Daniel Gilbert, “Humans Wired to Respond to Short-Term Problems,” interview by Neal Conan, <i>Talk of the Nation</i>, NPR, July 3, 2006, <a href=\"https://www.npr.org/templates/story/story.php?storyId=5530483\">https://www.npr.org/templates/story/story.php?storyId=5530483</a>.</p>",
+    "<p class=\"x13-BM-Endnotes\" data-block-id=\"n17-001\"><a href=\"26_15_The_Cardinal_Rule_.xhtml#EndnotePhraseInText186\"><b>Disease and infection won’t show up for days or weeks, even years</b></a><b>:</b> The topics of irrational behavior and cognitive biases have become quite popular in recent years. However, many actions that <i>seem</i> irrational on the whole have rational origins if you consider their immediate outcome.</p>",
+    "<p class=\"x13-BM-Endnotes\" data-block-id=\"n18-001\"><a href=\"26_15_The_Cardinal_Rule_.xhtml#EndnotePhraseInText187\"><b>Frédéric Bastiat</b></a><b>:</b> Frédéric Bastiat and W. B. Hodgson, <i>What Is Seen and What Is Not Seen: Or Political Economy in One Lesson </i>(London: Smith, 1859).</p>",
+    "<p class=\"x13-BM-Endnotes\" data-block-id=\"n19-001\"><a href=\"26_15_The_Cardinal_Rule_.xhtml#EndnotePhraseInText188\"><b>Future You</b></a><b>: </b>Hat tip to behavioral economist Daniel Goldstein, who said, “It’s an unequal battle between the present self and the future self. I mean, let’s face it, the present self is present. It’s in control. It’s in power right now. It has these strong, heroic arms that can lift doughnuts into your mouth. And the future self is not even around. It’s off in the future. It’s weak. It doesn’t even have a lawyer present. There’s nobody to stick up for the future self. And so the present self can trounce all over its dreams.” For more, see Daniel Goldstein, “The Battle between Your Present and Future Self,” TEDSalon NY2011, November 2011, video, <a href=\"https://www.ted.com/talks/daniel_goldstein_the_battle_between_your_present_and_future_self\">https://www.ted.com/talks/daniel_goldstein_the_battle_between_your_present_and_future_self</a>.</p>",
+    "<p xmlns:epub=\"http://www.idpf.org/2007/ops\" class=\"x13-BM-Endnotes\" data-block-id=\"n20-001\"><a href=\"26_15_The_Cardinal_Rule_.xhtml#EndnotePhraseInText189\"><b>People who are better at delaying gratification have higher SAT scores</b></a><b>:</b> Walter Mischel, Ebbe B. Ebbesen, and Antonette Raskoff Zeiss, “Cognitive and Attentional Mechanisms in Delay of Gratification,” <i>Journal of Personality and Social Psychology</i> 21, no. 2 (1972), doi:10.1037/h0032198; W. Mischel, Y. Shoda, and M. Rodriguez, “Delay of Gratification in Children,” <i>Science</i> 244, no. 4907 (1989), doi:10.1126/science.2658056; Walter Mischel, Yuichi Shoda, and Philip K. Peake, “The Nature of Adolescent Competencies Predicted by Preschool Delay of Gratification,” <i>Journal of Personality and Social Psychology</i> 54, no. 4 (1988), doi:10.1037//0022–3514.54.4.687; Yuichi Shoda, Walter Mischel, and Philip K. Peake, “Predicting Adolescent Cognitive and Self-Regulatory Competencies from Preschool Delay of Gratification: Identifying Diagnostic <span epub:type=\"pagebreak\" id=\"page_292\" role=\"doc-pagebreak\" title=\"292\"></span>Conditions,” <i>Developmental Psychology</i> 26, no. 6 (1990), doi:10.1037//0012–1649.26.6.978.</p>"
+  ],
+  "footnotes": [
+    {
+      "source_file": "OEBPS/xhtml/64_Footnote.xhtml",
+      "html": "<div xmlns:epub=\"http://www.idpf.org/2007/ops\" class=\"footnote\" epub:type=\"footnote\" id=\"footnote_1\" role=\"doc-footnote\">\n\t\t\t<p class=\"xFootnote-Text\" data-block-id=\"f1-001\"><a href=\"26_15_The_Cardinal_Rule_.xhtml#footnote-024-backlink\">*</a> The shift to a delayed-return environment likely began around the advent of agriculture ten thousand years ago when farmers began planting crops in anticipation of a harvest months later. However, it was not until recent centuries that our lives became filled with delayed-return choices: career planning, retirement planning, vacation planning, and everything else that occupies our calendars.</p>\n\t\t</div>"
+    },
+    {
+      "source_file": "OEBPS/xhtml/65_Footnote.xhtml",
+      "html": "<div xmlns:epub=\"http://www.idpf.org/2007/ops\" class=\"footnote\" epub:type=\"footnote\" id=\"footnote_2\" role=\"doc-footnote\">\n\t\t\t<p class=\"xFootnote-Text\" data-block-id=\"f2-001\"><a href=\"26_15_The_Cardinal_Rule_.xhtml#footnote-023-backlink\">*</a> Time inconsistency is also referred to as <i>hyperbolic discounting</i>.</p>\n\t\t</div>"
+    },
+    {
+      "source_file": "OEBPS/xhtml/66_Footnote.xhtml",
+      "html": "<div xmlns:epub=\"http://www.idpf.org/2007/ops\" class=\"footnote\" epub:type=\"footnote\" id=\"footnote_3\" role=\"doc-footnote\">\n\t\t\t<p class=\"xFootnote-Text\" data-block-id=\"f3-001\"><a href=\"26_15_The_Cardinal_Rule_.xhtml#footnote-022-backlink\">*</a> This can derail our decision making as well. The brain overestimates the danger of anything that seems like an immediate threat but has almost no likelihood of actually occurring: your plane crashing during a bit of turbulence, a burglar breaking in while you’re home alone, a terrorist blowing up the bus you’re on. Meanwhile, it underestimates what appears to be a distant threat but is actually very likely: the steady accumulation of fat from eating unhealthy food, the gradual decay of your muscles from sitting at a desk, the slow creep of clutter when you fail to tidy up.</p>\n\t\t</div>"
+    }
+  ],
+  "images": [
+    {
+      "source_file": "OEBPS/images/Revised_dots.jpg",
+      "kind": "ornament"
+    }
+  ]
+}
