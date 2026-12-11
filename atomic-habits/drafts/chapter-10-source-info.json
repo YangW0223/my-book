@@ -1,0 +1,18 @@
+{
+  "id": "chapter-10",
+  "sourceBook": "Atomic Habits",
+  "epubSha256": "8b5ed5c8f8c8bbacb5261678b6106239fe2f2cef8a69f9b29f7298d8dc1a0c16",
+  "chapter": "OEBPS/xhtml/19_10_How_to_Find_and_Fi.xhtml",
+  "sourceNotes": "OEBPS/xhtml/40_Notes.xhtml",
+  "sourceNotesIndexRange": [
+    143,
+    150
+  ],
+  "footnote": "OEBPS/xhtml/56_Footnote.xhtml",
+  "bodyBlockCount": 93,
+  "noteBlockCount": 8,
+  "footnoteBlockCount": 1,
+  "blockIdConventions": "b1-001..b1-093, n1-001..n8-001, f1-001",
+  "sourceBodySha256": "70f5e5c47debf3d5d2e18dc7a7d2e92474efa54156cd7d2123a87e58331fdcfb",
+  "status": "draft; official source XHTML mapping is in downloadable work package rather than this repository draft"
+}
