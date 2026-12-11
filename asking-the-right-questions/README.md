@@ -2,7 +2,7 @@
 
 作者：M. Neil Browne、Stuart M. Keeley。英文副标题：*A Guide to Critical Thinking*。
 
-> **状态：序言自检草稿已移入 `drafts/`，正等待独立审校；正式译文与正式发布尚未开始，正文第 1–12 章已有未审校草稿，其余 2 章尚未翻译。** 这是根据本次上传的英文 PDF 建立的翻译工作目录，不是已发布的中文译本。中文书名与下列章节工作译名供本项目使用，章节标题在逐章对校后定稿。
+> **状态：序言自检草稿已移入 `drafts/`，正等待独立审校；正式译文与正式发布尚未开始，正文第 1–13 章已有未审校草稿，其余第 14 章尚未翻译。** 这是根据本次上传的英文 PDF 建立的翻译工作目录，不是已发布的中文译本。中文书名与下列章节工作译名供本项目使用，章节标题在逐章对校后定稿。
 
 ## 英文版本与来源核验
 
@@ -32,7 +32,7 @@
 | 第 10 章 | ARE THERE RIVAL CAUSES? | 是否存在其他可能的原因？ | 84–93 | 草稿完成，未审校 |
 | 第 11 章 | ARE THE STATISTICS DECEPTIVE? | 统计数据是否具有误导性？ | 94–99 | 草稿完成，未审校 |
 | 第 12 章 | WHAT SIGNIFICANT INFORMATION IS OMITTED? | 遗漏了哪些重要信息？ | 100–106 | 草稿完成，未审校 |
-| 第 13 章 | WHAT REASONABLE CONCLUSIONS ARE POSSIBLE? | 可以得出哪些合理结论？ | 107–112 | 待译 |
+| 第 13 章 | WHAT REASONABLE CONCLUSIONS ARE POSSIBLE? | 可以得出哪些合理结论？ | 107–112 | 草稿完成，未审校 |
 | 第 14 章 | PRACTICE AND REVIEW | 练习与回顾 | 113–118 | 待译 |
 | 结语 | Final Word | 结语 | 119 | 待译 |
 | 文件目录 | Table of Contents | 原文件目录 | 120–124 | 待整理 |
