@@ -64,5 +64,13 @@
   "014_GoldilocksRule.jpg": {
     "path": "assets/chapter-19/figure-15.svg",
     "alt": "图15：随难度增加，动力先上升后下降，峰值附近为恰到好处的区间，较低难度导致无聊，较高难度导致失败。"
+  },
+  "015_MasteryProcess-a.jpg": {
+    "path": "assets/chapter-20/figure-16-a.svg",
+    "alt": "图16上：精通一个习惯。重复次数增加时，自动化程度先快速提高，之后逐渐趋缓，曲线穿过习惯线。"
+  },
+  "015_MasteryProcess-b.jpg": {
+    "path": "assets/chapter-20/figure-16-b.svg",
+    "alt": "图16下：精通一个领域。三个连续上升且逐渐趋缓的技能提升阶段，后一阶段建立在前一阶段之上，各阶段分别穿过对应的虚线。"
   }
 }
