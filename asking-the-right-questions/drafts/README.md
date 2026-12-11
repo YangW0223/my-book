@@ -4,6 +4,8 @@
 
 - [preface.json](./preface.json)：第 8 版序言 PDF 第 1–3 页，29 个来源块，译者三遍自检已完成，**独立审校未进行**。英文来源：[sources/preface.json](../sources/preface.json)；审校记录：[proofreading/preface.md](../proofreading/preface.md)。
 
+- [chapter-1.json](./chapter-1.json)：第 1 章《正确提问的益处》，PDF 第 4–10 页，共 91 个来源块；**仅完成初稿，未进行译者三遍自检或独立审校**。英文来源：[sources/chapter-1.json](../sources/chapter-1.json)；[本章 TODO](../todo/chapter-1.md)。
+
 只有另一审校者／独立代理逐块对照原文、留下身份和范围、具体问题、整改与复核通过结论，以及最终哈希，才允许晋级 [translations/](../translations/README.md)。否则不得制作正式 HTML。
 
 统一准则：[TRANSLATION_STANDARDS.md](../../TRANSLATION_STANDARDS.md)。
