@@ -1,0 +1,498 @@
+{
+  "id": "chapter-19",
+  "sourceBook": "Atomic Habits",
+  "epubSha256": "8b5ed5c8f8c8bbacb5261678b6106239fe2f2cef8a69f9b29f7298d8dc1a0c16",
+  "chapter": "OEBPS/xhtml/31_19_The_Goldilocks_Rul.xhtml",
+  "sourceBodySha256": "9255d08ae4fb2b0ba988713675dc9bb5a2448412986e56bd3cacb9a5ebf57448",
+  "sourceNotes": "OEBPS/xhtml/40_Notes.xhtml",
+  "sourceNotesSha256": "ec4cf734cec35357c31a5597fd70723a84e000e8ce07f27affc0a6157bd18f77",
+  "sourceNotesIndexRange": [
+    251,
+    258
+  ],
+  "footnotes": [
+    {
+      "path": "OEBPS/xhtml/71_Footnote.xhtml",
+      "anchor": "footnote_1",
+      "sha256": "af28cf9d265da77d6bd9bed232460a58417c40f93a4f7a8d4f43c5f907650632",
+      "linear": "no"
+    },
+    {
+      "path": "OEBPS/xhtml/72_Footnote.xhtml",
+      "anchor": "footnote_2",
+      "sha256": "28b44d7171dbae6cc2aff888552d21479782249f131f6a22bef7c6e6a22fd996",
+      "linear": "no"
+    }
+  ],
+  "images": [
+    {
+      "source_file": "OEBPS/images/014_GoldilocksRule.jpg",
+      "sha256": "ee05a0fceff8db93890419e59daea9050b460c4fc86d83d7be9cfdeebf8d1a98",
+      "asset": "assets/chapter-19/figure-15.svg",
+      "localizedSha256": "be9876fc06c82238bc8db74ca7e8cfab64740e4c28962e24828143700df3c50e",
+      "method": "依据原图视觉检查重绘倒U形曲线、纵横轴、最佳难度区间两条竖虚线、斜线阴影与引线，保留相对位置和无数字刻度特征，将全部五个标签翻译为中文。"
+    }
+  ],
+  "bodyBlockCount": 46,
+  "noteBlockCount": 8,
+  "footnoteBlockCount": 2,
+  "sourceBlockMapping": [
+    {
+      "id": "b1-001",
+      "pos": "1",
+      "kind": "chapterNumber",
+      "ids": [
+        "_idParaDest-55",
+        "page_229"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-002",
+      "pos": "2",
+      "kind": "chapterTitle",
+      "ids": [
+        "_idParaDest-56"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-003",
+      "pos": "3",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-004",
+      "pos": "4",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-005",
+      "pos": "5",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-006",
+      "pos": "6",
+      "kind": "p",
+      "ids": [
+        "page_230"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-007",
+      "pos": "7",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-008",
+      "pos": "8",
+      "kind": "p",
+      "ids": [
+        "EndnotePhraseInText226"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-009",
+      "pos": "9",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-010",
+      "pos": "10",
+      "kind": "p",
+      "ids": [
+        "EndnotePhraseInText227"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-011",
+      "pos": "11",
+      "kind": "p",
+      "ids": [
+        "page_231",
+        "EndnotePhraseInText228"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-012",
+      "pos": "12",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-013",
+      "pos": "13",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-014",
+      "pos": "14",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-015",
+      "pos": "15",
+      "kind": "figureTitle",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-016",
+      "pos": "16",
+      "kind": "figureCaption",
+      "ids": [
+        "EndnotePhraseInText229"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-017",
+      "pos": "17",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-018",
+      "pos": "18",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-019",
+      "pos": "19",
+      "kind": "p",
+      "ids": [
+        "page_232",
+        "footnote-030-backlink"
+      ],
+      "hrefs": [
+        "71_Footnote.xhtml#footnote_1"
+      ]
+    },
+    {
+      "id": "b1-020",
+      "pos": "20",
+      "kind": "p",
+      "ids": [
+        "page_233",
+        "EndnotePhraseInText230"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-021",
+      "pos": "21",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-022",
+      "pos": "22",
+      "kind": "h2",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-023",
+      "pos": "23",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-024",
+      "pos": "24",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-025",
+      "pos": "25",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-026",
+      "pos": "26",
+      "kind": "p",
+      "ids": [
+        "page_234"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-027",
+      "pos": "27",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-028",
+      "pos": "28",
+      "kind": "p",
+      "ids": [
+        "EndnotePhraseInText231"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-029",
+      "pos": "29",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-030",
+      "pos": "30",
+      "kind": "p",
+      "ids": [
+        "page_235",
+        "EndnotePhraseInText232",
+        "footnote-029-backlink",
+        "EndnotePhraseInText233"
+      ],
+      "hrefs": [
+        "72_Footnote.xhtml#footnote_2"
+      ]
+    },
+    {
+      "id": "b1-031",
+      "pos": "31",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-032",
+      "pos": "32",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-033",
+      "pos": "33",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-034",
+      "pos": "34",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-035",
+      "pos": "35",
+      "kind": "p",
+      "ids": [
+        "page_236"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-036",
+      "pos": "36",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-037",
+      "pos": "37",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-038",
+      "pos": "38",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-039",
+      "pos": "39",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-040",
+      "pos": "40",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-041",
+      "pos": "41",
+      "kind": "summaryHeading",
+      "ids": [
+        "page_237"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-042",
+      "pos": "42.0",
+      "kind": "li",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-043",
+      "pos": "42.1",
+      "kind": "li",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-044",
+      "pos": "42.2",
+      "kind": "li",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-045",
+      "pos": "42.3",
+      "kind": "li",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-046",
+      "pos": "42.4",
+      "kind": "li",
+      "ids": [
+        "page_238"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "n1-001",
+      "pos": "251",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "31_19_The_Goldilocks_Rul.xhtml#EndnotePhraseInText226"
+      ]
+    },
+    {
+      "id": "n2-001",
+      "pos": "252",
+      "kind": "note",
+      "ids": [
+        "page_296"
+      ],
+      "hrefs": [
+        "31_19_The_Goldilocks_Rul.xhtml#EndnotePhraseInText227"
+      ]
+    },
+    {
+      "id": "n3-001",
+      "pos": "253",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "31_19_The_Goldilocks_Rul.xhtml#EndnotePhraseInText228"
+      ]
+    },
+    {
+      "id": "n4-001",
+      "pos": "254",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "31_19_The_Goldilocks_Rul.xhtml#EndnotePhraseInText229"
+      ]
+    },
+    {
+      "id": "n5-001",
+      "pos": "255",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "31_19_The_Goldilocks_Rul.xhtml#EndnotePhraseInText230"
+      ]
+    },
+    {
+      "id": "n6-001",
+      "pos": "256",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "31_19_The_Goldilocks_Rul.xhtml#EndnotePhraseInText231"
+      ]
+    },
+    {
+      "id": "n7-001",
+      "pos": "257",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "31_19_The_Goldilocks_Rul.xhtml#EndnotePhraseInText232"
+      ]
+    },
+    {
+      "id": "n8-001",
+      "pos": "258",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "31_19_The_Goldilocks_Rul.xhtml#EndnotePhraseInText233",
+        "https://en.wikipedia.org/wiki/Matching_law"
+      ]
+    },
+    {
+      "id": "f1-001",
+      "pos": "0.0",
+      "kind": "foot",
+      "ids": [],
+      "hrefs": [
+        "31_19_The_Goldilocks_Rul.xhtml#footnote-030-backlink"
+      ]
+    },
+    {
+      "id": "f2-001",
+      "pos": "0.0",
+      "kind": "foot",
+      "ids": [],
+      "hrefs": [
+        "31_19_The_Goldilocks_Rul.xhtml#footnote-029-backlink"
+      ]
+    }
+  ],
+  "status": "draft; source positions are 0-based XHTML body-child indices; figureCaption points to caption p inside figure."
+}
