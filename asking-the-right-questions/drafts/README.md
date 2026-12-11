@@ -6,6 +6,8 @@
 
 - [chapter-1.json](./chapter-1.json)：第 1 章《正确提问的益处》，PDF 第 4–10 页，共 91 个来源块；**仅完成初稿，未进行译者三遍自检或独立审校**。英文来源：[sources/chapter-1.json](../sources/chapter-1.json)；[本章 TODO](../todo/chapter-1.md)。
 
+- [chapter-2.json](./chapter-2.json)：第 2 章《争议问题与结论是什么？》，PDF 第 11–17 页，80 个来源块，**只有初译草稿，尚未审校**。英文来源：[sources/chapter-2.json](../sources/chapter-2.json)；[TODO](../todo/chapter-2.md)。
+
 只有另一审校者／独立代理逐块对照原文、留下身份和范围、具体问题、整改与复核通过结论，以及最终哈希，才允许晋级 [translations/](../translations/README.md)。否则不得制作正式 HTML。
 
 统一准则：[TRANSLATION_STANDARDS.md](../../TRANSLATION_STANDARDS.md)。

@@ -2,7 +2,7 @@
 
 作者：M. Neil Browne、Stuart M. Keeley。英文副标题：*A Guide to Critical Thinking*。
 
-> **状态：序言自检草稿已移入 `drafts/`，正等待独立审校；正式译文与正式发布尚未开始，正文第 1 章草稿已提交但未审校，其余 13 章尚未翻译。** 这是根据本次上传的英文 PDF 建立的翻译工作目录，不是已发布的中文译本。中文书名与下列章节工作译名供本项目使用，章节标题在逐章对校后定稿。
+> **状态：序言自检草稿已移入 `drafts/`，正等待独立审校；正式译文与正式发布尚未开始，正文第 1–2 章已有草稿但未审校，其余 12 章尚未翻译。** 这是根据本次上传的英文 PDF 建立的翻译工作目录，不是已发布的中文译本。中文书名与下列章节工作译名供本项目使用，章节标题在逐章对校后定稿。
 
 ## 英文版本与来源核验
 
@@ -21,7 +21,7 @@
 | --- | --- | --- | --- | --- |
 | 序言 | Preface | 序言 | 1–3 | 草稿待独立审校（已完成三遍自检） |
 | 第 1 章 | THE BENEFIT OF ASKING THE RIGHT QUESTIONS | 正确提问的益处 | 4–10 | 草稿完成，未审校 |
-| 第 2 章 | WHAT ARE THE ISSUE AND THE CONCLUSION? | 争议问题与结论是什么？ | 11–17 | 待译 |
+| 第 2 章 | WHAT ARE THE ISSUE AND THE CONCLUSION? | 争议问题与结论是什么？ | 11–17 | 草稿完成，未审校 |
 | 第 3 章 | WHAT ARE THE REASONS? | 理由是什么？ | 18–24 | 待译 |
 | 第 4 章 | WHAT WORDS OR PHRASES ARE AMBIGUOUS? | 哪些词语或短语含义不清？ | 25–33 | 待译 |
 | 第 5 章 | WHAT ARE THE VALUE CONFLICTS AND ASSUMPTIONS? | 有哪些价值观冲突与假设？ | 34–43 | 待译 |

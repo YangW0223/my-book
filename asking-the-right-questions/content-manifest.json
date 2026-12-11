@@ -63,8 +63,14 @@
         11,
         17
       ],
-      "status": "not_started",
-      "filename": "chapter-2.html"
+      "status": "draft",
+      "filename": "chapter-2.html",
+      "sourcePath": "sources/chapter-2.json",
+      "draftPath": "drafts/chapter-2.json",
+      "sourceBlockCount": 80,
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started",
+      "note": "Complete initial translation draft, PDF pages 11–17; original indicator-word list seems missing at pages 13–14; no review or publication."
     },
     {
       "id": "chapter-3",
@@ -293,5 +299,5 @@
     }
   ],
   "lastPlanningAudit": "2026-12-11 (source PDF metadata and table of contents reviewed; full page-level proofing not completed)",
-  "lastContentProgressAudit": "2026-12-11 (chapter-1 initial draft, no review)"
+  "lastContentProgressAudit": "2026-12-11 (chapter 2 draft)"
 }
