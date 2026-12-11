@@ -36,6 +36,18 @@
       "accent": "sage",
       "status": "ready",
       "statusLabel": "全书已译"
+    },
+    {
+      "id": "asking-the-right-questions",
+      "title": "学会提问（第 8 版）",
+      "originalTitle": "Asking the Right Questions: A Guide to Critical Thinking (8th Edition)",
+      "author": "M. Neil Browne · Stuart M. Keeley",
+      "description": "借助一组关键问题识别论证、假设与证据，学习独立判断和批判性思维。",
+      "directory": "asking-the-right-questions",
+      "kind": "book",
+      "status": "preparing",
+      "statusLabel": "待译 · 第 8 版",
+      "accent": "blue"
     }
   ]
 }

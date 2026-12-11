@@ -12,6 +12,7 @@
 | --- | --- | --- |
 | 《谈话的力量》 · Alan Garner | 作者序言与 13 章完整译文 | [全书目录](./conversationally-speaking/index.html) |
 | 《原子习惯》 · James Clear | 导言与部分章节已发布，持续翻译；实际范围见目录 | [全书目录](./atomic-habits/index.html) |
+| 《学会提问》（第 8 版） · M. Neil Browne / Stuart M. Keeley | 新书信息已初始化，尚未开始翻译 | [翻译计划与章节映射](./asking-the-right-questions/README.md) |
 | 马克思主义哲学 | 知识专题整理中，尚未接入阅读页面 | [现有整理说明](./marxist-philosophy/README.md) |
 
 ## 阅读计划
