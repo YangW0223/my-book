@@ -1,0 +1,120 @@
+{
+  "id": "appendix-resources",
+  "kind": "supplement",
+  "label": "附录",
+  "title": "延伸阅读与应用资源",
+  "files": [
+    "OEBPS/xhtml/35_What_Should_You_Read_.xhtml",
+    "OEBPS/xhtml/37_How_to_Apply_These_Id.xhtml",
+    "OEBPS/xhtml/38_How_to_Apply_These_Id.xhtml"
+  ],
+  "blocks": [
+    {
+      "id": "b1-001",
+      "tag": "h2",
+      "css_class": "x03-Chapter-Title-BRK",
+      "source_file": "OEBPS/xhtml/35_What_Should_You_Read_.xhtml",
+      "html": "What Should You Read Next?",
+      "text": "What Should You Read Next?"
+    },
+    {
+      "id": "b1-002",
+      "tag": "p",
+      "css_class": "x03-CO-Body-Text",
+      "source_file": "OEBPS/xhtml/35_What_Should_You_Read_.xhtml",
+      "html": "T<span>HANK YOU SO </span>much for taking the time to read this book. It has been a pleasure sharing my work with you. If you are looking for something to read next, allow me to offer a suggestion.",
+      "text": "THANK YOU SO much for taking the time to read this book. It has been a pleasure sharing my work with you. If you are looking for something to read next, allow me to offer a suggestion."
+    },
+    {
+      "id": "b1-003",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/35_What_Should_You_Read_.xhtml",
+      "html": "If you enjoyed <i>Atomic Habits</i>, then you may like my other writing as well. My latest articles are sent out in my free weekly newsletter. Subscribers are also the first to hear about my newest books and projects. Finally, in addition to my own work, each year I send out a reading list of my favorite books from other authors on a wide range of subjects.",
+      "text": "If you enjoyed Atomic Habits, then you may like my other writing as well. My latest articles are sent out in my free weekly newsletter. Subscribers are also the first to hear about my newest books and projects. Finally, in addition to my own work, each year I send out a reading list of my favorite books from other authors on a wide range of subjects."
+    },
+    {
+      "id": "b1-004",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/35_What_Should_You_Read_.xhtml",
+      "html": "You can sign up at:",
+      "text": "You can sign up at:"
+    },
+    {
+      "id": "b1-005",
+      "tag": "p",
+      "css_class": "x04-Body-Text",
+      "source_file": "OEBPS/xhtml/35_What_Should_You_Read_.xhtml",
+      "html": "<a href=\"https://jamesclear.com/newsletter\">jamesclear.com/newsletter</a>",
+      "text": "jamesclear.com/newsletter"
+    },
+    {
+      "id": "b2-001",
+      "tag": "h2",
+      "css_class": "x03-Chapter-Title-BRK",
+      "source_file": "OEBPS/xhtml/37_How_to_Apply_These_Id.xhtml",
+      "html": "How to Apply These Ideas to Business",
+      "text": "How to Apply These Ideas to Business"
+    },
+    {
+      "id": "b2-002",
+      "tag": "p",
+      "css_class": "x03-CO-Body-Text",
+      "source_file": "OEBPS/xhtml/37_How_to_Apply_These_Id.xhtml",
+      "html": "O<span>VER THE YEARS</span>, I’ve spoken at Fortune 500 companies and growing start-ups about how to apply the science of small habits to run more effective businesses and build better products. I’ve compiled many of the most practical strategies into a short bonus chapter. I think you’ll find it to be an incredibly useful addition to the main ideas mentioned in <i>Atomic Habits</i>.",
+      "text": "OVER THE YEARS, I’ve spoken at Fortune 500 companies and growing start-ups about how to apply the science of small habits to run more effective businesses and build better products. I’ve compiled many of the most practical strategies into a short bonus chapter. I think you’ll find it to be an incredibly useful addition to the main ideas mentioned in Atomic Habits."
+    },
+    {
+      "id": "b2-003",
+      "tag": "p",
+      "css_class": "x14-Freestyle-Download",
+      "source_file": "OEBPS/xhtml/37_How_to_Apply_These_Id.xhtml",
+      "html": "You can download this chapter at: <a href=\"http://atomichabits.com/business\">atomichabits.com/business</a>",
+      "text": "You can download this chapter at: atomichabits.com/business"
+    },
+    {
+      "id": "b3-001",
+      "tag": "h2",
+      "css_class": "x03-Chapter-Title-BRK",
+      "source_file": "OEBPS/xhtml/38_How_to_Apply_These_Id.xhtml",
+      "html": "How to Apply These Ideas to Parenting",
+      "text": "How to Apply These Ideas to Parenting"
+    },
+    {
+      "id": "b3-002",
+      "tag": "p",
+      "css_class": "x03-CO-Body-Text",
+      "source_file": "OEBPS/xhtml/38_How_to_Apply_These_Id.xhtml",
+      "html": "O<span>NE OF THE </span>most common questions I hear from readers is something along the lines of, “How can I get my kids to do this stuff?” The ideas in <i>Atomic Habits</i> are intended to apply broadly to all of human behavior (teenagers are humans, too), which means you should find plenty of useful strategies in the main text. That said, parenting does face its own set of challenges. As a bonus chapter, I’ve put together a brief guide on how to apply these ideas specifically to parenting.",
+      "text": "ONE OF THE most common questions I hear from readers is something along the lines of, “How can I get my kids to do this stuff?” The ideas in Atomic Habits are intended to apply broadly to all of human behavior (teenagers are humans, too), which means you should find plenty of useful strategies in the main text. That said, parenting does face its own set of challenges. As a bonus chapter, I’ve put together a brief guide on how to apply these ideas specifically to parenting."
+    },
+    {
+      "id": "b3-003",
+      "tag": "p",
+      "css_class": "x14-Freestyle-Download",
+      "source_file": "OEBPS/xhtml/38_How_to_Apply_These_Id.xhtml",
+      "html": "You can download this chapter at: <a href=\"http://atomichabits.com/parenting\">atomichabits.com/parenting</a>",
+      "text": "You can download this chapter at: atomichabits.com/parenting"
+    }
+  ],
+  "body": [
+    {
+      "source_file": "OEBPS/xhtml/35_What_Should_You_Read_.xhtml",
+      "html": "<body id=\"x9780735211308_EPUB-33\" lang=\"en-US\">\n\t\t<div class=\"w100\">\n\t\t\t<img alt=\"\" class=\"w100\" src=\"../images/Revised_dots.jpg\">\n\t\t</div>\n\t\t<h2 class=\"x03-Chapter-Title-BRK\" id=\"_idParaDest-62\" data-block-id=\"b1-001\"><span id=\"page_257\" role=\"doc-pagebreak\" title=\"257\" data-epub-type=\"pagebreak\"></span>What Should You Read Next?</h2>\n\t\t<p class=\"x03-CO-Body-Text\" data-block-id=\"b1-002\">T<span class=\"RunIn\">HANK YOU SO </span>much for taking the time to read this book. It has been a pleasure sharing my work with you. If you are looking for something to read next, allow me to offer a suggestion.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-003\">If you enjoyed <i>Atomic Habits</i>, then you may like my other writing as well. My latest articles are sent out in my free weekly newsletter. Subscribers are also the first to hear about my newest books and projects. Finally, in addition to my own work, each year I send out a reading list of my favorite books from other authors on a wide range of subjects.</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-004\">You can sign up at:</p>\n\t\t<p class=\"x04-Body-Text\" data-block-id=\"b1-005\"><a href=\"https://jamesclear.com/newsletter\">jamesclear.com/newsletter</a><span id=\"page_258\" role=\"doc-pagebreak\" title=\"258\" data-epub-type=\"pagebreak\"></span></p>\n\t</body>\n"
+    },
+    {
+      "source_file": "OEBPS/xhtml/37_How_to_Apply_These_Id.xhtml",
+      "html": "<body id=\"x9780735211308_EPUB-35\" lang=\"en-US\">\n\t\t<h2 class=\"x03-Chapter-Title-BRK\" id=\"_idParaDest-64\" data-block-id=\"b2-001\"><span id=\"page_265\" role=\"doc-pagebreak\" title=\"265\" data-epub-type=\"pagebreak\"></span>How to Apply These Ideas to Business</h2>\n\t\t<p class=\"x03-CO-Body-Text\" data-block-id=\"b2-002\">O<span class=\"RunIn\">VER THE YEARS</span>, I’ve spoken at Fortune 500 companies and growing start-ups about how to apply the science of small habits to run more effective businesses and build better products. I’ve compiled many of the most practical strategies into a short bonus chapter. I think you’ll find it to be an incredibly useful addition to the main ideas mentioned in <i>Atomic Habits</i>.</p>\n\t\t<p class=\"x14-Freestyle-Download\" data-block-id=\"b2-003\">You can download this chapter at: <a href=\"http://atomichabits.com/business\">atomichabits.com/<span id=\"page_266\" role=\"doc-pagebreak\" title=\"266\" data-epub-type=\"pagebreak\"></span>business</a></p>\n\t</body>\n"
+    },
+    {
+      "source_file": "OEBPS/xhtml/38_How_to_Apply_These_Id.xhtml",
+      "html": "<body id=\"x9780735211308_EPUB-36\" lang=\"en-US\">\n\t\t<div class=\"w100\">\n\t\t\t<img alt=\"\" class=\"w100\" src=\"../images/Revised_dots.jpg\">\n\t\t</div>\n\t\t<h2 class=\"x03-Chapter-Title-BRK\" id=\"_idParaDest-65\" data-block-id=\"b3-001\"><span id=\"page_267\" role=\"doc-pagebreak\" title=\"267\" data-epub-type=\"pagebreak\"></span>How to Apply These Ideas to Parenting</h2>\n\t\t<p class=\"x03-CO-Body-Text\" data-block-id=\"b3-002\">O<span class=\"RunIn\">NE OF THE </span>most common questions I hear from readers is something along the lines of, “How can I get my kids to do this stuff?” The ideas in <i>Atomic Habits</i> are intended to apply broadly to all of human behavior (teenagers are humans, too), which means you should find plenty of useful strategies in the main text. That said, parenting does face its own set of challenges. As a bonus chapter, I’ve put together a brief guide on how to apply these ideas specifically to parenting.</p>\n\t\t<p class=\"x14-Freestyle-Download\" data-block-id=\"b3-003\">You can download this chapter at: <a href=\"http://atomichabits.com/parenting\">atomichabits.com/<span id=\"page_268\" role=\"doc-pagebreak\" title=\"268\" data-epub-type=\"pagebreak\"></span>parenting</a></p>\n\t</body>\n"
+    }
+  ],
+  "endnotes": [],
+  "footnotes": [],
+  "images": [
+    "OEBPS/images/Revised_dots.jpg"
+  ]
+}
