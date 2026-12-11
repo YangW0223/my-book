@@ -52,5 +52,9 @@
   "011_AutomaticityCurve.jpg": {
     "path": "assets/chapter-11/figure-12.svg",
     "alt": "图12 每天步行十分钟的原始散点学习曲线，横轴为第10至100天，自动化程度先升高后趋于稳定"
+  },
+  "Fig12_071218.jpg": {
+    "path": "assets/chapter-12/figure-13.svg",
+    "alt": "图13：欧亚大陆主要为东西走向，美洲和非洲主要为南北走向"
   }
 }
