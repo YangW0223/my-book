@@ -31,5 +31,5 @@
 | `OEBPS/xhtml/33_Conclusion_The_Secret.xhtml` | `2e27e2089d30e31ca525e0673168ab7555cf2c3abb7e4c2f16d6b87a11c9c598` |
 | `OEBPS/xhtml/76_Footnote.xhtml` | `3b77c457b92415833acb1ad1b4d397d54bb6c6866d5de355daddf3a7ed111a5c` |
 | `OEBPS/xhtml/40_Notes.xhtml` | `ec4cf734cec35357c31a5597fd70723a84e000e8ce07f27affc0a6157bd18f77` |
-| `sources/conclusion.json` | `4c8c50c80b5d3b9a53cc52987af170adee1cc45c740fcc89c3399da007f85fd7` |
+| `sources/conclusion.json` | `457c6b66c9c0028798248d49e823b7225fbf8c46f7e3905d3f305566d269e9b0` |
 | `translations/conclusion.json` | `07454312a58ba30a886318a7887f852ededf3b003f9c5ca5f58eb669c8246b75` |

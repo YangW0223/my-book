@@ -72,5 +72,17 @@
   "015_MasteryProcess-b.jpg": {
     "path": "assets/chapter-20/figure-16-b.svg",
     "alt": "图16下：精通一个领域。三个连续上升且逐渐趋缓的技能提升阶段，后一阶段建立在前一阶段之上，各阶段分别穿过对应的虚线。"
+  },
+  "Avery_logo.jpg": {
+    "path": "assets/original/Avery_logo.jpg",
+    "alt": "Avery 出版品牌标志"
+  },
+  "penguin-logo-for-copyright.jpg": {
+    "path": "assets/original/penguin-logo-for-copyright.jpg",
+    "alt": "企鹅出版标志"
+  },
+  "next-reads_logo.jpg": {
+    "path": "assets/original/next-reads_logo.jpg",
+    "alt": "企鹅兰登书屋 · 企鹅出版集团"
   }
 }

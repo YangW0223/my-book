@@ -339,7 +339,7 @@
       "kind": "conclusion",
       "label": "结语",
       "title": "持久成果的秘密",
-      "status": "planned",
+      "status": "published",
       "filename": "conclusion.html",
       "sourceFiles": [
         "OEBPS/xhtml/33_Conclusion_The_Secret.xhtml"
@@ -352,9 +352,10 @@
       "kind": "supplement",
       "label": "附录",
       "title": "四大法则的补充心得",
-      "status": "planned",
+      "status": "published",
       "filename": "appendix-lessons.html",
       "sourceFiles": [
+        "OEBPS/xhtml/34_Appendix.xhtml",
         "OEBPS/xhtml/36_Little_Lessons_from_t.xhtml"
       ],
       "sourceImages": [
@@ -367,7 +368,7 @@
       "kind": "supplement",
       "label": "附录",
       "title": "延伸阅读与应用资源",
-      "status": "planned",
+      "status": "published",
       "filename": "appendix-resources.html",
       "sourceFiles": [
         "OEBPS/xhtml/35_What_Should_You_Read_.xhtml",
@@ -384,7 +385,7 @@
       "kind": "supplement",
       "label": "致谢",
       "title": "致谢",
-      "status": "planned",
+      "status": "published",
       "filename": "acknowledgments.html",
       "sourceFiles": [
         "OEBPS/xhtml/39_Acknowledgments.xhtml"
@@ -397,7 +398,7 @@
       "kind": "supplement",
       "label": "原书说明",
       "title": "注释与参考资料说明",
-      "status": "planned",
+      "status": "published",
       "filename": "source-notes.html",
       "sourceFiles": [
         "OEBPS/xhtml/40_Notes.xhtml"
@@ -410,7 +411,7 @@
       "kind": "supplement",
       "label": "索引",
       "title": "原书索引",
-      "status": "planned",
+      "status": "published",
       "filename": "subject-index.html",
       "sourceFiles": [
         "OEBPS/xhtml/41_Index.xhtml"
@@ -423,14 +424,16 @@
       "kind": "supplement",
       "label": "书前资料",
       "title": "书名、版权与题记",
-      "status": "planned",
+      "status": "published",
       "filename": "front-matter.html",
       "sourceFiles": [
+        "OEBPS/xhtml/01_Cover.xhtml",
         "OEBPS/xhtml/02_Title_Page.xhtml",
         "OEBPS/xhtml/03_Copyright.xhtml",
         "OEBPS/xhtml/04_Epigraph.xhtml"
       ],
       "sourceImages": [
+        "OEBPS/images/9780735211308_cover.jpg",
         "OEBPS/images/9780735211308_title_page.jpg",
         "OEBPS/images/Avery_logo.jpg",
         "OEBPS/images/penguin-logo-for-copyright.jpg"
@@ -442,7 +445,7 @@
       "kind": "supplement",
       "label": "书后资料",
       "title": "作者介绍与出版方说明",
-      "status": "planned",
+      "status": "published",
       "filename": "about-author.html",
       "sourceFiles": [
         "OEBPS/xhtml/77_About_the_Author.xhtml",

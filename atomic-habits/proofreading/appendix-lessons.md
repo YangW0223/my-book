@@ -35,5 +35,5 @@
 | `OEBPS/xhtml/36_Little_Lessons_from_t.xhtml` | `cd72b839f866c8e281d2d43da4db3832086132aaabb621013b8f9182fe42b754` |
 | `OEBPS/xhtml/40_Notes.xhtml` | `ec4cf734cec35357c31a5597fd70723a84e000e8ce07f27affc0a6157bd18f77` |
 | `OEBPS/images/Revised_dots.jpg` | `65ee29ebabf247a070415ee042f78efde20c68ab1d31f7320c3dd3226395675f` |
-| `sources/appendix-lessons.json` | `d0dc9f139f6526c9534c14088c38a369a1f7386fe7240ae644546f14768626c8` |
+| `sources/appendix-lessons.json` | `539c9c40140cfa8497ecf70a709d8f189af827bd20175462a5995b96105c8027` |
 | `translations/appendix-lessons.json` | `8b40ec27e8714d4d507c2de0c35fb62b813ec3f0af1e9e2363e11aefed2505fe` |

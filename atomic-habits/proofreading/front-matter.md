@@ -33,5 +33,5 @@
 | `OEBPS/images/9780735211308_title_page.jpg` | `95b43454cb32dceec1d7456d69b5fffd5c632005a04dd9dbcba9e358e2ef5370` |
 | `OEBPS/images/Avery_logo.jpg` | `5676325ed8067d445766bef0ee44c31e5c6f295035690abe8c62fb9fe582fa14` |
 | `OEBPS/images/penguin-logo-for-copyright.jpg` | `24af1e64dbd74a847beed868e6540b17f35b61db6d3b843b1fa4afeea7d98da3` |
-| `sources/front-matter.json` | `b1f757ccc886c6c4687dc7789b22e9cd4278de4cbbbf115b9b07eb80b48deaa9` |
+| `sources/front-matter.json` | `83f7e6363ae03790faf60a1b0c36981b89e6b9211f9f7320b271a40f60e09b24` |
 | `translations/front-matter.json` | `bd361b486f06ec5c52237740503468e4880a114122955aa9b9603bc76d39c520` |

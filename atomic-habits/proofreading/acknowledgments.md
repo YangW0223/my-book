@@ -28,5 +28,5 @@
 | --- | --- |
 | 用户提供的英文 EPUB | `8b5ed5c8f8c8bbacb5261678b6106239fe2f2cef8a69f9b29f7298d8dc1a0c16` |
 | `OEBPS/xhtml/39_Acknowledgments.xhtml` | `e3e1b4dd1a43d8ba9325a22c774da4a61fa4f16b22b781c212f611c469935af8` |
-| `sources/acknowledgments.json` | `09f85d7fe5701f5343a04b960003747e2fcadf733d37971193267bdd099966ad` |
+| `sources/acknowledgments.json` | `aaf11d066e854744366761f02bc5c9d59584f37bc16f1ed2560f87a8ec4e6efb` |
 | `translations/acknowledgments.json` | `e37f413f9c1f7de808cd18d99fdeeee0dd5cedca5c13baee3043826240076999` |

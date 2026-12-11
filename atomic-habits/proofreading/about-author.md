@@ -28,5 +28,5 @@
 | `OEBPS/xhtml/77_About_the_Author.xhtml` | `490413727b42f4af77d421ba5f455286002380350fd76e5fe37cf13c63ab0d87` |
 | `OEBPS/xhtml/next-reads.xhtml` | `4ad5b10914d8af2365fde19495bf23fa9a12a232aca07503113522d5d2901bc9` |
 | `OEBPS/images/next-reads_logo.jpg` | `e995ae54799d1bd8771537967fc4b97530b504c585791f59455ee1eaea09b5d7` |
-| `sources/about-author.json` | `dbf72f67b1e66d53640c43e62fe56fe01615be82a4d2ec4fc3495416eef83c97` |
+| `sources/about-author.json` | `0fcc5dc6c8f33ec98b4cbad478e07f0e25caac959e8a9e3146bf6a49826f34bd` |
 | `translations/about-author.json` | `cc9c161727e7f986425deeabb71d99c8b671878e07317df56238b2689f1a8560` |

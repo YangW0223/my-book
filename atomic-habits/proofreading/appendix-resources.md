@@ -31,5 +31,5 @@
 | `OEBPS/xhtml/37_How_to_Apply_These_Id.xhtml` | `1d41a7a269e5c92f463d472b80590911f5171118f12ff00ebb2f25e867950a14` |
 | `OEBPS/xhtml/38_How_to_Apply_These_Id.xhtml` | `3bc7ff40c4d2ecc943350d9ae5de9389cefbf8e73176a16e5daf4c9e92ef56e0` |
 | `OEBPS/images/Revised_dots.jpg` | `65ee29ebabf247a070415ee042f78efde20c68ab1d31f7320c3dd3226395675f` |
-| `sources/appendix-resources.json` | `17af2188a538ee647b31c30f8145a5edf1a452f60e4c24a9eecfba55564868ce` |
+| `sources/appendix-resources.json` | `02f2a8abc3226955ea67f54cef457b1d32c8db24a08eb160caef70d515fe6ea0` |
 | `translations/appendix-resources.json` | `a1fd0ff455c51b2ee5bf831411921a15eec0eb61019af726cb35b24dc6370714` |
