@@ -26,6 +26,8 @@
 
 - [chapter-11.json](./chapter-11.json)：第 11 章《统计数据是否具有误导性？》，PDF 第 94–99 页，84 个来源块；**未经审校初译草稿**。[来源](../sources/chapter-11.json) · [TODO](../todo/chapter-11.md)。
 
+- [chapter-12.json](./chapter-12.json)：第 12 章《遗漏了哪些重要信息？》，PDF 第 100–106 页，98 个来源块；**未经审校初译草稿**。[来源](../sources/chapter-12.json) · [TODO](../todo/chapter-12.md)。
+
 只有另一审校者／独立代理逐块对照原文、留下身份和范围、具体问题、整改与复核通过结论，以及最终哈希，才允许晋级 [translations/](../translations/README.md)。否则不得制作正式 HTML。
 
 统一准则：[TRANSLATION_STANDARDS.md](../../TRANSLATION_STANDARDS.md)。
