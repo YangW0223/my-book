@@ -60,5 +60,9 @@
   "013_DecisiveMomentsTree.jpg": {
     "path": "assets/chapter-13/figure-14.svg",
     "alt": "图14：每次选择都产生新的分支，连续选择使一天走向不同结果"
+  },
+  "014_GoldilocksRule.jpg": {
+    "path": "assets/chapter-19/figure-15.svg",
+    "alt": "图15：随难度增加，动力先上升后下降，峰值附近为恰到好处的区间，较低难度导致无聊，较高难度导致失败。"
   }
 }
