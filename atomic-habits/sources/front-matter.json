@@ -1,0 +1,251 @@
+{
+  "id": "front-matter",
+  "kind": "supplement",
+  "label": "书前资料",
+  "title": "书名、版权与题记",
+  "files": [
+    "OEBPS/xhtml/01_Cover.xhtml",
+    "OEBPS/xhtml/02_Title_Page.xhtml",
+    "OEBPS/xhtml/03_Copyright.xhtml",
+    "OEBPS/xhtml/04_Epigraph.xhtml"
+  ],
+  "blocks": [
+    {
+      "id": "b0-001",
+      "tag": "p",
+      "css_class": "",
+      "source_file": "OEBPS/xhtml/01_Cover.xhtml",
+      "source_image": "OEBPS/images/9780735211308_cover.jpg",
+      "html": "Tiny Changes, Remarkable Results",
+      "text": "Tiny Changes, Remarkable Results"
+    },
+    {
+      "id": "b0-002",
+      "tag": "p",
+      "css_class": "book-title-name",
+      "source_file": "OEBPS/xhtml/01_Cover.xhtml",
+      "source_image": "OEBPS/images/9780735211308_cover.jpg",
+      "html": "Atomic Habits",
+      "text": "Atomic Habits"
+    },
+    {
+      "id": "b0-003",
+      "tag": "p",
+      "css_class": "",
+      "source_file": "OEBPS/xhtml/01_Cover.xhtml",
+      "source_image": "OEBPS/images/9780735211308_cover.jpg",
+      "html": "An Easy &amp; Proven Way to Build Good Habits &amp; Break Bad Ones",
+      "text": "An Easy & Proven Way to Build Good Habits & Break Bad Ones"
+    },
+    {
+      "id": "b0-004",
+      "tag": "p",
+      "css_class": "",
+      "source_file": "OEBPS/xhtml/01_Cover.xhtml",
+      "source_image": "OEBPS/images/9780735211308_cover.jpg",
+      "html": "James Clear",
+      "text": "James Clear"
+    },
+    {
+      "id": "b1-001",
+      "tag": "p",
+      "css_class": "",
+      "source_file": "OEBPS/xhtml/02_Title_Page.xhtml",
+      "source_image": "OEBPS/images/9780735211308_title_page.jpg",
+      "html": "Tiny Changes, Remarkable Results",
+      "text": "Tiny Changes, Remarkable Results"
+    },
+    {
+      "id": "b1-002",
+      "tag": "p",
+      "css_class": "book-title-name",
+      "source_file": "OEBPS/xhtml/02_Title_Page.xhtml",
+      "source_image": "OEBPS/images/9780735211308_title_page.jpg",
+      "html": "Atomic Habits",
+      "text": "Atomic Habits"
+    },
+    {
+      "id": "b1-003",
+      "tag": "p",
+      "css_class": "",
+      "source_file": "OEBPS/xhtml/02_Title_Page.xhtml",
+      "source_image": "OEBPS/images/9780735211308_title_page.jpg",
+      "html": "An Easy &amp; Proven Way to Build Good Habits &amp; Break Bad Ones",
+      "text": "An Easy & Proven Way to Build Good Habits & Break Bad Ones"
+    },
+    {
+      "id": "b1-004",
+      "tag": "p",
+      "css_class": "",
+      "source_file": "OEBPS/xhtml/02_Title_Page.xhtml",
+      "source_image": "OEBPS/images/9780735211308_title_page.jpg",
+      "html": "James Clear",
+      "text": "James Clear"
+    },
+    {
+      "id": "b1-005",
+      "tag": "p",
+      "css_class": "",
+      "source_file": "OEBPS/xhtml/02_Title_Page.xhtml",
+      "source_image": "OEBPS/images/9780735211308_title_page.jpg",
+      "html": "Avery",
+      "text": "Avery"
+    },
+    {
+      "id": "b1-006",
+      "tag": "p",
+      "css_class": "",
+      "source_file": "OEBPS/xhtml/02_Title_Page.xhtml",
+      "source_image": "OEBPS/images/9780735211308_title_page.jpg",
+      "html": "an imprint of Penguin Random House",
+      "text": "an imprint of Penguin Random House"
+    },
+    {
+      "id": "b1-007",
+      "tag": "p",
+      "css_class": "",
+      "source_file": "OEBPS/xhtml/02_Title_Page.xhtml",
+      "source_image": "OEBPS/images/9780735211308_title_page.jpg",
+      "html": "New York",
+      "text": "New York"
+    },
+    {
+      "id": "b2-001",
+      "tag": "p",
+      "css_class": "x01-FM-Copyright-Text",
+      "source_file": "OEBPS/xhtml/03_Copyright.xhtml",
+      "html": "<span>AN IMPRINT OF </span>P<span>ENGUIN </span>R<span>AND</span><span>OM </span>H<span>OUSE </span>LLC",
+      "text": "AN IMPRINT OF PENGUIN RANDOM HOUSE LLC"
+    },
+    {
+      "id": "b2-002",
+      "tag": "p",
+      "css_class": "x01-FM-Copyright-Text",
+      "source_file": "OEBPS/xhtml/03_Copyright.xhtml",
+      "html": "<a href=\"http://penguinrandomhouse.com\">penguinrandomhouse.com</a>",
+      "text": "penguinrandomhouse.com"
+    },
+    {
+      "id": "b2-003",
+      "tag": "p",
+      "css_class": "x01-FM-Copyright-Text",
+      "source_file": "OEBPS/xhtml/03_Copyright.xhtml",
+      "html": "Copyright © 2018 by James Clear",
+      "text": "Copyright © 2018 by James Clear"
+    },
+    {
+      "id": "b2-004",
+      "tag": "p",
+      "css_class": "x01-FM-Copyright-Text",
+      "source_file": "OEBPS/xhtml/03_Copyright.xhtml",
+      "html": "Penguin supports copyright. Copyright fuels creativity, encourages diverse voices, promotes free speech, and creates a vibrant culture. Thank you for buying an authorized edition of this book and for complying with copyright laws by not reproducing, scanning, or distributing any part of it in any form without permission. You are supporting writers and allowing Penguin to continue to publish books for every reader.",
+      "text": "Penguin supports copyright. Copyright fuels creativity, encourages diverse voices, promotes free speech, and creates a vibrant culture. Thank you for buying an authorized edition of this book and for complying with copyright laws by not reproducing, scanning, or distributing any part of it in any form without permission. You are supporting writers and allowing Penguin to continue to publish books for every reader."
+    },
+    {
+      "id": "b2-005",
+      "tag": "p",
+      "css_class": "x01-FM-Copyright-Text-Space",
+      "source_file": "OEBPS/xhtml/03_Copyright.xhtml",
+      "html": "Ebook ISBN 9780735211308",
+      "text": "Ebook ISBN 9780735211308"
+    },
+    {
+      "id": "b2-006",
+      "tag": "p",
+      "css_class": "x01-FM-Copyright-Permissions",
+      "source_file": "OEBPS/xhtml/03_Copyright.xhtml",
+      "html": "While the author has made every effort to provide accurate Internet addresses at the time of publication, neither the publisher nor the author assumes any responsibility for errors, or for changes that occur after publication. Further, the publisher does not have any control over and does not assume any responsibility for author or third-party websites or their content.",
+      "text": "While the author has made every effort to provide accurate Internet addresses at the time of publication, neither the publisher nor the author assumes any responsibility for errors, or for changes that occur after publication. Further, the publisher does not have any control over and does not assume any responsibility for author or third-party websites or their content."
+    },
+    {
+      "id": "b2-007",
+      "tag": "p",
+      "css_class": "x01-FM-Copyright-Text-Space",
+      "source_file": "OEBPS/xhtml/03_Copyright.xhtml",
+      "html": "btb_ppg_147447967_c0_r6",
+      "text": "btb_ppg_147447967_c0_r6"
+    },
+    {
+      "id": "b3-001",
+      "tag": "p",
+      "css_class": "x14-Free-Style-3-First",
+      "source_file": "OEBPS/xhtml/04_Epigraph.xhtml",
+      "html": "a·tom·ic",
+      "text": "a·tom·ic"
+    },
+    {
+      "id": "b3-002",
+      "tag": "p",
+      "css_class": "x14-Free-Style-2",
+      "source_file": "OEBPS/xhtml/04_Epigraph.xhtml",
+      "html": "<span>əˈ</span>tämik",
+      "text": "əˈtämik"
+    },
+    {
+      "id": "b3-003",
+      "tag": "p",
+      "css_class": "x14-Free-Style-1",
+      "source_file": "OEBPS/xhtml/04_Epigraph.xhtml",
+      "html": "an extremely small amount of a thing; the single irreducible unit of a larger system.",
+      "text": "an extremely small amount of a thing; the single irreducible unit of a larger system."
+    },
+    {
+      "id": "b3-004",
+      "tag": "p",
+      "css_class": "x14-Free-Style-1",
+      "source_file": "OEBPS/xhtml/04_Epigraph.xhtml",
+      "html": "the source of immense energy or power.",
+      "text": "the source of immense energy or power."
+    },
+    {
+      "id": "b3-005",
+      "tag": "p",
+      "css_class": "x14-Free-Style-3",
+      "source_file": "OEBPS/xhtml/04_Epigraph.xhtml",
+      "html": "hab·it",
+      "text": "hab·it"
+    },
+    {
+      "id": "b3-006",
+      "tag": "p",
+      "css_class": "x14-Free-Style-2",
+      "source_file": "OEBPS/xhtml/04_Epigraph.xhtml",
+      "html": "<span>ˈ</span>hab<span>ə</span>t",
+      "text": "ˈhabət"
+    },
+    {
+      "id": "b3-007",
+      "tag": "p",
+      "css_class": "x14-Free-Style-1",
+      "source_file": "OEBPS/xhtml/04_Epigraph.xhtml",
+      "html": "a routine or practice performed regularly; an automatic response to a specific situation.",
+      "text": "a routine or practice performed regularly; an automatic response to a specific situation."
+    }
+  ],
+  "body": [
+    {
+      "source_file": "OEBPS/xhtml/01_Cover.xhtml",
+      "html": "<section class=\"book-title-text\"><h2 id=\"cover-text\">封面</h2><p data-block-id=\"b0-001\">Tiny Changes, Remarkable Results</p><p data-block-id=\"b0-002\" class=\"book-title-name\">Atomic Habits</p><p data-block-id=\"b0-003\">An Easy &amp; Proven Way to Build Good Habits &amp; Break Bad Ones</p><p data-block-id=\"b0-004\">James Clear</p></section>"
+    },
+    {
+      "source_file": "OEBPS/xhtml/02_Title_Page.xhtml",
+      "html": "<section class=\"book-title-text\"><h2 id=\"title-page-text\">书名页</h2><span id=\"x9780735211308_EPUB\"></span><span id=\"_idParaDest-1\"></span><span id=\"page_i\"></span><span id=\"page_ii\"></span><span id=\"page_iii\"></span><p data-block-id=\"b1-001\">Tiny Changes, Remarkable Results</p><p data-block-id=\"b1-002\" class=\"book-title-name\">Atomic Habits</p><p data-block-id=\"b1-003\">An Easy &amp; Proven Way to Build Good Habits &amp; Break Bad Ones</p><p data-block-id=\"b1-004\">James Clear</p><p data-block-id=\"b1-005\">Avery</p><p data-block-id=\"b1-006\">an imprint of Penguin Random House</p><p data-block-id=\"b1-007\">New York</p></section>"
+    },
+    {
+      "source_file": "OEBPS/xhtml/03_Copyright.xhtml",
+      "html": "<div><h2 id=\"copyright-page\">原书版权页</h2><div data-epub-type=\"copyright-page\">\n\t\t\t<span id=\"_idParaDest-2\"></span>\n\t\t\t<p class=\"x01-FM-Copyright-Text\"><span id=\"page_iv\" role=\"doc-pagebreak\" title=\"iv\" data-epub-type=\"pagebreak\"></span><img alt=\"\" class=\"h2em\" src=\"../images/Avery_logo.jpg\"></p>\n\t\t\t<p class=\"x01-FM-Copyright-Text\" data-block-id=\"b2-001\"><span class=\"SCAP\">AN IMPRINT OF </span>P<span class=\"SCAP\">ENGUIN </span>R<span class=\"SCAP\">AND</span><span class=\"SCAP\">OM </span>H<span class=\"SCAP\">OUSE </span>LLC</p>\n\t\t\t<p class=\"x01-FM-Copyright-Text\" data-block-id=\"b2-002\"><a href=\"http://penguinrandomhouse.com\">penguinrandomhouse.com</a></p>\n\t\t\t<p class=\"x01-FM-Copyright-Text\"><img alt=\"\" class=\"h2em\" id=\"image_page_iv_1\" src=\"../images/penguin-logo-for-copyright.jpg\"></p>\n\t\t\t<p class=\"x01-FM-Copyright-Text\" data-block-id=\"b2-003\">Copyright © 2018 by James Clear</p>\n\t\t\t<p class=\"x01-FM-Copyright-Text\" data-block-id=\"b2-004\">Penguin supports copyright. Copyright fuels creativity, encourages diverse voices, promotes free speech, and creates a vibrant culture. Thank you for buying an authorized edition of this book and for complying with copyright laws by not reproducing, scanning, or distributing any part of it in any form without permission. You are supporting writers and allowing Penguin to continue to publish books for every reader.</p>\n\t\t\t<p class=\"x01-FM-Copyright-Text-Space\" data-block-id=\"b2-005\">Ebook ISBN 9780735211308</p>\n\t\t\t<p class=\"x01-FM-Copyright-Permissions\" data-block-id=\"b2-006\">While the author has made every effort to provide accurate Internet addresses at the time of publication, neither the publisher nor the author assumes any responsibility for errors, or for changes that occur after publication. Further, the publisher does not have any control over and does not assume any responsibility for author or third-party websites or their content.</p>\n\t\t\t<p class=\"x01-FM-Copyright-Text-Space\" id=\"release_identifier_line\" data-block-id=\"b2-007\">btb_ppg_147447967_c0_r6</p>\n\t\t</div>\n\t\n</div>"
+    },
+    {
+      "source_file": "OEBPS/xhtml/04_Epigraph.xhtml",
+      "html": "<div><h2 id=\"epigraph\">题记</h2><div role=\"doc-epigraph\">\n\t\t\t<span id=\"_idParaDest-3\"></span>\n\t\t\t<p class=\"x14-Free-Style-3-First\" data-block-id=\"b3-001\"><span id=\"page_v\" role=\"doc-pagebreak\" title=\"v\" data-epub-type=\"pagebreak\"></span>a·tom·ic</p>\n\t\t\t<p class=\"x14-Free-Style-2\" data-block-id=\"b3-002\"><span class=\"FreeFont\">əˈ</span>tämik</p>\n\t\t\t<ol>\n\t\t\t\t<li class=\"x14-Free-Style-1\">\n\t\t\t\t\t<p class=\"x14-Free-Style-1\" data-block-id=\"b3-003\">an extremely small amount of a thing; the single irreducible unit of a larger system.</p>\n\t\t\t\t</li>\n\t\t\t\t<li class=\"x14-Free-Style-1\">\n\t\t\t\t\t<p class=\"x14-Free-Style-1\" data-block-id=\"b3-004\">the source of immense energy or power.</p>\n\t\t\t\t</li>\n\t\t\t</ol>\n\t\t\t<p class=\"x14-Free-Style-3\" data-block-id=\"b3-005\">hab·it</p>\n\t\t\t<p class=\"x14-Free-Style-2\" data-block-id=\"b3-006\"><span class=\"FreeFont\">ˈ</span>hab<span class=\"FreeFont\">ə</span>t</p>\n\t\t\t<ol>\n\t\t\t\t<li class=\"x14-Free-Style-1\">\n\t\t\t\t\t<p class=\"x14-Free-Style-1\" data-block-id=\"b3-007\">a routine or practice performed regularly; an automatic response to a specific <span id=\"page_vi\" role=\"doc-pagebreak\" title=\"vi\" data-epub-type=\"pagebreak\"></span>situation.</p>\n\t\t\t\t</li>\n\t\t\t</ol>\n\t\t</div>\n\t\n</div>"
+    }
+  ],
+  "endnotes": [],
+  "footnotes": [],
+  "images": [
+    "OEBPS/images/9780735211308_cover.jpg",
+    "OEBPS/images/9780735211308_title_page.jpg",
+    "OEBPS/images/Avery_logo.jpg",
+    "OEBPS/images/penguin-logo-for-copyright.jpg"
+  ]
+}
