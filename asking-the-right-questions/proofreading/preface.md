@@ -4,7 +4,7 @@
 - 原书：M. Neil Browne / Stuart M. Keeley, *Asking the Right Questions*, 8th Edition。
 - 来源文件：`Asking the Right Questions A Guide to Critical Thinking 8th Edition (M. Neil Browne, Stuart M. Keeley) (z-library.sk, 1lib.sk, z-lib.sk).pdf`，PDF 第 **1–3** 物理页；整本文件 SHA-256 `9e46a5e5ac8a493aab16c5ae1915fe058e5ce54c292f1da76712b6e178726ee4`。
 - 来源结构：`sources/preface.json`，29 块（第 1 页 12、第 2 页 11、第 3 页 6），SHA-256 `83f7b478a189ad0facadb62c04f4bc8da8e4982adc073c6c396348d45eae0871`。
-- 最终对校译文：`translations/preface.json`，29 块逐 ID 对应，SHA-256 `1558fb8324ca3427625c9eff1aad0199375bea59630cb30b8564e03cd7fb5b84`。
+- 最终对校译文：`translations/preface.json`，29 块逐 ID 对应，SHA-256 `858ec604d56b252ff163f7a3747a69f8b07a7ec1dc3146496adbbf67f6d3a198`。
 - 第 1–3 页均已目视检查：包含正文、四条新版修订说明、致谢名单与署名；无原书插图、图表、练习、脚注或章末答案。
 - **发布边界**：仅完成翻译与本次自检；正式 `preface.html`、目录、全站构建及浏览器测试尚未完成，本篇仍为**待发布**。
 
@@ -26,6 +26,11 @@
 | p2-002 | autonomy, reasonableness, curiosity, commitment | 分别译为“自主、讲理、好奇心和坚持”，不合并含义。 |
 | p3-002 | 原件的 `Asking the Bight Questions` | 经 PDF 第 3 页可视确认，原文保持 Bight，译文用《学会提问》，另存译注。 |
 | p3-003 | `Delware Country Community College` 等校名 | 保留原件英文形式；疑似原版错拼未外部验证，暂不擅自修订。 |
+
+## 最终中文通读后的微调
+
+- `p1-004`：将不够通顺的“可能让本书更好的增补内容”调整为“可能让本书变得更好的增补内容”，不改变语义。
+- `p2-008`：修正“学生都为我们带来了丰富的课堂经验”可能产生的主客体歧义，改写为“我们在各个学习阶段的课堂教学中不断积累经验，并据此调整、发展自己的观点”；重新核对英文 `Our ideas have evolved in response to numerous classroom experiences with students at many different levels`。
 
 ## 检查结论
 - **原文对照、中文通读、修订后复核**：译者已按序言全篇执行，覆盖 29 块。

@@ -45,10 +45,10 @@
 - [ ] 同步 `todo/README.md`、`translation-plan.md`（若进度文字需要更新）、书内 README 和实际 `content-manifest.json` 状态，不得超前勾选。
 
 ## 实际完成记录（执行时填写）
-- **来源版本及本篇哈希**：PDF `9e46a5e5ac8a493aab16c5ae1915fe058e5ce54c292f1da76712b6e178726ee4`；英文 JSON `83f7b478a189ad0facadb62c04f4bc8da8e4982adc073c6c396348d45eae0871`；中文 JSON `1558fb8324ca3427625c9eff1aad0199375bea59630cb30b8564e03cd7fb5b84`。
+- **来源版本及本篇哈希**：PDF `9e46a5e5ac8a493aab16c5ae1915fe058e5ce54c292f1da76712b6e178726ee4`；英文 JSON `83f7b478a189ad0facadb62c04f4bc8da8e4982adc073c6c396348d45eae0871`；中文 JSON `858ec604d56b252ff163f7a3747a69f8b07a7ec1dc3146496adbbf67f6d3a198`。
 - **英中逐块对校**：已逐块核对 PDF 第 1–3 页共 29 块；见 `../proofreading/preface.md`。
 - **中文独立通读**：已连续通读本次中文稿，并回查调整处。
 - **最终复核与独立复核**：已完成译者复核；独立复核未进行。
 - **图表与练习核对**：序言无图表、练习和原注；已在源 PDF 目视核实，记为不适用。
-- **真实 SHA-256、提交 URL/分支**：英文 `83f7b478a189ad0facadb62c04f4bc8da8e4982adc073c6c396348d45eae0871`；中文 `1558fb8324ca3427625c9eff1aad0199375bea59630cb30b8564e03cd7fb5b84`；远端 GitHub 提交见文件历史，尚未正式发布。
+- **真实 SHA-256、提交 URL/分支**：英文 `83f7b478a189ad0facadb62c04f4bc8da8e4982adc073c6c396348d45eae0871`；中文 `858ec604d56b252ff163f7a3747a69f8b07a7ec1dc3146496adbbf67f6d3a198`；远端 GitHub 提交见文件历史，尚未正式发布。
 - **未决问题及来源页码**：如发现问题在此记录；当前未逐页完成内容审校。
