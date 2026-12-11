@@ -1,0 +1,621 @@
+{
+  "id": "chapter-16",
+  "sourceBook": "Atomic Habits",
+  "epubSha256": "8b5ed5c8f8c8bbacb5261678b6106239fe2f2cef8a69f9b29f7298d8dc1a0c16",
+  "chapter": "OEBPS/xhtml/27_16_How_to_Stick_with_.xhtml",
+  "sourceBodySha256": "1fad7c03432053dd17a555c3e29b9d52ef2a27b964e4aaeae449593cce9e2f06",
+  "sourceNotes": "OEBPS/xhtml/40_Notes.xhtml",
+  "sourceNotesSha256": "ec4cf734cec35357c31a5597fd70723a84e000e8ce07f27affc0a6157bd18f77",
+  "sourceNotesIndexRange": [
+    212,
+    220
+  ],
+  "footnotes": [
+    {
+      "path": "OEBPS/xhtml/67_Footnote.xhtml",
+      "anchor": "footnote_1",
+      "sha256": "1d1ae2e8eda948ab406b3386d9bdf5ff529cdc7c918364565d8806d0543fedcb",
+      "linear": "no"
+    }
+  ],
+  "images": [],
+  "bodyBlockCount": 65,
+  "noteBlockCount": 9,
+  "footnoteBlockCount": 1,
+  "sourceBlockMapping": [
+    {
+      "id": "b1-001",
+      "pos": "1",
+      "kind": "chapterNumber",
+      "ids": [
+        "_idParaDest-47",
+        "page_195"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-002",
+      "pos": "2",
+      "kind": "chapterTitle",
+      "ids": [
+        "_idParaDest-48"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-003",
+      "pos": "3",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-004",
+      "pos": "4",
+      "kind": "p",
+      "ids": [
+        "EndnotePhraseInText190"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-005",
+      "pos": "5",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-006",
+      "pos": "6",
+      "kind": "p",
+      "ids": [
+        "page_196"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-007",
+      "pos": "7",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-008",
+      "pos": "8",
+      "kind": "h2",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-009",
+      "pos": "9",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-010",
+      "pos": "10",
+      "kind": "p",
+      "ids": [
+        "EndnotePhraseInText191"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-011",
+      "pos": "11",
+      "kind": "p",
+      "ids": [
+        "page_197"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-012",
+      "pos": "12",
+      "kind": "p",
+      "ids": [
+        "EndnotePhraseInText192"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-013",
+      "pos": "13",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-014",
+      "pos": "14",
+      "kind": "h3",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-015",
+      "pos": "15",
+      "kind": "p",
+      "ids": [
+        "EndnotePhraseInText193",
+        "EndnotePhraseInText194"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-016",
+      "pos": "16",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-017",
+      "pos": "17",
+      "kind": "h3",
+      "ids": [
+        "page_198"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-018",
+      "pos": "18",
+      "kind": "p",
+      "ids": [
+        "EndnotePhraseInText195"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-019",
+      "pos": "19",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-020",
+      "pos": "20",
+      "kind": "h3",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-021",
+      "pos": "21",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-022",
+      "pos": "22",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-023",
+      "pos": "23",
+      "kind": "p",
+      "ids": [
+        "page_199",
+        "footnote-025-backlink"
+      ],
+      "hrefs": [
+        "67_Footnote.xhtml#footnote_1"
+      ]
+    },
+    {
+      "id": "b1-024",
+      "pos": "24",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-025",
+      "pos": "25",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-026",
+      "pos": "26",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-027",
+      "pos": "27",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-028",
+      "pos": "28",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-029",
+      "pos": "29",
+      "kind": "p",
+      "ids": [
+        "page_200"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-030",
+      "pos": "30",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-031",
+      "pos": "31",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-032",
+      "pos": "32",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-033",
+      "pos": "33.0",
+      "kind": "li",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-034",
+      "pos": "33.1",
+      "kind": "li",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-035",
+      "pos": "33.2",
+      "kind": "li",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-036",
+      "pos": "34",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-037",
+      "pos": "35",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-038",
+      "pos": "36",
+      "kind": "h2",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-039",
+      "pos": "37",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-040",
+      "pos": "38",
+      "kind": "p",
+      "ids": [
+        "page_201"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-041",
+      "pos": "39",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-042",
+      "pos": "40",
+      "kind": "p",
+      "ids": [
+        "EndnotePhraseInText196",
+        "EndnotePhraseInText197"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-043",
+      "pos": "41",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-044",
+      "pos": "42",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-045",
+      "pos": "43",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-046",
+      "pos": "44",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-047",
+      "pos": "45",
+      "kind": "p",
+      "ids": [
+        "page_202"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-048",
+      "pos": "46",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-049",
+      "pos": "47",
+      "kind": "h2",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-050",
+      "pos": "48",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-051",
+      "pos": "49",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-052",
+      "pos": "50",
+      "kind": "p",
+      "ids": [
+        "page_203"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-053",
+      "pos": "51",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-054",
+      "pos": "52",
+      "kind": "p",
+      "ids": [
+        "EndnotePhraseInText198"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-055",
+      "pos": "53",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-056",
+      "pos": "54",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-057",
+      "pos": "55",
+      "kind": "p",
+      "ids": [
+        "page_204"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-058",
+      "pos": "56",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-059",
+      "pos": "57",
+      "kind": "summaryHeading",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-060",
+      "pos": "58.0",
+      "kind": "li",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-061",
+      "pos": "58.1",
+      "kind": "li",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-062",
+      "pos": "58.2",
+      "kind": "li",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-063",
+      "pos": "58.3",
+      "kind": "li",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-064",
+      "pos": "58.4",
+      "kind": "li",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-065",
+      "pos": "58.5",
+      "kind": "li",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "n1-001",
+      "pos": "212",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "27_16_How_to_Stick_with_.xhtml#EndnotePhraseInText190"
+      ]
+    },
+    {
+      "id": "n2-001",
+      "pos": "213",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "27_16_How_to_Stick_with_.xhtml#EndnotePhraseInText191"
+      ]
+    },
+    {
+      "id": "n3-001",
+      "pos": "214",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "27_16_How_to_Stick_with_.xhtml#EndnotePhraseInText192"
+      ]
+    },
+    {
+      "id": "n4-001",
+      "pos": "215",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "27_16_How_to_Stick_with_.xhtml#EndnotePhraseInText193"
+      ]
+    },
+    {
+      "id": "n5-001",
+      "pos": "216",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "27_16_How_to_Stick_with_.xhtml#EndnotePhraseInText194",
+        "http://www.webmd.com/diet/news/20080708/keeping-food-diary-helps-lose-weight",
+        "https://www.sciencedaily.com/releases/2008/07/080708080738.htm"
+      ]
+    },
+    {
+      "id": "n6-001",
+      "pos": "217",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "27_16_How_to_Stick_with_.xhtml#EndnotePhraseInText195"
+      ]
+    },
+    {
+      "id": "n7-001",
+      "pos": "218",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "27_16_How_to_Stick_with_.xhtml#EndnotePhraseInText196"
+      ]
+    },
+    {
+      "id": "n8-001",
+      "pos": "219",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "27_16_How_to_Stick_with_.xhtml#EndnotePhraseInText197"
+      ]
+    },
+    {
+      "id": "n9-001",
+      "pos": "220",
+      "kind": "note",
+      "ids": [
+        "page_293"
+      ],
+      "hrefs": [
+        "27_16_How_to_Stick_with_.xhtml#EndnotePhraseInText198",
+        "https://www.cambridge.org/core/journals/european-review/article/improving-ratings-audit-in-the-british-university-system/FC2EE640C0C44E3DB87C29FB666E9AAB"
+      ]
+    },
+    {
+      "id": "f1-001",
+      "pos": "0.0",
+      "kind": "foot",
+      "ids": [],
+      "hrefs": [
+        "27_16_How_to_Stick_with_.xhtml#footnote-025-backlink",
+        "http://atomichabits.com/tracker"
+      ]
+    }
+  ],
+  "status": "draft; source positions are 0-based XHTML body-child indices, with subpositions for nested blocks."
+}
