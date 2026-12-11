@@ -2,12 +2,14 @@
 
 本书通用翻译质量、三遍审校与验收遵循 [翻译与审校准则](../TRANSLATION_STANDARDS.md)；内容映射、网页生成和提交同时遵循 [仓库根 AGENTS.md](../AGENTS.md)；本文件仅补充本书约束。
 
+正式翻译前先读 [全书翻译计划](./translation-plan.md)、[TODO 总索引](./todo/README.md) 及当篇 TODO；完成并核验一项后立即勾选，未经审核不得将草稿视为正式篇章。
+
 ## 版本与边界
 
 - 唯一 `bookId`：`asking-the-right-questions`；英文书名 *Asking the Right Questions: A Guide to Critical Thinking*；作者 M. Neil Browne、Stuart M. Keeley；来源为用户上传的第 **8** 版 PDF。
 - `content-manifest.json` 登记原件 SHA-256、PDF 物理页码及 14 章边界。检查源文件摘要一致后才能使用既有映射；不能混入新版或其他版的章题、案例、练习。
 - 当前英文 PDF 存在排版／提取瑕疵，可能将单词拆开、把图像上的文字漏掉，或打断跨页段落。遇到疑点以 PDF 可视页面为准；若页面自身有错字或缺损，明确记录，不能根据常识默默改写。
-- 目录实际包含：序言（PDF 1–3 页）、第 1–14 章（4–119 页）、后置的文件目录（120–124 页）；125 页为空白。PDF 页号与原书页码是不同定位体系。
+- 目录实际包含：序言（PDF 1–3 页）、第 1–14 章（4–118 页）、独立结语 Final Word（119 页）、后置的文件目录（120–124 页）；125 页为空白。PDF 页号与原书页码是不同定位体系。
 
 ## 内容完整性
 

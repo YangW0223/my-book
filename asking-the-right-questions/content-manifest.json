@@ -216,10 +216,25 @@
       "titleZhDraft": "练习与回顾",
       "pdfPages": [
         113,
+        118
+      ],
+      "status": "not_started",
+      "filename": "chapter-14.html",
+      "sourceNote": "本章正文止于 PDF 118 页；PDF 119 页为单独的 Final Word。"
+    },
+    {
+      "id": "final-word",
+      "kind": "conclusion",
+      "label": "结语",
+      "titleEn": "Final Word",
+      "titleZhDraft": "结语",
+      "pdfPages": [
+        119,
         119
       ],
       "status": "not_started",
-      "filename": "chapter-14.html"
+      "filename": "final-word.html",
+      "sourceNote": "PDF 第 119 页独立标题；书末目录也将 Final Word 单列。"
     },
     {
       "id": "table-of-contents",
@@ -243,5 +258,26 @@
       ],
       "reason": "当前文件最后一页空白，构建内容时再复核"
     }
-  ]
+  ],
+  "sourceWarnings": [
+    {
+      "pdfPages": [
+        113,
+        114
+      ],
+      "category": "visible_text_truncation",
+      "description": "可视页面存在句子截断与不完整示例，涉及第 14 章综合案例；翻译时须定位并记录，无法核实则不猜补。",
+      "status": "unresolved"
+    },
+    {
+      "pdfPages": [
+        120,
+        124
+      ],
+      "category": "toc_extraction_or_layout",
+      "description": "后置目录部分长标题截断及疑似正文编号混入，须与章节及小节原文逐项交叉核对。",
+      "status": "unresolved"
+    }
+  ],
+  "lastPlanningAudit": "2026-12-11 (source PDF metadata and table of contents reviewed; full page-level proofing not completed)"
 }

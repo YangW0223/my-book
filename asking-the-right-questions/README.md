@@ -33,10 +33,20 @@
 | 第 11 章 | ARE THE STATISTICS DECEPTIVE? | 统计数据是否具有误导性？ | 94–99 | 待译 |
 | 第 12 章 | WHAT SIGNIFICANT INFORMATION IS OMITTED? | 遗漏了哪些重要信息？ | 100–106 | 待译 |
 | 第 13 章 | WHAT REASONABLE CONCLUSIONS ARE POSSIBLE? | 可以得出哪些合理结论？ | 107–112 | 待译 |
-| 第 14 章 | PRACTICE AND REVIEW | 练习与回顾 | 113–119 | 待译 |
+| 第 14 章 | PRACTICE AND REVIEW | 练习与回顾 | 113–118 | 待译 |
+| 结语 | Final Word | 结语 | 119 | 待译 |
 | 文件目录 | Table of Contents | 原文件目录 | 120–124 | 待整理 |
 
 **说明：** PDF 第 125 页为空白。包含图表与练习题的页面必须逐页核对；不要因为提取文本包含目录，便把目录误当作第 15 章。
+
+## 翻译计划与进度管理
+
+- [全书详细翻译执行计划](./translation-plan.md)：基于第 8 版原 PDF 的章节边界、自然语义分组、术语、质量关卡和来源风险。
+- [翻译 TODO 总索引](./todo/README.md)：已为序言、14 章、独立结语与原书目录建立逐篇清单；一项完成且验收后才勾选。
+- [开工前风险排查](./todo/00-preparation.md)：记载实际完成的来源结构核验与尚未解决的 PDF 缺损问题。
+- [全仓翻译与审校准则](../TRANSLATION_STANDARDS.md)：译文准确性、中文独立通读、再次对校和审校报告的统一依据。
+
+**页码结构校正：** 第 14 章止于 PDF 第 118 页，PDF 第 119 页有单独的 **Final Word（结语）**。此项已在 `content-manifest.json` 中拆分。此时仍为 **0/14 章已译、其他 0/3 篇完成**；请勿把翻译计划视为已发布译文。
 
 ## 目录与交付约定
 
