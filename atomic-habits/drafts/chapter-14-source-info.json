@@ -1,0 +1,835 @@
+{
+  "id": "chapter-14",
+  "sourceBook": "Atomic Habits",
+  "epubSha256": "8b5ed5c8f8c8bbacb5261678b6106239fe2f2cef8a69f9b29f7298d8dc1a0c16",
+  "chapter": "OEBPS/xhtml/24_14_How_to_Make_Good_H.xhtml",
+  "sourceBodySha256": "4ec9bed33d39fe422cf8035067d03084969dceb6f4391b81791eb6134380fb9a",
+  "sourceNotes": "OEBPS/xhtml/40_Notes.xhtml",
+  "sourceNotesSha256": "ec4cf734cec35357c31a5597fd70723a84e000e8ce07f27affc0a6157bd18f77",
+  "sourceNotesIndexRange": [
+    182,
+    189
+  ],
+  "footnotes": [
+    {
+      "path": "OEBPS/xhtml/62_Footnote.xhtml",
+      "anchor": "footnote_1",
+      "sha256": "d57781414dd457a43189f8647c77775590ebe22075dc172eaf5697d35b856617"
+    },
+    {
+      "path": "OEBPS/xhtml/63_Footnote.xhtml",
+      "anchor": "footnote_2",
+      "sha256": "bf2579f205d087805e0a14c33da4d31a608c8fb9e05165050c2fd6658bc58fc9"
+    }
+  ],
+  "images": [],
+  "bodyBlockCount": 94,
+  "noteBlockCount": 8,
+  "footnoteBlockCount": 2,
+  "sourceBlockMapping": [
+    {
+      "id": "b1-001",
+      "pos": "1",
+      "kind": "chapterNumber",
+      "ids": [
+        "_idParaDest-41",
+        "page_169"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-002",
+      "pos": "2",
+      "kind": "chapterTitle",
+      "ids": [
+        "_idParaDest-42"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-003",
+      "pos": "3",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-004",
+      "pos": "4",
+      "kind": "p",
+      "ids": [
+        "EndnotePhraseInText162",
+        "footnote-021-backlink"
+      ],
+      "hrefs": [
+        "62_Footnote.xhtml#footnote_1"
+      ]
+    },
+    {
+      "id": "b1-005",
+      "pos": "5",
+      "kind": "p",
+      "ids": [
+        "page_170"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-006",
+      "pos": "6",
+      "kind": "p",
+      "ids": [
+        "EndnotePhraseInText163",
+        "footnote-020-backlink"
+      ],
+      "hrefs": [
+        "63_Footnote.xhtml#footnote_2"
+      ]
+    },
+    {
+      "id": "b1-007",
+      "pos": "7",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-008",
+      "pos": "8",
+      "kind": "p",
+      "ids": [
+        "EndnotePhraseInText164"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-009",
+      "pos": "9",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-010",
+      "pos": "10",
+      "kind": "p",
+      "ids": [
+        "page_171"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-011",
+      "pos": "11",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-012",
+      "pos": "12",
+      "kind": "h2",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-013",
+      "pos": "13",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-014",
+      "pos": "14",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-015",
+      "pos": "15",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-016",
+      "pos": "16",
+      "kind": "p",
+      "ids": [
+        "page_172"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-017",
+      "pos": "17",
+      "kind": "p",
+      "ids": [
+        "EndnotePhraseInText166"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-018",
+      "pos": "18",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-019",
+      "pos": "19",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-020",
+      "pos": "20",
+      "kind": "p",
+      "ids": [
+        "EndnotePhraseInText167"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-021",
+      "pos": "21",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-022",
+      "pos": "22",
+      "kind": "h2",
+      "ids": [
+        "page_173"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-023",
+      "pos": "23.0",
+      "kind": "h3",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-024",
+      "pos": "23.1",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-025",
+      "pos": "23.2",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-026",
+      "pos": "23.3",
+      "kind": "h3",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-027",
+      "pos": "23.4",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-028",
+      "pos": "23.5",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-029",
+      "pos": "23.6",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-030",
+      "pos": "23.7",
+      "kind": "h3",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-031",
+      "pos": "23.8",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-032",
+      "pos": "23.9",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-033",
+      "pos": "23.10",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-034",
+      "pos": "23.11",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-035",
+      "pos": "23.12",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-036",
+      "pos": "23.13",
+      "kind": "h3",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-037",
+      "pos": "23.14",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-038",
+      "pos": "23.15",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-039",
+      "pos": "23.16",
+      "kind": "h3",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-040",
+      "pos": "23.17",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-041",
+      "pos": "23.18",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-042",
+      "pos": "23.19",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-043",
+      "pos": "23.20",
+      "kind": "h3",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-044",
+      "pos": "23.21",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-045",
+      "pos": "23.22",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-046",
+      "pos": "23.23",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-047",
+      "pos": "23.24",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-048",
+      "pos": "24",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-049",
+      "pos": "25",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-050",
+      "pos": "26",
+      "kind": "p",
+      "ids": [
+        "page_174"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-051",
+      "pos": "27.0",
+      "kind": "li",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-052",
+      "pos": "27.1",
+      "kind": "li",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-053",
+      "pos": "27.2",
+      "kind": "li",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-054",
+      "pos": "27.3",
+      "kind": "li",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-055",
+      "pos": "28",
+      "kind": "p",
+      "ids": [
+        "EndnotePhraseInText168"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-056",
+      "pos": "29",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-057",
+      "pos": "30",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-058",
+      "pos": "31",
+      "kind": "p",
+      "ids": [
+        "page_175",
+        "EndnotePhraseInText169"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-059",
+      "pos": "32",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-060",
+      "pos": "33",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-061",
+      "pos": "34",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-062",
+      "pos": "35",
+      "kind": "summary",
+      "ids": [
+        "page_176"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-063",
+      "pos": "36.0",
+      "kind": "li",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-064",
+      "pos": "36.1",
+      "kind": "li",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-065",
+      "pos": "36.2",
+      "kind": "li",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-066",
+      "pos": "36.3",
+      "kind": "li",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-067",
+      "pos": "36.4",
+      "kind": "li",
+      "ids": [
+        "page_177"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-068",
+      "pos": "37",
+      "kind": "h2",
+      "ids": [
+        "page_178"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-069",
+      "pos": "38.0",
+      "kind": "h3",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-070",
+      "pos": "38.1",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-071",
+      "pos": "38.2",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-072",
+      "pos": "38.3",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-073",
+      "pos": "38.4",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-074",
+      "pos": "38.5",
+      "kind": "h3",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-075",
+      "pos": "38.6",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-076",
+      "pos": "38.7",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-077",
+      "pos": "38.8",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-078",
+      "pos": "38.9",
+      "kind": "h3",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-079",
+      "pos": "38.10",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-080",
+      "pos": "38.11",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-081",
+      "pos": "38.12",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-082",
+      "pos": "38.13",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-083",
+      "pos": "38.14",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-084",
+      "pos": "38.15",
+      "kind": "h3",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-085",
+      "pos": "39",
+      "kind": "h2",
+      "ids": [
+        "page_179"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-086",
+      "pos": "40.0",
+      "kind": "h3",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-087",
+      "pos": "40.1",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-088",
+      "pos": "40.2",
+      "kind": "h3",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-089",
+      "pos": "40.3",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-090",
+      "pos": "40.4",
+      "kind": "h3",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-091",
+      "pos": "40.5",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-092",
+      "pos": "40.6",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-093",
+      "pos": "40.7",
+      "kind": "h3",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-094",
+      "pos": "41",
+      "kind": "p",
+      "ids": [
+        "page_180"
+      ],
+      "hrefs": [
+        "http://atomichabits.com/cheatsheet"
+      ]
+    },
+    {
+      "id": "n1-001",
+      "pos": "182",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "24_14_How_to_Make_Good_H.xhtml#EndnotePhraseInText162"
+      ]
+    },
+    {
+      "id": "n2-001",
+      "pos": "183",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "24_14_How_to_Make_Good_H.xhtml#EndnotePhraseInText163"
+      ]
+    },
+    {
+      "id": "n3-001",
+      "pos": "184",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "24_14_How_to_Make_Good_H.xhtml#EndnotePhraseInText164",
+        "https://blog.daveasprey.com/nir-eyal-life-hacking-260/"
+      ]
+    },
+    {
+      "id": "n4-001",
+      "pos": "185",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "63_Footnote.xhtml#EndnotePhraseInText165",
+        "https://www.newyorker.com/business/currency/ulysses-strategy-self-control"
+      ]
+    },
+    {
+      "id": "n5-001",
+      "pos": "186",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "24_14_How_to_Make_Good_H.xhtml#EndnotePhraseInText166",
+        "http://www.daytoninnovationlegacy.org/patterson.html"
+      ]
+    },
+    {
+      "id": "n6-001",
+      "pos": "187",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "24_14_How_to_Make_Good_H.xhtml#EndnotePhraseInText167",
+        "https://twitter.com/james_clear/status/962694722702790659"
+      ]
+    },
+    {
+      "id": "n7-001",
+      "pos": "188",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "24_14_How_to_Make_Good_H.xhtml#EndnotePhraseInText168"
+      ]
+    },
+    {
+      "id": "n8-001",
+      "pos": "189",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "24_14_How_to_Make_Good_H.xhtml#EndnotePhraseInText169",
+        "https://cdn2.hubspot.net/hubfs/304927/Downloads/GWI%20Social%20Summary%20Q3%202017.pdf"
+      ]
+    },
+    {
+      "id": "f1-001",
+      "pos": "0.0",
+      "kind": "foot",
+      "ids": [],
+      "hrefs": [
+        "24_14_How_to_Make_Good_H.xhtml#footnote-021-backlink"
+      ]
+    },
+    {
+      "id": "f2-001",
+      "pos": "0.0",
+      "kind": "foot",
+      "ids": [
+        "EndnotePhraseInText165"
+      ],
+      "hrefs": [
+        "24_14_How_to_Make_Good_H.xhtml#footnote-020-backlink"
+      ]
+    }
+  ],
+  "status": "draft; source positions are 0-based XHTML body-child indices, with subpositions for nested blocks."
+}
