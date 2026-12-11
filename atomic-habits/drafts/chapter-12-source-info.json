@@ -1,0 +1,537 @@
+{
+  "id": "chapter-12",
+  "sourceBook": "Atomic Habits",
+  "epubSha256": "8b5ed5c8f8c8bbacb5261678b6106239fe2f2cef8a69f9b29f7298d8dc1a0c16",
+  "chapter": "OEBPS/xhtml/22_12_The_Law_of_Least_E.xhtml",
+  "sourceBodySha256": "3ad7d468012691b4e131e61d3c4ac0f28c11b53d6c4a645662e75ab3aed565c8",
+  "sourceNotes": "OEBPS/xhtml/40_Notes.xhtml",
+  "sourceNotesSha256": "ec4cf734cec35357c31a5597fd70723a84e000e8ce07f27affc0a6157bd18f77",
+  "sourceNotesIndexRange": [
+    164,
+    171
+  ],
+  "footnotes": [
+    {
+      "path": "OEBPS/xhtml/58_Footnote.xhtml",
+      "anchor": "footnote_1",
+      "sha256": "dde2c55d66b381b3cc0fad62db947a964bf7f7b720d5a2e3f79ecdfe8cfa10d5"
+    },
+    {
+      "path": "OEBPS/xhtml/59_Footnote.xhtml",
+      "anchor": "footnote_2",
+      "sha256": "a918b3c77c10867690a814aed2dc58166058ed5cc52e53f822fb1e822c36179b"
+    }
+  ],
+  "images": [
+    {
+      "source_file": "OEBPS/images/Fig12_071218.jpg",
+      "sha256": "bf933314a3e4357e35eb9e4bc3dc2e5250ca8477a3ec52bac79db9d6fd10d973",
+      "asset": "assets/chapter-12/figure-13.svg",
+      "localizedSha256": "d8bffe19d8fe15dfe4b1306b00a25e6ad75bf9e9c96364631d7a2c382870702f",
+      "method": "缩放后根据原图非文字像素进行轮廓矢量描迹；保留大陆轮廓、三条双向箭头及引线，仅把两处英文方向标签替换为中文，不增加地理数据。"
+    }
+  ],
+  "bodyBlockCount": 51,
+  "noteBlockCount": 8,
+  "footnoteBlockCount": 2,
+  "sourceBlockMapping": [
+    {
+      "id": "b1-001",
+      "pos": "1",
+      "kind": "chapterNumber",
+      "ids": [
+        "_idParaDest-37",
+        "page_149"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-002",
+      "pos": "2",
+      "kind": "chapterTitle",
+      "ids": [
+        "_idParaDest-38"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-003",
+      "pos": "3",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-004",
+      "pos": "4",
+      "kind": "p",
+      "ids": [
+        "EndnotePhraseInText146"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-005",
+      "pos": "5",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-006",
+      "pos": "6",
+      "kind": "figureTitle",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-007",
+      "pos": "7",
+      "kind": "caption",
+      "ids": [
+        "page_150"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-008",
+      "pos": "8",
+      "kind": "p",
+      "ids": [
+        "page_151"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-009",
+      "pos": "9",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-010",
+      "pos": "10",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-011",
+      "pos": "11",
+      "kind": "p",
+      "ids": [
+        "EndnotePhraseInText147",
+        "footnote-017-backlink"
+      ],
+      "hrefs": [
+        "58_Footnote.xhtml#footnote_1"
+      ]
+    },
+    {
+      "id": "b1-012",
+      "pos": "12",
+      "kind": "p",
+      "ids": [
+        "page_152"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-013",
+      "pos": "13",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-014",
+      "pos": "14",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-015",
+      "pos": "15",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-016",
+      "pos": "16",
+      "kind": "p",
+      "ids": [
+        "page_153"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-017",
+      "pos": "17",
+      "kind": "h2",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-018",
+      "pos": "18",
+      "kind": "p",
+      "ids": [
+        "EndnotePhraseInText148"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-019",
+      "pos": "19",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-020",
+      "pos": "20",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-021",
+      "pos": "21",
+      "kind": "p",
+      "ids": [
+        "page_154"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-022",
+      "pos": "22",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-023",
+      "pos": "23",
+      "kind": "p",
+      "ids": [
+        "EndnotePhraseInText149"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-024",
+      "pos": "24",
+      "kind": "p",
+      "ids": [
+        "EndnotePhraseInText150",
+        "footnote-016-backlink"
+      ],
+      "hrefs": [
+        "59_Footnote.xhtml#footnote_2"
+      ]
+    },
+    {
+      "id": "b1-025",
+      "pos": "25",
+      "kind": "p",
+      "ids": [
+        "page_155"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-026",
+      "pos": "26",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-027",
+      "pos": "27",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-028",
+      "pos": "28",
+      "kind": "p",
+      "ids": [
+        "EndnotePhraseInText151"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-029",
+      "pos": "29",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-030",
+      "pos": "30",
+      "kind": "h2",
+      "ids": [
+        "page_156"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-031",
+      "pos": "31",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-032",
+      "pos": "32",
+      "kind": "p",
+      "ids": [
+        "EndnotePhraseInText152",
+        "EndnotePhraseInText153"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-033",
+      "pos": "33",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-034",
+      "pos": "34",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-035",
+      "pos": "35",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-036",
+      "pos": "36.0",
+      "kind": "li",
+      "ids": [
+        "page_157"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-037",
+      "pos": "36.1",
+      "kind": "li",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-038",
+      "pos": "36.2",
+      "kind": "li",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-039",
+      "pos": "37",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-040",
+      "pos": "38",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-041",
+      "pos": "39",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-042",
+      "pos": "40",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-043",
+      "pos": "41",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-044",
+      "pos": "42",
+      "kind": "p",
+      "ids": [
+        "page_158"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-045",
+      "pos": "43",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-046",
+      "pos": "44",
+      "kind": "summary",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-047",
+      "pos": "45.0",
+      "kind": "li",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-048",
+      "pos": "45.1",
+      "kind": "li",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-049",
+      "pos": "45.2",
+      "kind": "li",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-050",
+      "pos": "45.3",
+      "kind": "li",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-051",
+      "pos": "45.4",
+      "kind": "li",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "n1-001",
+      "pos": "164",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "22_12_The_Law_of_Least_E.xhtml#EndnotePhraseInText146"
+      ]
+    },
+    {
+      "id": "n2-001",
+      "pos": "165",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "22_12_The_Law_of_Least_E.xhtml#EndnotePhraseInText147"
+      ]
+    },
+    {
+      "id": "n3-001",
+      "pos": "166",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "22_12_The_Law_of_Least_E.xhtml#EndnotePhraseInText148",
+        "https://www.stitcher.com/podcast/tim-ferriss-show/the-tim-ferriss-show/e/46641713?autoplay=true"
+      ]
+    },
+    {
+      "id": "n4-001",
+      "pos": "167",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "22_12_The_Law_of_Least_E.xhtml#EndnotePhraseInText149",
+        "https://www.newyorker.com/magazine/2014/11/10/better-time"
+      ]
+    },
+    {
+      "id": "n5-001",
+      "pos": "168",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "22_12_The_Law_of_Least_E.xhtml#EndnotePhraseInText150",
+        "https://jamesclear.com/inversion",
+        "https://www.fs.blog/2014/06/avoiding-stupidity"
+      ]
+    },
+    {
+      "id": "n6-001",
+      "pos": "169",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "22_12_The_Law_of_Least_E.xhtml#EndnotePhraseInText151",
+        "http://38r8om2xjhhl25mw24492dir.wpengine.netdna-cdn.com/wp-content/uploads/2015/07/BIT-Publication-EAST_FA_WEB.pdf"
+      ]
+    },
+    {
+      "id": "n7-001",
+      "pos": "170",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "22_12_The_Law_of_Least_E.xhtml#EndnotePhraseInText152"
+      ]
+    },
+    {
+      "id": "n8-001",
+      "pos": "171",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "22_12_The_Law_of_Least_E.xhtml#EndnotePhraseInText153",
+        "https://www.reddit.com/r/get"
+      ]
+    },
+    {
+      "id": "f1-001",
+      "pos": "0.0",
+      "kind": "foot",
+      "ids": [],
+      "hrefs": [
+        "22_12_The_Law_of_Least_E.xhtml#footnote-017-backlink"
+      ]
+    },
+    {
+      "id": "f2-001",
+      "pos": "0.0",
+      "kind": "foot",
+      "ids": [],
+      "hrefs": [
+        "22_12_The_Law_of_Least_E.xhtml#footnote-016-backlink"
+      ]
+    }
+  ],
+  "status": "draft; source positions are 0-based XHTML body-child indices, with subpositions for nested blocks."
+}
