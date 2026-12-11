@@ -1,0 +1,657 @@
+{
+  "id": "chapter-17",
+  "sourceBook": "Atomic Habits",
+  "epubSha256": "8b5ed5c8f8c8bbacb5261678b6106239fe2f2cef8a69f9b29f7298d8dc1a0c16",
+  "chapter": "OEBPS/xhtml/28_17_How_an_Accountabil.xhtml",
+  "sourceBodySha256": "2fc8b2b1f6bf837fb54c36bc0c2b21e1da5858cefff2533b53f4a341fb527f76",
+  "sourceNotes": "OEBPS/xhtml/40_Notes.xhtml",
+  "sourceNotesSha256": "ec4cf734cec35357c31a5597fd70723a84e000e8ce07f27affc0a6157bd18f77",
+  "sourceNotesIndexRange": [
+    222,
+    228
+  ],
+  "footnotes": [
+    {
+      "path": "OEBPS/xhtml/68_Footnote.xhtml",
+      "anchor": "footnote_1",
+      "sha256": "32bb2963c7c48a4193219c40ca5dc858aabe8d1728c0dee7cefadb8ec5443496",
+      "linear": "no"
+    }
+  ],
+  "images": [],
+  "bodyBlockCount": 73,
+  "noteBlockCount": 7,
+  "footnoteBlockCount": 1,
+  "sourceBlockMapping": [
+    {
+      "id": "b1-001",
+      "pos": "1",
+      "kind": "chapterNumber",
+      "ids": [
+        "_idParaDest-49",
+        "page_205"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-002",
+      "pos": "2",
+      "kind": "chapterTitle",
+      "ids": [
+        "_idParaDest-50"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-003",
+      "pos": "3",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-004",
+      "pos": "4",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-005",
+      "pos": "5",
+      "kind": "p",
+      "ids": [
+        "page_206"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-006",
+      "pos": "6",
+      "kind": "p",
+      "ids": [
+        "EndnotePhraseInText199"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-007",
+      "pos": "7",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-008",
+      "pos": "8",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-009",
+      "pos": "9",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-010",
+      "pos": "10",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-011",
+      "pos": "11",
+      "kind": "p",
+      "ids": [
+        "page_207"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-012",
+      "pos": "12",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-013",
+      "pos": "13",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-014",
+      "pos": "14",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-015",
+      "pos": "15",
+      "kind": "h2",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-016",
+      "pos": "16",
+      "kind": "p",
+      "ids": [
+        "EndnotePhraseInText200"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-017",
+      "pos": "17",
+      "kind": "p",
+      "ids": [
+        "EndnotePhraseInText201",
+        "EndnotePhraseInText202"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-018",
+      "pos": "18",
+      "kind": "p",
+      "ids": [
+        "page_208"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-019",
+      "pos": "19",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-020",
+      "pos": "20",
+      "kind": "p",
+      "ids": [
+        "EndnotePhraseInText203"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-021",
+      "pos": "21",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-022",
+      "pos": "22.0",
+      "kind": "li",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-023",
+      "pos": "22.1",
+      "kind": "li",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-024",
+      "pos": "22.2",
+      "kind": "li",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-025",
+      "pos": "23",
+      "kind": "p",
+      "ids": [
+        "page_209"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-026",
+      "pos": "24",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-027",
+      "pos": "25",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-028",
+      "pos": "26",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-029",
+      "pos": "27",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-030",
+      "pos": "28",
+      "kind": "p",
+      "ids": [
+        "footnote-026-backlink"
+      ],
+      "hrefs": [
+        "68_Footnote.xhtml#footnote_1"
+      ]
+    },
+    {
+      "id": "b1-031",
+      "pos": "29",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-032",
+      "pos": "30",
+      "kind": "p",
+      "ids": [
+        "page_210",
+        "EndnotePhraseInText204"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-033",
+      "pos": "31",
+      "kind": "p",
+      "ids": [
+        "EndnotePhraseInText205"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-034",
+      "pos": "32",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-035",
+      "pos": "33",
+      "kind": "summaryHeading",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-036",
+      "pos": "34.0",
+      "kind": "li",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-037",
+      "pos": "34.1",
+      "kind": "li",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-038",
+      "pos": "34.2",
+      "kind": "li",
+      "ids": [
+        "page_211"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-039",
+      "pos": "34.3",
+      "kind": "li",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-040",
+      "pos": "34.4",
+      "kind": "li",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-041",
+      "pos": "35",
+      "kind": "tableTitle",
+      "ids": [
+        "page_212"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-042",
+      "pos": "36.0",
+      "kind": "tableHeading",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-043",
+      "pos": "36.1",
+      "kind": "tableRow",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-044",
+      "pos": "36.2",
+      "kind": "tableRow",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-045",
+      "pos": "36.3",
+      "kind": "tableRow",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-046",
+      "pos": "36.4",
+      "kind": "tableRow",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-047",
+      "pos": "36.5",
+      "kind": "tableHeading",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-048",
+      "pos": "36.6",
+      "kind": "tableRow",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-049",
+      "pos": "36.7",
+      "kind": "tableRow",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-050",
+      "pos": "36.8",
+      "kind": "tableRow",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-051",
+      "pos": "36.9",
+      "kind": "tableHeading",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-052",
+      "pos": "36.10",
+      "kind": "tableRow",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-053",
+      "pos": "36.11",
+      "kind": "tableRow",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-054",
+      "pos": "36.12",
+      "kind": "tableRow",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-055",
+      "pos": "36.13",
+      "kind": "tableRow",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-056",
+      "pos": "36.14",
+      "kind": "tableRow",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-057",
+      "pos": "36.15",
+      "kind": "tableHeading",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-058",
+      "pos": "36.16",
+      "kind": "tableRow",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-059",
+      "pos": "36.17",
+      "kind": "tableRow",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-060",
+      "pos": "36.18",
+      "kind": "tableRow",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-061",
+      "pos": "36.19",
+      "kind": "tableRow",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-062",
+      "pos": "37",
+      "kind": "tableTitle",
+      "ids": [
+        "page_213"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-063",
+      "pos": "38.0",
+      "kind": "tableHeading",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-064",
+      "pos": "38.1",
+      "kind": "tableRow",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-065",
+      "pos": "38.2",
+      "kind": "tableHeading",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-066",
+      "pos": "38.3",
+      "kind": "tableRow",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-067",
+      "pos": "38.4",
+      "kind": "tableHeading",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-068",
+      "pos": "38.5",
+      "kind": "tableRow",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-069",
+      "pos": "38.6",
+      "kind": "tableRow",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-070",
+      "pos": "38.7",
+      "kind": "tableHeading",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-071",
+      "pos": "38.8",
+      "kind": "tableRow",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-072",
+      "pos": "38.9",
+      "kind": "tableRow",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-073",
+      "pos": "39",
+      "kind": "p",
+      "ids": [
+        "page_214"
+      ],
+      "hrefs": [
+        "http://atomichabits.com/cheatsheet"
+      ]
+    },
+    {
+      "id": "n1-001",
+      "pos": "222",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "28_17_How_an_Accountabil.xhtml#EndnotePhraseInText199"
+      ]
+    },
+    {
+      "id": "n2-001",
+      "pos": "223",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "28_17_How_an_Accountabil.xhtml#EndnotePhraseInText200"
+      ]
+    },
+    {
+      "id": "n3-001",
+      "pos": "224",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "28_17_How_an_Accountabil.xhtml#EndnotePhraseInText201",
+        "https://www.ghsa.org/state-laws/states/new%20hampshire"
+      ]
+    },
+    {
+      "id": "n4-001",
+      "pos": "225",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "28_17_How_an_Accountabil.xhtml#EndnotePhraseInText202",
+        "https://www.nhtsa.gov/press-releases/seat-belt-use-us-reaches-historic-90-percent"
+      ]
+    },
+    {
+      "id": "n5-001",
+      "pos": "226",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "28_17_How_an_Accountabil.xhtml#EndnotePhraseInText203"
+      ]
+    },
+    {
+      "id": "n6-001",
+      "pos": "227",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "28_17_How_an_Accountabil.xhtml#EndnotePhraseInText204",
+        "https://www.theglobeandmail.com/life/comedian-margaret-chos-tips-for-success-if-youre-funny-dont-do-comedy/article12902304/?service=mobile"
+      ]
+    },
+    {
+      "id": "n7-001",
+      "pos": "228",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "28_17_How_an_Accountabil.xhtml#EndnotePhraseInText205",
+        "https://collegeinfogeek.com/early-waking-with-buffer/"
+      ]
+    },
+    {
+      "id": "f1-001",
+      "pos": "0.0",
+      "kind": "foot",
+      "ids": [],
+      "hrefs": [
+        "28_17_How_an_Accountabil.xhtml#footnote-026-backlink",
+        "http://atomichabits.com/contract"
+      ]
+    }
+  ],
+  "status": "draft; source positions are 0-based XHTML body-child indices, with subpositions for nested list and table blocks."
+}
