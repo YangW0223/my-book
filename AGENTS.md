@@ -12,6 +12,7 @@
 - **翻译任务必须先阅读仓库根 [TRANSLATION_PLAN.md](./TRANSLATION_PLAN.md) 与 [TRANSLATION_STANDARDS.md](./TRANSLATION_STANDARDS.md)**。前者规定开工、详细计划、TODO 勾选及逐篇交付；后者是来源完整性、翻译质量、三遍审校与内容验收的唯一通用细则。与本文件或书内补充规范同时适用，不得降低验收要求。
 - **开始一本新书的正式翻译前**，必须在该书目录建立 `translation-plan.md`（包含已核实的原文版本、完整篇章清单、来源映射、拆分安排、特殊术语与风险、验收节点）及 `todo/`（至少包含 `README.md` 索引和每个实际篇章的 `<篇章ID>.md` 勾选清单）。已经存在书籍规则/计划时优先完善去重，不要覆盖已有来源映射。
 - **每完成并核验一个 TODO 项就将 `- [ ]` 改成 `- [x]`**，把相应工作成果和 TODO 更新一并提交；未完成、受阻、未实际审校、未成功推送的步骤不得提前勾选。完结一篇后，应同步书内计划、任务索引、审校记录和对应的真实发布状态。
+- **独立审校为新译与实质性修订的强制放行条件**：初稿及译者三遍自检稿均先存入书内 `drafts/<篇章ID>.json`。没有不同审校者／独立代理完成全篇英文对照、问题闭环和明确通过记录时，**不得晋级 `translations/`、勾选 G2 通过、制作正式章节 HTML 或宣称已发布**。三遍自检不等于独立审校；历史已经发布的章节不因缺少新的旧记录自动回退。详见 [TRANSLATION_STANDARDS.md](./TRANSLATION_STANDARDS.md)。
 - **恢复中断或多代理接力时**，从根 `AGENTS.md`、`TRANSLATION_PLAN.md`、`TRANSLATION_STANDARDS.md`，再到书内 `AGENTS.md`、`translation-plan.md`、`todo/README.md` 及未完成篇章的 TODO 依次核查，再回读实际来源文件、Git 分支与提交。不能凭聊天记忆推定完成；也不能因为历史已出版章节没有 TODO 就回填虚假的 `[x]`。
 - 根翻译总计划是通用流程，不替代已有 [阅读与实践计划](./reading-plans/2026-2027-five-books.md)。新建 TODO 仅代表计划已经建立；新增书籍在真正具有可阅读正式正文之前，仍按 `preparing` 处理。
 
