@@ -1,0 +1,451 @@
+{
+  "id": "chapter-11",
+  "sourceBook": "Atomic Habits",
+  "epubSha256": "8b5ed5c8f8c8bbacb5261678b6106239fe2f2cef8a69f9b29f7298d8dc1a0c16",
+  "chapter": "OEBPS/xhtml/21_11_Walk_Slowly_but_Ne.xhtml",
+  "sourceBodySha256": "af613edeaf42109f0f47cc1f271b6c6d0620ce2738ed0f4d7c2b0ce1729c5726",
+  "sourceNotes": "OEBPS/xhtml/40_Notes.xhtml",
+  "sourceNotesSha256": "ec4cf734cec35357c31a5597fd70723a84e000e8ce07f27affc0a6157bd18f77",
+  "sourceNotesIndexRange": [
+    152,
+    162
+  ],
+  "footnotes": [
+    {
+      "path": "OEBPS/xhtml/57_Footnote.xhtml",
+      "sha256": "40ff480b3ec028b586b2d938583be9f6c1148bf0f9b77c10e9bd93575a9038de"
+    }
+  ],
+  "images": [
+    {
+      "source_file": "OEBPS/images/010_HabitLine.jpg",
+      "sha256": "47263b1568130ffc0e988879ae10ea8e372250139e698833e3a3c43ef395de12",
+      "asset": "assets/chapter-11/figure-11.svg",
+      "localizedSha256": "6838f1c16550911888acc131c76bf1308db83890738380d1f1240ec85bbc4cf1",
+      "method": "依据原图缩放后的像素轮廓进行矢量描迹，保留原始曲线、习惯线和 A/B/C；替换坐标文字，不增加数值。"
+    },
+    {
+      "source_file": "OEBPS/images/011_AutomaticityCurve.jpg",
+      "sha256": "a1da9ff67ca3459962cae455ab138bd45bb635180a770d79b08d45c13b35366b",
+      "asset": "assets/chapter-11/figure-12.svg",
+      "localizedSha256": "2a7ca7069604b09067e79d617bfa626214568bc5ca5cf09a508cb001c6df3f33",
+      "method": "对原图散点与坐标轴进行二值轮廓描迹；保留相对点位和原横轴10—100天，不拟合、不补造纵轴数值；中文替换坐标标题。"
+    }
+  ],
+  "bodyBlockCount": 37,
+  "noteBlockCount": 11,
+  "footnoteBlockCount": 1,
+  "sourceBlockMapping": [
+    {
+      "id": "b1-001",
+      "pos": "1",
+      "kind": "chapterNumber",
+      "ids": [
+        "_idParaDest-35",
+        "page_141"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-002",
+      "pos": "2",
+      "kind": "chapterTitle",
+      "ids": [
+        "_idParaDest-36"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-003",
+      "pos": "3",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-004",
+      "pos": "4",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-005",
+      "pos": "5",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-006",
+      "pos": "6",
+      "kind": "p",
+      "ids": [
+        "page_142",
+        "EndnotePhraseInText135",
+        "footnote-015-backlink"
+      ],
+      "hrefs": [
+        "57_Footnote.xhtml#footnote_1"
+      ]
+    },
+    {
+      "id": "b1-007",
+      "pos": "7",
+      "kind": "p",
+      "ids": [
+        "EndnotePhraseInText136"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-008",
+      "pos": "8",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-009",
+      "pos": "9",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-010",
+      "pos": "10",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-011",
+      "pos": "11",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-012",
+      "pos": "12",
+      "kind": "p",
+      "ids": [
+        "page_143"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-013",
+      "pos": "13",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-014",
+      "pos": "14",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-015",
+      "pos": "15",
+      "kind": "h2",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-016",
+      "pos": "16",
+      "kind": "p",
+      "ids": [
+        "EndnotePhraseInText137",
+        "EndnotePhraseInText138"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-017",
+      "pos": "17",
+      "kind": "p",
+      "ids": [
+        "EndnotePhraseInText139",
+        "EndnotePhraseInText140",
+        "page_144"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-018",
+      "pos": "18",
+      "kind": "p",
+      "ids": [
+        "EndnotePhraseInText141"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-019",
+      "pos": "19",
+      "kind": "p",
+      "ids": [
+        "EndnotePhraseInText142",
+        "EndnotePhraseInText143"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-020",
+      "pos": "20",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-021",
+      "pos": "21",
+      "kind": "p",
+      "ids": [
+        "EndnotePhraseInText144"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-022",
+      "pos": "22",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-023",
+      "pos": "23",
+      "kind": "figureTitle",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-024",
+      "pos": "24",
+      "kind": "caption",
+      "ids": [
+        "page_145"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-025",
+      "pos": "25",
+      "kind": "p",
+      "ids": [
+        "EndnotePhraseInText145"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-026",
+      "pos": "26",
+      "kind": "figureTitle",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-027",
+      "pos": "27",
+      "kind": "caption",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-028",
+      "pos": "28",
+      "kind": "p",
+      "ids": [
+        "page_146"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-029",
+      "pos": "29",
+      "kind": "p",
+      "ids": [
+        "page_147"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-030",
+      "pos": "30",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-031",
+      "pos": "31",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-032",
+      "pos": "32",
+      "kind": "summary",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-033",
+      "pos": "33.0",
+      "kind": "li",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-034",
+      "pos": "33.1",
+      "kind": "li",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-035",
+      "pos": "33.2",
+      "kind": "li",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-036",
+      "pos": "33.3",
+      "kind": "li",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-037",
+      "pos": "33.4",
+      "kind": "li",
+      "ids": [
+        "page_148"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "n1-001",
+      "pos": "152",
+      "kind": "note",
+      "ids": [
+        "page_287"
+      ],
+      "hrefs": [
+        "21_11_Walk_Slowly_but_Ne.xhtml#EndnotePhraseInText135"
+      ]
+    },
+    {
+      "id": "n2-001",
+      "pos": "153",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "21_11_Walk_Slowly_but_Ne.xhtml#EndnotePhraseInText136"
+      ]
+    },
+    {
+      "id": "n3-001",
+      "pos": "154",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "21_11_Walk_Slowly_but_Ne.xhtml#EndnotePhraseInText137"
+      ]
+    },
+    {
+      "id": "n4-001",
+      "pos": "155",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "21_11_Walk_Slowly_but_Ne.xhtml#EndnotePhraseInText138"
+      ]
+    },
+    {
+      "id": "n5-001",
+      "pos": "156",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "21_11_Walk_Slowly_but_Ne.xhtml#EndnotePhraseInText139"
+      ]
+    },
+    {
+      "id": "n6-001",
+      "pos": "157",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "21_11_Walk_Slowly_but_Ne.xhtml#EndnotePhraseInText140"
+      ]
+    },
+    {
+      "id": "n7-001",
+      "pos": "158",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "21_11_Walk_Slowly_but_Ne.xhtml#EndnotePhraseInText141"
+      ]
+    },
+    {
+      "id": "n8-001",
+      "pos": "159",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "21_11_Walk_Slowly_but_Ne.xhtml#EndnotePhraseInText142"
+      ]
+    },
+    {
+      "id": "n9-001",
+      "pos": "160",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "21_11_Walk_Slowly_but_Ne.xhtml#EndnotePhraseInText143"
+      ]
+    },
+    {
+      "id": "n10-001",
+      "pos": "161",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "21_11_Walk_Slowly_but_Ne.xhtml#EndnotePhraseInText144"
+      ]
+    },
+    {
+      "id": "n11-001",
+      "pos": "162",
+      "kind": "note",
+      "ids": [
+        "page_288"
+      ],
+      "hrefs": [
+        "21_11_Walk_Slowly_but_Ne.xhtml#EndnotePhraseInText145"
+      ]
+    },
+    {
+      "id": "f1-001",
+      "pos": "0.0",
+      "kind": "foot",
+      "ids": [],
+      "hrefs": [
+        "21_11_Walk_Slowly_but_Ne.xhtml#footnote-015-backlink"
+      ]
+    }
+  ],
+  "status": "draft; source positions are 0-based XHTML body-child indices, with subpositions for nested blocks."
+}
