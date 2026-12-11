@@ -16,6 +16,8 @@
 
 - [chapter-6.json](./chapter-6.json)：第 6 章《有哪些描述性假设？》，PDF 第 44–50 页，共 89 个来源块；**未经审校的初译草稿**。[英文来源](../sources/chapter-6.json) · [TODO](../todo/chapter-6.md)。
 
+- [chapter-7.json](./chapter-7.json)：第 7 章《推理中是否存在谬误？》，PDF 第 51–64 页，164 个来源块；**未经审校初稿**。[英文来源](../sources/chapter-7.json) · [TODO](../todo/chapter-7.md)。
+
 只有另一审校者／独立代理逐块对照原文、留下身份和范围、具体问题、整改与复核通过结论，以及最终哈希，才允许晋级 [translations/](../translations/README.md)。否则不得制作正式 HTML。
 
 统一准则：[TRANSLATION_STANDARDS.md](../../TRANSLATION_STANDARDS.md)。
