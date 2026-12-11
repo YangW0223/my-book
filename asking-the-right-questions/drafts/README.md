@@ -24,6 +24,8 @@
 
 - [chapter-10.json](./chapter-10.json)：第 10 章《是否存在其他可能的原因？》，PDF 第 84–93 页，137 个来源块；**未经审校的初译草稿**。[来源](../sources/chapter-10.json) · [TODO](../todo/chapter-10.md)。
 
+- [chapter-11.json](./chapter-11.json)：第 11 章《统计数据是否具有误导性？》，PDF 第 94–99 页，84 个来源块；**未经审校初译草稿**。[来源](../sources/chapter-11.json) · [TODO](../todo/chapter-11.md)。
+
 只有另一审校者／独立代理逐块对照原文、留下身份和范围、具体问题、整改与复核通过结论，以及最终哈希，才允许晋级 [translations/](../translations/README.md)。否则不得制作正式 HTML。
 
 统一准则：[TRANSLATION_STANDARDS.md](../../TRANSLATION_STANDARDS.md)。

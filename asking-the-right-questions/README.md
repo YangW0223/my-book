@@ -2,7 +2,7 @@
 
 作者：M. Neil Browne、Stuart M. Keeley。英文副标题：*A Guide to Critical Thinking*。
 
-> **状态：序言自检草稿已移入 `drafts/`，正等待独立审校；正式译文与正式发布尚未开始，正文第 1–10 章已有未审校草稿，其余 4 章尚未翻译。** 这是根据本次上传的英文 PDF 建立的翻译工作目录，不是已发布的中文译本。中文书名与下列章节工作译名供本项目使用，章节标题在逐章对校后定稿。
+> **状态：序言自检草稿已移入 `drafts/`，正等待独立审校；正式译文与正式发布尚未开始，正文第 1–11 章已有未审校草稿，其余 3 章尚未翻译。** 这是根据本次上传的英文 PDF 建立的翻译工作目录，不是已发布的中文译本。中文书名与下列章节工作译名供本项目使用，章节标题在逐章对校后定稿。
 
 ## 英文版本与来源核验
 
@@ -30,7 +30,7 @@
 | 第 8 章 | HOW GOOD IS THE EVIDENCE: INTUITION, PERSONAL EXPERIENCE, TESTIMONIALS, AND APPEALS TO AUTHORITY? | 证据可靠吗：直觉、个人经历、个人证言与诉诸权威？ | 65–72 | 草稿完成，未审校 |
 | 第 9 章 | HOW GOOD IS THE EVIDENCE: PERSONAL OBSERVATION, RESEARCH STUDIES, CASE EXAMPLES, AND ANALOGIES? | 证据可靠吗：个人观察、研究、个案与类比？ | 73–83 | 草稿完成，未审校 |
 | 第 10 章 | ARE THERE RIVAL CAUSES? | 是否存在其他可能的原因？ | 84–93 | 草稿完成，未审校 |
-| 第 11 章 | ARE THE STATISTICS DECEPTIVE? | 统计数据是否具有误导性？ | 94–99 | 待译 |
+| 第 11 章 | ARE THE STATISTICS DECEPTIVE? | 统计数据是否具有误导性？ | 94–99 | 草稿完成，未审校 |
 | 第 12 章 | WHAT SIGNIFICANT INFORMATION IS OMITTED? | 遗漏了哪些重要信息？ | 100–106 | 待译 |
 | 第 13 章 | WHAT REASONABLE CONCLUSIONS ARE POSSIBLE? | 可以得出哪些合理结论？ | 107–112 | 待译 |
 | 第 14 章 | PRACTICE AND REVIEW | 练习与回顾 | 113–118 | 待译 |
