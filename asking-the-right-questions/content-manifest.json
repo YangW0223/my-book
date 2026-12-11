@@ -183,8 +183,14 @@
         65,
         72
       ],
-      "status": "not_started",
-      "filename": "chapter-8.html"
+      "status": "draft",
+      "filename": "chapter-8.html",
+      "sourcePath": "sources/chapter-8.json",
+      "draftPath": "drafts/chapter-8.json",
+      "sourceBlockCount": 123,
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started",
+      "note": "Initial draft PDF pages 65–72; medical/examples require later source review; unreviewed and unpublished."
     },
     {
       "id": "chapter-9",
@@ -329,5 +335,5 @@
     }
   ],
   "lastPlanningAudit": "2026-12-11 (source PDF metadata and table of contents reviewed; full page-level proofing not completed)",
-  "lastContentProgressAudit": "2026-12-11 (chapter 7 draft)"
+  "lastContentProgressAudit": "2026-12-11 (chapter 8 draft)"
 }
