@@ -1,0 +1,15 @@
+{
+  "id": "about-author",
+  "translations": {
+    "b1-001": "作者介绍",
+    "b1-002": "<b>詹姆斯·克利尔（James Clear）</b>的作品曾刊载于<i>《纽约时报》</i>、<i>《时代》周刊</i>和<i>《企业家》</i>，也曾登上<i>《CBS 今晨》</i>节目。世界各地的高校还把他的作品纳入教学。他的网站 jamesclear.com 每月接待数百万访客，有数十万人订阅他的电子邮件通讯。他创办了习惯学院（The Habits Academy）。这是一个领先的培训平台，面向希望在生活和工作中养成更好习惯的组织和个人。",
+    "b2-001": "接下来想<br>读什么？",
+    "b2-002": "<a href=\"http://links.penguinrandomhouse.com/type/prhebooklanding/isbn/9780735211308/display/1\">找到下一本<br>好书！</a>",
+    "b2-003": "收到专为你挑选的图书推荐，并了解这位作者的最新动态。",
+    "b2-004": "<a href=\"http://links.penguinrandomhouse.com/type/prhebooklanding/isbn/9780735211308/display/2\">立即注册。</a>",
+    "b2-005": "_147447967_"
+  },
+  "translator_notes": [
+    "这篇作者介绍译自英文原书。网站访问量与邮件订阅量沿用原书出版时的数字。"
+  ]
+}

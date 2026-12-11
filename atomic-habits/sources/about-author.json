@@ -1,0 +1,83 @@
+{
+  "id": "about-author",
+  "kind": "supplement",
+  "label": "书后资料",
+  "title": "作者介绍与出版方说明",
+  "files": [
+    "OEBPS/xhtml/77_About_the_Author.xhtml",
+    "OEBPS/xhtml/next-reads.xhtml"
+  ],
+  "blocks": [
+    {
+      "id": "b1-001",
+      "tag": "h1",
+      "css_class": "x13-BM-About-Au-Head",
+      "source_file": "OEBPS/xhtml/77_About_the_Author.xhtml",
+      "html": "About the Author",
+      "text": "About the Author"
+    },
+    {
+      "id": "b1-002",
+      "tag": "p",
+      "css_class": "x13-BM-About-Au",
+      "source_file": "OEBPS/xhtml/77_About_the_Author.xhtml",
+      "html": "<b>James Clear</b>'s work has appeared in the <i>New York Times</i>, <i>Time</i>, and <i>Entrepreneur</i>, and on <i>CBS This Morning</i>, and is taught in colleges around the world. His website, jamesclear.com, receives millions of visitors each month, and hundreds of thousands subscribe to his email newsletter. He is the creator of The Habits Academy, the premier training platform for organizations and individuals that are interested in building better habits in life and work.",
+      "text": "James Clear's work has appeared in the New York Times, Time, and Entrepreneur, and on CBS This Morning, and is taught in colleges around the world. His website, jamesclear.com, receives millions of visitors each month, and hundreds of thousands subscribe to his email newsletter. He is the creator of The Habits Academy, the premier training platform for organizations and individuals that are interested in building better habits in life and work."
+    },
+    {
+      "id": "b2-001",
+      "tag": "h1",
+      "css_class": "",
+      "source_file": "OEBPS/xhtml/next-reads.xhtml",
+      "html": "\n\t\t\t\tWhat’s next on<br> your reading list?",
+      "text": "What’s next on your reading list?"
+    },
+    {
+      "id": "b2-002",
+      "tag": "p",
+      "css_class": "",
+      "source_file": "OEBPS/xhtml/next-reads.xhtml",
+      "html": "<a href=\"http://links.penguinrandomhouse.com/type/prhebooklanding/isbn/9780735211308/display/1\">Discover your next<br> great read!</a>",
+      "text": "Discover your next great read!"
+    },
+    {
+      "id": "b2-003",
+      "tag": "p",
+      "css_class": "x-small",
+      "source_file": "OEBPS/xhtml/next-reads.xhtml",
+      "html": "Get personalized book picks and up-to-date news about this author.",
+      "text": "Get personalized book picks and up-to-date news about this author."
+    },
+    {
+      "id": "b2-004",
+      "tag": "p",
+      "css_class": "",
+      "source_file": "OEBPS/xhtml/next-reads.xhtml",
+      "html": "<a href=\"http://links.penguinrandomhouse.com/type/prhebooklanding/isbn/9780735211308/display/2\">Sign up now.</a>",
+      "text": "Sign up now."
+    },
+    {
+      "id": "b2-005",
+      "tag": "p",
+      "css_class": "identifier",
+      "source_file": "OEBPS/xhtml/next-reads.xhtml",
+      "html": "_147447967_",
+      "text": "_147447967_"
+    }
+  ],
+  "body": [
+    {
+      "source_file": "OEBPS/xhtml/77_About_the_Author.xhtml",
+      "html": "<body lang=\"en-US\">\n\t\t<h1 class=\"x13-BM-About-Au-Head\" data-block-id=\"b1-001\">About the Author</h1>\n\t\t<p class=\"x13-BM-About-Au\" data-block-id=\"b1-002\"><b>James Clear</b>'s work has appeared in the <i>New York Times</i>, <i>Time</i>, and <i>Entrepreneur</i>, and on <i>CBS This Morning</i>, and is taught in colleges around the world. His website, jamesclear.com, receives millions of visitors each month, and hundreds of thousands subscribe to his email newsletter. He is the creator of The Habits Academy, the premier training platform for organizations and individuals that are interested in building better habits in life and work.</p>\n\t</body>\n"
+    },
+    {
+      "source_file": "OEBPS/xhtml/next-reads.xhtml",
+      "html": "<body lang=\"en-US\">\n\t\t<div class=\"center\">\n\t\t\t<p><img alt=\"Penguin Random House publisher logo.\" class=\"image_h12\" src=\"../images/next-reads_logo.jpg\"></p>\n\t\t\t<h1 data-block-id=\"b2-001\">\n\t\t\t\tWhat’s next on<br> your reading list?</h1>\n\t\t\t<p data-block-id=\"b2-002\"><a href=\"http://links.penguinrandomhouse.com/type/prhebooklanding/isbn/9780735211308/display/1\">Discover your next<br> great read!</a></p>\n\t\t\t<div aria-hidden=\"true\" class=\"rule\"> </div>\n\t\t\t<p class=\"x-small\" data-block-id=\"b2-003\">Get personalized book picks and up-to-date news about this author.</p>\n\t\t\t<p data-block-id=\"b2-004\"><a href=\"http://links.penguinrandomhouse.com/type/prhebooklanding/isbn/9780735211308/display/2\">Sign up now.</a></p>\n\t\t</div>\n\t\t<p class=\"identifier\" data-block-id=\"b2-005\">_147447967_</p>\n\t</body>\n"
+    }
+  ],
+  "endnotes": [],
+  "footnotes": [],
+  "images": [
+    "OEBPS/images/next-reads_logo.jpg"
+  ]
+}
