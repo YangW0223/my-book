@@ -1,0 +1,754 @@
+{
+  "id": "chapter-18",
+  "sourceBook": "Atomic Habits",
+  "epubSha256": "8b5ed5c8f8c8bbacb5261678b6106239fe2f2cef8a69f9b29f7298d8dc1a0c16",
+  "chapter": "OEBPS/xhtml/30_18_The_Truth_About_Ta.xhtml",
+  "sourceBodySha256": "679498d6fb45ba78247c3e37e6e9a6fcc9146f2ecf5ac389028055bcb2c31217",
+  "sourceNotes": "OEBPS/xhtml/40_Notes.xhtml",
+  "sourceNotesSha256": "ec4cf734cec35357c31a5597fd70723a84e000e8ce07f27affc0a6157bd18f77",
+  "sourceNotesIndexRange": [
+    230,
+    249
+  ],
+  "footnotes": [
+    {
+      "path": "OEBPS/xhtml/69_Footnote.xhtml",
+      "anchor": "footnote_1",
+      "sha256": "d75faf71f42ed223f1158e715f766089cd59ea686f21b744adf4de3d87eb133c",
+      "linear": "no"
+    },
+    {
+      "path": "OEBPS/xhtml/70_Footnote.xhtml",
+      "anchor": "footnote_2",
+      "sha256": "10d60a0c93dab74bb89b6bc58fde6ee209d78769ce7d5c2383687532a296494b",
+      "linear": "no"
+    }
+  ],
+  "images": [],
+  "bodyBlockCount": 63,
+  "noteBlockCount": 20,
+  "footnoteBlockCount": 2,
+  "sourceBlockMapping": [
+    {
+      "id": "b1-001",
+      "pos": "1",
+      "kind": "chapterNumber",
+      "ids": [
+        "_idParaDest-53",
+        "page_217"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-002",
+      "pos": "2",
+      "kind": "chapterTitle",
+      "ids": [
+        "_idParaDest-54"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-003",
+      "pos": "3",
+      "kind": "p",
+      "ids": [
+        "EndnotePhraseInText206"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-004",
+      "pos": "4",
+      "kind": "p",
+      "ids": [
+        "EndnotePhraseInText207"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-005",
+      "pos": "5",
+      "kind": "p",
+      "ids": [
+        "EndnotePhraseInText208",
+        "EndnotePhraseInText209"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-006",
+      "pos": "6",
+      "kind": "p",
+      "ids": [
+        "page_218"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-007",
+      "pos": "7",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-008",
+      "pos": "8",
+      "kind": "p",
+      "ids": [
+        "EndnotePhraseInText210",
+        "EndnotePhraseInText211"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-009",
+      "pos": "9",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-010",
+      "pos": "10",
+      "kind": "p",
+      "ids": [
+        "page_219"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-011",
+      "pos": "11",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-012",
+      "pos": "12",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-013",
+      "pos": "13",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-014",
+      "pos": "14",
+      "kind": "p",
+      "ids": [
+        "EndnotePhraseInText212"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-015",
+      "pos": "15",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-016",
+      "pos": "16",
+      "kind": "h2",
+      "ids": [
+        "page_220"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-017",
+      "pos": "17",
+      "kind": "p",
+      "ids": [
+        "EndnotePhraseInText213",
+        "EndnotePhraseInText214",
+        "EndnotePhraseInText215"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-018",
+      "pos": "18",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-019",
+      "pos": "19.0",
+      "kind": "li",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-020",
+      "pos": "19.1",
+      "kind": "li",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-021",
+      "pos": "19.2",
+      "kind": "li",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-022",
+      "pos": "19.3",
+      "kind": "li",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-023",
+      "pos": "19.4",
+      "kind": "li",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-024",
+      "pos": "20",
+      "kind": "p",
+      "ids": [
+        "page_221",
+        "EndnotePhraseInText216"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-025",
+      "pos": "21",
+      "kind": "p",
+      "ids": [
+        "EndnotePhraseInText217",
+        "EndnotePhraseInText218"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-026",
+      "pos": "22",
+      "kind": "p",
+      "ids": [
+        "EndnotePhraseInText219"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-027",
+      "pos": "23",
+      "kind": "p",
+      "ids": [
+        "EndnotePhraseInText220"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-028",
+      "pos": "24",
+      "kind": "p",
+      "ids": [
+        "page_222",
+        "footnote-028-backlink",
+        "EndnotePhraseInText221",
+        "footnote-027-backlink"
+      ],
+      "hrefs": [
+        "69_Footnote.xhtml#footnote_1",
+        "70_Footnote.xhtml#footnote_2"
+      ]
+    },
+    {
+      "id": "b1-029",
+      "pos": "25",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-030",
+      "pos": "26",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-031",
+      "pos": "27",
+      "kind": "h2",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-032",
+      "pos": "28",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-033",
+      "pos": "29",
+      "kind": "p",
+      "ids": [
+        "page_223"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-034",
+      "pos": "30",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-035",
+      "pos": "31",
+      "kind": "p",
+      "ids": [
+        "EndnotePhraseInText222"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-036",
+      "pos": "32",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-037",
+      "pos": "33",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-038",
+      "pos": "34",
+      "kind": "p",
+      "ids": [
+        "EndnotePhraseInText223"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-039",
+      "pos": "35",
+      "kind": "p",
+      "ids": [
+        "page_224"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-040",
+      "pos": "36",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-041",
+      "pos": "37.0",
+      "kind": "question",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-042",
+      "pos": "37.1",
+      "kind": "question",
+      "ids": [
+        "EndnotePhraseInText224"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-043",
+      "pos": "37.2",
+      "kind": "question",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-044",
+      "pos": "37.3",
+      "kind": "question",
+      "ids": [
+        "page_225"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-045",
+      "pos": "38",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-046",
+      "pos": "39",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-047",
+      "pos": "40",
+      "kind": "p",
+      "ids": [
+        "EndnotePhraseInText225"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-048",
+      "pos": "41",
+      "kind": "p",
+      "ids": [
+        "page_226"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-049",
+      "pos": "42",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-050",
+      "pos": "43",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-051",
+      "pos": "44",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-052",
+      "pos": "45",
+      "kind": "h2",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-053",
+      "pos": "46",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-054",
+      "pos": "47",
+      "kind": "p",
+      "ids": [
+        "page_227"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "b1-055",
+      "pos": "48",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-056",
+      "pos": "49",
+      "kind": "p",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-057",
+      "pos": "50",
+      "kind": "summaryHeading",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-058",
+      "pos": "51.0",
+      "kind": "li",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-059",
+      "pos": "51.1",
+      "kind": "li",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-060",
+      "pos": "51.2",
+      "kind": "li",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-061",
+      "pos": "51.3",
+      "kind": "li",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-062",
+      "pos": "51.4",
+      "kind": "li",
+      "ids": [],
+      "hrefs": []
+    },
+    {
+      "id": "b1-063",
+      "pos": "51.5",
+      "kind": "li",
+      "ids": [
+        "page_228"
+      ],
+      "hrefs": []
+    },
+    {
+      "id": "n1-001",
+      "pos": "230",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "30_18_The_Truth_About_Ta.xhtml#EndnotePhraseInText206",
+        "https://www.biography.com/people/michael-phelps-345192"
+      ]
+    },
+    {
+      "id": "n2-001",
+      "pos": "231",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "30_18_The_Truth_About_Ta.xhtml#EndnotePhraseInText207",
+        "https://www.iaaf.org/news/news/el-guerrouj-the-greatest-of-all-time"
+      ]
+    },
+    {
+      "id": "n3-001",
+      "pos": "232",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "30_18_The_Truth_About_Ta.xhtml#EndnotePhraseInText208",
+        "http://www.espn.com/olympics/summer08/fanguide/athlete?athlete=29547l",
+        "http://www.espn.com/oly/summer08/fanguide/athlete?athlete=29886"
+      ]
+    },
+    {
+      "id": "n4-001",
+      "pos": "233",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "30_18_The_Truth_About_Ta.xhtml#EndnotePhraseInText209"
+      ]
+    },
+    {
+      "id": "n5-001",
+      "pos": "234",
+      "kind": "note",
+      "ids": [
+        "page_294"
+      ],
+      "hrefs": [
+        "30_18_The_Truth_About_Ta.xhtml#EndnotePhraseInText210",
+        "https://www.runnersworld.com/sweat-science/the-incredible-shrinking-marathoner"
+      ]
+    },
+    {
+      "id": "n6-001",
+      "pos": "235",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "30_18_The_Truth_About_Ta.xhtml#EndnotePhraseInText211",
+        "http://www.vox.com/2016/8/9/12387684/olympic-heights"
+      ]
+    },
+    {
+      "id": "n7-001",
+      "pos": "236",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "30_18_The_Truth_About_Ta.xhtml#EndnotePhraseInText212",
+        "https://tim.blog/2018/02/20/gabor-mate/"
+      ]
+    },
+    {
+      "id": "n8-001",
+      "pos": "237",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "30_18_The_Truth_About_Ta.xhtml#EndnotePhraseInText213",
+        "https://soundcloud.com/edgefoundationinc/edge2016-robert-plomin"
+      ]
+    },
+    {
+      "id": "n9-001",
+      "pos": "238",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "30_18_The_Truth_About_Ta.xhtml#EndnotePhraseInText214",
+        "http://www.nytimes.com/1986/12/02/science/major-personality-study-finds-that-traits-are-mostly-inherited.html?pagewanted=all"
+      ]
+    },
+    {
+      "id": "n10-001",
+      "pos": "239",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "30_18_The_Truth_About_Ta.xhtml#EndnotePhraseInText215"
+      ]
+    },
+    {
+      "id": "n11-001",
+      "pos": "240",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "30_18_The_Truth_About_Ta.xhtml#EndnotePhraseInText216"
+      ]
+    },
+    {
+      "id": "n12-001",
+      "pos": "241",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "30_18_The_Truth_About_Ta.xhtml#EndnotePhraseInText217"
+      ]
+    },
+    {
+      "id": "n13-001",
+      "pos": "242",
+      "kind": "note",
+      "ids": [
+        "page_295"
+      ],
+      "hrefs": [
+        "30_18_The_Truth_About_Ta.xhtml#EndnotePhraseInText218"
+      ]
+    },
+    {
+      "id": "n14-001",
+      "pos": "243",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "30_18_The_Truth_About_Ta.xhtml#EndnotePhraseInText219"
+      ]
+    },
+    {
+      "id": "n15-001",
+      "pos": "244",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "30_18_The_Truth_About_Ta.xhtml#EndnotePhraseInText220"
+      ]
+    },
+    {
+      "id": "n16-001",
+      "pos": "245",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "30_18_The_Truth_About_Ta.xhtml#EndnotePhraseInText221"
+      ]
+    },
+    {
+      "id": "n17-001",
+      "pos": "246",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "30_18_The_Truth_About_Ta.xhtml#EndnotePhraseInText222"
+      ]
+    },
+    {
+      "id": "n18-001",
+      "pos": "247",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "30_18_The_Truth_About_Ta.xhtml#EndnotePhraseInText223",
+        "https://www.nytimes.com/2007/10/21/jobs/21pre.html"
+      ]
+    },
+    {
+      "id": "n19-001",
+      "pos": "248",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "30_18_The_Truth_About_Ta.xhtml#EndnotePhraseInText224"
+      ]
+    },
+    {
+      "id": "n20-001",
+      "pos": "249",
+      "kind": "note",
+      "ids": [],
+      "hrefs": [
+        "30_18_The_Truth_About_Ta.xhtml#EndnotePhraseInText225",
+        "http://dilbertblog.typepad.com/the_dilbert_blog/2007/07/career-advice.html"
+      ]
+    },
+    {
+      "id": "f1-001",
+      "pos": "0.0",
+      "kind": "foot",
+      "ids": [],
+      "hrefs": [
+        "30_18_The_Truth_About_Ta.xhtml#footnote-028-backlink",
+        "http://atomichabits.com/personality"
+      ]
+    },
+    {
+      "id": "f2-001",
+      "pos": "0.0",
+      "kind": "foot",
+      "ids": [],
+      "hrefs": [
+        "30_18_The_Truth_About_Ta.xhtml#footnote-027-backlink"
+      ]
+    }
+  ],
+  "status": "draft; source positions are 0-based XHTML body-child indices, with subpositions for nested lists and question blocks."
+}
