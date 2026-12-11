@@ -203,8 +203,14 @@
         73,
         83
       ],
-      "status": "not_started",
-      "filename": "chapter-9.html"
+      "status": "draft",
+      "filename": "chapter-9.html",
+      "sourcePath": "sources/chapter-9.json",
+      "draftPath": "drafts/chapter-9.json",
+      "sourceBlockCount": 138,
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started",
+      "note": "Full initial draft PDF 73–83, no review or publication; exercise 3 lacks sample answer in source."
     },
     {
       "id": "chapter-10",
@@ -335,5 +341,5 @@
     }
   ],
   "lastPlanningAudit": "2026-12-11 (source PDF metadata and table of contents reviewed; full page-level proofing not completed)",
-  "lastContentProgressAudit": "2026-12-11 (chapter 8 draft)"
+  "lastContentProgressAudit": "2026-12-11 (chapter 9 draft)"
 }

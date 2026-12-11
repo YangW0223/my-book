@@ -20,6 +20,8 @@
 
 - [chapter-8.json](./chapter-8.json)：第 8 章《证据可靠吗：直觉、个人经历、个人证言与诉诸权威？》，PDF 第 65–72 页，123 个来源块；**未审校初稿**。[来源](../sources/chapter-8.json) · [TODO](../todo/chapter-8.md)。
 
+- [chapter-9.json](./chapter-9.json)：第 9 章《证据可靠吗：个人观察、研究、个案与类比？》，PDF 第 73–83 页，138 个来源块；**未经审校的初译草稿**。[来源](../sources/chapter-9.json) · [TODO](../todo/chapter-9.md)。
+
 只有另一审校者／独立代理逐块对照原文、留下身份和范围、具体问题、整改与复核通过结论，以及最终哈希，才允许晋级 [translations/](../translations/README.md)。否则不得制作正式 HTML。
 
 统一准则：[TRANSLATION_STANDARDS.md](../../TRANSLATION_STANDARDS.md)。
