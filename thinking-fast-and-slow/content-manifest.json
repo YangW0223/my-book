@@ -36,7 +36,7 @@
     "chapterCount": 38,
     "partCount": 5,
     "trackedUnits": 55,
-    "draftCount": 28,
+    "draftCount": 29,
     "independentReviewedCount": 0,
     "publishedCount": 0,
     "spineCoverage": 70
@@ -1471,7 +1471,7 @@
         "Failing a Test",
         "Speaking of the Outside View"
       ],
-      "status": "not_started",
+      "status": "draft",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "number": 23,
@@ -1481,7 +1481,29 @@
         "file": "OEBPS/9781429969352_not01.xhtml",
         "group": "23: The Outside View"
       },
-      "footnotes": []
+      "footnotes": [],
+      "sourceBlockCount": 63,
+      "translatedBlockCount": 63,
+      "coverage": {
+        "expected": 63,
+        "translated": 63,
+        "missing": 0,
+        "duplicate": 0,
+        "withoutSource": 0
+      },
+      "sourceArchive": {
+        "location": "/my-book/thinking-fast-and-slow/sources/chapter-23.json",
+        "sha256": "9ef344d3d8749b4b2911356089ea533aa568754039402451d4055d9e5bae05ea",
+        "sizeBytes": 75516
+      },
+      "draftArchive": {
+        "location": "/my-book/thinking-fast-and-slow/drafts/chapter-23.json",
+        "sha256": "6a1f9522efcf287b243f36efde7946d07a80b8a9348f49f7b43ad2270078f676",
+        "sizeBytes": 27417
+      },
+      "storage": "private_library",
+      "sourceAuditNotes": "正文53块（含三组列表）、集中尾注10块。保留课程开发的40%失败率、7–10年完成时间与实际八年，苏格兰议会预算变化、铁路需求预测和厨房改造金额，以及参考类别预测的三步方法。区分内部/外部视角、局内/局外人视角、基准预测和沉没成本谬误；原书文献作者拼写和卷期按原样保留，未外部核验。",
+      "proofreadingPath": "proofreading/chapter-23.md"
     },
     {
       "id": "chapter-24",
