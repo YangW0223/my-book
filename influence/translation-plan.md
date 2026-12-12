@@ -17,7 +17,7 @@
 | 3 | [dedication](./todo/dedication.md) | 献词 | `9780062937674_Dedication.xhtml#ded` | 43 | 0 | 0 | 独审通过，已存私人审定稿 |
 | 4 | [table-of-contents](./todo/table-of-contents.md) | 原书目录 | `9780062937674_Contents.xhtml` | 91 | 0 | 0 | 独审通过，已存私人审定稿 |
 | 5 | [preface](./todo/preface.md) | 序言 | `9780062937674_Preface.xhtml#pre` | 889 | 0 | 2 | 独审通过，已存私人审定稿 |
-| 6 | [introduction](./todo/introduction.md) | 导言 | `9780062937674_Introduction.xhtml#intro` | 1,435 | 0 | 1 | 待审校（私人初稿） |
+| 6 | [introduction](./todo/introduction.md) | 导言 | `9780062937674_Introduction.xhtml#intro` | 1,435 | 0 | 1 | 独审通过，已存私人审定稿 |
 | 7 | [chapter-1](./todo/chapter-1.md) | 影响力的杠杆：说服的工具 | `9780062937674_Chapter_1.xhtml#ch1` | 6,954 | 3 | 8 | 正文与尾注初译完成，图1.1小字待核 |
 | 8 | [chapter-2](./todo/chapter-2.md) | 互惠：给予与回报 | `9780062937674_Chapter_2.xhtml#ch2` | 16,475 | 6 | 12 | 203/205 可完整初审，2 项遗留 |
 | 9 | [chapter-3](./todo/chapter-3.md) | 喜好：友善的窃贼 | `9780062937674_Chapter_3.xhtml#ch3` | 17,027 | 9 | 18 | 未开始 |
@@ -85,7 +85,7 @@
 
 ## 6. 当前进度与阻塞
 
-- 全书 25 项，独审覆盖 5/25，通过 5/25（正文 0/9），共 5235 块映射，54 块仍待核。公开发布 0/9 章。
+- 全书 25 项，独审覆盖 6/25，通过 6/25（正文 0/9），共 5235 块映射，54 块仍待核。公开发布 0/9 章。
 - 图像、实验、文献和索引随篇独立复核，遗留按块登记。
 - 公开传播许可未核验；如私人归档无法读取或 SHA 不一致，阻塞相关翻译，不能依据摘要补写。
 - 书架保持 preparing；没有正式 HTML，不构建或发布阅读正文。

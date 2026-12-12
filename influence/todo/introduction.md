@@ -1,11 +1,11 @@
 # introduction｜导言（Introduction）
 
-- 状态：三遍译者自检完成，待独立审校（私人草稿）
+- 状态：独审通过，已存私人审定稿。
 - 来源：`OEBPS/text/9780062937674_Introduction.xhtml#intro`（spine 第 6 项），SHA-256 `05e73e71490f4fa8d2297f81f8326f4938a14661bcd98683c935e51d614bbc45`。
 - 约词数：1435（不含图中字符）；图像引用：0；正文集中尾注引用：1。
 - 上一项：[preface](./preface.md)；下一项：[chapter-1](./chapter-1.md)。
 - 目标：私人 `sources/introduction.json`、`drafts/introduction.json`、独审通过后 `translations/introduction.json`；审校记录 `proofreading/introduction.md`；获授权后才可生成正式阅读页面。
-- 阻塞：公开传播许可未核验；独立审校尚未执行。
+- 阻塞：公开传播许可待核验。
 
 ## G0 来源与拆分
 
@@ -32,9 +32,9 @@
 
 ### 独立审校
 
-- [ ] 另一审校者/独立代理全篇逐块英中核对，记录身份、覆盖范围、真实哈希及问题依据。
-- [ ] 译者完成重要问题修订，独审者复核受影响内容，记录最终哈希及明确通过结论。
-- [ ] 独审通过才晋级私人 translations/introduction.json，同步 TODO、清单与审校证据。无独审不得晋级。
+- [x] 另一审校者/独立代理全篇逐块英中核对，记录身份、覆盖范围、真实哈希及问题依据。
+- [x] 译者完成重要问题修订，独审者复核受影响内容，记录最终哈希及明确通过结论。
+- [x] 独审通过才晋级私人 translations/introduction.json，同步 TODO、清单与审校证据。无独审不得晋级。
 
 ## G3–G5 发布与验证
 
@@ -59,3 +59,7 @@
 - 实际XHTML 13个正文块及1条原注对照，核对实验与参与式观察、七项原理、三种核心动机、研究证据限定及自利规则原注。修订4个译文块（其中1条原注），保留作者的历史陈述与原有术语。 14/14 块完成第一遍原文逐块对照、第二遍中文通读、第三遍最终英中回核；缺失、重复、空译、无来源译文均 0；本篇 G1 通过。
 - 新草稿 SHA-256 `8b2fd875d0dbaeb81e08ecb4bb205f7c09f44180513221a502c34af5e788b8b6`，保存于私人 `/my-book/influence/drafts/introduction.json`，重新取回核验字节与哈希完全一致；旧稿备份于私人 review-history/2026-12-12-initial/。完整私有审校报告 `/my-book/influence/proofreading/introduction.md`，SHA-256 `082169e56233cfddcf6a9667d61b3fecc9fb3da83ae76530a32023ada66acbef`。
 - 相关原注已登记到集中尾注待复用清单，跨篇同步尚未完成。 三遍自检完成，待独立审校；无 G2 放行、无正式译文或公开发布，未执行构建。GitHub 仅提交元数据。下一项：`chapter-1`。
+
+## 2026-12-12 独审结果
+
+逐块对照 14/14，完整处理 14，待核 0。缺失映射、重复及无来源译文均为 0。独审通过，已存私人审定稿。参见[审校人与版本证据](../proofreading/introduction.md)。

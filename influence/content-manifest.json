@@ -501,10 +501,10 @@
       "imageReferences": 0,
       "noteReferences": 1,
       "plannedUnits": "按完整论证与故事分段",
-      "status": "draft",
+      "status": "reviewed",
       "sourceAuditStatus": "source_rechecked_g1_complete",
-      "translatorSelfReviewStatus": "completed_pending_independent_review",
-      "independentReviewStatus": "not_started",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "passed",
       "sourcePath": "sources/introduction.json",
       "draftPath": "drafts/introduction.json",
       "translationPath": "translations/introduction.json",
@@ -515,7 +515,7 @@
       "draftArchive": {
         "status": "uploaded_private_library",
         "location": "/my-book/influence/drafts/introduction.json",
-        "sha256": "8b2fd875d0dbaeb81e08ecb4bb205f7c09f44180513221a502c34af5e788b8b6"
+        "sha256": "1beb96fd183d854f427799c5832989e742677afc0d9bb0c33e466da8740749da"
       },
       "sourceArchive": {
         "location": "/my-book/influence/sources/introduction.json",
@@ -523,15 +523,16 @@
       },
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/introduction.md",
-        "status": "translator_self_review_completed",
-        "sha256": "082169e56233cfddcf6a9667d61b3fecc9fb3da83ae76530a32023ada66acbef"
+        "status": "passed",
+        "sha256": "83ce711e03616a39693f4a8b61ab5a5514ce9777f342d8f0a671269f40f2f9ce"
       },
       "coverage": {
         "expected": 14,
         "translated": 14,
         "missing": 0,
         "duplicate": 0,
-        "unmapped": 0
+        "unmapped": 0,
+        "partial": 0
       },
       "initialReview": {
         "date": "2026-12-12",
@@ -551,7 +552,32 @@
       },
       "pendingCrossUnitChecks": [
         "集中尾注按最终核验的章内稿复用，未勾选集中尾注同步完成。"
-      ]
+      ],
+      "independentReview": {
+        "date": "2026-12-12",
+        "reviewer": "front_g2",
+        "reviewedBlocks": 14,
+        "receivedDraftSha256": "8b2fd875d0dbaeb81e08ecb4bb205f7c09f44180513221a502c34af5e788b8b6",
+        "recheckedDraftSha256": "1beb96fd183d854f427799c5832989e742677afc0d9bb0c33e466da8740749da",
+        "sourceSha256": "57819904032398262e5412e251382d9d025ae6961d1db0a6efd350dfe4f00690",
+        "changedBlocks": 4,
+        "editsByLevel": {
+          "P1": 1,
+          "P2": 3
+        },
+        "resolvedIds": [],
+        "openIds": [],
+        "proofreadingSha256": "83ce711e03616a39693f4a8b61ab5a5514ce9777f342d8f0a671269f40f2f9ce",
+        "decision": "passed"
+      },
+      "pendingItems": [
+        "公开传播许可待核验。"
+      ],
+      "translationArchive": {
+        "status": "verified_private",
+        "location": "/my-book/influence/translations/introduction.json",
+        "sha256": "532843fc751128cc97d08c754dd9e35768a839e3601e4d67f5b8d91fed5e597a"
+      }
     },
     {
       "id": "chapter-1",
@@ -2467,13 +2493,13 @@
   "progress": {
     "totalSpineEntries": 25,
     "bodyChapters": 9,
-    "draftCount": 13,
-    "independentReviewPassedCount": 5,
+    "draftCount": 12,
+    "independentReviewPassedCount": 6,
     "publishedChapterCount": 0,
     "status": "preparing",
     "partialDraftCount": 7,
     "translatorSelfReviewCompletedCount": 18,
-    "currentTask": "independent-review:introduction",
+    "currentTask": "independent-review:chapter-1",
     "accessibleScopeReviewCompletedButG1BlockedCount": 7,
     "translatorSelfReviewCoverageCount": 25,
     "initialReviewCoverageStatus": "complete_with_open_items",
@@ -2488,9 +2514,9 @@
       "reconciledAuthorNoteParagraphs": 176,
       "reviewedChapterImageOccurrences": 58
     },
-    "independentReviewCoverageCount": 5,
+    "independentReviewCoverageCount": 6,
     "independentReviewOpenCount": 0,
-    "privateTranslationCount": 5,
+    "privateTranslationCount": 6,
     "pendingMappings": 54
   }
 }
