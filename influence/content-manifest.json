@@ -1400,7 +1400,7 @@
       "id": "chapter-6",
       "kind": "chapter",
       "title": "Scarcity: The Rule of the Few",
-      "titleZhWorking": "稀缺：少数之物的法则",
+      "titleZhWorking": "稀缺：稀少之物的法则",
       "spineOrder": 12,
       "epubPath": "OEBPS/text/9780062937674_Chapter_6.xhtml",
       "anchor": "ch6",
@@ -1408,10 +1408,10 @@
       "imageReferences": 6,
       "noteReferences": 8,
       "plannedUnits": "章首引入；Scarcity: Less Is Best and Loss Is Worst；Psychological Reactance（按年龄、审查、降低逆反小节拆分）；Optimal Conditions（按小节）；Defense；SUMMARY",
-      "status": "partial_draft",
-      "sourceAuditStatus": "source_blocks_registered_all_6_images_viewed",
-      "translatorSelfReviewStatus": "reviewed_accessible_blocks_pending_g1_resolution",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "sourceAuditStatus": "source_rechecked_g1_complete",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "passed",
       "sourcePath": "sources/chapter-6.json",
       "draftPath": "drafts/chapter-6.json",
       "translationPath": "translations/chapter-6.json",
@@ -1419,20 +1419,20 @@
       "todoPath": "todo/chapter-6.md",
       "sourceBlockCount": 212,
       "mappedBlockCount": 212,
-      "translatedBlockCount": 211,
+      "translatedBlockCount": 212,
       "coverage": {
         "expected": 212,
         "mapped": 212,
-        "translated": 211,
-        "partial": 1,
+        "translated": 212,
+        "partial": 0,
         "missing": 0,
         "duplicate": 0,
         "unmapped": 0,
         "bodyText": {
           "expected": 195,
           "mapped": 195,
-          "translated": 194,
-          "partial": 1
+          "translated": 195,
+          "partial": 0
         },
         "authorNotes": {
           "expected": 11,
@@ -1452,7 +1452,7 @@
       "draftArchive": {
         "status": "uploaded_private_library",
         "location": "/my-book/influence/drafts/chapter-6.json",
-        "sha256": "f7d7f0cfaacbb2f243f2e945ad11c075aa1674a30d69de10c961fa64adefffff"
+        "sha256": "2bc8800108180cf2fe99c009e211abe8164a079eba17ccc618f673835635762a"
       },
       "sourceArchive": {
         "location": "/my-book/influence/sources/chapter-6.json",
@@ -1460,12 +1460,10 @@
       },
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/chapter-6.md",
-        "status": "translator_self_review_accessible_scope_complete_g1_blocked",
-        "sha256": "2b14c1d853c8c388e4f20b85e84c28667c090ec848fd8153e2ddb1b703b17da7"
+        "status": "passed",
+        "sha256": "0ad12a71f1aa688834aff5a384a2dc50a56434d38db0df7291a4faff4c48f2ee"
       },
       "pendingItems": [
-        "chapter-6-085：原文将两位虚构人物的悲剧性自杀描述为获得永久结合的行为；初稿保留悲剧事实与心理逆反论点，避免浪漫化表述，非完全逐句翻译。",
-        "独立审校待执行。",
         "公开传播许可待核验。"
       ],
       "initialReviewPartial": {
@@ -1509,6 +1507,30 @@
         "verifiedNoteTargets": 8,
         "independentReviewStatus": "not_started",
         "nextUnit": "chapter-7"
+      },
+      "independentReview": {
+        "date": "2026-12-12",
+        "reviewer": "reciprocity_g2",
+        "reviewedBlocks": 212,
+        "receivedDraftSha256": "f7d7f0cfaacbb2f243f2e945ad11c075aa1674a30d69de10c961fa64adefffff",
+        "recheckedDraftSha256": "2bc8800108180cf2fe99c009e211abe8164a079eba17ccc618f673835635762a",
+        "sourceSha256": "1ca9bae6bac0c5b1c2037d2557779aa804fb7f422be8aaf1c19e7a203cf0a8f2",
+        "changedBlocks": 17,
+        "editsByLevel": {
+          "P1": 7,
+          "P2": 11
+        },
+        "resolvedIds": [
+          "chapter-6-085"
+        ],
+        "openIds": [],
+        "proofreadingSha256": "0ad12a71f1aa688834aff5a384a2dc50a56434d38db0df7291a4faff4c48f2ee",
+        "decision": "passed"
+      },
+      "translationArchive": {
+        "status": "verified_private",
+        "location": "/my-book/influence/translations/chapter-6.json",
+        "sha256": "68e5e918b9f56bc57bd4319c9c9065681952f8109060168fb0e8b93e56286bd6"
       }
     },
     {
@@ -2600,13 +2622,13 @@
     "totalSpineEntries": 25,
     "bodyChapters": 9,
     "draftCount": 10,
-    "independentReviewPassedCount": 10,
+    "independentReviewPassedCount": 11,
     "publishedChapterCount": 0,
     "status": "preparing",
-    "partialDraftCount": 5,
-    "translatorSelfReviewCompletedCount": 20,
-    "currentTask": "independent-review:chapter-6",
-    "accessibleScopeReviewCompletedButG1BlockedCount": 5,
+    "partialDraftCount": 4,
+    "translatorSelfReviewCompletedCount": 21,
+    "currentTask": "independent-review:chapter-7",
+    "accessibleScopeReviewCompletedButG1BlockedCount": 4,
     "translatorSelfReviewCoverageCount": 25,
     "initialReviewCoverageStatus": "complete_with_open_items",
     "initialReviewCheckpoint": {
@@ -2620,9 +2642,9 @@
       "reconciledAuthorNoteParagraphs": 176,
       "reviewedChapterImageOccurrences": 58
     },
-    "independentReviewCoverageCount": 11,
+    "independentReviewCoverageCount": 12,
     "independentReviewOpenCount": 1,
-    "privateTranslationCount": 10,
-    "pendingMappings": 30
+    "privateTranslationCount": 11,
+    "pendingMappings": 29
   }
 }

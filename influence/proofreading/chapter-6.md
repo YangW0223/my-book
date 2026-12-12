@@ -1,4 +1,18 @@
-# 第6章｜三遍自检记录
+# 稀缺：稀少之物的法则｜审校记录
+
+## 2026-12-12 独立审校
+
+- 独立审校者 `reciprocity_g2`，与初译和初审分开执行，依据 2021 年增订版 EPUB 和私人来源逐块对读。逐块对照 212/212，完整处理 212，待核 0。缺失映射、重复及无来源译文均为 0。
+- EPUB SHA-256 `05e73e71490f4fa8d2297f81f8326f4938a14661bcd98683c935e51d614bbc45`
+- `sources/chapter-6.json` SHA-256 `1ca9bae6bac0c5b1c2037d2557779aa804fb7f422be8aaf1c19e7a203cf0a8f2`
+- `drafts/chapter-6.json` 送审 SHA-256 `f7d7f0cfaacbb2f243f2e945ad11c075aa1674a30d69de10c961fa64adefffff`，复核 SHA-256 `2bc8800108180cf2fe99c009e211abe8164a079eba17ccc618f673835635762a`
+- 修订 17 块（P1 7 处、P2 11 处），关闭初审遗留 1 块。独立审校通过。已将第6章195块正文、6幅原图、8条原注11段共212块逐一英中对照，并复核18处修改及关联上下文。085结合虚构情节、作者解释及尾注确认原有论点得到完整表达。核实损益比较、情侣研究的叙述范围、饼干的价格与口味评价、竞拍结果、限时与限量的差异及注号链接。初审遗留已处理，未见待解决的P0、P1或P2问题，同意本哈希版本晋级私人译稿。
+- `translations/chapter-6.json` SHA-256 `68e5e918b9f56bc57bd4319c9c9065681952f8109060168fb0e8b93e56286bd6`。独审通过后仅更新外层状态和版本依据，逐块内容与复核稿完全相同。
+- 完整英文依据、原译、修订与核对说明见私人 `proofreading/chapter-6.md`，SHA-256 `0ad12a71f1aa688834aff5a384a2dc50a56434d38db0df7291a4faff4c48f2ee`。
+- P1 已复核位置　`chapter-6-015`、`chapter-6-028`、`chapter-6-085`、`chapter-6-087`、`chapter-6-125`、`chapter-6-note-block-08`、`chapter-6-note-block-09`
+- P2 已复核位置　`chapter-6-031`、`chapter-6-047`、`chapter-6-101`、`chapter-6-105`、`chapter-6-115`、`chapter-6-144`、`chapter-6-150`、`chapter-6-156`、`chapter-6-173`、`chapter-6-190`
+
+## 初审历史
 
 2026-12-12
 
