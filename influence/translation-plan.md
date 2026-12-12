@@ -32,7 +32,7 @@
 | 18 | [notes](./todo/notes.md) | 尾注 | `9780062937674_Notes.xhtml#notes` | 22,208 | 0 | 0 | 独审通过，已存私人审定稿 |
 | 19 | [index](./todo/index.md) | 索引 | `9780062937674_Index.xhtml#ind` | 9,024 | 0 | 0 | 独审通过，已存私人审定稿 |
 | 20 | [about-the-author](./todo/about-the-author.md) | 作者简介 | `About_the_Author.xhtml#ata` | 174 | 0 | 0 | 独审通过，已存私人审定稿 |
-| 21 | [praise](./todo/praise.md) | 新版推荐语 | `9780062937674_Praise.xhtml#praise` | 574 | 0 | 0 | 23/23 初审完成，待独审 |
+| 21 | [praise](./todo/praise.md) | 新版推荐语 | `9780062937674_Praise.xhtml#praise` | 574 | 0 | 0 | 独审通过，已存私人审定稿 |
 | 22 | [backmatter-image](./todo/backmatter-image.md) | 书后图像资料 | `9780062937674_Backmatter.xhtml` | 0 | 1 | 0 | 1/1 初审完成，待独审 |
 | 23 | [bookperk-ad](./todo/bookperk-ad.md) | 出版社推广页 | `9780062937674_BA.xhtml` | 0 | 1 | 0 | 1/1 初审完成，待独审 |
 | 24 | [copyright](./todo/copyright.md) | 版权页 | `9780062937674_Copyright.xhtml#copy` | 271 | 0 | 0 | 19/19 初审完成，待独审 |
@@ -85,7 +85,7 @@
 
 ## 6. 当前进度与阻塞
 
-- 全书 25 项，独审覆盖 20/25，通过 19/25（正文 8/9），共 5235 块映射，2 块仍待核。公开发布 0/9 章。
+- 全书 25 项，独审覆盖 21/25，通过 20/25（正文 8/9），共 5235 块映射，2 块仍待核。公开发布 0/9 章。
 - 图像、实验、文献和索引随篇独立复核，遗留按块登记。
 - 公开传播许可未核验；如私人归档无法读取或 SHA 不一致，阻塞相关翻译，不能依据摘要补写。
 - 书架保持 preparing；没有正式 HTML，不构建或发布阅读正文。
