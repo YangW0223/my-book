@@ -292,7 +292,7 @@
       "translationPath": "translations/chapter-3.json",
       "proofreadingPath": "proofreading/chapter-3.md",
       "todoPath": "todo/chapter-3.md",
-      "translatorSelfReviewStatus": "in_progress",
+      "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "not_started",
       "noteCount": 2,
       "draftStatus": "complete_initial_draft",
@@ -301,11 +301,29 @@
       "partialBlockCount": 0,
       "notesTranslatedCount": 2,
       "sourceFileSha256": "6c6dbd780cafcf5d7c39089ba1f49ba74f8ac3d1a31903740368e89dd1b5727b",
-      "draftFileSha256": "7eaf0b9bf7542beb65f00c8f1c4552caf1cd92d4bdac12a454534683d289c207",
+      "draftFileSha256": "ab339167ff115d03836b0d307ddf6a3562288f802f9df951cc91cc1a5d637d5b",
       "storage": "private_library",
       "sourceArchivePath": "/my-book/never-split-the-difference/sources/chapter-3.json",
       "draftArchivePath": "/my-book/never-split-the-difference/drafts/chapter-3.json",
-      "reviewArchivePath": "/my-book/never-split-the-difference/proofreading/chapter-3.md"
+      "reviewArchivePath": "/my-book/never-split-the-difference/proofreading/chapter-3.md",
+      "reviewFileSha256": "c940f103908e938d8eeaa4f7dc8c968ceedd3279af95be8a23367d19c02e5866",
+      "selfReview": {
+        "date": "2026-12-12",
+        "stage": "three_passes_completed_for_ordinary_blocks",
+        "ordinaryBlockCoverage": 205,
+        "partialContextBlocks": 0,
+        "noteCoverage": 2,
+        "revisedTextBlocks": 88,
+        "issueBlockCounts": {
+          "P1": 9,
+          "P2": 79
+        },
+        "emphasisBlockCount": 12,
+        "emphasisSpanCount": 13,
+        "independentReview": false,
+        "fullChapterPass": false,
+        "priorDraftSha256": "7eaf0b9bf7542beb65f00c8f1c4552caf1cd92d4bdac12a454534683d289c207"
+      }
     },
     {
       "id": "chapter-4",
@@ -1019,7 +1037,7 @@
     "date": "2026-12-12",
     "status": "passed",
     "privateEvidencePath": "/my-book/never-split-the-difference/proofreading/99-structure-audit.json",
-    "sha256": "266c5079ab03fc21f7b25f09fabbfb4031d77677829056bd116f6e297916b913",
+    "sha256": "a2517bb30282263e14a1176219017ce64071ef5b6a44a5b137b8198a2a7d9be5",
     "items": 22,
     "spineResources": 24,
     "imageResources": 3,
