@@ -1113,15 +1113,50 @@
       "imageReferences": 0,
       "noteReferences": 0,
       "plannedUnits": "按原字母序分批；核对原印刷页码和索引词，中文索引词保留英文检索键；不得编造中文页面位置",
-      "status": "not_started",
-      "sourceAuditStatus": "structure_checked_content_audit_pending",
+      "status": "draft",
+      "sourceAuditStatus": "source_blocks_registered_all_index_entries_mapped",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/index.json",
       "draftPath": "drafts/index.json",
       "translationPath": "translations/index.json",
       "proofreadingPath": "proofreading/index.md",
-      "todoPath": "todo/index.md"
+      "todoPath": "todo/index.md",
+      "sourceBlockCount": 2042,
+      "mappedBlockCount": 2042,
+      "translatedBlockCount": 2042,
+      "coverage": {
+        "expected": 2042,
+        "mapped": 2042,
+        "translated": 2042,
+        "partial": 0,
+        "missing": 0,
+        "duplicate": 0,
+        "unmapped": 0,
+        "primaryEntries": 1198,
+        "subentries": 841,
+        "headingAndDisclaimers": 3,
+        "localizedBlocks": 1820,
+        "retainedOriginalNames": 222,
+        "blocksWithPrintedPageRefs": 1964,
+        "inlineCrossReferenceEntries": 36
+      },
+      "draftArchive": {
+        "status": "uploaded_private_library",
+        "location": "/my-book/influence/drafts/index.json",
+        "sha256": "d3360822519fb2e3674537afca7915bd91836b8f6fdc480e128fab5f2c11a734"
+      },
+      "sourceArchive": {
+        "location": "/my-book/influence/sources/index.json",
+        "sha256": "5ff0ac65893b0b37cd4fed8c690360f0ae66fae120285e721c57c7187198680d"
+      },
+      "proofreadingArchive": {
+        "location": "/my-book/influence/proofreading/index.md",
+        "status": "coverage_record_only"
+      },
+      "pendingItems": [
+        "三遍自检及独立审校未执行；索引术语及原书交叉引用待与各章定稿统一。"
+      ]
     },
     {
       "id": "about-the-author",
@@ -1427,7 +1462,7 @@
   "progress": {
     "totalSpineEntries": 25,
     "bodyChapters": 9,
-    "draftCount": 16,
+    "draftCount": 17,
     "independentReviewPassedCount": 0,
     "publishedChapterCount": 0,
     "status": "preparing",
