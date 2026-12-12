@@ -1,11 +1,11 @@
 # chapter-5｜权威：有指向的服从（Authority: Directed Deference）
 
-- 状态：161/172 可完整初审，11 项 G1 遗留。
+- 状态：独审通过，已存私人审定稿。
 - 来源：`OEBPS/text/9780062937674_Chapter_5.xhtml#ch5`（spine 第 11 项），SHA-256 `05e73e71490f4fa8d2297f81f8326f4938a14661bcd98683c935e51d614bbc45`。
 - 约词数：13224（不含图中字符）；图像引用：5；正文集中尾注引用：7。
 - 上一项：[chapter-4](./chapter-4.md)；下一项：[chapter-6](./chapter-6.md)。
 - 目标：私人 `sources/chapter-5.json`、`drafts/chapter-5.json`、独审通过后 `translations/chapter-5.json`；审校记录 `proofreading/chapter-5.md`；获授权后才可生成正式阅读页面。
-- 阻塞：11 项遗留按源块登记，独立审校待执行，公开传播许可待核验。
+- 阻塞：公开传播许可待核验。
 
 ## G0 来源与拆分
 
@@ -19,37 +19,37 @@
 
 ## G1 逐单元翻译与合稿
 
-- [ ] T00 翻译章题、副标题、题记及首个小节前的内容（18/19 块完整，余项待核）
-- [ ] T01 `h2` The Power of Authority Pressure（13/15 块完整，余项待核）
-- [ ] T02 `h2` The Allures and Dangers of Blind Obedience（20/21 块完整，余项待核）
+- [x] T00 翻译章题、副标题、题记及首个小节前的内容
+- [x] T01 `h2` The Power of Authority Pressure
+- [x] T02 `h2` The Allures and Dangers of Blind Obedience
 - [x] T03 `h2` Connotation, Not Content
-- [ ] T04 `h3` Titles（19/21 块完整，余项待核）
-- [ ] T05 `h3` Clothes（10/13 块完整，余项待核）
+- [x] T04 `h3` Titles
+- [x] T05 `h3` Clothes
 - [x] T06 `h3` Trappings
 - [x] T07 `h2` The Credible Authority
-- [ ] T08 `h3` Expertise（5/6 块完整，余项待核）
+- [x] T08 `h3` Expertise
 - [x] T09 `h3` Trustworthiness
 - [x] T10 `h2` Defense
 - [x] T11 `h3` Authoritativeness
-- [ ] T12 `h3` Sly Sincerity（20/21 块完整，余项待核）
+- [x] T12 `h3` Sly Sincerity
 - [x] T13 `h2` SUMMARY
 
 - [x] 随本篇翻译原注及续段，保留注号和引用 ID，供全书复用。
-- [ ] 完成全部自然单元，逐块保留事实、语气、条件、数字和论证边界，合稿防漏重；保存私人 drafts/chapter-5.json。（整章自检稿已存，11 块待核。）
+- [x] 完成全部自然单元，逐块保留事实、语气、条件、数字和论证边界，合稿防漏重；保存私人 drafts/chapter-5.json。
 - [x] 按[通用准则](../../TRANSLATION_STANDARDS.md)核对任务与来源 ID，记录应译、已译、遗漏、重复及无来源译文数量。
 
 ## G2 三遍自检与独立审校
 
-- [ ] 第 1 遍：逐块英中对照核实原意、完整性、否定、限定、逻辑、研究证据与数字。
-- [ ] 第 2 遍：完整中文独立通读，调整表达并回查对应英文。
-- [ ] 第 3 遍：用最终自检稿复核关键改写、图文及尾注。
-- [ ] 核对实际图片/表格/原注/译注/练习/引用和其他材料（无则记依据）；保存真实源文与草稿哈希、三遍覆盖范围及未决问题到 proofreading/chapter-5.md。
+- [x] 第 1 遍：逐块英中对照核实原意、完整性、否定、限定、逻辑、研究证据与数字。
+- [x] 第 2 遍：完整中文独立通读，调整表达并回查对应英文。
+- [x] 第 3 遍：用最终自检稿复核关键改写、图文及尾注。
+- [x] 核对实际图片/表格/原注/译注/练习/引用和其他材料（无则记依据）；保存真实源文与草稿哈希、三遍覆盖范围及未决问题到 proofreading/chapter-5.md。
 
 ### 独立审校
 
-- [ ] 另一审校者/独立代理全篇逐块英中核对，记录身份、覆盖范围、真实哈希及问题依据。
-- [ ] 译者完成重要问题修订，独审者复核受影响内容，记录最终哈希及明确通过结论。
-- [ ] 独审通过才晋级私人 translations/chapter-5.json，同步 TODO、清单与审校证据。无独审不得晋级。
+- [x] 另一审校者/独立代理全篇逐块英中核对，记录身份、覆盖范围、真实哈希及问题依据。
+- [x] 译者完成重要问题修订，独审者复核受影响内容，记录最终哈希及明确通过结论。
+- [x] 独审通过才晋级私人 translations/chapter-5.json，同步 TODO、清单与审校证据。无独审不得晋级。
 
 ## G3–G5 发布与验证
 
@@ -90,3 +90,7 @@
 - [x] 对全章 172 块逐项审读，为其中 161 块完成三遍自检；对余下 11 块记录疑点或概括边界。
 - [x] 保存自检稿和完整审校记录，并回读核验 SHA-256。
 - [ ] 复核遗留：chapter-5-018, chapter-5-027, chapter-5-032, chapter-5-036, chapter-5-068, chapter-5-075, chapter-5-083, chapter-5-084, chapter-5-085, chapter-5-image-04, chapter-5-141。
+
+## 2026-12-12 独审结果
+
+逐块对照 172/172，完整处理 172，待核 0。缺失映射、重复及无来源译文均为 0。独审通过，已存私人审定稿。参见[审校人与版本证据](../proofreading/chapter-5.md)。

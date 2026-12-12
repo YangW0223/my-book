@@ -1254,10 +1254,10 @@
       "imageReferences": 5,
       "noteReferences": 7,
       "plannedUnits": "章首引入；The Power of Authority Pressure；The Allures and Dangers of Blind Obedience；Connotation, Not Content（头衔、服装、外在标志）；The Credible Authority（专业性、可信度）；Defense；SUMMARY",
-      "status": "partial_draft",
-      "sourceAuditStatus": "source_blocks_registered_all_5_images_viewed",
-      "translatorSelfReviewStatus": "reviewed_accessible_blocks_pending_g1_resolution",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "sourceAuditStatus": "source_rechecked_g1_complete",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "passed",
       "sourcePath": "sources/chapter-5.json",
       "draftPath": "drafts/chapter-5.json",
       "translationPath": "translations/chapter-5.json",
@@ -1265,20 +1265,20 @@
       "todoPath": "todo/chapter-5.md",
       "sourceBlockCount": 172,
       "mappedBlockCount": 172,
-      "translatedBlockCount": 161,
+      "translatedBlockCount": 172,
       "coverage": {
         "expected": 172,
         "mapped": 172,
-        "translated": 161,
-        "partial": 11,
+        "translated": 172,
+        "partial": 0,
         "missing": 0,
         "duplicate": 0,
         "unmapped": 0,
         "bodyText": {
           "expected": 156,
           "mapped": 156,
-          "translated": 146,
-          "partial": 10
+          "translated": 156,
+          "partial": 0
         },
         "authorNotes": {
           "expected": 11,
@@ -1291,14 +1291,14 @@
         "images": {
           "expected": 5,
           "mapped": 5,
-          "translated": 4,
-          "partial": 1
+          "translated": 5,
+          "partial": 0
         }
       },
       "draftArchive": {
         "status": "uploaded_private_library",
         "location": "/my-book/influence/drafts/chapter-5.json",
-        "sha256": "1abed193ce8c5baf0b6a874be03f715b367961b76d52f0cb861ebffed2aef137"
+        "sha256": "49e2c4aa8b186101cecd192c8c880b8151ced07ec49c7d45461b2b870a1f1a2e"
       },
       "sourceArchive": {
         "location": "/my-book/influence/sources/chapter-5.json",
@@ -1306,22 +1306,10 @@
       },
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/chapter-5.md",
-        "status": "translator_self_review_accessible_scope_complete_g1_blocked",
-        "sha256": "1117a3bb4f00196663b7faeb871bfd6ba446cf1c69e1013491ece0a3c1027170"
+        "status": "passed",
+        "sha256": "2dc2cbd8f28dc2bf51815c9c31070af124cfd170b1d9aeaf4856ba3c73736356"
       },
       "pendingItems": [
-        "chapter-5-018：戏剧化情境中的具体伤害过程与逐级危险细节采用非操作性概括；下一节完整保留没有真实电击、实验目的和统计结果。",
-        "chapter-5-027：不详述被试自伤细节。",
-        "chapter-5-032：抗议事件中的具体危险位置与伤害经过采用非操作性概括。",
-        "chapter-5-036：宗教故事中具体伤害方式采用概括表述，保留作者对服从的解释。",
-        "chapter-5-068：保留实验药物、处方错误、最高剂量的相对关系及结果；不列具体危险给药剂量。",
-        "chapter-5-075：安全测试案例的具体绕过身份核验、获取设备和数据的操作过程采用防御性概括。",
-        "chapter-5-083：冒充稽核员骗局的详细装束规格略为概括。",
-        "chapter-5-084：诈骗话术及诱导交付存款的具体操作采用概括，保留权威误导机制。",
-        "chapter-5-085：诈骗同伙协作及骗取资金的具体过程采用概括。",
-        "chapter-5-image-04：广告主要引文、活动截止日期、参与资格、联系方式及规则网址已补齐。底条《华尔街日报》引文日期及后续极小字符仍无法可靠辨认。",
-        "chapter-5-141：保留作者的餐饮案例及价格较低的替代菜品所产生的可信度机制；表演细节与逐句说辞以概括方式呈现。",
-        "独立审校待执行。",
         "公开传播许可待核验。"
       ],
       "initialReviewPartial": {
@@ -1372,6 +1360,40 @@
         "verifiedNoteTargets": 7,
         "independentReviewStatus": "not_started",
         "nextUnit": "chapter-6"
+      },
+      "independentReview": {
+        "date": "2026-12-12",
+        "reviewer": "liking_g2",
+        "reviewedBlocks": 172,
+        "receivedDraftSha256": "1abed193ce8c5baf0b6a874be03f715b367961b76d52f0cb861ebffed2aef137",
+        "recheckedDraftSha256": "49e2c4aa8b186101cecd192c8c880b8151ced07ec49c7d45461b2b870a1f1a2e",
+        "sourceSha256": "2b637948179cad55b4a9ddf3551935db2e833ca41d167e702c361a0f839b76f7",
+        "changedBlocks": 25,
+        "editsByLevel": {
+          "P2": 25,
+          "P1": 10
+        },
+        "resolvedIds": [
+          "chapter-5-018",
+          "chapter-5-027",
+          "chapter-5-032",
+          "chapter-5-036",
+          "chapter-5-068",
+          "chapter-5-075",
+          "chapter-5-083",
+          "chapter-5-084",
+          "chapter-5-085",
+          "chapter-5-image-04",
+          "chapter-5-141"
+        ],
+        "openIds": [],
+        "proofreadingSha256": "2dc2cbd8f28dc2bf51815c9c31070af124cfd170b1d9aeaf4856ba3c73736356",
+        "decision": "passed"
+      },
+      "translationArchive": {
+        "status": "verified_private",
+        "location": "/my-book/influence/translations/chapter-5.json",
+        "sha256": "f6c1b7bc5ed1c498862333bff858139da72ea0cbedcb929cafab4f35b5705ca3"
       }
     },
     {
@@ -2578,13 +2600,13 @@
     "totalSpineEntries": 25,
     "bodyChapters": 9,
     "draftCount": 10,
-    "independentReviewPassedCount": 9,
+    "independentReviewPassedCount": 10,
     "publishedChapterCount": 0,
     "status": "preparing",
-    "partialDraftCount": 6,
-    "translatorSelfReviewCompletedCount": 19,
-    "currentTask": "independent-review:chapter-5",
-    "accessibleScopeReviewCompletedButG1BlockedCount": 6,
+    "partialDraftCount": 5,
+    "translatorSelfReviewCompletedCount": 20,
+    "currentTask": "independent-review:chapter-6",
+    "accessibleScopeReviewCompletedButG1BlockedCount": 5,
     "translatorSelfReviewCoverageCount": 25,
     "initialReviewCoverageStatus": "complete_with_open_items",
     "initialReviewCheckpoint": {
@@ -2598,9 +2620,9 @@
       "reconciledAuthorNoteParagraphs": 176,
       "reviewedChapterImageOccurrences": 58
     },
-    "independentReviewCoverageCount": 10,
+    "independentReviewCoverageCount": 11,
     "independentReviewOpenCount": 1,
-    "privateTranslationCount": 9,
-    "pendingMappings": 41
+    "privateTranslationCount": 10,
+    "pendingMappings": 30
   }
 }
