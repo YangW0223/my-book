@@ -15,7 +15,7 @@
 
 - [chapter-1.json](./chapter-1.json)：第 1 章 PDF 第 16–30 页，76 个源译块；图表/插图位置已登记；**译者三遍自检完成，待独立审校**。[英文来源](../sources/chapter-1.json) · [TODO](../todo/chapter-1.md)。
 
-- [chapter-2.json](./chapter-2.json)：PDF 31–39 页共 54 个中文初译块，含结论提示词、三篇练习和原书示范回答；**未经三遍自检和独立审校**。[来源](../sources/chapter-2.json) · [TODO](../todo/chapter-2.md)。
+- [chapter-2.json](./chapter-2.json)：PDF 31–39 页共 54 个中文初译块，含结论提示词、三篇练习和原书示范回答；**译者三遍自检完成，独立审校尚未开始**。[来源](../sources/chapter-2.json) · [TODO](../todo/chapter-2.md)。
 
 - [chapter-3.json](./chapter-3.json)：第 3 章 PDF 40–51 页，65 个英中对应块，含受控推理漫画和论证结构图定位；**译者三遍自检完成，待独立审校**。[来源](../sources/chapter-3.json) · [TODO](../todo/chapter-3.md)。
 
