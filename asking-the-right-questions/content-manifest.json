@@ -167,12 +167,17 @@
       "title": "What Words or Phrases Are Ambiguous?",
       "titleZhWorking": "哪些词语或短语存在歧义？",
       "estimatedEnglishWords": 6157,
-      "chapterSectionAuditStatus": "PDF pages 52–66 source mapped; key term diagram page 55 recorded, final visual and semantic QA pending",
-      "translatorSelfReviewStatus": "not_started",
+      "chapterSectionAuditStatus": "81/81 blocks PDF 52-66 3-pass translator self-reviewed. Corrected cross-page source placement 53/54 and 60/61; diagrams 55 and historical issues pending independent review.",
+      "translatorSelfReviewStatus": "completed_pending_independent_review",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/chapter-4.json",
       "draftPath": "drafts/chapter-4.json",
-      "sourceBlockCount": 81
+      "sourceBlockCount": 81,
+      "sourceSha256": "b411ca9033349d7744fecf10c409480f232cd80d8323cb082bb562de918af804",
+      "draftSha256": "a48460b68d30cec9126866bc7a74f57635de764b1b6e9fff4c02ec7681a6a8b7",
+      "selfReviewReportPath": "proofreading/chapter-4.md",
+      "issueLogPath": "issues/chapter-4.md",
+      "openIssueCount": 6
     },
     {
       "id": "chapter-5",
@@ -420,5 +425,5 @@
     }
   ],
   "lastPlanningAudit": "2026-12-12: PDF metadata, TOC, bookmarks and section boundary audit completed; full visual QA not yet performed",
-  "lastContentProgressAudit": "2026-12-12: chapter 3 three-pass translator self-reviewed 65 blocks; independent review pending"
+  "lastContentProgressAudit": "2026-12-12: chapter4 81/81 self-reviewed, 2 cross-page alignment repairs, independent review pending"
 }
