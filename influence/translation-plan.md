@@ -12,12 +12,12 @@
 
 | 顺序 | ID / TODO | 中文工作标题 | XHTML 与入口锚点 | 约词数 | 图像引用 | 尾注引用 | 状态 |
 | --- | --- | --- | --- | ---: | ---: | ---: | --- |
-| 1 | [cover](./todo/cover.md) | 封面 | `9780062937674_Cover.xhtml#cover` | 0 | 1 | 0 | 未开始 |
-| 2 | [title-page](./todo/title-page.md) | 扉页 | `9780062937674_Titlepage.xhtml#title` | 0 | 1 | 0 | 未开始 |
-| 3 | [dedication](./todo/dedication.md) | 献词 | `9780062937674_Dedication.xhtml#ded` | 43 | 0 | 0 | 未开始 |
-| 4 | [table-of-contents](./todo/table-of-contents.md) | 原书目录 | `9780062937674_Contents.xhtml` | 91 | 0 | 0 | 未开始 |
-| 5 | [preface](./todo/preface.md) | 序言 | `9780062937674_Preface.xhtml#pre` | 889 | 0 | 2 | 未开始 |
-| 6 | [introduction](./todo/introduction.md) | 导言 | `9780062937674_Introduction.xhtml#intro` | 1,435 | 0 | 1 | 未开始 |
+| 1 | [cover](./todo/cover.md) | 封面 | `9780062937674_Cover.xhtml#cover` | 0 | 1 | 0 | 待审校（私人初稿） |
+| 2 | [title-page](./todo/title-page.md) | 扉页 | `9780062937674_Titlepage.xhtml#title` | 0 | 1 | 0 | 待审校（私人初稿） |
+| 3 | [dedication](./todo/dedication.md) | 献词 | `9780062937674_Dedication.xhtml#ded` | 43 | 0 | 0 | 待审校（私人初稿） |
+| 4 | [table-of-contents](./todo/table-of-contents.md) | 原书目录 | `9780062937674_Contents.xhtml` | 91 | 0 | 0 | 待审校（私人初稿） |
+| 5 | [preface](./todo/preface.md) | 序言 | `9780062937674_Preface.xhtml#pre` | 889 | 0 | 2 | 待审校（私人初稿） |
+| 6 | [introduction](./todo/introduction.md) | 导言 | `9780062937674_Introduction.xhtml#intro` | 1,435 | 0 | 1 | 待审校（私人初稿） |
 | 7 | [chapter-1](./todo/chapter-1.md) | 影响力的杠杆：说服的工具 | `9780062937674_Chapter_1.xhtml#ch1` | 6,954 | 3 | 8 | 未开始 |
 | 8 | [chapter-2](./todo/chapter-2.md) | 互惠：给予与回报 | `9780062937674_Chapter_2.xhtml#ch2` | 16,475 | 6 | 12 | 未开始 |
 | 9 | [chapter-3](./todo/chapter-3.md) | 喜好：友善的窃贼 | `9780062937674_Chapter_3.xhtml#ch3` | 17,027 | 9 | 18 | 未开始 |
@@ -85,11 +85,11 @@
 
 ## 6. 当前进度与阻塞
 
-- 0/9 正文章节初稿；0/9 独立审校；0/9 已发布。书前/书后任务均未开工。
+- 0/9 正文章节初稿；0/9 独立审校；0/9 已发布。书前 6/6 项私人初稿，68/68 已登记来源块；三遍自检尚未执行。
 - 图像（含扉页、书后图像）、实验、文献与索引条目仍待逐项语义和视觉核查；本次仅结构初始化。
 - 公开传播许可未核验；如私人归档无法读取或 SHA 不一致，阻塞相关翻译，不能依据摘要补写。
 - 书架保持 preparing；没有正式 HTML，不构建或发布阅读正文。
-- 下一步：读取本书 cover TODO，复核原件和封面图像，建立来源记录；之后逐项依 spine 顺序执行。
+- 下一步：读取 chapter-1 TODO，核对原文和自然单元，继续私人草稿。
 
 ## 覆盖核验与收尾
 

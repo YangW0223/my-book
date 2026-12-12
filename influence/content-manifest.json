@@ -53,15 +53,37 @@
       "imageReferences": 1,
       "noteReferences": 0,
       "plannedUnits": "图像封面；检查图中文字、书名作者和版权，记录展示权限",
-      "status": "not_started",
-      "sourceAuditStatus": "structure_checked_content_audit_pending",
+      "status": "draft",
+      "sourceAuditStatus": "source_blocks_registered_and_coverage_checked",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/cover.json",
       "draftPath": "drafts/cover.json",
       "translationPath": "translations/cover.json",
       "proofreadingPath": "proofreading/cover.md",
-      "todoPath": "todo/cover.md"
+      "todoPath": "todo/cover.md",
+      "sourceBlockCount": 10,
+      "translatedBlockCount": 10,
+      "draftArchive": {
+        "status": "uploaded_private_library",
+        "location": "/my-book/influence/drafts/cover.json",
+        "sha256": "966e2f02a96cd4d63bc054b159dbe14e8c1357793a52214ed5fbf7a2dadf1ab2"
+      },
+      "sourceArchive": {
+        "location": "/my-book/influence/sources/cover.json",
+        "sha256": "533281dfdcefd344cae3617de06c5838c21113dad82c000302c3f689f1fd0860"
+      },
+      "proofreadingArchive": {
+        "location": "/my-book/influence/proofreading/cover.md",
+        "status": "coverage_record_only"
+      },
+      "coverage": {
+        "expected": 10,
+        "translated": 10,
+        "missing": 0,
+        "duplicate": 0,
+        "unmapped": 0
+      }
     },
     {
       "id": "title-page",
@@ -75,15 +97,37 @@
       "imageReferences": 1,
       "noteReferences": 0,
       "plannedUnits": "图像型扉页；逐项人工核对其文字、版次及出版信息",
-      "status": "not_started",
-      "sourceAuditStatus": "structure_checked_content_audit_pending",
+      "status": "draft",
+      "sourceAuditStatus": "source_blocks_registered_and_coverage_checked",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/title-page.json",
       "draftPath": "drafts/title-page.json",
       "translationPath": "translations/title-page.json",
       "proofreadingPath": "proofreading/title-page.md",
-      "todoPath": "todo/title-page.md"
+      "todoPath": "todo/title-page.md",
+      "sourceBlockCount": 7,
+      "translatedBlockCount": 7,
+      "draftArchive": {
+        "status": "uploaded_private_library",
+        "location": "/my-book/influence/drafts/title-page.json",
+        "sha256": "82be3d41aba918624ad6e84587103a71fa3b337fc80be9d966349ba1660e7043"
+      },
+      "sourceArchive": {
+        "location": "/my-book/influence/sources/title-page.json",
+        "sha256": "bcb67806432321895a549cf62c451f6b6e40196364d35fcc2300b6ef0bc78a4a"
+      },
+      "proofreadingArchive": {
+        "location": "/my-book/influence/proofreading/title-page.md",
+        "status": "coverage_record_only"
+      },
+      "coverage": {
+        "expected": 7,
+        "translated": 7,
+        "missing": 0,
+        "duplicate": 0,
+        "unmapped": 0
+      }
     },
     {
       "id": "dedication",
@@ -97,15 +141,37 @@
       "imageReferences": 0,
       "noteReferences": 0,
       "plannedUnits": "完整献词",
-      "status": "not_started",
-      "sourceAuditStatus": "structure_checked_content_audit_pending",
+      "status": "draft",
+      "sourceAuditStatus": "source_blocks_registered_and_coverage_checked",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/dedication.json",
       "draftPath": "drafts/dedication.json",
       "translationPath": "translations/dedication.json",
       "proofreadingPath": "proofreading/dedication.md",
-      "todoPath": "todo/dedication.md"
+      "todoPath": "todo/dedication.md",
+      "sourceBlockCount": 4,
+      "translatedBlockCount": 4,
+      "draftArchive": {
+        "status": "uploaded_private_library",
+        "location": "/my-book/influence/drafts/dedication.json",
+        "sha256": "15516c2cd2dfda40ff88b28f31c9e8397eb824ccd3011547c7516cb86d9e9026"
+      },
+      "sourceArchive": {
+        "location": "/my-book/influence/sources/dedication.json",
+        "sha256": "f0bab58dd39ff72a62627ff5a346e33c194b9f9eed7ff3bbfe0ed671d4abe188"
+      },
+      "proofreadingArchive": {
+        "location": "/my-book/influence/proofreading/dedication.md",
+        "status": "coverage_record_only"
+      },
+      "coverage": {
+        "expected": 4,
+        "translated": 4,
+        "missing": 0,
+        "duplicate": 0,
+        "unmapped": 0
+      }
     },
     {
       "id": "table-of-contents",
@@ -119,15 +185,37 @@
       "imageReferences": 0,
       "noteReferences": 0,
       "plannedUnits": "逐条核对 NCX、nav、spine 及正文标题；保留原书顺序",
-      "status": "not_started",
-      "sourceAuditStatus": "structure_checked_content_audit_pending",
+      "status": "draft",
+      "sourceAuditStatus": "source_blocks_registered_and_coverage_checked",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/table-of-contents.json",
       "draftPath": "drafts/table-of-contents.json",
       "translationPath": "translations/table-of-contents.json",
       "proofreadingPath": "proofreading/table-of-contents.md",
-      "todoPath": "todo/table-of-contents.md"
+      "todoPath": "todo/table-of-contents.md",
+      "sourceBlockCount": 23,
+      "translatedBlockCount": 23,
+      "draftArchive": {
+        "status": "uploaded_private_library",
+        "location": "/my-book/influence/drafts/table-of-contents.json",
+        "sha256": "ed6c523ac0d3a3ebb43b904e4edc9445db565e5e5b294fe97b8ff135b9e48ae7"
+      },
+      "sourceArchive": {
+        "location": "/my-book/influence/sources/table-of-contents.json",
+        "sha256": "1767a4da3271148fee964b938daa032c5a9ded38898225cbc6ae4b1e332f32d4"
+      },
+      "proofreadingArchive": {
+        "location": "/my-book/influence/proofreading/table-of-contents.md",
+        "status": "coverage_record_only"
+      },
+      "coverage": {
+        "expected": 23,
+        "translated": 23,
+        "missing": 0,
+        "duplicate": 0,
+        "unmapped": 0
+      }
     },
     {
       "id": "preface",
@@ -141,15 +229,37 @@
       "imageReferences": 0,
       "noteReferences": 2,
       "plannedUnits": "序言开头；Comment on This Edition of Influence",
-      "status": "not_started",
-      "sourceAuditStatus": "structure_checked_content_audit_pending",
+      "status": "draft",
+      "sourceAuditStatus": "source_blocks_registered_and_coverage_checked",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/preface.json",
       "draftPath": "drafts/preface.json",
       "translationPath": "translations/preface.json",
       "proofreadingPath": "proofreading/preface.md",
-      "todoPath": "todo/preface.md"
+      "todoPath": "todo/preface.md",
+      "sourceBlockCount": 10,
+      "translatedBlockCount": 10,
+      "draftArchive": {
+        "status": "uploaded_private_library",
+        "location": "/my-book/influence/drafts/preface.json",
+        "sha256": "37a96c12d1ff72cc9a9ca0320a0060089732683d8c0a32f6d4d7a9d3b24fa025"
+      },
+      "sourceArchive": {
+        "location": "/my-book/influence/sources/preface.json",
+        "sha256": "9a7ef05fd4dcdf26198d9387f43d71306f65d0cd244124d4e5fed4b086adef14"
+      },
+      "proofreadingArchive": {
+        "location": "/my-book/influence/proofreading/preface.md",
+        "status": "coverage_record_only"
+      },
+      "coverage": {
+        "expected": 10,
+        "translated": 10,
+        "missing": 0,
+        "duplicate": 0,
+        "unmapped": 0
+      }
     },
     {
       "id": "introduction",
@@ -163,15 +273,37 @@
       "imageReferences": 0,
       "noteReferences": 1,
       "plannedUnits": "按完整论证与故事分段",
-      "status": "not_started",
-      "sourceAuditStatus": "structure_checked_content_audit_pending",
+      "status": "draft",
+      "sourceAuditStatus": "source_blocks_registered_and_coverage_checked",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/introduction.json",
       "draftPath": "drafts/introduction.json",
       "translationPath": "translations/introduction.json",
       "proofreadingPath": "proofreading/introduction.md",
-      "todoPath": "todo/introduction.md"
+      "todoPath": "todo/introduction.md",
+      "sourceBlockCount": 14,
+      "translatedBlockCount": 14,
+      "draftArchive": {
+        "status": "uploaded_private_library",
+        "location": "/my-book/influence/drafts/introduction.json",
+        "sha256": "7cb1a2306417ab2538d36710181e7ffa64f0d722888c4a5a896b87251a67e3fe"
+      },
+      "sourceArchive": {
+        "location": "/my-book/influence/sources/introduction.json",
+        "sha256": "57819904032398262e5412e251382d9d025ae6961d1db0a6efd350dfe4f00690"
+      },
+      "proofreadingArchive": {
+        "location": "/my-book/influence/proofreading/introduction.md",
+        "status": "coverage_record_only"
+      },
+      "coverage": {
+        "expected": 14,
+        "translated": 14,
+        "missing": 0,
+        "duplicate": 0,
+        "unmapped": 0
+      }
     },
     {
       "id": "chapter-1",
@@ -595,7 +727,7 @@
   "progress": {
     "totalSpineEntries": 25,
     "bodyChapters": 9,
-    "draftCount": 0,
+    "draftCount": 6,
     "independentReviewPassedCount": 0,
     "publishedChapterCount": 0,
     "status": "preparing"
