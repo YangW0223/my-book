@@ -46,3 +46,8 @@
 - 译者三遍自检：已完成4/4页级块、10处交叉引用和数字对照，详见[proofreading/index.md](../proofreading/index.md)；独审未开始。
 - 独立审校者及通过结论：无。
 - 正式发布：无。
+
+## 2026-12-12 · 审前索引核查
+
+- 已核实188–191页双栏左后右顺序、10处See文字目标及两处原书单复数/印刷页码异常；见[preflight-index.md](../proofreading/preflight-index.md)、[index-crossrefs.md](../proofreading/index-crossrefs.md)。
+- 仍需逐词条稳定ID映射、可点击锚点和另一审校者全行独审，相关TODO不勾选。

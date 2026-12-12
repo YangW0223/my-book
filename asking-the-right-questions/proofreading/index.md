@@ -30,3 +30,7 @@
 
 - 双栏正文原本按版面逐条排列，但JSON仍为4个页级块；尚未拆分到每个独立索引词的稳定ID，也没有在正式HTML生成跳转锚点。
 - `issues/index.md` INDEX-01—INDEX-07仍OPEN，须由另一位审校者完整验证词条及页面关系，独立审校未开始。**不得因为已自检而发布或晋级`translations/`。**
+
+## 2026-12-12 · 审前可视与交叉引用附记
+
+四页双栏、10条See中英目标、Final Word及194异常均已按原图核对，详见[preflight-index.md](./preflight-index.md)与[index-crossrefs.md](./index-crossrefs.md)。草稿未更动，独立审校仍未执行。

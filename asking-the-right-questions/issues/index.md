@@ -20,3 +20,10 @@
 - 189页原书确印Final Word（单数），191页确印Omitted information 194，均保留原样，不凭推测更改。原来混入中文词条的译者校验括注已转移到notes。
 - 修正“Rival causes and how you communicate”及“Preponderance of reliable evidence”两项的译法。
 - **七项依旧OPEN**：另一审校者独立复核、可点击索引锚点与逐独立词条ID结构尚未完成。
+
+## 2026-12-12 · 审前可视核验与See逐项清单
+
+- 四页PDF原图已核；188–191页是左栏后右栏阅读的英文A–W索引，Rival Causes (continued)跨页延续。
+- 10条See的入口、目标中英术语均已对照当前草稿，[核对表](../proofreading/index-crossrefs.md)；该动作不能代替正式HTML锚点测试。
+- PDF189页Final Word单数和191页Omitted information, 194均在原书图像中真实存在，留给独审做原书编辑疑点判定，不改原文字。
+- [审前报告](../proofreading/preflight-index.md)仅涵盖指定词条/栏目，不关闭INDEX-01—07。
