@@ -207,7 +207,7 @@
     {
       "id": "chapter-8",
       "kind": "chapter",
-      "status": "not_started",
+      "status": "draft",
       "pdfPages": [
         115,
         133
@@ -215,9 +215,14 @@
       "title": "How Good Is the Evidence: Personal Observation and Research Studies?",
       "titleZhWorking": "证据质量如何：个人观察与研究？",
       "estimatedEnglishWords": 8028,
-      "chapterSectionAuditStatus": "toc_checked_full_visual_audit_pending",
+      "chapterSectionAuditStatus": "Page-level English/Chinese draft coverage complete; 121 figure and 127 small image inspected; all-page full visual review and fine-grained paragraph alignment pending",
       "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started"
+      "independentReviewStatus": "not_started",
+      "sourcePath": "sources/chapter-8.json",
+      "draftPath": "drafts/chapter-8.json",
+      "sourceBlockCount": 19,
+      "issueLogPath": "issues/chapter-8.md",
+      "openIssueCount": 10
     },
     {
       "id": "chapter-9",
@@ -367,5 +372,5 @@
     }
   ],
   "lastPlanningAudit": "2026-12-12: PDF metadata, TOC, bookmarks and section boundary audit completed; full visual QA not yet performed",
-  "lastContentProgressAudit": "2026-12-12: chapter-12 PDF source prepared; Chinese not yet drafted"
+  "lastContentProgressAudit": "2026-12-12: chapter 8 initial Chinese draft 19 PDF page blocks; all review issues remain OPEN"
 }
