@@ -36,7 +36,7 @@
     "chapterCount": 38,
     "partCount": 5,
     "trackedUnits": 55,
-    "draftCount": 22,
+    "draftCount": 23,
     "independentReviewedCount": 0,
     "publishedCount": 0,
     "spineCoverage": 70
@@ -1165,7 +1165,7 @@
         "A Two-Systems View of Regression",
         "Speaking of Intuitive Predictions"
       ],
-      "status": "not_started",
+      "status": "draft",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "number": 18,
@@ -1175,7 +1175,29 @@
         "file": "OEBPS/9781429969352_not01.xhtml",
         "group": "18: Taming Intuitive Predictions"
       },
-      "footnotes": []
+      "footnotes": [],
+      "sourceBlockCount": 74,
+      "translatedBlockCount": 74,
+      "coverage": {
+        "expected": 74,
+        "translated": 74,
+        "missing": 0,
+        "duplicate": 0,
+        "withoutSource": 0
+      },
+      "sourceArchive": {
+        "location": "/my-book/thinking-fast-and-slow/sources/chapter-18.json",
+        "sha256": "e50fd02ffbbb757d9ae4f116eedcad48e1b22a79b714e9afcff59bb0fe421dd2",
+        "sizeBytes": 76721
+      },
+      "draftArchive": {
+        "location": "/my-book/thinking-fast-and-slow/drafts/chapter-18.json",
+        "sha256": "b2c9915f096dc46a3d3ffd808f584e160d9f43d758439ea220efb2b29932a38f",
+        "sizeBytes": 26631
+      },
+      "storage": "private_library",
+      "sourceAuditNotes": "正文73块、集中尾注1块。保留GPA、百分位、四步修正方法、相关系数0.30及最小二乘准则，区分基准预测和直觉预测、预测效度与决策损失；原文第10块GDP疑似GPA笔误，译文标注原始拼写。保留四步方法中第3步、第4步的原始叙述；原书历史观点未作外部独立核验。内部链接及来源ID检查通过；三遍自检与独立审校未开始。",
+      "proofreadingPath": "proofreading/chapter-18.md"
     },
     {
       "id": "part-3",
