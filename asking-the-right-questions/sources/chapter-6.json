@@ -1,0 +1,868 @@
+{
+  "id": "chapter-6",
+  "kind": "chapter",
+  "number": 6,
+  "titleEn": "Are There Any Fallacies in the Reasoning?",
+  "originalSha256": "0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544",
+  "pdfPages": [
+    86,
+    102
+  ],
+  "printedPages": [
+    71,
+    87
+  ],
+  "format": "PDF",
+  "blocks": [
+    {
+      "id": "p86-001",
+      "pdfPage": 86,
+      "printedPage": 71,
+      "kind": "decorative_header",
+      "text": "C H A P T E R"
+    },
+    {
+      "id": "p86-002",
+      "pdfPage": 86,
+      "printedPage": 71,
+      "kind": "body_or_heading",
+      "text": "6 Are There Any Fallacies in the Reasoning?"
+    },
+    {
+      "id": "p86-003",
+      "pdfPage": 86,
+      "printedPage": 71,
+      "kind": "body_or_heading",
+      "text": "Learning Objectives 1. Practice the discovery of fallacies by evaluating assumptions. 2. Become familiar with several important logical fallacies."
+    },
+    {
+      "id": "p86-004",
+      "pdfPage": 86,
+      "printedPage": 71,
+      "kind": "body_or_heading",
+      "text": "T hus far, you have been working at taking the raw materials a writer or speaker gives you and assembling them into a meaningful overall structure. You have learned ways to remove the irrelevant parts from your pan as well as how to discover the “invisible glue” that holds the relevant parts together—that is, the assumptions. All these things have been achieved by asking critical questions. Let’s briefly review these questions:"
+    },
+    {
+      "id": "p86-005",
+      "pdfPage": 86,
+      "printedPage": 71,
+      "kind": "body_or_heading",
+      "text": "1. What are the issue and the conclusion? 2. What are the reasons? 3. What words or phrases are ambiguous? 4. What are the value and descriptive assumptions?"
+    },
+    {
+      "id": "p86-006",
+      "pdfPage": 86,
+      "printedPage": 71,
+      "kind": "body_or_heading",
+      "text": "Asking these questions should give you a clear understanding of the communicator’s reasoning as well as a sense of where there might be strengths and weaknesses in the argument. Your major question now is, “How accept- able is the conclusion in light of the reasons provided?” You are now ready to make your central focus evaluation. Remember: The objective of critical read- ing and listening is to judge the strength or worth of conclusions."
+    },
+    {
+      "id": "p86-007",
+      "pdfPage": 86,
+      "printedPage": 71,
+      "kind": "printed_page_number",
+      "text": "71"
+    },
+    {
+      "id": "p87-001",
+      "pdfPage": 87,
+      "printedPage": 72,
+      "kind": "running_header",
+      "text": "72 Chapter 6 • Are There Any Fallacies in the Reasoning?"
+    },
+    {
+      "id": "p87-002",
+      "pdfPage": 87,
+      "printedPage": 72,
+      "kind": "body_or_heading",
+      "text": "Answering our first four questions has been a necessary beginning to the evaluation process; we now move to questions requiring us to make judgments more directly and explicitly about the worth or the quality of the reasoning. Our task now is to separate the fool’s gold from the genuine gold. We want to isolate the best reasons—those that we want to treat most seriously. Your first step at this stage of the evaluation process is to examine the reasoning structure to determine whether the communicator’s reasoning has depended on false or highly doubtful assumptions or has “tricked” you through either a mistake in logic or some form of deceptive reasoning. ­Chapter 5 focused on finding and then thinking about the quality of assump- tions. This chapter highlights those reasoning “tricks” called fallacies. Logical fallacies refer to names we have given to certain sloppy assumptions. These assumptions are so commonplace that for shorthand purposes we have assigned names to them. In other words, this chapter is simply an additional component of the previous chapter’s discussion of descriptive and prescrip- tive assumptions. Spotting such logical tricks will prevent us from being unduly influenced by them. Let’s see what a fallacy in reasoning looks like."
+    },
+    {
+      "id": "p87-003",
+      "pdfPage": 87,
+      "printedPage": 72,
+      "kind": "body_or_heading",
+      "text": "Dear Editor: I was shocked by your paper’s support of Senator Spendall’s arguments for a tax hike to increase state money available for improving highways. Of course the Senator favors such a hike. What else would you expect from a tax-and-spend liberal?"
+    },
+    {
+      "id": "p87-004",
+      "pdfPage": 87,
+      "printedPage": 72,
+      "kind": "body_or_heading",
+      "text": "Note that the letter at first appears to be presenting a “reason” to dispute the tax hike proposal, by citing the senator’s liberal reputation. But the reason is not relevant to the conclusion. The question is whether the tax hike is a good idea. The letter writer has ignored the senator’s reasons and has pro- vided no specific reasons against the tax hike; instead, she has personally attacked the senator by labeling him a “tax-and-spend liberal.” The writer has committed a fallacy in reasoning, because her argument requires an absurd assumption to be relevant to the conclusion and shifts attention from the argu- ment to the arguer—Senator Spendall. An unsuspecting reader not alert to this fallacy may be tricked into thinking that the writer has provided a persuasive reason. This chapter gives you practice in identifying such fallacies so that you will not fall for such tricks."
+    },
+    {
+      "id": "p87-005",
+      "pdfPage": 87,
+      "printedPage": 72,
+      "kind": "body_or_heading",
+      "text": "? Critical Question: Are there any fallacies in the reasoning?"
+    },
+    {
+      "id": "p87-006",
+      "pdfPage": 87,
+      "printedPage": 72,
+      "kind": "body_or_heading",
+      "text": "Attention: A fallacy is a reasoning “trick” that someone might use while trying to persuade you to accept a conclusion."
+    },
+    {
+      "id": "p88-001",
+      "pdfPage": 88,
+      "printedPage": 73,
+      "kind": "running_header",
+      "text": "Chapter 6 • Are There Any Fallacies in the Reasoning? 73"
+    },
+    {
+      "id": "p88-002",
+      "pdfPage": 88,
+      "printedPage": 73,
+      "kind": "body_or_heading",
+      "text": "A Questioning Approach to Finding Reasoning Fallacies There are numerous reasoning fallacies. You can find many lengthy lists of fallacies in numerous texts and Web sites. Fortunately, you don’t need to be aware of all the fallacies and their names to be able to locate them. If you ask yourself the right questions, you will be able to find reasoning fallacies—even when you cannot name them. Thus, we have adopted the strategy of emphasizing self-questioning strategies, rather than asking you to memorize an extensive list of possible kinds of fallacies. We believe, however, that knowing the names of the most common fallacies can sensitize you to these fallacies and also act as a lan- guage shortcut in communicating your reaction to faulty reasoning to others familiar with the names. Thus, we provide you with the names of fallacies as we identify the deceptive reasoning processes and encourage you to learn the names of the common fallacies described at the end of the chapter. We have already introduced one common fallacy in our letter-to-the-editor example mentioned earlier. We noted that the writer personally attacked Sena- tor Spendall instead of responding directly to the senator’s reasons. The reason- ing illustrates the ad hominem fallacy. The Latin phrase ad hominem means “against the man or against the person.” An ad hominem argument is consid- ered a fallacy because the character, appearance, or attitude of individuals mak- ing arguments are usually not relevant to the quality of the argument being made. It is attacking the messenger instead of addressing the message. Here is another brief example of ad hominem reasoning."
+    },
+    {
+      "id": "p88-003",
+      "pdfPage": 88,
+      "printedPage": 73,
+      "kind": "body_or_heading",
+      "text": "Sandy: “I believe that joining sororities is a waste of time and money.” Julie: “Of course you would say that, you didn’t get accepted by any sorority.” Sandy: “But what about the arguments I gave to support my position?” Julie: “Those don’t count. You’re just a sore loser.” \u0007You can start your list of fallacy names with this one. Here is the definition:"
+    },
+    {
+      "id": "p88-004",
+      "pdfPage": 88,
+      "printedPage": 73,
+      "kind": "fallacy_definition",
+      "text": "Fallacy: Ad Hominem: An attack on the person, rather than directly addressing the person’s reasons."
+    },
+    {
+      "id": "p88-005",
+      "pdfPage": 88,
+      "printedPage": 73,
+      "kind": "body_or_heading",
+      "text": "Evaluating Assumptions as A Starting Point To illustrate the power of locating erroneous assumptions as a method of identifying fallacies, we introduce you to the narrative fallacy."
+    },
+    {
+      "id": "p88-006",
+      "pdfPage": 88,
+      "printedPage": 73,
+      "kind": "body_or_heading",
+      "text": "We know that some police departments are especially quick to use deadly force when the person they apprehend is an African American. Now we see a video that shows a speeding car being chased by a police car. As the video"
+    },
+    {
+      "id": "p89-001",
+      "pdfPage": 89,
+      "printedPage": 74,
+      "kind": "running_header",
+      "text": "74 Chapter 6 • Are There Any Fallacies in the Reasoning?"
+    },
+    {
+      "id": "p89-002",
+      "pdfPage": 89,
+      "printedPage": 74,
+      "kind": "body_or_heading",
+      "text": "continues, we see the fleeing car pull to the side of the road. The officer approaches, draws his gun, and shoots the driver, who is an African Ameri- can. We have seen this scenario before on television."
+    },
+    {
+      "id": "p89-003",
+      "pdfPage": 89,
+      "printedPage": 74,
+      "kind": "body_or_heading",
+      "text": "Humans are storytellers. We are driven to connect the dots when we see a series of events. We not only want to know what happened; we are imme- diately willing to weave a narrative that explains what actually happened. The first “make-sense” story that comes to mind is usually enough to satisfy the need to think we understand what happened. We believe that “the police person described in this paragraph is simply one more police violator of the basic humanity of African Americans.” We assume our story is an accurate explanation. But notice how little we know about the event described here. We have no idea whether the driver was fleeing an armed robbery. The facts tell us nothing of what the officer saw when he approached the car on the side of the road. We have no information about the police culture in this jurisdiction. Does it have a track record of discrimination against people of color? We have falsely assumed that because we have a narrative offering a possible explanation for a series of facts, that narrative is the explanation for the interaction of those facts."
+    },
+    {
+      "id": "p89-004",
+      "pdfPage": 89,
+      "printedPage": 74,
+      "kind": "fallacy_definition",
+      "text": "Fallacy: Narrative: Assuming incorrectly that because we can tell a story that seems to explain the occurrence of a set of facts, we now understand the links relating the facts to one another."
+    },
+    {
+      "id": "p89-005",
+      "pdfPage": 89,
+      "printedPage": 74,
+      "kind": "body_or_heading",
+      "text": "The next section takes you through some exercises in discovering other common fallacies. Once you know how to look, you will be able to find most fallacies. To demonstrate the process you should go through to evaluate assump- tions and thus recognize many fallacies, we examine the quality of the reason- ing in the following passage. We begin by assembling the structure."
+    },
+    {
+      "id": "p89-006",
+      "pdfPage": 89,
+      "printedPage": 74,
+      "kind": "body_or_heading",
+      "text": "The question involved in this legislation is not really a question of whether alcohol consumption is or is not detrimental to health. Rather, it is a question of whether Congress is willing to have the Federal Communica- tions Commission (FCC) make an arbitrary decision that prohibits alcohol advertising on radio and television. If we should permit the FCC to take this action in regard to alcohol, what is there to prevent it from deciding next year that candy is detrimental to public health in that it causes obe- sity, tooth decay, and other health problems? What about milk and eggs? Milk and eggs are high in saturated animal fat and no doubt increase the cholesterol in the bloodstream, believed by many heart spe- cialists to be a contributing factor in heart disease. Do we want the FCC"
+    },
+    {
+      "id": "p90-001",
+      "pdfPage": 90,
+      "printedPage": 75,
+      "kind": "running_header",
+      "text": "Chapter 6 • Are There Any Fallacies in the Reasoning? 75"
+    },
+    {
+      "id": "p90-002",
+      "pdfPage": 90,
+      "printedPage": 75,
+      "kind": "body_or_heading",
+      "text": "to be able to prohibit the advertising of milk, eggs, butter, and ice cream on TV? Also, we all know that no action by the federal government, however drastic, can or will be effective in eliminating alcohol consumption com- pletely. If people want to drink alcoholic beverages, they will find some way to do so."
+    },
+    {
+      "id": "p90-003",
+      "pdfPage": 90,
+      "printedPage": 75,
+      "kind": "body_or_heading",
+      "text": "Conclusion: T \u0007 he FCC should not prohibit alcohol advertising on radio and television. Reasons: 1. If we permit the FCC to prohibit advertising on radio and television, the FCC will soon prohibit many kinds of advertising, because many products present potential health hazards. 2. No action by the federal government can or will be ­effective in eliminating alcohol consumption ­completely."
+    },
+    {
+      "id": "p90-004",
+      "pdfPage": 90,
+      "printedPage": 75,
+      "kind": "body_or_heading",
+      "text": "First, we should note that both reasons refer to rather specific disadvan- tages of the prohibition—a good start. The acceptability of the first reason, however, depends on a hidden assumption that once we allow actions to be taken on the merits of one case, it will be impossible to stop actions on similar cases. We do not agree with this assumption because we believe that there are plenty of steps in our legal system to prevent such actions if they appear unjus- tified. We are quite capable of doing things partially. Thus, we judge this reason to be unacceptable. Such reasoning is an example of the slippery slope fallacy."
+    },
+    {
+      "id": "p90-005",
+      "pdfPage": 90,
+      "printedPage": 75,
+      "kind": "fallacy_definition",
+      "text": "Fallacy: Slippery Slope: Making the assumption that a proposed step will set off an uncontrollable chain of undesirable events, when procedures exist to prevent such a chain of events."
+    },
+    {
+      "id": "p90-006",
+      "pdfPage": 90,
+      "printedPage": 75,
+      "kind": "body_or_heading",
+      "text": "The relevance of the second reason is questionable because even if this reason were true, the assumption linking the reason to the conclusion—the major goal of prohibiting alcohol advertising on radio and television is to eliminate alcohol consumption completely—is false. A more likely goal is to reduce consumption. Thus we reject this reason. We call this fallacy the search- ing for perfect solutions fallacy. It takes the following form: A solution to X does not deserve our support unless it destroys the problem entirely. If we ever find a perfect solution, then we should adopt it. But the fact that part of a problem remains after a solution is tried does not mean the solution is unwise. A partial solution may be vastly superior to no solution at all. It may move us closer to solving the problem completely. If we waited for perfect solutions to emerge, we would often find our- selves paralyzed, unable to act. Here is another example of this fallacy: It’s a"
+    },
+    {
+      "id": "p91-001",
+      "pdfPage": 91,
+      "printedPage": 76,
+      "kind": "running_header",
+      "text": "76 Chapter 6 • Are There Any Fallacies in the Reasoning?"
+    },
+    {
+      "id": "p91-002",
+      "pdfPage": 91,
+      "printedPage": 76,
+      "kind": "body_or_heading",
+      "text": "waste of money to add a security system to your home. If thieves want to break into your house, they will find a way to do so, regardless of any security system."
+    },
+    {
+      "id": "p91-003",
+      "pdfPage": 91,
+      "printedPage": 76,
+      "kind": "fallacy_definition",
+      "text": "Fallacy: Searching for Perfect Solution: Falsely assuming that because part of a problem remains after a solution is tried, the solution should not be adopted."
+    },
+    {
+      "id": "p91-004",
+      "pdfPage": 91,
+      "printedPage": 76,
+      "kind": "body_or_heading",
+      "text": "Discovering Other Common Reasoning Fallacies We are now going to take you through some exercises to discover more com- mon fallacies. As you encounter each exercise, try to detect the fallacy, finding hints that we listed earlier. Once you have developed good fallacy-detection habits, you will be able to find most fallacies. Each exercise presents some reasoning that includes fallacies. We indicate why we believe the reasoning is fallacious and then name and define the fallacy."
+    },
+    {
+      "id": "p91-005",
+      "pdfPage": 91,
+      "printedPage": 76,
+      "kind": "section_heading",
+      "text": "Exercise A"
+    },
+    {
+      "id": "p91-006",
+      "pdfPage": 91,
+      "printedPage": 76,
+      "kind": "body_or_heading",
+      "text": "It’s about time that we make marijuana an option for people in chronic severe pain. We approve drugs when society reaches a consensus about their value, and there is clearly now a consensus for such approval. A recent survey of public opinion reported that 73 percent thought medical mari- juana should be allowed. In addition, the California Association for the Treatment of AIDS Victims supports smoking marijuana as a treatment option for AIDS patients."
+    },
+    {
+      "id": "p91-007",
+      "pdfPage": 91,
+      "printedPage": 76,
+      "kind": "body_or_heading",
+      "text": "As a first step in analyzing for fallacies, let’s outline the argument."
+    },
+    {
+      "id": "p91-008",
+      "pdfPage": 91,
+      "printedPage": 76,
+      "kind": "body_or_heading",
+      "text": "Conclusion: Smoking marijuana should be a medical option. Reasons: 1. \u0007We approve drugs when a consensus of their medical value has been reached, and a recent survey shows a consensus approving marijuana as a medical treatment. 2. \u0007A California association supports medical marijuana use."
+    },
+    {
+      "id": "p91-009",
+      "pdfPage": 91,
+      "printedPage": 76,
+      "kind": "body_or_heading",
+      "text": "The survey results by themselves support the conclusion only if we accept the assumption that when some belief is popular, then it must be good—a mistaken assumption. The public often has not sufficiently studied a problem to provide a reasoned judgment. Be wary of appeals to common opinion or to popular sentiment. We label this mistake in reasoning the appeal to popularity fallacy."
+    },
+    {
+      "id": "p91-010",
+      "pdfPage": 91,
+      "printedPage": 76,
+      "kind": "fallacy_definition",
+      "text": "Fallacy: Appeal to Popularity (Ad Populum): An attempt to justify a claim by appealing to sentiments that large groups of people have in common; falsely assumes that anything favored by a large group is desirable."
+    },
+    {
+      "id": "p92-001",
+      "pdfPage": 92,
+      "printedPage": 77,
+      "kind": "running_header",
+      "text": "Chapter 6 • Are There Any Fallacies in the Reasoning? 77"
+    },
+    {
+      "id": "p92-002",
+      "pdfPage": 92,
+      "printedPage": 77,
+      "kind": "body_or_heading",
+      "text": "Now, carefully examine the author’s second reason. What assumption is being made? To prove that medical marijuana is desirable, she appeals to ques- tionable authorities—a California association. A position is not good just because the authorities are for it. What is important in determining the rele- vance of such reasoning is the evidence that the authorities are using in mak- ing their judgment. Unless we know that these authorities have special knowledge about this issue, we must treat this reason as a fallacy. Such a fal- lacy is called the appeal to questionable authority fallacy."
+    },
+    {
+      "id": "p92-003",
+      "pdfPage": 92,
+      "printedPage": 77,
+      "kind": "fallacy_definition",
+      "text": "Fallacy: Appeal to Questionable Authority: Supporting a conclusion by citing an authority who lacks special expertise on the issue at hand."
+    },
+    {
+      "id": "p92-004",
+      "pdfPage": 92,
+      "printedPage": 77,
+      "kind": "body_or_heading",
+      "text": "Now let’s examine some arguments related to another controversy: Should Congress approve a federally funded child development program that would provide day-care centers for children?"
+    },
+    {
+      "id": "p92-005",
+      "pdfPage": 92,
+      "printedPage": 77,
+      "kind": "section_heading",
+      "text": "Exercise B"
+    },
+    {
+      "id": "p92-006",
+      "pdfPage": 92,
+      "printedPage": 77,
+      "kind": "body_or_heading",
+      "text": "I am against the government’s child development program. First, I am inter- ested in protecting the children of this country. They need to be protected from social planners and self-righteous ideologues who would disrupt the normal course of children’s lives and tear them from their mothers and fam- ilies to make them pawns in a universal scheme designed to produce infinite happiness in 20 years. Children should grow up with their mothers, not with a series of caretakers and nurses’ aides. What is at issue is whether parents shall continue to have the right to form the characters of their chil- dren, or whether the state with all its power should be given the tools and techniques for forming the young."
+    },
+    {
+      "id": "p92-007",
+      "pdfPage": 92,
+      "printedPage": 77,
+      "kind": "body_or_heading",
+      "text": "Let’s again begin by outlining the argument."
+    },
+    {
+      "id": "p92-008",
+      "pdfPage": 92,
+      "printedPage": 77,
+      "kind": "body_or_heading",
+      "text": "Conclusion: The government’s child development program is a mistake. Reasons: 1. \u0007Our children need to be protected from social planners and self-righteous ideologues, who would disrupt the ­normal course of children’s lives and tear them from their families. 2. \u0007The parents, not the state, should have the right to form the characters of their children."
+    },
+    {
+      "id": "p92-009",
+      "pdfPage": 92,
+      "printedPage": 77,
+      "kind": "body_or_heading",
+      "text": "As critical thinkers, we should be looking for specific facts about the program. But we find none. The reason is saturated with undefined and emo- tionally loaded generalities. Such terms will typically generate negative emotions that the writer or speaker hopes readers and listeners will associate with the position she is attacking."
+    },
+    {
+      "id": "p93-001",
+      "pdfPage": 93,
+      "printedPage": 78,
+      "kind": "running_header",
+      "text": "78 Chapter 6 • Are There Any Fallacies in the Reasoning?"
+    },
+    {
+      "id": "p93-002",
+      "pdfPage": 93,
+      "printedPage": 78,
+      "kind": "body_or_heading",
+      "text": "There is certainly nothing wrong with an emotional reaction to many things. When we see hospitals being bombed, it would be a betrayal of our humanity not to have an emotional reaction. Indeed to not react emotionally to the sexual slavery of thousands of women is indeed troubling. Similarly, there is nothing wrong with trying to persuade others with reasons and evi- dence to have a particular emotional reaction. But to form an argument that relies on little but emotional appeals is a logical trick. The writer of the passage trying to get us to oppose the government’s child development program plays two common tricks on us. First, she is appealing to our emotions with her choice of words, hoping that our emotional reactions will get us to agree with her conclusion. When communicators stimulate emotional reactions from people and then rely on that reaction, rather than warrants to create agreement with their con- clusion, they commit the appeal to emotion fallacy. Three especially com- mon places for finding this fallacy are advertising, political debate, and the courtroom."
+    },
+    {
+      "id": "p93-003",
+      "pdfPage": 93,
+      "printedPage": 78,
+      "kind": "fallacy_definition",
+      "text": "Fallacy: Appeal to Emotion: The use of emotionally charged language to distract readers and listeners from relevant reasons and evidence. Common emotions appealed to are fear, hope, patriotism, pity, and sympathy."
+    },
+    {
+      "id": "p93-004",
+      "pdfPage": 93,
+      "printedPage": 78,
+      "kind": "body_or_heading",
+      "text": "Second, the writer has set up a position to attack, which in fact does not exist, making it much easier to get us on her side. She has extended the oppo- sition’s position to an “easy-to-attack” position. The false assumption in this case is that the position attacked is the same as the position actually presented in the legislation. Will children really be pawns in some universal scheme? The lesson for the critical thinker is, When someone attacks aspects of a position, always check to see whether she is fairly representing the position. If she is not, you have located the straw-person fallacy. A straw person is not real and is easy to knock down—as is the position attacked when someone commits the straw-person fallacy. The best way to check how fairly a position is being represented is to get the facts about all positions."
+    },
+    {
+      "id": "p93-005",
+      "pdfPage": 93,
+      "printedPage": 78,
+      "kind": "fallacy_definition",
+      "text": "Fallacy: Straw Person: Distorting our opponent’s point of view so that it is easy to attack; thus we attack a point of view that does not truly exist."
+    },
+    {
+      "id": "p93-006",
+      "pdfPage": 93,
+      "printedPage": 78,
+      "kind": "body_or_heading",
+      "text": "Let’s now look closely at the second reason. The writer states that either parents have the right to form the characters of their children or the state should be given the decisive tools. Take a quick look at another example in a statement by Britney Spears in Circus: “There are only two types of people in the world: the ones that entertain and the ones that observe.”"
+    },
+    {
+      "id": "p94-001",
+      "pdfPage": 94,
+      "printedPage": 79,
+      "kind": "running_header",
+      "text": "Chapter 6 • Are There Any Fallacies in the Reasoning? 79"
+    },
+    {
+      "id": "p94-002",
+      "pdfPage": 94,
+      "printedPage": 79,
+      "kind": "body_or_heading",
+      "text": "For statements like these to be true, one must assume that there are only two choices. Are there? No! The writer has created a false dilemma. Isn’t it possible for the child development program to exist and also for the family to have a significant influence on the child? Always be cautious when controversies are treated as if only two choices are possible; there are usu- ally more than two. When a communicator oversimplifies an issue by stat- ing only two choices, the error is referred to as an either-or or false dilemma fallacy. To find either-or fallacies, be on the alert for phrases like the ­following:"
+    },
+    {
+      "id": "p94-003",
+      "pdfPage": 94,
+      "printedPage": 79,
+      "kind": "body_or_heading",
+      "text": "either . . . or the only alternative is the two choices are because A has not worked, only B will"
+    },
+    {
+      "id": "p94-004",
+      "pdfPage": 94,
+      "printedPage": 79,
+      "kind": "body_or_heading",
+      "text": "Seeing these phrases does not necessarily mean that you have located a fallacy. Sometimes there are only two options. These phrases are just caution signs causing you to pause and wonder: “Are there more than two options in this case?” Can you see the false dilemma in the following interchange?"
+    },
+    {
+      "id": "p94-005",
+      "pdfPage": 94,
+      "printedPage": 79,
+      "kind": "body_or_heading",
+      "text": "Citizen: \u0007I think that the decision by the United States to invade Iraq was a big mistake. Politician: Why do you hate America?"
+    },
+    {
+      "id": "p94-006",
+      "pdfPage": 94,
+      "printedPage": 79,
+      "kind": "fallacy_definition",
+      "text": "Fallacy: Either-Or (or False Dilemma): Assuming only two alternatives when there are more than two."
+    },
+    {
+      "id": "p94-007",
+      "pdfPage": 94,
+      "printedPage": 79,
+      "kind": "body_or_heading",
+      "text": "We often encounter further confusion in our thinking when we seek explanations for behavior. A brief conversation between college roommates illustrates the confusion."
+    },
+    {
+      "id": "p94-008",
+      "pdfPage": 94,
+      "printedPage": 79,
+      "kind": "body_or_heading",
+      "text": "Dan: I’ve noticed that Chuck has been acting really weird lately. He’s being really rude toward others and is making all kinds of messes in our residence hall and refusing to clean them up. What do you think is going on? Kevin: That doesn’t surprise me. He is just a jerk."
+    },
+    {
+      "id": "p94-009",
+      "pdfPage": 94,
+      "printedPage": 79,
+      "kind": "body_or_heading",
+      "text": "To “explain” requires an analysis of why a behavior occurred. Explain- ing is demanding work that often tests the boundaries of what we know. In the given example, “jerkhood” is an unsatisfactory explanation of Chuck’s"
+    },
+    {
+      "id": "p95-001",
+      "pdfPage": 95,
+      "printedPage": 80,
+      "kind": "running_header",
+      "text": "80 Chapter 6 • Are There Any Fallacies in the Reasoning?"
+    },
+    {
+      "id": "p95-002",
+      "pdfPage": 95,
+      "printedPage": 80,
+      "kind": "body_or_heading",
+      "text": "behavior. When asked to explain why a certain behavior has occurred, it is frequently tempting to hide our ignorance of a complex sequence of causes by labeling or naming the behavior. Then we falsely assume that because we know the name, we know the cause. We do so because the naming tricks us into believing we have identi- fied something the person has or is that makes her act accordingly. For example, instead of specifying the complex set of internal and external fac- tors that lead a person to express an angry emotion, such as problems with relationships, parental reinforcement practices, or feelings of helplessness, we say that the person has a bad temper or that the person is hostile. Such explanations oversimplify and prevent us from seeking more insightful understanding. The following examples should heighten your alertness to this fallacy:"
+    },
+    {
+      "id": "p95-003",
+      "pdfPage": 95,
+      "printedPage": 80,
+      "kind": "body_or_heading",
+      "text": "1. In response to dad’s heavy drinking, mom is asked by her adult daugh- ter, “Why is dad behaving so strangely?” Mom replies, “He’s having a midlife crisis.” 2. A friend worries constantly that other people are talking about him. You ask a psychologist why he does so. He answers, “Because he is paranoid.”"
+    },
+    {
+      "id": "p95-004",
+      "pdfPage": 95,
+      "printedPage": 80,
+      "kind": "body_or_heading",
+      "text": "Neither respondent satisfactorily explained what happened. For instance, the specifics of dad’s genes, job pressures, and marital strife could have pro- vided the basis for explaining the heavy drinking. “A midlife crisis” is not only inadequate but also misleading. We think we know why dad is drinking heav- ily, but we don’t. Be alert for the explaining by naming fallacy when people claim that they have discovered a cause for the behavior when all they have actually done is provide a name for the problem."
+    },
+    {
+      "id": "p95-005",
+      "pdfPage": 95,
+      "printedPage": 80,
+      "kind": "fallacy_definition",
+      "text": "Fallacy: Explaining by Naming: Falsely assuming that because you have provided a name for some event or behavior, you have also adequately explained the event."
+    },
+    {
+      "id": "p95-006",
+      "pdfPage": 95,
+      "printedPage": 80,
+      "kind": "body_or_heading",
+      "text": "Experience tells us that past behavior is often the best predictor of future behavior. Sometimes, however, we commit a reasoning fallacy because we mistakenly assume that our past behavior is not a very good predictor even when there is good reason to believe that it is. We express an optimism bias, which we can label the planning fallacy. Here is an illustration. Suppose you or I postpone a report we are required to submit until right before it is due even though we know that time and time again we have been unable to com- plete our work when it was due. Also, organizations frequently underestimate the time required to complete a project. The planning fallacy is a special case"
+    },
+    {
+      "id": "p96-001",
+      "pdfPage": 96,
+      "printedPage": 81,
+      "kind": "running_header",
+      "text": "Chapter 6 • Are There Any Fallacies in the Reasoning? 81"
+    },
+    {
+      "id": "p96-002",
+      "pdfPage": 96,
+      "printedPage": 81,
+      "kind": "body_or_heading",
+      "text": "of wishful thinking in which we make overly optimistic, unrealistic predictions about the outcomes of projects."
+    },
+    {
+      "id": "p96-003",
+      "pdfPage": 96,
+      "printedPage": 81,
+      "kind": "fallacy_definition",
+      "text": "Fallacy: The Planning Fallacy: The tendency for people or organizations to underestimate how long they will need to complete a task, despite numerous prior experiences of having underestimated how long something would take to finish."
+    },
+    {
+      "id": "p96-004",
+      "pdfPage": 96,
+      "printedPage": 81,
+      "kind": "body_or_heading",
+      "text": "Looking for Diversions Frequently, those trying to get an audience to accept some claim find that they can defend that claim by preventing the audience from taking too close a look at the relevant reasons. They prevent the close look by diversion tactics. As you look for fallacies, you will find it helpful to be especially alert to reason- ing used by the communicator that diverts your attention from the most rele- vant reasons. For example, the ad hominem fallacy can fool us by diverting our attention too much to the nature of the person and too little to the legiti- mate reasons. In this section, we present exercises that illustrate other fallacies that we are likely to detect if we ask the question, “Has the author tricked us by diverting our attention?”"
+    },
+    {
+      "id": "p96-005",
+      "pdfPage": 96,
+      "printedPage": 81,
+      "kind": "section_heading",
+      "text": "Exercise C"
+    },
+    {
+      "id": "p96-006",
+      "pdfPage": 96,
+      "printedPage": 81,
+      "kind": "body_or_heading",
+      "text": "Political speech: In the upcoming election, you have the opportunity to vote for a woman who represents the future of this great nation, who has fought for democracy and defended our flag, and who has been decisive, confi- dent, and courageous in pursuing the American Dream. This is a caring woman who has supported our children and the environment and has helped move this country toward peace, prosperity, and freedom. A vote for Goodheart is a vote for truth, vision, and common sense."
+    },
+    {
+      "id": "p96-007",
+      "pdfPage": 96,
+      "printedPage": 81,
+      "kind": "body_or_heading",
+      "text": "Sounds like Ms. Goodheart is a wonderful person, doesn’t it? But the speech fails to provide any specifics about the senator’s past record or present position on issues. Instead, it presents a series of virtue words that tend to be associated with deep-seated positive emotions. We call these virtue words ­glittering generalities because they have such positive associations and are so general as to mean whatever the reader wants them to mean. The glittering generality fallacy leads us to approve or accept a conclusion without examin- ing relevant reasons, evidence, or specific advantages or disadvantages. The glittering generality is much like name-calling in reverse because name-calling seeks to make us form a negative judgment without examining the evidence. The use of virtue words is a popular ploy of politicians because it serves to distract the reader or listener from specific actions or policies, which can more easily trigger disagreement."
+    },
+    {
+      "id": "p97-001",
+      "pdfPage": 97,
+      "printedPage": 82,
+      "kind": "running_header",
+      "text": "82 Chapter 6 • Are There Any Fallacies in the Reasoning?"
+    },
+    {
+      "id": "p97-002",
+      "pdfPage": 97,
+      "printedPage": 82,
+      "kind": "fallacy_definition",
+      "text": "Fallacy: Glittering Generality: The use of vague, emotionally appealing virtue words that dispose us to approve something without closely examining the reasons."
+    },
+    {
+      "id": "p97-003",
+      "pdfPage": 97,
+      "printedPage": 82,
+      "kind": "body_or_heading",
+      "text": "Let’s examine another very common diversionary device."
+    },
+    {
+      "id": "p97-004",
+      "pdfPage": 97,
+      "printedPage": 82,
+      "kind": "section_heading",
+      "text": "Exercise D"
+    },
+    {
+      "id": "p97-005",
+      "pdfPage": 97,
+      "printedPage": 82,
+      "kind": "body_or_heading",
+      "text": "I don’t understand why everyone is so upset about drug companies’ distort- ing research data in order to make their painkiller drugs seem to be less dangerous to people’s health than they actually are. Taking those drugs can’t be that bad. After all, there are still thousands of people using these drugs and getting pain relief from them."
+    },
+    {
+      "id": "p97-006",
+      "pdfPage": 97,
+      "printedPage": 82,
+      "kind": "body_or_heading",
+      "text": "What is the real issue? Is the public being misled about the safety of painkiller drugs? But if the reader is not careful, his attention will be diverted to the issue of whether the public wants to use these drugs. When a writer or speaker shifts our attention from the issue, we can say that she has drawn a red herring across the trail of the original issue. Many of us are adept at com- mitting the red herring fallacy, as the following dialogue illustrates."
+    },
+    {
+      "id": "p97-007",
+      "pdfPage": 97,
+      "printedPage": 82,
+      "kind": "body_or_heading",
+      "text": "Mother: \u0007Why did you lie to me about where you were going with your boyfriend? Daughter: You’re always picking on me."
+    },
+    {
+      "id": "p97-008",
+      "pdfPage": 97,
+      "printedPage": 82,
+      "kind": "body_or_heading",
+      "text": "If the daughter is successful, the issue will become whether the mother is picking on her daughter, not why the daughter lied to her. You should normally have no difficulty spotting red herrings as long as you keep the real issue in mind as well as the kind of evidence needed to resolve it."
+    },
+    {
+      "id": "p97-009",
+      "pdfPage": 97,
+      "printedPage": 82,
+      "kind": "fallacy_definition",
+      "text": "Fallacy: Red Herring: An irrelevant topic is presented to divert attention from the original issue and help to win an argument by shifting attention away from the argument and to another issue. The fallacy sequence in this instance is as follows: (a) Topic A is being discussed; (b) Topic B is introduced as though it is relevant to topic A, but it is not; and (c) Topic A is abandoned."
+    },
+    {
+      "id": "p97-010",
+      "pdfPage": 97,
+      "printedPage": 82,
+      "kind": "body_or_heading",
+      "text": "This sort of “reasoning” is fallacious because merely changing the topic of discussion hardly counts as an argument against a claim."
+    },
+    {
+      "id": "p97-011",
+      "pdfPage": 97,
+      "printedPage": 82,
+      "kind": "body_or_heading",
+      "text": "Sleight of Hand: Begging the Question Our last illustrated fallacy is a particularly deceptive one. Sometimes, a ­conclusion is supported by itself; only the words have been changed to fool the innocent! For example, to argue that dropping out of school is"
+    },
+    {
+      "id": "p98-001",
+      "pdfPage": 98,
+      "printedPage": 83,
+      "kind": "running_header",
+      "text": "Chapter 6 • Are There Any Fallacies in the Reasoning? 83"
+    },
+    {
+      "id": "p98-002",
+      "pdfPage": 98,
+      "printedPage": 83,
+      "kind": "body_or_heading",
+      "text": "undesirable because it is bad is to not argue at all. The conclusion is “proven” by the same conclusion (in different words). Such an argument begs the question, rather than answering it. Let’s look at an example that is a little less obvious."
+    },
+    {
+      "id": "p98-003",
+      "pdfPage": 98,
+      "printedPage": 83,
+      "kind": "body_or_heading",
+      "text": "Reading traditional textbooks is superior to reading E-texts in learning effec- tiveness because it is highly advantageous for learning to have materials made available in a textbook format."
+    },
+    {
+      "id": "p98-004",
+      "pdfPage": 98,
+      "printedPage": 83,
+      "kind": "body_or_heading",
+      "text": "Again, the reason supporting the conclusion restates the conclusion in different words. By definition, traditional books are read in a textbook format. The writer is arguing that such a procedure is good because it is good. A legitimate reason would be one that points out a specific advan- tage to reading traditional textbooks such as greater retention of learned material. Whenever a conclusion is assumed in the reasoning when it should have been proven, a begging the question fallacy has occurred. When you outline the structure of an argument, check the reasons to be sure that they do not simply repeat the conclusion in different words and check to see that the con- clusion is not used to prove the reasons."
+    },
+    {
+      "id": "p98-005",
+      "pdfPage": 98,
+      "printedPage": 83,
+      "kind": "fallacy_definition",
+      "text": "Fallacy: Begging the Question: An argument in which the conclusion is assumed in the reasoning."
+    },
+    {
+      "id": "p98-006",
+      "pdfPage": 98,
+      "printedPage": 83,
+      "kind": "body_or_heading",
+      "text": "Using This Critical Question When you spot a fallacy, you have found a legitimate basis for rejecting that part of the communicator’s argument. But in the spirit of constructive criti- cal thinking, you want to consider any reasons offered that are not fallacies. Unfortunately, the author of a book or article is unavailable for more con- versation. But for those fallacies occurring in an oral argument, your best bet for an enduring conversation is to ask the person who committed the fallacy whether there are any better reasons for the conclusion. For exam- ple, if a red herring fallacy occurs, ask the speaker if he could return to the original issue."
+    },
+    {
+      "id": "p98-007",
+      "pdfPage": 98,
+      "printedPage": 83,
+      "kind": "body_or_heading",
+      "text": "Summary of Reasoning Errors We have taken you through exercises that illustrate a number of ways in which reasoning may be faulty. We have not listed all the ways, but we have given you a good start. We have saved some additional fallacies for later chap- ters because you are most likely to spot them when you focus on the particu- lar question central to that chapter. As you encounter each additional fallacy, be sure to add it to your fallacy list."
+    },
+    {
+      "id": "p99-001",
+      "pdfPage": 99,
+      "printedPage": 84,
+      "kind": "running_header",
+      "text": "84 Chapter 6 • Are There Any Fallacies in the Reasoning?"
+    },
+    {
+      "id": "p99-002",
+      "pdfPage": 99,
+      "printedPage": 84,
+      "kind": "body_or_heading",
+      "text": "You should reject reasoning when the communicator:"
+    },
+    {
+      "id": "p99-003",
+      "pdfPage": 99,
+      "printedPage": 84,
+      "kind": "body_or_heading",
+      "text": "Attacks person rather than ideas Confuses a make-sense story with reality Uses slippery slope reasoning Reflects a search for perfect solutions Inappropriately appeals to common opinion Appeals to questionable authority Appeals to emotions Attacks a straw person Presents a faulty dilemma Explains by naming Diverts attention from the issue Distracts with glittering generalities Begs the question Introduces a red herring"
+    },
+    {
+      "id": "p99-004",
+      "pdfPage": 99,
+      "printedPage": 84,
+      "kind": "body_or_heading",
+      "text": "Expanding Your Knowledge of Fallacies We recommend that you consult texts and some Web sites to expand your awareness and understanding of reasoning fallacies. Damer’s Attacking Faulty Reasoning is an especially good source to help you become more familiar with reasoning fallacies."
+    },
+    {
+      "id": "p99-005",
+      "pdfPage": 99,
+      "printedPage": 84,
+      "kind": "section_heading",
+      "text": "Practice Exercises"
+    },
+    {
+      "id": "p99-006",
+      "pdfPage": 99,
+      "printedPage": 84,
+      "kind": "body_or_heading",
+      "text": "? Critical Question: Are there any fallacies in the reasoning? Try to identify fallacies in the reasoning in each of the three practice passages."
+    },
+    {
+      "id": "p99-007",
+      "pdfPage": 99,
+      "printedPage": 84,
+      "kind": "body_or_heading",
+      "text": "Passage 1 There has been a dangerous trend of states’ legalizing gay marriage as of late. It’s apparent that the gay agenda has infiltrated the legislative bod- ies of these states and has influenced the legislatures into passing laws"
+    },
+    {
+      "id": "p100-001",
+      "pdfPage": 100,
+      "printedPage": 85,
+      "kind": "running_header",
+      "text": "Chapter 6 • Are There Any Fallacies in the Reasoning? 85"
+    },
+    {
+      "id": "p100-002",
+      "pdfPage": 100,
+      "printedPage": 85,
+      "kind": "body_or_heading",
+      "text": "that allow gay marriage. The liberal media and its glorification of gay marriage have certainly played a part as well. These laws destroy the traditional morals of this great nation. Despite the trend, several politicians still agree that gay marriage is an affront to America’s traditions and values. If America allows gay mar- riage, it’s only a matter of time before this nation allows other nontradi- tional relationships, such as polygamy or incest. Marriage has always been a sacred institution between a man and a woman and should remain that way. Otherwise, it’s inevitable that the morals of the Ameri- can people will fall by the wayside."
+    },
+    {
+      "id": "p100-003",
+      "pdfPage": 100,
+      "printedPage": 85,
+      "kind": "body_or_heading",
+      "text": "Passage 2 Fraternity members who hold college parties are unfairly depicted in the media because of overreactions to a few cases where fights or sex- ual assaults have occurred at a fraternity party. Only an idiot would ban fraternity parties on campus. Most of the complaints about fraternity parties come from antisocial loners, people who hate parties in the first place. I’ve held several fraternity parties with alcohol available and nothing has ever gone wrong. Clearly placing some kind of ban or regulation on fraternity parties on campus would be a pointless action. I have seen other parties off campus that were not held by fraternities where assaults happened. Once administrators ban fraternity parties, their next step will be to ban any sort of social event on campus where alcohol is permitted."
+    },
+    {
+      "id": "p100-004",
+      "pdfPage": 100,
+      "printedPage": 85,
+      "kind": "body_or_heading",
+      "text": "Passage 3"
+    },
+    {
+      "id": "p100-005",
+      "pdfPage": 100,
+      "printedPage": 85,
+      "kind": "body_or_heading",
+      "text": "Bill: Countries that harbor terrorists who want to destroy the United States must be considered enemies of the United States. Any coun- try that does not relinquish terrorists to the American justice sys- tem is clearly on the side of the terrorists. This sort of action means that the leaders of these countries do not wish to see justice done to the terrorists and care more about hiding murderers, rapists, thieves, and anti-democrats."
+    },
+    {
+      "id": "p100-006",
+      "pdfPage": 100,
+      "printedPage": 85,
+      "kind": "body_or_heading",
+      "text": "Taylor: \u0007That’s exactly the kind of argument that I would expect from someone who has relatives who have worked for the CIA. But it seems to me that once you start labeling countries that disagree with America on policy as enemies, then eventually almost all countries will be considered our enemies, and we will be left with no allies."
+    },
+    {
+      "id": "p101-001",
+      "pdfPage": 101,
+      "printedPage": 86,
+      "kind": "running_header",
+      "text": "86 Chapter 6 • Are There Any Fallacies in the Reasoning?"
+    },
+    {
+      "id": "p101-002",
+      "pdfPage": 101,
+      "printedPage": 86,
+      "kind": "section_heading",
+      "text": "Sample Responses"
+    },
+    {
+      "id": "p101-003",
+      "pdfPage": 101,
+      "printedPage": 86,
+      "kind": "body_or_heading",
+      "text": "Passage 1 Conclusion: Gay marriage is wrong and should not be legalized. Reasons: 1. \u0007Recent legalization of gay marriage is the result of outside agendas. 2. Gay marriage negatively impacts America’s morals. 3. Several politicians are against gay marriage. 4. \u0007Allowing gay marriage means allowing other nontradi- tional relationships. 5. \u0007Marriage has always been between a man and a woman and should remain so. The author begins by attacking the legislatures of the states that have legalized gay marriage instead of the issue itself. She claims the growing number of gay marriage states is a result of an outside agenda rather than research and reasoning on the part of the legislatures. The author’s suggestion that the legislatures are simply reacting to agendas and the media undermines the character of the legislatures in question and rep- resents an ad hominem attack. The second reason represents an appeal to emotion. The author is using language to make the “traditional” morals of America seem like something the reader must protect against the threat gay marriage sup- posedly holds. The third reason is an appeal to questionable authority. Just because certain politicians disagree with gay marriage does not necessarily mean the reader should as well, especially when the author does not provide any of the arguments or evidence that these politicians use to support their position. By claiming that allowing gay marriage will inevitably lead to the legalization of other forms of nontraditional relationships, the author is using a slippery slope fallacy. Legalization of gay marriage does not auto- matically carry with it the legalization of other types of relationships. The final reason assumes the faulty dilemma that either America bars gay marriage or the American public will descend to a lower moral state. But isn’t it possible to have morally loose people even with gay marriage totally banned? Isn’t it also a possibility that other factors, such as parents, families, and schools, can instill proper morals while gay marriage is legal?"
+    },
+    {
+      "id": "p101-004",
+      "pdfPage": 101,
+      "printedPage": 86,
+      "kind": "body_or_heading",
+      "text": "Passage 2"
+    },
+    {
+      "id": "p101-005",
+      "pdfPage": 101,
+      "printedPage": 86,
+      "kind": "body_or_heading",
+      "text": "Conclusion: Fraternity parties on campus should not be banned. Reasons: 1. \u0007Desire to ban results from hysterical public reaction to just a few cases."
+    },
+    {
+      "id": "p102-001",
+      "pdfPage": 102,
+      "printedPage": 87,
+      "kind": "running_header",
+      "text": "Chapter 6 • Are There Any Fallacies in the Reasoning? 87"
+    },
+    {
+      "id": "p102-002",
+      "pdfPage": 102,
+      "printedPage": 87,
+      "kind": "body_or_heading",
+      "text": "2. \u0007Most complaints come from antisocial loners. 3. \u0007A fraternity member has held several parties with alcohol and nothing went wrong. 4. \u0007Banning fraternity parties on campus wouldn’t solve the problem; there would still be assaults and safety issues at other parties that are not held by fraternities. 5. \u0007B anning fraternity parties on campus would lead to banning other social events on campus where alcohol is available. This essay begins with ad hominem and name-calling fallacies, attack- ing the character of those who want to ban fraternity parties rather than addressing any specific arguments. Wishful thinking appears to influ- ence the writer’s third reason, and the fourth reason commits the fallacy of search for a perfect solution. His next reason illustrates the slippery slope fallacy, as it is clearly possible to make regulations that ban fra- ternity parties without necessarily extending such bans to other social events on campus."
+    }
+  ],
+  "visualAssets": [],
+  "sourceWarnings": [
+    {
+      "pages": [
+        88,
+        89
+      ],
+      "issue": "Narrative fallacy police encounter used to illustrate dangers of premature explanation; should preserve as hypothetically described, not factual reporting."
+    },
+    {
+      "pages": [
+        91,
+        92
+      ],
+      "issue": "Marijuana as medical option is an argument to evaluate, not medical advice; do not infer present-day legal or scientific status."
+    },
+    {
+      "pages": [
+        93,
+        94
+      ],
+      "issue": "False dilemma and historic Britney Spears quote; intended as examples, not authoritative classification of people."
+    },
+    {
+      "pages": [
+        95,
+        96
+      ],
+      "issue": "Planning Fallacy definition spans PDF page break; preserve as one logic concept."
+    },
+    {
+      "pages": [
+        99,
+        102
+      ],
+      "issue": "Practice passages include discriminatory anti-same-sex-marriage rhetoric only as material to critique; original sample answers for passages 1 and 2, not 3."
+    }
+  ]
+}

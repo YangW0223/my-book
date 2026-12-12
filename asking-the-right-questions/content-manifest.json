@@ -171,7 +171,7 @@
     {
       "id": "chapter-6",
       "kind": "chapter",
-      "status": "not_started",
+      "status": "draft",
       "pdfPages": [
         86,
         102
@@ -179,9 +179,12 @@
       "title": "Are There Any Fallacies in the Reasoning?",
       "titleZhWorking": "推理中是否存在谬误？",
       "estimatedEnglishWords": 6204,
-      "chapterSectionAuditStatus": "toc_checked_full_visual_audit_pending",
+      "chapterSectionAuditStatus": "PDF 86–102 source text mapped; all fallacy definitions and exercises indexed; visual/semantic QA pending",
       "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started"
+      "independentReviewStatus": "not_started",
+      "sourcePath": "sources/chapter-6.json",
+      "draftPath": "drafts/chapter-6.json",
+      "sourceBlockCount": 116
     },
     {
       "id": "chapter-7",
@@ -355,5 +358,5 @@
     }
   ],
   "lastPlanningAudit": "2026-12-12: PDF metadata, TOC, bookmarks and section boundary audit completed; full visual QA not yet performed",
-  "lastContentProgressAudit": "2026-12-12: chapter 5 complete first draft (no G2 review)"
+  "lastContentProgressAudit": "2026-12-12: chapter 6 initial draft complete; unreviewed"
 }
