@@ -56,12 +56,15 @@
       "title": "Contents",
       "titleZhWorking": "原书目录",
       "estimatedEnglishWords": 675,
-      "chapterSectionAuditStatus": "contents pages 6-10 read and visually checked",
-      "translatorSelfReviewStatus": "not_started",
+      "chapterSectionAuditStatus": "All 143 English/Chinese TOC entries across PDF pages 6–10 self-reviewed and printed page mapping checked; independent review pending.",
+      "translatorSelfReviewStatus": "completed_pending_independent_review",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/table-of-contents.json",
       "draftPath": "drafts/table-of-contents.json",
-      "sourceBlockCount": 143
+      "sourceBlockCount": 143,
+      "selfReviewReportPath": "proofreading/table-of-contents.md",
+      "sourceSha256": "b25b83e92546ddfe76b15ec7cb16973f3338074ecffa622ea4b1346a3edc617a",
+      "draftSha256": "28e5f79eae6b3de4b8becf22c2a424c8f35c206ae887aaa7cfe4ceffde14ba14"
     },
     {
       "id": "preface",
@@ -399,5 +402,5 @@
     }
   ],
   "lastPlanningAudit": "2026-12-12: PDF metadata, TOC, bookmarks and section boundary audit completed; full visual QA not yet performed",
-  "lastContentProgressAudit": "2026-12-12: front matter three-pass self-review 33/33 finished; all drafts remain unapproved pending independent review"
+  "lastContentProgressAudit": "2026-12-12: contents translator three-pass self-review complete, independent review pending; no formal release"
 }

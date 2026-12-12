@@ -4,7 +4,7 @@
   "language": "zh-CN",
   "titleZhDraft": "原书目录",
   "status": "draft",
-  "translatorSelfReview": "not_started",
+  "translatorSelfReview": "completed_pending_independent_review",
   "independentReview": "not_started",
   "sourcePath": "sources/table-of-contents.json",
   "originalSha256": "0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544",
@@ -27,7 +27,7 @@
     "toc-016": "争议问题的类型",
     "toc-017": "寻找争议问题",
     "toc-018": "寻找作者或说话者的结论",
-    "toc-019": "发现结论的线索",
+    "toc-019": "发现的线索：如何找到结论",
     "toc-020": "练习题",
     "toc-021": "示范回答",
     "toc-022": "第 3 章　理由是什么？",
@@ -156,6 +156,8 @@
   "notes": [
     "对 13 章全部标题和其下小节进行了初译，未做译者三遍自检或独立审校。",
     "中文目录仍为工作译名，正式章节最终标题须以实际章节英中核查为准。",
-    "页码遵循第 12 版原书印刷页码；原书章节从 PDF 第 16 页开始，物理页码与印刷页码相差 15。"
+    "页码遵循第 12 版原书印刷页码；原书章节从 PDF 第 16 页开始，物理页码与印刷页码相差 15。",
+    "PDF 物理第 6–10 页的全部 143 个目录条目完成译者三遍自检：英文条目、中文工作译名、原书印刷页码、跨页衔接均逐项核对。独立审校仍未进行。",
+    "toc-019 的原文为 Clues to Discovery: How to Find the Conclusion；自检修订中文为“发现的线索：如何找到结论”，保留原英文冒号后半句。"
   ]
 }

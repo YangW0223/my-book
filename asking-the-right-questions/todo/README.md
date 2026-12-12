@@ -13,7 +13,7 @@
 | 顺序 | 任务 | PDF 物理页 | 英文词数（估计） | 状态 | TODO |
 | ---: | --- | ---: | ---: | --- | --- |
 | 1 | 封面、扉页与版权页 | 1–5 | ≈397 | 三遍自检完成，待独立审校 | [front-matter](./front-matter.md) |
-| 2 | 原书目录 | 6–10 | ≈675 | 草稿完成，未审校 | [table-of-contents](./table-of-contents.md) |
+| 2 | 原书目录 | 6–10 | ≈675 | 三遍自检完成，待独立审校 | [table-of-contents](./table-of-contents.md) |
 | 3 | 序言 | 12–15 | ≈1,635 | 草稿完成，未审校 | [preface](./preface.md) |
 | 4 | 第 1 章 · 正确提问的益处与方法 | 16–30 | ≈6,159 | 草稿完成，未审校 | [chapter-1](./chapter-1.md) |
 | 5 | 第 2 章 · 争议问题与结论是什么？ | 31–39 | ≈3,411 | 草稿完成，未审校 | [chapter-2](./chapter-2.md) |
@@ -118,3 +118,5 @@
 ## 审校阶段进度
 
 - **2026-12-12**：书前信息 PDF 第 1–5 页、33 个源译块已完成三遍译者自检，修订 1 处英文来源符号和 3 处中文表述/无依据增译；具体原文依据、实际 SHA-256 及独审未开始状态见 [审校记录](../proofreading/front-matter.md)。
+
+- **2026-12-12**：原书目录 PDF 第 6–10 页 143 条已完成译者三遍自检，补足 1 条标题语义；详情 [proofreading/table-of-contents.md](../proofreading/table-of-contents.md)，独立审校尚未开始。
