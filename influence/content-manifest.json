@@ -1895,10 +1895,10 @@
       "imageReferences": 1,
       "noteReferences": 1,
       "plannedUnits": "章首引入；Primitive Automaticity；Modern Automaticity；Shortcuts Shall Be Sacred；SUMMARY",
-      "status": "draft",
-      "sourceAuditStatus": "source_blocks_registered_all_1_images_viewed",
-      "translatorSelfReviewStatus": "completed_pending_independent_review",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "sourceAuditStatus": "source_rechecked_g1_complete",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "passed",
       "sourcePath": "sources/chapter-9.json",
       "draftPath": "drafts/chapter-9.json",
       "translationPath": "translations/chapter-9.json",
@@ -1939,7 +1939,7 @@
       "draftArchive": {
         "status": "uploaded_private_library",
         "location": "/my-book/influence/drafts/chapter-9.json",
-        "sha256": "8ef10c67b10c06d08edd43ca4ff792a04fcbb7d671e90c011981cb8d1889862e"
+        "sha256": "2042bb65d2818c98f61efe0aa4f45d0ce3ed049d3ccacf77efd68ae58ae3c925"
       },
       "sourceArchive": {
         "location": "/my-book/influence/sources/chapter-9.json",
@@ -1947,11 +1947,10 @@
       },
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/chapter-9.md",
-        "status": "translator_self_review_completed",
-        "sha256": "0a5f6b7aaae978f821c7e44baffe6fdf051ad5566195279346006fd631b1bf7c"
+        "status": "passed",
+        "sha256": "2e899b9770626a4c0fdcadf4de6ed7632faf9f4a65cc10432469739b7dd500d8"
       },
       "pendingItems": [
-        "独立审校待执行。",
         "公开传播许可待核验。"
       ],
       "initialReview": {
@@ -1984,6 +1983,28 @@
         "verifiedNoteTargets": 1,
         "independentReviewStatus": "not_started",
         "nextUnit": "acknowledgments"
+      },
+      "independentReview": {
+        "date": "2026-12-12",
+        "reviewer": "social_g2",
+        "reviewedBlocks": 45,
+        "receivedDraftSha256": "8ef10c67b10c06d08edd43ca4ff792a04fcbb7d671e90c011981cb8d1889862e",
+        "recheckedDraftSha256": "2042bb65d2818c98f61efe0aa4f45d0ce3ed049d3ccacf77efd68ae58ae3c925",
+        "sourceSha256": "0ff78da67f1a4a507307396b178b93a02309583008e7be6d4b4628c7edfa1aa5",
+        "changedBlocks": 8,
+        "editsByLevel": {
+          "P2": 7,
+          "P1": 1
+        },
+        "resolvedIds": [],
+        "openIds": [],
+        "proofreadingSha256": "2e899b9770626a4c0fdcadf4de6ed7632faf9f4a65cc10432469739b7dd500d8",
+        "decision": "passed"
+      },
+      "translationArchive": {
+        "status": "verified_private",
+        "location": "/my-book/influence/translations/chapter-9.json",
+        "sha256": "6f2a1a180419c197988fbccae0bc27262f6eadda7f8e78e3a3e36fb03f9251f5"
       }
     },
     {
@@ -2665,13 +2686,13 @@
   "progress": {
     "totalSpineEntries": 25,
     "bodyChapters": 9,
-    "draftCount": 10,
-    "independentReviewPassedCount": 13,
+    "draftCount": 9,
+    "independentReviewPassedCount": 14,
     "publishedChapterCount": 0,
     "status": "preparing",
     "partialDraftCount": 2,
     "translatorSelfReviewCompletedCount": 23,
-    "currentTask": "independent-review:chapter-9",
+    "currentTask": "independent-review:acknowledgments",
     "accessibleScopeReviewCompletedButG1BlockedCount": 2,
     "translatorSelfReviewCoverageCount": 25,
     "initialReviewCoverageStatus": "complete_with_open_items",
@@ -2686,9 +2707,9 @@
       "reconciledAuthorNoteParagraphs": 176,
       "reviewedChapterImageOccurrences": 58
     },
-    "independentReviewCoverageCount": 14,
+    "independentReviewCoverageCount": 15,
     "independentReviewOpenCount": 1,
-    "privateTranslationCount": 13,
+    "privateTranslationCount": 14,
     "pendingMappings": 3
   }
 }
