@@ -17,7 +17,7 @@
 
 - [chapter-2.json](./chapter-2.json)：PDF 31–39 页共 54 个中文初译块，含结论提示词、三篇练习和原书示范回答；**译者三遍自检完成，独立审校尚未开始**。[来源](../sources/chapter-2.json) · [TODO](../todo/chapter-2.md)。
 
-- [chapter-3.json](./chapter-3.json)：第 3 章 PDF 40–51 页，65 个英中对应块，含受控推理漫画和论证结构图定位；**译者三遍自检完成，待独立审校**。[来源](../sources/chapter-3.json) · [TODO](../todo/chapter-3.md)。
+- [chapter-3.json](./chapter-3.json)：第 3 章 PDF 40–51 页，65 个英中对应块，含预设结论式推理漫画和论证结构图定位；**译者三遍自检完成，待独立审校**。[来源](../sources/chapter-3.json) · [TODO](../todo/chapter-3.md)。
 
 - [chapter-4.json](./chapter-4.json)：PDF 52–66 页，81 个英中初译块，含第 55 页图示译文；**译者三遍自检完成，待独立审校**。[来源](../sources/chapter-4.json) · [TODO](../todo/chapter-4.md)。
 
@@ -40,3 +40,8 @@
 - [chapter-13.json](./chapter-13.json)：PDF178–187页10个英中页级对应块，包含章内Final Words；已完成译者三遍文本自检，两张总结图已目视核对但未复现；**独立审校未开始**。[原文](../sources/chapter-13.json) · [问题](../issues/chapter-13.md)。
 
 - [index.json](./index.json)：原书印刷 173–176 页（PDF 188–191），四页双栏索引的全部中文草稿，已完成译者三遍文本自检，保留词条层级、10处See方向与原书页码；**逐词条独审及正式链接仍待完成**。[来源](../sources/index.json) · [问题](../issues/index.md)。
+
+## 2026-12-12 · 草稿定向精修与校验
+
+- 17个单元均完成了有来源定位的局部复核或修订，逐章详情见 `proofreading/`、`todo/` 和 `issues/`。
+- 全书源文与译文ID、文件SHA的最新核验记录：[resumed-targeted-audit-2026-12-12.md](../proofreading/resumed-targeted-audit-2026-12-12.md)。这只证明结构一致；全书逐句独立审校仍为0/17，正式发布0/17。
