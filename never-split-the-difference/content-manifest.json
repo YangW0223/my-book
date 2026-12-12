@@ -709,7 +709,7 @@
       "partialBlockCount": 1,
       "notesTranslatedCount": 2,
       "sourceFileSha256": "8ffde78e1b06db576839346cfc719d87ef6820077a1c707b7cf69eb357544fca",
-      "draftFileSha256": "21d3930fda63777966592d6095acbf96891d47e5905f569a2eb3ac30e2e394a4",
+      "draftFileSha256": "26818e5330dee00c948b2064c0e11760263daecd3aac71f20b99535c790d4aef",
       "storage": "private_library",
       "sourceArchivePath": "/my-book/never-split-the-difference/sources/chapter-8.json",
       "draftArchivePath": "/my-book/never-split-the-difference/drafts/chapter-8.json",
@@ -729,6 +729,19 @@
         "priorDraftSha256": "13c3bacbd5f4d8633ab23efb05b4105dc641b3b9dc44628a0d52f88f0d1c48b0",
         "independentReview": false,
         "fullChapterPass": false
+      },
+      "readingReview": {
+        "date": "2026-12-12",
+        "scope": "partial_supplement_recheck",
+        "restoredBlocks": [],
+        "remainingPartialBlocks": [
+          "chapter-8-b0096"
+        ],
+        "correctedBlocks": 1,
+        "independentPassed": false,
+        "proofSha256": "4e470c85597fc6c157aec36e2d16d94b2526cba3a26fed613c241a86f5d59fce",
+        "evidencePath": "/my-book/never-split-the-difference/proofreading/chapter-8-reading-check.json",
+        "evidenceSha256": "7d44f694c56b03c3b68598364d80df8c498e9e7fb15fbd86ec45424869669de5"
       }
     },
     {

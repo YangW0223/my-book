@@ -18,7 +18,7 @@
 | 8 | `chapter-5` | 让对方说出立即改变任何谈判的两个词 | `text/part0007.html` | 4879 | 三遍自检完成，待独审 |
 | 9 | `chapter-6` | 改变对方对现实的认知 | `text/part0008.html` | 8465 | 普通块已自检，1处带提示概述 |
 | 10 | `chapter-7` | 让对方以为自己掌控着局面 | `text/part0009.html` | 6552 | 普通块已自检，2处带提示概述 |
-| 11 | `chapter-8` | 确保协议得到执行 | `text/part0010.html` | 7868 | 部分草稿（213个完整正文块已完成三遍自检，1个概述块保留） |
+| 11 | `chapter-8` | 确保协议得到执行 | `text/part0010.html` | 7868 | 普通块已自检，1处带提示概述 |
 | 12 | `chapter-9` | 有力地讨价还价 | `text/part0011.html` | 7529 | 已完成独立审校（私人正式译稿） |
 | 13 | `chapter-10` | 寻找黑天鹅 | `text/part0012.html` | 9848 | 部分草稿（257个完整正文块已完成三遍自检，9个概述块保留） |
 | 14 | `acknowledgments` | 致谢 | `text/part0013.html` | 892 | 未开始 |
@@ -288,3 +288,5 @@ G0：核对实际源件、结构、每章源块与尾注归属；先完成书前
 - 2026-12-12 chapter-6，普通块已自检，1处带提示概述。定向复核记录见 [`chapter-6`](proofreading/chapter-6.md)。
 
 - 2026-12-12 chapter-7，普通块已自检，2处带提示概述。定向复核记录见 [`chapter-7`](proofreading/chapter-7.md)。
+
+- 2026-12-12 chapter-8，普通块已自检，1处带提示概述。定向复核记录见 [`chapter-8`](proofreading/chapter-8.md)。
