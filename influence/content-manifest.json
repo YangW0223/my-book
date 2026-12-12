@@ -813,7 +813,7 @@
       "plannedUnits": "章首引入；Social Proof；Optimizers（不确定性、多数人、相似性及相关案例分别拆分）；The Big Mistake；Defense；SUMMARY",
       "status": "partial_draft",
       "sourceAuditStatus": "source_blocks_registered_all_10_images_viewed",
-      "translatorSelfReviewStatus": "not_started",
+      "translatorSelfReviewStatus": "reviewed_accessible_blocks_pending_g1_resolution",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/chapter-4.json",
       "draftPath": "drafts/chapter-4.json",
@@ -822,20 +822,20 @@
       "todoPath": "todo/chapter-4.md",
       "sourceBlockCount": 307,
       "mappedBlockCount": 307,
-      "translatedBlockCount": 281,
+      "translatedBlockCount": 294,
       "coverage": {
         "expected": 307,
         "mapped": 307,
-        "translated": 281,
-        "partial": 26,
+        "translated": 294,
+        "partial": 13,
         "missing": 0,
         "duplicate": 0,
         "unmapped": 0,
         "bodyText": {
           "expected": 274,
           "mapped": 274,
-          "translated": 249,
-          "partial": 25
+          "translated": 262,
+          "partial": 12
         },
         "authorNotes": {
           "expected": 23,
@@ -855,7 +855,7 @@
       "draftArchive": {
         "status": "uploaded_private_library",
         "location": "/my-book/influence/drafts/chapter-4.json",
-        "sha256": "6264ef24825adadb25d5b85819c87e2edeaf774db5aa7904d51c05dc97fd9396"
+        "sha256": "1e9df408290e0278fa848de9c41574e410567c0544d06db2ca01260390ee9269"
       },
       "sourceArchive": {
         "location": "/my-book/influence/sources/chapter-4.json",
@@ -863,14 +863,98 @@
       },
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/chapter-4.md",
-        "status": "coverage_record_only"
+        "status": "translator_self_review_accessible_scope_complete_g1_blocked",
+        "sha256": "f3f90521eaddee23721da68a24521f0e65507e3c1786767a493f3de439790136"
       },
       "pendingItems": [
-        "chapter-4-149：原文 watts per hour 单位疑点，保留英文供审校。",
-        "正文170、171、178–180、182、184、185、187、188、196、198–200、204–210、211、213、271及原注段落18：自伤、暴力及历史群体死亡事件中具体危险操作、实施过程或细节采用非操作性概括；未作为逐字完整译文验收。",
-        "图4.10报纸双栏错接，按句子衔接恢复阅读顺序；原图保留，待语义复核。",
-        "三遍自检及独立审校未执行。"
-      ]
+        "chapter-4-149：原文使用 watts per hour，量纲与节电量不同。正文保留原数和原单位并附译注，实际单位待核。",
+        "chapter-4-178：具体自伤及伤害他人的操作性情节从略；保留研究解释。",
+        "chapter-4-180：原文含具体危险操作及伤亡过程细节，保留研究预测与统计结论，不复述操作。",
+        "chapter-4-182：具体危险行为从略。",
+        "chapter-4-184：具体自伤方式及地点细节从略。",
+        "chapter-4-185：产品破坏方式细节从略。",
+        "chapter-4-187：原文含伤害实施时间选择及动机推测，改为安全的概括表达。",
+        "chapter-4-196：历史案例的具体实施经过与时点保留概括，原书两起事件的间隔由译注单列。",
+        "chapter-4-199：具体伤害方式及过程从略，明确作者与幸存者陈述的边界。",
+        "chapter-4-206：具体伤害过程从略。",
+        "chapter-4-207：具体实施过程从略，保留社会认同的解释。",
+        "chapter-4-213：保留群体心理解释，具体控制手法与赞誉式措辞从略。",
+        "chapter-4-note-block-18：关于具体自伤方式的引文题材概括表达；保留研究出处与年度汇总统计。",
+        "独立审校待执行。",
+        "公开传播许可待核验。"
+      ],
+      "initialReviewPartial": {
+        "date": "2026-12-12",
+        "status": "all_accessible_blocks_self_reviewed_g1_blocked",
+        "passes": [
+          "source_comparison",
+          "chinese_readthrough",
+          "final_source_recheck"
+        ],
+        "reviewedBlockCount": 307,
+        "fullySelfReviewedBlockCount": 294,
+        "correctedBlocks": 213,
+        "closedEarlierPendingBlocks": [
+          "chapter-4-170",
+          "chapter-4-171",
+          "chapter-4-179",
+          "chapter-4-188",
+          "chapter-4-198",
+          "chapter-4-200",
+          "chapter-4-204",
+          "chapter-4-205",
+          "chapter-4-208",
+          "chapter-4-209",
+          "chapter-4-210",
+          "chapter-4-211",
+          "chapter-4-271"
+        ],
+        "remainingG1": [
+          "chapter-4-149",
+          "chapter-4-178",
+          "chapter-4-180",
+          "chapter-4-182",
+          "chapter-4-184",
+          "chapter-4-185",
+          "chapter-4-187",
+          "chapter-4-196",
+          "chapter-4-199",
+          "chapter-4-206",
+          "chapter-4-207",
+          "chapter-4-213",
+          "chapter-4-note-block-18"
+        ],
+        "completedUnits": [
+          "T00",
+          "T01",
+          "T02",
+          "T03",
+          "T04",
+          "T05",
+          "T06",
+          "T07",
+          "T08",
+          "T09",
+          "T10",
+          "T11",
+          "T12",
+          "T16",
+          "T17",
+          "T18",
+          "T19",
+          "T20",
+          "T21"
+        ],
+        "sourceSha256": "43b72bc2f0331ff8a76272a343bf221ddfd0b74279cc6d107bdc733245540313",
+        "previousDraftSha256": "6264ef24825adadb25d5b85819c87e2edeaf774db5aa7904d51c05dc97fd9396",
+        "readbackSha256": "1e9df408290e0278fa848de9c41574e410567c0544d06db2ca01260390ee9269",
+        "proofreadingReadbackSha256": "f3f90521eaddee23721da68a24521f0e65507e3c1786767a493f3de439790136",
+        "verifiedOriginalMarkupHashes": 307,
+        "visuallyReviewedImages": 10,
+        "verifiedNoteTargets": 16,
+        "independentReviewStatus": "not_started",
+        "nextUnit": "chapter-5"
+      }
     },
     {
       "id": "chapter-5",
@@ -1764,7 +1848,7 @@
     "status": "preparing",
     "partialDraftCount": 7,
     "translatorSelfReviewCompletedCount": 8,
-    "currentTask": "chapter-4",
-    "accessibleScopeReviewCompletedButG1BlockedCount": 1
+    "currentTask": "chapter-5",
+    "accessibleScopeReviewCompletedButG1BlockedCount": 2
   }
 }
