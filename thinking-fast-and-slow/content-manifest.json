@@ -36,7 +36,7 @@
     "chapterCount": 38,
     "partCount": 5,
     "trackedUnits": 55,
-    "draftCount": 9,
+    "draftCount": 10,
     "independentReviewedCount": 0,
     "publishedCount": 0,
     "spineCoverage": 70
@@ -497,7 +497,7 @@
         "Seeing Causes and Intentions",
         "Speaking of Norms and Causes"
       ],
-      "status": "not_started",
+      "status": "draft",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "number": 6,
@@ -507,7 +507,29 @@
         "file": "OEBPS/9781429969352_not01.xhtml",
         "group": "6: Norms, Surprises, and Causes"
       },
-      "footnotes": []
+      "footnotes": [],
+      "sourceBlockCount": 37,
+      "translatedBlockCount": 37,
+      "coverage": {
+        "expected": 37,
+        "translated": 37,
+        "missing": 0,
+        "duplicate": 0,
+        "withoutSource": 0
+      },
+      "sourceArchive": {
+        "location": "/my-book/thinking-fast-and-slow/sources/chapter-6.json",
+        "sha256": "28894064df05e5c4478d0e6c389787a13b56754628e274a19c34663e00f3b941",
+        "sizeBytes": 54700
+      },
+      "draftArchive": {
+        "location": "/my-book/thinking-fast-and-slow/drafts/chapter-6.json",
+        "sha256": "e993ee7ad24edbb07dcc7135d95fa6dad60dd4cf05b752950d2e1f5cca32e90e",
+        "sizeBytes": 22886
+      },
+      "storage": "private_library",
+      "sourceAuditNotes": "正文30块、集中尾注7块；无图像和表格。保留摩西/诺亚错觉的英文名字和语言线索、反常词、市场新闻标题、钱包记忆实验、常态理论与意图性因果归因。保留研究数字和历史论断的原始边界；自闭症、宗教信仰等原书表述不代表当代独立事实核验。保留作者明确指出两个系统为解释性模型的限定。内部链接和来源ID对齐检查通过；三遍自检与独立审校未开始。",
+      "proofreadingPath": "proofreading/chapter-6.md"
     },
     {
       "id": "chapter-7",
