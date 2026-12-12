@@ -1,3 +1,30 @@
+# 集中尾注 · 修订与独立复核
+
+2026-12-12　|　G2 通过　|　私人审定稿，未发布
+
+修订与自检由 AI 代理 主编 完成，独立复核由 AI 代理 systems 完成。覆盖 444 组，从 `notes-001` 到 `notes-444`。修订 33 处译文，另列 15 条译注。其中 402 条来自分篇，独立结论沿用分篇记录，合订另验。
+
+## 核验版本
+
+- 原版 EPUB SHA-256　`42b95962005cffe54197bc782d75ab5c75e58df8a2edbfc26ccbaad86c927bd3`
+- 英文块 `sources/notes.json`　`9f90d00a7d3c01a8b43352cda14a24ff6e83ee2a09c5cafd01965c747e4bcf73`
+- 初稿 `drafts/notes.json`　`cb568b1e14c6d98650a171e166e4ba620b0712bca2aa3b7e5e31225b07a4e6ca`
+- 修订单 `revisions/notes.json`　`abc9b02912e6ccaa401fb2bf6747a55d37cdfaa0a678cc4dff0548360e39503e`
+- 审定稿 `translations/notes.json`　`a1f140a194c237a371abd3d671439db83c1581e94604f749f32e84d16cbf8d2d`
+
+## 复核范围
+
+全篇逐块对照，中文通读，复核修订及相邻内容。分篇保留校注和版本差异，审校包中可按编号查阅英文依据、原译、处理结果、定稿和独立结论。
+
+[首轮审读记录](./independent-01/notes.md) · [篇章进度](../todo/notes.md)
+
+- notes-199.1 · P3 · 保留合订标题，第 18 章题名改为“约束直觉预测”。 · 已复核
+- notes-203.1 · P2 · 修订译文并另附译注 · 已复核
+
+---
+
+## 归档的初稿记录（仅反映当时进度）
+
 # 全书集中尾注审校状态记录（整合初稿阶段）
 
 - 原件SHA-256：`42b95962005cffe54197bc782d75ab5c75e58df8a2edbfc26ccbaad86c927bd3`。
