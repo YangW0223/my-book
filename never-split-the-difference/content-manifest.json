@@ -101,7 +101,7 @@
       "kind": "table_of_contents",
       "title": "Contents and Guide",
       "titleZhWorking": "目录与电子书导航",
-      "status": "draft",
+      "status": "reviewed",
       "epubResources": [
         "text/part0002_split_000.html",
         "text/part0002_split_001.html"
@@ -118,15 +118,28 @@
       "proofreadingPath": "proofreading/table-of-contents.md",
       "todoPath": "todo/table-of-contents.md",
       "translatorSelfReviewStatus": "completed",
-      "independentReviewStatus": "not_started",
+      "independentReviewStatus": "passed",
       "sourceBlockCount": 294,
       "translatedBlockCount": 294,
       "sourceFileSha256": "784b54c9f4d32d2ff6422bd8f753131de1e4aebba98b71503647dd5d1c9a25bd",
-      "draftFileSha256": "dfa5a9417673bd7e5166d352a38a09295d0d3fa6770c5ba37494f77f1e59aa4b",
+      "draftFileSha256": "5bf9d58d944746f9468939db0178077de747fd4464632d7c7b74246d0ff2137b",
       "storage": "private_library",
       "sourceArchivePath": "/my-book/never-split-the-difference/sources/table-of-contents.json",
       "draftArchivePath": "/my-book/never-split-the-difference/drafts/table-of-contents.json",
-      "reviewArchivePath": "/my-book/never-split-the-difference/proofreading/table-of-contents.md"
+      "reviewArchivePath": "/my-book/never-split-the-difference/proofreading/table-of-contents.md",
+      "translationArchivePath": "/my-book/never-split-the-difference/translations/table-of-contents.json",
+      "translationFileSha256": "8fcf9fa1c6ac50562c1ac89be003838f398625efc7476bf49990d29b63e76668",
+      "readingReview": {
+        "date": "2026-12-12",
+        "scope": "reading_material_review",
+        "restoredBlocks": [],
+        "remainingPartialBlocks": [],
+        "correctedBlocks": 5,
+        "independentPassed": true,
+        "proofSha256": "213b912cdfcf26a2a1e352520ac6b4ffdeafdf7193ac0c5b67884fcdbd24705d",
+        "evidencePath": "/my-book/never-split-the-difference/proofreading/table-of-contents-reading-check.json",
+        "evidenceSha256": "97b7e5c110fd58fcecbd92852cd3a5f9567b959e415c92b64a65cd5fd52fa08e"
+      }
     },
     {
       "id": "chapter-1",
@@ -1328,7 +1341,7 @@
     "sourceSpineItems": 24,
     "plannedEntries": 22,
     "draftCount": 16,
-    "independentReviewedCount": 3,
+    "independentReviewedCount": 4,
     "publishedCount": 0,
     "partialDraftCount": 6,
     "independentReviewedChapters": 1

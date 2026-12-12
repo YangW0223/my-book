@@ -7,3 +7,5 @@
 - 《制作一页纸谈判准备表》已通过独立审校，私人审定稿校验信息见[审校记录](../proofreading/appendix.md)。
 
 - 《原书尾注》已通过独立审校，私人审定稿校验信息见[审校记录](../proofreading/notes.md)。
+
+- 《目录与电子书导航》已通过独立审校，私人审定稿校验信息见[审校记录](../proofreading/table-of-contents.md)。

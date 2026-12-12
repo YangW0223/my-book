@@ -9,3 +9,9 @@
 - 独立审校：未执行，G2 不通过。
 - 私人来源：`/my-book/never-split-the-difference/sources/table-of-contents.json`；私人草稿：`/my-book/never-split-the-difference/drafts/table-of-contents.json`；私人审校记录：`/my-book/never-split-the-difference/proofreading/table-of-contents.md`。
 - 公开传播许可未核验；此处仅为校验信息，无原文或完整译文。未生成正式HTML，未构建站点。
+
+## 2026-12-12 阅读资料审校
+
+- 294 个来源块与原件对应。补齐 0 个，保留概述 0 个。独审通过，私人审定稿。
+- 草稿 SHA-256 `5bf9d58d944746f9468939db0178077de747fd4464632d7c7b74246d0ff2137b`。私人记录 SHA-256 `213b912cdfcf26a2a1e352520ac6b4ffdeafdf7193ac0c5b67884fcdbd24705d`，定向核验证据 SHA-256 `97b7e5c110fd58fcecbd92852cd3a5f9567b959e415c92b64a65cd5fd52fa08e`。
+- 私人审定稿 SHA-256 `8fcf9fa1c6ac50562c1ac89be003838f398625efc7476bf49990d29b63e76668`。
