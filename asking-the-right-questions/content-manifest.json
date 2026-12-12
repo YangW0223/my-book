@@ -190,12 +190,17 @@
       "title": "What Are the Value and Descriptive Assumptions?",
       "titleZhWorking": "有哪些价值观假设与描述性假设？",
       "estimatedEnglishWords": 7563,
-      "chapterSectionAuditStatus": "PDF 67–85 source mapped; diagram p69, table p72, boxed list p83 visually checked, formal QA pending",
-      "translatorSelfReviewStatus": "not_started",
+      "chapterSectionAuditStatus": "113/113 text/translation blocks PDF 67–85 three-pass translator self-reviewed; visual table/diagrams and original edition anomalies pending independent review.",
+      "translatorSelfReviewStatus": "completed_pending_independent_review",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/chapter-5.json",
       "draftPath": "drafts/chapter-5.json",
-      "sourceBlockCount": 113
+      "sourceBlockCount": 113,
+      "sourceSha256": "d4492d10fc762c19ce6fb587c847f910e258e6c61b08b2a725580e7524bb8801",
+      "draftSha256": "6a1ea5f94262af67d2947831ed1a5adb9515725b705bb48019d0705f72114872",
+      "selfReviewReportPath": "proofreading/chapter-5.md",
+      "issueLogPath": "issues/chapter-5.md",
+      "openIssueCount": 7
     },
     {
       "id": "chapter-6",
@@ -425,5 +430,5 @@
     }
   ],
   "lastPlanningAudit": "2026-12-12: PDF metadata, TOC, bookmarks and section boundary audit completed; full visual QA not yet performed",
-  "lastContentProgressAudit": "2026-12-12: chapter4 81/81 self-reviewed, 2 cross-page alignment repairs, independent review pending"
+  "lastContentProgressAudit": "2026-12-12: chapter5 113 source/Chinese draft blocks self-reviewed, independent review pending"
 }
