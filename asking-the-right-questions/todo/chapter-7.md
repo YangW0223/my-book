@@ -1,6 +1,6 @@
-# 第 7 章 · 个人经验、个案、证言与权威陈述作为证据的价值 · 第 12 版逐篇 TODO
+# 第 7 章 · 个人经历、个案、证言与权威陈述作为证据的价值 · 第 12 版逐篇 TODO
 
-- **状态**：未开始（无有效英文来源块、中文草稿、审校记录、正式译文及 HTML）。
+- **状态**：第 7 章 PDF 103–114 页的 66 个英中对应块已完成完整初译；G2 三遍自检、独立审校和正式发布均未执行。
 - **英语原名**：The Worth of Personal Experience, Case Examples, Testimonials, and Statements of Authority as Evidence。
 - **唯一来源**：Twelfth Edition，Pearson 2018；PDF 物理页 **103–114**；整份 PDF SHA-256 `0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544`。
 - **预计工作量**：约 4,618 英文词（仅用于规划）。
@@ -10,22 +10,22 @@
 
 ## G0｜原文与版面定位
 
-- [ ] 重新打开第 12 版 PDF 并现场比对整份文件 SHA-256；确认本篇物理页、英文首尾及印刷页标记。
+- [x] 重新打开第 12 版 PDF 并现场比对整份文件 SHA-256；确认本篇物理页、英文首尾及印刷页标记。
 - [ ] 对照可视页核查所有主标题、子标题、列表、图、表、框图、图注、引文、作者原注、练习、答案及跨页连接；记录缺失/非适用项。
-- [ ] 创建此篇 `sources/chapter-7.json` 并验证稳定块 ID、源文、物理页定位及图表顺序与可视 PDF 相符。
-- [ ] 为本篇术语、数字、语义限定、例题原作者立场和疑点建立可复查的来源记录。
+- [x] 创建此篇 `sources/chapter-7.json` 并验证稳定块 ID、源文、物理页定位及图表顺序与可视 PDF 相符。
+- [x] 为本篇术语、数字、语义限定、例题原作者立场和疑点建立可复查的来源记录。
 
 ## G1｜按原文实际结构翻译
 
-- [ ] T01：翻译 **Fact or Opinion?**，逐块核对原文上下文，保留论证功能与图文关系。
-- [ ] T02：翻译 **The Need for Dependable Evidence**，逐块核对原文上下文，保留论证功能与图文关系。
-- [ ] T03：翻译 **Sources of Evidence**，逐块核对原文上下文，保留论证功能与图文关系。
-- [ ] T04：翻译 **Personal Experience as Evidence**，逐块核对原文上下文，保留论证功能与图文关系。
-- [ ] T05：翻译 **Case Examples as Evidence**，逐块核对原文上下文，保留论证功能与图文关系。
-- [ ] T06：翻译 **Testimonials as Evidence**，逐块核对原文上下文，保留论证功能与图文关系。
-- [ ] T07：翻译 **Appeals to Authority as Evidence**，逐块核对原文上下文，保留论证功能与图文关系。
-- [ ] T08：翻译 **Practice Exercises and Sample Responses**，逐块核对原文上下文，保留论证功能与图文关系。
-- [ ] 合并全部自然小节，确保每个实有英文来源块都有对应中文译文，不重不漏、顺序正确；保存 `drafts/chapter-7.json`。
+- [x] T01：翻译 **Fact or Opinion?**，逐块核对原文上下文，保留论证功能与图文关系。
+- [x] T02：翻译 **The Need for Dependable Evidence**，逐块核对原文上下文，保留论证功能与图文关系。
+- [x] T03：翻译 **Sources of Evidence**，逐块核对原文上下文，保留论证功能与图文关系。
+- [x] T04：翻译 **Personal Experience as Evidence**，逐块核对原文上下文，保留论证功能与图文关系。
+- [x] T05：翻译 **Case Examples as Evidence**，逐块核对原文上下文，保留论证功能与图文关系。
+- [x] T06：翻译 **Testimonials as Evidence**，逐块核对原文上下文，保留论证功能与图文关系。
+- [x] T07：翻译 **Appeals to Authority as Evidence**，逐块核对原文上下文，保留论证功能与图文关系。
+- [x] T08：翻译 **Practice Exercises and Sample Responses**，逐块核对原文上下文，保留论证功能与图文关系。
+- [x] 合并全部自然小节，确保每个实有英文来源块都有对应中文译文，不重不漏、顺序正确；保存 `drafts/chapter-7.json`。
 - [ ] 更新本篇 TODO、全书进度与 manifest 的**真实**草稿状态；确认草稿远端存在后才标记本篇已提交。
 
 ## G2｜三遍自检与不同审校者独立对校
@@ -46,9 +46,9 @@
 
 ## 待填执行证据
 
-- 当前源/稿实际 SHA：未生成。
-- 本篇 PDF 可视检查：未开展。
-- 草稿 commit：无。
+- 来源 `sources/chapter-7.json`、中文草稿 `drafts/chapter-7.json`，各 66 个来源块；PDF SHA-256 已核实，单独 JSON 文件哈希留待审校记录。
+- PDF 103–114 页已逐页提取、翻译和对照章内结构，图表7-1七项证据类型已登记；逐页视觉与语义正式验收仍未执行。
+- 草稿 commit：本次提交后远端核实；正式发布 G5 仍未执行。
 - 译者三遍自检：未开始。
 - 独立审校者及通过结论：无。
 - 正式发布：无。

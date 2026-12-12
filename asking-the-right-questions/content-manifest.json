@@ -189,17 +189,20 @@
     {
       "id": "chapter-7",
       "kind": "chapter",
-      "status": "not_started",
+      "status": "draft",
       "pdfPages": [
         103,
         114
       ],
       "title": "The Worth of Personal Experience, Case Examples, Testimonials, and Statements of Authority as Evidence",
-      "titleZhWorking": "个人经验、个案、证言与权威陈述作为证据的价值",
+      "titleZhWorking": "个人经历、个案、证言与权威陈述作为证据的价值",
       "estimatedEnglishWords": 4618,
-      "chapterSectionAuditStatus": "toc_checked_full_visual_audit_pending",
+      "chapterSectionAuditStatus": "PDF source pages 103–114 mapped; Exhibit 7-1 seven types of evidence located; full visual/semantic audit pending",
       "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started"
+      "independentReviewStatus": "not_started",
+      "sourcePath": "sources/chapter-7.json",
+      "draftPath": "drafts/chapter-7.json",
+      "sourceBlockCount": 66
     },
     {
       "id": "chapter-8",
@@ -358,5 +361,5 @@
     }
   ],
   "lastPlanningAudit": "2026-12-12: PDF metadata, TOC, bookmarks and section boundary audit completed; full visual QA not yet performed",
-  "lastContentProgressAudit": "2026-12-12: chapter 6 initial draft complete; unreviewed"
+  "lastContentProgressAudit": "2026-12-12: chapter 7 initial draft complete, not reviewed"
 }
