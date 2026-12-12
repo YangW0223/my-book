@@ -22,3 +22,17 @@
 | Chris Voss / Tahl Raz | 克里斯·沃斯／塔尔·拉兹 | 首次出现可附英文 |
 
 条目为初始化工作译法，尚未完成全书术语审校；以后调整记录理由并检查全部已译关联位置。原作者引用、机构名、专名首次出现视需要附英文。所有术语待逐章定位后补充。
+
+## 第7–9章增补工作术语（待全书统一复核）
+
+| 英文 | 工作译法 | 约束 |
+|---|---|---|
+| unbelief | 抗拒相信／抗拒 | 达顿所述主动拒绝，不等于不知情 |
+| forced empathy | 强制性共情 | 作者命名，区分战术性共情 |
+| Pinocchio Effect | 匹诺曹效应 | 原书研究统计差异，不作测谎定论 |
+| Analyst / Accommodator / Assertive | 分析型／随和型／强势型 | 原书风格分类，不作人格诊断 |
+| assertiveness / aggression | 坚定表达／攻击性 | 依语境严格区分 |
+| ZOPA (Zone of Possible Agreement) | 可能达成协议的区间 | 买卖双方可接受范围的重叠部分 |
+| strategic umbrage | 策略性不悦 | 适时表达不悦，不是伪装愤怒 |
+| I messages | “我”式表达 | 保留感受、行为、原因三部分 |
+| nonround numbers | 不凑整的数字 | 不误译为奇数 |

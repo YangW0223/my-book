@@ -517,7 +517,7 @@
       "kind": "chapter",
       "title": "BARGAIN HARD",
       "titleZhWorking": "有力地讨价还价",
-      "status": "not_started",
+      "status": "draft",
       "epubResources": [
         "text/part0011.html"
       ],
@@ -544,9 +544,20 @@
       "translationPath": "translations/chapter-9.json",
       "proofreadingPath": "proofreading/chapter-9.md",
       "todoPath": "todo/chapter-9.md",
-      "translatorSelfReviewStatus": "not_started",
+      "translatorSelfReviewStatus": "in_progress",
       "independentReviewStatus": "not_started",
-      "noteCount": 3
+      "noteCount": 3,
+      "draftStatus": "complete_initial_draft",
+      "sourceBlockCount": 221,
+      "translatedBlockCount": 221,
+      "partialBlockCount": 0,
+      "notesTranslatedCount": 3,
+      "sourceFileSha256": "0bb59e198c2c6098499b3926ce1ebea9249aa6a282bff68d597ef8db2fd67628",
+      "draftFileSha256": "7682633f465c4287828fb16d8ae93a20eae6960622769c263c1eb827ee7afd06",
+      "storage": "private_library",
+      "sourceArchivePath": "/my-book/never-split-the-difference/sources/chapter-9.json",
+      "draftArchivePath": "/my-book/never-split-the-difference/drafts/chapter-9.json",
+      "reviewArchivePath": "/my-book/never-split-the-difference/proofreading/chapter-9.md"
     },
     {
       "id": "chapter-10",
@@ -853,7 +864,7 @@
     "estimatedMainChapterWords": 74120,
     "sourceSpineItems": 24,
     "plannedEntries": 22,
-    "draftCount": 5,
+    "draftCount": 6,
     "independentReviewedCount": 0,
     "publishedCount": 0,
     "partialDraftCount": 6
