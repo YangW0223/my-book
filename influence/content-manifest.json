@@ -2349,7 +2349,20 @@
     "status": "preparing",
     "partialDraftCount": 7,
     "translatorSelfReviewCompletedCount": 18,
-    "currentTask": "99-final-review",
-    "accessibleScopeReviewCompletedButG1BlockedCount": 7
+    "currentTask": "independent-review",
+    "accessibleScopeReviewCompletedButG1BlockedCount": 7,
+    "translatorSelfReviewCoverageCount": 25,
+    "initialReviewCoverageStatus": "complete_with_open_items",
+    "initialReviewCheckpoint": {
+      "date": "2026-12-12",
+      "verifiedGitBaseline": "34dc6bb9fe63a3e84a96e8ab15423a2b4d515f47",
+      "mappedSourceBlocks": 5235,
+      "completedSourceMappings": 5181,
+      "pendingMappings": 54,
+      "distinctPendingSourceBlocks": 53,
+      "reciprocalAuthorNoteLinks": 118,
+      "reconciledAuthorNoteParagraphs": 176,
+      "reviewedChapterImageOccurrences": 58
+    }
   }
 }
