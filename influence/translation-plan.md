@@ -12,31 +12,31 @@
 
 | 顺序 | ID / TODO | 中文工作标题 | XHTML 与入口锚点 | 约词数 | 图像引用 | 尾注引用 | 状态 |
 | --- | --- | --- | --- | ---: | ---: | ---: | --- |
-| 1 | [cover](./todo/cover.md) | 封面 | `9780062937674_Cover.xhtml#cover` | 0 | 1 | 0 | 独审通过，已存私人审定稿 |
-| 2 | [title-page](./todo/title-page.md) | 扉页 | `9780062937674_Titlepage.xhtml#title` | 0 | 1 | 0 | 独审通过，已存私人审定稿 |
-| 3 | [dedication](./todo/dedication.md) | 献词 | `9780062937674_Dedication.xhtml#ded` | 43 | 0 | 0 | 独审通过，已存私人审定稿 |
-| 4 | [table-of-contents](./todo/table-of-contents.md) | 原书目录 | `9780062937674_Contents.xhtml` | 91 | 0 | 0 | 独审通过，已存私人审定稿 |
-| 5 | [preface](./todo/preface.md) | 序言 | `9780062937674_Preface.xhtml#pre` | 889 | 0 | 2 | 独审通过，已存私人审定稿 |
-| 6 | [introduction](./todo/introduction.md) | 导言 | `9780062937674_Introduction.xhtml#intro` | 1,435 | 0 | 1 | 独审通过，已存私人审定稿 |
-| 7 | [chapter-1](./todo/chapter-1.md) | 影响力的杠杆：各行各业的（威力强大的）工具 | `9780062937674_Chapter_1.xhtml#ch1` | 6,954 | 3 | 8 | 独审通过，已存私人审定稿 |
-| 8 | [chapter-2](./todo/chapter-2.md) | 互惠：给予与回报 | `9780062937674_Chapter_2.xhtml#ch2` | 16,475 | 6 | 12 | 独审通过，已存私人审定稿 |
-| 9 | [chapter-3](./todo/chapter-3.md) | 喜好：友善的窃贼 | `9780062937674_Chapter_3.xhtml#ch3` | 17,027 | 9 | 18 | 独审通过，已存私人审定稿 |
-| 10 | [chapter-4](./todo/chapter-4.md) | 社会认同：众人眼中的真相 | `9780062937674_Chapter_4.xhtml#ch4` | 23,198 | 10 | 16 | 审校通过（有节略） |
-| 11 | [chapter-5](./todo/chapter-5.md) | 权威：有指向的服从 | `9780062937674_Chapter_5.xhtml#ch5` | 13,224 | 5 | 7 | 独审通过，已存私人审定稿 |
-| 12 | [chapter-6](./todo/chapter-6.md) | 稀缺：稀少之物的法则 | `9780062937674_Chapter_6.xhtml#ch6` | 16,498 | 6 | 8 | 独审通过，已存私人审定稿 |
-| 13 | [chapter-7](./todo/chapter-7.md) | 承诺与一致：思维中的执念 | `9780062937674_Chapter_7.xhtml#ch7` | 23,829 | 6 | 12 | 独审通过，已存私人审定稿 |
-| 14 | [chapter-8](./todo/chapter-8.md) | 共同身份认同：“我们”，即共享的“我” | `9780062937674_Chapter_8.xhtml#ch8` | 23,726 | 12 | 33 | 独审通过，已存私人审定稿 |
-| 15 | [chapter-9](./todo/chapter-9.md) | 即时影响力：自动化时代的本能应允 | `9780062937674_Chapter_9.xhtml#ch9` | 3,050 | 1 | 1 | 独审通过，已存私人审定稿 |
-| 16 | [acknowledgments](./todo/acknowledgments.md) | 致谢 | `9780062937674_Acknowledgments.xhtml#ack` | 568 | 0 | 0 | 独审通过，已存私人审定稿 |
-| 17 | [bibliography](./todo/bibliography.md) | 参考文献 | `9780062937674_Bibliography.xhtml#bib` | 24,397 | 0 | 0 | 独审通过，已存私人审定稿 |
-| 18 | [notes](./todo/notes.md) | 尾注 | `9780062937674_Notes.xhtml#notes` | 22,208 | 0 | 0 | 独审通过，已存私人审定稿 |
-| 19 | [index](./todo/index.md) | 索引 | `9780062937674_Index.xhtml#ind` | 9,024 | 0 | 0 | 独审通过，已存私人审定稿 |
-| 20 | [about-the-author](./todo/about-the-author.md) | 作者简介 | `About_the_Author.xhtml#ata` | 174 | 0 | 0 | 独审通过，已存私人审定稿 |
-| 21 | [praise](./todo/praise.md) | 新版推荐语 | `9780062937674_Praise.xhtml#praise` | 574 | 0 | 0 | 独审通过，已存私人审定稿 |
-| 22 | [backmatter-image](./todo/backmatter-image.md) | 书后图像资料 | `9780062937674_Backmatter.xhtml` | 0 | 1 | 0 | 独审通过，已存私人审定稿 |
-| 23 | [bookperk-ad](./todo/bookperk-ad.md) | 出版社推广页 | `9780062937674_BA.xhtml` | 0 | 1 | 0 | 独审通过，已存私人审定稿 |
-| 24 | [copyright](./todo/copyright.md) | 版权页 | `9780062937674_Copyright.xhtml#copy` | 271 | 0 | 0 | 独审通过，已存私人审定稿 |
-| 25 | [about-the-publisher](./todo/about-the-publisher.md) | 出版社信息 | `About_the_Publisher.xhtml#atp` | 111 | 0 | 0 | 独审通过，已存私人审定稿 |
+| 1 | [cover](./todo/cover.md) | 封面 | `9780062937674_Cover.xhtml#cover` | 0 | 1 | 0 | 独审通过，已发布 |
+| 2 | [title-page](./todo/title-page.md) | 扉页 | `9780062937674_Titlepage.xhtml#title` | 0 | 1 | 0 | 独审通过，已发布 |
+| 3 | [dedication](./todo/dedication.md) | 献词 | `9780062937674_Dedication.xhtml#ded` | 43 | 0 | 0 | 独审通过，已发布 |
+| 4 | [table-of-contents](./todo/table-of-contents.md) | 原书目录 | `9780062937674_Contents.xhtml` | 91 | 0 | 0 | 独审通过，已发布 |
+| 5 | [preface](./todo/preface.md) | 序言 | `9780062937674_Preface.xhtml#pre` | 889 | 0 | 2 | 独审通过，已发布 |
+| 6 | [introduction](./todo/introduction.md) | 导言 | `9780062937674_Introduction.xhtml#intro` | 1,435 | 0 | 1 | 独审通过，已发布 |
+| 7 | [chapter-1](./todo/chapter-1.md) | 影响力的杠杆：各行各业的（威力强大的）工具 | `9780062937674_Chapter_1.xhtml#ch1` | 6,954 | 3 | 8 | 独审通过，已发布 |
+| 8 | [chapter-2](./todo/chapter-2.md) | 互惠：给予与回报 | `9780062937674_Chapter_2.xhtml#ch2` | 16,475 | 6 | 12 | 独审通过，已发布 |
+| 9 | [chapter-3](./todo/chapter-3.md) | 喜好：友善的窃贼 | `9780062937674_Chapter_3.xhtml#ch3` | 17,027 | 9 | 18 | 独审通过，已发布 |
+| 10 | [chapter-4](./todo/chapter-4.md) | 社会认同：众人眼中的真相 | `9780062937674_Chapter_4.xhtml#ch4` | 23,198 | 10 | 16 | 审校通过（有节略），已发布 |
+| 11 | [chapter-5](./todo/chapter-5.md) | 权威：有指向的服从 | `9780062937674_Chapter_5.xhtml#ch5` | 13,224 | 5 | 7 | 独审通过，已发布 |
+| 12 | [chapter-6](./todo/chapter-6.md) | 稀缺：稀少之物的法则 | `9780062937674_Chapter_6.xhtml#ch6` | 16,498 | 6 | 8 | 独审通过，已发布 |
+| 13 | [chapter-7](./todo/chapter-7.md) | 承诺与一致：思维中的执念 | `9780062937674_Chapter_7.xhtml#ch7` | 23,829 | 6 | 12 | 独审通过，已发布 |
+| 14 | [chapter-8](./todo/chapter-8.md) | 共同身份认同：“我们”，即共享的“我” | `9780062937674_Chapter_8.xhtml#ch8` | 23,726 | 12 | 33 | 独审通过，已发布 |
+| 15 | [chapter-9](./todo/chapter-9.md) | 即时影响力：自动化时代的本能应允 | `9780062937674_Chapter_9.xhtml#ch9` | 3,050 | 1 | 1 | 独审通过，已发布 |
+| 16 | [acknowledgments](./todo/acknowledgments.md) | 致谢 | `9780062937674_Acknowledgments.xhtml#ack` | 568 | 0 | 0 | 独审通过，已发布 |
+| 17 | [bibliography](./todo/bibliography.md) | 参考文献 | `9780062937674_Bibliography.xhtml#bib` | 24,397 | 0 | 0 | 独审通过，已发布 |
+| 18 | [notes](./todo/notes.md) | 尾注 | `9780062937674_Notes.xhtml#notes` | 22,208 | 0 | 0 | 独审通过，已发布 |
+| 19 | [index](./todo/index.md) | 索引 | `9780062937674_Index.xhtml#ind` | 9,024 | 0 | 0 | 独审通过，已发布 |
+| 20 | [about-the-author](./todo/about-the-author.md) | 作者简介 | `About_the_Author.xhtml#ata` | 174 | 0 | 0 | 独审通过，已发布 |
+| 21 | [praise](./todo/praise.md) | 新版推荐语 | `9780062937674_Praise.xhtml#praise` | 574 | 0 | 0 | 独审通过，已发布 |
+| 22 | [backmatter-image](./todo/backmatter-image.md) | 书后图像资料 | `9780062937674_Backmatter.xhtml` | 0 | 1 | 0 | 独审通过，已发布 |
+| 23 | [bookperk-ad](./todo/bookperk-ad.md) | 出版社推广页 | `9780062937674_BA.xhtml` | 0 | 1 | 0 | 独审通过，已发布 |
+| 24 | [copyright](./todo/copyright.md) | 版权页 | `9780062937674_Copyright.xhtml#copy` | 271 | 0 | 0 | 独审通过，已发布 |
+| 25 | [about-the-publisher](./todo/about-the-publisher.md) | 出版社信息 | `About_the_Publisher.xhtml#atp` | 111 | 0 | 0 | 独审通过，已发布 |
 
 每篇路径固定为 sources/<id>.json、drafts/<id>.json、translations/<id>.json、proofreading/<id>.md、todo/<id>.md；整章阅读 HTML 若未来取得公开传播许可再按 ID 生成，目录不得展示无正文的假链接。完整源译仅在私人工作区，公开 repo 不放原书/未经许可的译文。具体机器可读映射见 [content-manifest.json](./content-manifest.json)。
 
@@ -85,7 +85,7 @@
 
 ## 6. 当前进度与阻塞
 
-- 全书验收 25/25 项（正文 9/9 章），其中 24 项按全译标准通过，第 4 章审校通过（有节略）。5235 个映射块中，5233 块完整，2 块明示节略。已生成 9 章及 16 篇书前书后材料，待远端验收。
+- 全书验收 25/25 项（正文 9/9 章），其中 24 项按全译标准通过，第 4 章审校通过（有节略）。5235 个映射块中，5233 块完整，2 块明示节略。公开发布 9/9 章及全部 16 篇书前书后材料。[发布提交 426eeca](https://github.com/YangW0223/my-book/commit/426eeca5a7fe80dade122a23be856f8ad14b801a)
 - 图像、实验、文献和索引随篇独立复核，遗留按块登记。
 - 2026-12-12，用户确认公开中文阅读版，范围包括封面、配图和书前书后材料。英文 EPUB、原文抽取、草稿和审定稿 JSON 仍仅作私人归档。如私人归档无法读取或 SHA 不一致，阻塞相关翻译，不能依据摘要补写。
 - [阅读目录](./index.html)包含全部 25 项。原书尾注和索引分别使用 author-notes.html 与 subject-index.html。

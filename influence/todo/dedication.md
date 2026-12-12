@@ -5,6 +5,7 @@
 - 约词数：43（不含图中字符）；图像引用：0；正文集中尾注引用：0。
 - 上一项：[title-page](./title-page.md)；下一项：[table-of-contents](./table-of-contents.md)。
 - 目标：私人 `sources/dedication.json`、`drafts/dedication.json`、独审通过后 `translations/dedication.json`；审校记录 `proofreading/dedication.md`；获授权后才可生成正式阅读页面。
+- [发布提交 426eeca](https://github.com/YangW0223/my-book/commit/426eeca5a7fe80dade122a23be856f8ad14b801a) 已回读。
 - 阅读页　[查看本篇](../dedication.html)
 
 ## G0 来源与拆分
@@ -40,7 +41,7 @@
 - [x] 核验公开传播许可，授权范围内才可生成完整正式页面；不符合时保持公开发布受阻。
 - [x] 整篇页面检查标题、锚点、图片、作者注/译注、目录和前后链接；非正文资料按实际类型展示，禁止空占位。
 - [x] 运行适用构建与全站校验，检查书籍身份、搜索及其他书差异。
-- [ ] 提交本篇允许公开的交付文件、TODO 及审校状态，回读实际远端分支和 SHA；未验证不得标记已发布。
+- [x] 提交本篇允许公开的交付文件、TODO 及审校状态，回读实际远端分支和 SHA；未验证不得标记已发布。
 
 ## 实际记录
 

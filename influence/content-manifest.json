@@ -59,7 +59,7 @@
       "imageReferences": 1,
       "noteReferences": 0,
       "plannedUnits": "图像封面；检查图中文字、书名作者和版权，记录展示权限",
-      "status": "reviewed",
+      "status": "published",
       "sourceAuditStatus": "source_rechecked_g1_complete",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "passed",
@@ -136,7 +136,7 @@
       },
       "htmlPath": "cover.html",
       "htmlSha256": "99813e6a04c0cfc39cff36fa93ca897d88515bcaa8d5a2bbb94f909b65d861b9",
-      "publicRelease": "prepared"
+      "publicRelease": "published"
     },
     {
       "id": "title-page",
@@ -150,7 +150,7 @@
       "imageReferences": 1,
       "noteReferences": 0,
       "plannedUnits": "图像型扉页；逐项人工核对其文字、版次及出版信息",
-      "status": "reviewed",
+      "status": "published",
       "sourceAuditStatus": "source_rechecked_g1_complete",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "passed",
@@ -227,7 +227,7 @@
       },
       "htmlPath": "title-page.html",
       "htmlSha256": "458789ecf3a27e26ba23149142ea80c7eb6b217e1223095b24b5b87562b476cc",
-      "publicRelease": "prepared"
+      "publicRelease": "published"
     },
     {
       "id": "dedication",
@@ -241,7 +241,7 @@
       "imageReferences": 0,
       "noteReferences": 0,
       "plannedUnits": "完整献词",
-      "status": "reviewed",
+      "status": "published",
       "sourceAuditStatus": "source_rechecked_g1_complete",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "passed",
@@ -316,7 +316,7 @@
       },
       "htmlPath": "dedication.html",
       "htmlSha256": "b280d07b81259a42650285f7f28a7864616e80aa5229c35f5b827c390fe06e07",
-      "publicRelease": "prepared"
+      "publicRelease": "published"
     },
     {
       "id": "table-of-contents",
@@ -330,7 +330,7 @@
       "imageReferences": 0,
       "noteReferences": 0,
       "plannedUnits": "逐条核对 NCX、nav、spine 及正文标题；保留原书顺序",
-      "status": "reviewed",
+      "status": "published",
       "sourceAuditStatus": "source_rechecked_g1_complete",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "passed",
@@ -420,7 +420,7 @@
       },
       "htmlPath": "table-of-contents.html",
       "htmlSha256": "9e2d49a08630b5ae91c91ad14b8171dcc8c16be7c04e8e5de0ba25b60748ba01",
-      "publicRelease": "prepared"
+      "publicRelease": "published"
     },
     {
       "id": "preface",
@@ -434,7 +434,7 @@
       "imageReferences": 0,
       "noteReferences": 2,
       "plannedUnits": "序言开头；Comment on This Edition of Influence",
-      "status": "reviewed",
+      "status": "published",
       "sourceAuditStatus": "source_rechecked_g1_complete",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "passed",
@@ -512,7 +512,7 @@
       },
       "htmlPath": "preface.html",
       "htmlSha256": "333e74d69deba95231fba0f0a7c6a2fb3fc27656fa3a5570aa2486fbb26f05aa",
-      "publicRelease": "prepared"
+      "publicRelease": "published"
     },
     {
       "id": "introduction",
@@ -526,7 +526,7 @@
       "imageReferences": 0,
       "noteReferences": 1,
       "plannedUnits": "按完整论证与故事分段",
-      "status": "reviewed",
+      "status": "published",
       "sourceAuditStatus": "source_rechecked_g1_complete",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "passed",
@@ -604,7 +604,7 @@
       },
       "htmlPath": "introduction.html",
       "htmlSha256": "a771e868630fbea4b06edaef11ad626b19b1dacdc2a8683d53f822fa647e07af",
-      "publicRelease": "prepared"
+      "publicRelease": "published"
     },
     {
       "id": "chapter-1",
@@ -618,7 +618,7 @@
       "imageReferences": 3,
       "noteReferences": 8,
       "plannedUnits": "章首引入；Click, Run；Simplifying by Betting the Shortcut Odds；The Profiteers；Jujitsu；SUMMARY",
-      "status": "reviewed",
+      "status": "published",
       "sourceAuditStatus": "source_rechecked_g1_complete",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "passed",
@@ -743,7 +743,7 @@
       },
       "htmlPath": "chapter-1.html",
       "htmlSha256": "b96fd1c916ce7785c484279a93ac31930a1aac0f8f17e3e7d4b7513d0443120e",
-      "publicRelease": "prepared"
+      "publicRelease": "published"
     },
     {
       "id": "chapter-2",
@@ -757,7 +757,7 @@
       "imageReferences": 6,
       "noteReferences": 12,
       "plannedUnits": "章首引入；How the Rule Works（按 h3 拆分）；Reciprocal Concessions（按拒绝后退让、对比、案例和副作用拆分）；Defense；SUMMARY",
-      "status": "reviewed",
+      "status": "published",
       "sourceAuditStatus": "source_rechecked_g1_complete",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "passed",
@@ -926,7 +926,7 @@
       },
       "htmlPath": "chapter-2.html",
       "htmlSha256": "b0254e94b40373cf52443e75c1dc0c0f0eda5557deab30822e6a5551c4ede749",
-      "publicRelease": "prepared"
+      "publicRelease": "published"
     },
     {
       "id": "chapter-3",
@@ -940,7 +940,7 @@
       "imageReferences": 9,
       "noteReferences": 18,
       "plannedUnits": "章首引入；Liking for Profit；Why Do I Like You? Let Me List the Reasons（按外貌、相似性、赞美、接触合作、条件作用与联想、新闻体育小节拆分）；Defense；SUMMARY",
-      "status": "reviewed",
+      "status": "published",
       "sourceAuditStatus": "source_rechecked_g1_complete",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "passed",
@@ -1085,7 +1085,7 @@
       },
       "htmlPath": "chapter-3.html",
       "htmlSha256": "70680b0fbb9c339ff7da70a9486dc1093f4eb277a13b456601520554a3acf424",
-      "publicRelease": "prepared"
+      "publicRelease": "published"
     },
     {
       "id": "chapter-4",
@@ -1099,7 +1099,7 @@
       "imageReferences": 10,
       "noteReferences": 16,
       "plannedUnits": "章首引入；Social Proof；Optimizers（不确定性、多数人、相似性及相关案例分别拆分）；The Big Mistake；Defense；SUMMARY",
-      "status": "reviewed_abridged",
+      "status": "published_abridged",
       "sourceAuditStatus": "verified_with_declared_abridgments",
       "translatorSelfReviewStatus": "completed_for_abridged_scope",
       "independentReviewStatus": "passed_abridged",
@@ -1305,7 +1305,7 @@
       },
       "htmlPath": "chapter-4.html",
       "htmlSha256": "0b5339581c21d9b78d9ad957bc41ebeb5ba038cac272f53a5da5617242c41733",
-      "publicRelease": "prepared"
+      "publicRelease": "published"
     },
     {
       "id": "chapter-5",
@@ -1319,7 +1319,7 @@
       "imageReferences": 5,
       "noteReferences": 7,
       "plannedUnits": "章首引入；The Power of Authority Pressure；The Allures and Dangers of Blind Obedience；Connotation, Not Content（头衔、服装、外在标志）；The Credible Authority（专业性、可信度）；Defense；SUMMARY",
-      "status": "reviewed",
+      "status": "published",
       "sourceAuditStatus": "source_rechecked_g1_complete",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "passed",
@@ -1464,7 +1464,7 @@
       },
       "htmlPath": "chapter-5.html",
       "htmlSha256": "18742dbac4c6e0c6c56cce6e39d1aaf32e379ec06c74e985a8ecb540ff975273",
-      "publicRelease": "prepared"
+      "publicRelease": "published"
     },
     {
       "id": "chapter-6",
@@ -1478,7 +1478,7 @@
       "imageReferences": 6,
       "noteReferences": 8,
       "plannedUnits": "章首引入；Scarcity: Less Is Best and Loss Is Worst；Psychological Reactance（按年龄、审查、降低逆反小节拆分）；Optimal Conditions（按小节）；Defense；SUMMARY",
-      "status": "reviewed",
+      "status": "published",
       "sourceAuditStatus": "source_rechecked_g1_complete",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "passed",
@@ -1606,7 +1606,7 @@
       },
       "htmlPath": "chapter-6.html",
       "htmlSha256": "223701c9c1551723d3d059e3b558cd39abb47e082fc16a28aeff36a02f9e24ac",
-      "publicRelease": "prepared"
+      "publicRelease": "published"
     },
     {
       "id": "chapter-7",
@@ -1620,7 +1620,7 @@
       "imageReferences": 6,
       "noteReferences": 12,
       "plannedUnits": "章首引入；Streaming Along；Commitment Is the Key；Hearts and Minds（各 h3 分块）；Defense（体感、内心、易感条件分块）；SUMMARY",
-      "status": "reviewed",
+      "status": "published",
       "sourceAuditStatus": "source_rechecked_g1_complete",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "passed",
@@ -1787,7 +1787,7 @@
       },
       "htmlPath": "chapter-7.html",
       "htmlSha256": "636c2485a0ad6a89286bb8b2e13462d51e5af89c30c6cfe7a5eb7f54ba02ece9",
-      "publicRelease": "prepared"
+      "publicRelease": "published"
     },
     {
       "id": "chapter-8",
@@ -1801,7 +1801,7 @@
       "imageReferences": 12,
       "noteReferences": 33,
       "plannedUnits": "章首引入；Unity（商业、政治、体育、人际关系按小节）；Unity I: Belonging Together（亲缘、地点及下级小节）；Unity II: Acting Together（各 h3 分块）；Getting Together（研究发现与行动启示成对保留）；Defense；SUMMARY",
-      "status": "reviewed",
+      "status": "published",
       "sourceAuditStatus": "source_rechecked_g1_complete",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "passed",
@@ -1966,7 +1966,7 @@
       },
       "htmlPath": "chapter-8.html",
       "htmlSha256": "8617a35c1e6fd50e846e3c25f161635350e5214a03f12e56f0984fbf4b6442fc",
-      "publicRelease": "prepared"
+      "publicRelease": "published"
     },
     {
       "id": "chapter-9",
@@ -1980,7 +1980,7 @@
       "imageReferences": 1,
       "noteReferences": 1,
       "plannedUnits": "章首引入；Primitive Automaticity；Modern Automaticity；Shortcuts Shall Be Sacred；SUMMARY",
-      "status": "reviewed",
+      "status": "published",
       "sourceAuditStatus": "source_rechecked_g1_complete",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "passed",
@@ -2095,7 +2095,7 @@
       },
       "htmlPath": "chapter-9.html",
       "htmlSha256": "ed6bf7d725c47a8d0e1128a833470c530d5843d6c18e786caaa78513b2abfbd7",
-      "publicRelease": "prepared"
+      "publicRelease": "published"
     },
     {
       "id": "acknowledgments",
@@ -2109,7 +2109,7 @@
       "imageReferences": 0,
       "noteReferences": 0,
       "plannedUnits": "逐段，保留人名及贡献",
-      "status": "reviewed",
+      "status": "published",
       "sourceAuditStatus": "source_rechecked_g1_complete",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "passed",
@@ -2184,7 +2184,7 @@
       },
       "htmlPath": "acknowledgments.html",
       "htmlSha256": "bedba0fcdf72f4199d8fa1b6a43a33628a37960de4264a5fa72091decef56d51",
-      "publicRelease": "prepared"
+      "publicRelease": "published"
     },
     {
       "id": "bibliography",
@@ -2198,7 +2198,7 @@
       "imageReferences": 0,
       "noteReferences": 0,
       "plannedUnits": "按原作者排序和完整文献条目分批；保留原始作者、标题、年份、刊名、页码、DOI/URL，不另造文献；不强制翻译用于检索的标题",
-      "status": "reviewed",
+      "status": "published",
       "sourceAuditStatus": "source_rechecked_g1_complete",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "passed",
@@ -2276,7 +2276,7 @@
       },
       "htmlPath": "bibliography.html",
       "htmlSha256": "632cf58a76968e15948f067ee9b1ebab5f1a1f76441218f74952808a84edb81c",
-      "publicRelease": "prepared"
+      "publicRelease": "published"
     },
     {
       "id": "notes",
@@ -2290,7 +2290,7 @@
       "imageReferences": 0,
       "noteReferences": 0,
       "plannedUnits": "按 Preface、Introduction、第 1–9 章共 11 组分批；逐一核对 118 个正文尾注链接/目标；各章回填对应作者尾注，整书保留统一尾注索引，避免漏译和重复发布",
-      "status": "reviewed",
+      "status": "published",
       "sourceAuditStatus": "source_rechecked_g1_complete",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "passed",
@@ -2374,7 +2374,7 @@
       },
       "htmlPath": "author-notes.html",
       "htmlSha256": "94808136f7bfa12dd001ee31250b0b00cfb14ecb309b29b229b72265e4014be7",
-      "publicRelease": "prepared"
+      "publicRelease": "published"
     },
     {
       "id": "index",
@@ -2388,7 +2388,7 @@
       "imageReferences": 0,
       "noteReferences": 0,
       "plannedUnits": "按原字母序分批；核对原印刷页码和索引词，中文索引词保留英文检索键；不得编造中文页面位置",
-      "status": "reviewed",
+      "status": "published",
       "sourceAuditStatus": "source_rechecked_g1_complete",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "passed",
@@ -2473,7 +2473,7 @@
       },
       "htmlPath": "subject-index.html",
       "htmlSha256": "c635e73533bf6c24532e219ab692cf1249189da71b7c64cba978226bc9766ffc",
-      "publicRelease": "prepared"
+      "publicRelease": "published"
     },
     {
       "id": "about-the-author",
@@ -2487,7 +2487,7 @@
       "imageReferences": 0,
       "noteReferences": 0,
       "plannedUnits": "保留身份、经历及链接，时代性陈述不擅自更新",
-      "status": "reviewed",
+      "status": "published",
       "sourceAuditStatus": "source_rechecked_g1_complete",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "passed",
@@ -2562,7 +2562,7 @@
       },
       "htmlPath": "about-the-author.html",
       "htmlSha256": "734df709deb4d3a2e1e50025912e1caaecbaffcafaaab31dbc423aac63780fb4",
-      "publicRelease": "prepared"
+      "publicRelease": "published"
     },
     {
       "id": "praise",
@@ -2576,7 +2576,7 @@
       "imageReferences": 0,
       "noteReferences": 0,
       "plannedUnits": "完整推荐语、署名及身份；保持转述与评价边界",
-      "status": "reviewed",
+      "status": "published",
       "sourceAuditStatus": "source_rechecked_g1_complete",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "passed",
@@ -2653,7 +2653,7 @@
       },
       "htmlPath": "praise.html",
       "htmlSha256": "f73bccc2d3bbda2cad6eebcccde86c2a5645fd7e76d96341a69ebb307feded83",
-      "publicRelease": "prepared"
+      "publicRelease": "published"
     },
     {
       "id": "backmatter-image",
@@ -2667,7 +2667,7 @@
       "imageReferences": 1,
       "noteReferences": 0,
       "plannedUnits": "未在 NCX 主目录列出；图像 f0570-01.jpg，须人工识别实际内容与归属，不能据文件名假定为封底",
-      "status": "reviewed",
+      "status": "published",
       "sourceAuditStatus": "source_rechecked_g1_complete",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "passed",
@@ -2742,7 +2742,7 @@
       },
       "htmlPath": "backmatter-image.html",
       "htmlSha256": "1027f9f52006462d9a68ef5f1c977f25ceeea63a487996cf260a13a5f5e37d11",
-      "publicRelease": "prepared"
+      "publicRelease": "published"
     },
     {
       "id": "bookperk-ad",
@@ -2756,7 +2756,7 @@
       "imageReferences": 1,
       "noteReferences": 0,
       "plannedUnits": "未在 NCX 主目录列出；图像 bookperk-boba-V1.jpg，按实际图文和链接记录，不作为正文或自行补写",
-      "status": "reviewed",
+      "status": "published",
       "sourceAuditStatus": "source_rechecked_g1_complete",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "passed",
@@ -2831,7 +2831,7 @@
       },
       "htmlPath": "bookperk-ad.html",
       "htmlSha256": "c8f2a2d2cd1c099add1df16167d9a19ed1c7ec3ed8345396f152abf2ba476fd9",
-      "publicRelease": "prepared"
+      "publicRelease": "published"
     },
     {
       "id": "copyright",
@@ -2845,7 +2845,7 @@
       "imageReferences": 0,
       "noteReferences": 0,
       "plannedUnits": "保留版权声明、出版信息及版本事实；不宣称译本获授权",
-      "status": "reviewed",
+      "status": "published",
       "sourceAuditStatus": "source_rechecked_g1_complete",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "passed",
@@ -2920,7 +2920,7 @@
       },
       "htmlPath": "copyright.html",
       "htmlSha256": "34b8fda765a4b09c056294e842e9f4a498eaa093606d35370725f074accd0365",
-      "publicRelease": "prepared"
+      "publicRelease": "published"
     },
     {
       "id": "about-the-publisher",
@@ -2934,7 +2934,7 @@
       "imageReferences": 0,
       "noteReferences": 0,
       "plannedUnits": "保留出版机构、地址和原有链接，不把历史地址擅自替换成当前地址",
-      "status": "reviewed",
+      "status": "published",
       "sourceAuditStatus": "source_rechecked_g1_complete",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "passed",
@@ -3009,7 +3009,7 @@
       },
       "htmlPath": "about-the-publisher.html",
       "htmlSha256": "5a25f43b00f47e0b4fb42ff986bcb4249ba12a724d5e19ef34ef6e1a24168018",
-      "publicRelease": "prepared"
+      "publicRelease": "published"
     }
   ],
   "progress": {
@@ -3017,11 +3017,11 @@
     "bodyChapters": 9,
     "draftCount": 0,
     "independentReviewPassedCount": 25,
-    "publishedChapterCount": 0,
-    "status": "release_prepared",
+    "publishedChapterCount": 9,
+    "status": "published",
     "partialDraftCount": 0,
     "translatorSelfReviewCompletedCount": 25,
-    "currentTask": "verify-deployment",
+    "currentTask": "complete",
     "accessibleScopeReviewCompletedButG1BlockedCount": 0,
     "translatorSelfReviewCoverageCount": 25,
     "initialReviewCoverageStatus": "complete_with_open_items",
@@ -3094,6 +3094,8 @@
       "originalBibliographyReferences": 899,
       "verifiedIndexBlocks": 2042,
       "reviewedImageOccurrencesInBody": 58
-    }
+    },
+    "publishedEntryCount": 25,
+    "releaseCommit": "426eeca5a7fe80dade122a23be856f8ad14b801a"
   }
 }

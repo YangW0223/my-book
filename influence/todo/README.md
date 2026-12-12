@@ -1,7 +1,7 @@
 # 《影响力》翻译任务索引
 
 - 详细计划：[translation-plan.md](../translation-plan.md)
-- 当前：全书验收 25/25 项（正文 9/9 章），其中 24 项按全译标准通过，第 4 章审校通过（有节略）。5235 个映射块中，5233 块完整，2 块明示节略。已生成 9 章及 16 篇书前书后材料，待远端验收。
+- 当前：全书验收 25/25 项（正文 9/9 章），其中 24 项按全译标准通过，第 4 章审校通过（有节略）。5235 个映射块中，5233 块完整，2 块明示节略。公开发布 9/9 章及全部 16 篇书前书后材料。[发布提交 426eeca](https://github.com/YangW0223/my-book/commit/426eeca5a7fe80dade122a23be856f8ad14b801a)
 - 原文可用：私人原件已重新取回；SHA-256、ZIP CRC、OPF 25项spine均已核实。
 - 初审基线见[全书初审记录](../proofreading/99-final-review.md)，当前状态以本表为准。
 - [阅读目录](../index.html)收录 9 章和 16 篇书前书后材料。集中尾注与阅读笔记分开。
@@ -18,31 +18,37 @@
 
 | 序 | 篇章 | TODO | 状态 | 已验证提交 |
 | --- | --- | --- | --- | --- |
-| 1 | 封面 | [cover](./cover.md) | 独审通过，已存私人审定稿 | [`31b4777`](https://github.com/YangW0223/my-book/commit/31b47778ec82d7c6834cfd191508d90026094333) |
-| 2 | 扉页 | [title-page](./title-page.md) | 独审通过，已存私人审定稿 | [`5463832`](https://github.com/YangW0223/my-book/commit/54638320dfd914ff7cc134fc95793c6e4ccd1d7f) |
-| 3 | 献词 | [dedication](./dedication.md) | 独审通过，已存私人审定稿 | [`0b2a3ac`](https://github.com/YangW0223/my-book/commit/0b2a3acec13a9d3e0f07874c40ec86376ab9fc83) |
-| 4 | 原书目录 | [table-of-contents](./table-of-contents.md) | 独审通过，已存私人审定稿 | [`ce29a8b`](https://github.com/YangW0223/my-book/commit/ce29a8b4b59de5f6bf55f651ad1a012e46b00888) |
-| 5 | 序言 | [preface](./preface.md) | 独审通过，已存私人审定稿 | [`7f37254`](https://github.com/YangW0223/my-book/commit/7f3725410aaf431659e4d125b9550608cd9cf404) |
-| 6 | 导言 | [introduction](./introduction.md) | 独审通过，已存私人审定稿 | [`992f791`](https://github.com/YangW0223/my-book/commit/992f79156c8acc6b4296be90b9e616e5c901e2bb) |
-| 7 | 影响力的杠杆：各行各业的（威力强大的）工具 | [chapter-1](./chapter-1.md) | 独审通过，已存私人审定稿 | [`a0cfb93`](https://github.com/YangW0223/my-book/commit/a0cfb93af2dac8f92393f7e51f70f42f59a64ef5) |
-| 8 | 互惠：给予与回报 | [chapter-2](./chapter-2.md) | 独审通过，已存私人审定稿 | [`d767475`](https://github.com/YangW0223/my-book/commit/d767475837a17dadef4f0664f34e2834519aa961) |
-| 9 | 喜好：友善的窃贼 | [chapter-3](./chapter-3.md) | 独审通过，已存私人审定稿 | [`00bb642`](https://github.com/YangW0223/my-book/commit/00bb642c00c8d8f835a021a0fb26f50e4e8487e3) |
-| 10 | 社会认同：众人眼中的真相 | [chapter-4](./chapter-4.md) | 审校通过（有节略） | [原审 `3257fa1`](https://github.com/YangW0223/my-book/commit/3257fa194ed3e7774927654e7f16509a3ff7c371) · [节略版验收](../proofreading/chapter-4.md) |
-| 11 | 权威：有指向的服从 | [chapter-5](./chapter-5.md) | 独审通过，已存私人审定稿 | [`45e8eb6`](https://github.com/YangW0223/my-book/commit/45e8eb6f36545443610b74e80452b9c043c0ed02) |
-| 12 | 稀缺：稀少之物的法则 | [chapter-6](./chapter-6.md) | 独审通过，已存私人审定稿 | [`8373863`](https://github.com/YangW0223/my-book/commit/8373863d91acccf9b71daf137f255645471df9c3) |
-| 13 | 承诺与一致：思维中的执念 | [chapter-7](./chapter-7.md) | 独审通过，已存私人审定稿 | [`6794351`](https://github.com/YangW0223/my-book/commit/67943519439aede773aad713c4b660300a75ba96) |
-| 14 | 共同身份认同：“我们”，即共享的“我” | [chapter-8](./chapter-8.md) | 独审通过，已存私人审定稿 | [`1848f66`](https://github.com/YangW0223/my-book/commit/1848f662f07115b6963eb25b6877e97c365566c0) |
-| 15 | 即时影响力：自动化时代的本能应允 | [chapter-9](./chapter-9.md) | 独审通过，已存私人审定稿 | [`0d8217f`](https://github.com/YangW0223/my-book/commit/0d8217f927afde529fb635812af5187b9ab3538c) |
-| 16 | 致谢 | [acknowledgments](./acknowledgments.md) | 独审通过，已存私人审定稿 | [`ca69d6c`](https://github.com/YangW0223/my-book/commit/ca69d6ca6e26bf65371dedbba21058d4574433f4) |
-| 17 | 参考文献 | [bibliography](./bibliography.md) | 独审通过，已存私人审定稿 | [`c84674a`](https://github.com/YangW0223/my-book/commit/c84674a578af26cf77bde8f6593cf1dad0daed31) |
-| 18 | 尾注 | [notes](./notes.md) | 独审通过，已存私人审定稿 | [`8f18637`](https://github.com/YangW0223/my-book/commit/8f18637290c5963597681c1e4da892e5382a1a77) |
-| 19 | 索引 | [index](./index.md) | 独审通过，已存私人审定稿 | [`f535808`](https://github.com/YangW0223/my-book/commit/f53580881cf0a13c640d80c0e666236cb1e464f5) |
-| 20 | 作者简介 | [about-the-author](./about-the-author.md) | 独审通过，已存私人审定稿 | [`c1286ef`](https://github.com/YangW0223/my-book/commit/c1286efbe9fc1c87150d27eea0009bb7db27f0dd) |
-| 21 | 新版推荐语 | [praise](./praise.md) | 独审通过，已存私人审定稿 | [`223957e`](https://github.com/YangW0223/my-book/commit/223957ed6fc553d48292ff7ffaa6d84ccbdb7f06) |
-| 22 | 书后图像资料 | [backmatter-image](./backmatter-image.md) | 独审通过，已存私人审定稿 | [`895b835`](https://github.com/YangW0223/my-book/commit/895b835a1d90f01b5b1c43c5b0448c16be9e879c) |
-| 23 | 出版社推广页 | [bookperk-ad](./bookperk-ad.md) | 独审通过，已存私人审定稿 | [`fbc75d8`](https://github.com/YangW0223/my-book/commit/fbc75d825102e9d6d2fba0f9b5eb8e0cb4afa68d) |
-| 24 | 版权页 | [copyright](./copyright.md) | 独审通过，已存私人审定稿 | [`2061ea9`](https://github.com/YangW0223/my-book/commit/2061ea9169dee4b330c47f3adfd683dbd259b672) |
-| 25 | 出版社信息 | [about-the-publisher](./about-the-publisher.md) | 独审通过，已存私人审定稿 | [`2c1005d`](https://github.com/YangW0223/my-book/commit/2c1005d8b47b45bb86e543bdc96f8955f9cb23f9) |
+| 1 | 封面 | [cover](./cover.md) | 独审通过，已发布 | [`31b4777`](https://github.com/YangW0223/my-book/commit/31b47778ec82d7c6834cfd191508d90026094333) |
+| 2 | 扉页 | [title-page](./title-page.md) | 独审通过，已发布 | [`5463832`](https://github.com/YangW0223/my-book/commit/54638320dfd914ff7cc134fc95793c6e4ccd1d7f) |
+| 3 | 献词 | [dedication](./dedication.md) | 独审通过，已发布 | [`0b2a3ac`](https://github.com/YangW0223/my-book/commit/0b2a3acec13a9d3e0f07874c40ec86376ab9fc83) |
+| 4 | 原书目录 | [table-of-contents](./table-of-contents.md) | 独审通过，已发布 | [`ce29a8b`](https://github.com/YangW0223/my-book/commit/ce29a8b4b59de5f6bf55f651ad1a012e46b00888) |
+| 5 | 序言 | [preface](./preface.md) | 独审通过，已发布 | [`7f37254`](https://github.com/YangW0223/my-book/commit/7f3725410aaf431659e4d125b9550608cd9cf404) |
+| 6 | 导言 | [introduction](./introduction.md) | 独审通过，已发布 | [`992f791`](https://github.com/YangW0223/my-book/commit/992f79156c8acc6b4296be90b9e616e5c901e2bb) |
+| 7 | 影响力的杠杆：各行各业的（威力强大的）工具 | [chapter-1](./chapter-1.md) | 独审通过，已发布 | [`a0cfb93`](https://github.com/YangW0223/my-book/commit/a0cfb93af2dac8f92393f7e51f70f42f59a64ef5) |
+| 8 | 互惠：给予与回报 | [chapter-2](./chapter-2.md) | 独审通过，已发布 | [`d767475`](https://github.com/YangW0223/my-book/commit/d767475837a17dadef4f0664f34e2834519aa961) |
+| 9 | 喜好：友善的窃贼 | [chapter-3](./chapter-3.md) | 独审通过，已发布 | [`00bb642`](https://github.com/YangW0223/my-book/commit/00bb642c00c8d8f835a021a0fb26f50e4e8487e3) |
+| 10 | 社会认同：众人眼中的真相 | [chapter-4](./chapter-4.md) | 审校通过（有节略），已发布 | [原审 `3257fa1`](https://github.com/YangW0223/my-book/commit/3257fa194ed3e7774927654e7f16509a3ff7c371) · [节略版验收](../proofreading/chapter-4.md) |
+| 11 | 权威：有指向的服从 | [chapter-5](./chapter-5.md) | 独审通过，已发布 | [`45e8eb6`](https://github.com/YangW0223/my-book/commit/45e8eb6f36545443610b74e80452b9c043c0ed02) |
+| 12 | 稀缺：稀少之物的法则 | [chapter-6](./chapter-6.md) | 独审通过，已发布 | [`8373863`](https://github.com/YangW0223/my-book/commit/8373863d91acccf9b71daf137f255645471df9c3) |
+| 13 | 承诺与一致：思维中的执念 | [chapter-7](./chapter-7.md) | 独审通过，已发布 | [`6794351`](https://github.com/YangW0223/my-book/commit/67943519439aede773aad713c4b660300a75ba96) |
+| 14 | 共同身份认同：“我们”，即共享的“我” | [chapter-8](./chapter-8.md) | 独审通过，已发布 | [`1848f66`](https://github.com/YangW0223/my-book/commit/1848f662f07115b6963eb25b6877e97c365566c0) |
+| 15 | 即时影响力：自动化时代的本能应允 | [chapter-9](./chapter-9.md) | 独审通过，已发布 | [`0d8217f`](https://github.com/YangW0223/my-book/commit/0d8217f927afde529fb635812af5187b9ab3538c) |
+| 16 | 致谢 | [acknowledgments](./acknowledgments.md) | 独审通过，已发布 | [`ca69d6c`](https://github.com/YangW0223/my-book/commit/ca69d6ca6e26bf65371dedbba21058d4574433f4) |
+| 17 | 参考文献 | [bibliography](./bibliography.md) | 独审通过，已发布 | [`c84674a`](https://github.com/YangW0223/my-book/commit/c84674a578af26cf77bde8f6593cf1dad0daed31) |
+| 18 | 尾注 | [notes](./notes.md) | 独审通过，已发布 | [`8f18637`](https://github.com/YangW0223/my-book/commit/8f18637290c5963597681c1e4da892e5382a1a77) |
+| 19 | 索引 | [index](./index.md) | 独审通过，已发布 | [`f535808`](https://github.com/YangW0223/my-book/commit/f53580881cf0a13c640d80c0e666236cb1e464f5) |
+| 20 | 作者简介 | [about-the-author](./about-the-author.md) | 独审通过，已发布 | [`c1286ef`](https://github.com/YangW0223/my-book/commit/c1286efbe9fc1c87150d27eea0009bb7db27f0dd) |
+| 21 | 新版推荐语 | [praise](./praise.md) | 独审通过，已发布 | [`223957e`](https://github.com/YangW0223/my-book/commit/223957ed6fc553d48292ff7ffaa6d84ccbdb7f06) |
+| 22 | 书后图像资料 | [backmatter-image](./backmatter-image.md) | 独审通过，已发布 | [`895b835`](https://github.com/YangW0223/my-book/commit/895b835a1d90f01b5b1c43c5b0448c16be9e879c) |
+| 23 | 出版社推广页 | [bookperk-ad](./bookperk-ad.md) | 独审通过，已发布 | [`fbc75d8`](https://github.com/YangW0223/my-book/commit/fbc75d825102e9d6d2fba0f9b5eb8e0cb4afa68d) |
+| 24 | 版权页 | [copyright](./copyright.md) | 独审通过，已发布 | [`2061ea9`](https://github.com/YangW0223/my-book/commit/2061ea9169dee4b330c47f3adfd683dbd259b672) |
+| 25 | 出版社信息 | [about-the-publisher](./about-the-publisher.md) | 独审通过，已发布 | [`2c1005d`](https://github.com/YangW0223/my-book/commit/2c1005d8b47b45bb86e543bdc96f8955f9cb23f9) |
+
+## 发布验收
+
+[发布提交 426eeca](https://github.com/YangW0223/my-book/commit/426eeca5a7fe80dade122a23be856f8ad14b801a) 已从 main 回读，25 个阅读页面均与构建结果逐字节一致。全站两次构建一致，已验证移动端和桌面端目录、搜索及尾注往返。整书离线保存后关闭页面并断网，重新打开目录、正文、尾注与搜索页通过。
+
+[GitHub Pages 部署成功](https://github.com/YangW0223/my-book/actions/runs/48986345888)。已从线上书架打开目录，确认 9 章及 16 篇附属材料。第 4 章有 10 处插图、2 处节略标记，实测原注 1 可跳至尾注并返回原引用处。
 
 ## 独审结论
 
