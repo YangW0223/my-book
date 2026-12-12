@@ -195,17 +195,17 @@
       "title": "What Are the Value and Descriptive Assumptions?",
       "titleZhWorking": "有哪些价值观假设与描述性假设？",
       "estimatedEnglishWords": 7563,
-      "chapterSectionAuditStatus": "113/113 text/translation blocks PDF 67–85 three-pass translator self-reviewed; visual table/diagrams and original edition anomalies pending independent review.",
+      "chapterSectionAuditStatus": "Actual PDF pages 67–85 and 113 source/draft blocks reviewed; 9 historical items rechecked; 17 local defects corrected (22 translation blocks); independent confirmation pending.",
       "translatorSelfReviewStatus": "completed_pending_independent_review",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/chapter-5.json",
       "draftPath": "drafts/chapter-5.json",
       "sourceBlockCount": 113,
       "sourceSha256": "d4492d10fc762c19ce6fb587c847f910e258e6c61b08b2a725580e7524bb8801",
-      "draftSha256": "0cd4df7dd0cc03456f19ad96df4cc74ef146e345ff26a2bd62ba275e6b01861b",
+      "draftSha256": "48aeb7cd975661c7cd9f6b3af85bd40eb49866b52b3f8a88cedb962b39db703f",
       "selfReviewReportPath": "proofreading/chapter-5.md",
       "issueLogPath": "issues/chapter-5.md",
-      "openIssueCount": 9
+      "openIssueCount": 26
     },
     {
       "id": "chapter-6",
@@ -470,16 +470,16 @@
   "issueTriage": {
     "path": "issues/triage.json",
     "sourceSnapshot": "b3ffe256020b1dae16462b37f053e14b681a609f",
-    "totalUnclosed": 184,
+    "totalUnclosed": 201,
     "counts": {
-      "recorded_defect": 75,
+      "recorded_defect": 92,
       "translation_risk": 27,
       "source_question": 17,
       "visual_task": 18,
       "acceptance_check": 47
     },
     "statusCounts": {
-      "fixed_pending_review": 75,
+      "fixed_pending_review": 92,
       "needs_verification": 44,
       "layout_pending": 18,
       "pending_check": 47

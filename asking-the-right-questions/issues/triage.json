@@ -4,16 +4,16 @@
   "sourceSnapshot": "b3ffe256020b1dae16462b37f053e14b681a609f",
   "date": "2026-12-12",
   "scope": "历史编号保留，新增原件复核发现；分类及复核不构成独立G2放行",
-  "count": 184,
+  "count": 201,
   "counts": {
-    "recorded_defect": 75,
+    "recorded_defect": 92,
     "translation_risk": 27,
     "source_question": 17,
     "visual_task": 18,
     "acceptance_check": 47
   },
   "statusCounts": {
-    "fixed_pending_review": 75,
+    "fixed_pending_review": 92,
     "needs_verification": 44,
     "layout_pending": 18,
     "pending_check": 47
@@ -483,7 +483,16 @@
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-5.md"
+      "recordPath": "issues/chapter-5.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "20ce6d9c2748ccee0c444ac8953388fef2ffecb9",
+        "scope": "p67-003",
+        "result": "原页学习目标5确写descriptive conclusions，与本章主题不一致；保留原书，未自行纠正。",
+        "independence": "not_verified",
+        "sourceSha256": "d4492d10fc762c19ce6fb587c847f910e258e6c61b08b2a725580e7524bb8801",
+        "draftSha256": "48aeb7cd975661c7cd9f6b3af85bd40eb49866b52b3f8a88cedb962b39db703f"
+      }
     },
     {
       "id": "C5-02",
@@ -493,7 +502,16 @@
       "gate": "G2/G3",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-5.md"
+      "recordPath": "issues/chapter-5.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "20ce6d9c2748ccee0c444ac8953388fef2ffecb9",
+        "scope": "p69-004…p69-007",
+        "result": "原图中央为假设特征，五个周边标签涵盖隐藏结构、论证者认为真实、影响结论、必要连接和潜在误导；标签已对应，图形复现待G3。",
+        "independence": "not_verified",
+        "sourceSha256": "d4492d10fc762c19ce6fb587c847f910e258e6c61b08b2a725580e7524bb8801",
+        "draftSha256": "48aeb7cd975661c7cd9f6b3af85bd40eb49866b52b3f8a88cedb962b39db703f"
+      }
     },
     {
       "id": "C5-03",
@@ -503,7 +521,16 @@
       "gate": "G2/G3",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-5.md"
+      "recordPath": "issues/chapter-5.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "20ce6d9c2748ccee0c444ac8953388fef2ffecb9",
+        "scope": "p72-004/p72-005",
+        "result": "核对实际两栏五行表，忠诚/诚实、竞争/合作、新闻自由/国家安全、秩序/言论自由、理性/自发性与相应争议题匹配；表格布局待G3。",
+        "independence": "not_verified",
+        "sourceSha256": "d4492d10fc762c19ce6fb587c847f910e258e6c61b08b2a725580e7524bb8801",
+        "draftSha256": "48aeb7cd975661c7cd9f6b3af85bd40eb49866b52b3f8a88cedb962b39db703f"
+      }
     },
     {
       "id": "C5-04",
@@ -513,7 +540,16 @@
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-5.md"
+      "recordPath": "issues/chapter-5.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "20ce6d9c2748ccee0c444ac8953388fef2ffecb9",
+        "scope": "p82-004",
+        "result": "原书称preferred outcome为descriptive assumption，保留该分类；删除非作者视角原书把，不擅改分类。",
+        "independence": "not_verified",
+        "sourceSha256": "d4492d10fc762c19ce6fb587c847f910e258e6c61b08b2a725580e7524bb8801",
+        "draftSha256": "48aeb7cd975661c7cd9f6b3af85bd40eb49866b52b3f8a88cedb962b39db703f"
+      }
     },
     {
       "id": "C5-05",
@@ -523,7 +559,16 @@
       "gate": "G2/G3",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-5.md"
+      "recordPath": "issues/chapter-5.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "20ce6d9c2748ccee0c444ac8953388fef2ffecb9",
+        "scope": "p83-002/p83-003",
+        "result": "原件灰底框四项次序及含义已核对，正式版面待G3。",
+        "independence": "not_verified",
+        "sourceSha256": "d4492d10fc762c19ce6fb587c847f910e258e6c61b08b2a725580e7524bb8801",
+        "draftSha256": "48aeb7cd975661c7cd9f6b3af85bd40eb49866b52b3f8a88cedb962b39db703f"
+      }
     },
     {
       "id": "C5-06",
@@ -533,7 +578,16 @@
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-5.md"
+      "recordPath": "issues/chapter-5.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "20ce6d9c2748ccee0c444ac8953388fef2ffecb9",
+        "scope": "p85-003",
+        "result": "原文确为first reason，而求职人脉列于理由2；照录编号并保留疑点。",
+        "independence": "not_verified",
+        "sourceSha256": "d4492d10fc762c19ce6fb587c847f910e258e6c61b08b2a725580e7524bb8801",
+        "draftSha256": "48aeb7cd975661c7cd9f6b3af85bd40eb49866b52b3f8a88cedb962b39db703f"
+      }
     },
     {
       "id": "C5-07",
@@ -543,7 +597,16 @@
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-5.md"
+      "recordPath": "issues/chapter-5.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "20ce6d9c2748ccee0c444ac8953388fef2ffecb9",
+        "scope": "p83-006…p85-003",
+        "result": "三篇练习、两篇示范回答；未补写第三篇。修正部分例题断言范围，保持说话者归属。",
+        "independence": "not_verified",
+        "sourceSha256": "d4492d10fc762c19ce6fb587c847f910e258e6c61b08b2a725580e7524bb8801",
+        "draftSha256": "48aeb7cd975661c7cd9f6b3af85bd40eb49866b52b3f8a88cedb962b39db703f"
+      }
     },
     {
       "id": "C5-08",
@@ -553,7 +616,16 @@
       "gate": "G2",
       "revisionReported": true,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-5.md"
+      "recordPath": "issues/chapter-5.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "20ce6d9c2748ccee0c444ac8953388fef2ffecb9",
+        "scope": "p72-006/p73-002；p80-008/p81-002",
+        "result": "两组跨页译文顺序及接续已回核，没有重复或缺失。",
+        "independence": "not_verified",
+        "sourceSha256": "d4492d10fc762c19ce6fb587c847f910e258e6c61b08b2a725580e7524bb8801",
+        "draftSha256": "48aeb7cd975661c7cd9f6b3af85bd40eb49866b52b3f8a88cedb962b39db703f"
+      }
     },
     {
       "id": "C5-09",
@@ -563,7 +635,16 @@
       "gate": "G2",
       "revisionReported": true,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-5.md"
+      "recordPath": "issues/chapter-5.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "20ce6d9c2748ccee0c444ac8953388fef2ffecb9",
+        "scope": "p83-007/p84-002",
+        "result": "此前修订仍残留most of you与not...but...量词/转折弱化，且do not experience被写成难以；本轮进一步修订。",
+        "independence": "not_verified",
+        "sourceSha256": "d4492d10fc762c19ce6fb587c847f910e258e6c61b08b2a725580e7524bb8801",
+        "draftSha256": "48aeb7cd975661c7cd9f6b3af85bd40eb49866b52b3f8a88cedb962b39db703f"
+      }
     },
     {
       "id": "C6-01",
@@ -2603,6 +2684,346 @@
         "independence": "not_verified",
         "sourceSha256": "b411ca9033349d7744fecf10c409480f232cd80d8323cb082bb562de918af804",
         "draftSha256": "d0d913ccd3c188ef1ce7c6181ffeccc51ed1853693a8c7e673784f446fc7e54e"
+      }
+    },
+    {
+      "id": "C5-IND-01",
+      "unit": "chapter-5",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-5.md",
+      "severity": "P2",
+      "summary": "恢复原作者的全称判断与确定语气；不把原书观点视作已核实的历史事实。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "20ce6d9c2748ccee0c444ac8953388fef2ffecb9",
+        "scope": "p70-006",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "d4492d10fc762c19ce6fb587c847f910e258e6c61b08b2a725580e7524bb8801",
+        "draftSha256": "48aeb7cd975661c7cd9f6b3af85bd40eb49866b52b3f8a88cedb962b39db703f"
+      }
+    },
+    {
+      "id": "C5-IND-02",
+      "unit": "chapter-5",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-5.md",
+      "severity": "P1",
+      "summary": "恢复充分条件的 if，避免将其擅自改成必要条件 only if。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "20ce6d9c2748ccee0c444ac8953388fef2ffecb9",
+        "scope": "p74-002",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "d4492d10fc762c19ce6fb587c847f910e258e6c61b08b2a725580e7524bb8801",
+        "draftSha256": "48aeb7cd975661c7cd9f6b3af85bd40eb49866b52b3f8a88cedb962b39db703f"
+      }
+    },
+    {
+      "id": "C5-IND-03",
+      "unit": "chapter-5",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-5.md",
+      "severity": "P2",
+      "summary": "甜品口味不是雪纺布料，修正词义。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "20ce6d9c2748ccee0c444ac8953388fef2ffecb9",
+        "scope": "p75-003",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "d4492d10fc762c19ce6fb587c847f910e258e6c61b08b2a725580e7524bb8801",
+        "draftSha256": "48aeb7cd975661c7cd9f6b3af85bd40eb49866b52b3f8a88cedb962b39db703f"
+      }
+    },
+    {
+      "id": "C5-IND-04",
+      "unit": "chapter-5",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-5.md",
+      "severity": "P1",
+      "summary": "reasoning 指推理过程，不只是单个理由；后文另行强调理由及证据。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "20ce6d9c2748ccee0c444ac8953388fef2ffecb9",
+        "scope": "p75-003",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "d4492d10fc762c19ce6fb587c847f910e258e6c61b08b2a725580e7524bb8801",
+        "draftSha256": "48aeb7cd975661c7cd9f6b3af85bd40eb49866b52b3f8a88cedb962b39db703f"
+      }
+    },
+    {
+      "id": "C5-IND-05",
+      "unit": "chapter-5",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-5.md",
+      "severity": "P2",
+      "summary": "生物特性不等同遗传，自利也不必然意味着自私自利，保持原对比范围。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "20ce6d9c2748ccee0c444ac8953388fef2ffecb9",
+        "scope": "p75-004",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "d4492d10fc762c19ce6fb587c847f910e258e6c61b08b2a725580e7524bb8801",
+        "draftSha256": "48aeb7cd975661c7cd9f6b3af85bd40eb49866b52b3f8a88cedb962b39db703f"
+      }
+    },
+    {
+      "id": "C5-IND-06",
+      "unit": "chapter-5",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-5.md",
+      "severity": "P1",
+      "summary": "保持对未来结果的明确主张，不改成仅具有某种能力。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "20ce6d9c2748ccee0c444ac8953388fef2ffecb9",
+        "scope": "p75-005/p76-003",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "d4492d10fc762c19ce6fb587c847f910e258e6c61b08b2a725580e7524bb8801",
+        "draftSha256": "48aeb7cd975661c7cd9f6b3af85bd40eb49866b52b3f8a88cedb962b39db703f"
+      }
+    },
+    {
+      "id": "C5-IND-07",
+      "unit": "chapter-5",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-5.md",
+      "severity": "P1",
+      "summary": "定义性假设是默认语境中采用某个词义，而不是否认一个词具有其他含义。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "20ce6d9c2748ccee0c444ac8953388fef2ffecb9",
+        "scope": "p76-008",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "d4492d10fc762c19ce6fb587c847f910e258e6c61b08b2a725580e7524bb8801",
+        "draftSha256": "48aeb7cd975661c7cd9f6b3af85bd40eb49866b52b3f8a88cedb962b39db703f"
+      }
+    },
+    {
+      "id": "C5-IND-08",
+      "unit": "chapter-5",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-5.md",
+      "severity": "P1",
+      "summary": "恢复原文的充分条件表述，避免增加 only。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "20ce6d9c2748ccee0c444ac8953388fef2ffecb9",
+        "scope": "p77-002",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "d4492d10fc762c19ce6fb587c847f910e258e6c61b08b2a725580e7524bb8801",
+        "draftSha256": "48aeb7cd975661c7cd9f6b3af85bd40eb49866b52b3f8a88cedb962b39db703f"
+      }
+    },
+    {
+      "id": "C5-IND-09",
+      "unit": "chapter-5",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-5.md",
+      "severity": "P2",
+      "summary": "恢复作者对错误频率的判断，不额外添加可能。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "20ce6d9c2748ccee0c444ac8953388fef2ffecb9",
+        "scope": "p77-005",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "d4492d10fc762c19ce6fb587c847f910e258e6c61b08b2a725580e7524bb8801",
+        "draftSha256": "48aeb7cd975661c7cd9f6b3af85bd40eb49866b52b3f8a88cedb962b39db703f"
+      }
+    },
+    {
+      "id": "C5-IND-10",
+      "unit": "chapter-5",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-5.md",
+      "severity": "P1",
+      "summary": "逻辑推出结论不等同于单独断言结论为真；保留识别连接性假设的推理方向。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "20ce6d9c2748ccee0c444ac8953388fef2ffecb9",
+        "scope": "p78-005",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "d4492d10fc762c19ce6fb587c847f910e258e6c61b08b2a725580e7524bb8801",
+        "draftSha256": "48aeb7cd975661c7cd9f6b3af85bd40eb49866b52b3f8a88cedb962b39db703f"
+      }
+    },
+    {
+      "id": "C5-IND-11",
+      "unit": "chapter-5",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-5.md",
+      "severity": "P1",
+      "summary": "原例讨论娱乐性使用的毒品及其合法化，而非所有一般药品；统一例题中的对象范围。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "20ce6d9c2748ccee0c444ac8953388fef2ffecb9",
+        "scope": "p70-007/p80-003/p80-005/p80-006/p80-007/p81-003/p81-003/p81-004",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "d4492d10fc762c19ce6fb587c847f910e258e6c61b08b2a725580e7524bb8801",
+        "draftSha256": "48aeb7cd975661c7cd9f6b3af85bd40eb49866b52b3f8a88cedb962b39db703f"
+      }
+    },
+    {
+      "id": "C5-IND-12",
+      "unit": "chapter-5",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-5.md",
+      "severity": "P1",
+      "summary": "恢复作者所描述的家长式保护主义背后的假设力度；不把该假设写成译者主张。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "20ce6d9c2748ccee0c444ac8953388fef2ffecb9",
+        "scope": "p81-004",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "d4492d10fc762c19ce6fb587c847f910e258e6c61b08b2a725580e7524bb8801",
+        "draftSha256": "48aeb7cd975661c7cd9f6b3af85bd40eb49866b52b3f8a88cedb962b39db703f"
+      }
+    },
+    {
+      "id": "C5-IND-13",
+      "unit": "chapter-5",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-5.md",
+      "severity": "P2",
+      "summary": "删除译者视角“原书把”，恢复作者直接分析论证的声音。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "20ce6d9c2748ccee0c444ac8953388fef2ffecb9",
+        "scope": "p82-004",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "d4492d10fc762c19ce6fb587c847f910e258e6c61b08b2a725580e7524bb8801",
+        "draftSha256": "48aeb7cd975661c7cd9f6b3af85bd40eb49866b52b3f8a88cedb962b39db703f"
+      }
+    },
+    {
+      "id": "C5-IND-14",
+      "unit": "chapter-5",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-5.md",
+      "severity": "P2",
+      "summary": "原练习批评关注点，未加入过分这一限定。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "20ce6d9c2748ccee0c444ac8953388fef2ffecb9",
+        "scope": "p83-006",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "d4492d10fc762c19ce6fb587c847f910e258e6c61b08b2a725580e7524bb8801",
+        "draftSha256": "48aeb7cd975661c7cd9f6b3af85bd40eb49866b52b3f8a88cedb962b39db703f"
+      }
+    },
+    {
+      "id": "C5-IND-15",
+      "unit": "chapter-5",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-5.md",
+      "severity": "P1",
+      "summary": "恢复大多数人的量词与原文明确的否定—转折，而非把断言弱化为相对重要程度。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "20ce6d9c2748ccee0c444ac8953388fef2ffecb9",
+        "scope": "p83-007",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "d4492d10fc762c19ce6fb587c847f910e258e6c61b08b2a725580e7524bb8801",
+        "draftSha256": "48aeb7cd975661c7cd9f6b3af85bd40eb49866b52b3f8a88cedb962b39db703f"
+      }
+    },
+    {
+      "id": "C5-IND-16",
+      "unit": "chapter-5",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-5.md",
+      "severity": "P1",
+      "summary": "练习作者明确主张缺少这一联系，译文不得改为难以形成。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "20ce6d9c2748ccee0c444ac8953388fef2ffecb9",
+        "scope": "p84-002",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "d4492d10fc762c19ce6fb587c847f910e258e6c61b08b2a725580e7524bb8801",
+        "draftSha256": "48aeb7cd975661c7cd9f6b3af85bd40eb49866b52b3f8a88cedb962b39db703f"
+      }
+    },
+    {
+      "id": "C5-IND-17",
+      "unit": "chapter-5",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-5.md",
+      "severity": "P2",
+      "summary": "保留此处姐妹会的具体范围和假设性例子，不自行扩写为两种组织或现实事实。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "20ce6d9c2748ccee0c444ac8953388fef2ffecb9",
+        "scope": "p85-003/p85-003",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "d4492d10fc762c19ce6fb587c847f910e258e6c61b08b2a725580e7524bb8801",
+        "draftSha256": "48aeb7cd975661c7cd9f6b3af85bd40eb49866b52b3f8a88cedb962b39db703f"
       }
     }
   ]
