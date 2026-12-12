@@ -911,10 +911,10 @@
       "imageReferences": 9,
       "noteReferences": 18,
       "plannedUnits": "章首引入；Liking for Profit；Why Do I Like You? Let Me List the Reasons（按外貌、相似性、赞美、接触合作、条件作用与联想、新闻体育小节拆分）；Defense；SUMMARY",
-      "status": "draft",
+      "status": "reviewed",
       "sourceAuditStatus": "source_rechecked_g1_complete",
-      "translatorSelfReviewStatus": "completed_pending_independent_review",
-      "independentReviewStatus": "not_started",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "passed",
       "sourcePath": "sources/chapter-3.json",
       "draftPath": "drafts/chapter-3.json",
       "translationPath": "translations/chapter-3.json",
@@ -940,7 +940,8 @@
         "authorNotes": {
           "expected": 24,
           "translated": 24,
-          "uniqueNoteTargets": 18
+          "uniqueNoteTargets": 18,
+          "partial": 0
         },
         "images": {
           "expected": 9,
@@ -952,7 +953,7 @@
       "draftArchive": {
         "status": "uploaded_private_library",
         "location": "/my-book/influence/drafts/chapter-3.json",
-        "sha256": "a4d022a062021863b66850dda290244aaf4c9f2bfe473ae052e01931c2b576b4"
+        "sha256": "748da6864ed8e35957b9731d4369f3974c6f4006ec018a7f323dfdf8e9e5007d"
       },
       "sourceArchive": {
         "location": "/my-book/influence/sources/chapter-3.json",
@@ -960,15 +961,11 @@
       },
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/chapter-3.md",
-        "status": "translator_self_review_completed",
-        "sha256": "5cb0eab62a1ba6b5c6a29d56cc7aae668f11f9ab0c229ac9857e3f68f23c9da8"
+        "status": "passed",
+        "sha256": "04e8aac93dc8bdfeae43c9cbc45c0950a36200479d52c4867b1e30551f2e70ee"
       },
       "pendingItems": [
-        "chapter-3-106：原书自拍实验顺序和括注序号可能存在歧义；忠实保留，是否加译注待独审。",
-        "chapter-3-note-block-22：原书机构全称与缩写关系待独审确认；原注23倍数表达保留原书比较口径。",
-        "图6原图两栏错接已目视复核，保留按完整句子恢复的顺序；图7等背景非论证性模糊小字不猜读。",
-        "集中尾注复用、术语与目录最终一致性待跨篇验收。",
-        "独立审校未执行，公开传播许可未核验。"
+        "公开传播许可待核验。"
       ],
       "pendingCrossUnitChecks": [
         "chapter-3-note-block-08、10、13、19、20修订，待集中尾注复用最终核验稿。",
@@ -1036,6 +1033,28 @@
           ],
           "resolvedBlocks": []
         }
+      },
+      "independentReview": {
+        "date": "2026-12-12",
+        "reviewer": "liking_g2",
+        "reviewedBlocks": 247,
+        "receivedDraftSha256": "a4d022a062021863b66850dda290244aaf4c9f2bfe473ae052e01931c2b576b4",
+        "recheckedDraftSha256": "748da6864ed8e35957b9731d4369f3974c6f4006ec018a7f323dfdf8e9e5007d",
+        "sourceSha256": "6d70068f92b2bbea8f8ad744af9040cfe95c52b4659af135d338f3420464aaa8",
+        "changedBlocks": 20,
+        "editsByLevel": {
+          "P2": 20,
+          "P1": 4
+        },
+        "resolvedIds": [],
+        "openIds": [],
+        "proofreadingSha256": "04e8aac93dc8bdfeae43c9cbc45c0950a36200479d52c4867b1e30551f2e70ee",
+        "decision": "passed"
+      },
+      "translationArchive": {
+        "status": "verified_private",
+        "location": "/my-book/influence/translations/chapter-3.json",
+        "sha256": "5ef51e9c4177328f6c0a9d24035736ea105837be35d1c31babe5c7a94868fc04"
       }
     },
     {
@@ -2538,13 +2557,13 @@
   "progress": {
     "totalSpineEntries": 25,
     "bodyChapters": 9,
-    "draftCount": 11,
-    "independentReviewPassedCount": 8,
+    "draftCount": 10,
+    "independentReviewPassedCount": 9,
     "publishedChapterCount": 0,
     "status": "preparing",
     "partialDraftCount": 6,
     "translatorSelfReviewCompletedCount": 19,
-    "currentTask": "independent-review:chapter-3",
+    "currentTask": "independent-review:chapter-4",
     "accessibleScopeReviewCompletedButG1BlockedCount": 6,
     "translatorSelfReviewCoverageCount": 25,
     "initialReviewCoverageStatus": "complete_with_open_items",
@@ -2559,9 +2578,9 @@
       "reconciledAuthorNoteParagraphs": 176,
       "reviewedChapterImageOccurrences": 58
     },
-    "independentReviewCoverageCount": 8,
+    "independentReviewCoverageCount": 9,
     "independentReviewOpenCount": 0,
-    "privateTranslationCount": 8,
+    "privateTranslationCount": 9,
     "pendingMappings": 52
   }
 }
