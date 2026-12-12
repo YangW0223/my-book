@@ -1126,14 +1126,14 @@
       "translationPath": "translations/index.json",
       "proofreadingPath": "proofreading/index.md",
       "todoPath": "todo/index.md",
-      "translatorSelfReviewStatus": "in_progress",
+      "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "not_started",
       "draftStatus": "complete_initial_draft",
       "sourceBlockCount": 758,
       "translatedBlockCount": 758,
       "partialBlockCount": 0,
       "sourceFileSha256": "55acd826a777c43cb88cc761f720afd1d49c30317646badd2a3713cf16347d79",
-      "draftFileSha256": "9f9ad0c966e89871ef0ec05095ab2b5dd98f8c417a8c75d27dc07399ec5c80c2",
+      "draftFileSha256": "17b69a2cb859227cc6f9f2dcacd7184ae6b493a926f1a75b53f8e33c767dd3d8",
       "storage": "private_library",
       "sourceArchivePath": "/my-book/never-split-the-difference/sources/index.json",
       "draftArchivePath": "/my-book/never-split-the-difference/drafts/index.json",
@@ -1144,6 +1144,17 @@
         "pageBearingBlocks": 732,
         "unresolvedPageAnchors": 0,
         "crossReferenceBlocks": 16
+      },
+      "readingReview": {
+        "date": "2026-12-12",
+        "scope": "reading_material_review",
+        "restoredBlocks": [],
+        "remainingPartialBlocks": [],
+        "correctedBlocks": 79,
+        "independentPassed": false,
+        "proofSha256": "6c055ce20afdd6ea4e653f5d416f320a9c25326a44796ebf99d93917ded6a25a",
+        "evidencePath": "/my-book/never-split-the-difference/proofreading/index-reading-check.json",
+        "evidenceSha256": "8b963f2fc97cdd376433bd6d58a4031ab72e876849a45d126e14b588743a115e"
       }
     },
     {
