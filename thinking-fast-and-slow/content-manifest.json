@@ -36,7 +36,7 @@
     "chapterCount": 38,
     "partCount": 5,
     "trackedUnits": 55,
-    "draftCount": 48,
+    "draftCount": 49,
     "independentReviewedCount": 0,
     "publishedCount": 0,
     "spineCoverage": 70
@@ -2274,7 +2274,7 @@
         "Experienced Well-Being",
         "Speaking of Experienced Well-Being"
       ],
-      "status": "not_started",
+      "status": "draft",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "number": 37,
@@ -2284,7 +2284,29 @@
         "file": "OEBPS/9781429969352_not01.xhtml",
         "group": "37: Experienced Well-Being"
       },
-      "footnotes": []
+      "footnotes": [],
+      "sourceBlockCount": 45,
+      "translatedBlockCount": 45,
+      "coverage": {
+        "expected": 45,
+        "translated": 45,
+        "missing": 0,
+        "duplicate": 0,
+        "withoutSource": 0
+      },
+      "sourceArchive": {
+        "location": "/my-book/thinking-fast-and-slow/sources/chapter-37.json",
+        "sha256": "b018ceb1e4919357978cda81709a74603b4124d2e9163be17d83214dbc889625",
+        "sizeBytes": 59890
+      },
+      "draftArchive": {
+        "location": "/my-book/thinking-fast-and-slow/drafts/chapter-37.json",
+        "sha256": "56f8cc2aea73412b2525373e30c2f6b5a117fb3478f876d6f61abd0d17ac50b9",
+        "sizeBytes": 23417
+      },
+      "storage": "private_library",
+      "sourceAuditNotes": "正文33块、集中尾注12块，无图像表格；来源及草稿ID集合顺序一致。保留日重建法、U指数、美国和法丹情绪比例、U指数分类及盖洛普45万样本；文中年家庭收入75000美元饱和水平为2010年前后研究的历史陈述，非当下有效标准，待三遍自检与独立审校。",
+      "proofreadingPath": "proofreading/chapter-37.md"
     },
     {
       "id": "chapter-38",
