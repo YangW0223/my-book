@@ -1,10 +1,12 @@
 # 《思考，快与慢》· 翻译执行计划
 
+**本轮已完成 55 项修订与独立复核，尚未发布。** [复核总表](./proofreading/99-final-review.md)
+
 ## 1. 来源确认与范围
 
 本计划基于 **2026-12-12 用户上传 EPUB**，而非通行译本或网络目录。书名、作者、出版方、标识和版权见 [原文说明](./original/README.md)，SHA-256 为 `42b95962005cffe54197bc782d75ab5c75e58df8a2edbfc26ccbaad86c927bd3`。原件已上传私人文件库 `/my-book/thinking-fast-and-slow/original/Thinking-Fast-and-Slow-English.epub`。公开仓库未上传二进制；原文全文与未授权的译文留在受限工作区，公开发布前核实权限。
 
-已完成 ZIP 完整性校验、OPF manifest 的 103 个资源路径检查、70 项 spine 阅读顺序检查、NCX、nav.xhtml 及 XHTML 小节线索及图表元素计数提取。未做逐段人工核查、图像视觉核查和实际尾注定位，以上不得作为 G0 全部通过。OPF 日期 2017-02-02 是元数据日期，版次未独立核实。
+已完成 ZIP 完整性校验、OPF manifest 的 103 个资源路径检查、70 项 spine 阅读顺序检查、NCX、nav.xhtml 及 XHTML 小节线索及图表元素计数提取。上述为启动时的结构检查。逐篇对读、图像和尾注的后续核对另见各篇记录。OPF 日期 2017-02-02 是元数据日期，版次未独立核实。
 
 ## 2. 全书拆分
 
@@ -12,61 +14,61 @@
 
 | 顺序 | 类型 | 篇章 / 工作标题 | 原文文件（OEBPS/） | 估计词数 | TODO | 状态 |
 | ---: | --- | --- | --- | ---: | --- | --- |
-| 1 | front_matter | 封面、扉页、版权信息与献词 | 9781429969352_cov.xhtml、9781429969352_tp01.xhtml、notice.xhtml、9781429969352_ded01.xhtml、9781429969352_cop01.xhtml | 278 | [front-matter](./todo/front-matter.md) | 私人草稿已保存，待自检 |
-| 2 | table_of_contents | 原书目录与简要导航 | mini_toc.xhtml、9781429969352_con01.xhtml、toc.ncx、nav.xhtml | 264 | [table-of-contents](./todo/table-of-contents.md) | 私人草稿已保存，待自检 |
-| 3 | introduction | 导言 | 9781429969352_dm01.xhtml | 5286 | [introduction](./todo/introduction.md) | 私人草稿已保存，待自检 |
-| 4 | part_divider | 第1部分 · 两个系统 | 9781429969352_pt01.xhtml | 4 | [part-1](./todo/part-1.md) | 私人草稿已保存，待自检 |
-| 5 | chapter | 第 1 章 · 故事的主角 | 9781429969352_ch01.xhtml | 4201 | [chapter-1](./todo/chapter-1.md) | 私人草稿已保存，待自检 |
-| 6 | chapter | 第 2 章 · 注意力与努力 | 9781429969352_ch02.xhtml | 3271 | [chapter-2](./todo/chapter-2.md) | 私人草稿已保存，待自检 |
-| 7 | chapter | 第 3 章 · 懒惰的控制者 | 9781429969352_ch03.xhtml | 4409 | [chapter-3](./todo/chapter-3.md) | 私人草稿已保存，待自检 |
-| 8 | chapter | 第 4 章 · 联想机器 | 9781429969352_ch04.xhtml | 3636 | [chapter-4](./todo/chapter-4.md) | 私人草稿已保存，待自检 |
-| 9 | chapter | 第 5 章 · 认知轻松感 | 9781429969352_ch05.xhtml、footnote1.xhtml | 4468 | [chapter-5](./todo/chapter-5.md) | 私人草稿已保存，待自检 |
-| 10 | chapter | 第 6 章 · 常态、意外与原因 | 9781429969352_ch06.xhtml | 3087 | [chapter-6](./todo/chapter-6.md) | 私人草稿已保存，待自检 |
-| 11 | chapter | 第 7 章 · 仓促下结论的机器 | 9781429969352_ch07.xhtml | 4024 | [chapter-7](./todo/chapter-7.md) | 私人草稿已保存，待自检 |
-| 12 | chapter | 第 8 章 · 判断如何发生 | 9781429969352_ch08.xhtml | 2761 | [chapter-8](./todo/chapter-8.md) | 私人草稿已保存，待自检 |
-| 13 | chapter | 第 9 章 · 回答一个更容易的问题 | 9781429969352_ch09.xhtml、footnote2.xhtml、footnote3.xhtml、footnote4.xhtml、footnote5.xhtml、footnote6.xhtml | 2750 | [chapter-9](./todo/chapter-9.md) | 私人草稿已保存，待自检 |
-| 14 | part_divider | 第2部分 · 启发式与偏差 | 9781429969352_pt02.xhtml | 5 | [part-2](./todo/part-2.md) | 私人草稿已保存，待自检 |
-| 15 | chapter | 第 10 章 · 小数定律 | 9781429969352_ch10.xhtml | 4212 | [chapter-10](./todo/chapter-10.md) | 私人草稿已保存，待自检 |
-| 16 | chapter | 第 11 章 · 锚定效应 | 9781429969352_ch11.xhtml | 4100 | [chapter-11](./todo/chapter-11.md) | 私人草稿已保存，待自检 |
-| 17 | chapter | 第 12 章 · 可得性的科学 | 9781429969352_ch12.xhtml | 2818 | [chapter-12](./todo/chapter-12.md) | 私人草稿已保存，待自检 |
-| 18 | chapter | 第 13 章 · 可得性、情绪与风险 | 9781429969352_ch13.xhtml | 3391 | [chapter-13](./todo/chapter-13.md) | 私人草稿已保存，待自检 |
-| 19 | chapter | 第 14 章 · 汤姆 W 的专业 | 9781429969352_ch14.xhtml | 3525 | [chapter-14](./todo/chapter-14.md) | 私人草稿已保存，待自检 |
-| 20 | chapter | 第 15 章 · 琳达：少即是多 | 9781429969352_ch15.xhtml | 3734 | [chapter-15](./todo/chapter-15.md) | 私人草稿已保存，待自检 |
-| 21 | chapter | 第 16 章 · 原因胜过统计 | 9781429969352_ch16.xhtml | 3414 | [chapter-16](./todo/chapter-16.md) | 私人草稿已保存，待自检 |
-| 22 | chapter | 第 17 章 · 均值回归 | 9781429969352_ch17.xhtml | 3750 | [chapter-17](./todo/chapter-17.md) | 私人草稿已保存，待自检 |
-| 23 | chapter | 第 18 章 · 约束直觉预测 | 9781429969352_ch18.xhtml | 3921 | [chapter-18](./todo/chapter-18.md) | 私人草稿已保存，待自检 |
-| 24 | part_divider | 第3部分 · 过度自信 | 9781429969352_pt03.xhtml | 3 | [part-3](./todo/part-3.md) | 私人草稿已保存，待自检 |
-| 25 | chapter | 第 19 章 · 理解的错觉 | 9781429969352_ch19.xhtml | 3986 | [chapter-19](./todo/chapter-19.md) | 私人草稿已保存，待自检 |
-| 26 | chapter | 第 20 章 · 有效性错觉 | 9781429969352_ch20.xhtml | 5346 | [chapter-20](./todo/chapter-20.md) | 私人草稿已保存，待自检 |
-| 27 | chapter | 第 21 章 · 直觉与公式 | 9781429969352_ch21.xhtml | 4644 | [chapter-21](./todo/chapter-21.md) | 私人草稿已保存，待自检 |
-| 28 | chapter | 第 22 章 · 专家直觉：何时可以信任？ | 9781429969352_ch22.xhtml | 4407 | [chapter-22](./todo/chapter-22.md) | 私人草稿已保存，待自检 |
-| 29 | chapter | 第 23 章 · 外部视角 | 9781429969352_ch23.xhtml | 3851 | [chapter-23](./todo/chapter-23.md) | 私人草稿已保存，待自检 |
-| 30 | chapter | 第 24 章 · 资本主义的引擎 | 9781429969352_ch24.xhtml | 4228 | [chapter-24](./todo/chapter-24.md) | 私人草稿已保存，待自检 |
-| 31 | part_divider | 第4部分 · 选择 | 9781429969352_pt04.xhtml | 3 | [part-4](./todo/part-4.md) | 私人草稿已保存，待自检 |
-| 32 | chapter | 第 25 章 · 伯努利的错误 | 9781429969352_ch25.xhtml | 3447 | [chapter-25](./todo/chapter-25.md) | 私人草稿已保存，待自检 |
-| 33 | chapter | 第 26 章 · 前景理论 | 9781429969352_ch26.xhtml | 4102 | [chapter-26](./todo/chapter-26.md) | 私人草稿已保存，待自检 |
-| 34 | chapter | 第 27 章 · 禀赋效应 | 9781429969352_ch27.xhtml | 4263 | [chapter-27](./todo/chapter-27.md) | 私人草稿已保存，待自检 |
-| 35 | chapter | 第 28 章 · 坏事 | 9781429969352_ch28.xhtml | 3793 | [chapter-28](./todo/chapter-28.md) | 私人草稿已保存，待自检 |
-| 36 | chapter | 第 29 章 · 四重模式 | 9781429969352_ch29.xhtml | 4545 | [chapter-29](./todo/chapter-29.md) | 私人草稿已保存，待自检 |
-| 37 | chapter | 第 30 章 · 罕见事件 | 9781429969352_ch30.xhtml | 4720 | [chapter-30](./todo/chapter-30.md) | 私人草稿已保存，待自检 |
-| 38 | chapter | 第 31 章 · 风险策略 | 9781429969352_ch31.xhtml | 2798 | [chapter-31](./todo/chapter-31.md) | 私人草稿已保存，待自检 |
-| 39 | chapter | 第 32 章 · 心理记账 | 9781429969352_ch32.xhtml | 4458 | [chapter-32](./todo/chapter-32.md) | 私人草稿已保存，待自检 |
-| 40 | chapter | 第 33 章 · 偏好反转 | 9781429969352_ch33.xhtml | 3579 | [chapter-33](./todo/chapter-33.md) | 私人草稿已保存，待自检 |
-| 41 | chapter | 第 34 章 · 框架与现实 | 9781429969352_ch34.xhtml | 4569 | [chapter-34](./todo/chapter-34.md) | 私人草稿已保存，待自检 |
-| 42 | part_divider | 第5部分 · 两个自我 | 9781429969352_pt05.xhtml | 4 | [part-5](./todo/part-5.md) | 私人草稿已保存，待自检 |
-| 43 | chapter | 第 35 章 · 两个自我 | 9781429969352_ch35.xhtml | 3382 | [chapter-35](./todo/chapter-35.md) | 私人草稿已保存，待自检 |
-| 44 | chapter | 第 36 章 · 作为故事的人生 | 9781429969352_ch36.xhtml | 1990 | [chapter-36](./todo/chapter-36.md) | 私人草稿已保存，待自检 |
-| 45 | chapter | 第 37 章 · 体验幸福感 | 9781429969352_ch37.xhtml | 2703 | [chapter-37](./todo/chapter-37.md) | 私人草稿已保存，待自检 |
-| 46 | chapter | 第 38 章 · 思考人生 | 9781429969352_ch38.xhtml | 4127 | [chapter-38](./todo/chapter-38.md) | 私人草稿已保存，待自检 |
-| 47 | conclusion | 结语 | 9781429969352_bm01.xhtml | 4690 | [conclusions](./todo/conclusions.md) | 私人草稿已保存，待自检 |
-| 48 | appendix | 不确定性下的判断：启发式与偏差 | 9781429969352_bm02.xhtml、9781429969352_dm02.xhtml、footnote7.xhtml | 8304 | [appendix-a](./todo/appendix-a.md) | 私人草稿已保存，待自检 |
-| 49 | appendix | 选择、价值与框架 | 9781429969352_bm03.xhtml、footnote8.xhtml | 8442 | [appendix-b](./todo/appendix-b.md) | 私人草稿已保存，待自检 |
-| 50 | acknowledgments | 致谢 | 9781429969352_ack01.xhtml | 258 | [acknowledgments](./todo/acknowledgments.md) | 私人草稿已保存，待自检 |
-| 51 | notes | 集中尾注 | 9781429969352_notdis.xhtml、9781429969352_not01.xhtml | 16572 | [notes](./todo/notes.md) | 私人草稿已保存，待自检 |
-| 52 | index | 索引 | 9781429969352_ind01.xhtml | 3229 | [index](./todo/index.md) | 私人中英索引草稿已保存，待自检 |
-| 53 | author_bio | 作者简介 | abouttheauthor.xhtml | 57 | [about-the-author](./todo/about-the-author.md) | 私人草稿已保存，待自检 |
-| 54 | bibliography | 作者其他作品 | 9781429969352_adc01.xhtml | 68 | [also-by](./todo/also-by.md) | 私人草稿已保存，待自检 |
-| 55 | publisher_material | 出版方通讯订阅信息 | newsletter.xhtml | 47 | [newsletter](./todo/newsletter.md) | 私人草稿已保存，待自检 |
+| 1 | front_matter | 封面、扉页、版权信息与献词 | 9781429969352_cov.xhtml、9781429969352_tp01.xhtml、notice.xhtml、9781429969352_ded01.xhtml、9781429969352_cop01.xhtml | 278 | [front-matter](./todo/front-matter.md) | G2 通过，未发布 |
+| 2 | table_of_contents | 原书目录与简要导航 | mini_toc.xhtml、9781429969352_con01.xhtml、toc.ncx、nav.xhtml | 264 | [table-of-contents](./todo/table-of-contents.md) | G2 通过，未发布 |
+| 3 | introduction | 导言 | 9781429969352_dm01.xhtml | 5286 | [introduction](./todo/introduction.md) | G2 通过，未发布 |
+| 4 | part_divider | 第1部分 · 两个系统 | 9781429969352_pt01.xhtml | 4 | [part-1](./todo/part-1.md) | G2 通过，未发布 |
+| 5 | chapter | 第 1 章 · 故事的主角 | 9781429969352_ch01.xhtml | 4201 | [chapter-1](./todo/chapter-1.md) | G2 通过，未发布 |
+| 6 | chapter | 第 2 章 · 注意力与努力 | 9781429969352_ch02.xhtml | 3271 | [chapter-2](./todo/chapter-2.md) | G2 通过，未发布 |
+| 7 | chapter | 第 3 章 · 懒惰的控制者 | 9781429969352_ch03.xhtml | 4409 | [chapter-3](./todo/chapter-3.md) | G2 通过，未发布 |
+| 8 | chapter | 第 4 章 · 联想机器 | 9781429969352_ch04.xhtml | 3636 | [chapter-4](./todo/chapter-4.md) | G2 通过，未发布 |
+| 9 | chapter | 第 5 章 · 认知轻松感 | 9781429969352_ch05.xhtml、footnote1.xhtml | 4468 | [chapter-5](./todo/chapter-5.md) | G2 通过，未发布 |
+| 10 | chapter | 第 6 章 · 常态、意外与原因 | 9781429969352_ch06.xhtml | 3087 | [chapter-6](./todo/chapter-6.md) | G2 通过，未发布 |
+| 11 | chapter | 第 7 章 · 仓促下结论的机器 | 9781429969352_ch07.xhtml | 4024 | [chapter-7](./todo/chapter-7.md) | G2 通过，未发布 |
+| 12 | chapter | 第 8 章 · 判断如何发生 | 9781429969352_ch08.xhtml | 2761 | [chapter-8](./todo/chapter-8.md) | G2 通过，未发布 |
+| 13 | chapter | 第 9 章 · 回答一个更容易的问题 | 9781429969352_ch09.xhtml、footnote2.xhtml、footnote3.xhtml、footnote4.xhtml、footnote5.xhtml、footnote6.xhtml | 2750 | [chapter-9](./todo/chapter-9.md) | G2 通过，未发布 |
+| 14 | part_divider | 第2部分 · 启发式与偏差 | 9781429969352_pt02.xhtml | 5 | [part-2](./todo/part-2.md) | G2 通过，未发布 |
+| 15 | chapter | 第 10 章 · 小数定律 | 9781429969352_ch10.xhtml | 4212 | [chapter-10](./todo/chapter-10.md) | G2 通过，未发布 |
+| 16 | chapter | 第 11 章 · 锚定效应 | 9781429969352_ch11.xhtml | 4100 | [chapter-11](./todo/chapter-11.md) | G2 通过，未发布 |
+| 17 | chapter | 第 12 章 · 可得性的科学 | 9781429969352_ch12.xhtml | 2818 | [chapter-12](./todo/chapter-12.md) | G2 通过，未发布 |
+| 18 | chapter | 第 13 章 · 可得性、情绪与风险 | 9781429969352_ch13.xhtml | 3391 | [chapter-13](./todo/chapter-13.md) | G2 通过，未发布 |
+| 19 | chapter | 第 14 章 · 汤姆 W 的专业 | 9781429969352_ch14.xhtml | 3525 | [chapter-14](./todo/chapter-14.md) | G2 通过，未发布 |
+| 20 | chapter | 第 15 章 · 琳达：少即是多 | 9781429969352_ch15.xhtml | 3734 | [chapter-15](./todo/chapter-15.md) | G2 通过，未发布 |
+| 21 | chapter | 第 16 章 · 原因胜过统计 | 9781429969352_ch16.xhtml | 3414 | [chapter-16](./todo/chapter-16.md) | G2 通过，未发布 |
+| 22 | chapter | 第 17 章 · 均值回归 | 9781429969352_ch17.xhtml | 3750 | [chapter-17](./todo/chapter-17.md) | G2 通过，未发布 |
+| 23 | chapter | 第 18 章 · 约束直觉预测 | 9781429969352_ch18.xhtml | 3921 | [chapter-18](./todo/chapter-18.md) | G2 通过，未发布 |
+| 24 | part_divider | 第3部分 · 过度自信 | 9781429969352_pt03.xhtml | 3 | [part-3](./todo/part-3.md) | G2 通过，未发布 |
+| 25 | chapter | 第 19 章 · 理解的错觉 | 9781429969352_ch19.xhtml | 3986 | [chapter-19](./todo/chapter-19.md) | G2 通过，未发布 |
+| 26 | chapter | 第 20 章 · 有效性错觉 | 9781429969352_ch20.xhtml | 5346 | [chapter-20](./todo/chapter-20.md) | G2 通过，未发布 |
+| 27 | chapter | 第 21 章 · 直觉与公式 | 9781429969352_ch21.xhtml | 4644 | [chapter-21](./todo/chapter-21.md) | G2 通过，未发布 |
+| 28 | chapter | 第 22 章 · 专家直觉：何时可以信任？ | 9781429969352_ch22.xhtml | 4407 | [chapter-22](./todo/chapter-22.md) | G2 通过，未发布 |
+| 29 | chapter | 第 23 章 · 外部视角 | 9781429969352_ch23.xhtml | 3851 | [chapter-23](./todo/chapter-23.md) | G2 通过，未发布 |
+| 30 | chapter | 第 24 章 · 资本主义的引擎 | 9781429969352_ch24.xhtml | 4228 | [chapter-24](./todo/chapter-24.md) | G2 通过，未发布 |
+| 31 | part_divider | 第4部分 · 选择 | 9781429969352_pt04.xhtml | 3 | [part-4](./todo/part-4.md) | G2 通过，未发布 |
+| 32 | chapter | 第 25 章 · 伯努利的错误 | 9781429969352_ch25.xhtml | 3447 | [chapter-25](./todo/chapter-25.md) | G2 通过，未发布 |
+| 33 | chapter | 第 26 章 · 前景理论 | 9781429969352_ch26.xhtml | 4102 | [chapter-26](./todo/chapter-26.md) | G2 通过，未发布 |
+| 34 | chapter | 第 27 章 · 禀赋效应 | 9781429969352_ch27.xhtml | 4263 | [chapter-27](./todo/chapter-27.md) | G2 通过，未发布 |
+| 35 | chapter | 第 28 章 · 坏事 | 9781429969352_ch28.xhtml | 3793 | [chapter-28](./todo/chapter-28.md) | G2 通过，未发布 |
+| 36 | chapter | 第 29 章 · 四重模式 | 9781429969352_ch29.xhtml | 4545 | [chapter-29](./todo/chapter-29.md) | G2 通过，未发布 |
+| 37 | chapter | 第 30 章 · 罕见事件 | 9781429969352_ch30.xhtml | 4720 | [chapter-30](./todo/chapter-30.md) | G2 通过，未发布 |
+| 38 | chapter | 第 31 章 · 风险策略 | 9781429969352_ch31.xhtml | 2798 | [chapter-31](./todo/chapter-31.md) | G2 通过，未发布 |
+| 39 | chapter | 第 32 章 · 心理记账 | 9781429969352_ch32.xhtml | 4458 | [chapter-32](./todo/chapter-32.md) | G2 通过，未发布 |
+| 40 | chapter | 第 33 章 · 偏好反转 | 9781429969352_ch33.xhtml | 3579 | [chapter-33](./todo/chapter-33.md) | G2 通过，未发布 |
+| 41 | chapter | 第 34 章 · 框架与现实 | 9781429969352_ch34.xhtml | 4569 | [chapter-34](./todo/chapter-34.md) | G2 通过，未发布 |
+| 42 | part_divider | 第5部分 · 两个自我 | 9781429969352_pt05.xhtml | 4 | [part-5](./todo/part-5.md) | G2 通过，未发布 |
+| 43 | chapter | 第 35 章 · 两个自我 | 9781429969352_ch35.xhtml | 3382 | [chapter-35](./todo/chapter-35.md) | G2 通过，未发布 |
+| 44 | chapter | 第 36 章 · 作为故事的人生 | 9781429969352_ch36.xhtml | 1990 | [chapter-36](./todo/chapter-36.md) | G2 通过，未发布 |
+| 45 | chapter | 第 37 章 · 体验幸福感 | 9781429969352_ch37.xhtml | 2703 | [chapter-37](./todo/chapter-37.md) | G2 通过，未发布 |
+| 46 | chapter | 第 38 章 · 思考人生 | 9781429969352_ch38.xhtml | 4127 | [chapter-38](./todo/chapter-38.md) | G2 通过，未发布 |
+| 47 | conclusion | 结语 | 9781429969352_bm01.xhtml | 4690 | [conclusions](./todo/conclusions.md) | G2 通过，未发布 |
+| 48 | appendix | 不确定性下的判断：启发式与偏差 | 9781429969352_bm02.xhtml、9781429969352_dm02.xhtml、footnote7.xhtml | 8304 | [appendix-a](./todo/appendix-a.md) | G2 通过，未发布 |
+| 49 | appendix | 选择、价值与框架 | 9781429969352_bm03.xhtml、footnote8.xhtml | 8442 | [appendix-b](./todo/appendix-b.md) | G2 通过，未发布 |
+| 50 | acknowledgments | 致谢 | 9781429969352_ack01.xhtml | 258 | [acknowledgments](./todo/acknowledgments.md) | G2 通过，未发布 |
+| 51 | notes | 集中尾注 | 9781429969352_notdis.xhtml、9781429969352_not01.xhtml | 16572 | [notes](./todo/notes.md) | G2 通过，未发布 |
+| 52 | index | 索引 | 9781429969352_ind01.xhtml | 3229 | [index](./todo/index.md) | G2 通过，未发布 |
+| 53 | author_bio | 作者简介 | abouttheauthor.xhtml | 57 | [about-the-author](./todo/about-the-author.md) | G2 通过，未发布 |
+| 54 | bibliography | 作者其他作品 | 9781429969352_adc01.xhtml | 68 | [also-by](./todo/also-by.md) | G2 通过，未发布 |
+| 55 | publisher_material | 出版方通讯订阅信息 | newsletter.xhtml | 47 | [newsletter](./todo/newsletter.md) | G2 通过，未发布 |
 
 词数为正文 XML body 粗估，正文内英文、数字等均可能计入，不是翻译完整性证据；脚注、图中文字、集中尾注的工作量另核。目录及题名为工作译名。附录 A/B 约 8 千英文词、集中尾注约 1.65 万词，建议按原论文自然小节或实际尾注归属分批；普通章同样以自然论证块为界，不按固定词数切割。各篇真实小节见对应 TODO；章首无标题内容须一并处理，原始小节标签和首尾段落待 G0 确认。
 
@@ -86,13 +88,15 @@
 
 ## 5. 开工与恢复
 
-按根 AGENTS.md → 根 TRANSLATION_PLAN.md → 根 TRANSLATION_STANDARDS.md → 本书 AGENTS.md → 本计划 → todo/README.md → 当前任务 → 实际 EPUB 与远端分支。先从 front-matter、table-of-contents、introduction 开始，按原书次序推进；每次实际完成并核验后才勾选。当前正式发布正文 **0/38**，私人原件归档已完成；已开始逐篇翻译，实际状态见下表和 TODO。
+按根 AGENTS.md → 根 TRANSLATION_PLAN.md → 根 TRANSLATION_STANDARDS.md → 本书 AGENTS.md → 本计划 → todo/README.md → 当前任务 → 实际 EPUB 与远端分支。先从 front-matter、table-of-contents、introduction 开始，按原书次序推进；每次实际完成并核验后才勾选。当前正式发布正文 **0/38**，私人原件归档已完成；已完成 G2，见任务索引。
 
 ## 覆盖核验与收尾
 
 按[统一准则](../TRANSLATION_STANDARDS.md)核对 G1 来源块覆盖，G2 记录三遍自检、独审、问题等级、修订与复核结果。每篇可分阶段提交。私人稿件与审校证据留在受限位置，仅提交允许公开的内容。未获公开许可时如实登记私人进度，公开发布保持受阻。
 
 全部 55 项内容完成后执行[全书最终验收](./todo/99-final-review.md)。跨章检查发现实质性问题时重新打开受影响任务，修订并独立复核。
+
+## 初稿阶段逐篇记录（历史状态）
 
 - 2026-12-12：front-matter 初稿 11 块已存私人工作区（无独立审校）；源稿 SHA 与路径详见 content-manifest.json。
 

@@ -37,9 +37,13 @@
     "partCount": 5,
     "trackedUnits": 55,
     "draftCount": 55,
-    "independentReviewedCount": 0,
+    "independentReviewedCount": 55,
     "publishedCount": 0,
-    "spineCoverage": 70
+    "spineCoverage": 70,
+    "reviewedTranslationCount": 55,
+    "translatedBlocks": 4144,
+    "reusedNotes": 402,
+    "uniqueBlocks": 3742
   },
   "entries": [
     {
@@ -62,9 +66,9 @@
         "版权声明与献词",
         "后置版权页"
       ],
-      "status": "draft",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "approved",
       "sourceBlockCount": 11,
       "translatedBlockCount": 11,
       "coverage": {
@@ -85,7 +89,22 @@
         "sizeBytes": 3677
       },
       "storage": "private_library",
-      "sourceAuditNotes": "封面、扉页图内文字与版权声明、献词、后置版权页；空白排版段落与重复 head 标题排除。"
+      "sourceAuditNotes": "封面、扉页图内文字与版权声明、献词、后置版权页；空白排版段落与重复 head 标题排除。",
+      "translationArchive": {
+        "location": "/my-book/thinking-fast-and-slow/translations/front-matter.json",
+        "sha256": "700cff6afceeed73322e3be73927c48c98316e18d0475dea79a2fb679250b496",
+        "sizeBytes": 3784
+      },
+      "review": {
+        "report": "proofreading/front-matter.md",
+        "date": "2026-12-12",
+        "revisionSha256": "d846795d093f3ff257badce3441701e03ec4a63076d1091ed92e53cd01fd0731",
+        "issuesResolved": 0,
+        "changedBlocks": 0,
+        "translatorNotes": 0,
+        "independentAIReviewer": "wellbeing"
+      },
+      "proofreadingPath": "proofreading/front-matter.md"
     },
     {
       "id": "table-of-contents",
@@ -105,9 +124,9 @@
         "短目录与跳转关系",
         "完整目录与 NCX、nav.xhtml、spine 交叉核对"
       ],
-      "status": "draft",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "approved",
       "nonSpineResources": [
         "OEBPS/toc.ncx",
         "OEBPS/nav.xhtml"
@@ -132,7 +151,22 @@
         "sizeBytes": 45574
       },
       "storage": "private_library",
-      "sourceAuditNotes": "74 个主块，nav 58+3 链接、NCX 59 navPoint 均保留别名映射，所有内部目标和锚点检查通过。相同导航标签共享主译文；重复按钮图像只译一次。nav.xhtml 的 head 标题异常（Mine: The Nine Circles Series）保留元数据说明，不冒充本书标题。"
+      "sourceAuditNotes": "74 个主块，nav 58+3 链接、NCX 59 navPoint 均保留别名映射，所有内部目标和锚点检查通过。相同导航标签共享主译文；重复按钮图像只译一次。nav.xhtml 的 head 标题异常（Mine: The Nine Circles Series）保留元数据说明，不冒充本书标题。",
+      "translationArchive": {
+        "location": "/my-book/thinking-fast-and-slow/translations/table-of-contents.json",
+        "sha256": "07522c25c456bce6990d90bc62a127bf511843ec88d4c37d76b495f137c78253",
+        "sizeBytes": 45629
+      },
+      "review": {
+        "report": "proofreading/table-of-contents.md",
+        "date": "2026-12-12",
+        "revisionSha256": "6ee44d16284a341e1b5ba5b64c65856ac9d6867124a7b09e72b9f5b0d11e6192",
+        "issuesResolved": 1,
+        "changedBlocks": 8,
+        "translatorNotes": 0,
+        "independentAIReviewer": "wellbeing"
+      },
+      "proofreadingPath": "proofreading/table-of-contents.md"
     },
     {
       "id": "introduction",
@@ -150,9 +184,9 @@
         "Where We Are Now",
         "What Comes Next"
       ],
-      "status": "draft",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "approved",
       "endnotes": {
         "file": "OEBPS/9781429969352_not01.xhtml",
         "group": "Introduction"
@@ -177,7 +211,22 @@
         "sizeBytes": 37285
       },
       "storage": "private_library",
-      "sourceAuditNotes": "导言正文50块，关联集中尾注11块，逐项关联原文定位短语（其中一处为缩略引语）；保留参考文献可检索原文，译出解释文字。末条原注冒号后仅有句点，按原件保留，不补造文献。全书 notes 任务仅核对已处理导言尾注，不重复翻译。"
+      "sourceAuditNotes": "导言正文50块，关联集中尾注11块，逐项关联原文定位短语（其中一处为缩略引语）；保留参考文献可检索原文，译出解释文字。末条原注冒号后仅有句点，按原件保留，不补造文献。全书 notes 任务仅核对已处理导言尾注，不重复翻译。",
+      "translationArchive": {
+        "location": "/my-book/thinking-fast-and-slow/translations/introduction.json",
+        "sha256": "95764dd001720a212f6d82986946f9adf4435b4d2f444ba83cfd47d7bc1f5820",
+        "sizeBytes": 37103
+      },
+      "review": {
+        "report": "proofreading/introduction.md",
+        "date": "2026-12-12",
+        "revisionSha256": "fa689dd793a25bac986d4cf5f69d9c162c671f63d8aebdf7f7e3eec02c7a4518",
+        "issuesResolved": 7,
+        "changedBlocks": 15,
+        "translatorNotes": 1,
+        "independentAIReviewer": "judgment"
+      },
+      "proofreadingPath": "proofreading/introduction.md"
     },
     {
       "id": "part-1",
@@ -193,9 +242,9 @@
       "sections": [
         "部标题与下属章节顺序"
       ],
-      "status": "draft",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "approved",
       "part": 1,
       "chapterRange": [
         1,
@@ -221,7 +270,22 @@
         "sizeBytes": 716
       },
       "storage": "private_library",
-      "sourceAuditNotes": "两个部标题块，保留回目录的定位；空 partBody 和重复 head 标题不计。"
+      "sourceAuditNotes": "两个部标题块，保留回目录的定位；空 partBody 和重复 head 标题不计。",
+      "translationArchive": {
+        "location": "/my-book/thinking-fast-and-slow/translations/part-1.json",
+        "sha256": "ba191639085331190bdb741e6713de0392d31d353f39539018939303d5ab1a4e",
+        "sizeBytes": 942
+      },
+      "review": {
+        "report": "proofreading/part-1.md",
+        "date": "2026-12-12",
+        "revisionSha256": "a208f0148fedbbda51bc53cee3338d4cfbba25d31fbf7be848ed3b6a371ddc2f",
+        "issuesResolved": 0,
+        "changedBlocks": 0,
+        "translatorNotes": 0,
+        "independentAIReviewer": "wellbeing"
+      },
+      "proofreadingPath": "proofreading/part-1.md"
     },
     {
       "id": "chapter-1",
@@ -242,9 +306,9 @@
         "Useful Fictions",
         "Speaking of System 1 and System 2"
       ],
-      "status": "draft",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "approved",
       "number": 1,
       "part": 1,
       "anchor": "#ch01",
@@ -273,7 +337,22 @@
         "sizeBytes": 31650
       },
       "storage": "private_library",
-      "sourceAuditNotes": "正文78块含3个图片资源块；集中尾注7块，按定位短语逐条关联。图1/3无文字并保留原图定位，图2翻译操作说明、保留两列英文刺激词的大小写及位置，实际图像已查阅。空排版段落排除；全书尾注任务复核时不得重复翻译。未完成独立审校或正式图文排版。"
+      "sourceAuditNotes": "正文78块含3个图片资源块；集中尾注7块，按定位短语逐条关联。图1/3无文字并保留原图定位，图2翻译操作说明、保留两列英文刺激词的大小写及位置，实际图像已查阅。空排版段落排除；全书尾注任务复核时不得重复翻译。未完成独立审校或正式图文排版。",
+      "translationArchive": {
+        "location": "/my-book/thinking-fast-and-slow/translations/chapter-1.json",
+        "sha256": "3b013bbf5429ec18b8568d815a7d30f6b80286c8d6db4edf0e8505ffa9ec16be",
+        "sizeBytes": 31457
+      },
+      "review": {
+        "report": "proofreading/chapter-1.md",
+        "date": "2026-12-12",
+        "revisionSha256": "eed5fdc1ddf80bce5293b90138d609610529dedfd1f801c64a887de748880084",
+        "issuesResolved": 7,
+        "changedBlocks": 12,
+        "translatorNotes": 0,
+        "independentAIReviewer": "systems"
+      },
+      "proofreadingPath": "proofreading/chapter-1.md"
     },
     {
       "id": "chapter-2",
@@ -290,9 +369,9 @@
         "Mental Effort",
         "Speaking of Attention and Effort"
       ],
-      "status": "draft",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "approved",
       "number": 2,
       "part": 1,
       "anchor": "#ch02",
@@ -321,7 +400,22 @@
         "sizeBytes": 27429
       },
       "storage": "private_library",
-      "sourceAuditNotes": "正文32块，集中尾注16块，按引文短语逐条关联正文；原文无图片和表格。保留 Add-1/3 逐位转换、原例 5294→6305、5秒/两拍、瞳孔面积增量50%、心率7次/分、瞳孔直径增量比较5%以及10秒/近半漏检；英文 f 计数任务保留原任务，正式阅读需明确对英文原页操作，不改实验材料。保留原书参考文献与网址。未三遍自检或独立审校。"
+      "sourceAuditNotes": "正文32块，集中尾注16块，按引文短语逐条关联正文；原文无图片和表格。保留 Add-1/3 逐位转换、原例 5294→6305、5秒/两拍、瞳孔面积增量50%、心率7次/分、瞳孔直径增量比较5%以及10秒/近半漏检；英文 f 计数任务保留原任务，正式阅读需明确对英文原页操作，不改实验材料。保留原书参考文献与网址。未三遍自检或独立审校。",
+      "translationArchive": {
+        "location": "/my-book/thinking-fast-and-slow/translations/chapter-2.json",
+        "sha256": "8888c62cc532c979dcfe3ba4296cd2a04f0b9cc2703e0ce9a6b78d5d5dfc05b4",
+        "sizeBytes": 27013
+      },
+      "review": {
+        "report": "proofreading/chapter-2.md",
+        "date": "2026-12-12",
+        "revisionSha256": "7fd4f06c5eb73db220487b9306417838451080830b3a8bed758bcf8dd36bedf3",
+        "issuesResolved": 4,
+        "changedBlocks": 9,
+        "translatorNotes": 0,
+        "independentAIReviewer": "systems"
+      },
+      "proofreadingPath": "proofreading/chapter-2.md"
     },
     {
       "id": "chapter-3",
@@ -340,9 +434,9 @@
         "Intelligence, Control, Rationality",
         "Speaking of Control"
       ],
-      "status": "draft",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "approved",
       "number": 3,
       "part": 1,
       "anchor": "#ch03",
@@ -372,7 +466,21 @@
       },
       "storage": "private_library",
       "sourceAuditNotes": "正文62块、集中尾注17块。无正文图像或表格；按原书定位短语关联尾注，保留原始参考文献；内部链接目标和锚点通过检查。保留心流、自我损耗、球棒与球、三段论、密歇根州/底特律、法官及延迟满足实验的原书数据和论证边界；涉及历史研究未作当代事实核验。仅初稿，三遍自检与独立审校均未开始。",
-      "proofreadingPath": "proofreading/chapter-3.md"
+      "proofreadingPath": "proofreading/chapter-3.md",
+      "translationArchive": {
+        "location": "/my-book/thinking-fast-and-slow/translations/chapter-3.json",
+        "sha256": "14fa5e8ac4672938a786568ac573362971d68520acd62da66a80044138c96cbb",
+        "sizeBytes": 33232
+      },
+      "review": {
+        "report": "proofreading/chapter-3.md",
+        "date": "2026-12-12",
+        "revisionSha256": "52cc804f83e4a50dc5466324f0d857c8a09137828274fd43382abe40cd24c6d5",
+        "issuesResolved": 5,
+        "changedBlocks": 11,
+        "translatorNotes": 0,
+        "independentAIReviewer": "systems"
+      }
     },
     {
       "id": "chapter-4",
@@ -390,9 +498,9 @@
         "Primes That Guide Us",
         "Speaking of Priming"
       ],
-      "status": "draft",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "approved",
       "number": 4,
       "part": 1,
       "anchor": "#ch04",
@@ -422,7 +530,21 @@
       },
       "storage": "private_library",
       "sourceAuditNotes": "正文40块（含图4资源块）、集中尾注16块。三处内联向右箭头各有两个 CSS 互斥兼容副本，仅保留每处一次呈现；已查看原图，保留图4图例、坐标、单位、点线位置及原实验图片，译出文字，不推测精确点值。保留英文实验刺激词及补词片段；作者对启动效应的历史陈述按原意翻译，未进行当代研究核验。内部链接和资源定位检查通过。三遍自检、独立审校未开始。",
-      "proofreadingPath": "proofreading/chapter-4.md"
+      "proofreadingPath": "proofreading/chapter-4.md",
+      "translationArchive": {
+        "location": "/my-book/thinking-fast-and-slow/translations/chapter-4.json",
+        "sha256": "7ac1fd379d948de5c9d4cba6962c5f32d9006efcbb60bf37eec6ce8ca4a1b25b",
+        "sizeBytes": 28241
+      },
+      "review": {
+        "report": "proofreading/chapter-4.md",
+        "date": "2026-12-12",
+        "revisionSha256": "4e092285758599e794549105ade17ef7f1ffc63ec488db4913eccd9fe85eeb3d",
+        "issuesResolved": 5,
+        "changedBlocks": 10,
+        "translatorNotes": 0,
+        "independentAIReviewer": "systems"
+      }
     },
     {
       "id": "chapter-5",
@@ -445,9 +567,9 @@
         "Ease, Mood, and Intuition",
         "Speaking of Cognitive Ease"
       ],
-      "status": "draft",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "approved",
       "number": 5,
       "part": 1,
       "anchor": "#ch05",
@@ -479,7 +601,21 @@
       },
       "storage": "private_library",
       "sourceAuditNotes": "正文76块（含图5资源块）、集中尾注25块、独立脚注1块。核对图5四个输入与四个输出、箭头方向、原图中文字；保留原版实验句的粗细对照、英文押韵格言、土耳其词语、股票代码、虚构人名和词语联想测试的原始刺激材料。独立答案脚注保留双向关联，不提前展示。内部链接、资源、来源ID对齐检查通过。作者对历史研究的论断按原意呈现，未核验当代复现。三遍自检与独立审校未开始。",
-      "proofreadingPath": "proofreading/chapter-5.md"
+      "proofreadingPath": "proofreading/chapter-5.md",
+      "translationArchive": {
+        "location": "/my-book/thinking-fast-and-slow/translations/chapter-5.json",
+        "sha256": "23083b6d9246868c77bfdd2ddc63bc4f54f516288521e325678c65385a0da96d",
+        "sizeBytes": 38421
+      },
+      "review": {
+        "report": "proofreading/chapter-5.md",
+        "date": "2026-12-12",
+        "revisionSha256": "9f867be46b5e5cdf940c12a733fb39ac63177e480d57f0f6737ec5f488e13279",
+        "issuesResolved": 6,
+        "changedBlocks": 15,
+        "translatorNotes": 0,
+        "independentAIReviewer": "systems"
+      }
     },
     {
       "id": "chapter-6",
@@ -497,9 +633,9 @@
         "Seeing Causes and Intentions",
         "Speaking of Norms and Causes"
       ],
-      "status": "draft",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "approved",
       "number": 6,
       "part": 1,
       "anchor": "#ch06",
@@ -529,7 +665,21 @@
       },
       "storage": "private_library",
       "sourceAuditNotes": "正文30块、集中尾注7块；无图像和表格。保留摩西/诺亚错觉的英文名字和语言线索、反常词、市场新闻标题、钱包记忆实验、常态理论与意图性因果归因。保留研究数字和历史论断的原始边界；自闭症、宗教信仰等原书表述不代表当代独立事实核验。保留作者明确指出两个系统为解释性模型的限定。内部链接和来源ID对齐检查通过；三遍自检与独立审校未开始。",
-      "proofreadingPath": "proofreading/chapter-6.md"
+      "proofreadingPath": "proofreading/chapter-6.md",
+      "translationArchive": {
+        "location": "/my-book/thinking-fast-and-slow/translations/chapter-6.json",
+        "sha256": "c0cd4fb3f463876fddfdabf7998367f6762c04e540d36e6c303e61ceb492b3a9",
+        "sizeBytes": 22434
+      },
+      "review": {
+        "report": "proofreading/chapter-6.md",
+        "date": "2026-12-12",
+        "revisionSha256": "6ce5b7d865ab10bb60e42a0e07d2ad350396a105c5d7f57b1cddcdcd2b1677f6",
+        "issuesResolved": 5,
+        "changedBlocks": 7,
+        "translatorNotes": 2,
+        "independentAIReviewer": "systems"
+      }
     },
     {
       "id": "chapter-7",
@@ -549,9 +699,9 @@
         "What You See Is All There Is (WYSIATI)",
         "Speaking of Jumping to Conclusions"
       ],
-      "status": "draft",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "approved",
       "number": 7,
       "part": 1,
       "anchor": "#ch07",
@@ -581,7 +731,21 @@
       },
       "storage": "private_library",
       "sourceAuditNotes": "正文47块（含图6）、集中尾注5块。已查看图6，保留B/13共同手写字形、英文bank原句及两义、图示原布局。保留双关、人物特征原排列、WYSIATI术语、独立判断的条件及法庭实验数字、框架效应90%/10%、基础概率例。内部链接、资源和来源ID对齐检查通过；历史研究未独立核验；三遍自检与独审未开始。",
-      "proofreadingPath": "proofreading/chapter-7.md"
+      "proofreadingPath": "proofreading/chapter-7.md",
+      "translationArchive": {
+        "location": "/my-book/thinking-fast-and-slow/translations/chapter-7.json",
+        "sha256": "2f0bd87a7f81f5cee83cea940de6345e3aad76482cc495ba11523ae8b2e290fb",
+        "sizeBytes": 27280
+      },
+      "review": {
+        "report": "proofreading/chapter-7.md",
+        "date": "2026-12-12",
+        "revisionSha256": "4f049228e35e213e5c5f2b51bb7068b2ffacd026ec3d5baef1dd0c9aaba6ab96",
+        "issuesResolved": 7,
+        "changedBlocks": 11,
+        "translatorNotes": 1,
+        "independentAIReviewer": "systems"
+      }
     },
     {
       "id": "chapter-8",
@@ -601,9 +765,9 @@
         "The Mental Shotgun",
         "Speaking of Judgment"
       ],
-      "status": "draft",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "approved",
       "number": 8,
       "part": 1,
       "anchor": "#ch08",
@@ -633,7 +797,21 @@
       },
       "storage": "private_library",
       "sourceAuditNotes": "正文51块（含图7、图8）、集中尾注10块。已目视核对原图，保留塔高、积木原分块及排列、线段原相对长度及方向；不增注实验答案。保留鸟类数量和支付意愿、强度匹配、朱莉阅读/GPA、英文押韵及隐喻判断的实验材料。区分从面孔产生的能力印象与实际能力，历史研究不作为当代政治预测。内部链接、资源及来源ID对齐检查通过；三遍自检与独审未开始。",
-      "proofreadingPath": "proofreading/chapter-8.md"
+      "proofreadingPath": "proofreading/chapter-8.md",
+      "translationArchive": {
+        "location": "/my-book/thinking-fast-and-slow/translations/chapter-8.json",
+        "sha256": "d330ac7fcf45f22596d30d9399eab7ec657bb9215b8c88430e0d4d209164ece7",
+        "sizeBytes": 22545
+      },
+      "review": {
+        "report": "proofreading/chapter-8.md",
+        "date": "2026-12-12",
+        "revisionSha256": "278ed8d4a218fd20953f40e05dd05dd4194dec3880540f9836adb9ec3b985660",
+        "issuesResolved": 5,
+        "changedBlocks": 9,
+        "translatorNotes": 0,
+        "independentAIReviewer": "judgment"
+      }
     },
     {
       "id": "chapter-9",
@@ -658,9 +836,9 @@
         "The Affect Heuristic",
         "Speaking of Substitution and Heuristics"
       ],
-      "status": "draft",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "approved",
       "number": 9,
       "part": 1,
       "anchor": "#ch09",
@@ -696,7 +874,21 @@
       },
       "storage": "private_library",
       "sourceAuditNotes": "表1的第三组问句原有左右位置与正文解释疑似矛盾；原样保留，审校待核。排除表格内部重复子段落，保留表格行列与表号。图9保留原始透视错觉图片；六条集中尾注按正文短语关联，五条独立脚注分别保留原文回链，同一译文复用。保留调查提问顺序、统计值0.66与英寸英尺区别。",
-      "proofreadingPath": "proofreading/chapter-9.md"
+      "proofreadingPath": "proofreading/chapter-9.md",
+      "translationArchive": {
+        "location": "/my-book/thinking-fast-and-slow/translations/chapter-9.json",
+        "sha256": "48d07e322ab5bacdbda026a6519a65e0e4a5328c9cc221e52b24035821dc7dd3",
+        "sizeBytes": 25797
+      },
+      "review": {
+        "report": "proofreading/chapter-9.md",
+        "date": "2026-12-12",
+        "revisionSha256": "93a525d43699f58c5d503959952ba716bc996433d5842114545be79b98a2cae6",
+        "issuesResolved": 6,
+        "changedBlocks": 8,
+        "translatorNotes": 1,
+        "independentAIReviewer": "judgment"
+      }
     },
     {
       "id": "part-2",
@@ -712,9 +904,9 @@
       "sections": [
         "部标题与下属章节顺序"
       ],
-      "status": "draft",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "approved",
       "part": 2,
       "chapterRange": [
         10,
@@ -741,7 +933,21 @@
       },
       "storage": "private_library",
       "sourceAuditNotes": "保留两处原始部标题及目录链接；空 partBody 和重复 HTML head 标题不计。",
-      "proofreadingPath": "proofreading/part-2.md"
+      "proofreadingPath": "proofreading/part-2.md",
+      "translationArchive": {
+        "location": "/my-book/thinking-fast-and-slow/translations/part-2.json",
+        "sha256": "ca2b1b25e0023dea95939d590ffa10b31e69051ee62e517cd98d61aee247af27",
+        "sizeBytes": 948
+      },
+      "review": {
+        "report": "proofreading/part-2.md",
+        "date": "2026-12-12",
+        "revisionSha256": "d1a9304cd13c718bb38d491cc124f5c09629661cf98f54835c58e0fc8e4bde57",
+        "issuesResolved": 0,
+        "changedBlocks": 0,
+        "translatorNotes": 0,
+        "independentAIReviewer": "wellbeing"
+      }
     },
     {
       "id": "chapter-10",
@@ -760,9 +966,9 @@
         "Cause and Chance",
         "Speaking of the Law of Small Numbers"
       ],
-      "status": "draft",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "approved",
       "number": 10,
       "part": 2,
       "anchor": "#ch10",
@@ -792,7 +998,21 @@
       },
       "storage": "private_library",
       "sourceAuditNotes": "保留原始抽样概率、调查数字、婴儿性别序列、学校规模统计和投资金额；六条尾注均关联正文，解释性注释已翻译。关于篮球热手现象的历史研究表述按原文保留，尚未核验后续研究。",
-      "proofreadingPath": "proofreading/chapter-10.md"
+      "proofreadingPath": "proofreading/chapter-10.md",
+      "translationArchive": {
+        "location": "/my-book/thinking-fast-and-slow/translations/chapter-10.json",
+        "sha256": "44e3cad8c8b864199f5a4f5ad78e7867fa7f1ace5c1a047b8b22d99a397092c4",
+        "sizeBytes": 29182
+      },
+      "review": {
+        "report": "proofreading/chapter-10.md",
+        "date": "2026-12-12",
+        "revisionSha256": "6486858f7dee498278721159780fc6aeb8566b0bcf4d44620208a053c136dcf4",
+        "issuesResolved": 6,
+        "changedBlocks": 13,
+        "translatorNotes": 0,
+        "independentAIReviewer": "judgment"
+      }
     },
     {
       "id": "chapter-11",
@@ -813,9 +1033,9 @@
         "Anchoring and the Two Systems",
         "Speaking of Anchors"
       ],
-      "status": "draft",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "approved",
       "number": 11,
       "part": 2,
       "anchor": "#ch11",
@@ -845,7 +1065,21 @@
       },
       "storage": "private_library",
       "sourceAuditNotes": "正文56块、集中尾注11块。无图像或表格；内部链接和来源ID对齐检查通过。保留转盘、红杉高度、锚定指数、房地产估值、捐款、法官实验和限购等原始数据及单位。温度实验中原文5°C（41°F）与后文40°F的表述差异保留并列为待核；甘地114岁与144岁分别保留。历史启动效应研究未作当代证据核验。三遍自检与独立审校未开始。",
-      "proofreadingPath": "proofreading/chapter-11.md"
+      "proofreadingPath": "proofreading/chapter-11.md",
+      "translationArchive": {
+        "location": "/my-book/thinking-fast-and-slow/translations/chapter-11.json",
+        "sha256": "769dcc32023a7d4351946673192ed5c188fc40845cfb4fd9fd17bb41d9fff28b",
+        "sizeBytes": 29315
+      },
+      "review": {
+        "report": "proofreading/chapter-11.md",
+        "date": "2026-12-12",
+        "revisionSha256": "aeff13256727dfa9a2d98813ff2032459272e2274d4423bc84a3025d5520ad7c",
+        "issuesResolved": 7,
+        "changedBlocks": 11,
+        "translatorNotes": 2,
+        "independentAIReviewer": "judgment"
+      }
     },
     {
       "id": "chapter-12",
@@ -862,9 +1096,9 @@
         "The Psychology of Availability",
         "Speaking of Availability"
       ],
-      "status": "draft",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "approved",
       "number": 12,
       "part": 2,
       "anchor": "#ch12",
@@ -894,7 +1128,21 @@
       },
       "storage": "private_library",
       "sourceAuditNotes": "正文51块（含四组列表的15条）、集中尾注13块；无图像或表格。保留两组英文刺激字母、6/12实例及3/8心脏风险行为等对照和实验顺序。区分实例数量、提取容易程度与流畅度；assertiveness 暂译敢于表达主张。原书历史研究与引用照原文，不作当代外部核验。内部链接和来源ID检查通过，未开始三遍自检或独立审校。",
-      "proofreadingPath": "proofreading/chapter-12.md"
+      "proofreadingPath": "proofreading/chapter-12.md",
+      "translationArchive": {
+        "location": "/my-book/thinking-fast-and-slow/translations/chapter-12.json",
+        "sha256": "60f92560b9d734d35f5629495f5a42287d8672f8ba644e631e551bab57cc419f",
+        "sizeBytes": 22904
+      },
+      "review": {
+        "report": "proofreading/chapter-12.md",
+        "date": "2026-12-12",
+        "revisionSha256": "cdc2d7a2264409da3a8ff9b70fabe5c59fb8bf764f6fbdab37936ae63d42e372",
+        "issuesResolved": 5,
+        "changedBlocks": 16,
+        "translatorNotes": 0,
+        "independentAIReviewer": "judgment"
+      }
     },
     {
       "id": "chapter-13",
@@ -912,9 +1160,9 @@
         "The Public and the Experts",
         "Speaking of Availability Cascades"
       ],
-      "status": "draft",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "approved",
       "number": 13,
       "part": 2,
       "anchor": "#ch13",
@@ -944,7 +1192,21 @@
       },
       "storage": "private_library",
       "sourceAuditNotes": "正文36块（含5项死因对照列表）、集中尾注7块，无图像或表格。原书历史统计、调查数字、风险倍数及公众、专家与作者立场分别保留，未作当代事实核验。原书死因第5项比率、尾注页码及成本与收益负相关表述与举例之间的疑点均原样保留并登记待核。统一情感启发式、可得性级联、概率忽视等工作译名。内部链接和来源ID检查通过；三遍自检及独立审校未开始。",
-      "proofreadingPath": "proofreading/chapter-13.md"
+      "proofreadingPath": "proofreading/chapter-13.md",
+      "translationArchive": {
+        "location": "/my-book/thinking-fast-and-slow/translations/chapter-13.json",
+        "sha256": "3c58699894897b8f78b3b2df4f64db964f4752d719668c97b35623a0a77b90c9",
+        "sizeBytes": 26314
+      },
+      "review": {
+        "report": "proofreading/chapter-13.md",
+        "date": "2026-12-12",
+        "revisionSha256": "b1d3167231a19af7c02a4b81c0752c07d49065c135efa10ff15f8adb73ca28b9",
+        "issuesResolved": 5,
+        "changedBlocks": 10,
+        "translatorNotes": 3,
+        "independentAIReviewer": "judgment"
+      }
     },
     {
       "id": "chapter-14",
@@ -963,9 +1225,9 @@
         "How to Discipline Intuition",
         "Speaking of Representativeness"
       ],
-      "status": "draft",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "approved",
       "number": 14,
       "part": 2,
       "anchor": "#ch14",
@@ -995,7 +1257,21 @@
       },
       "storage": "private_library",
       "sourceAuditNotes": "正文71块（含专业排序及原书列表）、集中尾注6块，无图像或表格。九个专业的原顺序、114名研究生、代表性和基础概率等条件完整保留。两段贝叶斯尾注归同一正文块；原书赔率算式存在疑似小数点/百分数混用，原式保留并登记待核，未擅自纠正。区分代表性、诊断性、先验/后验胜算和似然比。内部链接和来源ID对齐检查通过；未进行三遍自检或独立审校。",
-      "proofreadingPath": "proofreading/chapter-14.md"
+      "proofreadingPath": "proofreading/chapter-14.md",
+      "translationArchive": {
+        "location": "/my-book/thinking-fast-and-slow/translations/chapter-14.json",
+        "sha256": "60a0641d8c5bd2efd84313f1d13310939015f1d3d1e3c1bbeffba9e518467efa",
+        "sizeBytes": 26845
+      },
+      "review": {
+        "report": "proofreading/chapter-14.md",
+        "date": "2026-12-12",
+        "revisionSha256": "d3b77357e935f7ced4cea92acf075e303decf76265970e0d7fa41533eb0f3722",
+        "issuesResolved": 7,
+        "changedBlocks": 12,
+        "translatorNotes": 3,
+        "independentAIReviewer": "judgment"
+      }
     },
     {
       "id": "chapter-15",
@@ -1012,9 +1288,9 @@
         "Less Is More, Sometimes Even In Joint Evaluation",
         "Speaking of Less is More"
       ],
-      "status": "draft",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "approved",
       "number": 15,
       "part": 2,
       "anchor": "#ch15",
@@ -1044,7 +1320,21 @@
       },
       "storage": "private_library",
       "sourceAuditNotes": "正文77块（含餐具表格、原图ta01.jpg）、集中尾注4块。原图左右调查题已目视转录，保留原图、中文两栏文字及原始条件；表格保存结构化行列、空白格和A/B组数据。原图超过55岁与后文不足55岁分别保留并登记待核。保留概率加法公式、合取谬误、组间/组内实验、联合/单独评价与R/G序列。内部链接及来源ID检查通过；三遍自检与独立审校未开始。",
-      "proofreadingPath": "proofreading/chapter-15.md"
+      "proofreadingPath": "proofreading/chapter-15.md",
+      "translationArchive": {
+        "location": "/my-book/thinking-fast-and-slow/translations/chapter-15.json",
+        "sha256": "cb3ef3bc082e822651be6327b6fa76de09c1d7ed40359fd095644f2bbd2a7951",
+        "sizeBytes": 30252
+      },
+      "review": {
+        "report": "proofreading/chapter-15.md",
+        "date": "2026-12-12",
+        "revisionSha256": "787063bd1d4b2f651f78b8fb0f1de91ecd11c3e9b99d251a7383e79a5d42d4a3",
+        "issuesResolved": 5,
+        "changedBlocks": 11,
+        "translatorNotes": 1,
+        "independentAIReviewer": "judgment"
+      }
     },
     {
       "id": "chapter-16",
@@ -1063,9 +1353,9 @@
         "Can Psychology be Taught?",
         "Speaking of Causes and Statistics"
       ],
-      "status": "draft",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "approved",
       "number": 16,
       "part": 2,
       "anchor": "#ch16",
@@ -1095,7 +1385,21 @@
       },
       "storage": "private_library",
       "sourceAuditNotes": "正文50块（含两类基础概率列表）、集中尾注4块。保留出租车实验、耶鲁考试、助人实验原数据、贝叶斯算式及实验叙述顺序。区分统计性/因果性基础概率、刻板印象和责任分散，并保留作者在敏感社会情境中的道德限定。内部链接与来源ID对齐检查通过；历史研究按原书，未作当代核验；三遍自检及独立审校未开始。",
-      "proofreadingPath": "proofreading/chapter-16.md"
+      "proofreadingPath": "proofreading/chapter-16.md",
+      "translationArchive": {
+        "location": "/my-book/thinking-fast-and-slow/translations/chapter-16.json",
+        "sha256": "9dd9f85fdfe6ab1e9b02fb91bf0c01b3cf604464b77ed397445182faad534d0b",
+        "sizeBytes": 24160
+      },
+      "review": {
+        "report": "proofreading/chapter-16.md",
+        "date": "2026-12-12",
+        "revisionSha256": "32bba3cd1900209608804ae6308ea0266360f5695104bc73ab185555762a6cae",
+        "issuesResolved": 5,
+        "changedBlocks": 15,
+        "translatorNotes": 0,
+        "independentAIReviewer": "prediction"
+      }
     },
     {
       "id": "chapter-17",
@@ -1113,9 +1417,9 @@
         "Understanding Regression",
         "Speaking of Regression to Mediocrity"
       ],
-      "status": "draft",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "approved",
       "number": 17,
       "part": 2,
       "anchor": "#ch17",
@@ -1145,7 +1449,21 @@
       },
       "storage": "private_library",
       "sourceAuditNotes": "正文63块（含销售预测表和装饰分隔线）、集中尾注7块。已目视核对分隔线，无文字；原书表内各店销售额合计81百万美元与原合计61百万美元不符，原样保留并登记待核；原文体重与身高措辞、尾注v (1–r²)等疑点保留。区分均值回归与因果解释，保留高尔夫杆数、相关系数、标准分数及对照组，不将原作者构造的能量饮料例子当作医学建议。内部链接及来源ID检查通过；三遍自检与独立审校未开始。",
-      "proofreadingPath": "proofreading/chapter-17.md"
+      "proofreadingPath": "proofreading/chapter-17.md",
+      "translationArchive": {
+        "location": "/my-book/thinking-fast-and-slow/translations/chapter-17.json",
+        "sha256": "1a215477169b2fb4cf7b4d6393cdbca83cdf235c12189a8415d5a4d9e20c3fcc",
+        "sizeBytes": 28715
+      },
+      "review": {
+        "report": "proofreading/chapter-17.md",
+        "date": "2026-12-12",
+        "revisionSha256": "8f16f9ff1e9426aba6e6865313e47e11b37cd3a1ac7a1cf09a37bbf3c2705dcf",
+        "issuesResolved": 6,
+        "changedBlocks": 9,
+        "translatorNotes": 4,
+        "independentAIReviewer": "prediction"
+      }
     },
     {
       "id": "chapter-18",
@@ -1165,9 +1483,9 @@
         "A Two-Systems View of Regression",
         "Speaking of Intuitive Predictions"
       ],
-      "status": "draft",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "approved",
       "number": 18,
       "part": 2,
       "anchor": "#ch18",
@@ -1197,7 +1515,21 @@
       },
       "storage": "private_library",
       "sourceAuditNotes": "正文73块、集中尾注1块。保留GPA、百分位、四步修正方法、相关系数0.30及最小二乘准则，区分基准预测和直觉预测、预测效度与决策损失；原文第10块GDP疑似GPA笔误，译文标注原始拼写。保留四步方法中第3步、第4步的原始叙述；原书历史观点未作外部独立核验。内部链接及来源ID检查通过；三遍自检与独立审校未开始。",
-      "proofreadingPath": "proofreading/chapter-18.md"
+      "proofreadingPath": "proofreading/chapter-18.md",
+      "translationArchive": {
+        "location": "/my-book/thinking-fast-and-slow/translations/chapter-18.json",
+        "sha256": "e16294e02ce15f58075a1b11fbea49d6c0e41be3ba9e99a6eaf21b26943de5af",
+        "sizeBytes": 27038
+      },
+      "review": {
+        "report": "proofreading/chapter-18.md",
+        "date": "2026-12-12",
+        "revisionSha256": "14cc40d0611a656eff87cea117eab500a55441c34437996d10c1c63aa8e36d60",
+        "issuesResolved": 6,
+        "changedBlocks": 17,
+        "translatorNotes": 3,
+        "independentAIReviewer": "prediction"
+      }
     },
     {
       "id": "part-3",
@@ -1213,9 +1545,9 @@
       "sections": [
         "部标题与下属章节顺序"
       ],
-      "status": "draft",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "approved",
       "part": 3,
       "chapterRange": [
         19,
@@ -1242,7 +1574,21 @@
       },
       "storage": "private_library",
       "sourceAuditNotes": "保留两处部标题及回目录链接；无图表或尾注。",
-      "proofreadingPath": "proofreading/part-3.md"
+      "proofreadingPath": "proofreading/part-3.md",
+      "translationArchive": {
+        "location": "/my-book/thinking-fast-and-slow/translations/part-3.json",
+        "sha256": "a3a5456287e4f3cf7af7f2e4ac6b8cd247c9159298ea7f32726c571da30c375c",
+        "sizeBytes": 926
+      },
+      "review": {
+        "report": "proofreading/part-3.md",
+        "date": "2026-12-12",
+        "revisionSha256": "f38b4df34ded94d957f196aa9af400fc8025fec55f38cc84de81c0b590383f61",
+        "issuesResolved": 0,
+        "changedBlocks": 0,
+        "translatorNotes": 0,
+        "independentAIReviewer": "wellbeing"
+      }
     },
     {
       "id": "chapter-19",
@@ -1260,9 +1606,9 @@
         "Recipes for Success",
         "Speaking of Hindsight"
       ],
-      "status": "draft",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "approved",
       "number": 19,
       "part": 3,
       "anchor": "#ch19",
@@ -1292,7 +1638,21 @@
       },
       "storage": "private_library",
       "sourceAuditNotes": "正文42块、集中尾注18块。原件第二条尾注只有定位短语和标点，照录；相关系数0.30、胜算1:1与3:2、60%及10个百分点、调查比例24%与56%等保留原始数据。作者关于相关系数的概念表述按原文翻译，数学适用边界待核。区分后见之明偏差、结果偏差、光环效应和均值回归；历史商业案例与研究按原作者陈述，不作当代事实核验。",
-      "proofreadingPath": "proofreading/chapter-19.md"
+      "proofreadingPath": "proofreading/chapter-19.md",
+      "translationArchive": {
+        "location": "/my-book/thinking-fast-and-slow/translations/chapter-19.json",
+        "sha256": "078a38d7ae7d8a97156f0f85f28abd589670fb78d020b3f7992194aa368fea5d",
+        "sizeBytes": 30934
+      },
+      "review": {
+        "report": "proofreading/chapter-19.md",
+        "date": "2026-12-12",
+        "revisionSha256": "bcd8a00898b567eef3111a61872db1881ad7c61e816de1a78d4a7618e3a2c23a",
+        "issuesResolved": 5,
+        "changedBlocks": 12,
+        "translatorNotes": 1,
+        "independentAIReviewer": "prediction"
+      }
     },
     {
       "id": "chapter-20",
@@ -1313,9 +1673,9 @@
         "It is Not the Experts’ Fault—The World is Difficult",
         "Speaking of Illusory Skill"
       ],
-      "status": "draft",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "approved",
       "number": 20,
       "part": 3,
       "anchor": "#ch20",
@@ -1345,7 +1705,21 @@
       },
       "storage": "private_library",
       "sourceAuditNotes": "正文56块、集中尾注8块；无图表。保留军官候选人测试步骤和预测效度、选股研究的1万账户/近16.3万笔交易/3.2个百分点、约25人8年28个相关系数均值0.01、泰特洛克284人及8万余项预测。区分个体技能、预测效度和主观信心；历史研究结论按作者陈述，未作当代投资/历史事实核验。作者有关历史人物出生概率的反事实论述按原文保存；原注书目卷期及年份可能不一致，保留原样待核。",
-      "proofreadingPath": "proofreading/chapter-20.md"
+      "proofreadingPath": "proofreading/chapter-20.md",
+      "translationArchive": {
+        "location": "/my-book/thinking-fast-and-slow/translations/chapter-20.json",
+        "sha256": "18427d953b86fcfd6fbb67b149e9e2edaf0784ea01ae6c42edfe93928a65fbc1",
+        "sizeBytes": 34490
+      },
+      "review": {
+        "report": "proofreading/chapter-20.md",
+        "date": "2026-12-12",
+        "revisionSha256": "af189aa3272699c21c1304063a558e60db2ad8c8089b82be573e1366a33d5cfb",
+        "issuesResolved": 6,
+        "changedBlocks": 13,
+        "translatorNotes": 0,
+        "independentAIReviewer": "prediction"
+      }
     },
     {
       "id": "chapter-21",
@@ -1364,9 +1738,9 @@
         "Do It Yourself",
         "Speaking of Judges vs. Formulas"
       ],
-      "status": "draft",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "approved",
       "number": 21,
       "part": 3,
       "anchor": "#ch21",
@@ -1396,7 +1770,21 @@
       },
       "storage": "private_library",
       "sourceAuditNotes": "正文47块、集中尾注12块。保留临床/统计预测比较的研究样本与约60%的结果、葡萄酒预测三变量与相关系数、放射科20%不一致、等权重和多元回归的适用说明、阿普加评分、结构化面试的固定顺序及最终权重；书中历史医疗和投资论述按作者陈述，不当作现行临床或投资建议，不进行外部事实核验。",
-      "proofreadingPath": "proofreading/chapter-21.md"
+      "proofreadingPath": "proofreading/chapter-21.md",
+      "translationArchive": {
+        "location": "/my-book/thinking-fast-and-slow/translations/chapter-21.json",
+        "sha256": "3fea2dbfdf4284085db63e8db59a05dfabebe4965abbffed89f32edbaf6dee12",
+        "sizeBytes": 31870
+      },
+      "review": {
+        "report": "proofreading/chapter-21.md",
+        "date": "2026-12-12",
+        "revisionSha256": "bd108b9830d063ced329dfacccb9c815779c511c04d0579437e631576d54a1a2",
+        "issuesResolved": 6,
+        "changedBlocks": 17,
+        "translatorNotes": 0,
+        "independentAIReviewer": "prediction"
+      }
     },
     {
       "id": "chapter-22",
@@ -1418,9 +1806,9 @@
         "Evaluating Validity",
         "Speaking of Expert Intuition"
       ],
-      "status": "draft",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "approved",
       "number": 22,
       "part": 3,
       "anchor": "#ch22",
@@ -1450,7 +1838,21 @@
       },
       "storage": "private_library",
       "sourceAuditNotes": "正文53块、集中尾注7块。保留RPD模型、技能获得的两个基本条件、1万小时练习的原书历史论述、反馈速度与质量、专业技能的任务特异性及两位作者的分歧。第20—24块所涉英文拟词诗歌保留原文及分行，因为该例意在展示对未曾见过的英文词语的识别和发音；非漏译。原书经验案例与历史研究未作外部事实核验。",
-      "proofreadingPath": "proofreading/chapter-22.md"
+      "proofreadingPath": "proofreading/chapter-22.md",
+      "translationArchive": {
+        "location": "/my-book/thinking-fast-and-slow/translations/chapter-22.json",
+        "sha256": "ffbfb67feb432fcdc0cf0cfd709476c0844dbb8e80cca38c122840a5250fcae7",
+        "sizeBytes": 30832
+      },
+      "review": {
+        "report": "proofreading/chapter-22.md",
+        "date": "2026-12-12",
+        "revisionSha256": "61070f18b8076c551afbf851f68bbe460f7a90a6721fdc8f8462d458e044eaf3",
+        "issuesResolved": 6,
+        "changedBlocks": 11,
+        "translatorNotes": 0,
+        "independentAIReviewer": "prediction"
+      }
     },
     {
       "id": "chapter-23",
@@ -1471,9 +1873,9 @@
         "Failing a Test",
         "Speaking of the Outside View"
       ],
-      "status": "draft",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "approved",
       "number": 23,
       "part": 3,
       "anchor": "#ch23",
@@ -1503,7 +1905,21 @@
       },
       "storage": "private_library",
       "sourceAuditNotes": "正文53块（含三组列表）、集中尾注10块。保留课程开发的40%失败率、7–10年完成时间与实际八年，苏格兰议会预算变化、铁路需求预测和厨房改造金额，以及参考类别预测的三步方法。区分内部/外部视角、局内/局外人视角、基准预测和沉没成本谬误；原书文献作者拼写和卷期按原样保留，未外部核验。",
-      "proofreadingPath": "proofreading/chapter-23.md"
+      "proofreadingPath": "proofreading/chapter-23.md",
+      "translationArchive": {
+        "location": "/my-book/thinking-fast-and-slow/translations/chapter-23.json",
+        "sha256": "e16ff611a9a6bbf77451d5278f90c1b3a1774691d627b7c10663cb5872ab85c4",
+        "sizeBytes": 26920
+      },
+      "review": {
+        "report": "proofreading/chapter-23.md",
+        "date": "2026-12-12",
+        "revisionSha256": "da1a444c72d744b110e717b795cc3816a8e1b77b64e0ad5b2d1519752275c671",
+        "issuesResolved": 4,
+        "changedBlocks": 10,
+        "translatorNotes": 0,
+        "independentAIReviewer": "prospects"
+      }
     },
     {
       "id": "chapter-24",
@@ -1524,9 +1940,9 @@
         "The Premortem: A Partial Remedy",
         "Speaking of Optimism"
       ],
-      "status": "draft",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "approved",
       "number": 24,
       "part": 3,
       "anchor": "#ch24",
@@ -1556,7 +1972,21 @@
       },
       "storage": "private_library",
       "sourceAuditNotes": "正文49块、集中尾注19块。保留创业者调查、发明项目411/5、CFO预测11,600项及80%置信区间和67%意外率等数据，完整保留事前验尸分析的流程与5—10分钟时限。历史创业存活率、医学及投资研究结果按原书时间背景呈现，不作当代事实核验或个体建议。原文书目卷期/拼写可能存在疑点，保留原样供复查。",
-      "proofreadingPath": "proofreading/chapter-24.md"
+      "proofreadingPath": "proofreading/chapter-24.md",
+      "translationArchive": {
+        "location": "/my-book/thinking-fast-and-slow/translations/chapter-24.json",
+        "sha256": "533d16d879f0a2945de4d4e6e61226cecd1946d1dcfef19faa7b7a3438bf1b6d",
+        "sizeBytes": 33436
+      },
+      "review": {
+        "report": "proofreading/chapter-24.md",
+        "date": "2026-12-12",
+        "revisionSha256": "d5f9cb2a649c3f2da466fe90d6239591634a9c307d94244bc2908d13cf6023bf",
+        "issuesResolved": 8,
+        "changedBlocks": 9,
+        "translatorNotes": 1,
+        "independentAIReviewer": "prospects"
+      }
     },
     {
       "id": "part-4",
@@ -1572,9 +2002,9 @@
       "sections": [
         "部标题与下属章节顺序"
       ],
-      "status": "draft",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "approved",
       "part": 4,
       "chapterRange": [
         25,
@@ -1601,7 +2031,21 @@
       },
       "storage": "private_library",
       "sourceAuditNotes": "两处部标题及回目录链接保留；无图表或尾注。",
-      "proofreadingPath": "proofreading/part-4.md"
+      "proofreadingPath": "proofreading/part-4.md",
+      "translationArchive": {
+        "location": "/my-book/thinking-fast-and-slow/translations/part-4.json",
+        "sha256": "616ca62a2023a227f2ac0eb70675cfba77fa5442c719021c023fca714bf5fcec",
+        "sizeBytes": 920
+      },
+      "review": {
+        "report": "proofreading/part-4.md",
+        "date": "2026-12-12",
+        "revisionSha256": "d9076121ef808f77ae7244e371c7adb711e89b058dedcc5f4c02d699f1b58871",
+        "issuesResolved": 0,
+        "changedBlocks": 0,
+        "translatorNotes": 0,
+        "independentAIReviewer": "wellbeing"
+      }
     },
     {
       "id": "chapter-25",
@@ -1618,9 +2062,9 @@
         "Bernoulli’s Error",
         "Speaking of Bernoulli’s Errors"
       ],
-      "status": "draft",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "approved",
       "number": 25,
       "part": 4,
       "anchor": "#ch25",
@@ -1650,7 +2094,21 @@
       },
       "storage": "private_library",
       "sourceAuditNotes": "目视核对两处原图，逐项译录财富/效用表、赌局选项与算式；保留图像位置及表3标题。区分期望值、期望效用与参照点；原文历史研究按作者陈述，未进行外部事实核验。",
-      "proofreadingPath": "proofreading/chapter-25.md"
+      "proofreadingPath": "proofreading/chapter-25.md",
+      "translationArchive": {
+        "location": "/my-book/thinking-fast-and-slow/translations/chapter-25.json",
+        "sha256": "a7aecc4bfdb5e378a36aec8acf08f58d78adcd70584ca99bbc8b3bbf13c4d051",
+        "sizeBytes": 25146
+      },
+      "review": {
+        "report": "proofreading/chapter-25.md",
+        "date": "2026-12-12",
+        "revisionSha256": "4388a91b105d999b3e42832170fb378ba3435bc519a33b9fb4fb2abf2c190f18",
+        "issuesResolved": 5,
+        "changedBlocks": 9,
+        "translatorNotes": 0,
+        "independentAIReviewer": "prospects"
+      }
     },
     {
       "id": "chapter-26",
@@ -1668,9 +2126,9 @@
         "Blind Spots of Prospect Theory",
         "Speaking of Prospect Theory"
       ],
-      "status": "draft",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "approved",
       "number": 26,
       "part": 4,
       "anchor": "#ch26",
@@ -1700,7 +2158,21 @@
       },
       "storage": "private_library",
       "sourceAuditNotes": "正文76块，集中尾注8块；目视核对图10并译录轴标签、金额和曲线特征。保留全部七个问题、概率与金额，区分风险寻求、损失厌恶、敏感性递减、失望与后悔；原注末条刊年1966照录待核。历史研究与数学论证按原书陈述，未作外部事实核验。",
-      "proofreadingPath": "proofreading/chapter-26.md"
+      "proofreadingPath": "proofreading/chapter-26.md",
+      "translationArchive": {
+        "location": "/my-book/thinking-fast-and-slow/translations/chapter-26.json",
+        "sha256": "395a538f67b87427912a926d3e47e37ea56f954b125a698c6f9f49d021333b4c",
+        "sizeBytes": 30829
+      },
+      "review": {
+        "report": "proofreading/chapter-26.md",
+        "date": "2026-12-12",
+        "revisionSha256": "abd5133aa4838ef4463c4bbabe2118fbe565daef18a917dda51ee91b824f6dae",
+        "issuesResolved": 5,
+        "changedBlocks": 9,
+        "translatorNotes": 0,
+        "independentAIReviewer": "prospects"
+      }
     },
     {
       "id": "chapter-27",
@@ -1718,9 +2190,9 @@
         "Thinking Like a Trader",
         "Speaking of the Endowment Effect"
       ],
-      "status": "draft",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "approved",
       "number": 27,
       "part": 4,
       "anchor": "#ch27",
@@ -1750,7 +2222,21 @@
       },
       "storage": "private_library",
       "sourceAuditNotes": "图11已目视核对，保留三条曲线、A/B/1和轴单位；估值表7.12/3.12/2.87美元全部保留。区分禀赋效应、为使用持有及为交换持有、收入效应与现状偏差；保留实验对照、交易数据及学派争议。末条尾注双重否定照录提示待核；历史研究未作外部事实核验。",
-      "proofreadingPath": "proofreading/chapter-27.md"
+      "proofreadingPath": "proofreading/chapter-27.md",
+      "translationArchive": {
+        "location": "/my-book/thinking-fast-and-slow/translations/chapter-27.json",
+        "sha256": "b8dc9a5ad0e07b9b5a68c91c35e1ce6a1da7efe01f0b747bba7df76b064eaacb",
+        "sizeBytes": 34777
+      },
+      "review": {
+        "report": "proofreading/chapter-27.md",
+        "date": "2026-12-12",
+        "revisionSha256": "9e483684800efb4959a0fbefd33108de3c948b4f9f6dcec2d3243990f65ba9e8",
+        "issuesResolved": 5,
+        "changedBlocks": 8,
+        "translatorNotes": 1,
+        "independentAIReviewer": "prospects"
+      }
     },
     {
       "id": "chapter-28",
@@ -1770,9 +2256,9 @@
         "Loss Aversion in the Law",
         "Speaking of Losses"
       ],
-      "status": "draft",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "approved",
       "number": 28,
       "part": 4,
       "anchor": "#ch28",
@@ -1802,7 +2288,21 @@
       },
       "storage": "private_library",
       "sourceAuditNotes": "图12刺激图片已目视核对，无文字标签；保留杏仁核研究时间、戈特曼5:1、高尔夫推杆样本及公平调查数据。保留出租车研究受到质疑的尾注。原书有关生物学、法律与公平的论述按作者陈述，未作外部事实核验。",
-      "proofreadingPath": "proofreading/chapter-28.md"
+      "proofreadingPath": "proofreading/chapter-28.md",
+      "translationArchive": {
+        "location": "/my-book/thinking-fast-and-slow/translations/chapter-28.json",
+        "sha256": "1aff95520cbf944f6ee4036b4271ab55f9237314f840ae248d8992a6a1de2d58",
+        "sizeBytes": 29482
+      },
+      "review": {
+        "report": "proofreading/chapter-28.md",
+        "date": "2026-12-12",
+        "revisionSha256": "4e50b6783106c8d5ebe2732193e1ac1b593c83c0e0d2823c99ce14eeaf8a2347",
+        "issuesResolved": 6,
+        "changedBlocks": 10,
+        "translatorNotes": 0,
+        "independentAIReviewer": "prospects"
+      }
     },
     {
       "id": "chapter-29",
@@ -1823,9 +2323,9 @@
         "Gambling in the Shadow of the Law",
         "Speaking of the Fourfold Pattern"
       ],
-      "status": "draft",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "approved",
       "number": 29,
       "part": 4,
       "anchor": "#ch29",
@@ -1855,7 +2355,21 @@
       },
       "storage": "private_library",
       "sourceAuditNotes": "目视核对箭头、表4及图13，表格13组概率/权重全部照录，四格各四行文字逐项对应。内联箭头兼容双资源保留源HTML，译文按逻辑箭头显示一次。保留阿莱问题、问卷、诉讼示例和相关数字；第55块原文table 13与图13称谓不一致，标记待核。历史研究按原书陈述。",
-      "proofreadingPath": "proofreading/chapter-29.md"
+      "proofreadingPath": "proofreading/chapter-29.md",
+      "translationArchive": {
+        "location": "/my-book/thinking-fast-and-slow/translations/chapter-29.json",
+        "sha256": "fb5c68ef496f18e23edd38bf1c88615b99c214b888423d45b7f30768ba173ef3",
+        "sizeBytes": 32607
+      },
+      "review": {
+        "report": "proofreading/chapter-29.md",
+        "date": "2026-12-12",
+        "revisionSha256": "1f674d3dc0726cdaa9df7a10c496236161ba6e891536b414724460eaf920a58e",
+        "issuesResolved": 7,
+        "changedBlocks": 14,
+        "translatorNotes": 1,
+        "independentAIReviewer": "prospects"
+      }
     },
     {
       "id": "chapter-30",
@@ -1875,9 +2389,9 @@
         "Decisions from Global Impressions",
         "Speaking of Rare Events"
       ],
-      "status": "draft",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "approved",
       "number": 30,
       "part": 4,
       "anchor": "#ch30",
@@ -1907,7 +2421,21 @@
       },
       "storage": "private_library",
       "sourceAuditNotes": "对应英文源块72块（含章名、小节标题）与集中尾注12块，来源及草稿ID集合一致；正文无图、无表。保留公交车爆炸事件、球赛240%概率总和、频数与概率不同表达、司法评估、描述与经验选项等数据；结构覆盖已核，数值/术语仍待三遍自检及独立语义审校。",
-      "proofreadingPath": "proofreading/chapter-30.md"
+      "proofreadingPath": "proofreading/chapter-30.md",
+      "translationArchive": {
+        "location": "/my-book/thinking-fast-and-slow/translations/chapter-30.json",
+        "sha256": "07efeaec44f2f77c0a51106f53d9d23aa455c31b262c7365812436fc312bbfd5",
+        "sizeBytes": 35623
+      },
+      "review": {
+        "report": "proofreading/chapter-30.md",
+        "date": "2026-12-12",
+        "revisionSha256": "b5eac4fa67c6efaa101751e859970bec80f5beeb0e15d8a2e5b65e33b534f7c2",
+        "issuesResolved": 6,
+        "changedBlocks": 10,
+        "translatorNotes": 1,
+        "independentAIReviewer": "choices"
+      }
     },
     {
       "id": "chapter-31",
@@ -1926,9 +2454,9 @@
         "Risk Policies",
         "Speaking of Risk Policies"
       ],
-      "status": "draft",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "approved",
       "number": 31,
       "part": 4,
       "anchor": "#ch31",
@@ -1958,7 +2486,21 @@
       },
       "storage": "private_library",
       "sourceAuditNotes": "正文48块、集中尾注2块，已对齐所有来源ID并按序翻译。第27块含图片ta03.jpg，目视检查6行抛硬币方案、概率和期望值，并在对应中文稿中转录为中文表格。原尾注短语“inferior option BC”与正文“BC优于AD”疑似不一致，待独审复核。数据、术语与逻辑尚未经过三遍自检和独立审校。",
-      "proofreadingPath": "proofreading/chapter-31.md"
+      "proofreadingPath": "proofreading/chapter-31.md",
+      "translationArchive": {
+        "location": "/my-book/thinking-fast-and-slow/translations/chapter-31.json",
+        "sha256": "c5bacdb6b0bb9298e7db14ec22ddf6cc751bc871344c2d5cac1c9dfbec91d707",
+        "sizeBytes": 21116
+      },
+      "review": {
+        "report": "proofreading/chapter-31.md",
+        "date": "2026-12-12",
+        "revisionSha256": "4ae65d10a47791a73361f2cf66d07eadb6399044dc75acf580e25f582fbdb842",
+        "issuesResolved": 5,
+        "changedBlocks": 5,
+        "translatorNotes": 1,
+        "independentAIReviewer": "choices"
+      }
     },
     {
       "id": "chapter-32",
@@ -1977,9 +2519,9 @@
         "Responsibility",
         "Speaking of Keeping Score"
       ],
-      "status": "draft",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "approved",
       "number": 32,
       "part": 4,
       "anchor": "#ch32",
@@ -2009,7 +2551,21 @@
       },
       "storage": "private_library",
       "sourceAuditNotes": "正文55块、集中尾注18块，来源和草稿ID集合一致。章内无图表。核对处置效应、沉没成本、责任及后悔案例中的核心数字；第三遍自检与独立审校仍未开始。尾注“Toward a Positive Theory of Consumer Choice”书目记录中的卷期39(1980):36–90疑似有误，严格照录源并待核。",
-      "proofreadingPath": "proofreading/chapter-32.md"
+      "proofreadingPath": "proofreading/chapter-32.md",
+      "translationArchive": {
+        "location": "/my-book/thinking-fast-and-slow/translations/chapter-32.json",
+        "sha256": "a2a1289bf442cf868e81b02f74bead729e26f4d1b474200795201be2ae6c2170",
+        "sizeBytes": 35097
+      },
+      "review": {
+        "report": "proofreading/chapter-32.md",
+        "date": "2026-12-12",
+        "revisionSha256": "4fc7b94c678b46557b3e8eff8ccd004817361f62a9d5e01e3e7732c574cea671",
+        "issuesResolved": 7,
+        "changedBlocks": 9,
+        "translatorNotes": 2,
+        "independentAIReviewer": "choices"
+      }
     },
     {
       "id": "chapter-33",
@@ -2028,9 +2584,9 @@
         "Unjust Reversals",
         "Speaking of Reversals"
       ],
-      "status": "draft",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "approved",
       "number": 33,
       "part": 4,
       "anchor": "#ch33",
@@ -2060,7 +2616,21 @@
       },
       "storage": "private_library",
       "sourceAuditNotes": "正文70块、集中尾注10块，来源与译文ID对齐。原生HTML含1个音乐词典表格，11个有文字的单元格均单独对应译文块；正式合稿时需恢复表格的两列对照关系。法律罚款数据属于原书历史语境，未经当下法规核实。尚未三遍自检及独立审校。",
-      "proofreadingPath": "proofreading/chapter-33.md"
+      "proofreadingPath": "proofreading/chapter-33.md",
+      "translationArchive": {
+        "location": "/my-book/thinking-fast-and-slow/translations/chapter-33.json",
+        "sha256": "cccd39052d643d308bee33bef811a6c68b1330c338008ebd23137b318e07c07c",
+        "sizeBytes": 27756
+      },
+      "review": {
+        "report": "proofreading/chapter-33.md",
+        "date": "2026-12-12",
+        "revisionSha256": "8161d4cb8422f171af1f575c64a79a9e74db7a01ff1d384b59b5f887d905afdf",
+        "issuesResolved": 7,
+        "changedBlocks": 10,
+        "translatorNotes": 0,
+        "independentAIReviewer": "choices"
+      }
     },
     {
       "id": "chapter-34",
@@ -2079,9 +2649,9 @@
         "Good Frames",
         "Speaking of Frames and Reality"
       ],
-      "status": "draft",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "approved",
       "number": 34,
       "part": 4,
       "anchor": "#ch34",
@@ -2111,7 +2681,21 @@
       },
       "storage": "private_library",
       "sourceAuditNotes": "正文79块（含图14一处）及集中尾注7块，共86块。图14 OEBPS/375.jpg 已目视检查，原图中“RECEIVE £50”“KEEP £20”“LOSE £30”与两侧轮盘译文对应。原文第65块措辞“reduced mpg”与每加仑英里数从30增至40的数字不一致，中文按实际数字表述为“提高”，待审校核。2003年器官捐献数据及2013年汽车标签内容仅按原书历史叙述，未做现况核验。",
-      "proofreadingPath": "proofreading/chapter-34.md"
+      "proofreadingPath": "proofreading/chapter-34.md",
+      "translationArchive": {
+        "location": "/my-book/thinking-fast-and-slow/translations/chapter-34.json",
+        "sha256": "facf4878d722eb4952f8fe331600a6708d89f697cd8b830a81775d5f1bcda3d7",
+        "sizeBytes": 32822
+      },
+      "review": {
+        "report": "proofreading/chapter-34.md",
+        "date": "2026-12-12",
+        "revisionSha256": "2fd027de3b3d12bcbf9c64e288d2470ebb969c7bdec6bbb0ed765647e921a70a",
+        "issuesResolved": 6,
+        "changedBlocks": 5,
+        "translatorNotes": 1,
+        "independentAIReviewer": "choices"
+      }
     },
     {
       "id": "part-5",
@@ -2127,9 +2711,9 @@
       "sections": [
         "部标题与下属章节顺序"
       ],
-      "status": "draft",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "approved",
       "part": 5,
       "chapterRange": [
         35,
@@ -2156,7 +2740,21 @@
       },
       "storage": "private_library",
       "sourceAuditNotes": "实际EPUB仅含两个h2：Part 5 / Two Selves。二者已分别翻译为“第五部分”“两个自我”，partBody为空，不应自行编写正文。",
-      "proofreadingPath": "proofreading/part-5.md"
+      "proofreadingPath": "proofreading/part-5.md",
+      "translationArchive": {
+        "location": "/my-book/thinking-fast-and-slow/translations/part-5.json",
+        "sha256": "4f1b03a341a3425e41997510a5081b052c636d7d09bcd73f2bdbd3af978b80f3",
+        "sizeBytes": 930
+      },
+      "review": {
+        "report": "proofreading/part-5.md",
+        "date": "2026-12-12",
+        "revisionSha256": "da871446b7696bf09720e7e55e903257bd305a17e47cc823325165be3f50f4bc",
+        "issuesResolved": 0,
+        "changedBlocks": 0,
+        "translatorNotes": 0,
+        "independentAIReviewer": "wellbeing"
+      }
     },
     {
       "id": "chapter-35",
@@ -2176,9 +2774,9 @@
         "Biology vs. Rationality",
         "Speaking of Two Selves"
       ],
-      "status": "draft",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "approved",
       "number": 35,
       "part": 5,
       "anchor": "#ch35",
@@ -2208,7 +2806,21 @@
       },
       "storage": "private_library",
       "sourceAuditNotes": "正文41块、集中尾注7块，来源及草稿ID集合和顺序一致。图15 OEBPS/389.jpg 目视核对患者A/B的疼痛曲线、时长及末端变化；保留结肠镜实验、冷热水试验、峰终定律、持续时间忽略等研究数据。数值和语义尚需三遍自检与独立审校。",
-      "proofreadingPath": "proofreading/chapter-35.md"
+      "proofreadingPath": "proofreading/chapter-35.md",
+      "translationArchive": {
+        "location": "/my-book/thinking-fast-and-slow/translations/chapter-35.json",
+        "sha256": "09c0ea160e65ba2ce03bc9bb715682ed7c161caad5467f62a79e804b47db5591",
+        "sizeBytes": 23739
+      },
+      "review": {
+        "report": "proofreading/chapter-35.md",
+        "date": "2026-12-12",
+        "revisionSha256": "09e7cc222c67d3fcc7e19643d9b263d32e900c100964038b2364a12e372df688",
+        "issuesResolved": 7,
+        "changedBlocks": 11,
+        "translatorNotes": 1,
+        "independentAIReviewer": "choices"
+      }
     },
     {
       "id": "chapter-36",
@@ -2225,9 +2837,9 @@
         "Amnesic Vacations",
         "Speaking of Life as a Story"
       ],
-      "status": "draft",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "approved",
       "number": 36,
       "part": 5,
       "anchor": "#ch36",
@@ -2257,7 +2869,21 @@
       },
       "storage": "private_library",
       "sourceAuditNotes": "正文26块、集中尾注2块，无图像或表格；来源与草稿ID集合顺序一致。核对《茶花女》结尾、珍的寿命30/60年与增加5年（被试间与被试内）的实验条件、无记忆假期思想实验。研究结论与作者私人观察须分开；尚未经过三遍自检及独立审校。",
-      "proofreadingPath": "proofreading/chapter-36.md"
+      "proofreadingPath": "proofreading/chapter-36.md",
+      "translationArchive": {
+        "location": "/my-book/thinking-fast-and-slow/translations/chapter-36.json",
+        "sha256": "dce1b0966edce6a24b694aecf269557f60dd6540dd3d4288432f915c0cdcc9c0",
+        "sizeBytes": 14267
+      },
+      "review": {
+        "report": "proofreading/chapter-36.md",
+        "date": "2026-12-12",
+        "revisionSha256": "7f6f531bd46f44d487662c6f73bb68f1a669ae227d6a4feb4677c9643631c5ee",
+        "issuesResolved": 4,
+        "changedBlocks": 6,
+        "translatorNotes": 0,
+        "independentAIReviewer": "choices"
+      }
     },
     {
       "id": "chapter-37",
@@ -2274,9 +2900,9 @@
         "Experienced Well-Being",
         "Speaking of Experienced Well-Being"
       ],
-      "status": "draft",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "approved",
       "number": 37,
       "part": 5,
       "anchor": "#ch37",
@@ -2306,7 +2932,21 @@
       },
       "storage": "private_library",
       "sourceAuditNotes": "正文33块、集中尾注12块，无图像表格；来源及草稿ID集合顺序一致。保留日重建法、U指数、美国和法丹情绪比例、U指数分类及盖洛普45万样本；文中年家庭收入75000美元饱和水平为2010年前后研究的历史陈述，非当下有效标准，待三遍自检与独立审校。",
-      "proofreadingPath": "proofreading/chapter-37.md"
+      "proofreadingPath": "proofreading/chapter-37.md",
+      "translationArchive": {
+        "location": "/my-book/thinking-fast-and-slow/translations/chapter-37.json",
+        "sha256": "f9ce103abd53a2f3d4c39e3290a5aacb5bb36606e275f1aabbbf7dfc98820943",
+        "sizeBytes": 22813
+      },
+      "review": {
+        "report": "proofreading/chapter-37.md",
+        "date": "2026-12-12",
+        "revisionSha256": "56e6db20c1744ff104fd406027f9b232410814256518915ae48fa5c0359a0366",
+        "issuesResolved": 7,
+        "changedBlocks": 7,
+        "translatorNotes": 0,
+        "independentAIReviewer": "wellbeing"
+      }
     },
     {
       "id": "chapter-38",
@@ -2324,9 +2964,9 @@
         "Time and Time Again",
         "Speaking of Thinking About Life"
       ],
-      "status": "draft",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "approved",
       "number": 38,
       "part": 5,
       "anchor": "#ch38",
@@ -2356,7 +2996,21 @@
       },
       "storage": "private_library",
       "sourceAuditNotes": "正文45块（含图16 OEBPS/408.jpg 的一处独立图片块）与集中尾注16块，来源/草稿ID集合及顺序一致。图16已目视核对结婚前后年份、生活满意度纵轴及折线变化并翻译图中文字。原书对婚姻曲线的解释是一种判断启发式假说，不能误写成婚姻必然改变日常幸福。医学实验、年龄与金额均待三遍自检及独立审校。",
-      "proofreadingPath": "proofreading/chapter-38.md"
+      "proofreadingPath": "proofreading/chapter-38.md",
+      "translationArchive": {
+        "location": "/my-book/thinking-fast-and-slow/translations/chapter-38.json",
+        "sha256": "4c8ced0ea52b794c9199bd22e28921c9d7c38cb34254942c4d13a688cba0a4bd",
+        "sizeBytes": 32196
+      },
+      "review": {
+        "report": "proofreading/chapter-38.md",
+        "date": "2026-12-12",
+        "revisionSha256": "0ef495c78a6815a1250b2741aa20936d8b6932b708399a1ae2647d0bcc3a98fc",
+        "issuesResolved": 9,
+        "changedBlocks": 9,
+        "translatorNotes": 1,
+        "independentAIReviewer": "wellbeing"
+      }
     },
     {
       "id": "conclusions",
@@ -2374,9 +3028,9 @@
         "Econs and Humans",
         "Two Systems"
       ],
-      "status": "draft",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "approved",
       "endnotes": {
         "file": "OEBPS/9781429969352_not01.xhtml",
         "group": "Conclusions"
@@ -2402,7 +3056,21 @@
       },
       "storage": "private_library",
       "sourceAuditNotes": "结语正文33块、集中尾注6块，来源及译文ID集合顺序一致，无图表。关注两自我、经济人与现实人、系统1和系统2的区分；保留自由家长主义、政策历史背景、默认选项与机构决策改进论证；所有现实政策属于书中历史语境，待三遍自检与独立审校。",
-      "proofreadingPath": "proofreading/conclusions.md"
+      "proofreadingPath": "proofreading/conclusions.md",
+      "translationArchive": {
+        "location": "/my-book/thinking-fast-and-slow/translations/conclusions.json",
+        "sha256": "6882db35dc957ddd5baa2c53ce765f3d3e2910c8d621ad5c04e1eec064af3884",
+        "sizeBytes": 31945
+      },
+      "review": {
+        "report": "proofreading/conclusions.md",
+        "date": "2026-12-12",
+        "revisionSha256": "9f68865e0c7865d350ac2fe5fef6f8ab4d69f51a546250f5ae5530bee85583a3",
+        "issuesResolved": 10,
+        "changedBlocks": 13,
+        "translatorNotes": 2,
+        "independentAIReviewer": "wellbeing"
+      }
     },
     {
       "id": "appendix-a",
@@ -2425,9 +3093,9 @@
         "Summary",
         "Notes"
       ],
-      "status": "draft",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "approved",
       "authors": [
         "Amos Tversky",
         "Daniel Kahneman"
@@ -2456,7 +3124,21 @@
       },
       "storage": "private_library",
       "sourceAuditNotes": "1974年原论文正文72块、附录A注释标题及25条来源参考共26块、原刊脚注1块，99个来源ID和译文块同序全覆盖。原EPUB‘2 = k= 8’中的比较符疑似被排版丢失，译文按2≤k≤8理解，需复核；pi.jpg含数学百分位符号（兼容显示4次），草稿以p百分位说明，待图文自检；参考文献20有‘Inertial-?’疑似排印错误，留待独审。G2未开始。",
-      "proofreadingPath": "proofreading/appendix-a.md"
+      "proofreadingPath": "proofreading/appendix-a.md",
+      "translationArchive": {
+        "location": "/my-book/thinking-fast-and-slow/translations/appendix-a.json",
+        "sha256": "a3bfe3714a9ed09e1faec08bf6b11f47f30b7ddec5536c18c107859cdbfed49c",
+        "sizeBytes": 50270
+      },
+      "review": {
+        "report": "proofreading/appendix-a.md",
+        "date": "2026-12-12",
+        "revisionSha256": "c3f0338175273f0745cc6d11a2ec1ad8dc0e80a86580abe23566e43bbbbcb975",
+        "issuesResolved": 10,
+        "changedBlocks": 11,
+        "translatorNotes": 4,
+        "independentAIReviewer": "wellbeing"
+      }
     },
     {
       "id": "appendix-b",
@@ -2480,9 +3162,9 @@
         "Concluding Remarks",
         "References"
       ],
-      "status": "draft",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "approved",
       "authors": [
         "Daniel Kahneman",
         "Amos Tversky"
@@ -2511,7 +3193,21 @@
       },
       "storage": "private_library",
       "sourceAuditNotes": "附录B正文127来源块（包含原论文图1、图2及27条参考文献）、footnote8独立脚注1块，共128块。同序来源映射覆盖完整。图1资源445.jpg的S形价值函数及图2资源449.jpg的决策权重非线性曲线已经目视核对并中文说明。第60段85%与前面80%数值差异、Erakar/Eraker姓名差异、文献122漏空格、原刊脚注卷号34等已登记为待审项；尚未进行三遍自检和独立审校。",
-      "proofreadingPath": "proofreading/appendix-b.md"
+      "proofreadingPath": "proofreading/appendix-b.md",
+      "translationArchive": {
+        "location": "/my-book/thinking-fast-and-slow/translations/appendix-b.json",
+        "sha256": "ba16db616908193cb1a19b5eb03e122c30e9453d40d0688b1ddad16153d8ea5c",
+        "sizeBytes": 57219
+      },
+      "review": {
+        "report": "proofreading/appendix-b.md",
+        "date": "2026-12-12",
+        "revisionSha256": "bdaf3c7d54685ea9508c58a2b109166db891486b2b379c348e417aa11544b62d",
+        "issuesResolved": 15,
+        "changedBlocks": 20,
+        "translatorNotes": 8,
+        "independentAIReviewer": "wellbeing"
+      }
     },
     {
       "id": "acknowledgments",
@@ -2527,9 +3223,9 @@
       "sections": [
         "致谢全文"
       ],
-      "status": "draft",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "approved",
       "sourceBlockCount": 2,
       "translatedBlockCount": 2,
       "coverage": {
@@ -2551,7 +3247,21 @@
       },
       "storage": "private_library",
       "sourceAuditNotes": "全部致谢人名、身份及作者自嘲语气保留；无尾注或图片。",
-      "proofreadingPath": "proofreading/acknowledgments.md"
+      "proofreadingPath": "proofreading/acknowledgments.md",
+      "translationArchive": {
+        "location": "/my-book/thinking-fast-and-slow/translations/acknowledgments.json",
+        "sha256": "87655468832f2ddfad6f3d67452fa9ca0797dfff719259a9151394ccf2fb837a",
+        "sizeBytes": 2646
+      },
+      "review": {
+        "report": "proofreading/acknowledgments.md",
+        "date": "2026-12-12",
+        "revisionSha256": "4d05a01d74aa8df4fadc44f884929afd1774ce6f698afdadbe35c47e381a5d39",
+        "issuesResolved": 1,
+        "changedBlocks": 1,
+        "translatorNotes": 0,
+        "independentAIReviewer": "wellbeing"
+      }
     },
     {
       "id": "notes",
@@ -2608,9 +3318,9 @@
         "38: Thinking About Life",
         "Conclusions"
       ],
-      "status": "draft",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "approved",
       "handling": "按实际引文短语或链接定位到导言、38 章与结语；全书核对仅一次，不重复译作新注；保存作者、文献、年份和链接；未确认归属另列",
       "sourceBlockCount": 444,
       "translatedBlockCount": 444,
@@ -2633,7 +3343,21 @@
       },
       "storage": "private_library",
       "sourceAuditNotes": "原EPUB集中尾注not01.xhtml 443个非空结构块，其中402条正文注释均与先前导言/第1–38章/结语中翻译的注释通过唯一XPath与英文文本双重匹配后直接复用；41个分组标题已对应中文章名；原文notdis.xhtml电子书检索说明已另译1块，共444块，覆盖无缺失/重复，未开展独立语义审校。",
-      "proofreadingPath": "proofreading/notes.md"
+      "proofreadingPath": "proofreading/notes.md",
+      "translationArchive": {
+        "location": "/my-book/thinking-fast-and-slow/translations/notes.json",
+        "sha256": "a1f140a194c237a371abd3d671439db83c1581e94604f749f32e84d16cbf8d2d",
+        "sizeBytes": 167256
+      },
+      "review": {
+        "report": "proofreading/notes.md",
+        "date": "2026-12-12",
+        "revisionSha256": "abc9b02912e6ccaa401fb2bf6747a55d37cdfaa0a678cc4dff0548360e39503e",
+        "issuesResolved": 2,
+        "changedBlocks": 33,
+        "translatorNotes": 15,
+        "independentAIReviewer": "systems"
+      }
     },
     {
       "id": "index",
@@ -2649,9 +3373,9 @@
       "sections": [
         "索引条目、层级、原书页码与交叉引用"
       ],
-      "status": "draft",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "approved",
       "sourceBlockCount": 779,
       "translatedBlockCount": 779,
       "coverage": {
@@ -2673,7 +3397,21 @@
       },
       "storage": "private_library",
       "sourceAuditNotes": "电子书无原印刷页码索引：原XHTML共h2标题1、说明段落1、777条索引词（779有效块），另有27个仅作视觉分隔的空白段落按规则不计译文。609个索引主题词建立中文译名并保留英文供全文搜索，168个人名条目保留原文名；388种索引子项表达逐项译为中文；8处原EPUB疑似串行合并条目单独登记，需在独审中核对原图或其他版本后裁定。不代表译名已独立审校。",
-      "proofreadingPath": "proofreading/index.md"
+      "proofreadingPath": "proofreading/index.md",
+      "translationArchive": {
+        "location": "/my-book/thinking-fast-and-slow/translations/index.json",
+        "sha256": "fa44e526ce713f73876421b88e26fce36e9b0ed5648e52eacda3a345e6f6dc85",
+        "sizeBytes": 152914
+      },
+      "review": {
+        "report": "proofreading/index.md",
+        "date": "2026-12-12",
+        "revisionSha256": "9158b540a364c25d7345a3e3adbefb93732f63a06d21ff0eb8b47c24d91f0c00",
+        "issuesResolved": 53,
+        "changedBlocks": 95,
+        "translatorNotes": 9,
+        "independentAIReviewer": "prediction"
+      }
     },
     {
       "id": "about-the-author",
@@ -2689,9 +3427,9 @@
       "sections": [
         "作者简介及图片来源"
       ],
-      "status": "draft",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "approved",
       "sourceBlockCount": 3,
       "translatedBlockCount": 3,
       "coverage": {
@@ -2713,7 +3451,21 @@
       },
       "storage": "private_library",
       "sourceAuditNotes": "目视核对原书肖像，无文字；保留链接。职称按原书历史信息翻译，未作事实更新。",
-      "proofreadingPath": "proofreading/about-the-author.md"
+      "proofreadingPath": "proofreading/about-the-author.md",
+      "translationArchive": {
+        "location": "/my-book/thinking-fast-and-slow/translations/about-the-author.json",
+        "sha256": "3ea82262d7b2c5bb60a368365f9537f7378780f5b125975b360d5080b726ccee",
+        "sizeBytes": 1422
+      },
+      "review": {
+        "report": "proofreading/about-the-author.md",
+        "date": "2026-12-12",
+        "revisionSha256": "4e54e757deec352516ec2e7766cef7c25da4309c2789371ad2fb078dd264ab97",
+        "issuesResolved": 1,
+        "changedBlocks": 1,
+        "translatorNotes": 0,
+        "independentAIReviewer": "wellbeing"
+      }
     },
     {
       "id": "also-by",
@@ -2729,9 +3481,9 @@
       "sections": [
         "书目与介绍、链接"
       ],
-      "status": "draft",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "approved",
       "sourceBlockCount": 7,
       "translatedBlockCount": 7,
       "coverage": {
@@ -2753,7 +3505,21 @@
       },
       "storage": "private_library",
       "sourceAuditNotes": "保留六部英文书名、合作作者及合著/合编区别；中文书名为工作译名，不声称为出版译名。",
-      "proofreadingPath": "proofreading/also-by.md"
+      "proofreadingPath": "proofreading/also-by.md",
+      "translationArchive": {
+        "location": "/my-book/thinking-fast-and-slow/translations/also-by.json",
+        "sha256": "237e5e5561329995b2c7a30d6db517085ce543c3b0f158bad2d50557f2fa3051",
+        "sizeBytes": 1974
+      },
+      "review": {
+        "report": "proofreading/also-by.md",
+        "date": "2026-12-12",
+        "revisionSha256": "a3e91f1e57aa497f2896648ee237139b8ab629fba897a76bfa89ffb1b89813ac",
+        "issuesResolved": 1,
+        "changedBlocks": 2,
+        "translatorNotes": 0,
+        "independentAIReviewer": "wellbeing"
+      }
     },
     {
       "id": "newsletter",
@@ -2769,9 +3535,9 @@
       "sections": [
         "实际收录文案与原链接；不补写外部内容"
       ],
-      "status": "draft",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "approved",
       "sourceBlockCount": 9,
       "translatedBlockCount": 9,
       "coverage": {
@@ -2793,7 +3559,21 @@
       },
       "storage": "private_library",
       "sourceAuditNotes": "保留段落顺序、出版社名与全部链接；目视核对 Sign Up 按钮，两处相同图片为兼容资源，逻辑按钮仅呈现一次。",
-      "proofreadingPath": "proofreading/newsletter.md"
+      "proofreadingPath": "proofreading/newsletter.md",
+      "translationArchive": {
+        "location": "/my-book/thinking-fast-and-slow/translations/newsletter.json",
+        "sha256": "77906dffa29516c14950332e16ebe4f955ac87c7325d15a07cf4cafa1d55bd0f",
+        "sizeBytes": 1659
+      },
+      "review": {
+        "report": "proofreading/newsletter.md",
+        "date": "2026-12-12",
+        "revisionSha256": "1ce633a1611de2b5d398d9072734d3627f0992f10d15365d1c7bbaaae2a1a80b",
+        "issuesResolved": 2,
+        "changedBlocks": 8,
+        "translatorNotes": 0,
+        "independentAIReviewer": "wellbeing"
+      }
     }
   ]
 }
