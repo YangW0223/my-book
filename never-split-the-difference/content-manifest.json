@@ -978,5 +978,22 @@
     "publishedCount": 0,
     "partialDraftCount": 7
   },
-  "publicRights": "not_verified"
+  "publicRights": "not_verified",
+  "structureAudit": {
+    "date": "2026-12-12",
+    "status": "passed",
+    "privateEvidencePath": "/my-book/never-split-the-difference/proofreading/99-structure-audit.json",
+    "sha256": "d421126201815a04541d6e0c7c6fb0ae86c2ecbcd77a701b46a5df7a6db2e8a0",
+    "items": 22,
+    "spineResources": 24,
+    "imageResources": 3,
+    "totalBlocks": 3206,
+    "ordinaryDraftBlocks": 3148,
+    "partialBlocks": 58,
+    "notes": 23,
+    "sourceDraftHashPairsMatched": 22,
+    "fullSemanticReviewPassed": false,
+    "independentReviewPassed": false,
+    "publicationVerified": false
+  }
 }
