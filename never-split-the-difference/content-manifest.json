@@ -466,7 +466,7 @@
       "kind": "chapter",
       "title": "GUARANTEE EXECUTION",
       "titleZhWorking": "确保协议得到执行",
-      "status": "not_started",
+      "status": "in_progress",
       "epubResources": [
         "text/part0010.html"
       ],
@@ -497,9 +497,20 @@
       "translationPath": "translations/chapter-8.json",
       "proofreadingPath": "proofreading/chapter-8.md",
       "todoPath": "todo/chapter-8.md",
-      "translatorSelfReviewStatus": "not_started",
+      "translatorSelfReviewStatus": "in_progress",
       "independentReviewStatus": "not_started",
-      "noteCount": 2
+      "noteCount": 2,
+      "draftStatus": "partial_draft",
+      "sourceBlockCount": 214,
+      "translatedBlockCount": 213,
+      "partialBlockCount": 1,
+      "notesTranslatedCount": 2,
+      "sourceFileSha256": "8ffde78e1b06db576839346cfc719d87ef6820077a1c707b7cf69eb357544fca",
+      "draftFileSha256": "13c3bacbd5f4d8633ab23efb05b4105dc641b3b9dc44628a0d52f88f0d1c48b0",
+      "storage": "private_library",
+      "sourceArchivePath": "/my-book/never-split-the-difference/sources/chapter-8.json",
+      "draftArchivePath": "/my-book/never-split-the-difference/drafts/chapter-8.json",
+      "reviewArchivePath": "/my-book/never-split-the-difference/proofreading/chapter-8.md"
     },
     {
       "id": "chapter-9",
@@ -845,7 +856,7 @@
     "draftCount": 5,
     "independentReviewedCount": 0,
     "publishedCount": 0,
-    "partialDraftCount": 5
+    "partialDraftCount": 6
   },
   "publicRights": "not_verified"
 }
