@@ -213,12 +213,17 @@
       "title": "Are There Any Fallacies in the Reasoning?",
       "titleZhWorking": "推理中是否存在谬误？",
       "estimatedEnglishWords": 6204,
-      "chapterSectionAuditStatus": "PDF 86–102 source text mapped; all fallacy definitions and exercises indexed; visual/semantic QA pending",
-      "translatorSelfReviewStatus": "not_started",
+      "chapterSectionAuditStatus": "PDF 86–102 116/116 source-draft translator self-reviewed in 3 passes; corrected 97–98 cross-page duplication; independent review pending.",
+      "translatorSelfReviewStatus": "completed_pending_independent_review",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/chapter-6.json",
       "draftPath": "drafts/chapter-6.json",
-      "sourceBlockCount": 116
+      "sourceBlockCount": 116,
+      "sourceSha256": "93583c993736c22103cf6b7bb7f659326b4153dcd2f38792df27c32c4ea4589a",
+      "draftSha256": "68cf6e7853bd057ed011a679972fdfc1cd16af40134459664c2595754220ea32",
+      "selfReviewReportPath": "proofreading/chapter-6.md",
+      "issueLogPath": "issues/chapter-6.md",
+      "openIssueCount": 7
     },
     {
       "id": "chapter-7",
@@ -430,5 +435,5 @@
     }
   ],
   "lastPlanningAudit": "2026-12-12: PDF metadata, TOC, bookmarks and section boundary audit completed; full visual QA not yet performed",
-  "lastContentProgressAudit": "2026-12-12: chapter5 113 source/Chinese draft blocks self-reviewed, independent review pending"
+  "lastContentProgressAudit": "2026-12-12: chapter 6 translator 3-pass self-review 116 blocks; independent review pending"
 }
