@@ -36,7 +36,7 @@
     "chapterCount": 38,
     "partCount": 5,
     "trackedUnits": 55,
-    "draftCount": 1,
+    "draftCount": 2,
     "independentReviewedCount": 0,
     "publishedCount": 0,
     "spineCoverage": 70
@@ -105,13 +105,34 @@
         "短目录与跳转关系",
         "完整目录与 NCX、nav.xhtml、spine 交叉核对"
       ],
-      "status": "not_started",
+      "status": "draft",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "nonSpineResources": [
         "OEBPS/toc.ncx",
         "OEBPS/nav.xhtml"
-      ]
+      ],
+      "sourceBlockCount": 74,
+      "translatedBlockCount": 74,
+      "coverage": {
+        "expected": 74,
+        "translated": 74,
+        "missing": 0,
+        "duplicate": 0,
+        "withoutSource": 0
+      },
+      "sourceArchive": {
+        "location": "/my-book/thinking-fast-and-slow/sources/table-of-contents.json",
+        "sha256": "ad4a389d1439b9e490ef4f9b951bce7667e19b4b550b3651cf6f3f6f08901a9a",
+        "sizeBytes": 77210
+      },
+      "draftArchive": {
+        "location": "/my-book/thinking-fast-and-slow/drafts/table-of-contents.json",
+        "sha256": "2daa931314beb291d18e4559f48c203f19685617152385d0b4140f9cac13d425",
+        "sizeBytes": 45574
+      },
+      "storage": "private_library",
+      "sourceAuditNotes": "74 个主块，nav 58+3 链接、NCX 59 navPoint 均保留别名映射，所有内部目标和锚点检查通过。相同导航标签共享主译文；重复按钮图像只译一次。nav.xhtml 的 head 标题异常（Mine: The Nine Circles Series）保留元数据说明，不冒充本书标题。"
     },
     {
       "id": "introduction",

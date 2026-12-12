@@ -1,6 +1,6 @@
 # 《思考，快与慢》· TODO 总索引
 
-**正文 0/38；草稿 1；独立审校 0；正式发布 0。** 共 55 个跟踪单元（包含 5 部标题与书前/书后资料）。[详细计划](../translation-plan.md) · [书内规则](../AGENTS.md) · [统一审校准则](../../TRANSLATION_STANDARDS.md)
+**正文 0/38；草稿 2；独立审校 0；正式发布 0。** 共 55 个跟踪单元（包含 5 部标题与书前/书后资料）。[详细计划](../translation-plan.md) · [书内规则](../AGENTS.md) · [统一审校准则](../../TRANSLATION_STANDARDS.md)
 
 ## M0 准备
 - [x] 读取本次 EPUB、核对元数据、大小、SHA-256 与 ZIP 完整性。
@@ -15,7 +15,7 @@
 | 顺序 | 类型 | 篇章 / 工作标题 | 原文文件（OEBPS/） | 估计词数 | TODO | 状态 |
 | ---: | --- | --- | --- | ---: | --- | --- |
 | 1 | front_matter | 封面、扉页、版权信息与献词 | 9781429969352_cov.xhtml、9781429969352_tp01.xhtml、notice.xhtml、9781429969352_ded01.xhtml、9781429969352_cop01.xhtml | 278 | [front-matter](./front-matter.md) | 私人草稿已保存，待自检 |
-| 2 | table_of_contents | 原书目录与简要导航 | mini_toc.xhtml、9781429969352_con01.xhtml、toc.ncx、nav.xhtml | 264 | [table-of-contents](./table-of-contents.md) | 未开始 |
+| 2 | table_of_contents | 原书目录与简要导航 | mini_toc.xhtml、9781429969352_con01.xhtml、toc.ncx、nav.xhtml | 264 | [table-of-contents](./table-of-contents.md) | 私人草稿已保存，待自检 |
 | 3 | introduction | 导言 | 9781429969352_dm01.xhtml | 5286 | [introduction](./introduction.md) | 未开始 |
 | 4 | part_divider | 第1部分 · 两个系统 | 9781429969352_pt01.xhtml | 4 | [part-1](./part-1.md) | 未开始 |
 | 5 | chapter | 第 1 章 · 故事的主角 | 9781429969352_ch01.xhtml | 4201 | [chapter-1](./chapter-1.md) | 未开始 |
@@ -71,7 +71,7 @@
 | 55 | publisher_material | 出版方通讯订阅信息 | newsletter.xhtml | 47 | [newsletter](./newsletter.md) | 未开始 |
 
 ## 下一任务
-[table-of-contents](./table-of-contents.md)。恢复时重新打开实际 EPUB 核对 SHA；私人草稿尚未经过三遍自检或独立审校。
+[introduction](./introduction.md)。恢复时重新打开实际 EPUB 核对 SHA；私人草稿尚未经过三遍自检或独立审校。
 
 ## 实际完成记录
 - 2026-12-12：原件归档成功，建立来源元数据、结构映射与初始化 TODO；初始化时无译文或审校证据。
@@ -81,3 +81,5 @@
 [全书最终验收](./99-final-review.md)单独跟踪，不计入 55 项内容任务或 38 章正文。
 
 - 2026-12-12：front-matter 私人初稿 11 块，已与来源 ID 对齐并保存；未进行三遍自检或独立审校。
+
+- 2026-12-12：table-of-contents 私人初稿 74 块，已与来源 ID 对齐并保存；未进行三遍自检或独立审校。
