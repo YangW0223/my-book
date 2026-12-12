@@ -8,3 +8,10 @@
 - 局部复核：三类谈判筹码、黑天鹅、已知与未知、信仰及世界观、相似性原则、三类误判、房地产案例报价顺序、原书注释；作者的假设、历史与研究陈述未作外部独立验证。
 - 私人来源：`/my-book/never-split-the-difference/sources/chapter-10.json`；私人草稿：`/my-book/never-split-the-difference/drafts/chapter-10.json`；私人审校记录：`/my-book/never-split-the-difference/proofreading/chapter-10.md`。
 - 无正式HTML、无网站构建或公开正文发布。
+
+## 2026-12-12 三遍译者自检
+
+- 第10章逐块回对来源，257/266个正文块、4条尾注完成三遍译者自检，补齐28个原概述块，修订119个正文块。9个来源块保留概述，整章G1及G2未放行。
+- 保留概述的来源块为 `chapter-10-b0004`、`chapter-10-b0005`、`chapter-10-b0006`、`chapter-10-b0009`、`chapter-10-b0017`、`chapter-10-b0018`、`chapter-10-b0020`、`chapter-10-b0021`、`chapter-10-b0095`。
+- 修订前草稿 SHA-256 `c34cfc7fcf1773545daec545e5d49d49b646f92dcda34b5c4e27e7a125540a6e`。修订后草稿 SHA-256 `e298bd3d6d44f049c0dad19fb8884be12df77c2a75f7c9bdd361e6fb42ef664d`。
+- 私人审校记录 SHA-256 `341502078e9e3367e256c2a9c99f317caedb86eff86f355b5f9886549a46c306`，定向检查 SHA-256 `261763c23e059454408fd94c3f324874443317a4247f390d8f87d8693ae43275`。 本章ID、顺序、非空、原注和稿件回读校验通过。
