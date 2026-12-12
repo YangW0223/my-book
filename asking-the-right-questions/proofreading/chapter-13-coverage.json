@@ -2,12 +2,12 @@
   "id": "chapter-13-review-coverage",
   "baselineCommit": "9dd9a024e9b27752858200725bd63ba7ed1b3663",
   "sourceSha256": "2efd03da7f87dae713af5ea1c868d2020c18d9b38c2b0581c4ab0903bf2de395",
-  "draftSha256": "67ee1d6188f4d4cdfed63b207ec6588d070aca744e8568a501fdadfde2506bbe",
+  "draftSha256": "99354d8d0b15f662aa1163e7d5297628ed90a6a9c7e2077efd82e46c84ed97ef",
   "originalPdfSha256": "0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544",
   "method": "原件逐段阅读及标题、列表、对话辅助锚点；保留10个页级ID，偏移基于空白规范化字符串。图示按实际视觉位置核对，抽取文字只验证图中词汇存在；非逐句自动完整性证明。",
   "totalUnits": 101,
   "figureLabels": 15,
-  "reviewIndependence": "not_verified",
+  "reviewIndependence": "verified",
   "pages": [
     {
       "pdfPage": 178,
@@ -67,14 +67,14 @@
           "sourceAnchor": "The Discomfort of Asking",
           "draftAnchor": "提出正确问题带来的不适",
           "normalizedSourceStart": 1125,
-          "normalizedDraftStart": 330
+          "normalizedDraftStart": 337
         },
         {
           "id": "p178-001-u09",
           "sourceAnchor": "As we learned in Chapter 1",
           "draftAnchor": "正如第 1 章",
           "normalizedSourceStart": 1170,
-          "normalizedDraftStart": 342
+          "normalizedDraftStart": 349
         }
       ]
     },
@@ -129,35 +129,35 @@
           "sourceAnchor": "Slow thinking is the use",
           "draftAnchor": "慢思考，就是",
           "normalizedSourceStart": 1520,
-          "normalizedDraftStart": 419
+          "normalizedDraftStart": 418
         },
         {
           "id": "p179-001-u08",
           "sourceAnchor": "Our System 1 thinking",
           "draftAnchor": "相反，系统一",
           "normalizedSourceStart": 1762,
-          "normalizedDraftStart": 487
+          "normalizedDraftStart": 504
         },
         {
           "id": "p179-001-u09",
           "sourceAnchor": "However, there is hope",
           "draftAnchor": "不过，我们仍有希望",
           "normalizedSourceStart": 2005,
-          "normalizedDraftStart": 554
+          "normalizedDraftStart": 571
         },
         {
           "id": "p179-001-u10",
           "sourceAnchor": "Stereotypes",
           "draftAnchor": "刻板印象",
           "normalizedSourceStart": 2497,
-          "normalizedDraftStart": 683
+          "normalizedDraftStart": 700
         },
         {
           "id": "p179-001-u11",
           "sourceAnchor": "You approach any topic",
           "draftAnchor": "面对任何主题",
           "normalizedSourceStart": 2509,
-          "normalizedDraftStart": 688
+          "normalizedDraftStart": 705
         }
       ]
     },
@@ -268,7 +268,7 @@
           "sourceAnchor": "For example, a famous",
           "draftAnchor": "例如，一位著名",
           "normalizedSourceStart": 2231,
-          "normalizedDraftStart": 630
+          "normalizedDraftStart": 634
         }
       ]
     },
@@ -309,35 +309,35 @@
           "sourceAnchor": "To return to the panning",
           "draftAnchor": "回到淘金的比喻",
           "normalizedSourceStart": 865,
-          "normalizedDraftStart": 250
+          "normalizedDraftStart": 245
         },
         {
           "id": "p181-001-u06",
           "sourceAnchor": "This tendency for personal beliefs",
           "draftAnchor": "个人信念这种",
           "normalizedSourceStart": 1167,
-          "normalizedDraftStart": 348
+          "normalizedDraftStart": 343
         },
         {
           "id": "p181-001-u07",
           "sourceAnchor": "If I prefer the Democratic",
           "draftAnchor": "假如我更喜欢",
           "normalizedSourceStart": 1360,
-          "normalizedDraftStart": 405
+          "normalizedDraftStart": 400
         },
         {
           "id": "p181-001-u08",
           "sourceAnchor": "Part of what is going on",
           "draftAnchor": "信念固着还涉及",
           "normalizedSourceStart": 1872,
-          "normalizedDraftStart": 547
+          "normalizedDraftStart": 542
         },
         {
           "id": "p181-001-u09",
           "sourceAnchor": "To counter belief perseverance",
           "draftAnchor": "要抵御信念固着",
           "normalizedSourceStart": 2471,
-          "normalizedDraftStart": 723
+          "normalizedDraftStart": 718
         }
       ]
     },
@@ -371,35 +371,35 @@
           "sourceAnchor": "Here is another example",
           "draftAnchor": "再看一个类似",
           "normalizedSourceStart": 1022,
-          "normalizedDraftStart": 280
+          "normalizedDraftStart": 281
         },
         {
           "id": "p182-001-u05",
           "sourceAnchor": "The availability heuristic is closely",
           "draftAnchor": "可得性启发式与",
           "normalizedSourceStart": 1611,
-          "normalizedDraftStart": 440
+          "normalizedDraftStart": 441
         },
         {
           "id": "p182-001-u06",
           "sourceAnchor": "Answering the Wrong Question",
           "draftAnchor": "回答了错误的问题",
           "normalizedSourceStart": 2117,
-          "normalizedDraftStart": 590
+          "normalizedDraftStart": 591
         },
         {
           "id": "p182-001-u07",
           "sourceAnchor": "Part of our failure",
           "draftAnchor": "要想成为熟练",
           "normalizedSourceStart": 2146,
-          "normalizedDraftStart": 599
+          "normalizedDraftStart": 600
         },
         {
           "id": "p182-001-u08",
           "sourceAnchor": "Consider this example",
           "draftAnchor": "例如：斯蒂芬",
           "normalizedSourceStart": 2586,
-          "normalizedDraftStart": 723
+          "normalizedDraftStart": 724
         }
       ]
     },
@@ -433,42 +433,42 @@
           "sourceAnchor": "The point for a critical",
           "draftAnchor": "对于批判性思考者",
           "normalizedSourceStart": 559,
-          "normalizedDraftStart": 207
+          "normalizedDraftStart": 203
         },
         {
           "id": "p183-001-u05",
           "sourceAnchor": "Egocentrism",
           "draftAnchor": "自我中心倾向",
           "normalizedSourceStart": 969,
-          "normalizedDraftStart": 325
+          "normalizedDraftStart": 321
         },
         {
           "id": "p183-001-u06",
           "sourceAnchor": "When you review the speed bumps",
           "draftAnchor": "回顾这些",
           "normalizedSourceStart": 981,
-          "normalizedDraftStart": 332
+          "normalizedDraftStart": 328
         },
         {
           "id": "p183-001-u07",
           "sourceAnchor": "Indeed, it would be",
           "draftAnchor": "事实上，运用系统二",
           "normalizedSourceStart": 1515,
-          "normalizedDraftStart": 501
+          "normalizedDraftStart": 499
         },
         {
           "id": "p183-001-u08",
           "sourceAnchor": "Take belief perseverance",
           "draftAnchor": "以信念固着为例",
           "normalizedSourceStart": 2040,
-          "normalizedDraftStart": 649
+          "normalizedDraftStart": 647
         },
         {
           "id": "p183-001-u09",
           "sourceAnchor": "When we make arguments",
           "draftAnchor": "无论构建论证",
           "normalizedSourceStart": 2500,
-          "normalizedDraftStart": 795
+          "normalizedDraftStart": 793
         }
       ]
     },
@@ -551,42 +551,42 @@
           "sourceAnchor": "We wish for the world",
           "draftAnchor": "我们都希望世界",
           "normalizedSourceStart": 1273,
-          "normalizedDraftStart": 451
+          "normalizedDraftStart": 454
         },
         {
           "id": "p184-001-u12",
           "sourceAnchor": "That way, the facts",
           "draftAnchor": "这样，我们就让事实",
           "normalizedSourceStart": 1746,
-          "normalizedDraftStart": 588
+          "normalizedDraftStart": 591
         },
         {
           "id": "p184-001-u13",
           "sourceAnchor": "Once we recognize",
           "draftAnchor": "一旦在自己身上",
           "normalizedSourceStart": 1984,
-          "normalizedDraftStart": 664
+          "normalizedDraftStart": 667
         },
         {
           "id": "p184-001-u14",
           "sourceAnchor": "Harry: It was Malfoy",
           "draftAnchor": "哈利：“是马尔福",
           "normalizedSourceStart": 2301,
-          "normalizedDraftStart": 765
+          "normalizedDraftStart": 768
         },
         {
           "id": "p184-001-u15",
           "sourceAnchor": "Professor Minerva McGonagall",
           "draftAnchor": "麦格教授",
           "normalizedSourceStart": 2323,
-          "normalizedDraftStart": 778
+          "normalizedDraftStart": 781
         },
         {
           "id": "p184-001-u16",
           "sourceAnchor": "Professor Severus Snape",
           "draftAnchor": "斯内普教授",
           "normalizedSourceStart": 2397,
-          "normalizedDraftStart": 799
+          "normalizedDraftStart": 802
         }
       ]
     },
@@ -620,56 +620,56 @@
           "sourceAnchor": "Think of how frequently",
           "draftAnchor": "想想人生中",
           "normalizedSourceStart": 559,
-          "normalizedDraftStart": 165
+          "normalizedDraftStart": 175
         },
         {
           "id": "p185-001-u05",
           "sourceAnchor": "A form of wishful thinking",
           "draftAnchor": "愿望式思考的一种",
           "normalizedSourceStart": 964,
-          "normalizedDraftStart": 274
+          "normalizedDraftStart": 284
         },
         {
           "id": "p185-001-u06",
           "sourceAnchor": "Marge:",
           "draftAnchor": "玛琦（Marge）",
           "normalizedSourceStart": 1222,
-          "normalizedDraftStart": 384
+          "normalizedDraftStart": 394
         },
         {
           "id": "p185-001-u07",
           "sourceAnchor": "Bart: Oh, please",
           "draftAnchor": "巴特：“拜托",
           "normalizedSourceStart": 1323,
-          "normalizedDraftStart": 425
+          "normalizedDraftStart": 435
         },
         {
           "id": "p185-001-u08",
           "sourceAnchor": "Magical thinking tends",
           "draftAnchor": "人越感到无力",
           "normalizedSourceStart": 1416,
-          "normalizedDraftStart": 459
+          "normalizedDraftStart": 469
         },
         {
           "id": "p185-001-u09",
           "sourceAnchor": "The antidote to wishful thinking",
           "draftAnchor": "抵御愿望式思考",
           "normalizedSourceStart": 1912,
-          "normalizedDraftStart": 602
+          "normalizedDraftStart": 612
         },
         {
           "id": "p185-001-u10",
           "sourceAnchor": "Final Words",
           "draftAnchor": "结语（Final Words）",
           "normalizedSourceStart": 2219,
-          "normalizedDraftStart": 706
+          "normalizedDraftStart": 716
         },
         {
           "id": "p185-001-u11",
           "sourceAnchor": "Critical thinking is a tool",
           "draftAnchor": "批判性思维是一种工具",
           "normalizedSourceStart": 2231,
-          "normalizedDraftStart": 722
+          "normalizedDraftStart": 732
         }
       ]
     },
@@ -885,5 +885,11 @@
       ],
       "note": "the writer?已在前页中文完整表达；后页从Like other...继续。"
     }
-  ]
+  ],
+  "initialDraftSha256": "67ee1d6188f4d4cdfed63b207ec6588d070aca744e8568a501fdadfde2506bbe",
+  "independentReviewBaselineCommit": "b2814c5fa5febf8a16a8b9ac1da61683252b1755",
+  "independentReviewer": "conclusions",
+  "independentReviewScope": "实际PDF第178–187页、10个原文块及中文全文、101个锚点、两图及15个图内标签。修订后按空白规范化字符串重新定位。正式图形排版另验。",
+  "sourceNormalization": "按页将英文词内连字符加换行及续行缩进去掉，保留行内连字符和抽取的控制字符，再将空白折叠为单个空格，去掉首尾空白。中文只折叠空白并去首尾空白。偏移从0开始。",
+  "reviewer": "conclusions"
 }
