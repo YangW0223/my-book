@@ -36,7 +36,7 @@
     "chapterCount": 38,
     "partCount": 5,
     "trackedUnits": 55,
-    "draftCount": 10,
+    "draftCount": 11,
     "independentReviewedCount": 0,
     "publishedCount": 0,
     "spineCoverage": 70
@@ -549,7 +549,7 @@
         "What You See Is All There Is (WYSIATI)",
         "Speaking of Jumping to Conclusions"
       ],
-      "status": "not_started",
+      "status": "draft",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "number": 7,
@@ -559,7 +559,29 @@
         "file": "OEBPS/9781429969352_not01.xhtml",
         "group": "7: A Machine for Jumping to Conclusions"
       },
-      "footnotes": []
+      "footnotes": [],
+      "sourceBlockCount": 52,
+      "translatedBlockCount": 52,
+      "coverage": {
+        "expected": 52,
+        "translated": 52,
+        "missing": 0,
+        "duplicate": 0,
+        "withoutSource": 0
+      },
+      "sourceArchive": {
+        "location": "/my-book/thinking-fast-and-slow/sources/chapter-7.json",
+        "sha256": "1da2c7466b490991b522bec60ab8877f855a1304bc55f420e3a590818f20bc4f",
+        "sizeBytes": 70087
+      },
+      "draftArchive": {
+        "location": "/my-book/thinking-fast-and-slow/drafts/chapter-7.json",
+        "sha256": "8190c274b909ce792af20a415db3887ad03aad53f19c0a82162f821ff8715f6d",
+        "sizeBytes": 27670
+      },
+      "storage": "private_library",
+      "sourceAuditNotes": "正文47块（含图6）、集中尾注5块。已查看图6，保留B/13共同手写字形、英文bank原句及两义、图示原布局。保留双关、人物特征原排列、WYSIATI术语、独立判断的条件及法庭实验数字、框架效应90%/10%、基础概率例。内部链接、资源和来源ID对齐检查通过；历史研究未独立核验；三遍自检与独审未开始。",
+      "proofreadingPath": "proofreading/chapter-7.md"
     },
     {
       "id": "chapter-8",

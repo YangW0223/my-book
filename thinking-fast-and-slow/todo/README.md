@@ -1,6 +1,6 @@
 # 《思考，快与慢》· TODO 总索引
 
-**正文草稿 6/38；草稿 10；独立审校 0；正式发布 0。** 共 55 个跟踪单元（包含 5 部标题与书前/书后资料）。[详细计划](../translation-plan.md) · [书内规则](../AGENTS.md) · [统一审校准则](../../TRANSLATION_STANDARDS.md)
+**正文草稿 7/38；草稿 11；独立审校 0；正式发布 0。** 共 55 个跟踪单元（包含 5 部标题与书前/书后资料）。[详细计划](../translation-plan.md) · [书内规则](../AGENTS.md) · [统一审校准则](../../TRANSLATION_STANDARDS.md)
 
 ## M0 准备
 - [x] 读取本次 EPUB、核对元数据、大小、SHA-256 与 ZIP 完整性。
@@ -24,7 +24,7 @@
 | 8 | chapter | 第 4 章 · 联想机器 | 9781429969352_ch04.xhtml | 3636 | [chapter-4](./chapter-4.md) | 私人草稿已保存，待自检 |
 | 9 | chapter | 第 5 章 · 认知轻松感 | 9781429969352_ch05.xhtml、footnote1.xhtml | 4468 | [chapter-5](./chapter-5.md) | 私人草稿已保存，待自检 |
 | 10 | chapter | 第 6 章 · 常态、意外与原因 | 9781429969352_ch06.xhtml | 3087 | [chapter-6](./chapter-6.md) | 私人草稿已保存，待自检 |
-| 11 | chapter | 第 7 章 · 仓促下结论的机器 | 9781429969352_ch07.xhtml | 4024 | [chapter-7](./chapter-7.md) | 未开始 |
+| 11 | chapter | 第 7 章 · 仓促下结论的机器 | 9781429969352_ch07.xhtml | 4024 | [chapter-7](./chapter-7.md) | 私人草稿已保存，待自检 |
 | 12 | chapter | 第 8 章 · 判断如何发生 | 9781429969352_ch08.xhtml | 2761 | [chapter-8](./chapter-8.md) | 未开始 |
 | 13 | chapter | 第 9 章 · 回答一个更容易的问题 | 9781429969352_ch09.xhtml、footnote2.xhtml、footnote3.xhtml、footnote4.xhtml、footnote5.xhtml、footnote6.xhtml | 2750 | [chapter-9](./chapter-9.md) | 未开始 |
 | 14 | part_divider | 第2部分 · 启发式与偏差 | 9781429969352_pt02.xhtml | 5 | [part-2](./part-2.md) | 未开始 |
@@ -71,7 +71,7 @@
 | 55 | publisher_material | 出版方通讯订阅信息 | newsletter.xhtml | 47 | [newsletter](./newsletter.md) | 未开始 |
 
 ## 下一任务
-[chapter-7](./chapter-7.md)。恢复时重新打开实际 EPUB 核对 SHA；私人草稿尚未经过三遍自检或独立审校。
+[chapter-8](./chapter-8.md)。恢复时重新打开实际 EPUB 核对 SHA；私人草稿尚未经过三遍自检或独立审校。
 
 ## 实际完成记录
 - 2026-12-12：原件归档成功，建立来源元数据、结构映射与初始化 TODO；初始化时无译文或审校证据。
@@ -99,3 +99,5 @@
 - 2026-12-12：第5章私人初稿 102 块（正文76、尾注25、独立脚注1），来源 ID 对齐检查通过，已归档；未进行三遍自检或独立审校。
 
 - 2026-12-12：第6章私人初稿 37 块（正文30、尾注7），来源 ID 对齐检查通过，已归档；未进行三遍自检或独立审校。
+
+- 2026-12-12：第7章私人初稿 52 块（正文47、尾注5），来源 ID 对齐检查通过，已归档；未进行三遍自检或独立审校。
