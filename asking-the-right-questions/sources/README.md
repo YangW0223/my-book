@@ -14,3 +14,5 @@
 - [preface.json](./preface.json)：第 12 版序言 PDF 第 12–15 页，32 块；包含七项新版特点、致谢、两个博客和 MyWritingLab 介绍。
 
 - [chapter-1.json](./chapter-1.json)：第 1 章 PDF 第 16–30 页，76 个英文原文块；图表 PDF 20/22 页、照片 PDF 27 页和来源原注已定位。
+
+- [chapter-2.json](./chapter-2.json)：第 12 版第 2 章 PDF 31–39 页，54 个英文来源块；第 35 页结论提示词及第 36–39 页练习已定位。

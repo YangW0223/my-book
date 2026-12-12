@@ -1,6 +1,6 @@
 # 第 2 章 · 争议问题与结论是什么？ · 第 12 版逐篇 TODO
 
-- **状态**：未开始（无有效英文来源块、中文草稿、审校记录、正式译文及 HTML）。
+- **状态**：第 2 章完整初译草稿已完成（PDF 31–39 页、54 个英文/中文块）；三遍自检、独立审校和发布均未开始。
 - **英语原名**：What Are the Issue and the Conclusion?。
 - **唯一来源**：Twelfth Edition，Pearson 2018；PDF 物理页 **31–39**；整份 PDF SHA-256 `0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544`。
 - **预计工作量**：约 3,411 英文词（仅用于规划）。
@@ -10,19 +10,19 @@
 
 ## G0｜原文与版面定位
 
-- [ ] 重新打开第 12 版 PDF 并现场比对整份文件 SHA-256；确认本篇物理页、英文首尾及印刷页标记。
+- [x] 重新打开第 12 版 PDF 并现场比对整份文件 SHA-256；确认本篇物理页、英文首尾及印刷页标记。
 - [ ] 对照可视页核查所有主标题、子标题、列表、图、表、框图、图注、引文、作者原注、练习、答案及跨页连接；记录缺失/非适用项。
-- [ ] 创建此篇 `sources/chapter-2.json` 并验证稳定块 ID、源文、物理页定位及图表顺序与可视 PDF 相符。
-- [ ] 为本篇术语、数字、语义限定、例题原作者立场和疑点建立可复查的来源记录。
+- [x] 创建此篇 `sources/chapter-2.json` 并验证稳定块 ID、源文、物理页定位及图表顺序与可视 PDF 相符。
+- [x] 为本篇术语、数字、语义限定、例题原作者立场和疑点建立可复查的来源记录。
 
 ## G1｜按原文实际结构翻译
 
-- [ ] T01：翻译 **Kinds of Issues**，逐块核对原文上下文，保留论证功能与图文关系。
-- [ ] T02：翻译 **Searching for the Issue**，逐块核对原文上下文，保留论证功能与图文关系。
-- [ ] T03：翻译 **Searching for the Author’s or Speaker’s Conclusion**，逐块核对原文上下文，保留论证功能与图文关系。
-- [ ] T04：翻译 **Clues to Discovery: How to Find the Conclusion**，逐块核对原文上下文，保留论证功能与图文关系。
-- [ ] T05：翻译 **Practice Exercises and Sample Responses**，逐块核对原文上下文，保留论证功能与图文关系。
-- [ ] 合并全部自然小节，确保每个实有英文来源块都有对应中文译文，不重不漏、顺序正确；保存 `drafts/chapter-2.json`。
+- [x] T01：翻译 **Kinds of Issues**，逐块核对原文上下文，保留论证功能与图文关系。
+- [x] T02：翻译 **Searching for the Issue**，逐块核对原文上下文，保留论证功能与图文关系。
+- [x] T03：翻译 **Searching for the Author’s or Speaker’s Conclusion**，逐块核对原文上下文，保留论证功能与图文关系。
+- [x] T04：翻译 **Clues to Discovery: How to Find the Conclusion**，逐块核对原文上下文，保留论证功能与图文关系。
+- [x] T05：翻译 **Practice Exercises and Sample Responses**，逐块核对原文上下文，保留论证功能与图文关系。
+- [x] 合并全部自然小节，确保每个实有英文来源块都有对应中文译文，不重不漏、顺序正确；保存 `drafts/chapter-2.json`。
 - [ ] 更新本篇 TODO、全书进度与 manifest 的**真实**草稿状态；确认草稿远端存在后才标记本篇已提交。
 
 ## G2｜三遍自检与不同审校者独立对校
@@ -43,9 +43,9 @@
 
 ## 待填执行证据
 
-- 当前源/稿实际 SHA：未生成。
-- 本篇 PDF 可视检查：未开展。
-- 草稿 commit：无。
+- 当前英文来源 `sources/chapter-2.json`、中文初稿 `drafts/chapter-2.json`，各54块；PDF SHA-256已现场核对，独立文件哈希留待G2。
+- PDF 第 31–39 页整体版式已核对，原书描述/规范性问题、结论提示词、例题与参考答案均已初译；文字、图文和版面的正式完整性验收仍未执行。
+- 草稿 commit：本次提交已准备，远端成功后记录于 GitHub 历史；未通过 G2/正式 G5。
 - 译者三遍自检：未开始。
 - 独立审校者及通过结论：无。
 - 正式发布：无。

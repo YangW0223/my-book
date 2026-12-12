@@ -1,0 +1,442 @@
+{
+  "id": "chapter-2",
+  "kind": "chapter",
+  "number": 2,
+  "titleEn": "What Are the Issue and the Conclusion?",
+  "format": "PDF",
+  "originalSha256": "0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544",
+  "pdfPages": [
+    31,
+    39
+  ],
+  "printedPages": [
+    16,
+    24
+  ],
+  "language": "en",
+  "blocks": [
+    {
+      "id": "p31-001",
+      "pdfPage": 31,
+      "printedPage": 16,
+      "text": "C H A P T E R",
+      "kind": "decorative_header"
+    },
+    {
+      "id": "p31-002",
+      "pdfPage": 31,
+      "printedPage": 16,
+      "text": "2 What Are the Issue and the Conclusion?",
+      "kind": "body_or_heading"
+    },
+    {
+      "id": "p31-003",
+      "pdfPage": 31,
+      "printedPage": 16,
+      "text": "Learning Objectives 1. Distinguish between types of issues. 2. Discover the issue and conclusion. 3. Integrate identification of the issue and conclusion into your own writing.",
+      "kind": "body_or_heading"
+    },
+    {
+      "id": "p31-004",
+      "pdfPage": 31,
+      "printedPage": 16,
+      "text": "B efore we evaluate someone’s reasoning, we must first find it. Doing so sounds simple; it isn’t. To get started as a critical thinker, you must practice the identification of the issue and the conclusion. Think of the issue as the question stimulating the discussion, and the conclusion as the position the writer is taking with respect to that question. See whether you can find the issue and conclusion in the following paragraph:",
+      "kind": "body_or_heading"
+    },
+    {
+      "id": "p31-005",
+      "pdfPage": 31,
+      "printedPage": 16,
+      "text": "Even though cell phones have multiple benefits, there are horrible draw- backs in using them. Some states have found it necessary to try to reduce accidents caused by texting while driving by imposing large fines for violat- ing their law against the use of a cell phone. We need stronger penalties associated with abuse of the growing population of cell phones.",
+      "kind": "body_or_heading"
+    },
+    {
+      "id": "p31-006",
+      "pdfPage": 31,
+      "printedPage": 16,
+      "text": "The person who wrote this assessment of cell phones very much wants you to believe something. But what is that something and why are we sup- posed to believe any such thing? In general, those who create Web pages, blogs, editorials, books, maga- zine articles, or speeches are trying to influence your perceptions or beliefs.",
+      "kind": "body_or_heading"
+    },
+    {
+      "id": "p31-007",
+      "pdfPage": 31,
+      "printedPage": 16,
+      "text": "16",
+      "kind": "page_number"
+    },
+    {
+      "id": "p32-001",
+      "pdfPage": 32,
+      "printedPage": 17,
+      "text": "Chapter 2 • What Are the Issue and the Conclusion? 17",
+      "kind": "running_header"
+    },
+    {
+      "id": "p32-002",
+      "pdfPage": 32,
+      "printedPage": 17,
+      "text": "For you to form a reasonable reaction to their persuasive effort, you must first identify the controversy or issue as well as the thesis or conclusion being pushed onto you. Fail to identify the author’s conclusion, and you will be reacting to a distorted version of the attempted communication. When you have completed this chapter, you should be able to answer the first of our critical questions successfully:",
+      "kind": "body_or_heading"
+    },
+    {
+      "id": "p32-003",
+      "pdfPage": 32,
+      "printedPage": 17,
+      "text": "? Critical Question: What are the issue and the conclusion? Attention: An issue is a question or controversy responsible for the conversation or discussion. It is the stimulus for what is being said.",
+      "kind": "critical_question_and_attention"
+    },
+    {
+      "id": "p32-004",
+      "pdfPage": 32,
+      "printedPage": 17,
+      "text": "Kinds of Issues It will be helpful at this point to identify two kinds of issues you will typically encounter. The following questions illustrate one of these:",
+      "kind": "body_or_heading"
+    },
+    {
+      "id": "p32-005",
+      "pdfPage": 32,
+      "printedPage": 17,
+      "text": "Does musical training improve a person’s ability to learn math? What is the most common cause of domestic abuse? Is Paxil an effective way to treat depression?",
+      "kind": "body_or_heading"
+    },
+    {
+      "id": "p32-006",
+      "pdfPage": 32,
+      "printedPage": 17,
+      "text": "All these questions have one thing in common. They require answers attempting to describe the way the world was, is, or is going to be. For exam- ple, answers to the first two questions might be, “In general, children who are musically trained learn math more easily than nonmusical children,” and “Chronic alcohol use is the most common cause of domestic abuse.” Such issues are descriptive issues. They are commonly found in text- books, magazines, the Internet, and television. Such issues reflect our curiosity about patterns or order in the world. Note the boldfaced words that begin each question above; when questions begin with these words, they will prob- ably be descriptive questions.",
+      "kind": "body_or_heading"
+    },
+    {
+      "id": "p32-007",
+      "pdfPage": 32,
+      "printedPage": 17,
+      "text": "Attention: Descriptive issues are those that raise questions about the accuracy of descriptions of the past, present, or future.",
+      "kind": "body_or_heading"
+    },
+    {
+      "id": "p32-008",
+      "pdfPage": 32,
+      "printedPage": 17,
+      "text": "Now let’s look at examples of a second kind of question:",
+      "kind": "body_or_heading"
+    },
+    {
+      "id": "p32-009",
+      "pdfPage": 32,
+      "printedPage": 17,
+      "text": "Should intelligent design be taught in the public schools? What ought to be done about Medicaid fraud? Must we outlaw SUVs to reduce increasing rates of asthma?",
+      "kind": "body_or_heading"
+    },
+    {
+      "id": "p32-010",
+      "pdfPage": 32,
+      "printedPage": 17,
+      "text": "All these questions require answers suggesting the way the world ought to be. For example, answers to the first two questions might be, “Intelligent",
+      "kind": "body_or_heading"
+    },
+    {
+      "id": "p33-001",
+      "pdfPage": 33,
+      "printedPage": 18,
+      "text": "18 Chapter 2 • What Are the Issue and the Conclusion?",
+      "kind": "running_header"
+    },
+    {
+      "id": "p33-002",
+      "pdfPage": 33,
+      "printedPage": 18,
+      "text": "design should be taught in the public schools,” and “We ought to impose more severe penalties for Medicaid fraud.” These issues are ethical or moral; they raise questions about what is right or wrong, desirable or undesirable, good or bad. They demand prescriptive answers. Thus, we will refer to these issues as prescriptive issues. Social con- troversies are often prescriptive issues. We have somewhat oversimplified. Sometimes, it will be difficult to decide what kind of issue is being discussed. Keeping these distinctions in mind, however, is useful because the kinds of critical evaluations you even- tually make will differ depending on the kind of issue to which you are responding.",
+      "kind": "body_or_heading"
+    },
+    {
+      "id": "p33-003",
+      "pdfPage": 33,
+      "printedPage": 18,
+      "text": "Attention: Prescriptive issues are those that raise questions about what we should do or what is right or wrong, good or bad.",
+      "kind": "body_or_heading"
+    },
+    {
+      "id": "p33-004",
+      "pdfPage": 33,
+      "printedPage": 18,
+      "text": "Searching for the Issue How does one go about determining the basic question or issue? Sometimes, it is very simple: The writer or speaker will tell you what it is. Alternatively, the issue may be identified in the body of the text, usually right at the beginning, or it may even be found in the title. When the issue is explicitly stated, it will be indicated by phrases such as the following:",
+      "kind": "body_or_heading"
+    },
+    {
+      "id": "p33-005",
+      "pdfPage": 33,
+      "printedPage": 18,
+      "text": "The question I am raising is: Why must we have laws regulating tobacco products? Lowering the legal drinking age: Is it the right thing to do? Should sex education be taught in the schools?",
+      "kind": "body_or_heading"
+    },
+    {
+      "id": "p33-006",
+      "pdfPage": 33,
+      "printedPage": 18,
+      "text": "Unfortunately, the question is not always explicitly stated and instead must be inferred from other clues in the communication. For example, many writers or speakers react to some current event that concerns them, such as a series of violent acts in schools. Asking, “What is the individual reacting to?” will often suggest the central issue of a communication. Another good clue is knowledge of the author’s background, such as organizations to which she belongs. So check for background information about the author as you try to determine the issue. When you are identifying the issue, try to resist the idea that there is one and only one correct way to state the issue. Once you have identified a ques- tion that the entire essay or speech is addressing and the link between that question and the essay or speech, you have found an issue that stimulated the argument in question. Just make certain that what you are calling an issue meets the definitional criteria that define an “issue.” The surest way to detect an issue when it is not explicitly stated, how- ever, is to locate the conclusion. In many cases, the conclusion must be found",
+      "kind": "body_or_heading"
+    },
+    {
+      "id": "p34-001",
+      "pdfPage": 34,
+      "printedPage": 19,
+      "text": "Chapter 2 • What Are the Issue and the Conclusion? 19",
+      "kind": "running_header"
+    },
+    {
+      "id": "p34-002",
+      "pdfPage": 34,
+      "printedPage": 19,
+      "text": "before you can identify the issue. Thus, in such cases, the first step in critical evaluation is to find the conclusion—a frequently difficult step.",
+      "kind": "body_or_heading"
+    },
+    {
+      "id": "p34-003",
+      "pdfPage": 34,
+      "printedPage": 19,
+      "text": "WE CANNOT CRITICALLY EVALUATE UNTIL WE FIND THE CON- CLUSION!",
+      "kind": "emphatic_statement"
+    },
+    {
+      "id": "p34-004",
+      "pdfPage": 34,
+      "printedPage": 19,
+      "text": "Let’s see how we go about looking for that very important structural element.",
+      "kind": "body_or_heading"
+    },
+    {
+      "id": "p34-005",
+      "pdfPage": 34,
+      "printedPage": 19,
+      "text": "Attention: A conclusion is the message that the speaker or writer wishes you to accept.",
+      "kind": "body_or_heading"
+    },
+    {
+      "id": "p34-006",
+      "pdfPage": 34,
+      "printedPage": 19,
+      "text": "Searching for the Author’s or Speaker’s Conclusion To identify the conclusion, the critical thinker must ask, “What is the writer or speaker trying to prove?” or “What is the communicator’s main point?” The answer to either of these questions will be the conclusion. Also, any answer to the question provided by the speaker or writer will be the conclusion. In searching for a conclusion, you will be looking for a statement or set of statements that the writer or speaker wants you to believe. He wants you to believe the conclusion on the basis of his other statements. In short, the basic structure of persuasive communication or argument is this, because of that. This refers to the conclusion; that refers to the support for the conclusion. This structure represents the process of inference. Conclusions are inferred; they are derived from reasoning. Conclusions are ideas that require other ideas to support them. Thus, whenever someone claims something is true or ought to be done and provides no statements to support her claim, that claim is not a conclusion because that person has not offered any basis for belief. In contrast, unsupported claims are what we refer to as mere opinions. Understanding the nature of a conclusion is an essential step toward critical reading and listening. Let’s look closely at a conclusion. Here is a brief paragraph; see whether you can identify the conclusion, then the statements that support it.",
+      "kind": "body_or_heading"
+    },
+    {
+      "id": "p34-007",
+      "pdfPage": 34,
+      "printedPage": 19,
+      "text": "Genetically modified foods should not be legal. We have no way of know- ing what the effects on our health will be from consuming food that is cre- ated in part by chemists.",
+      "kind": "body_or_heading"
+    },
+    {
+      "id": "p34-008",
+      "pdfPage": 34,
+      "printedPage": 19,
+      "text": "“Genetically modified foods should not be legal” is the author’s answer to the question, “Should genetically modified foods be legal?” It is her conclu- sion. The author supports this belief by warning of health dangers from foods that have been modified by chemists.",
+      "kind": "body_or_heading"
+    },
+    {
+      "id": "p35-001",
+      "pdfPage": 35,
+      "printedPage": 20,
+      "text": "20 Chapter 2 • What Are the Issue and the Conclusion?",
+      "kind": "running_header"
+    },
+    {
+      "id": "p35-002",
+      "pdfPage": 35,
+      "printedPage": 20,
+      "text": "Do you see why the supporting belief is not a conclusion? It is not the conclusion because it is used to prove something else. Remember: To believe one statement (the conclusion) because you think it is supported by other beliefs is to make an inference. When people engage in this process, they are reasoning; the conclusion is the outcome of this reasoning. Sometimes, communicators will not make their conclusions explicit; in such cases, you will have to infer the conclusion from what you believe the author is trying to prove by the set of ideas she has presented.",
+      "kind": "body_or_heading"
+    },
+    {
+      "id": "p35-003",
+      "pdfPage": 35,
+      "printedPage": 20,
+      "text": "Using this Critical Question Once you have found the conclusion, use it as the focus of your evaluation. It is the destination that the writer or speaker wants you to choose. Your ongoing concern is, Should I accept that conclusion on the basis of what is supporting it?",
+      "kind": "body_or_heading"
+    },
+    {
+      "id": "p35-004",
+      "pdfPage": 35,
+      "printedPage": 20,
+      "text": "Clues to Discovery: How to Find the Conclusion Clue No. 1: Ask what the issue is. Because a conclusion is always a response to an issue, it will help you find the conclusion if you know the issue. We discussed earlier how to identify the issue. First, look at the title. Next, look at the opening paragraphs. If this technique does not help, skimming several pages may be necessary. Clue No. 2: Look for indicator words. The conclusion will frequently be preceded by indicator words that announce a conclusion is coming. When you see these indicator words, take note of them. They tell you that a conclusion may follow. A list of such indicator words follows:",
+      "kind": "body_or_heading"
+    },
+    {
+      "id": "p35-005",
+      "pdfPage": 35,
+      "printedPage": 20,
+      "text": "consequently suggests that therefore thus it follows that the point I’m trying to make is shows that proves that indicates that the truth of the matter is",
+      "kind": "body_or_heading"
+    },
+    {
+      "id": "p35-006",
+      "pdfPage": 35,
+      "printedPage": 20,
+      "text": "Unfortunately, many written and spoken communications do not introduce the conclusion with indicator words. However, when you communicate with the goal of making your conclusion clear to your audience, you should draw attention to your thesis by highlighting indicator words. Those words act as a neon sign, drawing attention to the point you want the reader to accept. Clue No. 3: Look in likely locations. Conclusions tend to occupy certain locations. The first two places to look are at the beginning and at the end. Many writers begin with a statement of purpose,",
+      "kind": "body_or_heading"
+    },
+    {
+      "id": "p36-001",
+      "pdfPage": 36,
+      "printedPage": 21,
+      "text": "Chapter 2 • What Are the Issue and the Conclusion? 21",
+      "kind": "running_header"
+    },
+    {
+      "id": "p36-002",
+      "pdfPage": 36,
+      "printedPage": 21,
+      "text": "containing what they are trying to prove. Others summarize their conclusions at the end. If you are reading a long, complex passage and are having difficulty seeing where it is going, skip ahead to the end. Clue No. 4: Remember what a conclusion is not. Conclusions will not be any of the following: • examples • statistics • definitions • background information • evidence",
+      "kind": "body_or_heading"
+    },
+    {
+      "id": "p36-003",
+      "pdfPage": 36,
+      "printedPage": 21,
+      "text": "Clue No. 5: Check the context of the communication and the author’s background. Often writers, speakers, or Internet sites take predictable positions on issues. Knowing probable biases of the source and the background of the authors can be especially valuable clues when the conclusion is not explicit. Be particu- larly alert to information about organizations with which writers or speakers may be associated.",
+      "kind": "body_or_heading"
+    },
+    {
+      "id": "p36-004",
+      "pdfPage": 36,
+      "printedPage": 21,
+      "text": "Practice Exercises",
+      "kind": "body_or_heading"
+    },
+    {
+      "id": "p36-005",
+      "pdfPage": 36,
+      "printedPage": 21,
+      "text": "? Critical Question: What are the issue and the conclusion? In the following passages, locate the issue and the conclusion. As you search, be sure to look for indicator words. Notice that a self-talk model of this criti- cal-thinking process follows the first passage. By thinking aloud about how we would approach this passage, we hope to make it easier for you to ask and answer the critical questions in the future. We provide a more condensed ver- sion of a sample response for passage 2 and leave you on your own to find the issue and conclusion for the third practice passage.",
+      "kind": "body_or_heading"
+    },
+    {
+      "id": "p36-006",
+      "pdfPage": 36,
+      "printedPage": 21,
+      "text": "Passage 1 Homeschooling is a valid concept if the parent makes teaching a full- time job and has the insight, knowledge, and patience to do so. How- ever, the truth of the matter is that it is usually a mistake for parents to homeschool their child. Parents may choose to pull their child out of public schools for the wrong reasons. Sometimes, when children have a discipline problem, the parents will pull them out of school rather than tolerate the rules associated with the punishment. Such a motivation does not speak well for the probable results of the homeschooling that follows. In addition, when there are no other adults to monitor what is going on at home, it",
+      "kind": "body_or_heading"
+    },
+    {
+      "id": "p37-001",
+      "pdfPage": 37,
+      "printedPage": 22,
+      "text": "22 Chapter 2 • What Are the Issue and the Conclusion?",
+      "kind": "running_header"
+    },
+    {
+      "id": "p37-002",
+      "pdfPage": 37,
+      "printedPage": 22,
+      "text": "is likely that if there is a case of abuse in the home, it will go unnoticed. Society needs to know whether these children are getting the education and treatment they deserve.",
+      "kind": "body_or_heading"
+    },
+    {
+      "id": "p37-003",
+      "pdfPage": 37,
+      "printedPage": 22,
+      "text": "Passage 2 Social media has been growing in popularity since its beginnings in the early 2000s. With this rise in popularity comes more social media use by children and teenagers. Studies have shown that heavy social media use can lead to less studying and lower grades. Social media use has also been associated with disorders such as attention-deficit hyperactivity dis- order (ADHD) and addictive behaviors, and can also put children at risk for depression, low self-esteem, and eating disorders. Also, social media causes schoolchildren to spend less time interacting with others face-­ to-face. This lack of personal interaction leads to stunted development of communication and interpersonal skills vital to a young person’s future success. The lack of face-to-face communication has also been con- nected to the rise of cyberbullying, bringing with it a new set of prob- lems. Criminals can also use social media to prey on unsuspecting young people. These problems could be mostly avoided if children had less access to social media. Parents should take the initiative to restrict their children’s use of social media sites.",
+      "kind": "body_or_heading"
+    },
+    {
+      "id": "p37-004",
+      "pdfPage": 37,
+      "printedPage": 22,
+      "text": "Passage 3 Should children be allowed to play violent video games? It seems as though playing violent video games could increase a child’s tendency to be violent in real life. Video games give players points and rewards for acting on violence, and thus condition the players to engage in virtual violent behavior. The player is conditioned to be violent because he experiences feelings of happiness and achievement when receiving points or rewards that are achieved by engaging in these virtual violent acts, and thus associates happiness with violence. If the child spends a significant amount of time playing violent video games, the violent con- ditioning from these games could filter into the real-life behavior of the child. Studies have also shown that video games desensitize child play- ers to violence, making the child less likely to be disapproving of, or turned off by, violent behavior in real life.",
+      "kind": "body_or_heading"
+    },
+    {
+      "id": "p37-005",
+      "pdfPage": 37,
+      "printedPage": 22,
+      "text": "Sample Responses Passage 1 • Sometimes, the issue is easy to find because it’s explicitly stated in an argument. I don’t think that this argument explicitly mentions the issue",
+      "kind": "sample_response"
+    },
+    {
+      "id": "p38-001",
+      "pdfPage": 38,
+      "printedPage": 23,
+      "text": "Chapter 2 • What Are the Issue and the Conclusion? 23",
+      "kind": "running_header"
+    },
+    {
+      "id": "p38-002",
+      "pdfPage": 38,
+      "printedPage": 23,
+      "text": "because the author never mentions the question that sparked the argu- ment. My next move should be to find the conclusion. Then I’ll be able to more easily find the issue. The text said that the surest way to find an issue that is not explicitly mentioned in the text is to find the conclusion. • Looking for indicator words may help me find the conclusion. “The truth of the matter” was listed as an indication of a conclusion and is used in the argument. Maybe the conclusion is, “It is usually a mistake for par- ents to homeschool their child.” This statement really could be the conclu- sion. Another suggestion for finding the conclusion was to look in the introduction and conclusion. And the sentence is in the introduction. • The text provided me with a list of components of arguments that are not the conclusion. I should check to make sure that the statement “Few par- ents who homeschool their child are capable of doing so” is not a statistic, an example, a definition, background information, or other evidence. Clearly, it is not. • At this point, I am mostly certain that the conclusion is that “it is usually a mistake for parents to homeschool their child.” The indicator words sug- gested it, the location confirmed this belief, and it did not fall into the list of components of arguments sometimes mistaken for the conclusion. • Next, I need to figure out what question stimulated this discussion, or the issue. If the conclusion is that “it is usually a mistake for parents to home- school their child,” the issue that stimulated this discussion might be, “Is it desirable for parents to homeschool their child?” This issue can be inferred from the conclusion and all the subsequent sentences that discuss poten- tial problems with homeschooling. • Before I conclude, I want to figure out whether this issue is prescriptive or descriptive. To do so, I need to ask myself whether the author is describing a situation or prescribing a position about right and wrong, desirable and undesirable, good and bad. The author details some problems with homeschooling and suggests that society needs to know that these chil- dren are receiving “the education and treatment they deserve.” These statements raise questions about whether a situation—homeschooling—is desirable. The issue, therefore, must be a prescriptive issue.",
+      "kind": "body_or_heading"
+    },
+    {
+      "id": "p38-003",
+      "pdfPage": 38,
+      "printedPage": 23,
+      "text": "Passage 2 There are no indicator words to point toward the conclusion, but a good place to look for the conclusion is at either the beginning or the end of the excerpt. Could the conclusion be, “Social media has been growing in popularity since its beginnings in the early 2000s”? Or, “Parents should take the initiative to restrict their children’s use of so- cial media sites”? Let’s break down the passage a bit to find out where the conclusion lies.",
+      "kind": "sample_response"
+    },
+    {
+      "id": "p39-001",
+      "pdfPage": 39,
+      "printedPage": 24,
+      "text": "24 Chapter 2 • What Are the Issue and the Conclusion?",
+      "kind": "running_header"
+    },
+    {
+      "id": "p39-002",
+      "pdfPage": 39,
+      "printedPage": 24,
+      "text": "In the first two sentences, the author claims that social media has been growing more popular, particularly among children and teenagers. The author then begins to give examples and evidence showing that social media use can harm young people. Next, the author claims that the examples of harm she listed above can be mostly avoided if children had less access to social media. The author finishes the passage by stating that parents should restrict their children’s use of social media. One strategy you can use is to ask the question, “Which statement does this evidence seek to support?” as this statement is very likely to be the conclusion. We can apply this question by linking our potential conclu- sions with the evidence by using the question, “Why?” Let’s try using this strategy with a simplified version of the opening statements. “Social media has been becoming more popular among young people.” Why? “Because social media use can cause harm to young people.” This conclusion doesn’t seem to fit the evidence. In fact, the opening statements would be considered background information in this situation. How about the closing statement? “Parents should restrict their chil- dren’s use of social media.” Why? “Because social media use can cause harm to young people.” The evidence supports the final statement of the passage. Also, take a look at the second-to-last statement. It too supports the final statement. The author claims that the harm children face due to social media could be avoided if children had less access to social media. If parents were to restrict their children’s use of social media, they would avoid the problems social media brings. Therefore, parents should restrict their children’s use of social media. The statements in the passage all support the final statement in some way, so we can conclude that the final statement is the conclusion. The issue can be easily discovered by working backwards from the conclu- sion. The conclusion is yes, parents should restrict their children’s use of social media, and the issue could be, “Should parents restrict their chil- dren’s use of social media?” As opposed to telling us about how things are, the issue is asking whether parents should do something, indicating that the issue is a prescriptive issue.",
+      "kind": "body_or_heading"
+    },
+    {
+      "id": "p39-003",
+      "pdfPage": 39,
+      "printedPage": 24,
+      "text": "Issue: Should parents restrict their children’s use of social media? Conclusion: Parents should restrict their children’s use of social media.",
+      "kind": "body_or_heading"
+    }
+  ],
+  "visualAssets": [],
+  "sourceWarnings": [
+    {
+      "pages": [
+        31,
+        32
+      ],
+      "issue": "Opening paragraph and phone example lead across a printed page break; preserve full argument sequence."
+    },
+    {
+      "pages": [
+        32,
+        33
+      ],
+      "issue": "Prescriptive issue example 'intelligent design' is split by page boundary, only an example of issue classification."
+    },
+    {
+      "pages": [
+        35,
+        36
+      ],
+      "issue": "Conclusion clue No.3 spans page boundary; original indicator word list is present on PDF page 35."
+    },
+    {
+      "pages": [
+        36,
+        37
+      ],
+      "issue": "Homeschooling practice passage 1 continues across page break and sample response uses a self-talk approach."
+    },
+    {
+      "pages": [
+        37,
+        39
+      ],
+      "issue": "Social media exercise is an argument to evaluate, not asserted present-day fact. Sample response 1 spans pages 37–38 and sample response 2 spans 38–39."
+    },
+    {
+      "pages": [
+        39,
+        39
+      ],
+      "issue": "Original contains no model answer for third practice passage; do not invent one."
+    }
+  ]
+}

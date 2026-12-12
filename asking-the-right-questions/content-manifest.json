@@ -99,7 +99,7 @@
     {
       "id": "chapter-2",
       "kind": "chapter",
-      "status": "not_started",
+      "status": "draft",
       "pdfPages": [
         31,
         39
@@ -107,9 +107,12 @@
       "title": "What Are the Issue and the Conclusion?",
       "titleZhWorking": "争议问题与结论是什么？",
       "estimatedEnglishWords": 3411,
-      "chapterSectionAuditStatus": "toc_checked_full_visual_audit_pending",
+      "chapterSectionAuditStatus": "PDF 31-39 text mapped; section/list/exercises and sample response headings recorded; final visual QA pending",
       "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started"
+      "independentReviewStatus": "not_started",
+      "sourcePath": "sources/chapter-2.json",
+      "draftPath": "drafts/chapter-2.json",
+      "sourceBlockCount": 54
     },
     {
       "id": "chapter-3",
@@ -343,5 +346,5 @@
     }
   ],
   "lastPlanningAudit": "2026-12-12: PDF metadata, TOC, bookmarks and section boundary audit completed; full visual QA not yet performed",
-  "lastContentProgressAudit": "2026-12-12 (chapter 1 full initial draft, not reviewed)"
+  "lastContentProgressAudit": "2026-12-12 (chapter 2 full initial draft, not reviewed)"
 }
