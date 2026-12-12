@@ -307,7 +307,7 @@
     {
       "id": "chapter-13",
       "kind": "chapter",
-      "status": "not_started",
+      "status": "draft",
       "pdfPages": [
         178,
         187
@@ -315,9 +315,14 @@
       "title": "Speed Bumps Interfering with Your Critical Thinking",
       "titleZhWorking": "妨碍批判性思维的障碍",
       "estimatedEnglishWords": 3952,
-      "chapterSectionAuditStatus": "toc_checked_full_visual_audit_pending",
+      "chapterSectionAuditStatus": "PDF pages 178-187 English source and Chinese draft paired, two radial diagrams need visual alignment and G2 audit",
       "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started"
+      "independentReviewStatus": "not_started",
+      "sourcePath": "sources/chapter-13.json",
+      "draftPath": "drafts/chapter-13.json",
+      "sourceBlockCount": 10,
+      "issueLogPath": "issues/chapter-13.md",
+      "openIssueCount": 12
     },
     {
       "id": "index",
@@ -386,5 +391,5 @@
     }
   ],
   "lastPlanningAudit": "2026-12-12: PDF metadata, TOC, bookmarks and section boundary audit completed; full visual QA not yet performed",
-  "lastContentProgressAudit": "2026-12-12: twelfth-edition chapter 12 initial translation done; 9 OPEN issues"
+  "lastContentProgressAudit": "2026-12-12: all 13 body chapters have Chinese initial drafts, G2 and Index pending"
 }

@@ -1,6 +1,6 @@
 # 第 13 章 · 妨碍批判性思维的障碍 · 第 12 版逐篇 TODO
 
-- **状态**：未开始（无有效英文来源块、中文草稿、审校记录、正式译文及 HTML）。
+- **状态**：第 12 版 PDF 178–187 页已完成含 Final Words 在内的全章中文初译；图文全页核查与 G2 三遍自检、独立审校、发布均未开始。见 [问题记录](../issues/chapter-13.md)。
 - **英语原名**：Speed Bumps Interfering with Your Critical Thinking。
 - **唯一来源**：Twelfth Edition，Pearson 2018；PDF 物理页 **178–187**；整份 PDF SHA-256 `0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544`。
 - **预计工作量**：约 3,952 英文词（仅用于规划）。
@@ -10,23 +10,23 @@
 
 ## G0｜原文与版面定位
 
-- [ ] 重新打开第 12 版 PDF 并现场比对整份文件 SHA-256；确认本篇物理页、英文首尾及印刷页标记。
+- [x] 本轮重新读取 PDF 并核对第 12 版 SHA-256 `0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544`，确认本章物理页 178–187／印刷页 163–172。
 - [ ] 对照可视页核查所有主标题、子标题、列表、图、表、框图、图注、引文、作者原注、练习、答案及跨页连接；记录缺失/非适用项。
-- [ ] 创建此篇 `sources/chapter-13.json` 并验证稳定块 ID、源文、物理页定位及图表顺序与可视 PDF 相符。
-- [ ] 为本篇术语、数字、语义限定、例题原作者立场和疑点建立可复查的来源记录。
+- [ ] 已建立 `sources/chapter-13.json` 共 10 个页级英文块；**图 186–187 的空间结构和逐段视觉检查未完成，故不提前勾选整项 G0**。
+- [x] 已在 `issues/chapter-13.md` 记录 12 项逐页来源疑点，全部保持 OPEN。
 
 ## G1｜按原文实际结构翻译
 
-- [ ] T01：翻译 **The Discomfort of Asking the Right Questions**，逐块核对原文上下文，保留论证功能与图文关系。
-- [ ] T02：翻译 **Thinking Too Quickly**，逐块核对原文上下文，保留论证功能与图文关系。
-- [ ] T03：翻译 **Stereotypes**，逐块核对原文上下文，保留论证功能与图文关系。
-- [ ] T04：翻译 **Mental Habits That Betray Us**，逐块核对原文上下文，保留论证功能与图文关系。
-- [ ] T05：翻译 **Halo Effect and Belief Perseverance**，逐块核对原文上下文，保留论证功能与图文关系。
-- [ ] T06：翻译 **Availability Heuristic and Answering the Wrong Question**，逐块核对原文上下文，保留论证功能与图文关系。
-- [ ] T07：翻译 **Egocentrism**，逐块核对原文上下文，保留论证功能与图文关系。
-- [ ] T08：翻译 **Wishful Thinking**，逐块核对原文上下文，保留论证功能与图文关系。
-- [ ] T09：翻译 **Final Words (本章内部小节，不能拆成独立结语)**，逐块核对原文上下文，保留论证功能与图文关系。
-- [ ] 合并全部自然小节，确保每个实有英文来源块都有对应中文译文，不重不漏、顺序正确；保存 `drafts/chapter-13.json`。
+- [x] T01：翻译 **The Discomfort of Asking the Right Questions**，逐块核对原文上下文，保留论证功能与图文关系。
+- [x] T02：翻译 **Thinking Too Quickly**，逐块核对原文上下文，保留论证功能与图文关系。
+- [x] T03：翻译 **Stereotypes**，逐块核对原文上下文，保留论证功能与图文关系。
+- [x] T04：翻译 **Mental Habits That Betray Us**，逐块核对原文上下文，保留论证功能与图文关系。
+- [x] T05：翻译 **Halo Effect and Belief Perseverance**，逐块核对原文上下文，保留论证功能与图文关系。
+- [x] T06：翻译 **Availability Heuristic and Answering the Wrong Question**，逐块核对原文上下文，保留论证功能与图文关系。
+- [x] T07：翻译 **Egocentrism**，逐块核对原文上下文，保留论证功能与图文关系。
+- [x] T08：翻译 **Wishful Thinking**，逐块核对原文上下文，保留论证功能与图文关系。
+- [x] T09：翻译 **Final Words (本章内部小节，不能拆成独立结语)**，逐块核对原文上下文，保留论证功能与图文关系。
+- [x] 已将全章 10 页英文来源与中文初译逐 ID 完整对应写入 `drafts/chapter-13.json`，包含两幅图的文字与 Final Words；语义审校和版面复核仍未进行。
 - [ ] 更新本篇 TODO、全书进度与 manifest 的**真实**草稿状态；确认草稿远端存在后才标记本篇已提交。
 
 ## G2｜三遍自检与不同审校者独立对校
@@ -47,7 +47,7 @@
 
 ## 待填执行证据
 
-- 当前源/稿实际 SHA：未生成。
+- 整份原 PDF SHA-256 `0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544`；英文来源 `sources/chapter-13.json` 和中文 `drafts/chapter-13.json` 各 10 个页级块，JSON 内容最终哈希待审校时记录。
 - 本篇 PDF 可视检查：未开展。
 - 草稿 commit：无。
 - 译者三遍自检：未开始。
