@@ -2,10 +2,10 @@
   "id": "chapter-8-review-coverage",
   "baselineCommit": "aeff315b3876bfd1826ca1715c29009e999965ab",
   "sourceSha256": "ee5f1a517ad1fa148cdf27d6d7744c97ab18d281be1cd5198d07489e8c4e8f54",
-  "draftSha256": "6227c6cd7e999e16919bfbc70241dc78dccb13acdfe951582a8faee74faa4124",
+  "draftSha256": "13419821c810b0396c76e2c99956fde89081f50e24017ecc5d74c7a1ba50bd5f",
   "originalPdfSha256": "0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544",
   "method": "依据实际PDF页和逐段英中通读建立标题、自然段、清单/例题及图表文字的辅助对应锚点；原19个来源ID不变。偏移以空白规范化字符串为基准，非PDF坐标；锚点不是逐句语义自动证明。运行页眉/页码不作为正文新增块。",
-  "reviewIndependence": "not_verified",
+  "reviewIndependence": "verified",
   "totalUnits": 175,
   "pages": [
     {
@@ -94,42 +94,42 @@
           "sourceAnchor": "When reports of observations",
           "draftAnchor": "当报纸、杂志",
           "normalizedSourceStart": 1111,
-          "normalizedDraftStart": 292
+          "normalizedDraftStart": 297
         },
         {
           "id": "p116-001-u04",
           "sourceAnchor": "Biased Surveys and Questionnaires",
           "draftAnchor": "存在偏差的调查与问卷",
           "normalizedSourceStart": 1545,
-          "normalizedDraftStart": 401
+          "normalizedDraftStart": 406
         },
         {
           "id": "p116-001-u05",
           "sourceAnchor": "It’s early evening",
           "draftAnchor": "傍晚时分",
           "normalizedSourceStart": 1579,
-          "normalizedDraftStart": 412
+          "normalizedDraftStart": 417
         },
         {
           "id": "p116-001-u06",
           "sourceAnchor": "Surveys and questionnaires are usually",
           "draftAnchor": "调查与问卷通常",
           "normalizedSourceStart": 1939,
-          "normalizedDraftStart": 518
+          "normalizedDraftStart": 523
         },
         {
           "id": "p116-001-u07",
           "sourceAnchor": "First, for survey responses",
           "draftAnchor": "首先，要让回答",
           "normalizedSourceStart": 2230,
-          "normalizedDraftStart": 594
+          "normalizedDraftStart": 599
         },
         {
           "id": "p116-001-u08",
           "sourceAnchor": "Attention: You cannot assume",
           "draftAnchor": "注意：不能假定",
           "normalizedSourceStart": 2800,
-          "normalizedDraftStart": 745
+          "normalizedDraftStart": 750
         }
       ],
       "layoutNotes": "页眉及印刷页码保留在来源页级块；中文以正文语义块为主，最终页面布局由G3决定。"
@@ -192,14 +192,14 @@
           "sourceAnchor": "Another important contextual factor",
           "draftAnchor": "问卷长度",
           "normalizedSourceStart": 2661,
-          "normalizedDraftStart": 685
+          "normalizedDraftStart": 686
         },
         {
           "id": "p117-001-u09",
           "sourceAnchor": "Because the way people respond",
           "draftAnchor": "既然人们回答问卷",
           "normalizedSourceStart": 2887,
-          "normalizedDraftStart": 752
+          "normalizedDraftStart": 753
         }
       ],
       "layoutNotes": "页眉及印刷页码保留在来源页级块；中文以正文语义块为主，最终页面布局由G3决定。"
@@ -346,7 +346,7 @@
           "sourceAnchor": "3. Research findings do not prove",
           "draftAnchor": "3. **研究发现并不能",
           "normalizedSourceStart": 2728,
-          "normalizedDraftStart": 735
+          "normalizedDraftStart": 736
         }
       ],
       "layoutNotes": "页眉及印刷页码保留在来源页级块；中文以正文语义块为主，最终页面布局由G3决定。"
@@ -367,49 +367,49 @@
           "sourceAnchor": "4. Like all of us",
           "draftAnchor": "4. **与每个人一样",
           "normalizedSourceStart": 413,
-          "normalizedDraftStart": 108
+          "normalizedDraftStart": 110
         },
         {
           "id": "p120-001-u03",
           "sourceAnchor": "5. Speakers and writers",
           "draftAnchor": "5. **说话者和写作者",
           "normalizedSourceStart": 1309,
-          "normalizedDraftStart": 352
+          "normalizedDraftStart": 381
         },
         {
           "id": "p120-001-u04",
           "sourceAnchor": "6. Research “facts” change",
           "draftAnchor": "6. **研究中的",
           "normalizedSourceStart": 1705,
-          "normalizedDraftStart": 457
+          "normalizedDraftStart": 481
         },
         {
           "id": "p120-001-u05",
           "sourceAnchor": "Prozac, Zoloft, and Paxil",
           "draftAnchor": "对大多数抑郁症病例",
           "normalizedSourceStart": 1928,
-          "normalizedDraftStart": 532
+          "normalizedDraftStart": 556
         },
         {
           "id": "p120-001-u06",
           "sourceAnchor": "Taking fish oil",
           "draftAnchor": "服用鱼油",
           "normalizedSourceStart": 2020,
-          "normalizedDraftStart": 593
+          "normalizedDraftStart": 617
         },
         {
           "id": "p120-001-u07",
           "sourceAnchor": "Measles vaccine causes autism",
           "draftAnchor": "麻疹疫苗会导致自闭症",
           "normalizedSourceStart": 2105,
-          "normalizedDraftStart": 621
+          "normalizedDraftStart": 645
         },
         {
           "id": "p120-001-u08",
           "sourceAnchor": "7. Research varies",
           "draftAnchor": "7. **研究情境",
           "normalizedSourceStart": 2136,
-          "normalizedDraftStart": 633
+          "normalizedDraftStart": 657
         }
       ],
       "layoutNotes": "页眉及印刷页码保留在来源页级块；中文以正文语义块为主，最终页面布局由G3决定。"
@@ -589,7 +589,7 @@
         {
           "id": "p123-001-u01",
           "sourceAnchor": "7. Is there any reason",
-          "draftAnchor": "7. **有没有理由",
+          "draftAnchor": "7. **是否有人有动机歪曲这项研究？",
           "normalizedSourceStart": 41,
           "normalizedDraftStart": 0
         },
@@ -598,70 +598,70 @@
           "sourceAnchor": "8. Are conditions",
           "draftAnchor": "8. **研究条件",
           "normalizedSourceStart": 205,
-          "normalizedDraftStart": 50
+          "normalizedDraftStart": 45
         },
         {
           "id": "p123-001-u03",
           "sourceAnchor": "9. How far can we generalize",
           "draftAnchor": "9. **考虑到研究样本",
           "normalizedSourceStart": 420,
-          "normalizedDraftStart": 111
+          "normalizedDraftStart": 106
         },
         {
           "id": "p123-001-u04",
           "sourceAnchor": "10. Are there any biases",
           "draftAnchor": "10. **研究所使用",
           "normalizedSourceStart": 562,
-          "normalizedDraftStart": 161
+          "normalizedDraftStart": 156
         },
         {
           "id": "p123-001-u05",
           "sourceAnchor": "Generalizing from the Research Sample",
           "draftAnchor": "从研究样本进行概括",
           "normalizedSourceStart": 925,
-          "normalizedDraftStart": 260
+          "normalizedDraftStart": 255
         },
         {
           "id": "p123-001-u06",
           "sourceAnchor": "Speakers and writers usually",
           "draftAnchor": "作者和演讲者常用",
           "normalizedSourceStart": 963,
-          "normalizedDraftStart": 270
+          "normalizedDraftStart": 265
         },
         {
           "id": "p123-001-u07",
           "sourceAnchor": "First, how we sample",
           "draftAnchor": "首先，抽样方法",
           "normalizedSourceStart": 1393,
-          "normalizedDraftStart": 396
+          "normalizedDraftStart": 391
         },
         {
           "id": "p123-001-u08",
           "sourceAnchor": "Because researchers can never",
           "draftAnchor": "由于研究人员不可能",
           "normalizedSourceStart": 1689,
-          "normalizedDraftStart": 475
+          "normalizedDraftStart": 470
         },
         {
           "id": "p123-001-u09",
           "sourceAnchor": "1. The sample must be large",
           "draftAnchor": "1. **样本规模",
           "normalizedSourceStart": 1955,
-          "normalizedDraftStart": 542
+          "normalizedDraftStart": 537
         },
         {
           "id": "p123-001-u10",
           "sourceAnchor": "2. The sample must possess",
           "draftAnchor": "2. **样本必须具有",
           "normalizedSourceStart": 2314,
-          "normalizedDraftStart": 653
+          "normalizedDraftStart": 648
         },
         {
           "id": "p123-001-u11",
           "sourceAnchor": "3. The more random",
           "draftAnchor": "3. **样本越随机",
           "normalizedSourceStart": 2687,
-          "normalizedDraftStart": 740
+          "normalizedDraftStart": 735
         }
       ],
       "layoutNotes": "页眉及印刷页码保留在来源页级块；中文以正文语义块为主，最终页面布局由G3决定。"
@@ -738,21 +738,21 @@
           "sourceAnchor": "Attention: We can generalize",
           "draftAnchor": "注意：只能把研究结果",
           "normalizedSourceStart": 2060,
-          "normalizedDraftStart": 576
+          "normalizedDraftStart": 584
         },
         {
           "id": "p124-001-u11",
           "sourceAnchor": "Generalizing from the Research Measures",
           "draftAnchor": "从研究测量方式进行概括",
           "normalizedSourceStart": 2173,
-          "normalizedDraftStart": 607
+          "normalizedDraftStart": 615
         },
         {
           "id": "p124-001-u12",
           "sourceAnchor": "All research requires decisions",
           "draftAnchor": "所有研究都必须",
           "normalizedSourceStart": 2213,
-          "normalizedDraftStart": 619
+          "normalizedDraftStart": 627
         }
       ],
       "layoutNotes": "页眉及印刷页码保留在来源页级块；中文以正文语义块为主，最终页面布局由G3决定。"
@@ -794,14 +794,14 @@
           "sourceAnchor": "An important component",
           "draftAnchor": "评价所有研究时",
           "normalizedSourceStart": 2303,
-          "normalizedDraftStart": 617
+          "normalizedDraftStart": 622
         },
         {
           "id": "p125-001-u06",
           "sourceAnchor": "The decision about how satisfactory",
           "draftAnchor": "判定某项测量",
           "normalizedSourceStart": 2773,
-          "normalizedDraftStart": 732
+          "normalizedDraftStart": 737
         }
       ],
       "layoutNotes": "页眉及印刷页码保留在来源页级块；中文以正文语义块为主，最终页面布局由G3决定。"
@@ -885,14 +885,14 @@
           "sourceAnchor": "It has held up",
           "draftAnchor": "它经受了其他",
           "normalizedSourceStart": 2146,
-          "normalizedDraftStart": 688
+          "normalizedDraftStart": 687
         },
         {
           "id": "p126-001-u12",
           "sourceAnchor": "You have sought out",
           "draftAnchor": "你还主动寻找",
           "normalizedSourceStart": 2220,
-          "normalizedDraftStart": 711
+          "normalizedDraftStart": 710
         }
       ],
       "layoutNotes": "页眉及印刷页码保留在来源页级块；中文以正文语义块为主，最终页面布局由G3决定。"
@@ -941,7 +941,7 @@
           "sourceAnchor": "Even after you decide",
           "draftAnchor": "即使已经认定",
           "normalizedSourceStart": 2615,
-          "normalizedDraftStart": 785
+          "normalizedDraftStart": 782
         }
       ],
       "layoutNotes": "小型装饰图标已目视检查；URL断行恢复。"
@@ -1074,28 +1074,28 @@
           "sourceAnchor": "Let’s take a look",
           "draftAnchor": "先看看把科学研究",
           "normalizedSourceStart": 1234,
-          "normalizedDraftStart": 309
+          "normalizedDraftStart": 308
         },
         {
           "id": "p129-001-u04",
           "sourceAnchor": "Also, even when we can’t",
           "draftAnchor": "即使无法保证",
           "normalizedSourceStart": 1827,
-          "normalizedDraftStart": 460
+          "normalizedDraftStart": 459
         },
         {
           "id": "p129-001-u05",
           "sourceAnchor": "In addition to research studies",
           "draftAnchor": "除了研究报告",
           "normalizedSourceStart": 2438,
-          "normalizedDraftStart": 618
+          "normalizedDraftStart": 617
         },
         {
           "id": "p129-001-u06",
           "sourceAnchor": "And to make matters",
           "draftAnchor": "事情还更加复杂",
           "normalizedSourceStart": 2852,
-          "normalizedDraftStart": 733
+          "normalizedDraftStart": 730
         }
       ],
       "layoutNotes": "页眉及印刷页码保留在来源页级块；中文以正文语义块为主，最终页面布局由G3决定。"
@@ -1123,35 +1123,35 @@
           "sourceAnchor": "Once we’ve determined",
           "draftAnchor": "一旦确认",
           "normalizedSourceStart": 679,
-          "normalizedDraftStart": 169
+          "normalizedDraftStart": 167
         },
         {
           "id": "p130-001-u04",
           "sourceAnchor": "Finding high-quality evidence",
           "draftAnchor": "找到高质量证据",
           "normalizedSourceStart": 949,
-          "normalizedDraftStart": 234
+          "normalizedDraftStart": 232
         },
         {
           "id": "p130-001-u05",
           "sourceAnchor": "Other filters",
           "draftAnchor": "收集研究材料时",
           "normalizedSourceStart": 1613,
-          "normalizedDraftStart": 416
+          "normalizedDraftStart": 415
         },
         {
           "id": "p130-001-u06",
           "sourceAnchor": "Clearly, evidence can be",
           "draftAnchor": "显然，证据对写作者",
           "normalizedSourceStart": 2278,
-          "normalizedDraftStart": 610
+          "normalizedDraftStart": 609
         },
         {
           "id": "p130-001-u07",
           "sourceAnchor": "In our writing and speaking",
           "draftAnchor": "在写作和演讲中，我们可以",
           "normalizedSourceStart": 2763,
-          "normalizedDraftStart": 756
+          "normalizedDraftStart": 755
         }
       ],
       "layoutNotes": "页眉及印刷页码保留在来源页级块；中文以正文语义块为主，最终页面布局由G3决定。"
@@ -1242,70 +1242,70 @@
           "sourceAnchor": "Passage 2",
           "draftAnchor": "材料 2",
           "normalizedSourceStart": 144,
-          "normalizedDraftStart": 33
+          "normalizedDraftStart": 38
         },
         {
           "id": "p132-001-u03",
           "sourceAnchor": "Why shouldn’t 18-year-olds",
           "draftAnchor": "为什么不允许",
           "normalizedSourceStart": 154,
-          "normalizedDraftStart": 38
+          "normalizedDraftStart": 43
         },
         {
           "id": "p132-001-u04",
           "sourceAnchor": "Passage 3",
           "draftAnchor": "材料 3",
           "normalizedSourceStart": 343,
-          "normalizedDraftStart": 100
+          "normalizedDraftStart": 110
         },
         {
           "id": "p132-001-u05",
           "sourceAnchor": "Medical marijuana could be",
           "draftAnchor": "医用大麻可能成为",
           "normalizedSourceStart": 353,
-          "normalizedDraftStart": 105
+          "normalizedDraftStart": 115
         },
         {
           "id": "p132-001-u06",
           "sourceAnchor": "Sample Responses",
           "draftAnchor": "示范回答",
           "normalizedSourceStart": 991,
-          "normalizedDraftStart": 282
+          "normalizedDraftStart": 292
         },
         {
           "id": "p132-001-u07",
           "sourceAnchor": "Passage 1",
           "draftAnchor": "材料 1",
           "normalizedSourceStart": 1008,
-          "normalizedDraftStart": 287
+          "normalizedDraftStart": 297
         },
         {
           "id": "p132-001-u08",
           "sourceAnchor": "Conclusion:",
           "draftAnchor": "结论：",
           "normalizedSourceStart": 1018,
-          "normalizedDraftStart": 292
+          "normalizedDraftStart": 302
         },
         {
           "id": "p132-001-u09",
           "sourceAnchor": "Reason:",
           "draftAnchor": "理由：",
           "normalizedSourceStart": 1127,
-          "normalizedDraftStart": 319
+          "normalizedDraftStart": 329
         },
         {
           "id": "p132-001-u10",
           "sourceAnchor": "Note that the results",
           "draftAnchor": "注意，这里只介绍",
           "normalizedSourceStart": 1218,
-          "normalizedDraftStart": 351
+          "normalizedDraftStart": 363
         },
         {
           "id": "p132-001-u11",
           "sourceAnchor": "Perhaps the most important",
           "draftAnchor": "也许最重要的抽样问题",
           "normalizedSourceStart": 1824,
-          "normalizedDraftStart": 516
+          "normalizedDraftStart": 528
         }
       ],
       "layoutNotes": "页眉及印刷页码保留在来源页级块；中文以正文语义块为主，最终页面布局由G3决定。"
@@ -1366,5 +1366,14 @@
       ],
       "layoutNotes": "页眉及印刷页码保留在来源页级块；中文以正文语义块为主，最终页面布局由G3决定。"
     }
-  ]
+  ],
+  "independentReview": {
+    "reviewer": "evidence",
+    "baselineCommit": "b2814c5fa5febf8a16a8b9ac1da61683252b1755",
+    "baselineDraftSha256": "6227c6cd7e999e16919bfbc70241dc78dccb13acdfe951582a8faee74faa4124",
+    "verifiedDraftSha256": "13419821c810b0396c76e2c99956fde89081f50e24017ecc5d74c7a1ba50bd5f",
+    "coverage": "逐页渲染核对自然段、图文和习题，复核修订后的 175 对定位。基准源文件与来源 ID 保持不变。",
+    "normalization": "英文去软连字符、合并断行连字符（- 后接换行及相邻空白）。再将英中空白规范为单空格并去除首尾空白。偏移按 Unicode 字符自 0 起算。"
+  },
+  "reviewer": "evidence"
 }

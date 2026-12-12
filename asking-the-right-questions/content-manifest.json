@@ -284,17 +284,19 @@
       "title": "How Good Is the Evidence: Personal Observation and Research Studies?",
       "titleZhWorking": "证据质量如何：个人观察与研究？",
       "estimatedEnglishWords": 8028,
-      "chapterSectionAuditStatus": "Actual PDF pages 115–133 and 19 page-level source/draft blocks reviewed, 175 paragraph/list/figure anchor mappings added; 13 historical items rechecked; 26 local defects corrected (16 translation blocks); independent confirmation pending.",
-      "translatorSelfReviewStatus": "completed_pending_independent_review",
-      "independentReviewStatus": "not_started",
+      "chapterSectionAuditStatus": "Independent text comparison and post-edit verification complete. See proofreading/chapter-8.md. Draft retained, no publication or promotion.",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "text_approved",
       "sourcePath": "sources/chapter-8.json",
       "draftPath": "drafts/chapter-8.json",
       "sourceBlockCount": 19,
       "issueLogPath": "issues/chapter-8.md",
-      "openIssueCount": 39,
+      "openIssueCount": 1,
       "sourceSha256": "ee5f1a517ad1fa148cdf27d6d7744c97ab18d281be1cd5198d07489e8c4e8f54",
-      "draftSha256": "6227c6cd7e999e16919bfbc70241dc78dccb13acdfe951582a8faee74faa4124",
-      "selfReviewReportPath": "proofreading/chapter-8.md"
+      "draftSha256": "13419821c810b0396c76e2c99956fde89081f50e24017ecc5d74c7a1ba50bd5f",
+      "selfReviewReportPath": "proofreading/chapter-8.md",
+      "reviewer": "evidence",
+      "reviewBaseline": "b2814c5fa5febf8a16a8b9ac1da61683252b1755"
     },
     {
       "id": "chapter-9",
@@ -486,26 +488,26 @@
     }
   ],
   "lastPlanningAudit": "2026-12-12: PDF metadata, TOC, bookmarks and section boundary audit completed; full visual QA not yet performed",
-  "lastContentProgressAudit": "2026-12-12 · 10/17 单元文本独审通过。原件及逐篇最终哈希见各篇报告。所有稿件保留在 drafts，未发布。",
+  "lastContentProgressAudit": "2026-12-12 · 11/17 单元文本独审通过。原件及逐篇最终哈希见各篇报告。所有稿件保留在 drafts，未发布。",
   "issueTriage": {
     "path": "issues/triage.json",
     "sourceSnapshot": "b2814c5fa5febf8a16a8b9ac1da61683252b1755",
-    "totalUnclosed": 169,
+    "totalUnclosed": 131,
     "counts": {
-      "recorded_defect": 285,
+      "recorded_defect": 307,
       "source_question": 18,
       "visual_task": 19,
       "acceptance_check": 47,
       "translation_risk": 19
     },
     "statusCounts": {
-      "verified_fixed": 190,
-      "source_documented": 9,
+      "verified_fixed": 240,
+      "source_documented": 10,
       "layout_pending": 19,
-      "verified": 20,
-      "needs_verification": 24,
-      "pending_check": 31,
-      "fixed_pending_review": 95
+      "verified": 29,
+      "needs_verification": 18,
+      "pending_check": 27,
+      "fixed_pending_review": 67
     },
     "meaning": "未关闭的历史编号总数含验收任务，不等于未修复译文错误数"
   }
