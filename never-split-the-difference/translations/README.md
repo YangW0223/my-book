@@ -19,3 +19,17 @@
 - 《让对方说出立即改变任何谈判的两个词》整篇独审通过，见[版本证据](../proofreading/chapter-5.md)。
 
 - 《索引》整篇独审通过，见[版本证据](../proofreading/index.md)。
+
+- 《封面与扉页》整篇独审通过，见[版本证据](../proofreading/front-matter.md)。
+
+- 《献词》整篇独审通过，见[版本证据](../proofreading/dedication.md)。
+
+- 《关于作者》整篇独审通过，见[版本证据](../proofreading/about-the-authors.md)。
+
+- 《出版方推广页》整篇独审通过，见[版本证据](../proofreading/publisher-ad.md)。
+
+- 《制作人员》整篇独审通过，见[版本证据](../proofreading/credits.md)。
+
+- 《版权信息》整篇独审通过，见[版本证据](../proofreading/copyright.md)。
+
+- 《关于出版社》整篇独审通过，见[版本证据](../proofreading/about-the-publisher.md)。

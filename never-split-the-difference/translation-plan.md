@@ -8,8 +8,8 @@
 
 | 顺序 | ID | 工作标题 | EPUB资源 | 估计词数 | 状态 |
 |---|---|---|---|---:|---|
-| 1 | `front-matter` | 封面与扉页 | `titlepage.xhtml`、`text/part0000.html` | 0 | 待独立审校 |
-| 2 | `dedication` | 献词 | `text/part0001.html` | 21 | 待独立审校 |
+| 1 | `front-matter` | 封面与扉页 | `titlepage.xhtml`、`text/part0000.html` | 0 | 独审通过，私人审定稿 |
+| 2 | `dedication` | 献词 | `text/part0001.html` | 21 | 独审通过，私人审定稿 |
 | 3 | `table-of-contents` | 目录与电子书导航 | `text/part0002_split_000.html`、`text/part0002_split_001.html` | 438 | 独审通过，私人审定稿 |
 | 4 | `chapter-1` | 谈判的新规则 | `text/part0003.html` | 6487 | 带删节范围独审通过（1处概述） |
 | 5 | `chapter-2` | 镜像回应 | `text/part0004.html` | 8352 | 带删节范围独审通过（3处概述） |
@@ -25,11 +25,11 @@
 | 15 | `appendix` | 制作一页纸谈判准备表 | `text/part0014.html` | 2089 | 独审通过，私人审定稿 |
 | 16 | `notes` | 原书尾注 | `text/part0015.html` | 620 | 独审通过，私人审定稿 |
 | 17 | `index` | 索引 | `text/part0016.html` | 3786 | 独审通过，私人审定稿 |
-| 18 | `about-the-authors` | 关于作者 | `text/part0017.html` | 157 | 三遍自检完成，待独审 |
-| 19 | `publisher-ad` | 出版方推广页 | `text/part0018.html` | 0 | 三遍自检完成，待独审 |
-| 20 | `credits` | 制作人员 | `text/part0019.html` | 6 | 三遍自检完成，待独审 |
-| 21 | `copyright` | 版权信息 | `text/part0020.html` | 137 | 三遍自检完成，待独审 |
-| 22 | `about-the-publisher` | 关于出版社 | `text/part0021.html` | 78 | 三遍自检完成，待独审 |
+| 18 | `about-the-authors` | 关于作者 | `text/part0017.html` | 157 | 独审通过，私人审定稿 |
+| 19 | `publisher-ad` | 出版方推广页 | `text/part0018.html` | 0 | 独审通过，私人审定稿 |
+| 20 | `credits` | 制作人员 | `text/part0019.html` | 6 | 独审通过，私人审定稿 |
+| 21 | `copyright` | 版权信息 | `text/part0020.html` | 137 | 独审通过，私人审定稿 |
+| 22 | `about-the-publisher` | 关于出版社 | `text/part0021.html` | 78 | 独审通过，私人审定稿 |
 
 不存在单独序言或结语，不创建虚假占位。24个spine资源归为22项任务，封面和扉页合并，Contents和Guide合并。正文无内嵌图像；封面、扉页与推广图3处图像引用待视觉与许可复核。尾注集中于 text/part0015.html，9 组章标题、23 条编号尾注，须逐条对照定位。原索引依电子版页码说明处理。
 

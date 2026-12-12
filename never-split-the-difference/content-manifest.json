@@ -35,7 +35,7 @@
       "kind": "front_matter",
       "title": "Cover and title page",
       "titleZhWorking": "封面与扉页",
-      "status": "draft",
+      "status": "reviewed",
       "epubResources": [
         "titlepage.xhtml",
         "text/part0000.html"
@@ -56,7 +56,7 @@
       "proofreadingPath": "proofreading/front-matter.md",
       "todoPath": "todo/front-matter.md",
       "translatorSelfReviewStatus": "completed",
-      "independentReviewStatus": "not_started",
+      "independentReviewStatus": "passed",
       "sourceBlockCount": 11,
       "translatedBlockCount": 11,
       "sourceFileSha256": "22c7ddfbb57e51ed30201a3713eeb05e44e6fb37ab1a8f495a54be80542f38a4",
@@ -64,14 +64,28 @@
       "storage": "private_library",
       "sourceArchivePath": "/my-book/never-split-the-difference/sources/front-matter.json",
       "draftArchivePath": "/my-book/never-split-the-difference/drafts/front-matter.json",
-      "reviewArchivePath": "/my-book/never-split-the-difference/proofreading/front-matter.md"
+      "reviewArchivePath": "/my-book/never-split-the-difference/proofreading/front-matter.md",
+      "translationArchivePath": "/my-book/never-split-the-difference/translations/front-matter.json",
+      "translationFileSha256": "186f8d51fbde0e97c8eb64cffbdb139f08a828aad3bfc64332c2d1e9689bf21f",
+      "independentReview": {
+        "date": "2026-12-12",
+        "scope": "every_mapped_block_against_epub",
+        "outcome": "passed",
+        "reviewedBlocks": 11,
+        "reviewedNotes": 0,
+        "issuesClosed": 0,
+        "remainingPartialBlocks": [],
+        "acceptedDraftSha256": "05d49a27f77e70b69df14262aa563c5532967962111d36536f91050971d0fb67",
+        "evidenceArchivePath": "/my-book/never-split-the-difference/proofreading/front-matter-independent-check.json",
+        "evidenceSha256": "7db2051ec856fc36432c55cf4f4a2d717c0b0d920be0254343d4f25c348bc093"
+      }
     },
     {
       "id": "dedication",
       "kind": "front_matter",
       "title": "Dedication",
       "titleZhWorking": "献词",
-      "status": "draft",
+      "status": "reviewed",
       "epubResources": [
         "text/part0001.html"
       ],
@@ -86,15 +100,29 @@
       "proofreadingPath": "proofreading/dedication.md",
       "todoPath": "todo/dedication.md",
       "translatorSelfReviewStatus": "completed",
-      "independentReviewStatus": "not_started",
+      "independentReviewStatus": "passed",
       "sourceBlockCount": 4,
       "translatedBlockCount": 4,
       "sourceFileSha256": "ed4774b272c17ffc23f7ac19ca09efbb181bd3d3fcd8ec0401a68f391f672ae1",
-      "draftFileSha256": "167c4db2f5d3dc600a05579f8709c771581d8f3c5fee7c774cfb94bafebd0036",
+      "draftFileSha256": "c8b44f48037382eee2bfc992bbf910dfa0fdf50a6ed8d7e6ad4b705e7792a5c5",
       "storage": "private_library",
       "sourceArchivePath": "/my-book/never-split-the-difference/sources/dedication.json",
       "draftArchivePath": "/my-book/never-split-the-difference/drafts/dedication.json",
-      "reviewArchivePath": "/my-book/never-split-the-difference/proofreading/dedication.md"
+      "reviewArchivePath": "/my-book/never-split-the-difference/proofreading/dedication.md",
+      "translationArchivePath": "/my-book/never-split-the-difference/translations/dedication.json",
+      "translationFileSha256": "c75669fb504f2520fe983a6ae5182c3582e53eefa87da53756f4804658c5bfb3",
+      "independentReview": {
+        "date": "2026-12-12",
+        "scope": "every_mapped_block_against_epub",
+        "outcome": "passed",
+        "reviewedBlocks": 4,
+        "reviewedNotes": 0,
+        "issuesClosed": 1,
+        "remainingPartialBlocks": [],
+        "acceptedDraftSha256": "c8b44f48037382eee2bfc992bbf910dfa0fdf50a6ed8d7e6ad4b705e7792a5c5",
+        "evidenceArchivePath": "/my-book/never-split-the-difference/proofreading/dedication-independent-check.json",
+        "evidenceSha256": "e150e4f55e56463731f071be608c9b106e357c99432907998dbb0da07b393a14"
+      }
     },
     {
       "id": "table-of-contents",
@@ -1348,7 +1376,7 @@
       "kind": "back_matter",
       "title": "About the Authors",
       "titleZhWorking": "关于作者",
-      "status": "draft",
+      "status": "reviewed",
       "epubResources": [
         "text/part0017.html"
       ],
@@ -1364,7 +1392,7 @@
       "proofreadingPath": "proofreading/about-the-authors.md",
       "todoPath": "todo/about-the-authors.md",
       "translatorSelfReviewStatus": "completed",
-      "independentReviewStatus": "not_started",
+      "independentReviewStatus": "passed",
       "draftStatus": "complete_initial_draft",
       "sourceBlockCount": 4,
       "translatedBlockCount": 4,
@@ -1385,6 +1413,20 @@
         "proofSha256": "f7cef8d7ba9035dc747f69caad3517294c48ba91afff2c2782c3bdf7d9fdf382",
         "evidencePath": "/my-book/never-split-the-difference/proofreading/about-the-authors-reading-check.json",
         "evidenceSha256": "f9aee97a4788fc5c606595c511a1e326daf897a4254f2fef1412976aae3f26e4"
+      },
+      "translationArchivePath": "/my-book/never-split-the-difference/translations/about-the-authors.json",
+      "translationFileSha256": "da8e059a395e81d3586fb42e3c35a3fd83a0b85d0c8a87a0f40aed18edeb2599",
+      "independentReview": {
+        "date": "2026-12-12",
+        "scope": "every_mapped_block_against_epub",
+        "outcome": "passed",
+        "reviewedBlocks": 4,
+        "reviewedNotes": 0,
+        "issuesClosed": 0,
+        "remainingPartialBlocks": [],
+        "acceptedDraftSha256": "22ebe88f9098927972dad98f1b58455b92f195b460ffefba72b07239991131e0",
+        "evidenceArchivePath": "/my-book/never-split-the-difference/proofreading/about-the-authors-independent-check.json",
+        "evidenceSha256": "7030e420c72881a97a3e75be36dbfa9cda0a9d0e410a89fe8239d89dbe5b7838"
       }
     },
     {
@@ -1392,7 +1434,7 @@
       "kind": "back_matter",
       "title": "Bookperk advertisement",
       "titleZhWorking": "出版方推广页",
-      "status": "draft",
+      "status": "reviewed",
       "epubResources": [
         "text/part0018.html"
       ],
@@ -1410,7 +1452,7 @@
       "proofreadingPath": "proofreading/publisher-ad.md",
       "todoPath": "todo/publisher-ad.md",
       "translatorSelfReviewStatus": "completed",
-      "independentReviewStatus": "not_started",
+      "independentReviewStatus": "passed",
       "draftStatus": "complete_initial_draft",
       "sourceBlockCount": 3,
       "translatedBlockCount": 3,
@@ -1431,6 +1473,20 @@
         "proofSha256": "aa89281301821fb14e62193899f4ba1ee19da6933ce55063f8e0503537db4f92",
         "evidencePath": "/my-book/never-split-the-difference/proofreading/publisher-ad-reading-check.json",
         "evidenceSha256": "3478119670eb61595f515eb96a86d64667a8a164f4f6355da956eeb1b9663d91"
+      },
+      "translationArchivePath": "/my-book/never-split-the-difference/translations/publisher-ad.json",
+      "translationFileSha256": "162860120d2439d556616c91095ec863b5bb25997a51580b8c3b01e37b5dfba7",
+      "independentReview": {
+        "date": "2026-12-12",
+        "scope": "every_mapped_block_against_epub",
+        "outcome": "passed",
+        "reviewedBlocks": 3,
+        "reviewedNotes": 0,
+        "issuesClosed": 0,
+        "remainingPartialBlocks": [],
+        "acceptedDraftSha256": "4f79cd6a544744902ea0e6030736c24b060037242d1208c5f3a9b94ebb671072",
+        "evidenceArchivePath": "/my-book/never-split-the-difference/proofreading/publisher-ad-independent-check.json",
+        "evidenceSha256": "a538f1493377cc9063a40c782ea29994fa665a65babb4f9b1b9bacdbde093f96"
       }
     },
     {
@@ -1438,7 +1494,7 @@
       "kind": "back_matter",
       "title": "Credits",
       "titleZhWorking": "制作人员",
-      "status": "draft",
+      "status": "reviewed",
       "epubResources": [
         "text/part0019.html"
       ],
@@ -1453,7 +1509,7 @@
       "proofreadingPath": "proofreading/credits.md",
       "todoPath": "todo/credits.md",
       "translatorSelfReviewStatus": "completed",
-      "independentReviewStatus": "not_started",
+      "independentReviewStatus": "passed",
       "draftStatus": "complete_initial_draft",
       "sourceBlockCount": 2,
       "translatedBlockCount": 2,
@@ -1474,6 +1530,20 @@
         "proofSha256": "6c78bb7ff6204dded510a948dd38f36807b84b2d17d146301ac94cd3ceff2cd5",
         "evidencePath": "/my-book/never-split-the-difference/proofreading/credits-reading-check.json",
         "evidenceSha256": "8aa4fd5c4b76f3f7245484dd79fa718b098fa89d8bf7caae4c12acc85fc8ec62"
+      },
+      "translationArchivePath": "/my-book/never-split-the-difference/translations/credits.json",
+      "translationFileSha256": "aeb4260fbbf2a226c80fd9759a29065a03f416b5263364f757a1aaa1bd9aaa44",
+      "independentReview": {
+        "date": "2026-12-12",
+        "scope": "every_mapped_block_against_epub",
+        "outcome": "passed",
+        "reviewedBlocks": 2,
+        "reviewedNotes": 0,
+        "issuesClosed": 0,
+        "remainingPartialBlocks": [],
+        "acceptedDraftSha256": "0ec7d76baec628c4a8019dd0fd30446d1df798ef6edaaa34495a93b58b39f282",
+        "evidenceArchivePath": "/my-book/never-split-the-difference/proofreading/credits-independent-check.json",
+        "evidenceSha256": "aa60751ad5aa26a891f42d1257efce6aa31f36fa388e03787d3830448b24ff1e"
       }
     },
     {
@@ -1481,7 +1551,7 @@
       "kind": "back_matter",
       "title": "Copyright",
       "titleZhWorking": "版权信息",
-      "status": "draft",
+      "status": "reviewed",
       "epubResources": [
         "text/part0020.html"
       ],
@@ -1496,13 +1566,13 @@
       "proofreadingPath": "proofreading/copyright.md",
       "todoPath": "todo/copyright.md",
       "translatorSelfReviewStatus": "completed",
-      "independentReviewStatus": "not_started",
+      "independentReviewStatus": "passed",
       "draftStatus": "complete_initial_draft",
       "sourceBlockCount": 7,
       "translatedBlockCount": 7,
       "partialBlockCount": 0,
       "sourceFileSha256": "0b19a02676b8fdab61b007de7561bfa757652cc0eb75b7e06d8ed20e12eec88e",
-      "draftFileSha256": "539908ead853617984275c8757540eee9ea989efe9ba015f710cda9b50a6dd93",
+      "draftFileSha256": "44f0ffe3017f6d0b3630c45a9ae0399ee4a868c4eea2a55913bd6cfc977bcaea",
       "storage": "private_library",
       "sourceArchivePath": "/my-book/never-split-the-difference/sources/copyright.json",
       "draftArchivePath": "/my-book/never-split-the-difference/drafts/copyright.json",
@@ -1517,6 +1587,20 @@
         "proofSha256": "5d6576164410a6acaf1bb51e0b09decea28ac4d1c77d2c13402dae6336b6e2b6",
         "evidencePath": "/my-book/never-split-the-difference/proofreading/copyright-reading-check.json",
         "evidenceSha256": "88639c99659e35c1424cbdbe4218c2a84028e03f05ddb0f9536bc5950a788bf8"
+      },
+      "translationArchivePath": "/my-book/never-split-the-difference/translations/copyright.json",
+      "translationFileSha256": "cfe5ed70bb9bd164c12d8542be30e4ac826fdba6273e0ec4e7264f6807677d2a",
+      "independentReview": {
+        "date": "2026-12-12",
+        "scope": "every_mapped_block_against_epub",
+        "outcome": "passed",
+        "reviewedBlocks": 7,
+        "reviewedNotes": 0,
+        "issuesClosed": 1,
+        "remainingPartialBlocks": [],
+        "acceptedDraftSha256": "44f0ffe3017f6d0b3630c45a9ae0399ee4a868c4eea2a55913bd6cfc977bcaea",
+        "evidenceArchivePath": "/my-book/never-split-the-difference/proofreading/copyright-independent-check.json",
+        "evidenceSha256": "f4ca349eb21223eec2945d1783ab80ea6451d012e5bc2a45c6344a685097810d"
       }
     },
     {
@@ -1524,7 +1608,7 @@
       "kind": "back_matter",
       "title": "About the Publisher",
       "titleZhWorking": "关于出版社",
-      "status": "draft",
+      "status": "reviewed",
       "epubResources": [
         "text/part0021.html"
       ],
@@ -1539,13 +1623,13 @@
       "proofreadingPath": "proofreading/about-the-publisher.md",
       "todoPath": "todo/about-the-publisher.md",
       "translatorSelfReviewStatus": "completed",
-      "independentReviewStatus": "not_started",
+      "independentReviewStatus": "passed",
       "draftStatus": "complete_initial_draft",
       "sourceBlockCount": 27,
       "translatedBlockCount": 27,
       "partialBlockCount": 0,
       "sourceFileSha256": "1cdf779d8d22acfdf70a1ad3b2948ae2f046fa782f7fc957cd6d1e67e885fd95",
-      "draftFileSha256": "6e871ffc5fd4d50495eaf31fe7e7c5d6522c17826862e2adf5667b69170fcb76",
+      "draftFileSha256": "1d4f6607e12d397c3d74899384e63eb9b9759056399569d10579bd9ad12a3042",
       "storage": "private_library",
       "sourceArchivePath": "/my-book/never-split-the-difference/sources/about-the-publisher.json",
       "draftArchivePath": "/my-book/never-split-the-difference/drafts/about-the-publisher.json",
@@ -1560,6 +1644,20 @@
         "proofSha256": "21dbe8ec03b666ce943951cfbf50a1c790db9cba436aa55ac16e58eef98d2f75",
         "evidencePath": "/my-book/never-split-the-difference/proofreading/about-the-publisher-reading-check.json",
         "evidenceSha256": "8d8cb2f7c0e2ddc71dfb3867eb869bcc6e312b2d9d9730b9b256c1e83c2a027b"
+      },
+      "translationArchivePath": "/my-book/never-split-the-difference/translations/about-the-publisher.json",
+      "translationFileSha256": "39dad3e71cda27dd8e14b64cf4ac550816f0336d312b65a7a909bd164905ea06",
+      "independentReview": {
+        "date": "2026-12-12",
+        "scope": "every_mapped_block_against_epub",
+        "outcome": "passed",
+        "reviewedBlocks": 27,
+        "reviewedNotes": 0,
+        "issuesClosed": 1,
+        "remainingPartialBlocks": [],
+        "acceptedDraftSha256": "1d4f6607e12d397c3d74899384e63eb9b9759056399569d10579bd9ad12a3042",
+        "evidenceArchivePath": "/my-book/never-split-the-difference/proofreading/about-the-publisher-independent-check.json",
+        "evidenceSha256": "641e25eea451a9b7614c255b3e9c4bf44cb0127cb7f209a4a35dde64d6c69258"
       }
     }
   ],
@@ -1569,12 +1667,12 @@
     "sourceSpineItems": 24,
     "plannedEntries": 22,
     "draftCount": 16,
-    "independentReviewedCount": 9,
+    "independentReviewedCount": 16,
     "publishedCount": 0,
     "partialDraftCount": 6,
     "independentReviewedChapters": 4,
     "annotatedScopeReviewedCount": 6,
-    "independentReviewDecisionsCount": 15
+    "independentReviewDecisionsCount": 22
   },
   "publicRights": "not_verified",
   "structureAudit": {
