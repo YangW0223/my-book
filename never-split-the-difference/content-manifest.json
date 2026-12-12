@@ -180,7 +180,7 @@
       "kind": "chapter",
       "title": "BE A MIRROR",
       "titleZhWorking": "镜像回应",
-      "status": "not_started",
+      "status": "in_progress",
       "epubResources": [
         "text/part0004.html"
       ],
@@ -208,9 +208,20 @@
       "translationPath": "translations/chapter-2.json",
       "proofreadingPath": "proofreading/chapter-2.md",
       "todoPath": "todo/chapter-2.md",
-      "translatorSelfReviewStatus": "not_started",
+      "translatorSelfReviewStatus": "in_progress",
       "independentReviewStatus": "not_started",
-      "noteCount": 1
+      "noteCount": 1,
+      "draftStatus": "partial_draft",
+      "sourceBlockCount": 173,
+      "translatedBlockCount": 172,
+      "partialBlockCount": 1,
+      "notesTranslatedCount": 1,
+      "sourceFileSha256": "bfac3a40de5e4a75dc250f26198c05a739c944b95f7ce1a0c2bf2717ef6d28bf",
+      "draftFileSha256": "1edda2535d149efdc6c74ed5c8b69264b58fad5da2b3ef9074b068ec9dfa90fd",
+      "storage": "private_library",
+      "sourceArchivePath": "/my-book/never-split-the-difference/sources/chapter-2.json",
+      "draftArchivePath": "/my-book/never-split-the-difference/drafts/chapter-2.json",
+      "reviewArchivePath": "/my-book/never-split-the-difference/proofreading/chapter-2.md"
     },
     {
       "id": "chapter-3",
@@ -779,7 +790,7 @@
     "draftCount": 3,
     "independentReviewedCount": 0,
     "publishedCount": 0,
-    "partialDraftCount": 1
+    "partialDraftCount": 2
   },
   "publicRights": "not_verified"
 }
