@@ -64,7 +64,7 @@
 | 50 | acknowledgments | 致谢 | 9781429969352_ack01.xhtml | 258 | [acknowledgments](./todo/acknowledgments.md) | 私人草稿已保存，待自检 |
 | 51 | notes | 集中尾注 | 9781429969352_notdis.xhtml、9781429969352_not01.xhtml | 16572 | [notes](./todo/notes.md) | 未开始 |
 | 52 | index | 索引 | 9781429969352_ind01.xhtml | 3229 | [index](./todo/index.md) | 未开始 |
-| 53 | author_bio | 作者简介 | abouttheauthor.xhtml | 57 | [about-the-author](./todo/about-the-author.md) | 未开始 |
+| 53 | author_bio | 作者简介 | abouttheauthor.xhtml | 57 | [about-the-author](./todo/about-the-author.md) | 私人草稿已保存，待自检 |
 | 54 | bibliography | 作者其他作品 | 9781429969352_adc01.xhtml | 68 | [also-by](./todo/also-by.md) | 未开始 |
 | 55 | publisher_material | 出版方通讯订阅信息 | newsletter.xhtml | 47 | [newsletter](./todo/newsletter.md) | 未开始 |
 
@@ -175,3 +175,5 @@
 - 2026-12-12：chapter-33 初稿80块已存私人工作区（无独立审校）；原表格单元格保留来源映射，源稿SHA与路径详见content-manifest.json。
 
 - 2026-12-12：acknowledgments 初稿 2 块已存私人工作区（无独立审校）；源稿 SHA 与路径详见 content-manifest.json。
+
+- 2026-12-12：about-the-author 初稿 3 块已存私人工作区（无独立审校）；源稿 SHA 与路径详见 content-manifest.json。
