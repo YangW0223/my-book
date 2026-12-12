@@ -174,7 +174,7 @@
       "proofreadingPath": "proofreading/chapter-1.md",
       "todoPath": "todo/chapter-1.md",
       "translatorSelfReviewStatus": "in_progress",
-      "independentReviewStatus": "not_started",
+      "independentReviewStatus": "annotated_scope_reviewed",
       "noteCount": 4,
       "draftStatus": "partial_draft",
       "sourceBlockCount": 174,
@@ -182,7 +182,7 @@
       "partialBlockCount": 1,
       "notesTranslatedCount": 4,
       "sourceFileSha256": "529673f7f7690281f5b03a29cb119fa5f5359709c0bbffa51d3820097d0b85b4",
-      "draftFileSha256": "9beba067a328e19cc6b032f1182ec605fc8d4f8be8ccd2a3525bd83408a5daac",
+      "draftFileSha256": "b01f3a1b55b5d2220d2c0d4427ea3f1ec14eee9cce92ac20c348cf106746d093",
       "storage": "private_library",
       "sourceArchivePath": "/my-book/never-split-the-difference/sources/chapter-1.json",
       "draftArchivePath": "/my-book/never-split-the-difference/drafts/chapter-1.json",
@@ -223,6 +223,20 @@
         "proofSha256": "0378f934f1bbbb947645edfa7ff4f95061df1de82905c1bf96ae3016ec2c0187",
         "evidencePath": "/my-book/never-split-the-difference/proofreading/chapter-1-reading-check.json",
         "evidenceSha256": "2496d6f5365fef4b9ee9303078ff71de37a226caa64c4152e02a3f26a62aa1d8"
+      },
+      "independentReview": {
+        "date": "2026-12-12",
+        "scope": "every_mapped_block_against_epub",
+        "outcome": "annotated",
+        "reviewedBlocks": 174,
+        "reviewedNotes": 4,
+        "issuesClosed": 7,
+        "remainingPartialBlocks": [
+          "chapter-1-b0085"
+        ],
+        "acceptedDraftSha256": "b01f3a1b55b5d2220d2c0d4427ea3f1ec14eee9cce92ac20c348cf106746d093",
+        "evidenceArchivePath": "/my-book/never-split-the-difference/proofreading/chapter-1-independent-check.json",
+        "evidenceSha256": "4eefcf13a690cf3791699d73b822a9dcba09dacd1e1a3a073b55929f636fc1f0"
       }
     },
     {
@@ -1412,7 +1426,9 @@
     "independentReviewedCount": 5,
     "publishedCount": 0,
     "partialDraftCount": 6,
-    "independentReviewedChapters": 1
+    "independentReviewedChapters": 1,
+    "annotatedScopeReviewedCount": 1,
+    "independentReviewDecisionsCount": 6
   },
   "publicRights": "not_verified",
   "structureAudit": {

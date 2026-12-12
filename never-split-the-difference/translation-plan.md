@@ -11,7 +11,7 @@
 | 1 | `front-matter` | 封面与扉页 | `titlepage.xhtml`、`text/part0000.html` | 0 | 待独立审校 |
 | 2 | `dedication` | 献词 | `text/part0001.html` | 21 | 待独立审校 |
 | 3 | `table-of-contents` | 目录与电子书导航 | `text/part0002_split_000.html`、`text/part0002_split_001.html` | 438 | 独审通过，私人审定稿 |
-| 4 | `chapter-1` | 谈判的新规则 | `text/part0003.html` | 6487 | 普通块已自检，1处带提示概述 |
+| 4 | `chapter-1` | 谈判的新规则 | `text/part0003.html` | 6487 | 带删节范围独审通过（1处概述） |
 | 5 | `chapter-2` | 镜像回应 | `text/part0004.html` | 8352 | 普通块已自检，1处带提示概述 |
 | 6 | `chapter-3` | 不必感同身受，识别并说出情绪 | `text/part0005.html` | 7656 | 未开始 |
 | 7 | `chapter-4` | 警惕“是”，掌握“不” | `text/part0006.html` | 6484 | 未开始 |
