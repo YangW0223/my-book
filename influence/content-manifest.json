@@ -365,8 +365,8 @@
       "noteReferences": 1,
       "plannedUnits": "按完整论证与故事分段",
       "status": "draft",
-      "sourceAuditStatus": "source_blocks_registered_and_coverage_checked",
-      "translatorSelfReviewStatus": "not_started",
+      "sourceAuditStatus": "source_rechecked_g1_complete",
+      "translatorSelfReviewStatus": "completed_pending_independent_review",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/introduction.json",
       "draftPath": "drafts/introduction.json",
@@ -378,7 +378,7 @@
       "draftArchive": {
         "status": "uploaded_private_library",
         "location": "/my-book/influence/drafts/introduction.json",
-        "sha256": "7cb1a2306417ab2538d36710181e7ffa64f0d722888c4a5a896b87251a67e3fe"
+        "sha256": "8b2fd875d0dbaeb81e08ecb4bb205f7c09f44180513221a502c34af5e788b8b6"
       },
       "sourceArchive": {
         "location": "/my-book/influence/sources/introduction.json",
@@ -386,7 +386,8 @@
       },
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/introduction.md",
-        "status": "coverage_record_only"
+        "status": "translator_self_review_completed",
+        "sha256": "082169e56233cfddcf6a9667d61b3fecc9fb3da83ae76530a32023ada66acbef"
       },
       "coverage": {
         "expected": 14,
@@ -394,7 +395,26 @@
         "missing": 0,
         "duplicate": 0,
         "unmapped": 0
-      }
+      },
+      "initialReview": {
+        "date": "2026-12-12",
+        "reviewedBlocks": 14,
+        "passes": [
+          "source_comparison",
+          "chinese_readthrough",
+          "final_source_recheck"
+        ],
+        "correctedBlocks": 4,
+        "previousDraftSha256": "7cb1a2306417ab2538d36710181e7ffa64f0d722888c4a5a896b87251a67e3fe",
+        "previousDraftArchive": "/my-book/influence/review-history/2026-12-12-initial/introduction.json",
+        "readbackSha256": "8b2fd875d0dbaeb81e08ecb4bb205f7c09f44180513221a502c34af5e788b8b6",
+        "independentReviewStatus": "not_started",
+        "g1": "complete",
+        "publicRelease": "blocked_permission_unverified"
+      },
+      "pendingCrossUnitChecks": [
+        "集中尾注按最终核验的章内稿复用，未勾选集中尾注同步完成。"
+      ]
     },
     {
       "id": "chapter-1",
@@ -1190,7 +1210,8 @@
       "pendingItems": [
         "notes-0087、0128、0156、0170、0171继承各章原注草稿概括表达，未作完整逐句验收。",
         "三遍自检及独立审校未执行。",
-        "集中尾注复用待同步：preface-note-1、preface-note-2 已在序言自检修订，notes最终验收须按源路径/XPath/原文哈希复用最终核验稿；此项不计新增未译块。"
+        "集中尾注复用待同步：preface-note-1、preface-note-2 已在序言自检修订，notes最终验收须按源路径/XPath/原文哈希复用最终核验稿；此项不计新增未译块。",
+        "集中尾注复用待同步：introduction-note-1 已在导言自检修订，notes最终验收须按源路径/XPath/原文哈希复用最终核验稿；此项不计新增未译块。"
       ]
     },
     {
@@ -1559,7 +1580,7 @@
     "publishedChapterCount": 0,
     "status": "preparing",
     "partialDraftCount": 8,
-    "translatorSelfReviewCompletedCount": 5,
-    "currentTask": "introduction"
+    "translatorSelfReviewCompletedCount": 6,
+    "currentTask": "chapter-1"
   }
 }
