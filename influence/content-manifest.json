@@ -452,15 +452,62 @@
       "imageReferences": 9,
       "noteReferences": 18,
       "plannedUnits": "章首引入；Liking for Profit；Why Do I Like You? Let Me List the Reasons（按外貌、相似性、赞美、接触合作、条件作用与联想、新闻体育小节拆分）；Defense；SUMMARY",
-      "status": "not_started",
-      "sourceAuditStatus": "structure_checked_content_audit_pending",
+      "status": "draft",
+      "sourceAuditStatus": "source_blocks_registered_all_images_viewed",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/chapter-3.json",
       "draftPath": "drafts/chapter-3.json",
       "translationPath": "translations/chapter-3.json",
       "proofreadingPath": "proofreading/chapter-3.md",
-      "todoPath": "todo/chapter-3.md"
+      "todoPath": "todo/chapter-3.md",
+      "sourceBlockCount": 247,
+      "mappedBlockCount": 247,
+      "translatedBlockCount": 247,
+      "coverage": {
+        "expected": 247,
+        "mapped": 247,
+        "translated": 247,
+        "partial": 0,
+        "missing": 0,
+        "duplicate": 0,
+        "unmapped": 0,
+        "bodyText": {
+          "expected": 214,
+          "mapped": 214,
+          "translated": 214,
+          "partial": 0
+        },
+        "authorNotes": {
+          "expected": 24,
+          "translated": 24,
+          "uniqueNoteTargets": 18
+        },
+        "images": {
+          "expected": 9,
+          "mapped": 9,
+          "translated": 9,
+          "partial": 0
+        }
+      },
+      "draftArchive": {
+        "status": "uploaded_private_library",
+        "location": "/my-book/influence/drafts/chapter-3.json",
+        "sha256": "c4b872f97684897dd21ad13aad95dd6bf05d84d7a895206a2fb682560ab16226"
+      },
+      "sourceArchive": {
+        "location": "/my-book/influence/sources/chapter-3.json",
+        "sha256": "6d70068f92b2bbea8f8ad744af9040cfe95c52b4659af135d338f3420464aaa8"
+      },
+      "proofreadingArchive": {
+        "location": "/my-book/influence/proofreading/chapter-3.md",
+        "status": "coverage_record_only"
+      },
+      "pendingItems": [
+        "chapter-3-106：原文自拍与镜像的序号看似相反，译文保留原文，审校时确认是否需要译注。",
+        "chapter-3-image-06：原剪辑两栏错接，按句子连续性恢复阅读顺序，待对图复核。背景包装、表盘刻度及远处显示牌保留原图。",
+        "三遍自检及独立审校未执行。"
+      ]
     },
     {
       "id": "chapter-4",
@@ -818,7 +865,7 @@
   "progress": {
     "totalSpineEntries": 25,
     "bodyChapters": 9,
-    "draftCount": 6,
+    "draftCount": 7,
     "independentReviewPassedCount": 0,
     "publishedChapterCount": 0,
     "status": "preparing",
