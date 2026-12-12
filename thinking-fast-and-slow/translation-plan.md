@@ -66,7 +66,7 @@
 | 52 | index | 索引 | 9781429969352_ind01.xhtml | 3229 | [index](./todo/index.md) | 未开始 |
 | 53 | author_bio | 作者简介 | abouttheauthor.xhtml | 57 | [about-the-author](./todo/about-the-author.md) | 私人草稿已保存，待自检 |
 | 54 | bibliography | 作者其他作品 | 9781429969352_adc01.xhtml | 68 | [also-by](./todo/also-by.md) | 私人草稿已保存，待自检 |
-| 55 | publisher_material | 出版方通讯订阅信息 | newsletter.xhtml | 47 | [newsletter](./todo/newsletter.md) | 未开始 |
+| 55 | publisher_material | 出版方通讯订阅信息 | newsletter.xhtml | 47 | [newsletter](./todo/newsletter.md) | 私人草稿已保存，待自检 |
 
 词数为正文 XML body 粗估，正文内英文、数字等均可能计入，不是翻译完整性证据；脚注、图中文字、集中尾注的工作量另核。目录及题名为工作译名。附录 A/B 约 8 千英文词、集中尾注约 1.65 万词，建议按原论文自然小节或实际尾注归属分批；普通章同样以自然论证块为界，不按固定词数切割。各篇真实小节见对应 TODO；章首无标题内容须一并处理，原始小节标签和首尾段落待 G0 确认。
 
@@ -181,3 +181,5 @@
 - 2026-12-12：also-by 初稿 7 块已存私人工作区（无独立审校）；源稿 SHA 与路径详见 content-manifest.json。
 
 - 2026-12-12：chapter-34 初稿86块已存私人工作区（无独立审校）；图14已目视核对并译入对应块，源稿SHA与路径详见content-manifest.json。
+
+- 2026-12-12：newsletter 初稿9块已存私人工作区（无独立审校）；源稿 SHA 与路径详见 content-manifest.json。

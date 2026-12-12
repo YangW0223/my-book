@@ -36,7 +36,7 @@
     "chapterCount": 38,
     "partCount": 5,
     "trackedUnits": 55,
-    "draftCount": 44,
+    "draftCount": 45,
     "independentReviewedCount": 0,
     "publishedCount": 0,
     "spineCoverage": 70
@@ -2549,9 +2549,31 @@
       "sections": [
         "实际收录文案与原链接；不补写外部内容"
       ],
-      "status": "not_started",
+      "status": "draft",
       "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started"
+      "independentReviewStatus": "not_started",
+      "sourceBlockCount": 9,
+      "translatedBlockCount": 9,
+      "coverage": {
+        "expected": 9,
+        "translated": 9,
+        "missing": 0,
+        "duplicate": 0,
+        "withoutSource": 0
+      },
+      "sourceArchive": {
+        "location": "/my-book/thinking-fast-and-slow/sources/newsletter.json",
+        "sha256": "11da1a0f65481086229034634dd4aefeabe53bca9fb40f8e33b3b97d6da87f99",
+        "sizeBytes": 5813
+      },
+      "draftArchive": {
+        "location": "/my-book/thinking-fast-and-slow/drafts/newsletter.json",
+        "sha256": "a4884d64b5fc2c5764b108aad4d92307b3697a95c4d44413703da387976c7724",
+        "sizeBytes": 2005
+      },
+      "storage": "private_library",
+      "sourceAuditNotes": "保留段落顺序、出版社名与全部链接；目视核对 Sign Up 按钮，两处相同图片为兼容资源，逻辑按钮仅呈现一次。",
+      "proofreadingPath": "proofreading/newsletter.md"
     }
   ]
 }

@@ -1,6 +1,6 @@
 # 《思考，快与慢》· TODO 总索引
 
-**正文草稿 34/38；草稿 44；独立审校 0；正式发布 0。** 共 55 个跟踪单元（包含 5 部标题与书前/书后资料）。[详细计划](../translation-plan.md) · [书内规则](../AGENTS.md) · [统一审校准则](../../TRANSLATION_STANDARDS.md)
+**正文草稿 34/38；草稿 45；独立审校 0；正式发布 0。** 共 55 个跟踪单元（包含 5 部标题与书前/书后资料）。[详细计划](../translation-plan.md) · [书内规则](../AGENTS.md) · [统一审校准则](../../TRANSLATION_STANDARDS.md)
 
 ## M0 准备
 - [x] 读取本次 EPUB、核对元数据、大小、SHA-256 与 ZIP 完整性。
@@ -68,7 +68,7 @@
 | 52 | index | 索引 | 9781429969352_ind01.xhtml | 3229 | [index](./index.md) | 未开始 |
 | 53 | author_bio | 作者简介 | abouttheauthor.xhtml | 57 | [about-the-author](./about-the-author.md) | 私人草稿已保存，待自检 |
 | 54 | bibliography | 作者其他作品 | 9781429969352_adc01.xhtml | 68 | [also-by](./also-by.md) | 私人草稿已保存，待自检 |
-| 55 | publisher_material | 出版方通讯订阅信息 | newsletter.xhtml | 47 | [newsletter](./newsletter.md) | 未开始 |
+| 55 | publisher_material | 出版方通讯订阅信息 | newsletter.xhtml | 47 | [newsletter](./newsletter.md) | 私人草稿已保存，待自检 |
 
 ## 下一任务
 [part-5](./part-5.md)。恢复时重新打开实际 EPUB 核对 SHA；私人草稿尚未经过三遍自检或独立审校。
@@ -167,3 +167,5 @@
 - 2026-12-12：also-by 私人初稿 7 块（含需保留资源），来源 ID 对齐检查通过，已归档；未进行三遍自检或独立审校。
 
 - 2026-12-12：chapter-34 私人初稿86块（正文79、尾注7，含图14一处），来源ID对齐检查通过，已归档；未进行三遍自检或独立审校。
+
+- 2026-12-12：newsletter 私人初稿9块，来源ID对齐，已归档；未自检或独审。
