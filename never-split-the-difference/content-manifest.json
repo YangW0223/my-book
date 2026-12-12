@@ -133,7 +133,7 @@
       "kind": "chapter",
       "title": "THE NEW RULES",
       "titleZhWorking": "谈判的新规则",
-      "status": "not_started",
+      "status": "in_progress",
       "epubResources": [
         "text/part0003.html"
       ],
@@ -160,9 +160,20 @@
       "translationPath": "translations/chapter-1.json",
       "proofreadingPath": "proofreading/chapter-1.md",
       "todoPath": "todo/chapter-1.md",
-      "translatorSelfReviewStatus": "not_started",
+      "translatorSelfReviewStatus": "in_progress",
       "independentReviewStatus": "not_started",
-      "noteCount": 4
+      "noteCount": 4,
+      "draftStatus": "partial_draft",
+      "sourceBlockCount": 174,
+      "translatedBlockCount": 168,
+      "partialBlockCount": 6,
+      "notesTranslatedCount": 4,
+      "sourceFileSha256": "529673f7f7690281f5b03a29cb119fa5f5359709c0bbffa51d3820097d0b85b4",
+      "draftFileSha256": "c8490ac03a1f0b2b87b7a631c5d26c13f64856efa68b0e7317ea1270d21fa41a",
+      "storage": "private_library",
+      "sourceArchivePath": "/my-book/never-split-the-difference/sources/chapter-1.json",
+      "draftArchivePath": "/my-book/never-split-the-difference/drafts/chapter-1.json",
+      "reviewArchivePath": "/my-book/never-split-the-difference/proofreading/chapter-1.md"
     },
     {
       "id": "chapter-2",
@@ -767,7 +778,8 @@
     "plannedEntries": 22,
     "draftCount": 3,
     "independentReviewedCount": 0,
-    "publishedCount": 0
+    "publishedCount": 0,
+    "partialDraftCount": 1
   },
   "publicRights": "not_verified"
 }

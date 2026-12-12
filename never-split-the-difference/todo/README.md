@@ -1,16 +1,16 @@
 # 本书翻译 TODO
 
 - [详细翻译计划](../translation-plan.md)；[原文归档](../original/README.md)；[统一术语](../glossary.md)。
-- 正文 0/10；书前资料草稿 3/3，独审0，正式发布0。
-- 下一项：chapter-1。
+- 正文 0/10；书前资料草稿 3/3，第1章部分草稿（168/174正文块、4条尾注），独审0，正式发布0。
+- 当前项：chapter-1 部分草稿的三遍自检与遗留问题记录；后续 chapter-2。
 - 原件已保存私人 Library；公开传播许可未核验，阻塞公开全文及未经许可图像/译文发布，不阻塞私人翻译准备。
 
 | 顺序 | 篇章 | TODO | 状态 | 已核验提交 |
 |---|---|---|---|---|
 | 1 | 封面与扉页 | [front-matter](front-matter.md) | 待独立审校（私人草稿） | ff08f8f4 |
 | 2 | 献词 | [dedication](dedication.md) | 待独立审校（私人草稿） | da3edcde |
-| 3 | 目录与电子书导航 | [table-of-contents](table-of-contents.md) | 待独立审校（私人草稿） | 本次提交，远端核验后补记 |
-| 4 | 谈判的新规则 | [chapter-1](chapter-1.md) | 未开始 | — |
+| 3 | 目录与电子书导航 | [table-of-contents](table-of-contents.md) | 待独立审校（私人草稿） | 212958b8 |
+| 4 | 谈判的新规则 | [chapter-1](chapter-1.md) | 部分草稿（私人，G1未通过） | 本次提交，远端核验后补记 |
 | 5 | 镜像回应 | [chapter-2](chapter-2.md) | 未开始 | — |
 | 6 | 不必感同身受，识别并说出情绪 | [chapter-3](chapter-3.md) | 未开始 | — |
 | 7 | 警惕“是”，掌握“不” | [chapter-4](chapter-4.md) | 未开始 | — |
