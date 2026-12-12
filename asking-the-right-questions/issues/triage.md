@@ -1,0 +1,40 @@
+# 《学会提问》第12版｜问题分类与状态
+
+基准提交：`b3ffe256020b1dae16462b37f053e14b681a609f`。逐份读取15份历史问题记录，合计131个编号（原130项另加FM-IND-01）。此处仅进行台账分类，不是独立语义复核；保留原始编号、OPEN及历史证据，当前分类以[triage.json](./triage.json)为准。复合事项按主要性质计数一次，仍需处理原记录的所有核查要求。尚未证明未修复缺陷为零。
+
+| 性质 | 数量 | 处理状态 |
+|---|---:|---|
+| 有具体修订记录的缺陷（`recorded_defect`） | 22 | `fixed_pending_review` |
+| 待验证的翻译风险（`translation_risk`） | 27 | `needs_verification` |
+| 原书或抽取疑点（`source_question`） | 17 | `needs_verification` |
+| 图表与排版任务（`visual_task`） | 18 | `layout_pending` |
+| 常规验收任务（`acceptance_check`） | 47 | `pending_check` |
+| 合计 | 131 | 未关闭 |
+
+## 逐篇分流
+
+| 篇章（原记录） | 已记录缺陷待复核 | 翻译风险 | 原书疑点 | 图表／排版 | 常规验收 |
+|---|---|---|---|---|---|
+| [front-matter](./front-matter.md) | FM-IND-01 | — | — | — | — |
+| [chapter-1](./chapter-1.md) | — | — | C1-01、C1-02 | C1-03、C1-04、C1-05 | C1-06、C1-07 |
+| [chapter-2](./chapter-2.md) | — | — | C2-01 | — | C2-02、C2-03、C2-04 |
+| [chapter-3](./chapter-3.md) | — | C3-01、C3-04 | — | C3-02、C3-03 | C3-05 |
+| [chapter-4](./chapter-4.md) | C4-02、C4-03、C4-07 | — | C4-04、C4-05 | C4-01 | C4-06 |
+| [chapter-5](./chapter-5.md) | C5-08、C5-09 | — | C5-01、C5-04、C5-06 | C5-02、C5-03、C5-05 | C5-07 |
+| [chapter-6](./chapter-6.md) | C6-05、C6-07、C6-08 | C6-04 | — | — | C6-01、C6-02、C6-03、C6-06 |
+| [chapter-7](./chapter-7.md) | — | C7-07 | C7-03 | C7-02 | C7-01、C7-04、C7-05、C7-06 |
+| [chapter-8](./chapter-8.md) | C8-11、C8-12 | C8-02、C8-05、C8-06、C8-08、C8-13 | C8-01 | C8-04 | C8-03、C8-07、C8-09、C8-10 |
+| [chapter-9](./chapter-9.md) | C9-12、C9-13、C9-14 | C9-04、C9-08 | C9-01、C9-10 | C9-02、C9-06、C9-07 | C9-03、C9-05、C9-09、C9-11 |
+| [chapter-10](./chapter-10.md) | C10-11、C10-12、C10-13 | C10-01、C10-04、C10-07 | C10-06 | C10-02 | C10-03、C10-05、C10-08、C10-09、C10-10 |
+| [chapter-11](./chapter-11.md) | — | C11-06、C11-07、C11-08、C11-12 | — | C11-03 | C11-01、C11-02、C11-04、C11-05、C11-09、C11-10、C11-11 |
+| [chapter-12](./chapter-12.md) | C12-01、C12-02、C12-04、C12-10 | C12-03、C12-06 | C12-07 | — | C12-05、C12-08、C12-09 |
+| [chapter-13](./chapter-13.md) | C13-13 | C13-01、C13-02、C13-03、C13-04、C13-07、C13-08 | — | C13-10、C13-11 | C13-05、C13-06、C13-09、C13-12 |
+| [index](./index.md) | — | INDEX-08 | INDEX-03、INDEX-04、INDEX-06 | — | INDEX-01、INDEX-02、INDEX-05、INDEX-07 |
+
+## 状态与处理规则
+
+- 性质（category）与状态（status）分别维护。已记录缺陷仅表示历史记录中有具体修订事实；`fixed_pending_review` 不代表本轮独立核实。风险条目中有定向修订的以 `revisionReported` 提示，不自动认定为缺陷。
+- `needs_verification` 先回查原文，确认实际缺陷才改为 `recorded_defect` 与 `open`（未修复）。原书疑点先区分原书问题与抽取问题，保持作者原意，必要时注明依据；不擅自改写。
+- `pending_check` 为验收任务，由[独审TODO](../todo/independent-review.md)执行，不计作翻译错误。图表 `layout_pending` 必须在G2确认文字、数值及语义关系，只有最终页面形式可以留给G3。
+- 独审发现缺陷按根准则P0–P3定级（不以分类代替严重程度），登记实际PDF页、源块、文件哈希、修订及复核证据。独立复核确认、验收完成或有依据保留后才置 `verified`／`closed`；不自动关闭问题。
+- `openIssueCount` 仍表示未关闭的历史编号（含验收任务），不是未修复的译文错误数。独审、G2及发布独立统计。

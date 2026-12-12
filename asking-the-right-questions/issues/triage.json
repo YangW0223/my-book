@@ -1,0 +1,1333 @@
+{
+  "version": 1,
+  "bookId": "asking-the-right-questions",
+  "sourceSnapshot": "b3ffe256020b1dae16462b37f053e14b681a609f",
+  "date": "2026-12-12",
+  "scope": "历史台账逐项分类，非独立语义审校；保留所有编号，未关闭任何问题",
+  "count": 131,
+  "counts": {
+    "recorded_defect": 22,
+    "translation_risk": 27,
+    "source_question": 17,
+    "visual_task": 18,
+    "acceptance_check": 47
+  },
+  "statusCounts": {
+    "fixed_pending_review": 22,
+    "needs_verification": 44,
+    "layout_pending": 18,
+    "pending_check": 47
+  },
+  "items": [
+    {
+      "id": "FM-IND-01",
+      "unit": "front-matter",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/front-matter.md"
+    },
+    {
+      "id": "C1-01",
+      "unit": "chapter-1",
+      "category": "source_question",
+      "status": "needs_verification",
+      "gate": "G2",
+      "revisionReported": true,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-1.md"
+    },
+    {
+      "id": "C1-02",
+      "unit": "chapter-1",
+      "category": "source_question",
+      "status": "needs_verification",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-1.md"
+    },
+    {
+      "id": "C1-03",
+      "unit": "chapter-1",
+      "category": "visual_task",
+      "status": "layout_pending",
+      "gate": "G2/G3",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-1.md"
+    },
+    {
+      "id": "C1-04",
+      "unit": "chapter-1",
+      "category": "visual_task",
+      "status": "layout_pending",
+      "gate": "G2/G3",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-1.md"
+    },
+    {
+      "id": "C1-05",
+      "unit": "chapter-1",
+      "category": "visual_task",
+      "status": "layout_pending",
+      "gate": "G2/G3",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-1.md"
+    },
+    {
+      "id": "C1-06",
+      "unit": "chapter-1",
+      "category": "acceptance_check",
+      "status": "pending_check",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-1.md"
+    },
+    {
+      "id": "C1-07",
+      "unit": "chapter-1",
+      "category": "acceptance_check",
+      "status": "pending_check",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-1.md"
+    },
+    {
+      "id": "C2-01",
+      "unit": "chapter-2",
+      "category": "source_question",
+      "status": "needs_verification",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-2.md"
+    },
+    {
+      "id": "C2-02",
+      "unit": "chapter-2",
+      "category": "acceptance_check",
+      "status": "pending_check",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-2.md"
+    },
+    {
+      "id": "C2-03",
+      "unit": "chapter-2",
+      "category": "acceptance_check",
+      "status": "pending_check",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-2.md"
+    },
+    {
+      "id": "C2-04",
+      "unit": "chapter-2",
+      "category": "acceptance_check",
+      "status": "pending_check",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-2.md"
+    },
+    {
+      "id": "C3-01",
+      "unit": "chapter-3",
+      "category": "translation_risk",
+      "status": "needs_verification",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-3.md"
+    },
+    {
+      "id": "C3-02",
+      "unit": "chapter-3",
+      "category": "visual_task",
+      "status": "layout_pending",
+      "gate": "G2/G3",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-3.md"
+    },
+    {
+      "id": "C3-03",
+      "unit": "chapter-3",
+      "category": "visual_task",
+      "status": "layout_pending",
+      "gate": "G2/G3",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-3.md"
+    },
+    {
+      "id": "C3-04",
+      "unit": "chapter-3",
+      "category": "translation_risk",
+      "status": "needs_verification",
+      "gate": "G2",
+      "revisionReported": true,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-3.md"
+    },
+    {
+      "id": "C3-05",
+      "unit": "chapter-3",
+      "category": "acceptance_check",
+      "status": "pending_check",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-3.md"
+    },
+    {
+      "id": "C4-01",
+      "unit": "chapter-4",
+      "category": "visual_task",
+      "status": "layout_pending",
+      "gate": "G2/G3",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-4.md"
+    },
+    {
+      "id": "C4-02",
+      "unit": "chapter-4",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-4.md"
+    },
+    {
+      "id": "C4-03",
+      "unit": "chapter-4",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-4.md"
+    },
+    {
+      "id": "C4-04",
+      "unit": "chapter-4",
+      "category": "source_question",
+      "status": "needs_verification",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-4.md"
+    },
+    {
+      "id": "C4-05",
+      "unit": "chapter-4",
+      "category": "source_question",
+      "status": "needs_verification",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-4.md"
+    },
+    {
+      "id": "C4-06",
+      "unit": "chapter-4",
+      "category": "acceptance_check",
+      "status": "pending_check",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-4.md"
+    },
+    {
+      "id": "C4-07",
+      "unit": "chapter-4",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-4.md"
+    },
+    {
+      "id": "C5-01",
+      "unit": "chapter-5",
+      "category": "source_question",
+      "status": "needs_verification",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-5.md"
+    },
+    {
+      "id": "C5-02",
+      "unit": "chapter-5",
+      "category": "visual_task",
+      "status": "layout_pending",
+      "gate": "G2/G3",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-5.md"
+    },
+    {
+      "id": "C5-03",
+      "unit": "chapter-5",
+      "category": "visual_task",
+      "status": "layout_pending",
+      "gate": "G2/G3",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-5.md"
+    },
+    {
+      "id": "C5-04",
+      "unit": "chapter-5",
+      "category": "source_question",
+      "status": "needs_verification",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-5.md"
+    },
+    {
+      "id": "C5-05",
+      "unit": "chapter-5",
+      "category": "visual_task",
+      "status": "layout_pending",
+      "gate": "G2/G3",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-5.md"
+    },
+    {
+      "id": "C5-06",
+      "unit": "chapter-5",
+      "category": "source_question",
+      "status": "needs_verification",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-5.md"
+    },
+    {
+      "id": "C5-07",
+      "unit": "chapter-5",
+      "category": "acceptance_check",
+      "status": "pending_check",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-5.md"
+    },
+    {
+      "id": "C5-08",
+      "unit": "chapter-5",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-5.md"
+    },
+    {
+      "id": "C5-09",
+      "unit": "chapter-5",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-5.md"
+    },
+    {
+      "id": "C6-01",
+      "unit": "chapter-6",
+      "category": "acceptance_check",
+      "status": "pending_check",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-6.md"
+    },
+    {
+      "id": "C6-02",
+      "unit": "chapter-6",
+      "category": "acceptance_check",
+      "status": "pending_check",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-6.md"
+    },
+    {
+      "id": "C6-03",
+      "unit": "chapter-6",
+      "category": "acceptance_check",
+      "status": "pending_check",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-6.md"
+    },
+    {
+      "id": "C6-04",
+      "unit": "chapter-6",
+      "category": "translation_risk",
+      "status": "needs_verification",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-6.md"
+    },
+    {
+      "id": "C6-05",
+      "unit": "chapter-6",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-6.md"
+    },
+    {
+      "id": "C6-06",
+      "unit": "chapter-6",
+      "category": "acceptance_check",
+      "status": "pending_check",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-6.md"
+    },
+    {
+      "id": "C6-07",
+      "unit": "chapter-6",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-6.md"
+    },
+    {
+      "id": "C6-08",
+      "unit": "chapter-6",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-6.md"
+    },
+    {
+      "id": "C7-01",
+      "unit": "chapter-7",
+      "category": "acceptance_check",
+      "status": "pending_check",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-7.md"
+    },
+    {
+      "id": "C7-02",
+      "unit": "chapter-7",
+      "category": "visual_task",
+      "status": "layout_pending",
+      "gate": "G2/G3",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-7.md"
+    },
+    {
+      "id": "C7-03",
+      "unit": "chapter-7",
+      "category": "source_question",
+      "status": "needs_verification",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-7.md"
+    },
+    {
+      "id": "C7-04",
+      "unit": "chapter-7",
+      "category": "acceptance_check",
+      "status": "pending_check",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-7.md"
+    },
+    {
+      "id": "C7-05",
+      "unit": "chapter-7",
+      "category": "acceptance_check",
+      "status": "pending_check",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-7.md"
+    },
+    {
+      "id": "C7-06",
+      "unit": "chapter-7",
+      "category": "acceptance_check",
+      "status": "pending_check",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-7.md"
+    },
+    {
+      "id": "C7-07",
+      "unit": "chapter-7",
+      "category": "translation_risk",
+      "status": "needs_verification",
+      "gate": "G2",
+      "revisionReported": true,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-7.md"
+    },
+    {
+      "id": "C8-01",
+      "unit": "chapter-8",
+      "category": "source_question",
+      "status": "needs_verification",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-8.md"
+    },
+    {
+      "id": "C8-02",
+      "unit": "chapter-8",
+      "category": "translation_risk",
+      "status": "needs_verification",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-8.md"
+    },
+    {
+      "id": "C8-03",
+      "unit": "chapter-8",
+      "category": "acceptance_check",
+      "status": "pending_check",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-8.md"
+    },
+    {
+      "id": "C8-04",
+      "unit": "chapter-8",
+      "category": "visual_task",
+      "status": "layout_pending",
+      "gate": "G2/G3",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-8.md"
+    },
+    {
+      "id": "C8-05",
+      "unit": "chapter-8",
+      "category": "translation_risk",
+      "status": "needs_verification",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-8.md"
+    },
+    {
+      "id": "C8-06",
+      "unit": "chapter-8",
+      "category": "translation_risk",
+      "status": "needs_verification",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-8.md"
+    },
+    {
+      "id": "C8-07",
+      "unit": "chapter-8",
+      "category": "acceptance_check",
+      "status": "pending_check",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-8.md"
+    },
+    {
+      "id": "C8-08",
+      "unit": "chapter-8",
+      "category": "translation_risk",
+      "status": "needs_verification",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-8.md"
+    },
+    {
+      "id": "C8-09",
+      "unit": "chapter-8",
+      "category": "acceptance_check",
+      "status": "pending_check",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-8.md"
+    },
+    {
+      "id": "C8-10",
+      "unit": "chapter-8",
+      "category": "acceptance_check",
+      "status": "pending_check",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-8.md"
+    },
+    {
+      "id": "C8-11",
+      "unit": "chapter-8",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-8.md"
+    },
+    {
+      "id": "C8-12",
+      "unit": "chapter-8",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-8.md"
+    },
+    {
+      "id": "C8-13",
+      "unit": "chapter-8",
+      "category": "translation_risk",
+      "status": "needs_verification",
+      "gate": "G2",
+      "revisionReported": true,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-8.md"
+    },
+    {
+      "id": "C9-01",
+      "unit": "chapter-9",
+      "category": "source_question",
+      "status": "needs_verification",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-9.md"
+    },
+    {
+      "id": "C9-02",
+      "unit": "chapter-9",
+      "category": "visual_task",
+      "status": "layout_pending",
+      "gate": "G2/G3",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-9.md"
+    },
+    {
+      "id": "C9-03",
+      "unit": "chapter-9",
+      "category": "acceptance_check",
+      "status": "pending_check",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-9.md"
+    },
+    {
+      "id": "C9-04",
+      "unit": "chapter-9",
+      "category": "translation_risk",
+      "status": "needs_verification",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-9.md"
+    },
+    {
+      "id": "C9-05",
+      "unit": "chapter-9",
+      "category": "acceptance_check",
+      "status": "pending_check",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-9.md"
+    },
+    {
+      "id": "C9-06",
+      "unit": "chapter-9",
+      "category": "visual_task",
+      "status": "layout_pending",
+      "gate": "G2/G3",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-9.md"
+    },
+    {
+      "id": "C9-07",
+      "unit": "chapter-9",
+      "category": "visual_task",
+      "status": "layout_pending",
+      "gate": "G2/G3",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-9.md"
+    },
+    {
+      "id": "C9-08",
+      "unit": "chapter-9",
+      "category": "translation_risk",
+      "status": "needs_verification",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-9.md"
+    },
+    {
+      "id": "C9-09",
+      "unit": "chapter-9",
+      "category": "acceptance_check",
+      "status": "pending_check",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-9.md"
+    },
+    {
+      "id": "C9-10",
+      "unit": "chapter-9",
+      "category": "source_question",
+      "status": "needs_verification",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-9.md"
+    },
+    {
+      "id": "C9-11",
+      "unit": "chapter-9",
+      "category": "acceptance_check",
+      "status": "pending_check",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-9.md"
+    },
+    {
+      "id": "C9-12",
+      "unit": "chapter-9",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-9.md"
+    },
+    {
+      "id": "C9-13",
+      "unit": "chapter-9",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-9.md"
+    },
+    {
+      "id": "C9-14",
+      "unit": "chapter-9",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-9.md"
+    },
+    {
+      "id": "C10-01",
+      "unit": "chapter-10",
+      "category": "translation_risk",
+      "status": "needs_verification",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-10.md"
+    },
+    {
+      "id": "C10-02",
+      "unit": "chapter-10",
+      "category": "visual_task",
+      "status": "layout_pending",
+      "gate": "G2/G3",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-10.md"
+    },
+    {
+      "id": "C10-03",
+      "unit": "chapter-10",
+      "category": "acceptance_check",
+      "status": "pending_check",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-10.md"
+    },
+    {
+      "id": "C10-04",
+      "unit": "chapter-10",
+      "category": "translation_risk",
+      "status": "needs_verification",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-10.md"
+    },
+    {
+      "id": "C10-05",
+      "unit": "chapter-10",
+      "category": "acceptance_check",
+      "status": "pending_check",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-10.md"
+    },
+    {
+      "id": "C10-06",
+      "unit": "chapter-10",
+      "category": "source_question",
+      "status": "needs_verification",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-10.md"
+    },
+    {
+      "id": "C10-07",
+      "unit": "chapter-10",
+      "category": "translation_risk",
+      "status": "needs_verification",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-10.md"
+    },
+    {
+      "id": "C10-08",
+      "unit": "chapter-10",
+      "category": "acceptance_check",
+      "status": "pending_check",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-10.md"
+    },
+    {
+      "id": "C10-09",
+      "unit": "chapter-10",
+      "category": "acceptance_check",
+      "status": "pending_check",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-10.md"
+    },
+    {
+      "id": "C10-10",
+      "unit": "chapter-10",
+      "category": "acceptance_check",
+      "status": "pending_check",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-10.md"
+    },
+    {
+      "id": "C10-11",
+      "unit": "chapter-10",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-10.md"
+    },
+    {
+      "id": "C10-12",
+      "unit": "chapter-10",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-10.md"
+    },
+    {
+      "id": "C10-13",
+      "unit": "chapter-10",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-10.md"
+    },
+    {
+      "id": "C11-01",
+      "unit": "chapter-11",
+      "category": "acceptance_check",
+      "status": "pending_check",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-11.md"
+    },
+    {
+      "id": "C11-02",
+      "unit": "chapter-11",
+      "category": "acceptance_check",
+      "status": "pending_check",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-11.md"
+    },
+    {
+      "id": "C11-03",
+      "unit": "chapter-11",
+      "category": "visual_task",
+      "status": "layout_pending",
+      "gate": "G2/G3",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-11.md"
+    },
+    {
+      "id": "C11-04",
+      "unit": "chapter-11",
+      "category": "acceptance_check",
+      "status": "pending_check",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-11.md"
+    },
+    {
+      "id": "C11-05",
+      "unit": "chapter-11",
+      "category": "acceptance_check",
+      "status": "pending_check",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-11.md"
+    },
+    {
+      "id": "C11-06",
+      "unit": "chapter-11",
+      "category": "translation_risk",
+      "status": "needs_verification",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-11.md"
+    },
+    {
+      "id": "C11-07",
+      "unit": "chapter-11",
+      "category": "translation_risk",
+      "status": "needs_verification",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-11.md"
+    },
+    {
+      "id": "C11-08",
+      "unit": "chapter-11",
+      "category": "translation_risk",
+      "status": "needs_verification",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-11.md"
+    },
+    {
+      "id": "C11-09",
+      "unit": "chapter-11",
+      "category": "acceptance_check",
+      "status": "pending_check",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-11.md"
+    },
+    {
+      "id": "C11-10",
+      "unit": "chapter-11",
+      "category": "acceptance_check",
+      "status": "pending_check",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-11.md"
+    },
+    {
+      "id": "C11-11",
+      "unit": "chapter-11",
+      "category": "acceptance_check",
+      "status": "pending_check",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-11.md"
+    },
+    {
+      "id": "C11-12",
+      "unit": "chapter-11",
+      "category": "translation_risk",
+      "status": "needs_verification",
+      "gate": "G2",
+      "revisionReported": true,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-11.md"
+    },
+    {
+      "id": "C12-01",
+      "unit": "chapter-12",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-12.md"
+    },
+    {
+      "id": "C12-02",
+      "unit": "chapter-12",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-12.md"
+    },
+    {
+      "id": "C12-03",
+      "unit": "chapter-12",
+      "category": "translation_risk",
+      "status": "needs_verification",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-12.md"
+    },
+    {
+      "id": "C12-04",
+      "unit": "chapter-12",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-12.md"
+    },
+    {
+      "id": "C12-05",
+      "unit": "chapter-12",
+      "category": "acceptance_check",
+      "status": "pending_check",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-12.md"
+    },
+    {
+      "id": "C12-06",
+      "unit": "chapter-12",
+      "category": "translation_risk",
+      "status": "needs_verification",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-12.md"
+    },
+    {
+      "id": "C12-07",
+      "unit": "chapter-12",
+      "category": "source_question",
+      "status": "needs_verification",
+      "gate": "G2",
+      "revisionReported": true,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-12.md"
+    },
+    {
+      "id": "C12-08",
+      "unit": "chapter-12",
+      "category": "acceptance_check",
+      "status": "pending_check",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-12.md"
+    },
+    {
+      "id": "C12-09",
+      "unit": "chapter-12",
+      "category": "acceptance_check",
+      "status": "pending_check",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-12.md"
+    },
+    {
+      "id": "C12-10",
+      "unit": "chapter-12",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-12.md"
+    },
+    {
+      "id": "C13-01",
+      "unit": "chapter-13",
+      "category": "translation_risk",
+      "status": "needs_verification",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-13.md"
+    },
+    {
+      "id": "C13-02",
+      "unit": "chapter-13",
+      "category": "translation_risk",
+      "status": "needs_verification",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-13.md"
+    },
+    {
+      "id": "C13-03",
+      "unit": "chapter-13",
+      "category": "translation_risk",
+      "status": "needs_verification",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-13.md"
+    },
+    {
+      "id": "C13-04",
+      "unit": "chapter-13",
+      "category": "translation_risk",
+      "status": "needs_verification",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-13.md"
+    },
+    {
+      "id": "C13-05",
+      "unit": "chapter-13",
+      "category": "acceptance_check",
+      "status": "pending_check",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-13.md"
+    },
+    {
+      "id": "C13-06",
+      "unit": "chapter-13",
+      "category": "acceptance_check",
+      "status": "pending_check",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-13.md"
+    },
+    {
+      "id": "C13-07",
+      "unit": "chapter-13",
+      "category": "translation_risk",
+      "status": "needs_verification",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-13.md"
+    },
+    {
+      "id": "C13-08",
+      "unit": "chapter-13",
+      "category": "translation_risk",
+      "status": "needs_verification",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-13.md"
+    },
+    {
+      "id": "C13-09",
+      "unit": "chapter-13",
+      "category": "acceptance_check",
+      "status": "pending_check",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-13.md"
+    },
+    {
+      "id": "C13-10",
+      "unit": "chapter-13",
+      "category": "visual_task",
+      "status": "layout_pending",
+      "gate": "G2/G3",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-13.md"
+    },
+    {
+      "id": "C13-11",
+      "unit": "chapter-13",
+      "category": "visual_task",
+      "status": "layout_pending",
+      "gate": "G2/G3",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-13.md"
+    },
+    {
+      "id": "C13-12",
+      "unit": "chapter-13",
+      "category": "acceptance_check",
+      "status": "pending_check",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-13.md"
+    },
+    {
+      "id": "C13-13",
+      "unit": "chapter-13",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/chapter-13.md"
+    },
+    {
+      "id": "INDEX-01",
+      "unit": "index",
+      "category": "acceptance_check",
+      "status": "pending_check",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/index.md"
+    },
+    {
+      "id": "INDEX-02",
+      "unit": "index",
+      "category": "acceptance_check",
+      "status": "pending_check",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/index.md"
+    },
+    {
+      "id": "INDEX-03",
+      "unit": "index",
+      "category": "source_question",
+      "status": "needs_verification",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/index.md"
+    },
+    {
+      "id": "INDEX-04",
+      "unit": "index",
+      "category": "source_question",
+      "status": "needs_verification",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/index.md"
+    },
+    {
+      "id": "INDEX-05",
+      "unit": "index",
+      "category": "acceptance_check",
+      "status": "pending_check",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/index.md"
+    },
+    {
+      "id": "INDEX-06",
+      "unit": "index",
+      "category": "source_question",
+      "status": "needs_verification",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/index.md"
+    },
+    {
+      "id": "INDEX-07",
+      "unit": "index",
+      "category": "acceptance_check",
+      "status": "pending_check",
+      "gate": "G2",
+      "revisionReported": false,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/index.md"
+    },
+    {
+      "id": "INDEX-08",
+      "unit": "index",
+      "category": "translation_risk",
+      "status": "needs_verification",
+      "gate": "G2",
+      "revisionReported": true,
+      "legacyStatus": "OPEN",
+      "recordPath": "issues/index.md"
+    }
+  ]
+}
