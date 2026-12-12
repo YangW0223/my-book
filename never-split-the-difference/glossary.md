@@ -36,3 +36,14 @@
 | strategic umbrage | 策略性不悦 | 适时表达不悦，不是伪装愤怒 |
 | I messages | “我”式表达 | 保留感受、行为、原因三部分 |
 | nonround numbers | 不凑整的数字 | 不误译为奇数 |
+
+## 第10章增补工作术语（待全书统一复核）
+
+| 英文 | 工作译法 | 约束 |
+|---|---|---|
+| known knowns / known unknowns / unknown unknowns | 已知的已知／已知的未知／未知的未知 | 保留作者对信息类别的区分 |
+| positive / negative / normative leverage | 正向／负向／规范性筹码 | 不等同于权力 |
+| religion (in quotation marks) | “信仰” | 作者指广义世界观、价值准则，不限于宗教 |
+| similarity principle | 相似性原则 | 作者所述信任与共同归属感 |
+| stewardship | 受托管理的责任 | 保留基督教语境 |
+| cap rate | 资本化率 | 房地产术语 |

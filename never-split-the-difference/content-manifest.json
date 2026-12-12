@@ -564,7 +564,7 @@
       "kind": "chapter",
       "title": "FIND THE BLACK SWAN",
       "titleZhWorking": "寻找黑天鹅",
-      "status": "not_started",
+      "status": "in_progress",
       "epubResources": [
         "text/part0012.html"
       ],
@@ -599,9 +599,20 @@
       "translationPath": "translations/chapter-10.json",
       "proofreadingPath": "proofreading/chapter-10.md",
       "todoPath": "todo/chapter-10.md",
-      "translatorSelfReviewStatus": "not_started",
+      "translatorSelfReviewStatus": "in_progress",
       "independentReviewStatus": "not_started",
-      "noteCount": 4
+      "noteCount": 4,
+      "draftStatus": "partial_draft",
+      "sourceBlockCount": 266,
+      "translatedBlockCount": 229,
+      "partialBlockCount": 37,
+      "notesTranslatedCount": 4,
+      "sourceFileSha256": "d0b5b62d7de71bcea4762a9b8990bf4b01ecf6139ab47bcc39a28e013a659f21",
+      "draftFileSha256": "c34cfc7fcf1773545daec545e5d49d49b646f92dcda34b5c4e27e7a125540a6e",
+      "storage": "private_library",
+      "sourceArchivePath": "/my-book/never-split-the-difference/sources/chapter-10.json",
+      "draftArchivePath": "/my-book/never-split-the-difference/drafts/chapter-10.json",
+      "reviewArchivePath": "/my-book/never-split-the-difference/proofreading/chapter-10.md"
     },
     {
       "id": "acknowledgments",
@@ -867,7 +878,7 @@
     "draftCount": 6,
     "independentReviewedCount": 0,
     "publishedCount": 0,
-    "partialDraftCount": 6
+    "partialDraftCount": 7
   },
   "publicRights": "not_verified"
 }
