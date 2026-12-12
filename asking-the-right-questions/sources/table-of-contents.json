@@ -16,7 +16,9 @@
       "chapter": null,
       "sourcePrintedPage": "xi",
       "targetPdfPage": 12,
-      "text": "Preface"
+      "text": "Preface",
+      "level": 1,
+      "parentId": null
     },
     {
       "id": "toc-002",
@@ -25,7 +27,9 @@
       "chapter": "chapter-1",
       "sourcePrintedPage": "1",
       "targetPdfPage": 16,
-      "text": "Chapter 1 The Benefit and Manner of Asking the Right Questions"
+      "text": "Chapter 1 The Benefit and Manner of Asking the Right Questions",
+      "level": 1,
+      "parentId": null
     },
     {
       "id": "toc-003",
@@ -34,7 +38,9 @@
       "chapter": "chapter-1",
       "sourcePrintedPage": "1",
       "targetPdfPage": 16,
-      "text": "The Noisy, Confused World We Live In"
+      "text": "The Noisy, Confused World We Live In",
+      "level": 2,
+      "parentId": "toc-002"
     },
     {
       "id": "toc-004",
@@ -43,7 +49,9 @@
       "chapter": "chapter-1",
       "sourcePrintedPage": "3",
       "targetPdfPage": 18,
-      "text": "Experts Cannot Rescue Us, Despite What They Say"
+      "text": "Experts Cannot Rescue Us, Despite What They Say",
+      "level": 2,
+      "parentId": "toc-002"
     },
     {
       "id": "toc-005",
@@ -52,7 +60,9 @@
       "chapter": "chapter-1",
       "sourcePrintedPage": "4",
       "targetPdfPage": 19,
-      "text": "The Necessity of Relying on Our Mind"
+      "text": "The Necessity of Relying on Our Mind",
+      "level": 2,
+      "parentId": "toc-002"
     },
     {
       "id": "toc-006",
@@ -61,7 +71,9 @@
       "chapter": "chapter-1",
       "sourcePrintedPage": "4",
       "targetPdfPage": 19,
-      "text": "Critical Thinking to the Rescue"
+      "text": "Critical Thinking to the Rescue",
+      "level": 2,
+      "parentId": "toc-002"
     },
     {
       "id": "toc-007",
@@ -70,7 +82,9 @@
       "chapter": "chapter-1",
       "sourcePrintedPage": "5",
       "targetPdfPage": 20,
-      "text": "The Sponge and Panning for Gold: Alternative Thinking Styles"
+      "text": "The Sponge and Panning for Gold: Alternative Thinking Styles",
+      "level": 2,
+      "parentId": "toc-002"
     },
     {
       "id": "toc-008",
@@ -79,7 +93,9 @@
       "chapter": "chapter-1",
       "sourcePrintedPage": "7",
       "targetPdfPage": 22,
-      "text": "Weak-Sense and Strong-Sense Critical Thinking"
+      "text": "Weak-Sense and Strong-Sense Critical Thinking",
+      "level": 2,
+      "parentId": "toc-002"
     },
     {
       "id": "toc-009",
@@ -88,7 +104,9 @@
       "chapter": "chapter-1",
       "sourcePrintedPage": "8",
       "targetPdfPage": 23,
-      "text": "The Importance of Practice"
+      "text": "The Importance of Practice",
+      "level": 3,
+      "parentId": "toc-008"
     },
     {
       "id": "toc-010",
@@ -97,7 +115,9 @@
       "chapter": "chapter-1",
       "sourcePrintedPage": "9",
       "targetPdfPage": 24,
-      "text": "Critical Thinking and Other People"
+      "text": "Critical Thinking and Other People",
+      "level": 2,
+      "parentId": "toc-002"
     },
     {
       "id": "toc-011",
@@ -106,7 +126,9 @@
       "chapter": "chapter-1",
       "sourcePrintedPage": "10",
       "targetPdfPage": 25,
-      "text": "Primary Values of a Critical Thinker"
+      "text": "Primary Values of a Critical Thinker",
+      "level": 3,
+      "parentId": "toc-010"
     },
     {
       "id": "toc-012",
@@ -115,7 +137,9 @@
       "chapter": "chapter-1",
       "sourcePrintedPage": "11",
       "targetPdfPage": 26,
-      "text": "Keeping the Conversation Going"
+      "text": "Keeping the Conversation Going",
+      "level": 2,
+      "parentId": "toc-002"
     },
     {
       "id": "toc-013",
@@ -124,7 +148,9 @@
       "chapter": "chapter-1",
       "sourcePrintedPage": "13",
       "targetPdfPage": 28,
-      "text": "Creating a Friendly Environment for Communication"
+      "text": "Creating a Friendly Environment for Communication",
+      "level": 3,
+      "parentId": "toc-012"
     },
     {
       "id": "toc-014",
@@ -133,7 +159,9 @@
       "chapter": "chapter-1",
       "sourcePrintedPage": "13",
       "targetPdfPage": 28,
-      "text": "Writing and Speaking as Critical Thinkers"
+      "text": "Writing and Speaking as Critical Thinkers",
+      "level": 2,
+      "parentId": "toc-002"
     },
     {
       "id": "toc-015",
@@ -142,7 +170,9 @@
       "chapter": "chapter-2",
       "sourcePrintedPage": "16",
       "targetPdfPage": 31,
-      "text": "Chapter 2 What Are the Issue and the Conclusion?"
+      "text": "Chapter 2 What Are the Issue and the Conclusion?",
+      "level": 1,
+      "parentId": null
     },
     {
       "id": "toc-016",
@@ -151,7 +181,9 @@
       "chapter": "chapter-2",
       "sourcePrintedPage": "17",
       "targetPdfPage": 32,
-      "text": "Kinds of Issues"
+      "text": "Kinds of Issues",
+      "level": 2,
+      "parentId": "toc-015"
     },
     {
       "id": "toc-017",
@@ -160,7 +192,9 @@
       "chapter": "chapter-2",
       "sourcePrintedPage": "18",
       "targetPdfPage": 33,
-      "text": "Searching for the Issue"
+      "text": "Searching for the Issue",
+      "level": 2,
+      "parentId": "toc-015"
     },
     {
       "id": "toc-018",
@@ -169,7 +203,9 @@
       "chapter": "chapter-2",
       "sourcePrintedPage": "19",
       "targetPdfPage": 34,
-      "text": "Searching for the Author’s or Speaker’s Conclusion"
+      "text": "Searching for the Author’s or Speaker’s Conclusion",
+      "level": 2,
+      "parentId": "toc-015"
     },
     {
       "id": "toc-019",
@@ -178,7 +214,9 @@
       "chapter": "chapter-2",
       "sourcePrintedPage": "20",
       "targetPdfPage": 35,
-      "text": "Clues to Discovery: How to Find the Conclusion"
+      "text": "Clues to Discovery: How to Find the Conclusion",
+      "level": 2,
+      "parentId": "toc-015"
     },
     {
       "id": "toc-020",
@@ -187,7 +225,9 @@
       "chapter": "chapter-2",
       "sourcePrintedPage": "21",
       "targetPdfPage": 36,
-      "text": "Practice Exercises"
+      "text": "Practice Exercises",
+      "level": 2,
+      "parentId": "toc-015"
     },
     {
       "id": "toc-021",
@@ -196,7 +236,9 @@
       "chapter": "chapter-2",
       "sourcePrintedPage": "22",
       "targetPdfPage": 37,
-      "text": "Sample Responses"
+      "text": "Sample Responses",
+      "level": 2,
+      "parentId": "toc-015"
     },
     {
       "id": "toc-022",
@@ -205,7 +247,9 @@
       "chapter": "chapter-3",
       "sourcePrintedPage": "25",
       "targetPdfPage": 40,
-      "text": "Chapter 3 What Are the Reasons?"
+      "text": "Chapter 3 What Are the Reasons?",
+      "level": 1,
+      "parentId": null
     },
     {
       "id": "toc-023",
@@ -214,7 +258,9 @@
       "chapter": "chapter-3",
       "sourcePrintedPage": "27",
       "targetPdfPage": 42,
-      "text": "Initiating the Questioning Process"
+      "text": "Initiating the Questioning Process",
+      "level": 2,
+      "parentId": "toc-022"
     },
     {
       "id": "toc-024",
@@ -223,7 +269,9 @@
       "chapter": "chapter-3",
       "sourcePrintedPage": "29",
       "targetPdfPage": 44,
-      "text": "Words That Identify Reasons"
+      "text": "Words That Identify Reasons",
+      "level": 2,
+      "parentId": "toc-022"
     },
     {
       "id": "toc-025",
@@ -232,7 +280,9 @@
       "chapter": "chapter-3",
       "sourcePrintedPage": "29",
       "targetPdfPage": 44,
-      "text": "Keeping the Reasons and Conclusions Straight"
+      "text": "Keeping the Reasons and Conclusions Straight",
+      "level": 2,
+      "parentId": "toc-022"
     },
     {
       "id": "toc-026",
@@ -241,7 +291,9 @@
       "chapter": "chapter-3",
       "sourcePrintedPage": "29",
       "targetPdfPage": 44,
-      "text": "Reasons First, Then Conclusions"
+      "text": "Reasons First, Then Conclusions",
+      "level": 3,
+      "parentId": "toc-025"
     },
     {
       "id": "toc-027",
@@ -250,7 +302,9 @@
       "chapter": "chapter-3",
       "sourcePrintedPage": "31",
       "targetPdfPage": 46,
-      "text": "Writing and Speaking as Critical Thinkers"
+      "text": "Writing and Speaking as Critical Thinkers",
+      "level": 2,
+      "parentId": "toc-022"
     },
     {
       "id": "toc-028",
@@ -259,7 +313,9 @@
       "chapter": "chapter-3",
       "sourcePrintedPage": "33",
       "targetPdfPage": 48,
-      "text": "Practice Exercises"
+      "text": "Practice Exercises",
+      "level": 2,
+      "parentId": "toc-022"
     },
     {
       "id": "toc-029",
@@ -268,7 +324,9 @@
       "chapter": "chapter-3",
       "sourcePrintedPage": "35",
       "targetPdfPage": 50,
-      "text": "Sample Responses"
+      "text": "Sample Responses",
+      "level": 2,
+      "parentId": "toc-022"
     },
     {
       "id": "toc-030",
@@ -277,7 +335,9 @@
       "chapter": "chapter-4",
       "sourcePrintedPage": "37",
       "targetPdfPage": 52,
-      "text": "Chapter 4 What Words or Phrases Are Ambiguous?"
+      "text": "Chapter 4 What Words or Phrases Are Ambiguous?",
+      "level": 1,
+      "parentId": null
     },
     {
       "id": "toc-031",
@@ -286,7 +346,9 @@
       "chapter": "chapter-4",
       "sourcePrintedPage": "38",
       "targetPdfPage": 53,
-      "text": "The Confusing Flexibility of Words"
+      "text": "The Confusing Flexibility of Words",
+      "level": 2,
+      "parentId": "toc-030"
     },
     {
       "id": "toc-032",
@@ -295,7 +357,9 @@
       "chapter": "chapter-4",
       "sourcePrintedPage": "39",
       "targetPdfPage": 54,
-      "text": "Locating Key Terms and Phrases"
+      "text": "Locating Key Terms and Phrases",
+      "level": 2,
+      "parentId": "toc-030"
     },
     {
       "id": "toc-033",
@@ -304,7 +368,9 @@
       "chapter": "chapter-4",
       "sourcePrintedPage": "40",
       "targetPdfPage": 55,
-      "text": "Checking for Ambiguity"
+      "text": "Checking for Ambiguity",
+      "level": 2,
+      "parentId": "toc-030"
     },
     {
       "id": "toc-034",
@@ -313,7 +379,9 @@
       "chapter": "chapter-4",
       "sourcePrintedPage": "41",
       "targetPdfPage": 56,
-      "text": "Determining Ambiguity"
+      "text": "Determining Ambiguity",
+      "level": 2,
+      "parentId": "toc-030"
     },
     {
       "id": "toc-035",
@@ -322,7 +390,9 @@
       "chapter": "chapter-4",
       "sourcePrintedPage": "43",
       "targetPdfPage": 58,
-      "text": "Context and Ambiguity"
+      "text": "Context and Ambiguity",
+      "level": 2,
+      "parentId": "toc-030"
     },
     {
       "id": "toc-036",
@@ -331,7 +401,9 @@
       "chapter": "chapter-4",
       "sourcePrintedPage": "43",
       "targetPdfPage": 58,
-      "text": "Ambiguity, Definitions, and the Dictionary"
+      "text": "Ambiguity, Definitions, and the Dictionary",
+      "level": 2,
+      "parentId": "toc-030"
     },
     {
       "id": "toc-037",
@@ -340,7 +412,9 @@
       "chapter": "chapter-4",
       "sourcePrintedPage": "45",
       "targetPdfPage": 60,
-      "text": "Limits of Your Responsibility to Clarify Ambiguity"
+      "text": "Limits of Your Responsibility to Clarify Ambiguity",
+      "level": 2,
+      "parentId": "toc-030"
     },
     {
       "id": "toc-038",
@@ -349,7 +423,9 @@
       "chapter": "chapter-4",
       "sourcePrintedPage": "45",
       "targetPdfPage": 60,
-      "text": "Writing and Speaking as Critical Thinkers"
+      "text": "Writing and Speaking as Critical Thinkers",
+      "level": 2,
+      "parentId": "toc-030"
     },
     {
       "id": "toc-039",
@@ -358,7 +434,9 @@
       "chapter": "chapter-4",
       "sourcePrintedPage": "48",
       "targetPdfPage": 63,
-      "text": "Practice Exercises"
+      "text": "Practice Exercises",
+      "level": 2,
+      "parentId": "toc-030"
     },
     {
       "id": "toc-040",
@@ -367,7 +445,9 @@
       "chapter": "chapter-4",
       "sourcePrintedPage": "49",
       "targetPdfPage": 64,
-      "text": "Sample Responses"
+      "text": "Sample Responses",
+      "level": 2,
+      "parentId": "toc-030"
     },
     {
       "id": "toc-041",
@@ -376,7 +456,9 @@
       "chapter": "chapter-5",
       "sourcePrintedPage": "52",
       "targetPdfPage": 67,
-      "text": "Chapter 5 What Are the Value and Descriptive Assumptions?"
+      "text": "Chapter 5 What Are the Value and Descriptive Assumptions?",
+      "level": 1,
+      "parentId": null
     },
     {
       "id": "toc-042",
@@ -385,7 +467,9 @@
       "chapter": "chapter-5",
       "sourcePrintedPage": "54",
       "targetPdfPage": 69,
-      "text": "General Guide for Identifying Assumptions"
+      "text": "General Guide for Identifying Assumptions",
+      "level": 2,
+      "parentId": "toc-041"
     },
     {
       "id": "toc-043",
@@ -394,7 +478,9 @@
       "chapter": "chapter-5",
       "sourcePrintedPage": "55",
       "targetPdfPage": 70,
-      "text": "Value Conflicts and Assumptions"
+      "text": "Value Conflicts and Assumptions",
+      "level": 2,
+      "parentId": "toc-041"
     },
     {
       "id": "toc-044",
@@ -403,7 +489,9 @@
       "chapter": "chapter-5",
       "sourcePrintedPage": "56",
       "targetPdfPage": 71,
-      "text": "From Values to Value Assumptions"
+      "text": "From Values to Value Assumptions",
+      "level": 2,
+      "parentId": "toc-041"
     },
     {
       "id": "toc-045",
@@ -412,7 +500,9 @@
       "chapter": "chapter-5",
       "sourcePrintedPage": "57",
       "targetPdfPage": 72,
-      "text": "Typical Value Conflicts"
+      "text": "Typical Value Conflicts",
+      "level": 2,
+      "parentId": "toc-041"
     },
     {
       "id": "toc-046",
@@ -421,7 +511,9 @@
       "chapter": "chapter-5",
       "sourcePrintedPage": "57",
       "targetPdfPage": 72,
-      "text": "The Communicator’s Background as a Clue to Value Assumptions"
+      "text": "The Communicator’s Background as a Clue to Value Assumptions",
+      "level": 2,
+      "parentId": "toc-041"
     },
     {
       "id": "toc-047",
@@ -430,7 +522,9 @@
       "chapter": "chapter-5",
       "sourcePrintedPage": "58",
       "targetPdfPage": 73,
-      "text": "Consequences as Clues to Value Assumptions"
+      "text": "Consequences as Clues to Value Assumptions",
+      "level": 2,
+      "parentId": "toc-041"
     },
     {
       "id": "toc-048",
@@ -439,7 +533,9 @@
       "chapter": "chapter-5",
       "sourcePrintedPage": "59",
       "targetPdfPage": 74,
-      "text": "More Hints for Finding Value Assumptions"
+      "text": "More Hints for Finding Value Assumptions",
+      "level": 2,
+      "parentId": "toc-041"
     },
     {
       "id": "toc-049",
@@ -448,7 +544,9 @@
       "chapter": "chapter-5",
       "sourcePrintedPage": "59",
       "targetPdfPage": 74,
-      "text": "The Value of Knowing the Value Priorities of Others"
+      "text": "The Value of Knowing the Value Priorities of Others",
+      "level": 2,
+      "parentId": "toc-041"
     },
     {
       "id": "toc-050",
@@ -457,7 +555,9 @@
       "chapter": "chapter-5",
       "sourcePrintedPage": "60",
       "targetPdfPage": 75,
-      "text": "Values and Relativism"
+      "text": "Values and Relativism",
+      "level": 2,
+      "parentId": "toc-041"
     },
     {
       "id": "toc-051",
@@ -466,7 +566,9 @@
       "chapter": "chapter-5",
       "sourcePrintedPage": "60",
       "targetPdfPage": 75,
-      "text": "Identifying and Evaluating Descriptive Assumptions"
+      "text": "Identifying and Evaluating Descriptive Assumptions",
+      "level": 2,
+      "parentId": "toc-041"
     },
     {
       "id": "toc-052",
@@ -475,7 +577,9 @@
       "chapter": "chapter-5",
       "sourcePrintedPage": "61",
       "targetPdfPage": 76,
-      "text": "Illustrating Descriptive Assumptions"
+      "text": "Illustrating Descriptive Assumptions",
+      "level": 2,
+      "parentId": "toc-041"
     },
     {
       "id": "toc-053",
@@ -484,7 +588,9 @@
       "chapter": "chapter-5",
       "sourcePrintedPage": "62",
       "targetPdfPage": 77,
-      "text": "Common Descriptive Assumptions"
+      "text": "Common Descriptive Assumptions",
+      "level": 2,
+      "parentId": "toc-041"
     },
     {
       "id": "toc-054",
@@ -493,7 +599,9 @@
       "chapter": "chapter-5",
       "sourcePrintedPage": "63",
       "targetPdfPage": 78,
-      "text": "Clues for Locating Assumptions"
+      "text": "Clues for Locating Assumptions",
+      "level": 2,
+      "parentId": "toc-041"
     },
     {
       "id": "toc-055",
@@ -502,7 +610,9 @@
       "chapter": "chapter-5",
       "sourcePrintedPage": "64",
       "targetPdfPage": 79,
-      "text": "Writing and Speaking as Critical Thinkers"
+      "text": "Writing and Speaking as Critical Thinkers",
+      "level": 2,
+      "parentId": "toc-041"
     },
     {
       "id": "toc-056",
@@ -511,7 +621,9 @@
       "chapter": "chapter-5",
       "sourcePrintedPage": "68",
       "targetPdfPage": 83,
-      "text": "Practice Exercises"
+      "text": "Practice Exercises",
+      "level": 2,
+      "parentId": "toc-041"
     },
     {
       "id": "toc-057",
@@ -520,7 +632,9 @@
       "chapter": "chapter-5",
       "sourcePrintedPage": "69",
       "targetPdfPage": 84,
-      "text": "Sample Responses"
+      "text": "Sample Responses",
+      "level": 2,
+      "parentId": "toc-041"
     },
     {
       "id": "toc-058",
@@ -529,7 +643,9 @@
       "chapter": "chapter-6",
       "sourcePrintedPage": "71",
       "targetPdfPage": 86,
-      "text": "Chapter 6 Are There Any Fallacies in the Reasoning?"
+      "text": "Chapter 6 Are There Any Fallacies in the Reasoning?",
+      "level": 1,
+      "parentId": null
     },
     {
       "id": "toc-059",
@@ -538,7 +654,9 @@
       "chapter": "chapter-6",
       "sourcePrintedPage": "73",
       "targetPdfPage": 88,
-      "text": "A Questioning Approach to Finding Reasoning Fallacies"
+      "text": "A Questioning Approach to Finding Reasoning Fallacies",
+      "level": 2,
+      "parentId": "toc-058"
     },
     {
       "id": "toc-060",
@@ -547,7 +665,9 @@
       "chapter": "chapter-6",
       "sourcePrintedPage": "73",
       "targetPdfPage": 88,
-      "text": "Evaluating Assumptions as a Starting Point"
+      "text": "Evaluating Assumptions as a Starting Point",
+      "level": 2,
+      "parentId": "toc-058"
     },
     {
       "id": "toc-061",
@@ -556,7 +676,9 @@
       "chapter": "chapter-6",
       "sourcePrintedPage": "76",
       "targetPdfPage": 91,
-      "text": "Discovering Other Common Reasoning Fallacies"
+      "text": "Discovering Other Common Reasoning Fallacies",
+      "level": 2,
+      "parentId": "toc-058"
     },
     {
       "id": "toc-062",
@@ -565,7 +687,9 @@
       "chapter": "chapter-6",
       "sourcePrintedPage": "81",
       "targetPdfPage": 96,
-      "text": "Looking for Diversions"
+      "text": "Looking for Diversions",
+      "level": 2,
+      "parentId": "toc-058"
     },
     {
       "id": "toc-063",
@@ -574,7 +698,9 @@
       "chapter": "chapter-6",
       "sourcePrintedPage": "82",
       "targetPdfPage": 97,
-      "text": "Sleight of Hand: Begging the Question"
+      "text": "Sleight of Hand: Begging the Question",
+      "level": 2,
+      "parentId": "toc-058"
     },
     {
       "id": "toc-064",
@@ -583,7 +709,9 @@
       "chapter": "chapter-6",
       "sourcePrintedPage": "83",
       "targetPdfPage": 98,
-      "text": "Summary of Reasoning Errors"
+      "text": "Summary of Reasoning Errors",
+      "level": 2,
+      "parentId": "toc-058"
     },
     {
       "id": "toc-065",
@@ -592,7 +720,9 @@
       "chapter": "chapter-6",
       "sourcePrintedPage": "84",
       "targetPdfPage": 99,
-      "text": "Expanding Your Knowledge of Fallacies"
+      "text": "Expanding Your Knowledge of Fallacies",
+      "level": 2,
+      "parentId": "toc-058"
     },
     {
       "id": "toc-066",
@@ -601,7 +731,9 @@
       "chapter": "chapter-6",
       "sourcePrintedPage": "84",
       "targetPdfPage": 99,
-      "text": "Practice Exercises"
+      "text": "Practice Exercises",
+      "level": 2,
+      "parentId": "toc-058"
     },
     {
       "id": "toc-067",
@@ -610,7 +742,9 @@
       "chapter": "chapter-6",
       "sourcePrintedPage": "86",
       "targetPdfPage": 101,
-      "text": "Sample Responses"
+      "text": "Sample Responses",
+      "level": 2,
+      "parentId": "toc-058"
     },
     {
       "id": "toc-068",
@@ -619,7 +753,9 @@
       "chapter": "chapter-7",
       "sourcePrintedPage": "88",
       "targetPdfPage": 103,
-      "text": "Chapter 7 The Worth of Personal Experience, Case Examples, Testimonials, and Statements of Authority as Evidence"
+      "text": "Chapter 7 The Worth of Personal Experience, Case Examples, Testimonials, and Statements of Authority as Evidence",
+      "level": 1,
+      "parentId": null
     },
     {
       "id": "toc-069",
@@ -628,7 +764,9 @@
       "chapter": "chapter-7",
       "sourcePrintedPage": "89",
       "targetPdfPage": 104,
-      "text": "Fact or Opinion?"
+      "text": "Fact or Opinion?",
+      "level": 2,
+      "parentId": "toc-068"
     },
     {
       "id": "toc-070",
@@ -637,7 +775,9 @@
       "chapter": "chapter-7",
       "sourcePrintedPage": "90",
       "targetPdfPage": 105,
-      "text": "The Need for Dependable Evidence"
+      "text": "The Need for Dependable Evidence",
+      "level": 2,
+      "parentId": "toc-068"
     },
     {
       "id": "toc-071",
@@ -646,7 +786,9 @@
       "chapter": "chapter-7",
       "sourcePrintedPage": "91",
       "targetPdfPage": 106,
-      "text": "Sources of Evidence"
+      "text": "Sources of Evidence",
+      "level": 2,
+      "parentId": "toc-068"
     },
     {
       "id": "toc-072",
@@ -655,7 +797,9 @@
       "chapter": "chapter-7",
       "sourcePrintedPage": "92",
       "targetPdfPage": 107,
-      "text": "Personal Experience as Evidence"
+      "text": "Personal Experience as Evidence",
+      "level": 2,
+      "parentId": "toc-068"
     },
     {
       "id": "toc-073",
@@ -664,7 +808,9 @@
       "chapter": "chapter-7",
       "sourcePrintedPage": "93",
       "targetPdfPage": 108,
-      "text": "Case Examples as Evidence"
+      "text": "Case Examples as Evidence",
+      "level": 2,
+      "parentId": "toc-068"
     },
     {
       "id": "toc-074",
@@ -673,7 +819,9 @@
       "chapter": "chapter-7",
       "sourcePrintedPage": "93",
       "targetPdfPage": 108,
-      "text": "Testimonials as Evidence"
+      "text": "Testimonials as Evidence",
+      "level": 2,
+      "parentId": "toc-068"
     },
     {
       "id": "toc-075",
@@ -682,7 +830,9 @@
       "chapter": "chapter-7",
       "sourcePrintedPage": "95",
       "targetPdfPage": 110,
-      "text": "Appeals to Authority as Evidence"
+      "text": "Appeals to Authority as Evidence",
+      "level": 2,
+      "parentId": "toc-068"
     },
     {
       "id": "toc-076",
@@ -691,7 +841,9 @@
       "chapter": "chapter-7",
       "sourcePrintedPage": "97",
       "targetPdfPage": 112,
-      "text": "Practice Exercises"
+      "text": "Practice Exercises",
+      "level": 2,
+      "parentId": "toc-068"
     },
     {
       "id": "toc-077",
@@ -700,7 +852,9 @@
       "chapter": "chapter-7",
       "sourcePrintedPage": "99",
       "targetPdfPage": 114,
-      "text": "Sample Responses"
+      "text": "Sample Responses",
+      "level": 2,
+      "parentId": "toc-068"
     },
     {
       "id": "toc-078",
@@ -709,7 +863,9 @@
       "chapter": "chapter-8",
       "sourcePrintedPage": "100",
       "targetPdfPage": 115,
-      "text": "Chapter 8 How Good Is the Evidence: Personal Observation and Research Studies?"
+      "text": "Chapter 8 How Good Is the Evidence: Personal Observation and Research Studies?",
+      "level": 1,
+      "parentId": null
     },
     {
       "id": "toc-079",
@@ -718,7 +874,9 @@
       "chapter": "chapter-8",
       "sourcePrintedPage": "100",
       "targetPdfPage": 115,
-      "text": "Personal Observation as Evidence"
+      "text": "Personal Observation as Evidence",
+      "level": 2,
+      "parentId": "toc-078"
     },
     {
       "id": "toc-080",
@@ -727,7 +885,9 @@
       "chapter": "chapter-8",
       "sourcePrintedPage": "101",
       "targetPdfPage": 116,
-      "text": "Biased Surveys and Questionnaires"
+      "text": "Biased Surveys and Questionnaires",
+      "level": 2,
+      "parentId": "toc-078"
     },
     {
       "id": "toc-081",
@@ -736,7 +896,9 @@
       "chapter": "chapter-8",
       "sourcePrintedPage": "103",
       "targetPdfPage": 118,
-      "text": "Research Studies as Evidence"
+      "text": "Research Studies as Evidence",
+      "level": 2,
+      "parentId": "toc-078"
     },
     {
       "id": "toc-082",
@@ -745,7 +907,9 @@
       "chapter": "chapter-8",
       "sourcePrintedPage": "104",
       "targetPdfPage": 119,
-      "text": "General Problems with Research Findings"
+      "text": "General Problems with Research Findings",
+      "level": 3,
+      "parentId": "toc-081"
     },
     {
       "id": "toc-083",
@@ -754,7 +918,9 @@
       "chapter": "chapter-8",
       "sourcePrintedPage": "108",
       "targetPdfPage": 123,
-      "text": "Generalizing From the Research Sample"
+      "text": "Generalizing From the Research Sample",
+      "level": 2,
+      "parentId": "toc-078"
     },
     {
       "id": "toc-084",
@@ -763,7 +929,9 @@
       "chapter": "chapter-8",
       "sourcePrintedPage": "109",
       "targetPdfPage": 124,
-      "text": "Generalizing From the Research Measures"
+      "text": "Generalizing From the Research Measures",
+      "level": 2,
+      "parentId": "toc-078"
     },
     {
       "id": "toc-085",
@@ -772,7 +940,9 @@
       "chapter": "chapter-8",
       "sourcePrintedPage": "111",
       "targetPdfPage": 126,
-      "text": "When You Can Most Trust Expert Opinion"
+      "text": "When You Can Most Trust Expert Opinion",
+      "level": 2,
+      "parentId": "toc-078"
     },
     {
       "id": "toc-086",
@@ -781,7 +951,9 @@
       "chapter": "chapter-8",
       "sourcePrintedPage": "112",
       "targetPdfPage": 127,
-      "text": "Research and the Internet"
+      "text": "Research and the Internet",
+      "level": 3,
+      "parentId": "toc-085"
     },
     {
       "id": "toc-087",
@@ -790,7 +962,9 @@
       "chapter": "chapter-8",
       "sourcePrintedPage": "113",
       "targetPdfPage": 128,
-      "text": "Writing and Speaking as Critical Thinkers"
+      "text": "Writing and Speaking as Critical Thinkers",
+      "level": 2,
+      "parentId": "toc-078"
     },
     {
       "id": "toc-088",
@@ -799,7 +973,9 @@
       "chapter": "chapter-8",
       "sourcePrintedPage": "116",
       "targetPdfPage": 131,
-      "text": "Practice Exercises"
+      "text": "Practice Exercises",
+      "level": 2,
+      "parentId": "toc-078"
     },
     {
       "id": "toc-089",
@@ -808,7 +984,9 @@
       "chapter": "chapter-8",
       "sourcePrintedPage": "117",
       "targetPdfPage": 132,
-      "text": "Sample Responses"
+      "text": "Sample Responses",
+      "level": 2,
+      "parentId": "toc-078"
     },
     {
       "id": "toc-090",
@@ -817,7 +995,9 @@
       "chapter": "chapter-9",
       "sourcePrintedPage": "119",
       "targetPdfPage": 134,
-      "text": "Chapter 9 Are There Rival Causes?"
+      "text": "Chapter 9 Are There Rival Causes?",
+      "level": 1,
+      "parentId": null
     },
     {
       "id": "toc-091",
@@ -826,7 +1006,9 @@
       "chapter": "chapter-9",
       "sourcePrintedPage": "120",
       "targetPdfPage": 135,
-      "text": "When to Look for Rival Causes"
+      "text": "When to Look for Rival Causes",
+      "level": 2,
+      "parentId": "toc-090"
     },
     {
       "id": "toc-092",
@@ -835,7 +1017,9 @@
       "chapter": "chapter-9",
       "sourcePrintedPage": "121",
       "targetPdfPage": 136,
-      "text": "The Pervasiveness of Rival Causes"
+      "text": "The Pervasiveness of Rival Causes",
+      "level": 2,
+      "parentId": "toc-090"
     },
     {
       "id": "toc-093",
@@ -844,7 +1028,9 @@
       "chapter": "chapter-9",
       "sourcePrintedPage": "122",
       "targetPdfPage": 137,
-      "text": "Detecting Rival Causes"
+      "text": "Detecting Rival Causes",
+      "level": 2,
+      "parentId": "toc-090"
     },
     {
       "id": "toc-094",
@@ -853,7 +1039,9 @@
       "chapter": "chapter-9",
       "sourcePrintedPage": "122",
       "targetPdfPage": 137,
-      "text": "The Cause or a Cause"
+      "text": "The Cause or a Cause",
+      "level": 2,
+      "parentId": "toc-090"
     },
     {
       "id": "toc-095",
@@ -862,7 +1050,9 @@
       "chapter": "chapter-9",
       "sourcePrintedPage": "123",
       "targetPdfPage": 138,
-      "text": "Multiple Perspectives as a Guide to Rival Causes"
+      "text": "Multiple Perspectives as a Guide to Rival Causes",
+      "level": 2,
+      "parentId": "toc-090"
     },
     {
       "id": "toc-096",
@@ -871,7 +1061,9 @@
       "chapter": "chapter-9",
       "sourcePrintedPage": "124",
       "targetPdfPage": 139,
-      "text": "Confusing Causation with Association"
+      "text": "Confusing Causation with Association",
+      "level": 2,
+      "parentId": "toc-090"
     },
     {
       "id": "toc-097",
@@ -880,7 +1072,9 @@
       "chapter": "chapter-9",
       "sourcePrintedPage": "125",
       "targetPdfPage": 140,
-      "text": "Confusing “After This” with “Because of This”"
+      "text": "Confusing “After This” with “Because of This”",
+      "level": 2,
+      "parentId": "toc-090"
     },
     {
       "id": "toc-098",
@@ -889,7 +1083,9 @@
       "chapter": "chapter-9",
       "sourcePrintedPage": "126",
       "targetPdfPage": 141,
-      "text": "Explaining Individual Events or Acts"
+      "text": "Explaining Individual Events or Acts",
+      "level": 2,
+      "parentId": "toc-090"
     },
     {
       "id": "toc-099",
@@ -898,7 +1094,9 @@
       "chapter": "chapter-9",
       "sourcePrintedPage": "127",
       "targetPdfPage": 142,
-      "text": "Evaluating Rival Causes"
+      "text": "Evaluating Rival Causes",
+      "level": 2,
+      "parentId": "toc-090"
     },
     {
       "id": "toc-100",
@@ -907,7 +1105,9 @@
       "chapter": "chapter-9",
       "sourcePrintedPage": "127",
       "targetPdfPage": 142,
-      "text": "Rival Causes and Your Own Communication"
+      "text": "Rival Causes and Your Own Communication",
+      "level": 2,
+      "parentId": "toc-090"
     },
     {
       "id": "toc-101",
@@ -916,7 +1116,9 @@
       "chapter": "chapter-9",
       "sourcePrintedPage": "128",
       "targetPdfPage": 143,
-      "text": "Exploring Potential Causes"
+      "text": "Exploring Potential Causes",
+      "level": 3,
+      "parentId": "toc-100"
     },
     {
       "id": "toc-102",
@@ -925,7 +1127,9 @@
       "chapter": "chapter-9",
       "sourcePrintedPage": "129",
       "targetPdfPage": 144,
-      "text": "Practice Exercises"
+      "text": "Practice Exercises",
+      "level": 2,
+      "parentId": "toc-090"
     },
     {
       "id": "toc-103",
@@ -934,7 +1138,9 @@
       "chapter": "chapter-9",
       "sourcePrintedPage": "130",
       "targetPdfPage": 145,
-      "text": "Sample Responses"
+      "text": "Sample Responses",
+      "level": 2,
+      "parentId": "toc-090"
     },
     {
       "id": "toc-104",
@@ -943,7 +1149,9 @@
       "chapter": "chapter-10",
       "sourcePrintedPage": "133",
       "targetPdfPage": 148,
-      "text": "Chapter 10 Are Any Statistics Deceptive?"
+      "text": "Chapter 10 Are Any Statistics Deceptive?",
+      "level": 1,
+      "parentId": null
     },
     {
       "id": "toc-105",
@@ -952,7 +1160,9 @@
       "chapter": "chapter-10",
       "sourcePrintedPage": "134",
       "targetPdfPage": 149,
-      "text": "Unknowable and Biased Statistics"
+      "text": "Unknowable and Biased Statistics",
+      "level": 2,
+      "parentId": "toc-104"
     },
     {
       "id": "toc-106",
@@ -961,7 +1171,9 @@
       "chapter": "chapter-10",
       "sourcePrintedPage": "135",
       "targetPdfPage": 150,
-      "text": "Confusing Averages"
+      "text": "Confusing Averages",
+      "level": 2,
+      "parentId": "toc-104"
     },
     {
       "id": "toc-107",
@@ -970,7 +1182,9 @@
       "chapter": "chapter-10",
       "sourcePrintedPage": "137",
       "targetPdfPage": 152,
-      "text": "Measurement Errors"
+      "text": "Measurement Errors",
+      "level": 2,
+      "parentId": "toc-104"
     },
     {
       "id": "toc-108",
@@ -979,7 +1193,9 @@
       "chapter": "chapter-10",
       "sourcePrintedPage": "137",
       "targetPdfPage": 152,
-      "text": "Concluding One Thing, Proving Another"
+      "text": "Concluding One Thing, Proving Another",
+      "level": 2,
+      "parentId": "toc-104"
     },
     {
       "id": "toc-109",
@@ -988,7 +1204,9 @@
       "chapter": "chapter-10",
       "sourcePrintedPage": "138",
       "targetPdfPage": 153,
-      "text": "Deceiving by Omitting Information"
+      "text": "Deceiving by Omitting Information",
+      "level": 2,
+      "parentId": "toc-104"
     },
     {
       "id": "toc-110",
@@ -997,7 +1215,9 @@
       "chapter": "chapter-10",
       "sourcePrintedPage": "140",
       "targetPdfPage": 155,
-      "text": "Using Statistics in Your Writing"
+      "text": "Using Statistics in Your Writing",
+      "level": 2,
+      "parentId": "toc-104"
     },
     {
       "id": "toc-111",
@@ -1006,7 +1226,9 @@
       "chapter": "chapter-10",
       "sourcePrintedPage": "140",
       "targetPdfPage": 155,
-      "text": "Practice Exercises"
+      "text": "Practice Exercises",
+      "level": 2,
+      "parentId": "toc-104"
     },
     {
       "id": "toc-112",
@@ -1015,7 +1237,9 @@
       "chapter": "chapter-10",
       "sourcePrintedPage": "141",
       "targetPdfPage": 156,
-      "text": "Sample Responses"
+      "text": "Sample Responses",
+      "level": 2,
+      "parentId": "toc-104"
     },
     {
       "id": "toc-113",
@@ -1024,7 +1248,9 @@
       "chapter": "chapter-11",
       "sourcePrintedPage": "143",
       "targetPdfPage": 158,
-      "text": "Chapter 11 What Significant Information Is Omitted?"
+      "text": "Chapter 11 What Significant Information Is Omitted?",
+      "level": 1,
+      "parentId": null
     },
     {
       "id": "toc-114",
@@ -1033,7 +1259,9 @@
       "chapter": "chapter-11",
       "sourcePrintedPage": "144",
       "targetPdfPage": 159,
-      "text": "The Benefits of Detecting Omitted Information"
+      "text": "The Benefits of Detecting Omitted Information",
+      "level": 2,
+      "parentId": "toc-113"
     },
     {
       "id": "toc-115",
@@ -1042,7 +1270,9 @@
       "chapter": "chapter-11",
       "sourcePrintedPage": "145",
       "targetPdfPage": 160,
-      "text": "The Certainty of Incomplete Reasoning"
+      "text": "The Certainty of Incomplete Reasoning",
+      "level": 2,
+      "parentId": "toc-113"
     },
     {
       "id": "toc-116",
@@ -1051,7 +1281,9 @@
       "chapter": "chapter-11",
       "sourcePrintedPage": "146",
       "targetPdfPage": 161,
-      "text": "Questions That Identify Omitted Information"
+      "text": "Questions That Identify Omitted Information",
+      "level": 2,
+      "parentId": "toc-113"
     },
     {
       "id": "toc-117",
@@ -1060,7 +1292,9 @@
       "chapter": "chapter-11",
       "sourcePrintedPage": "146",
       "targetPdfPage": 161,
-      "text": "But We Need to Know the Numbers"
+      "text": "But We Need to Know the Numbers",
+      "level": 2,
+      "parentId": "toc-113"
     },
     {
       "id": "toc-118",
@@ -1069,7 +1303,9 @@
       "chapter": "chapter-11",
       "sourcePrintedPage": "148",
       "targetPdfPage": 163,
-      "text": "The Importance of the Negative View"
+      "text": "The Importance of the Negative View",
+      "level": 2,
+      "parentId": "toc-113"
     },
     {
       "id": "toc-119",
@@ -1078,7 +1314,9 @@
       "chapter": "chapter-11",
       "sourcePrintedPage": "149",
       "targetPdfPage": 164,
-      "text": "Omitted Information That Remains Missing"
+      "text": "Omitted Information That Remains Missing",
+      "level": 2,
+      "parentId": "toc-113"
     },
     {
       "id": "toc-120",
@@ -1087,7 +1325,9 @@
       "chapter": "chapter-11",
       "sourcePrintedPage": "150",
       "targetPdfPage": 165,
-      "text": "Writing and Speaking as Critical Thinkers"
+      "text": "Writing and Speaking as Critical Thinkers",
+      "level": 2,
+      "parentId": "toc-113"
     },
     {
       "id": "toc-121",
@@ -1096,7 +1336,9 @@
       "chapter": "chapter-11",
       "sourcePrintedPage": "153",
       "targetPdfPage": 168,
-      "text": "Practice Exercises"
+      "text": "Practice Exercises",
+      "level": 2,
+      "parentId": "toc-113"
     },
     {
       "id": "toc-122",
@@ -1105,7 +1347,9 @@
       "chapter": "chapter-11",
       "sourcePrintedPage": "154",
       "targetPdfPage": 169,
-      "text": "Sample Responses"
+      "text": "Sample Responses",
+      "level": 2,
+      "parentId": "toc-113"
     },
     {
       "id": "toc-123",
@@ -1114,7 +1358,9 @@
       "chapter": "chapter-12",
       "sourcePrintedPage": "155",
       "targetPdfPage": 170,
-      "text": "Chapter 12 What Reasonable Conclusions Are Possible?"
+      "text": "Chapter 12 What Reasonable Conclusions Are Possible?",
+      "level": 1,
+      "parentId": null
     },
     {
       "id": "toc-124",
@@ -1123,7 +1369,9 @@
       "chapter": "chapter-12",
       "sourcePrintedPage": "156",
       "targetPdfPage": 171,
-      "text": "Dichotomous Thinking: Impediment to Considering Multiple Conclusions"
+      "text": "Dichotomous Thinking: Impediment to Considering Multiple Conclusions",
+      "level": 2,
+      "parentId": "toc-123"
     },
     {
       "id": "toc-125",
@@ -1132,7 +1380,9 @@
       "chapter": "chapter-12",
       "sourcePrintedPage": "157",
       "targetPdfPage": 172,
-      "text": "Grey Thinking: Two Sides or Many?"
+      "text": "Grey Thinking: Two Sides or Many?",
+      "level": 2,
+      "parentId": "toc-123"
     },
     {
       "id": "toc-126",
@@ -1141,7 +1391,9 @@
       "chapter": "chapter-12",
       "sourcePrintedPage": "158",
       "targetPdfPage": 173,
-      "text": "Productivity of If-Clauses"
+      "text": "Productivity of If-Clauses",
+      "level": 2,
+      "parentId": "toc-123"
     },
     {
       "id": "toc-127",
@@ -1150,7 +1402,9 @@
       "chapter": "chapter-12",
       "sourcePrintedPage": "159",
       "targetPdfPage": 174,
-      "text": "The Liberating Effect of Recognizing Alternative Conclusions"
+      "text": "The Liberating Effect of Recognizing Alternative Conclusions",
+      "level": 2,
+      "parentId": "toc-123"
     },
     {
       "id": "toc-128",
@@ -1159,7 +1413,9 @@
       "chapter": "chapter-12",
       "sourcePrintedPage": "159",
       "targetPdfPage": 174,
-      "text": "Summary"
+      "text": "Summary",
+      "level": 2,
+      "parentId": "toc-123"
     },
     {
       "id": "toc-129",
@@ -1168,7 +1424,9 @@
       "chapter": "chapter-12",
       "sourcePrintedPage": "160",
       "targetPdfPage": 175,
-      "text": "Practice Exercises"
+      "text": "Practice Exercises",
+      "level": 2,
+      "parentId": "toc-123"
     },
     {
       "id": "toc-130",
@@ -1177,7 +1435,9 @@
       "chapter": "chapter-12",
       "sourcePrintedPage": "161",
       "targetPdfPage": 176,
-      "text": "Sample Responses"
+      "text": "Sample Responses",
+      "level": 2,
+      "parentId": "toc-123"
     },
     {
       "id": "toc-131",
@@ -1186,7 +1446,9 @@
       "chapter": "chapter-13",
       "sourcePrintedPage": "163",
       "targetPdfPage": 178,
-      "text": "Chapter 13 Speed Bumps Interfering with Your Critical Thinking"
+      "text": "Chapter 13 Speed Bumps Interfering with Your Critical Thinking",
+      "level": 1,
+      "parentId": null
     },
     {
       "id": "toc-132",
@@ -1195,7 +1457,9 @@
       "chapter": "chapter-13",
       "sourcePrintedPage": "163",
       "targetPdfPage": 178,
-      "text": "The Discomfort of Asking the Right Questions"
+      "text": "The Discomfort of Asking the Right Questions",
+      "level": 2,
+      "parentId": "toc-131"
     },
     {
       "id": "toc-133",
@@ -1204,7 +1468,9 @@
       "chapter": "chapter-13",
       "sourcePrintedPage": "164",
       "targetPdfPage": 179,
-      "text": "Thinking Too Quickly"
+      "text": "Thinking Too Quickly",
+      "level": 2,
+      "parentId": "toc-131"
     },
     {
       "id": "toc-134",
@@ -1213,7 +1479,9 @@
       "chapter": "chapter-13",
       "sourcePrintedPage": "164",
       "targetPdfPage": 179,
-      "text": "Stereotypes"
+      "text": "Stereotypes",
+      "level": 2,
+      "parentId": "toc-131"
     },
     {
       "id": "toc-135",
@@ -1222,7 +1490,9 @@
       "chapter": "chapter-13",
       "sourcePrintedPage": "165",
       "targetPdfPage": 180,
-      "text": "Mental Habits That Betray Us"
+      "text": "Mental Habits That Betray Us",
+      "level": 2,
+      "parentId": "toc-131"
     },
     {
       "id": "toc-136",
@@ -1231,7 +1501,9 @@
       "chapter": "chapter-13",
       "sourcePrintedPage": "165",
       "targetPdfPage": 180,
-      "text": "Halo Effect"
+      "text": "Halo Effect",
+      "level": 3,
+      "parentId": "toc-135"
     },
     {
       "id": "toc-137",
@@ -1240,7 +1512,9 @@
       "chapter": "chapter-13",
       "sourcePrintedPage": "166",
       "targetPdfPage": 181,
-      "text": "Belief Perseverance"
+      "text": "Belief Perseverance",
+      "level": 3,
+      "parentId": "toc-135"
     },
     {
       "id": "toc-138",
@@ -1249,7 +1523,9 @@
       "chapter": "chapter-13",
       "sourcePrintedPage": "167",
       "targetPdfPage": 182,
-      "text": "Availability Heuristic"
+      "text": "Availability Heuristic",
+      "level": 3,
+      "parentId": "toc-135"
     },
     {
       "id": "toc-139",
@@ -1258,7 +1534,9 @@
       "chapter": "chapter-13",
       "sourcePrintedPage": "167",
       "targetPdfPage": 182,
-      "text": "Answering the Wrong Question"
+      "text": "Answering the Wrong Question",
+      "level": 3,
+      "parentId": "toc-135"
     },
     {
       "id": "toc-140",
@@ -1267,7 +1545,9 @@
       "chapter": "chapter-13",
       "sourcePrintedPage": "168",
       "targetPdfPage": 183,
-      "text": "Egocentrism"
+      "text": "Egocentrism",
+      "level": 2,
+      "parentId": "toc-131"
     },
     {
       "id": "toc-141",
@@ -1276,7 +1556,9 @@
       "chapter": "chapter-13",
       "sourcePrintedPage": "169",
       "targetPdfPage": 184,
-      "text": "Wishful Thinking: Perhaps the Biggest Single Speed Bump on the Road to Critical Thinking"
+      "text": "Wishful Thinking: Perhaps the Biggest Single Speed Bump on the Road to Critical Thinking",
+      "level": 2,
+      "parentId": "toc-131"
     },
     {
       "id": "toc-142",
@@ -1285,7 +1567,9 @@
       "chapter": "chapter-13",
       "sourcePrintedPage": "170",
       "targetPdfPage": 185,
-      "text": "Final Words"
+      "text": "Final Words",
+      "level": 2,
+      "parentId": "toc-131"
     },
     {
       "id": "toc-143",
@@ -1294,7 +1578,9 @@
       "chapter": null,
       "sourcePrintedPage": "173",
       "targetPdfPage": 188,
-      "text": "Index"
+      "text": "Index",
+      "level": 1,
+      "parentId": null
     }
   ],
   "pageHeaders": [
@@ -1322,6 +1608,7 @@
   "notes": [
     "完整目录保留章、子节和原书印刷页码；sourcePrintedPage 属于原书印刷页码而非目录本身的 PDF 页码。",
     "第 6 章、9 章和 12 章目录跨 PDF 页面，块依阅读顺序连续编号。",
-    "目录页没有待翻译的独立图片；页面是两栏对齐的排版文本，列对齐以结构化 sourcePrintedPage 表达。"
+    "目录页没有待翻译的独立图片；页面是两栏对齐的排版文本，列对齐以结构化 sourcePrintedPage 表达。",
+    "2026-12-12：依据实际PDF物理第6–10页的字号、粗体与缩进，补记level及parentId；11个三级目录条目恢复其直属小节关系，原143个ID、正文标题、页码及kind均保持。"
   ]
 }

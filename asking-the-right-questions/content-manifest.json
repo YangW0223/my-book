@@ -57,15 +57,17 @@
       "title": "Contents",
       "titleZhWorking": "原书目录",
       "estimatedEnglishWords": 675,
-      "chapterSectionAuditStatus": "All 143 English/Chinese TOC entries across PDF pages 6–10 self-reviewed and printed page mapping checked; independent review pending.",
+      "chapterSectionAuditStatus": "Actual PDF pages 6–10: 143/143 titles and printed page mappings reviewed; restored 11 nested TOC entries, corrected toc-084 against PDF124–125 and chapter-8 draft; independent reviewer confirmation pending.",
       "translatorSelfReviewStatus": "completed_pending_independent_review",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/table-of-contents.json",
       "draftPath": "drafts/table-of-contents.json",
       "sourceBlockCount": 143,
       "selfReviewReportPath": "proofreading/table-of-contents.md",
-      "sourceSha256": "b25b83e92546ddfe76b15ec7cb16973f3338074ecffa622ea4b1346a3edc617a",
-      "draftSha256": "96e67458aec86783fa4bbd9b6daa2597a7dddeb8a127fa889014919240da7496"
+      "sourceSha256": "4b693dc906aca86f8de07cf7675d2381d89ad445366de9d29e46f9facb6cb3fe",
+      "draftSha256": "cfb59e767f0b78ea281d46e75445caec86c4e8927198bf320ea2f3e480af288d",
+      "openIssueCount": 2,
+      "issueLogPath": "issues/table-of-contents.md"
     },
     {
       "id": "preface",
@@ -466,16 +468,16 @@
   "issueTriage": {
     "path": "issues/triage.json",
     "sourceSnapshot": "b3ffe256020b1dae16462b37f053e14b681a609f",
-    "totalUnclosed": 131,
+    "totalUnclosed": 133,
     "counts": {
-      "recorded_defect": 22,
+      "recorded_defect": 24,
       "translation_risk": 27,
       "source_question": 17,
       "visual_task": 18,
       "acceptance_check": 47
     },
     "statusCounts": {
-      "fixed_pending_review": 22,
+      "fixed_pending_review": 24,
       "needs_verification": 44,
       "layout_pending": 18,
       "pending_check": 47

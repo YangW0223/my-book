@@ -3,17 +3,17 @@
   "bookId": "asking-the-right-questions",
   "sourceSnapshot": "b3ffe256020b1dae16462b37f053e14b681a609f",
   "date": "2026-12-12",
-  "scope": "历史台账逐项分类，非独立语义审校；保留所有编号，未关闭任何问题",
-  "count": 131,
+  "scope": "历史编号保留，新增原件复核发现；分类及复核不构成独立G2放行",
+  "count": 133,
   "counts": {
-    "recorded_defect": 22,
+    "recorded_defect": 24,
     "translation_risk": 27,
     "source_question": 17,
     "visual_task": 18,
     "acceptance_check": 47
   },
   "statusCounts": {
-    "fixed_pending_review": 22,
+    "fixed_pending_review": 24,
     "needs_verification": 44,
     "layout_pending": 18,
     "pending_check": 47
@@ -1337,6 +1337,46 @@
       "revisionReported": true,
       "legacyStatus": "OPEN",
       "recordPath": "issues/index.md"
+    },
+    {
+      "id": "TOC-IND-01",
+      "unit": "table-of-contents",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/table-of-contents.md",
+      "severity": "P1",
+      "summary": "11个下级标题缺少层级和父节点，已修复来源结构",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "e926c1b97e773a98372aa763c90784cc942f90d1",
+        "scope": "实际PDF6–10页目录缩进与字号、143条结构",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "4b693dc906aca86f8de07cf7675d2381d89ad445366de9d29e46f9facb6cb3fe",
+        "draftSha256": "cfb59e767f0b78ea281d46e75445caec86c4e8927198bf320ea2f3e480af288d"
+      }
+    },
+    {
+      "id": "TOC-IND-02",
+      "unit": "table-of-contents",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/table-of-contents.md",
+      "severity": "P1",
+      "summary": "toc-084将研究测量方式译成测量结果；与第8章原文及正文译名统一",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "e926c1b97e773a98372aa763c90784cc942f90d1",
+        "scope": "目录toc-084、实际PDF124–125页、chapter-8草稿p124-001",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "4b693dc906aca86f8de07cf7675d2381d89ad445366de9d29e46f9facb6cb3fe",
+        "draftSha256": "cfb59e767f0b78ea281d46e75445caec86c4e8927198bf320ea2f3e480af288d"
+      }
     }
   ]
 }
