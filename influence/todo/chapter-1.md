@@ -1,11 +1,11 @@
-# chapter-1｜影响力的杠杆：说服的工具（Levers of Influence: (Power) Tools of the Trades）
+# chapter-1｜影响力的杠杆：各行各业的（威力强大的）工具（Levers of Influence: (Power) Tools of the Trades）
 
-- 状态：G1通过，三遍译者自检完成，待独立审校（私人草稿）
+- 状态：独审通过，已存私人审定稿。
 - 来源：`OEBPS/text/9780062937674_Chapter_1.xhtml#ch1`（spine 第 7 项），SHA-256 `05e73e71490f4fa8d2297f81f8326f4938a14661bcd98683c935e51d614bbc45`。
 - 约词数：6954（不含图中字符）；图像引用：3；正文集中尾注引用：8。
 - 上一项：[introduction](./introduction.md)；下一项：[chapter-2](./chapter-2.md)。
 - 目标：私人 `sources/chapter-1.json`、`drafts/chapter-1.json`、独审通过后 `translations/chapter-1.json`；审校记录 `proofreading/chapter-1.md`；获授权后才可生成正式阅读页面。
-- 阻塞：公开传播许可未核验；独立审校尚未执行；跨篇尾注与目录一致性待核。
+- 阻塞：公开传播许可待核验。
 
 ## G0 来源与拆分
 
@@ -39,9 +39,9 @@
 
 ### 独立审校
 
-- [ ] 另一审校者/独立代理全篇逐块英中核对，记录身份、覆盖范围、真实哈希及问题依据。
-- [ ] 译者完成重要问题修订，独审者复核受影响内容，记录最终哈希及明确通过结论。
-- [ ] 独审通过才晋级私人 translations/chapter-1.json，同步 TODO、清单与审校证据。无独审不得晋级。
+- [x] 另一审校者/独立代理全篇逐块英中核对，记录身份、覆盖范围、真实哈希及问题依据。
+- [x] 译者完成重要问题修订，独审者复核受影响内容，记录最终哈希及明确通过结论。
+- [x] 独审通过才晋级私人 translations/chapter-1.json，同步 TODO、清单与审校证据。无独审不得晋级。
 
 ## G3–G5 发布与验证
 
@@ -82,3 +82,7 @@
 
 - 统一反复出现的 Click, Run 工作译法。原注第 9 段回查不同版本的引号边界，正文沿用登记版。
 - 来源 SHA-256 `771d8651d41c0077acee48e2ddfa5558be3a47a74dccb473f3e2a0bfc1b1f7c9`，回查稿 `86b3a944ce5eba8c768348b760ef88eebf3b732dc158006f00eb3c8f1ffd432f`，详细记录 `f98900acc7e2a217c3c4826a96f9cfe96d9e24dc4abeb39877a7297acfb990b8`。已回读核验回查稿和详细记录。
+
+## 2026-12-12 独审结果
+
+逐块对照 116/116，完整处理 116，待核 0。缺失映射、重复及无来源译文均为 0。独审通过，已存私人审定稿。参见[审校人与版本证据](../proofreading/chapter-1.md)。

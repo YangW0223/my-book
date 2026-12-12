@@ -1,5 +1,18 @@
-# 第1章｜初审状态摘要（非独立审校）
+# 影响力的杠杆：各行各业的（威力强大的）工具｜审校记录
 
+## 2026-12-12 独立审校
+
+- 独立审校者 `front_g2`，与初译和初审分开执行，依据 2021 年增订版 EPUB 和私人来源逐块对读。逐块对照 116/116，完整处理 116，待核 0。缺失映射、重复及无来源译文均为 0。
+- EPUB SHA-256 `05e73e71490f4fa8d2297f81f8326f4938a14661bcd98683c935e51d614bbc45`
+- `sources/chapter-1.json` SHA-256 `771d8651d41c0077acee48e2ddfa5558be3a47a74dccb473f3e2a0bfc1b1f7c9`
+- `drafts/chapter-1.json` 送审 SHA-256 `86b3a944ce5eba8c768348b760ef88eebf3b732dc158006f00eb3c8f1ffd432f`，复核 SHA-256 `afcde1e4a187a1dca3aa89948890e2b12c4ba572723c63d8c39576e759aeb2c6`
+- 修订 15 块（P1 4 处、P2 12 处），关闭初审遗留 0 块。独立审校通过。已逐一英中对照 116 块，复核 15 个修订块的 16 处改动及上下文，确认复印请求、受控反应的限定和热量比较基准等问题已解决。3 幅原图、正文信件、读者报告、电子专栏、小结及 8 条原注均已核读，原注 5 依此版引语边界保留。
+- `translations/chapter-1.json` SHA-256 `8f5603bd496e9954d7052200cf919dea08a45079ccfdee812ba49d5a05c1cae8`。独审通过后仅更新外层状态和版本依据，逐块内容与复核稿完全相同。
+- 完整英文依据、原译、修订与核对说明见私人 `proofreading/chapter-1.md`，SHA-256 `8e34f9f59ec4a218ce2c835b22574f229d877d19c35c007af2ed005e29e7c2c8`。
+- P1 已复核位置　`chapter-1-020`、`chapter-1-036`、`chapter-1-038`、`chapter-1-071`
+- P2 已复核位置　`chapter-1-015`、`chapter-1-018`、`chapter-1-019`、`chapter-1-043`、`chapter-1-052`、`chapter-1-054`、`chapter-1-055`、`chapter-1-077`、`chapter-1-095`、`chapter-1-097`、`chapter-1-note-block-13`
+
+## 初审历史
 
 ## 2026-12-12 · 第1章三遍自检与G1补项
 

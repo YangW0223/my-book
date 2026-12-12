@@ -583,7 +583,7 @@
       "id": "chapter-1",
       "kind": "chapter",
       "title": "Levers of Influence: (Power) Tools of the Trades",
-      "titleZhWorking": "影响力的杠杆：说服的工具",
+      "titleZhWorking": "影响力的杠杆：各行各业的（威力强大的）工具",
       "spineOrder": 7,
       "epubPath": "OEBPS/text/9780062937674_Chapter_1.xhtml",
       "anchor": "ch1",
@@ -591,10 +591,10 @@
       "imageReferences": 3,
       "noteReferences": 8,
       "plannedUnits": "章首引入；Click, Run；Simplifying by Betting the Shortcut Odds；The Profiteers；Jujitsu；SUMMARY",
-      "status": "draft",
+      "status": "reviewed",
       "sourceAuditStatus": "source_rechecked_g1_complete",
-      "translatorSelfReviewStatus": "completed_pending_independent_review",
-      "independentReviewStatus": "not_started",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "passed",
       "sourcePath": "sources/chapter-1.json",
       "draftPath": "drafts/chapter-1.json",
       "translationPath": "translations/chapter-1.json",
@@ -613,12 +613,14 @@
         "unmapped": 0,
         "bodyText": {
           "expected": 98,
-          "translated": 98
+          "translated": 98,
+          "partial": 0
         },
         "authorNotes": {
           "expected": 15,
           "translated": 15,
-          "uniqueNoteTargets": 8
+          "uniqueNoteTargets": 8,
+          "partial": 0
         },
         "images": {
           "expected": 3,
@@ -630,7 +632,7 @@
       "draftArchive": {
         "status": "uploaded_private_library",
         "location": "/my-book/influence/drafts/chapter-1.json",
-        "sha256": "86b3a944ce5eba8c768348b760ef88eebf3b732dc158006f00eb3c8f1ffd432f"
+        "sha256": "afcde1e4a187a1dca3aa89948890e2b12c4ba572723c63d8c39576e759aeb2c6"
       },
       "sourceArchive": {
         "location": "/my-book/influence/sources/chapter-1.json",
@@ -638,13 +640,11 @@
       },
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/chapter-1.md",
-        "status": "translator_self_review_completed",
-        "sha256": "f98900acc7e2a217c3c4826a96f9cfe96d9e24dc4abeb39877a7297acfb990b8"
+        "status": "passed",
+        "sha256": "8e34f9f59ec4a218ce2c835b22574f229d877d19c35c007af2ed005e29e7c2c8"
       },
       "pendingItems": [
-        "原注5中的转述指代含混，保持原书引语边界，待独立审校确认。",
-        "集中尾注复用与目录工作译名待跨篇统一。",
-        "独立审校尚未执行，公开传播许可未核验。"
+        "公开传播许可待核验。"
       ],
       "initialReview": {
         "date": "2026-12-12",
@@ -693,7 +693,29 @@
       "pendingCrossUnitChecks": [
         "chapter-1-note-block-08、chapter-1-note-block-15 集中尾注待复用最终核验稿。",
         "目录与本章工作译名待跨篇统一。"
-      ]
+      ],
+      "independentReview": {
+        "date": "2026-12-12",
+        "reviewer": "front_g2",
+        "reviewedBlocks": 116,
+        "receivedDraftSha256": "86b3a944ce5eba8c768348b760ef88eebf3b732dc158006f00eb3c8f1ffd432f",
+        "recheckedDraftSha256": "afcde1e4a187a1dca3aa89948890e2b12c4ba572723c63d8c39576e759aeb2c6",
+        "sourceSha256": "771d8651d41c0077acee48e2ddfa5558be3a47a74dccb473f3e2a0bfc1b1f7c9",
+        "changedBlocks": 15,
+        "editsByLevel": {
+          "P2": 12,
+          "P1": 4
+        },
+        "resolvedIds": [],
+        "openIds": [],
+        "proofreadingSha256": "8e34f9f59ec4a218ce2c835b22574f229d877d19c35c007af2ed005e29e7c2c8",
+        "decision": "passed"
+      },
+      "translationArchive": {
+        "status": "verified_private",
+        "location": "/my-book/influence/translations/chapter-1.json",
+        "sha256": "8f5603bd496e9954d7052200cf919dea08a45079ccfdee812ba49d5a05c1cae8"
+      }
     },
     {
       "id": "chapter-2",
@@ -2493,13 +2515,13 @@
   "progress": {
     "totalSpineEntries": 25,
     "bodyChapters": 9,
-    "draftCount": 12,
-    "independentReviewPassedCount": 6,
+    "draftCount": 11,
+    "independentReviewPassedCount": 7,
     "publishedChapterCount": 0,
     "status": "preparing",
     "partialDraftCount": 7,
     "translatorSelfReviewCompletedCount": 18,
-    "currentTask": "independent-review:chapter-1",
+    "currentTask": "independent-review:chapter-2",
     "accessibleScopeReviewCompletedButG1BlockedCount": 7,
     "translatorSelfReviewCoverageCount": 25,
     "initialReviewCoverageStatus": "complete_with_open_items",
@@ -2514,9 +2536,9 @@
       "reconciledAuthorNoteParagraphs": 176,
       "reviewedChapterImageOccurrences": 58
     },
-    "independentReviewCoverageCount": 6,
+    "independentReviewCoverageCount": 7,
     "independentReviewOpenCount": 0,
-    "privateTranslationCount": 6,
+    "privateTranslationCount": 7,
     "pendingMappings": 54
   }
 }
