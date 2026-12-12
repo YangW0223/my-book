@@ -63,7 +63,7 @@
 | 49 | appendix | 选择、价值与框架 | 9781429969352_bm03.xhtml、footnote8.xhtml | 8442 | [appendix-b](./todo/appendix-b.md) | 私人草稿已保存，待自检 |
 | 50 | acknowledgments | 致谢 | 9781429969352_ack01.xhtml | 258 | [acknowledgments](./todo/acknowledgments.md) | 私人草稿已保存，待自检 |
 | 51 | notes | 集中尾注 | 9781429969352_notdis.xhtml、9781429969352_not01.xhtml | 16572 | [notes](./todo/notes.md) | 私人草稿已保存，待自检 |
-| 52 | index | 索引 | 9781429969352_ind01.xhtml | 3229 | [index](./todo/index.md) | 未开始 |
+| 52 | index | 索引 | 9781429969352_ind01.xhtml | 3229 | [index](./todo/index.md) | 私人中英索引草稿已保存，待自检 |
 | 53 | author_bio | 作者简介 | abouttheauthor.xhtml | 57 | [about-the-author](./todo/about-the-author.md) | 私人草稿已保存，待自检 |
 | 54 | bibliography | 作者其他作品 | 9781429969352_adc01.xhtml | 68 | [also-by](./todo/also-by.md) | 私人草稿已保存，待自检 |
 | 55 | publisher_material | 出版方通讯订阅信息 | newsletter.xhtml | 47 | [newsletter](./todo/newsletter.md) | 私人草稿已保存，待自检 |
@@ -201,3 +201,5 @@
 - 2026-12-12：appendix-b 128块私人初稿（含原图2幅及参考文献）已归档，未独立审校；来源映射及SHA详见content-manifest.json。
 
 - 2026-12-12：全书402条集中尾注已与各章译注双向核验映射，连同41个分组标题及1条检索说明合并444块私人初稿；未独立审校。
+
+- 2026-12-12：index 全777条索引词已保留英文检索词，609个常规主题译为中文，168个人名保留原拼写，388个不同子项译为中文；标出8处原排版疑点。全55个单元均已有私人初稿，三遍自检及独审仍未完成。

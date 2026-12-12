@@ -36,7 +36,7 @@
     "chapterCount": 38,
     "partCount": 5,
     "trackedUnits": 55,
-    "draftCount": 54,
+    "draftCount": 55,
     "independentReviewedCount": 0,
     "publishedCount": 0,
     "spineCoverage": 70
@@ -2649,9 +2649,31 @@
       "sections": [
         "索引条目、层级、原书页码与交叉引用"
       ],
-      "status": "not_started",
+      "status": "draft",
       "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started"
+      "independentReviewStatus": "not_started",
+      "sourceBlockCount": 779,
+      "translatedBlockCount": 779,
+      "coverage": {
+        "expected": 779,
+        "translated": 779,
+        "missing": 0,
+        "duplicate": 0,
+        "withoutSource": 0
+      },
+      "sourceArchive": {
+        "location": "/my-book/thinking-fast-and-slow/sources/index.json",
+        "sha256": "adc9d625af2f1b4c4840e841846f24210deabc600831b478be73d43989797f78",
+        "sizeBytes": 346517
+      },
+      "draftArchive": {
+        "location": "/my-book/thinking-fast-and-slow/drafts/index.json",
+        "sha256": "db2c744e34d483f2eabfd96a10cedaf1ce7096d7b1b83047db7d700e25413e1f",
+        "sizeBytes": 152393
+      },
+      "storage": "private_library",
+      "sourceAuditNotes": "电子书无原印刷页码索引：原XHTML共h2标题1、说明段落1、777条索引词（779有效块），另有27个仅作视觉分隔的空白段落按规则不计译文。609个索引主题词建立中文译名并保留英文供全文搜索，168个人名条目保留原文名；388种索引子项表达逐项译为中文；8处原EPUB疑似串行合并条目单独登记，需在独审中核对原图或其他版本后裁定。不代表译名已独立审校。",
+      "proofreadingPath": "proofreading/index.md"
     },
     {
       "id": "about-the-author",
