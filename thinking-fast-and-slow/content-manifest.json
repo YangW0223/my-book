@@ -36,7 +36,7 @@
     "chapterCount": 38,
     "partCount": 5,
     "trackedUnits": 55,
-    "draftCount": 7,
+    "draftCount": 8,
     "independentReviewedCount": 0,
     "publishedCount": 0,
     "spineCoverage": 70
@@ -390,7 +390,7 @@
         "Primes That Guide Us",
         "Speaking of Priming"
       ],
-      "status": "not_started",
+      "status": "draft",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "number": 4,
@@ -400,7 +400,29 @@
         "file": "OEBPS/9781429969352_not01.xhtml",
         "group": "4: The Associative Machine"
       },
-      "footnotes": []
+      "footnotes": [],
+      "sourceBlockCount": 56,
+      "translatedBlockCount": 56,
+      "coverage": {
+        "expected": 56,
+        "translated": 56,
+        "missing": 0,
+        "duplicate": 0,
+        "withoutSource": 0
+      },
+      "sourceArchive": {
+        "location": "/my-book/thinking-fast-and-slow/sources/chapter-4.json",
+        "sha256": "f92a607f49566b703ddd069d1288500f93441ad9198b3b78bf2bff62ece2f9ae",
+        "sizeBytes": 73582
+      },
+      "draftArchive": {
+        "location": "/my-book/thinking-fast-and-slow/drafts/chapter-4.json",
+        "sha256": "db1a6b7ab19e66cfb92b002983d82c57d42e890182747cf34167d6817efd15a6",
+        "sizeBytes": 28875
+      },
+      "storage": "private_library",
+      "sourceAuditNotes": "正文40块（含图4资源块）、集中尾注16块。三处内联向右箭头各有两个 CSS 互斥兼容副本，仅保留每处一次呈现；已查看原图，保留图4图例、坐标、单位、点线位置及原实验图片，译出文字，不推测精确点值。保留英文实验刺激词及补词片段；作者对启动效应的历史陈述按原意翻译，未进行当代研究核验。内部链接和资源定位检查通过。三遍自检、独立审校未开始。",
+      "proofreadingPath": "proofreading/chapter-4.md"
     },
     {
       "id": "chapter-5",
