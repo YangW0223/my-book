@@ -36,7 +36,7 @@
     "chapterCount": 38,
     "partCount": 5,
     "trackedUnits": 55,
-    "draftCount": 35,
+    "draftCount": 36,
     "independentReviewedCount": 0,
     "publishedCount": 0,
     "spineCoverage": 70
@@ -1823,7 +1823,7 @@
         "Gambling in the Shadow of the Law",
         "Speaking of the Fourfold Pattern"
       ],
-      "status": "not_started",
+      "status": "draft",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "number": 29,
@@ -1833,7 +1833,29 @@
         "file": "OEBPS/9781429969352_not01.xhtml",
         "group": "29: The Fourfold Pattern"
       },
-      "footnotes": []
+      "footnotes": [],
+      "sourceBlockCount": 80,
+      "translatedBlockCount": 80,
+      "coverage": {
+        "expected": 80,
+        "translated": 80,
+        "missing": 0,
+        "duplicate": 0,
+        "withoutSource": 0
+      },
+      "sourceArchive": {
+        "location": "/my-book/thinking-fast-and-slow/sources/chapter-29.json",
+        "sha256": "ffcac089759a5fdabe8759b3cb80b2ec5d55a74cabd3b7a00d8859c64439dc7a",
+        "sizeBytes": 91399
+      },
+      "draftArchive": {
+        "location": "/my-book/thinking-fast-and-slow/drafts/chapter-29.json",
+        "sha256": "7e603822a80690bf53565993dcf992bf3e0fab34962594d870f91780024555fe",
+        "sizeBytes": 32855
+      },
+      "storage": "private_library",
+      "sourceAuditNotes": "目视核对箭头、表4及图13，表格13组概率/权重全部照录，四格各四行文字逐项对应。内联箭头兼容双资源保留源HTML，译文按逻辑箭头显示一次。保留阿莱问题、问卷、诉讼示例和相关数字；第55块原文table 13与图13称谓不一致，标记待核。历史研究按原书陈述。",
+      "proofreadingPath": "proofreading/chapter-29.md"
     },
     {
       "id": "chapter-30",

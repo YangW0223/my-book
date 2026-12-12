@@ -47,7 +47,7 @@
 | 33 | chapter | 第 26 章 · 前景理论 | 9781429969352_ch26.xhtml | 4102 | [chapter-26](./todo/chapter-26.md) | 私人草稿已保存，待自检 |
 | 34 | chapter | 第 27 章 · 禀赋效应 | 9781429969352_ch27.xhtml | 4263 | [chapter-27](./todo/chapter-27.md) | 私人草稿已保存，待自检 |
 | 35 | chapter | 第 28 章 · 坏事 | 9781429969352_ch28.xhtml | 3793 | [chapter-28](./todo/chapter-28.md) | 私人草稿已保存，待自检 |
-| 36 | chapter | 第 29 章 · 四重模式 | 9781429969352_ch29.xhtml | 4545 | [chapter-29](./todo/chapter-29.md) | 未开始 |
+| 36 | chapter | 第 29 章 · 四重模式 | 9781429969352_ch29.xhtml | 4545 | [chapter-29](./todo/chapter-29.md) | 私人草稿已保存，待自检 |
 | 37 | chapter | 第 30 章 · 罕见事件 | 9781429969352_ch30.xhtml | 4720 | [chapter-30](./todo/chapter-30.md) | 未开始 |
 | 38 | chapter | 第 31 章 · 风险策略 | 9781429969352_ch31.xhtml | 2798 | [chapter-31](./todo/chapter-31.md) | 未开始 |
 | 39 | chapter | 第 32 章 · 心理记账 | 9781429969352_ch32.xhtml | 4458 | [chapter-32](./todo/chapter-32.md) | 未开始 |
@@ -163,3 +163,5 @@
 - 2026-12-12：chapter-27 初稿 72 块已存私人工作区（无独立审校）；源稿 SHA 与路径详见 content-manifest.json。
 
 - 2026-12-12：chapter-28 初稿 62 块已存私人工作区（无独立审校）；源稿 SHA 与路径详见 content-manifest.json。
+
+- 2026-12-12：chapter-29 初稿 80 块已存私人工作区（无独立审校）；源稿 SHA 与路径详见 content-manifest.json。
