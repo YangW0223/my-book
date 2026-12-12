@@ -1678,7 +1678,7 @@
       "plannedUnits": "逐段，保留人名及贡献",
       "status": "draft",
       "sourceAuditStatus": "source_blocks_registered",
-      "translatorSelfReviewStatus": "not_started",
+      "translatorSelfReviewStatus": "completed_pending_independent_review",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/acknowledgments.json",
       "draftPath": "drafts/acknowledgments.json",
@@ -1700,7 +1700,7 @@
       "draftArchive": {
         "status": "uploaded_private_library",
         "location": "/my-book/influence/drafts/acknowledgments.json",
-        "sha256": "8651a1de2a91246a23bbb7f75f3d90d220533e6bd6c51c3c936528263e70c041"
+        "sha256": "380dbd665b0f41b6fbb47c5b64fd8afe5801b1a61b2aba12b97e49e9c8c58d21"
       },
       "sourceArchive": {
         "location": "/my-book/influence/sources/acknowledgments.json",
@@ -1708,11 +1708,27 @@
       },
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/acknowledgments.md",
-        "status": "coverage_record_only"
+        "status": "translator_self_review_completed",
+        "sha256": "4576250b65ca1fbfa89e3bc9f6a1bdd310dac6138a6bd7c6bf43f036371ae99e"
       },
       "pendingItems": [
-        "三遍自检及独立审校未执行。"
-      ]
+        "独立审校待执行。",
+        "公开传播许可待核验。"
+      ],
+      "initialReview": {
+        "date": "2026-12-12",
+        "reviewedBlockCount": 6,
+        "fullySelfReviewedBlockCount": 6,
+        "correctedBlocks": 5,
+        "sourceSha256": "497bdce6185f016c910a3e8b2aecff0adc68ede9403054115231261540e13e78",
+        "previousDraftSha256": "8651a1de2a91246a23bbb7f75f3d90d220533e6bd6c51c3c936528263e70c041",
+        "readbackSha256": "380dbd665b0f41b6fbb47c5b64fd8afe5801b1a61b2aba12b97e49e9c8c58d21",
+        "proofreadingReadbackSha256": "4576250b65ca1fbfa89e3bc9f6a1bdd310dac6138a6bd7c6bf43f036371ae99e",
+        "remainingG1": [],
+        "noteTargets": 0,
+        "independentReviewStatus": "not_started",
+        "nextUnit": "bibliography"
+      }
     },
     {
       "id": "bibliography",
@@ -2192,8 +2208,8 @@
     "publishedChapterCount": 0,
     "status": "preparing",
     "partialDraftCount": 7,
-    "translatorSelfReviewCompletedCount": 9,
-    "currentTask": "acknowledgments",
+    "translatorSelfReviewCompletedCount": 10,
+    "currentTask": "bibliography",
     "accessibleScopeReviewCompletedButG1BlockedCount": 6
   }
 }
