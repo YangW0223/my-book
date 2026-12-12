@@ -36,7 +36,7 @@
     "chapterCount": 38,
     "partCount": 5,
     "trackedUnits": 55,
-    "draftCount": 31,
+    "draftCount": 32,
     "independentReviewedCount": 0,
     "publishedCount": 0,
     "spineCoverage": 70
@@ -1618,7 +1618,7 @@
         "Bernoulli’s Error",
         "Speaking of Bernoulli’s Errors"
       ],
-      "status": "not_started",
+      "status": "draft",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "number": 25,
@@ -1628,7 +1628,29 @@
         "file": "OEBPS/9781429969352_not01.xhtml",
         "group": "25: Bernoulli’s Errors"
       },
-      "footnotes": []
+      "footnotes": [],
+      "sourceBlockCount": 62,
+      "translatedBlockCount": 62,
+      "coverage": {
+        "expected": 62,
+        "translated": 62,
+        "missing": 0,
+        "duplicate": 0,
+        "withoutSource": 0
+      },
+      "sourceArchive": {
+        "location": "/my-book/thinking-fast-and-slow/sources/chapter-25.json",
+        "sha256": "e1c0c028475f7d71ccf8cf778582c807e8cc9cb35def115c006dbca115d34501",
+        "sizeBytes": 70397
+      },
+      "draftArchive": {
+        "location": "/my-book/thinking-fast-and-slow/drafts/chapter-25.json",
+        "sha256": "d44fc72175196e75f2b9b7972ac86612b384011073e3f780ab02d3267cdb61a9",
+        "sizeBytes": 25534
+      },
+      "storage": "private_library",
+      "sourceAuditNotes": "目视核对两处原图，逐项译录财富/效用表、赌局选项与算式；保留图像位置及表3标题。区分期望值、期望效用与参照点；原文历史研究按作者陈述，未进行外部事实核验。",
+      "proofreadingPath": "proofreading/chapter-25.md"
     },
     {
       "id": "chapter-26",
