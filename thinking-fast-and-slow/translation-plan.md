@@ -14,7 +14,7 @@
 | ---: | --- | --- | --- | ---: | --- | --- |
 | 1 | front_matter | 封面、扉页、版权信息与献词 | 9781429969352_cov.xhtml、9781429969352_tp01.xhtml、notice.xhtml、9781429969352_ded01.xhtml、9781429969352_cop01.xhtml | 278 | [front-matter](./todo/front-matter.md) | 私人草稿已保存，待自检 |
 | 2 | table_of_contents | 原书目录与简要导航 | mini_toc.xhtml、9781429969352_con01.xhtml、toc.ncx、nav.xhtml | 264 | [table-of-contents](./todo/table-of-contents.md) | 私人草稿已保存，待自检 |
-| 3 | introduction | 导言 | 9781429969352_dm01.xhtml | 5286 | [introduction](./todo/introduction.md) | 未开始 |
+| 3 | introduction | 导言 | 9781429969352_dm01.xhtml | 5286 | [introduction](./todo/introduction.md) | 私人草稿已保存，待自检 |
 | 4 | part_divider | 第1部分 · 两个系统 | 9781429969352_pt01.xhtml | 4 | [part-1](./todo/part-1.md) | 未开始 |
 | 5 | chapter | 第 1 章 · 故事的主角 | 9781429969352_ch01.xhtml | 4201 | [chapter-1](./todo/chapter-1.md) | 未开始 |
 | 6 | chapter | 第 2 章 · 注意力与努力 | 9781429969352_ch02.xhtml | 3271 | [chapter-2](./todo/chapter-2.md) | 未开始 |
@@ -97,3 +97,5 @@
 - 2026-12-12：front-matter 初稿 11 块已存私人工作区（无独立审校）；源稿 SHA 与路径详见 content-manifest.json。
 
 - 2026-12-12：table-of-contents 初稿 74 块已存私人工作区（无独立审校）；源稿 SHA 与路径详见 content-manifest.json。
+
+- 2026-12-12：introduction 初稿 61 块已存私人工作区（无独立审校）；源稿 SHA 与路径详见 content-manifest.json。

@@ -36,7 +36,7 @@
     "chapterCount": 38,
     "partCount": 5,
     "trackedUnits": 55,
-    "draftCount": 2,
+    "draftCount": 3,
     "independentReviewedCount": 0,
     "publishedCount": 0,
     "spineCoverage": 70
@@ -150,13 +150,34 @@
         "Where We Are Now",
         "What Comes Next"
       ],
-      "status": "not_started",
+      "status": "draft",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "endnotes": {
         "file": "OEBPS/9781429969352_not01.xhtml",
         "group": "Introduction"
-      }
+      },
+      "sourceBlockCount": 61,
+      "translatedBlockCount": 61,
+      "coverage": {
+        "expected": 61,
+        "translated": 61,
+        "missing": 0,
+        "duplicate": 0,
+        "withoutSource": 0
+      },
+      "sourceArchive": {
+        "location": "/my-book/thinking-fast-and-slow/sources/introduction.json",
+        "sha256": "9de22830993d0c12f2d09da64b4bad7793c7610feef987ca6554ae2bcbf04233",
+        "sizeBytes": 94783
+      },
+      "draftArchive": {
+        "location": "/my-book/thinking-fast-and-slow/drafts/introduction.json",
+        "sha256": "58d13d83ad4d99972d1f852cd98c02b749fa6181efbcbe95d44b4e1bc12e2900",
+        "sizeBytes": 37285
+      },
+      "storage": "private_library",
+      "sourceAuditNotes": "导言正文50块，关联集中尾注11块，逐项关联原文定位短语（其中一处为缩略引语）；保留参考文献可检索原文，译出解释文字。末条原注冒号后仅有句点，按原件保留，不补造文献。全书 notes 任务仅核对已处理导言尾注，不重复翻译。"
     },
     {
       "id": "part-1",
