@@ -1884,7 +1884,7 @@
       "plannedUnits": "按原字母序分批；核对原印刷页码和索引词，中文索引词保留英文检索键；不得编造中文页面位置",
       "status": "draft",
       "sourceAuditStatus": "source_blocks_registered_all_index_entries_mapped",
-      "translatorSelfReviewStatus": "not_started",
+      "translatorSelfReviewStatus": "completed_pending_independent_review",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/index.json",
       "draftPath": "drafts/index.json",
@@ -1913,7 +1913,7 @@
       "draftArchive": {
         "status": "uploaded_private_library",
         "location": "/my-book/influence/drafts/index.json",
-        "sha256": "d3360822519fb2e3674537afca7915bd91836b8f6fdc480e128fab5f2c11a734"
+        "sha256": "cb78b1e0137389cb53594c8ddc05aa8ee9d64ec4c705fe7edb30c6a85a438f22"
       },
       "sourceArchive": {
         "location": "/my-book/influence/sources/index.json",
@@ -1921,11 +1921,27 @@
       },
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/index.md",
-        "status": "coverage_record_only"
+        "status": "translator_self_review_completed",
+        "sha256": "cc596082eacdeb171374aee5b8e65e74a5e9562e0e6f418d2f3d00b189780515"
       },
       "pendingItems": [
-        "三遍自检及独立审校未执行；索引术语及原书交叉引用待与各章定稿统一。"
-      ]
+        "独立审校待执行。",
+        "公开传播许可待核验。"
+      ],
+      "initialReview": {
+        "date": "2026-12-12",
+        "reviewedBlockCount": 2042,
+        "fullySelfReviewedBlockCount": 2042,
+        "correctedBlocks": 185,
+        "sourceSha256": "5ff0ac65893b0b37cd4fed8c690360f0ae66fae120285e721c57c7187198680d",
+        "previousDraftSha256": "d3360822519fb2e3674537afca7915bd91836b8f6fdc480e128fab5f2c11a734",
+        "readbackSha256": "cb78b1e0137389cb53594c8ddc05aa8ee9d64ec4c705fe7edb30c6a85a438f22",
+        "proofreadingReadbackSha256": "cc596082eacdeb171374aee5b8e65e74a5e9562e0e6f418d2f3d00b189780515",
+        "remainingG1": [],
+        "noteTargets": 0,
+        "independentReviewStatus": "not_started",
+        "nextUnit": "about-the-author"
+      }
     },
     {
       "id": "about-the-author",
@@ -2236,8 +2252,8 @@
     "publishedChapterCount": 0,
     "status": "preparing",
     "partialDraftCount": 7,
-    "translatorSelfReviewCompletedCount": 11,
-    "currentTask": "index",
+    "translatorSelfReviewCompletedCount": 12,
+    "currentTask": "about-the-author",
     "accessibleScopeReviewCompletedButG1BlockedCount": 7
   }
 }
