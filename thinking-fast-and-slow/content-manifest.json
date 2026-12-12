@@ -36,7 +36,7 @@
     "chapterCount": 38,
     "partCount": 5,
     "trackedUnits": 55,
-    "draftCount": 25,
+    "draftCount": 26,
     "independentReviewedCount": 0,
     "publishedCount": 0,
     "spineCoverage": 70
@@ -1313,7 +1313,7 @@
         "It is Not the Experts’ Fault—The World is Difficult",
         "Speaking of Illusory Skill"
       ],
-      "status": "not_started",
+      "status": "draft",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "number": 20,
@@ -1323,7 +1323,29 @@
         "file": "OEBPS/9781429969352_not01.xhtml",
         "group": "20: The Illusion of Validity"
       },
-      "footnotes": []
+      "footnotes": [],
+      "sourceBlockCount": 64,
+      "translatedBlockCount": 64,
+      "coverage": {
+        "expected": 64,
+        "translated": 64,
+        "missing": 0,
+        "duplicate": 0,
+        "withoutSource": 0
+      },
+      "sourceArchive": {
+        "location": "/my-book/thinking-fast-and-slow/sources/chapter-20.json",
+        "sha256": "f972c8f3b1a168837d907200c6f727845c468ac94d4ddfb277698dccc7da60d1",
+        "sizeBytes": 93799
+      },
+      "draftArchive": {
+        "location": "/my-book/thinking-fast-and-slow/drafts/chapter-20.json",
+        "sha256": "074012eed76ec7f67095c57c6933ea37937c616bc8b6f520481235d6cd51c54a",
+        "sizeBytes": 34828
+      },
+      "storage": "private_library",
+      "sourceAuditNotes": "正文56块、集中尾注8块；无图表。保留军官候选人测试步骤和预测效度、选股研究的1万账户/近16.3万笔交易/3.2个百分点、约25人8年28个相关系数均值0.01、泰特洛克284人及8万余项预测。区分个体技能、预测效度和主观信心；历史研究结论按作者陈述，未作当代投资/历史事实核验。作者有关历史人物出生概率的反事实论述按原文保存；原注书目卷期及年份可能不一致，保留原样待核。",
+      "proofreadingPath": "proofreading/chapter-20.md"
     },
     {
       "id": "chapter-21",
