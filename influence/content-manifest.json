@@ -37,7 +37,7 @@
       "allXhtmlParsed": true,
       "localXhtmlAnchorAndResourceReferences": "checked; no unresolved targets among img/src and a/href",
       "chapterImageReferences": 58,
-      "fullVisualAndSemanticAudit": "pending"
+      "fullVisualAndSemanticAudit": "independently_reviewed_with_declared_abridgments"
     }
   },
   "entries": [
@@ -53,10 +53,10 @@
       "imageReferences": 1,
       "noteReferences": 0,
       "plannedUnits": "图像封面；检查图中文字、书名作者和版权，记录展示权限",
-      "status": "draft",
-      "sourceAuditStatus": "source_blocks_registered_and_coverage_checked",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "sourceAuditStatus": "source_rechecked_g1_complete",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "passed",
       "sourcePath": "sources/cover.json",
       "draftPath": "drafts/cover.json",
       "translationPath": "translations/cover.json",
@@ -67,7 +67,7 @@
       "draftArchive": {
         "status": "uploaded_private_library",
         "location": "/my-book/influence/drafts/cover.json",
-        "sha256": "966e2f02a96cd4d63bc054b159dbe14e8c1357793a52214ed5fbf7a2dadf1ab2"
+        "sha256": "837e87c5cfe45d8b7c405cc038532211dffc5558ffe4c1100502e921be4c901a"
       },
       "sourceArchive": {
         "location": "/my-book/influence/sources/cover.json",
@@ -75,14 +75,58 @@
       },
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/cover.md",
-        "status": "coverage_record_only"
+        "status": "passed",
+        "sha256": "18eb487c85d4a5ef8bd2947cda34ad06fb05b3ae42765aea8beafdb6802ac945"
       },
       "coverage": {
         "expected": 10,
         "translated": 10,
         "missing": 0,
         "duplicate": 0,
-        "unmapped": 0
+        "unmapped": 0,
+        "partial": 0
+      },
+      "initialReview": {
+        "date": "2026-12-12",
+        "reviewedBlocks": 10,
+        "passes": [
+          "source_comparison",
+          "chinese_readthrough",
+          "final_source_recheck"
+        ],
+        "correctedBlocks": 0,
+        "previousDraftSha256": "966e2f02a96cd4d63bc054b159dbe14e8c1357793a52214ed5fbf7a2dadf1ab2",
+        "previousDraftArchive": "/my-book/influence/review-history/2026-12-12-initial/cover.json",
+        "readbackSha256": "fc7d8e0363c7c93884beea7e22ba5c30b519fba64d92890568b5e351065e9fa4",
+        "independentReviewStatus": "not_started",
+        "g1": "complete",
+        "publicRelease": "blocked_permission_unverified"
+      },
+      "independentReview": {
+        "date": "2026-12-12",
+        "reviewer": "front_g2",
+        "reviewedBlocks": 10,
+        "receivedDraftSha256": "fc7d8e0363c7c93884beea7e22ba5c30b519fba64d92890568b5e351065e9fa4",
+        "recheckedDraftSha256": "837e87c5cfe45d8b7c405cc038532211dffc5558ffe4c1100502e921be4c901a",
+        "sourceSha256": "533281dfdcefd344cae3617de06c5838c21113dad82c000302c3f689f1fd0860",
+        "changedBlocks": 1,
+        "editsByLevel": {
+          "P2": 1
+        },
+        "resolvedIds": [],
+        "openIds": [],
+        "proofreadingSha256": "18eb487c85d4a5ef8bd2947cda34ad06fb05b3ae42765aea8beafdb6802ac945",
+        "decision": "passed",
+        "verifiedCommit": "31b47778ec82d7c6834cfd191508d90026094333",
+        "textChanges": 1
+      },
+      "pendingItems": [
+        "公开传播许可待核验。"
+      ],
+      "translationArchive": {
+        "status": "verified_private",
+        "location": "/my-book/influence/translations/cover.json",
+        "sha256": "826c5ec254c91060069cc9e09d6fed3c904e6ea6bb415de5bb5276f514512899"
       }
     },
     {
@@ -97,10 +141,10 @@
       "imageReferences": 1,
       "noteReferences": 0,
       "plannedUnits": "图像型扉页；逐项人工核对其文字、版次及出版信息",
-      "status": "draft",
-      "sourceAuditStatus": "source_blocks_registered_and_coverage_checked",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "sourceAuditStatus": "source_rechecked_g1_complete",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "passed",
       "sourcePath": "sources/title-page.json",
       "draftPath": "drafts/title-page.json",
       "translationPath": "translations/title-page.json",
@@ -111,7 +155,7 @@
       "draftArchive": {
         "status": "uploaded_private_library",
         "location": "/my-book/influence/drafts/title-page.json",
-        "sha256": "82be3d41aba918624ad6e84587103a71fa3b337fc80be9d966349ba1660e7043"
+        "sha256": "704103bfd93d5fc27e5e1e6c8ed1897a2830d2319697b98eeae64231d5227823"
       },
       "sourceArchive": {
         "location": "/my-book/influence/sources/title-page.json",
@@ -119,14 +163,58 @@
       },
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/title-page.md",
-        "status": "coverage_record_only"
+        "status": "passed",
+        "sha256": "b62de2d76465bf5fe8a06f0b7bf87eccbf7b1df3a249fc7475360f88bcf8edeb"
       },
       "coverage": {
         "expected": 7,
         "translated": 7,
         "missing": 0,
         "duplicate": 0,
-        "unmapped": 0
+        "unmapped": 0,
+        "partial": 0
+      },
+      "initialReview": {
+        "date": "2026-12-12",
+        "reviewedBlocks": 7,
+        "passes": [
+          "source_comparison",
+          "chinese_readthrough",
+          "final_source_recheck"
+        ],
+        "correctedBlocks": 0,
+        "previousDraftSha256": "82be3d41aba918624ad6e84587103a71fa3b337fc80be9d966349ba1660e7043",
+        "previousDraftArchive": "/my-book/influence/review-history/2026-12-12-initial/title-page.json",
+        "readbackSha256": "5294314a4dc1bc14df18fce4d0cc2ea931115f2a86c0d6ed5f8b3686aa403aac",
+        "independentReviewStatus": "not_started",
+        "g1": "complete",
+        "publicRelease": "blocked_permission_unverified"
+      },
+      "independentReview": {
+        "date": "2026-12-12",
+        "reviewer": "front_g2",
+        "reviewedBlocks": 7,
+        "receivedDraftSha256": "5294314a4dc1bc14df18fce4d0cc2ea931115f2a86c0d6ed5f8b3686aa403aac",
+        "recheckedDraftSha256": "704103bfd93d5fc27e5e1e6c8ed1897a2830d2319697b98eeae64231d5227823",
+        "sourceSha256": "bcb67806432321895a549cf62c451f6b6e40196364d35fcc2300b6ef0bc78a4a",
+        "changedBlocks": 1,
+        "editsByLevel": {
+          "P2": 1
+        },
+        "resolvedIds": [],
+        "openIds": [],
+        "proofreadingSha256": "b62de2d76465bf5fe8a06f0b7bf87eccbf7b1df3a249fc7475360f88bcf8edeb",
+        "decision": "passed",
+        "verifiedCommit": "54638320dfd914ff7cc134fc95793c6e4ccd1d7f",
+        "textChanges": 1
+      },
+      "pendingItems": [
+        "公开传播许可待核验。"
+      ],
+      "translationArchive": {
+        "status": "verified_private",
+        "location": "/my-book/influence/translations/title-page.json",
+        "sha256": "2a8054cf6dd4cb7c2f1a8c96aef3d876fd953a5dd6f222410ed7f6dbf57cf543"
       }
     },
     {
@@ -141,10 +229,10 @@
       "imageReferences": 0,
       "noteReferences": 0,
       "plannedUnits": "完整献词",
-      "status": "draft",
-      "sourceAuditStatus": "source_blocks_registered_and_coverage_checked",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "sourceAuditStatus": "source_rechecked_g1_complete",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "passed",
       "sourcePath": "sources/dedication.json",
       "draftPath": "drafts/dedication.json",
       "translationPath": "translations/dedication.json",
@@ -155,7 +243,7 @@
       "draftArchive": {
         "status": "uploaded_private_library",
         "location": "/my-book/influence/drafts/dedication.json",
-        "sha256": "15516c2cd2dfda40ff88b28f31c9e8397eb824ccd3011547c7516cb86d9e9026"
+        "sha256": "e4660701f48543018af3456bdc3195605eac1db04705c7857c6dde6ddb8520a7"
       },
       "sourceArchive": {
         "location": "/my-book/influence/sources/dedication.json",
@@ -163,14 +251,56 @@
       },
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/dedication.md",
-        "status": "coverage_record_only"
+        "status": "passed",
+        "sha256": "bfd6ff2bcea81094ae26e14dc728e913f182c8ea8bc9db0c8d78b98c96e0fd8a"
       },
       "coverage": {
         "expected": 4,
         "translated": 4,
         "missing": 0,
         "duplicate": 0,
-        "unmapped": 0
+        "unmapped": 0,
+        "partial": 0
+      },
+      "initialReview": {
+        "date": "2026-12-12",
+        "reviewedBlocks": 4,
+        "passes": [
+          "source_comparison",
+          "chinese_readthrough",
+          "final_source_recheck"
+        ],
+        "correctedBlocks": 2,
+        "previousDraftSha256": "15516c2cd2dfda40ff88b28f31c9e8397eb824ccd3011547c7516cb86d9e9026",
+        "previousDraftArchive": "/my-book/influence/review-history/2026-12-12-initial/dedication.json",
+        "readbackSha256": "e4660701f48543018af3456bdc3195605eac1db04705c7857c6dde6ddb8520a7",
+        "independentReviewStatus": "not_started",
+        "g1": "complete",
+        "publicRelease": "blocked_permission_unverified"
+      },
+      "independentReview": {
+        "date": "2026-12-12",
+        "reviewer": "front_g2",
+        "reviewedBlocks": 4,
+        "receivedDraftSha256": "e4660701f48543018af3456bdc3195605eac1db04705c7857c6dde6ddb8520a7",
+        "recheckedDraftSha256": "e4660701f48543018af3456bdc3195605eac1db04705c7857c6dde6ddb8520a7",
+        "sourceSha256": "f0bab58dd39ff72a62627ff5a346e33c194b9f9eed7ff3bbfe0ed671d4abe188",
+        "changedBlocks": 0,
+        "editsByLevel": {},
+        "resolvedIds": [],
+        "openIds": [],
+        "proofreadingSha256": "bfd6ff2bcea81094ae26e14dc728e913f182c8ea8bc9db0c8d78b98c96e0fd8a",
+        "decision": "passed",
+        "verifiedCommit": "0b2a3acec13a9d3e0f07874c40ec86376ab9fc83",
+        "textChanges": 0
+      },
+      "pendingItems": [
+        "公开传播许可待核验。"
+      ],
+      "translationArchive": {
+        "status": "verified_private",
+        "location": "/my-book/influence/translations/dedication.json",
+        "sha256": "1fdad82b808fe8ab361244baaff6dba3477bf4b8ac8efc5d392e0f30e47dfcf4"
       }
     },
     {
@@ -185,10 +315,10 @@
       "imageReferences": 0,
       "noteReferences": 0,
       "plannedUnits": "逐条核对 NCX、nav、spine 及正文标题；保留原书顺序",
-      "status": "draft",
-      "sourceAuditStatus": "source_blocks_registered_and_coverage_checked",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "sourceAuditStatus": "source_rechecked_g1_complete",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "passed",
       "sourcePath": "sources/table-of-contents.json",
       "draftPath": "drafts/table-of-contents.json",
       "translationPath": "translations/table-of-contents.json",
@@ -199,7 +329,7 @@
       "draftArchive": {
         "status": "uploaded_private_library",
         "location": "/my-book/influence/drafts/table-of-contents.json",
-        "sha256": "ed6c523ac0d3a3ebb43b904e4edc9445db565e5e5b294fe97b8ff135b9e48ae7"
+        "sha256": "57a443dc45bcaaf7f001df73b03cac1ca6f385d2cf971b34f6fdd8e6ceebd54b"
       },
       "sourceArchive": {
         "location": "/my-book/influence/sources/table-of-contents.json",
@@ -207,14 +337,71 @@
       },
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/table-of-contents.md",
-        "status": "coverage_record_only"
+        "status": "passed",
+        "sha256": "b63de7f47439b163cd9b226285de3114ad3ceaf3e8f55e47d90383eb417b2bad"
       },
       "coverage": {
         "expected": 23,
         "translated": 23,
         "missing": 0,
         "duplicate": 0,
-        "unmapped": 0
+        "unmapped": 0,
+        "partial": 0
+      },
+      "initialReview": {
+        "date": "2026-12-12",
+        "reviewedBlocks": 23,
+        "passes": [
+          "source_comparison",
+          "chinese_readthrough",
+          "final_source_recheck"
+        ],
+        "correctedBlocks": 1,
+        "previousDraftSha256": "ed6c523ac0d3a3ebb43b904e4edc9445db565e5e5b294fe97b8ff135b9e48ae7",
+        "previousDraftArchive": "/my-book/influence/review-history/2026-12-12-initial/table-of-contents.json",
+        "readbackSha256": "7fee34368b6e1370092da649602fab87c43fb1e0917adf31bf107c61fad10064",
+        "independentReviewStatus": "not_started",
+        "g1": "complete",
+        "publicRelease": "blocked_permission_unverified",
+        "proofreadingReadbackSha256": "3756bb9fcd322f775d73ea31d3b452303dd10152629a31a2f3fdfb2a230dad5a",
+        "crossChapterReview": {
+          "date": "2026-12-12",
+          "previousDraftSha256": "8a4f06bd6ed6b3be6057aa93f755347a2baa9a8c2b9860f104b2ea89e5a7cb6e",
+          "changedBlocks": [
+            "table-of-contents-008",
+            "table-of-contents-010",
+            "table-of-contents-012",
+            "table-of-contents-013",
+            "table-of-contents-014"
+          ],
+          "resolvedBlocks": []
+        }
+      },
+      "independentReview": {
+        "date": "2026-12-12",
+        "reviewer": "front_g2",
+        "reviewedBlocks": 23,
+        "receivedDraftSha256": "7fee34368b6e1370092da649602fab87c43fb1e0917adf31bf107c61fad10064",
+        "recheckedDraftSha256": "57a443dc45bcaaf7f001df73b03cac1ca6f385d2cf971b34f6fdd8e6ceebd54b",
+        "sourceSha256": "1767a4da3271148fee964b938daa032c5a9ded38898225cbc6ae4b1e332f32d4",
+        "changedBlocks": 1,
+        "editsByLevel": {
+          "P2": 1
+        },
+        "resolvedIds": [],
+        "openIds": [],
+        "proofreadingSha256": "b63de7f47439b163cd9b226285de3114ad3ceaf3e8f55e47d90383eb417b2bad",
+        "decision": "passed",
+        "verifiedCommit": "ce29a8b4b59de5f6bf55f651ad1a012e46b00888",
+        "textChanges": 1
+      },
+      "pendingItems": [
+        "公开传播许可待核验。"
+      ],
+      "translationArchive": {
+        "status": "verified_private",
+        "location": "/my-book/influence/translations/table-of-contents.json",
+        "sha256": "0735d4721bd00063230f17aed867078e2d24424845834b289f375e040f3e9574"
       }
     },
     {
@@ -229,10 +416,10 @@
       "imageReferences": 0,
       "noteReferences": 2,
       "plannedUnits": "序言开头；Comment on This Edition of Influence",
-      "status": "draft",
-      "sourceAuditStatus": "source_blocks_registered_and_coverage_checked",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "sourceAuditStatus": "source_rechecked_g1_complete",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "passed",
       "sourcePath": "sources/preface.json",
       "draftPath": "drafts/preface.json",
       "translationPath": "translations/preface.json",
@@ -243,7 +430,7 @@
       "draftArchive": {
         "status": "uploaded_private_library",
         "location": "/my-book/influence/drafts/preface.json",
-        "sha256": "37a96c12d1ff72cc9a9ca0320a0060089732683d8c0a32f6d4d7a9d3b24fa025"
+        "sha256": "09faeca49a49a5686b2ecc4c44d8ead9588d6bd53b57a41a18fe415a1ccf30af"
       },
       "sourceArchive": {
         "location": "/my-book/influence/sources/preface.json",
@@ -251,14 +438,59 @@
       },
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/preface.md",
-        "status": "coverage_record_only"
+        "status": "passed",
+        "sha256": "de8cd70291eaa1bd474f307181384bd8a888f3e0d8f37840377b8263387c3cc8"
       },
       "coverage": {
         "expected": 10,
         "translated": 10,
         "missing": 0,
         "duplicate": 0,
-        "unmapped": 0
+        "unmapped": 0,
+        "partial": 0
+      },
+      "initialReview": {
+        "date": "2026-12-12",
+        "reviewedBlocks": 10,
+        "passes": [
+          "source_comparison",
+          "chinese_readthrough",
+          "final_source_recheck"
+        ],
+        "correctedBlocks": 4,
+        "previousDraftSha256": "37a96c12d1ff72cc9a9ca0320a0060089732683d8c0a32f6d4d7a9d3b24fa025",
+        "previousDraftArchive": "/my-book/influence/review-history/2026-12-12-initial/preface.json",
+        "readbackSha256": "dc83e6e4e4a436fc8e9d91f9a344f390d4719d438c9d206ec1883910fdf6dcf9",
+        "independentReviewStatus": "not_started",
+        "g1": "complete",
+        "publicRelease": "blocked_permission_unverified"
+      },
+      "independentReview": {
+        "date": "2026-12-12",
+        "reviewer": "front_g2",
+        "reviewedBlocks": 10,
+        "receivedDraftSha256": "dc83e6e4e4a436fc8e9d91f9a344f390d4719d438c9d206ec1883910fdf6dcf9",
+        "recheckedDraftSha256": "09faeca49a49a5686b2ecc4c44d8ead9588d6bd53b57a41a18fe415a1ccf30af",
+        "sourceSha256": "9a7ef05fd4dcdf26198d9387f43d71306f65d0cd244124d4e5fed4b086adef14",
+        "changedBlocks": 3,
+        "editsByLevel": {
+          "P2": 2,
+          "P1": 1
+        },
+        "resolvedIds": [],
+        "openIds": [],
+        "proofreadingSha256": "de8cd70291eaa1bd474f307181384bd8a888f3e0d8f37840377b8263387c3cc8",
+        "decision": "passed",
+        "verifiedCommit": "7f3725410aaf431659e4d125b9550608cd9cf404",
+        "textChanges": 3
+      },
+      "pendingItems": [
+        "公开传播许可待核验。"
+      ],
+      "translationArchive": {
+        "status": "verified_private",
+        "location": "/my-book/influence/translations/preface.json",
+        "sha256": "3a1dda2c3161e9861494dd28a97d26ad1f37960fbae1f4979e1227e9d02bca60"
       }
     },
     {
@@ -273,10 +505,10 @@
       "imageReferences": 0,
       "noteReferences": 1,
       "plannedUnits": "按完整论证与故事分段",
-      "status": "draft",
-      "sourceAuditStatus": "source_blocks_registered_and_coverage_checked",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "sourceAuditStatus": "source_rechecked_g1_complete",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "passed",
       "sourcePath": "sources/introduction.json",
       "draftPath": "drafts/introduction.json",
       "translationPath": "translations/introduction.json",
@@ -287,7 +519,7 @@
       "draftArchive": {
         "status": "uploaded_private_library",
         "location": "/my-book/influence/drafts/introduction.json",
-        "sha256": "7cb1a2306417ab2538d36710181e7ffa64f0d722888c4a5a896b87251a67e3fe"
+        "sha256": "1beb96fd183d854f427799c5832989e742677afc0d9bb0c33e466da8740749da"
       },
       "sourceArchive": {
         "location": "/my-book/influence/sources/introduction.json",
@@ -295,21 +527,66 @@
       },
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/introduction.md",
-        "status": "coverage_record_only"
+        "status": "passed",
+        "sha256": "83ce711e03616a39693f4a8b61ab5a5514ce9777f342d8f0a671269f40f2f9ce"
       },
       "coverage": {
         "expected": 14,
         "translated": 14,
         "missing": 0,
         "duplicate": 0,
-        "unmapped": 0
+        "unmapped": 0,
+        "partial": 0
+      },
+      "initialReview": {
+        "date": "2026-12-12",
+        "reviewedBlocks": 14,
+        "passes": [
+          "source_comparison",
+          "chinese_readthrough",
+          "final_source_recheck"
+        ],
+        "correctedBlocks": 4,
+        "previousDraftSha256": "7cb1a2306417ab2538d36710181e7ffa64f0d722888c4a5a896b87251a67e3fe",
+        "previousDraftArchive": "/my-book/influence/review-history/2026-12-12-initial/introduction.json",
+        "readbackSha256": "8b2fd875d0dbaeb81e08ecb4bb205f7c09f44180513221a502c34af5e788b8b6",
+        "independentReviewStatus": "not_started",
+        "g1": "complete",
+        "publicRelease": "blocked_permission_unverified"
+      },
+      "independentReview": {
+        "date": "2026-12-12",
+        "reviewer": "front_g2",
+        "reviewedBlocks": 14,
+        "receivedDraftSha256": "8b2fd875d0dbaeb81e08ecb4bb205f7c09f44180513221a502c34af5e788b8b6",
+        "recheckedDraftSha256": "1beb96fd183d854f427799c5832989e742677afc0d9bb0c33e466da8740749da",
+        "sourceSha256": "57819904032398262e5412e251382d9d025ae6961d1db0a6efd350dfe4f00690",
+        "changedBlocks": 4,
+        "editsByLevel": {
+          "P1": 1,
+          "P2": 3
+        },
+        "resolvedIds": [],
+        "openIds": [],
+        "proofreadingSha256": "83ce711e03616a39693f4a8b61ab5a5514ce9777f342d8f0a671269f40f2f9ce",
+        "decision": "passed",
+        "verifiedCommit": "992f79156c8acc6b4296be90b9e616e5c901e2bb",
+        "textChanges": 4
+      },
+      "pendingItems": [
+        "公开传播许可待核验。"
+      ],
+      "translationArchive": {
+        "status": "verified_private",
+        "location": "/my-book/influence/translations/introduction.json",
+        "sha256": "532843fc751128cc97d08c754dd9e35768a839e3601e4d67f5b8d91fed5e597a"
       }
     },
     {
       "id": "chapter-1",
       "kind": "chapter",
       "title": "Levers of Influence: (Power) Tools of the Trades",
-      "titleZhWorking": "影响力的杠杆：说服的工具",
+      "titleZhWorking": "影响力的杠杆：各行各业的（威力强大的）工具",
       "spineOrder": 7,
       "epubPath": "OEBPS/text/9780062937674_Chapter_1.xhtml",
       "anchor": "ch1",
@@ -317,58 +594,129 @@
       "imageReferences": 3,
       "noteReferences": 8,
       "plannedUnits": "章首引入；Click, Run；Simplifying by Betting the Shortcut Odds；The Profiteers；Jujitsu；SUMMARY",
-      "status": "partial_draft",
-      "sourceAuditStatus": "source_blocks_registered_image_small_print_pending",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "sourceAuditStatus": "source_rechecked_g1_complete",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "passed",
       "sourcePath": "sources/chapter-1.json",
       "draftPath": "drafts/chapter-1.json",
       "translationPath": "translations/chapter-1.json",
       "proofreadingPath": "proofreading/chapter-1.md",
       "todoPath": "todo/chapter-1.md",
       "sourceBlockCount": 116,
-      "translatedBlockCount": 115,
+      "translatedBlockCount": 116,
       "mappedBlockCount": 116,
       "coverage": {
         "expected": 116,
         "mapped": 116,
-        "translated": 115,
-        "partial": 1,
+        "translated": 116,
+        "partial": 0,
         "missing": 0,
         "duplicate": 0,
         "unmapped": 0,
         "bodyText": {
           "expected": 98,
-          "translated": 98
+          "translated": 98,
+          "partial": 0
         },
         "authorNotes": {
           "expected": 15,
           "translated": 15,
-          "uniqueNoteTargets": 8
+          "uniqueNoteTargets": 8,
+          "partial": 0
         },
         "images": {
           "expected": 3,
           "mapped": 3,
-          "partial": 1
+          "partial": 0,
+          "translated": 3
         }
       },
       "draftArchive": {
         "status": "uploaded_private_library",
         "location": "/my-book/influence/drafts/chapter-1.json",
-        "sha256": "84a2f2f87371298d0d0c1064b5a37c709483e878eaf1f93a4e73783a5ad3fa04"
+        "sha256": "afcde1e4a187a1dca3aa89948890e2b12c4ba572723c63d8c39576e759aeb2c6"
       },
       "sourceArchive": {
         "location": "/my-book/influence/sources/chapter-1.json",
-        "sha256": "437a2ec2279400687c5ac59878074fd376739bef4661b047698a518d96b88597"
+        "sha256": "771d8651d41c0077acee48e2ddfa5558be3a47a74dccb473f3e2a0bfc1b1f7c9"
       },
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/chapter-1.md",
-        "status": "coverage_record_only"
+        "status": "passed",
+        "sha256": "8e34f9f59ec4a218ce2c835b22574f229d877d19c35c007af2ed005e29e7c2c8"
       },
       "pendingItems": [
-        "chapter-1-image-01: 图1.1底部一行细小文字待可靠辨认；G1 未完全通过。",
-        "三遍自检及独立审校均未执行。"
-      ]
+        "公开传播许可待核验。"
+      ],
+      "initialReview": {
+        "date": "2026-12-12",
+        "reviewedBlocks": 116,
+        "passes": [
+          "source_comparison",
+          "chinese_readthrough",
+          "final_source_recheck"
+        ],
+        "correctedBlocks": 15,
+        "severityByCorrectedBlock": {
+          "P1": 8,
+          "P2": 7
+        },
+        "previousDraftSha256": "84a2f2f87371298d0d0c1064b5a37c709483e878eaf1f93a4e73783a5ad3fa04",
+        "previousSourceSha256": "437a2ec2279400687c5ac59878074fd376739bef4661b047698a518d96b88597",
+        "previousDraftArchive": "/my-book/influence/review-history/2026-12-12-initial/chapter-1.json",
+        "previousSourceArchive": "/my-book/influence/review-history/2026-12-12-initial/source-chapter-1.json",
+        "readbackSha256": "86b3a944ce5eba8c768348b760ef88eebf3b732dc158006f00eb3c8f1ffd432f",
+        "sourceReadbackSha256": "771d8651d41c0077acee48e2ddfa5558be3a47a74dccb473f3e2a0bfc1b1f7c9",
+        "proofreadingReadbackSha256": "f98900acc7e2a217c3c4826a96f9cfe96d9e24dc4abeb39877a7297acfb990b8",
+        "g1": "complete",
+        "independentReviewStatus": "not_started",
+        "publicRelease": "blocked_permission_unverified",
+        "evidence": {
+          "originalXhtmlBlocks": 113,
+          "imageBlocks": 3,
+          "originalMarkupHashesMatched": 116,
+          "authorNoteTargets": 8,
+          "figure11": "Original image bottom crop and grayscale contrast adjustment allowed manual reading of craftsmanship and designer attribution; image bytes unchanged."
+        },
+        "crossChapterReview": {
+          "date": "2026-12-12",
+          "previousDraftSha256": "506741d282013ad2e6763a44fa754361f84edc4c39fdc3361cbc99f194cb6a7f",
+          "changedBlocks": [
+            "chapter-1-note-block-09",
+            "chapter-1-013",
+            "chapter-1-019",
+            "chapter-1-020",
+            "chapter-1-036",
+            "chapter-1-095"
+          ],
+          "resolvedBlocks": []
+        }
+      },
+      "independentReview": {
+        "date": "2026-12-12",
+        "reviewer": "front_g2",
+        "reviewedBlocks": 116,
+        "receivedDraftSha256": "86b3a944ce5eba8c768348b760ef88eebf3b732dc158006f00eb3c8f1ffd432f",
+        "recheckedDraftSha256": "afcde1e4a187a1dca3aa89948890e2b12c4ba572723c63d8c39576e759aeb2c6",
+        "sourceSha256": "771d8651d41c0077acee48e2ddfa5558be3a47a74dccb473f3e2a0bfc1b1f7c9",
+        "changedBlocks": 15,
+        "editsByLevel": {
+          "P2": 12,
+          "P1": 4
+        },
+        "resolvedIds": [],
+        "openIds": [],
+        "proofreadingSha256": "8e34f9f59ec4a218ce2c835b22574f229d877d19c35c007af2ed005e29e7c2c8",
+        "decision": "passed",
+        "verifiedCommit": "a0cfb93af2dac8f92393f7e51f70f42f59a64ef5",
+        "textChanges": 15
+      },
+      "translationArchive": {
+        "status": "verified_private",
+        "location": "/my-book/influence/translations/chapter-1.json",
+        "sha256": "8f5603bd496e9954d7052200cf919dea08a45079ccfdee812ba49d5a05c1cae8"
+      }
     },
     {
       "id": "chapter-2",
@@ -382,48 +730,49 @@
       "imageReferences": 6,
       "noteReferences": 12,
       "plannedUnits": "章首引入；How the Rule Works（按 h3 拆分）；Reciprocal Concessions（按拒绝后退让、对比、案例和副作用拆分）；Defense；SUMMARY",
-      "status": "partial_draft",
-      "sourceAuditStatus": "source_blocks_registered_all_images_viewed_small_print_pending",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "sourceAuditStatus": "source_rechecked_g1_complete",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "passed",
       "sourcePath": "sources/chapter-2.json",
       "draftPath": "drafts/chapter-2.json",
       "translationPath": "translations/chapter-2.json",
       "proofreadingPath": "proofreading/chapter-2.md",
       "todoPath": "todo/chapter-2.md",
       "sourceBlockCount": 205,
-      "translatedBlockCount": 202,
+      "translatedBlockCount": 205,
       "mappedBlockCount": 205,
       "coverage": {
         "expected": 205,
         "mapped": 205,
-        "translated": 202,
-        "partial": 3,
+        "translated": 205,
+        "partial": 0,
         "missing": 0,
         "duplicate": 0,
         "unmapped": 0,
         "bodyText": {
           "expected": 179,
           "mapped": 179,
-          "translated": 178,
-          "partial": 1
+          "translated": 179,
+          "partial": 0
         },
         "authorNotes": {
           "expected": 20,
           "translated": 20,
-          "uniqueNoteTargets": 12
+          "uniqueNoteTargets": 12,
+          "partial": 0
         },
         "images": {
           "expected": 6,
           "mapped": 6,
-          "translated": 4,
-          "partial": 2
+          "translated": 6,
+          "partial": 0
         }
       },
       "draftArchive": {
         "status": "uploaded_private_library",
         "location": "/my-book/influence/drafts/chapter-2.json",
-        "sha256": "5efad119515eec0c785009282f78d8ca52166973c380cefa70e07eab71605acc"
+        "sha256": "0913f8dcdb032d0ee3778416ef977c3d9add131d9a2a4413d351125662164f83"
       },
       "sourceArchive": {
         "location": "/my-book/influence/sources/chapter-2.json",
@@ -431,14 +780,123 @@
       },
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/chapter-2.md",
-        "status": "coverage_record_only"
+        "status": "passed",
+        "sha256": "f5723ebcb4147107fc338d2db0b7e721785004273bca5915b2381d4f66a42a0d"
       },
       "pendingItems": [
-        "chapter-2-image-01：网络案例图的分享计数模糊，保留原图待核。",
-        "chapter-2-image-04：书封底部微小宣传语待核。",
-        "chapter-2-067：原文涉及集体死亡的具体细节采用概括表达，未完全逐字译出。",
-        "三遍自检及独立审校未执行。"
-      ]
+        "公开传播许可待核验。"
+      ],
+      "initialReviewPartial": {
+        "date": "2026-12-12",
+        "completedUnits": [
+          "T00",
+          "T01",
+          "T03",
+          "T05",
+          "T06",
+          "T07",
+          "T08",
+          "T09",
+          "T10",
+          "T11",
+          "T12",
+          "T13",
+          "T14",
+          "T15",
+          "T16",
+          "T17",
+          "T18",
+          "T19"
+        ],
+        "reviewedBlockCount": 205,
+        "bodyRange": "chapter-2-001 through chapter-2-179 (067 remains partial)",
+        "noteRange": "chapter-2-note-block-01 through 20",
+        "correctedBlocks": 40,
+        "severityByCorrectedBlock": {
+          "P1": 14,
+          "P2": 26
+        },
+        "sourceSha256": "536ec5305f0d2b786906077db9ae64d086cdad30456f13d6bfaea8e53e0db930",
+        "previousDraftSha256": "5efad119515eec0c785009282f78d8ca52166973c380cefa70e07eab71605acc",
+        "previousDraftArchive": "/my-book/influence/review-history/2026-12-12-initial/chapter-2.json",
+        "readbackSha256": "b07ad2384810e5ae5a1209e54fc99d6e44ef1f56af5254f3552b1da1b68721d1",
+        "proofreadingReadbackSha256": "d11fe5248a1740f3fd86880d1c6f8796ac8c2307734afcd5a05b3db5f9b6ce3f",
+        "verifiedXhtmlBlocks": 199,
+        "verifiedOriginalMarkupHashes": 205,
+        "verifiedImageHashes": 6,
+        "verifiedNoteTargets": 12,
+        "nextUnit": "chapter-3",
+        "remainingG1": [
+          "chapter-2-image-01",
+          "chapter-2-067"
+        ],
+        "independentReviewStatus": "not_started",
+        "reviewedUnits": [
+          "T00",
+          "T01",
+          "T02",
+          "T03",
+          "T04",
+          "T05",
+          "T06",
+          "T07",
+          "T08",
+          "T09",
+          "T10",
+          "T11",
+          "T12",
+          "T13",
+          "T14",
+          "T15",
+          "T16",
+          "T17",
+          "T18",
+          "T19"
+        ],
+        "fullySelfReviewedBlockCount": 203,
+        "currentRoundCorrectedBlocks": 34,
+        "currentRoundLocalReplacements": 38,
+        "previousStageDraftSha256": "7c6ab0b25796d9c388722100dd70a1aaea51affc503183d2b819d836eb9a2f26",
+        "previousStageDraftArchive": "/my-book/influence/review-history/2026-12-12-initial/chapter-2-stage1.json",
+        "status": "all_accessible_blocks_self_reviewed_g1_blocked",
+        "crossChapterReview": {
+          "date": "2026-12-12",
+          "previousDraftSha256": "8868e42d8b1d54691ff320eac74b3fcef067a8ff293f4c22dad6b76077fc4cec",
+          "changedBlocks": [
+            "chapter-2-image-04"
+          ],
+          "resolvedBlocks": [
+            "chapter-2-image-04"
+          ]
+        }
+      },
+      "independentReview": {
+        "date": "2026-12-12",
+        "reviewer": "reciprocity_g2",
+        "reviewedBlocks": 205,
+        "receivedDraftSha256": "b07ad2384810e5ae5a1209e54fc99d6e44ef1f56af5254f3552b1da1b68721d1",
+        "recheckedDraftSha256": "0913f8dcdb032d0ee3778416ef977c3d9add131d9a2a4413d351125662164f83",
+        "sourceSha256": "536ec5305f0d2b786906077db9ae64d086cdad30456f13d6bfaea8e53e0db930",
+        "changedBlocks": 18,
+        "editsByLevel": {
+          "P2": 14,
+          "P1": 6
+        },
+        "resolvedIds": [
+          "chapter-2-image-01",
+          "chapter-2-067"
+        ],
+        "openIds": [],
+        "proofreadingSha256": "f5723ebcb4147107fc338d2db0b7e721785004273bca5915b2381d4f66a42a0d",
+        "decision": "passed",
+        "verifiedCommit": "d767475837a17dadef4f0664f34e2834519aa961",
+        "textChanges": 18
+      },
+      "translationArchive": {
+        "status": "verified_private",
+        "location": "/my-book/influence/translations/chapter-2.json",
+        "sha256": "d20dacb3835e305712bcc26aa3b53a5f72faa808120fc9fac6970cc65bcc290f"
+      }
     },
     {
       "id": "chapter-3",
@@ -452,10 +910,10 @@
       "imageReferences": 9,
       "noteReferences": 18,
       "plannedUnits": "章首引入；Liking for Profit；Why Do I Like You? Let Me List the Reasons（按外貌、相似性、赞美、接触合作、条件作用与联想、新闻体育小节拆分）；Defense；SUMMARY",
-      "status": "draft",
-      "sourceAuditStatus": "source_blocks_registered_all_images_viewed",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "sourceAuditStatus": "source_rechecked_g1_complete",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "passed",
       "sourcePath": "sources/chapter-3.json",
       "draftPath": "drafts/chapter-3.json",
       "translationPath": "translations/chapter-3.json",
@@ -481,7 +939,8 @@
         "authorNotes": {
           "expected": 24,
           "translated": 24,
-          "uniqueNoteTargets": 18
+          "uniqueNoteTargets": 18,
+          "partial": 0
         },
         "images": {
           "expected": 9,
@@ -493,7 +952,7 @@
       "draftArchive": {
         "status": "uploaded_private_library",
         "location": "/my-book/influence/drafts/chapter-3.json",
-        "sha256": "c4b872f97684897dd21ad13aad95dd6bf05d84d7a895206a2fb682560ab16226"
+        "sha256": "748da6864ed8e35957b9731d4369f3974c6f4006ec018a7f323dfdf8e9e5007d"
       },
       "sourceArchive": {
         "location": "/my-book/influence/sources/chapter-3.json",
@@ -501,19 +960,105 @@
       },
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/chapter-3.md",
-        "status": "coverage_record_only"
+        "status": "passed",
+        "sha256": "04e8aac93dc8bdfeae43c9cbc45c0950a36200479d52c4867b1e30551f2e70ee"
       },
       "pendingItems": [
-        "chapter-3-106：原文自拍与镜像的序号看似相反，译文保留原文，审校时确认是否需要译注。",
-        "chapter-3-image-06：原剪辑两栏错接，按句子连续性恢复阅读顺序，待对图复核。背景包装、表盘刻度及远处显示牌保留原图。",
-        "三遍自检及独立审校未执行。"
-      ]
+        "公开传播许可待核验。"
+      ],
+      "initialReview": {
+        "date": "2026-12-12",
+        "reviewedBlocks": 247,
+        "passes": [
+          "source_comparison",
+          "chinese_readthrough",
+          "final_source_recheck"
+        ],
+        "correctedBlocks": 52,
+        "localReplacements": 60,
+        "severityByCorrectedBlock": {
+          "P1": 10,
+          "P2": 42
+        },
+        "previousDraftSha256": "c4b872f97684897dd21ad13aad95dd6bf05d84d7a895206a2fb682560ab16226",
+        "previousDraftArchive": "/my-book/influence/review-history/2026-12-12-initial/chapter-3-stage0.json",
+        "previousStageDraftSha256": "816a2bafa289c96fdcbd91114db9ffc6467457c7e8b4d908c1a9d8ac399892a9",
+        "previousStageDraftArchive": "/my-book/influence/review-history/2026-12-12-initial/chapter-3-stage1.json",
+        "readbackSha256": "a4d022a062021863b66850dda290244aaf4c9f2bfe473ae052e01931c2b576b4",
+        "sourceSha256": "6d70068f92b2bbea8f8ad744af9040cfe95c52b4659af135d338f3420464aaa8",
+        "proofreadingReadbackSha256": "5cb0eab62a1ba6b5c6a29d56cc7aae668f11f9ab0c229ac9857e3f68f23c9da8",
+        "g1": "complete",
+        "independentReviewStatus": "not_started",
+        "publicRelease": "blocked_permission_unverified",
+        "completedUnits": [
+          "T00",
+          "T01",
+          "T02",
+          "T03",
+          "T04",
+          "T05",
+          "T06",
+          "T07",
+          "T08",
+          "T09",
+          "T10",
+          "T11"
+        ],
+        "evidence": {
+          "originalXhtmlBlocks": 238,
+          "imageBlocks": 9,
+          "originalMarkupHashesMatched": 247,
+          "visuallyReviewedImages": 9,
+          "authorNoteTargets": 18,
+          "authorNoteBlocks": 24,
+          "stage1ReviewedBlocks": 120,
+          "stage2ReviewedBlocks": 127,
+          "stage1CorrectedBlocks": 24,
+          "stage2CorrectedBlocks": 28,
+          "stage1LocalReplacements": 28,
+          "stage2LocalReplacements": 32
+        },
+        "crossChapterReview": {
+          "date": "2026-12-12",
+          "previousDraftSha256": "a74ae78f23478a34ed86663bebc857a3c62ba5b5fa4b98b5ce50e401703dc220",
+          "changedBlocks": [
+            "chapter-3-106",
+            "chapter-3-note-block-22",
+            "chapter-3-note-block-23"
+          ],
+          "resolvedBlocks": []
+        }
+      },
+      "independentReview": {
+        "date": "2026-12-12",
+        "reviewer": "liking_g2",
+        "reviewedBlocks": 247,
+        "receivedDraftSha256": "a4d022a062021863b66850dda290244aaf4c9f2bfe473ae052e01931c2b576b4",
+        "recheckedDraftSha256": "748da6864ed8e35957b9731d4369f3974c6f4006ec018a7f323dfdf8e9e5007d",
+        "sourceSha256": "6d70068f92b2bbea8f8ad744af9040cfe95c52b4659af135d338f3420464aaa8",
+        "changedBlocks": 20,
+        "editsByLevel": {
+          "P2": 20,
+          "P1": 4
+        },
+        "resolvedIds": [],
+        "openIds": [],
+        "proofreadingSha256": "04e8aac93dc8bdfeae43c9cbc45c0950a36200479d52c4867b1e30551f2e70ee",
+        "decision": "passed",
+        "verifiedCommit": "00bb642c00c8d8f835a021a0fb26f50e4e8487e3",
+        "textChanges": 20
+      },
+      "translationArchive": {
+        "status": "verified_private",
+        "location": "/my-book/influence/translations/chapter-3.json",
+        "sha256": "5ef51e9c4177328f6c0a9d24035736ea105837be35d1c31babe5c7a94868fc04"
+      }
     },
     {
       "id": "chapter-4",
       "kind": "chapter",
       "title": "Social Proof: Truths Are Us",
-      "titleZhWorking": "社会认同：众人的选择",
+      "titleZhWorking": "社会认同：众人眼中的真相",
       "spineOrder": 10,
       "epubPath": "OEBPS/text/9780062937674_Chapter_4.xhtml",
       "anchor": "ch4",
@@ -521,10 +1066,10 @@
       "imageReferences": 10,
       "noteReferences": 16,
       "plannedUnits": "章首引入；Social Proof；Optimizers（不确定性、多数人、相似性及相关案例分别拆分）；The Big Mistake；Defense；SUMMARY",
-      "status": "partial_draft",
-      "sourceAuditStatus": "source_blocks_registered_all_10_images_viewed",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed_abridged",
+      "sourceAuditStatus": "verified_with_declared_abridgments",
+      "translatorSelfReviewStatus": "completed_for_abridged_scope",
+      "independentReviewStatus": "passed_abridged",
       "sourcePath": "sources/chapter-4.json",
       "draftPath": "drafts/chapter-4.json",
       "translationPath": "translations/chapter-4.json",
@@ -532,26 +1077,26 @@
       "todoPath": "todo/chapter-4.md",
       "sourceBlockCount": 307,
       "mappedBlockCount": 307,
-      "translatedBlockCount": 281,
+      "translatedBlockCount": 305,
       "coverage": {
         "expected": 307,
         "mapped": 307,
-        "translated": 281,
-        "partial": 26,
+        "translated": 305,
+        "partial": 2,
         "missing": 0,
         "duplicate": 0,
         "unmapped": 0,
         "bodyText": {
           "expected": 274,
           "mapped": 274,
-          "translated": 249,
-          "partial": 25
+          "translated": 272,
+          "partial": 2
         },
         "authorNotes": {
           "expected": 23,
           "mapped": 23,
-          "translated": 22,
-          "partial": 1,
+          "translated": 23,
+          "partial": 0,
           "uniqueNoteTargets": 16,
           "translatedNoteTargets": 16
         },
@@ -560,12 +1105,14 @@
           "mapped": 10,
           "translated": 10,
           "partial": 0
-        }
+        },
+        "accepted": 307,
+        "abridged": 2
       },
       "draftArchive": {
         "status": "uploaded_private_library",
         "location": "/my-book/influence/drafts/chapter-4.json",
-        "sha256": "6264ef24825adadb25d5b85819c87e2edeaf774db5aa7904d51c05dc97fd9396"
+        "sha256": "36b5732935879f45bd455fe9edd4b7871793542b028d569320f9158076da2c25"
       },
       "sourceArchive": {
         "location": "/my-book/influence/sources/chapter-4.json",
@@ -573,14 +1120,156 @@
       },
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/chapter-4.md",
-        "status": "coverage_record_only"
+        "status": "passed_abridged",
+        "sha256": "61d33873bc67c611f82729d76cc4984469e0641f1082388b737c94aa7bd3f48f"
       },
       "pendingItems": [
-        "chapter-4-149：原文 watts per hour 单位疑点，保留英文供审校。",
-        "正文170、171、178–180、182、184、185、187、188、196、198–200、204–210、211、213、271及原注段落18：自伤、暴力及历史群体死亡事件中具体危险操作、实施过程或细节采用非操作性概括；未作为逐字完整译文验收。",
-        "图4.10报纸双栏错接，按句子衔接恢复阅读顺序；原图保留，待语义复核。",
-        "三遍自检及独立审校未执行。"
-      ]
+        "公开传播许可待核验。"
+      ],
+      "initialReviewPartial": {
+        "date": "2026-12-12",
+        "status": "all_accessible_blocks_self_reviewed_g1_blocked",
+        "passes": [
+          "source_comparison",
+          "chinese_readthrough",
+          "final_source_recheck"
+        ],
+        "reviewedBlockCount": 307,
+        "fullySelfReviewedBlockCount": 294,
+        "correctedBlocks": 213,
+        "closedEarlierPendingBlocks": [
+          "chapter-4-170",
+          "chapter-4-171",
+          "chapter-4-179",
+          "chapter-4-188",
+          "chapter-4-198",
+          "chapter-4-200",
+          "chapter-4-204",
+          "chapter-4-205",
+          "chapter-4-208",
+          "chapter-4-209",
+          "chapter-4-210",
+          "chapter-4-211",
+          "chapter-4-271"
+        ],
+        "remainingG1": [
+          "chapter-4-149",
+          "chapter-4-178",
+          "chapter-4-180",
+          "chapter-4-182",
+          "chapter-4-184",
+          "chapter-4-185",
+          "chapter-4-187",
+          "chapter-4-196",
+          "chapter-4-199",
+          "chapter-4-206",
+          "chapter-4-207",
+          "chapter-4-213",
+          "chapter-4-note-block-18"
+        ],
+        "completedUnits": [
+          "T00",
+          "T01",
+          "T02",
+          "T03",
+          "T04",
+          "T05",
+          "T06",
+          "T07",
+          "T08",
+          "T09",
+          "T10",
+          "T11",
+          "T12",
+          "T16",
+          "T17",
+          "T18",
+          "T19",
+          "T20",
+          "T21"
+        ],
+        "sourceSha256": "43b72bc2f0331ff8a76272a343bf221ddfd0b74279cc6d107bdc733245540313",
+        "previousDraftSha256": "6264ef24825adadb25d5b85819c87e2edeaf774db5aa7904d51c05dc97fd9396",
+        "readbackSha256": "4f091b81d87ba92b5c656a4a78d03fcbb1dbbdbdab371bac0d0601b25bcd570a",
+        "proofreadingReadbackSha256": "9cb171ca5094515e49f0be66cdc12cb24e88a1a41e66e603214776e591915512",
+        "verifiedOriginalMarkupHashes": 307,
+        "visuallyReviewedImages": 10,
+        "verifiedNoteTargets": 16,
+        "independentReviewStatus": "not_started",
+        "nextUnit": "chapter-5",
+        "crossChapterReview": {
+          "date": "2026-12-12",
+          "previousDraftSha256": "1e9df408290e0278fa848de9c41574e410567c0544d06db2ca01260390ee9269",
+          "changedBlocks": [
+            "chapter-4-020"
+          ],
+          "resolvedBlocks": []
+        }
+      },
+      "unabridgedReview": {
+        "date": "2026-12-12",
+        "reviewer": "social_g2",
+        "reviewedBlocks": 307,
+        "receivedDraftSha256": "4f091b81d87ba92b5c656a4a78d03fcbb1dbbdbdab371bac0d0601b25bcd570a",
+        "recheckedDraftSha256": "36b5732935879f45bd455fe9edd4b7871793542b028d569320f9158076da2c25",
+        "sourceSha256": "43b72bc2f0331ff8a76272a343bf221ddfd0b74279cc6d107bdc733245540313",
+        "changedBlocks": 26,
+        "editsByLevel": {
+          "P2": 23,
+          "P1": 14
+        },
+        "resolvedIds": [
+          "chapter-4-149",
+          "chapter-4-187",
+          "chapter-4-182",
+          "chapter-4-184",
+          "chapter-4-185",
+          "chapter-4-196",
+          "chapter-4-199",
+          "chapter-4-206",
+          "chapter-4-207",
+          "chapter-4-213",
+          "chapter-4-note-block-18"
+        ],
+        "openIds": [
+          "chapter-4-178",
+          "chapter-4-180"
+        ],
+        "proofreadingSha256": "2aef5dfc1432963c4ead3d65cb74e5e5cf13f14433d2600a337e0a2d620a6e86",
+        "decision": "reviewed_with_open_items",
+        "verifiedCommit": "3257fa194ed3e7774927654e7f16509a3ff7c371",
+        "textChanges": 26,
+        "openByLevel": {
+          "P1": 2
+        }
+      },
+      "translationArchive": {
+        "status": "verified_private_abridged",
+        "location": "/my-book/influence/translations/chapter-4.json",
+        "sha256": "c1ee618a7d2449f5114db1a510d90f0acb21d524aca75e618af89e23a4610b47"
+      },
+      "independentReview": {
+        "date": "2026-12-12",
+        "reviewer": "abridged_g2",
+        "priorReviewer": "social_g2",
+        "reviewedBlocks": 307,
+        "receivedDraftSha256": "36b5732935879f45bd455fe9edd4b7871793542b028d569320f9158076da2c25",
+        "recheckedDraftSha256": "36b5732935879f45bd455fe9edd4b7871793542b028d569320f9158076da2c25",
+        "sourceSha256": "43b72bc2f0331ff8a76272a343bf221ddfd0b74279cc6d107bdc733245540313",
+        "changedBlocks": 0,
+        "textChanges": 0,
+        "decision": "passed_abridged",
+        "label": "审校通过（有节略）",
+        "abridgedIds": [
+          "chapter-4-178",
+          "chapter-4-180"
+        ],
+        "openIds": [],
+        "unabridgedApproved": false,
+        "proofreadingSha256": "61d33873bc67c611f82729d76cc4984469e0641f1082388b737c94aa7bd3f48f",
+        "translationSha256": "c1ee618a7d2449f5114db1a510d90f0acb21d524aca75e618af89e23a4610b47",
+        "baselineCommit": "9870c2b47285c0d49a7d768cfde452bbe3c547b9"
+      }
     },
     {
       "id": "chapter-5",
@@ -594,10 +1283,10 @@
       "imageReferences": 5,
       "noteReferences": 7,
       "plannedUnits": "章首引入；The Power of Authority Pressure；The Allures and Dangers of Blind Obedience；Connotation, Not Content（头衔、服装、外在标志）；The Credible Authority（专业性、可信度）；Defense；SUMMARY",
-      "status": "partial_draft",
-      "sourceAuditStatus": "source_blocks_registered_all_5_images_viewed",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "sourceAuditStatus": "source_rechecked_g1_complete",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "passed",
       "sourcePath": "sources/chapter-5.json",
       "draftPath": "drafts/chapter-5.json",
       "translationPath": "translations/chapter-5.json",
@@ -605,20 +1294,20 @@
       "todoPath": "todo/chapter-5.md",
       "sourceBlockCount": 172,
       "mappedBlockCount": 172,
-      "translatedBlockCount": 158,
+      "translatedBlockCount": 172,
       "coverage": {
         "expected": 172,
         "mapped": 172,
-        "translated": 158,
-        "partial": 14,
+        "translated": 172,
+        "partial": 0,
         "missing": 0,
         "duplicate": 0,
         "unmapped": 0,
         "bodyText": {
           "expected": 156,
           "mapped": 156,
-          "translated": 144,
-          "partial": 12
+          "translated": 156,
+          "partial": 0
         },
         "authorNotes": {
           "expected": 11,
@@ -631,14 +1320,14 @@
         "images": {
           "expected": 5,
           "mapped": 5,
-          "translated": 3,
-          "partial": 2
+          "translated": 5,
+          "partial": 0
         }
       },
       "draftArchive": {
         "status": "uploaded_private_library",
         "location": "/my-book/influence/drafts/chapter-5.json",
-        "sha256": "96f85cf621d9995421ceda2c831456f9135c1fa6b703f1ab294bfcd67e0c2130"
+        "sha256": "49e2c4aa8b186101cecd192c8c880b8151ced07ec49c7d45461b2b870a1f1a2e"
       },
       "sourceArchive": {
         "location": "/my-book/influence/sources/chapter-5.json",
@@ -646,19 +1335,103 @@
       },
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/chapter-5.md",
-        "status": "coverage_record_only"
+        "status": "passed",
+        "sha256": "2dc2cbd8f28dc2bf51815c9c31070af124cfd170b1d9aeaf4856ba3c73736356"
       },
       "pendingItems": [
-        "正文018、021、027、032、033、036、068、075、083–085、141：涉及危险行为、欺骗性操作或案例的具体细节采用概括表达；未作为完整逐句翻译验收。",
-        "图5.4广告小字、图5.5模糊对白待核。",
-        "三遍自检及独立审校未执行。"
-      ]
+        "公开传播许可待核验。"
+      ],
+      "initialReviewPartial": {
+        "date": "2026-12-12",
+        "status": "all_accessible_blocks_self_reviewed_g1_blocked",
+        "passes": [
+          "source_comparison",
+          "chinese_readthrough",
+          "final_source_recheck"
+        ],
+        "reviewedBlockCount": 172,
+        "fullySelfReviewedBlockCount": 161,
+        "correctedBlocks": 132,
+        "closedEarlierPendingBlocks": [
+          "chapter-5-021",
+          "chapter-5-033",
+          "chapter-5-image-05"
+        ],
+        "remainingG1": [
+          "chapter-5-018",
+          "chapter-5-027",
+          "chapter-5-032",
+          "chapter-5-036",
+          "chapter-5-068",
+          "chapter-5-075",
+          "chapter-5-083",
+          "chapter-5-084",
+          "chapter-5-085",
+          "chapter-5-image-04",
+          "chapter-5-141"
+        ],
+        "completedUnits": [
+          "T03",
+          "T06",
+          "T07",
+          "T09",
+          "T10",
+          "T11",
+          "T13",
+          "notes"
+        ],
+        "sourceSha256": "2b637948179cad55b4a9ddf3551935db2e833ca41d167e702c361a0f839b76f7",
+        "previousDraftSha256": "96f85cf621d9995421ceda2c831456f9135c1fa6b703f1ab294bfcd67e0c2130",
+        "readbackSha256": "1abed193ce8c5baf0b6a874be03f715b367961b76d52f0cb861ebffed2aef137",
+        "proofreadingReadbackSha256": "1117a3bb4f00196663b7faeb871bfd6ba446cf1c69e1013491ece0a3c1027170",
+        "verifiedOriginalMarkupHashes": 172,
+        "visuallyReviewedImages": 5,
+        "verifiedNoteTargets": 7,
+        "independentReviewStatus": "not_started",
+        "nextUnit": "chapter-6"
+      },
+      "independentReview": {
+        "date": "2026-12-12",
+        "reviewer": "liking_g2",
+        "reviewedBlocks": 172,
+        "receivedDraftSha256": "1abed193ce8c5baf0b6a874be03f715b367961b76d52f0cb861ebffed2aef137",
+        "recheckedDraftSha256": "49e2c4aa8b186101cecd192c8c880b8151ced07ec49c7d45461b2b870a1f1a2e",
+        "sourceSha256": "2b637948179cad55b4a9ddf3551935db2e833ca41d167e702c361a0f839b76f7",
+        "changedBlocks": 25,
+        "editsByLevel": {
+          "P2": 25,
+          "P1": 10
+        },
+        "resolvedIds": [
+          "chapter-5-018",
+          "chapter-5-027",
+          "chapter-5-032",
+          "chapter-5-036",
+          "chapter-5-068",
+          "chapter-5-075",
+          "chapter-5-083",
+          "chapter-5-084",
+          "chapter-5-085",
+          "chapter-5-image-04",
+          "chapter-5-141"
+        ],
+        "openIds": [],
+        "proofreadingSha256": "2dc2cbd8f28dc2bf51815c9c31070af124cfd170b1d9aeaf4856ba3c73736356",
+        "decision": "passed",
+        "verifiedCommit": "45e8eb6f36545443610b74e80452b9c043c0ed02",
+        "textChanges": 24
+      },
+      "translationArchive": {
+        "status": "verified_private",
+        "location": "/my-book/influence/translations/chapter-5.json",
+        "sha256": "f6c1b7bc5ed1c498862333bff858139da72ea0cbedcb929cafab4f35b5705ca3"
+      }
     },
     {
       "id": "chapter-6",
       "kind": "chapter",
       "title": "Scarcity: The Rule of the Few",
-      "titleZhWorking": "稀缺：少数之物的法则",
+      "titleZhWorking": "稀缺：稀少之物的法则",
       "spineOrder": 12,
       "epubPath": "OEBPS/text/9780062937674_Chapter_6.xhtml",
       "anchor": "ch6",
@@ -666,10 +1439,10 @@
       "imageReferences": 6,
       "noteReferences": 8,
       "plannedUnits": "章首引入；Scarcity: Less Is Best and Loss Is Worst；Psychological Reactance（按年龄、审查、降低逆反小节拆分）；Optimal Conditions（按小节）；Defense；SUMMARY",
-      "status": "partial_draft",
-      "sourceAuditStatus": "source_blocks_registered_all_6_images_viewed",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "sourceAuditStatus": "source_rechecked_g1_complete",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "passed",
       "sourcePath": "sources/chapter-6.json",
       "draftPath": "drafts/chapter-6.json",
       "translationPath": "translations/chapter-6.json",
@@ -677,20 +1450,20 @@
       "todoPath": "todo/chapter-6.md",
       "sourceBlockCount": 212,
       "mappedBlockCount": 212,
-      "translatedBlockCount": 211,
+      "translatedBlockCount": 212,
       "coverage": {
         "expected": 212,
         "mapped": 212,
-        "translated": 211,
-        "partial": 1,
+        "translated": 212,
+        "partial": 0,
         "missing": 0,
         "duplicate": 0,
         "unmapped": 0,
         "bodyText": {
           "expected": 195,
           "mapped": 195,
-          "translated": 194,
-          "partial": 1
+          "translated": 195,
+          "partial": 0
         },
         "authorNotes": {
           "expected": 11,
@@ -710,7 +1483,7 @@
       "draftArchive": {
         "status": "uploaded_private_library",
         "location": "/my-book/influence/drafts/chapter-6.json",
-        "sha256": "69d8d347909211f4583156ac4765d8aa1fe70df097b9397499919fb406040155"
+        "sha256": "2bc8800108180cf2fe99c009e211abe8164a079eba17ccc618f673835635762a"
       },
       "sourceArchive": {
         "location": "/my-book/influence/sources/chapter-6.json",
@@ -718,20 +1491,86 @@
       },
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/chapter-6.md",
-        "status": "coverage_record_only"
+        "status": "passed",
+        "sha256": "0ad12a71f1aa688834aff5a384a2dc50a56434d38db0df7291a4faff4c48f2ee"
       },
       "pendingItems": [
-        "chapter-6-085：文学作品悲剧性自杀的原文措辞采用非浪漫化表达；非逐句完整翻译。",
-        "chapter-6-119、121：原文 additional 6 percent 按原文保留，独审时核对百分比与百分点的区分。",
-        "chapter-6-111：原文喜好原理一处主语指代待独审核对。",
-        "三遍自检及独立审校未执行。"
-      ]
+        "公开传播许可待核验。"
+      ],
+      "initialReviewPartial": {
+        "date": "2026-12-12",
+        "status": "all_accessible_blocks_self_reviewed_g1_blocked",
+        "passes": [
+          "source_comparison",
+          "chinese_readthrough",
+          "final_source_recheck"
+        ],
+        "reviewedBlockCount": 212,
+        "fullySelfReviewedBlockCount": 211,
+        "correctedBlocks": 149,
+        "closedEarlierPendingBlocks": [],
+        "remainingG1": [
+          "chapter-6-085"
+        ],
+        "completedUnits": [
+          "T00",
+          "T01",
+          "T02",
+          "T03",
+          "T04",
+          "T06",
+          "T07",
+          "T08",
+          "T09",
+          "T10",
+          "T11",
+          "T12",
+          "T13",
+          "T14",
+          "notes"
+        ],
+        "sourceSha256": "1ca9bae6bac0c5b1c2037d2557779aa804fb7f422be8aaf1c19e7a203cf0a8f2",
+        "previousDraftSha256": "69d8d347909211f4583156ac4765d8aa1fe70df097b9397499919fb406040155",
+        "readbackSha256": "f7d7f0cfaacbb2f243f2e945ad11c075aa1674a30d69de10c961fa64adefffff",
+        "proofreadingReadbackSha256": "2b14c1d853c8c388e4f20b85e84c28667c090ec848fd8153e2ddb1b703b17da7",
+        "verifiedOriginalMarkupHashes": 212,
+        "visuallyReviewedImages": 6,
+        "verifiedNoteTargets": 8,
+        "independentReviewStatus": "not_started",
+        "nextUnit": "chapter-7"
+      },
+      "independentReview": {
+        "date": "2026-12-12",
+        "reviewer": "reciprocity_g2",
+        "reviewedBlocks": 212,
+        "receivedDraftSha256": "f7d7f0cfaacbb2f243f2e945ad11c075aa1674a30d69de10c961fa64adefffff",
+        "recheckedDraftSha256": "2bc8800108180cf2fe99c009e211abe8164a079eba17ccc618f673835635762a",
+        "sourceSha256": "1ca9bae6bac0c5b1c2037d2557779aa804fb7f422be8aaf1c19e7a203cf0a8f2",
+        "changedBlocks": 17,
+        "editsByLevel": {
+          "P1": 7,
+          "P2": 11
+        },
+        "resolvedIds": [
+          "chapter-6-085"
+        ],
+        "openIds": [],
+        "proofreadingSha256": "0ad12a71f1aa688834aff5a384a2dc50a56434d38db0df7291a4faff4c48f2ee",
+        "decision": "passed",
+        "verifiedCommit": "8373863d91acccf9b71daf137f255645471df9c3",
+        "textChanges": 17
+      },
+      "translationArchive": {
+        "status": "verified_private",
+        "location": "/my-book/influence/translations/chapter-6.json",
+        "sha256": "68e5e918b9f56bc57bd4319c9c9065681952f8109060168fb0e8b93e56286bd6"
+      }
     },
     {
       "id": "chapter-7",
       "kind": "chapter",
       "title": "Commitment and Consistency: Hobgoblins of the Mind",
-      "titleZhWorking": "承诺与一致：思维的执念",
+      "titleZhWorking": "承诺与一致：思维中的执念",
       "spineOrder": 13,
       "epubPath": "OEBPS/text/9780062937674_Chapter_7.xhtml",
       "anchor": "ch7",
@@ -739,10 +1578,10 @@
       "imageReferences": 6,
       "noteReferences": 12,
       "plannedUnits": "章首引入；Streaming Along；Commitment Is the Key；Hearts and Minds（各 h3 分块）；Defense（体感、内心、易感条件分块）；SUMMARY",
-      "status": "partial_draft",
-      "sourceAuditStatus": "source_blocks_registered_all_6_images_viewed",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "sourceAuditStatus": "source_rechecked_g1_complete",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "passed",
       "sourcePath": "sources/chapter-7.json",
       "draftPath": "drafts/chapter-7.json",
       "translationPath": "translations/chapter-7.json",
@@ -750,40 +1589,40 @@
       "todoPath": "todo/chapter-7.md",
       "sourceBlockCount": 325,
       "mappedBlockCount": 325,
-      "translatedBlockCount": 306,
+      "translatedBlockCount": 325,
       "coverage": {
         "expected": 325,
         "mapped": 325,
-        "translated": 306,
-        "partial": 19,
+        "translated": 325,
+        "partial": 0,
         "missing": 0,
         "duplicate": 0,
         "unmapped": 0,
         "bodyText": {
           "expected": 302,
           "mapped": 302,
-          "translated": 285,
-          "partial": 17
+          "translated": 302,
+          "partial": 0
         },
         "authorNotes": {
           "expected": 17,
           "mapped": 17,
-          "translated": 16,
-          "partial": 1,
+          "translated": 17,
+          "partial": 0,
           "uniqueNoteTargets": 12,
           "translatedNoteTargets": 12
         },
         "images": {
           "expected": 6,
           "mapped": 6,
-          "translated": 5,
-          "partial": 1
+          "translated": 6,
+          "partial": 0
         }
       },
       "draftArchive": {
         "status": "uploaded_private_library",
         "location": "/my-book/influence/drafts/chapter-7.json",
-        "sha256": "2d51d91b7e2232637c08c00327d18b829ff402514657f9e3c962f7c90a73e934"
+        "sha256": "9b0755198cd33d850ca727b441c6291216fc339592abdfcc2323512cd7e5d9cf"
       },
       "sourceArchive": {
         "location": "/my-book/influence/sources/chapter-7.json",
@@ -791,20 +1630,125 @@
       },
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/chapter-7.md",
-        "status": "coverage_record_only"
+        "status": "passed",
+        "sha256": "92fb2214c72880fa6d833e420d2e727710d5e7b04b45abea8be3a54667814a62"
       },
       "pendingItems": [
-        "正文079、094、111、119、162、163、166–171、184、201、207–209：历史胁迫、盗窃、危险欺凌或欺骗性操作作概括，另有作者观点边界说明；均不作完整逐句验收。",
-        "图像04：历史广告底部小字与部分标签细节模糊。",
-        "原注段落11：历史死亡事件时间跨度采用概括。",
-        "三遍自检及独立审校未执行。"
-      ]
+        "公开传播许可待核验。"
+      ],
+      "initialReviewPartial": {
+        "date": "2026-12-12",
+        "status": "all_accessible_blocks_self_reviewed_g1_blocked",
+        "passes": [
+          "source_comparison",
+          "chinese_readthrough",
+          "final_source_recheck"
+        ],
+        "reviewedBlockCount": 325,
+        "fullySelfReviewedBlockCount": 307,
+        "correctedBlocks": 233,
+        "closedEarlierPendingBlocks": [
+          "chapter-7-note-block-11"
+        ],
+        "remainingG1": [
+          "chapter-7-079",
+          "chapter-7-094",
+          "chapter-7-111",
+          "chapter-7-119",
+          "chapter-7-image-04",
+          "chapter-7-162",
+          "chapter-7-163",
+          "chapter-7-166",
+          "chapter-7-167",
+          "chapter-7-168",
+          "chapter-7-169",
+          "chapter-7-170",
+          "chapter-7-171",
+          "chapter-7-184",
+          "chapter-7-201",
+          "chapter-7-207",
+          "chapter-7-208",
+          "chapter-7-209"
+        ],
+        "completedUnits": [
+          "T00",
+          "T01",
+          "T02",
+          "T03",
+          "T04",
+          "T05",
+          "T07",
+          "T09",
+          "T13",
+          "T14",
+          "T15",
+          "T16",
+          "T17",
+          "T18",
+          "T19",
+          "T20",
+          "T21",
+          "notes"
+        ],
+        "sourceSha256": "4057b92dc3b4eaeea8c8050f54b4f1da49b0666dab8348b17b8d0be0ba9207db",
+        "previousDraftSha256": "2d51d91b7e2232637c08c00327d18b829ff402514657f9e3c962f7c90a73e934",
+        "readbackSha256": "126a7ba640604ea2680e30b4e2c31276b63723edc1b5d7ac9e6c0544fe8ff2bf",
+        "proofreadingReadbackSha256": "2c65854ab9e36e46fa33f4bb3fa477ae42615aaa69133933dbb98ed0751aa6fc",
+        "verifiedOriginalMarkupHashes": 325,
+        "visuallyReviewedImages": 6,
+        "verifiedNoteTargets": 12,
+        "independentReviewStatus": "not_started",
+        "nextUnit": "chapter-8"
+      },
+      "independentReview": {
+        "date": "2026-12-12",
+        "reviewer": "commitment_g2",
+        "reviewedBlocks": 325,
+        "receivedDraftSha256": "126a7ba640604ea2680e30b4e2c31276b63723edc1b5d7ac9e6c0544fe8ff2bf",
+        "recheckedDraftSha256": "9b0755198cd33d850ca727b441c6291216fc339592abdfcc2323512cd7e5d9cf",
+        "sourceSha256": "4057b92dc3b4eaeea8c8050f54b4f1da49b0666dab8348b17b8d0be0ba9207db",
+        "changedBlocks": 40,
+        "editsByLevel": {
+          "P2": 50,
+          "P1": 14
+        },
+        "resolvedIds": [
+          "chapter-7-079",
+          "chapter-7-094",
+          "chapter-7-111",
+          "chapter-7-119",
+          "chapter-7-image-04",
+          "chapter-7-162",
+          "chapter-7-163",
+          "chapter-7-166",
+          "chapter-7-167",
+          "chapter-7-168",
+          "chapter-7-169",
+          "chapter-7-170",
+          "chapter-7-171",
+          "chapter-7-184",
+          "chapter-7-201",
+          "chapter-7-207",
+          "chapter-7-208",
+          "chapter-7-209"
+        ],
+        "openIds": [],
+        "proofreadingSha256": "92fb2214c72880fa6d833e420d2e727710d5e7b04b45abea8be3a54667814a62",
+        "decision": "passed",
+        "verifiedCommit": "67943519439aede773aad713c4b660300a75ba96",
+        "textChanges": 39
+      },
+      "translationArchive": {
+        "status": "verified_private",
+        "location": "/my-book/influence/translations/chapter-7.json",
+        "sha256": "2a4a30abcb88b58fbfecfc8179244b876556c49c9837c8c35acbcae83c72ae39"
+      }
     },
     {
       "id": "chapter-8",
       "kind": "chapter",
       "title": "Unity: The “We” Is the Shared Me",
-      "titleZhWorking": "共同身份认同：“我们”与“我”",
+      "titleZhWorking": "共同身份认同：“我们”，即共享的“我”",
       "spineOrder": 14,
       "epubPath": "OEBPS/text/9780062937674_Chapter_8.xhtml",
       "anchor": "ch8",
@@ -812,10 +1756,10 @@
       "imageReferences": 12,
       "noteReferences": 33,
       "plannedUnits": "章首引入；Unity（商业、政治、体育、人际关系按小节）；Unity I: Belonging Together（亲缘、地点及下级小节）；Unity II: Acting Together（各 h3 分块）；Getting Together（研究发现与行动启示成对保留）；Defense；SUMMARY",
-      "status": "partial_draft",
-      "sourceAuditStatus": "source_blocks_registered_all_12_images_viewed",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "sourceAuditStatus": "source_rechecked_g1_complete",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "passed",
       "sourcePath": "sources/chapter-8.json",
       "draftPath": "drafts/chapter-8.json",
       "translationPath": "translations/chapter-8.json",
@@ -823,40 +1767,40 @@
       "todoPath": "todo/chapter-8.md",
       "sourceBlockCount": 321,
       "mappedBlockCount": 321,
-      "translatedBlockCount": 307,
+      "translatedBlockCount": 321,
       "coverage": {
         "expected": 321,
         "mapped": 321,
-        "translated": 307,
-        "partial": 14,
+        "translated": 321,
+        "partial": 0,
         "missing": 0,
         "duplicate": 0,
         "unmapped": 0,
         "bodyText": {
           "expected": 258,
           "mapped": 258,
-          "translated": 248,
-          "partial": 10
+          "translated": 258,
+          "partial": 0
         },
         "authorNotes": {
           "expected": 51,
           "mapped": 51,
-          "translated": 48,
-          "partial": 3,
+          "translated": 51,
+          "partial": 0,
           "uniqueNoteTargets": 33,
           "translatedNoteTargets": 33
         },
         "images": {
           "expected": 12,
           "mapped": 12,
-          "translated": 11,
-          "partial": 1
+          "translated": 12,
+          "partial": 0
         }
       },
       "draftArchive": {
         "status": "uploaded_private_library",
         "location": "/my-book/influence/drafts/chapter-8.json",
-        "sha256": "a6520853ee60a125f9f285edd26ffa7e12d176adadc271519ecc21f3d2394bff"
+        "sha256": "564af984c17584512eddb55245c0b553e33c449708846da2da34e02c4879aed5"
       },
       "sourceArchive": {
         "location": "/my-book/influence/sources/chapter-8.json",
@@ -864,15 +1808,117 @@
       },
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/chapter-8.md",
-        "status": "coverage_record_only"
+        "status": "passed",
+        "sha256": "0bb20c3c0bbe7e3ba0431a01eee5669aaa272b17e757347b634f221a82c24a30"
       },
       "pendingItems": [
-        "正文007、068、083、098、110、114、117、118、163、165：危险或历史暴力细节、历史政治动员安排概括，或译者说明待区分。",
-        "图像05：下方告示部分遮挡。",
-        "尾注21、35、36：历史暴力细节或实验示例概括。",
-        "正文104亲属关系及107地点表述待核；原作者事实陈述不静默改写。",
-        "三遍自检及独立审校未执行。"
-      ]
+        "公开传播许可待核验。"
+      ],
+      "initialReviewPartial": {
+        "date": "2026-12-12",
+        "status": "all_accessible_blocks_self_reviewed_g1_blocked",
+        "passes": [
+          "source_comparison",
+          "chinese_readthrough",
+          "final_source_recheck"
+        ],
+        "reviewedBlockCount": 321,
+        "fullySelfReviewedBlockCount": 313,
+        "correctedBlocks": 253,
+        "closedEarlierPendingBlocks": [
+          "chapter-8-083",
+          "chapter-8-098",
+          "chapter-8-118",
+          "chapter-8-note-block-21",
+          "chapter-8-note-block-35",
+          "chapter-8-note-block-36"
+        ],
+        "remainingG1": [
+          "chapter-8-007",
+          "chapter-8-068",
+          "chapter-8-image-05",
+          "chapter-8-110",
+          "chapter-8-114",
+          "chapter-8-117",
+          "chapter-8-163",
+          "chapter-8-165"
+        ],
+        "completedUnits": [
+          "T01",
+          "T02",
+          "T03",
+          "T04",
+          "T05",
+          "T06",
+          "T07",
+          "T08",
+          "T09",
+          "T10",
+          "T11",
+          "T13",
+          "T17",
+          "T18",
+          "T19",
+          "T20",
+          "T21",
+          "T22",
+          "T24",
+          "T25",
+          "T26",
+          "T27",
+          "T28",
+          "T29",
+          "T30",
+          "T31",
+          "T32",
+          "T33",
+          "T34",
+          "T35",
+          "notes"
+        ],
+        "sourceSha256": "4ad5038ea47437856579c52e60331cb9acbe90e7889eda1016590d1cc7e07e25",
+        "previousDraftSha256": "a6520853ee60a125f9f285edd26ffa7e12d176adadc271519ecc21f3d2394bff",
+        "readbackSha256": "565b29805f3bffec76353c4e8c1a41fd9d2a58af10d37a519fa393077bc9afdd",
+        "proofreadingReadbackSha256": "8be25e9cf105a5d5b43e4767e85728cc75bf6a06ad4aad75e55b8252492ab6f7",
+        "verifiedOriginalMarkupHashes": 321,
+        "visuallyReviewedImages": 12,
+        "verifiedNoteTargets": 33,
+        "independentReviewStatus": "not_started",
+        "nextUnit": "chapter-9"
+      },
+      "independentReview": {
+        "date": "2026-12-12",
+        "reviewer": "unity_g2",
+        "reviewedBlocks": 321,
+        "receivedDraftSha256": "565b29805f3bffec76353c4e8c1a41fd9d2a58af10d37a519fa393077bc9afdd",
+        "recheckedDraftSha256": "564af984c17584512eddb55245c0b553e33c449708846da2da34e02c4879aed5",
+        "sourceSha256": "4ad5038ea47437856579c52e60331cb9acbe90e7889eda1016590d1cc7e07e25",
+        "changedBlocks": 49,
+        "editsByLevel": {
+          "P1": 12,
+          "P2": 41
+        },
+        "resolvedIds": [
+          "chapter-8-007",
+          "chapter-8-068",
+          "chapter-8-image-05",
+          "chapter-8-110",
+          "chapter-8-114",
+          "chapter-8-117",
+          "chapter-8-163",
+          "chapter-8-165"
+        ],
+        "openIds": [],
+        "proofreadingSha256": "0bb20c3c0bbe7e3ba0431a01eee5669aaa272b17e757347b634f221a82c24a30",
+        "decision": "passed",
+        "verifiedCommit": "1848f662f07115b6963eb25b6877e97c365566c0",
+        "textChanges": 49
+      },
+      "translationArchive": {
+        "status": "verified_private",
+        "location": "/my-book/influence/translations/chapter-8.json",
+        "sha256": "b931e71002145fb5a95cbc9c4b9c41a94e79e2b68f74eb7fbee8c0d7683b8f36"
+      }
     },
     {
       "id": "chapter-9",
@@ -886,10 +1932,10 @@
       "imageReferences": 1,
       "noteReferences": 1,
       "plannedUnits": "章首引入；Primitive Automaticity；Modern Automaticity；Shortcuts Shall Be Sacred；SUMMARY",
-      "status": "draft",
-      "sourceAuditStatus": "source_blocks_registered_all_1_images_viewed",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "sourceAuditStatus": "source_rechecked_g1_complete",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "passed",
       "sourcePath": "sources/chapter-9.json",
       "draftPath": "drafts/chapter-9.json",
       "translationPath": "translations/chapter-9.json",
@@ -930,7 +1976,7 @@
       "draftArchive": {
         "status": "uploaded_private_library",
         "location": "/my-book/influence/drafts/chapter-9.json",
-        "sha256": "0309daf9513cae13622a46687c21be02612c4f23dd6e3fa0535ebdeef2233194"
+        "sha256": "2042bb65d2818c98f61efe0aa4f45d0ce3ed049d3ccacf77efd68ae58ae3c925"
       },
       "sourceArchive": {
         "location": "/my-book/influence/sources/chapter-9.json",
@@ -938,12 +1984,67 @@
       },
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/chapter-9.md",
-        "status": "coverage_record_only"
+        "status": "passed",
+        "sha256": "2e899b9770626a4c0fdcadf4de6ed7632faf9f4a65cc10432469739b7dd500d8"
       },
       "pendingItems": [
-        "原文历史统计与作者措辞待语义审校；不作时代更新。",
-        "三遍自检及独立审校未执行。"
-      ]
+        "公开传播许可待核验。"
+      ],
+      "initialReview": {
+        "date": "2026-12-12",
+        "status": "completed",
+        "passes": [
+          "source_comparison",
+          "chinese_readthrough",
+          "final_source_recheck"
+        ],
+        "reviewedBlockCount": 45,
+        "fullySelfReviewedBlockCount": 45,
+        "correctedBlocks": 34,
+        "closedEarlierPendingBlocks": [],
+        "remainingG1": [],
+        "completedUnits": [
+          "T00",
+          "T01",
+          "T02",
+          "T03",
+          "T04",
+          "notes"
+        ],
+        "sourceSha256": "0ff78da67f1a4a507307396b178b93a02309583008e7be6d4b4628c7edfa1aa5",
+        "previousDraftSha256": "0309daf9513cae13622a46687c21be02612c4f23dd6e3fa0535ebdeef2233194",
+        "readbackSha256": "8ef10c67b10c06d08edd43ca4ff792a04fcbb7d671e90c011981cb8d1889862e",
+        "proofreadingReadbackSha256": "0a5f6b7aaae978f821c7e44baffe6fdf051ad5566195279346006fd631b1bf7c",
+        "verifiedOriginalMarkupHashes": 45,
+        "visuallyReviewedImages": 1,
+        "verifiedNoteTargets": 1,
+        "independentReviewStatus": "not_started",
+        "nextUnit": "acknowledgments"
+      },
+      "independentReview": {
+        "date": "2026-12-12",
+        "reviewer": "social_g2",
+        "reviewedBlocks": 45,
+        "receivedDraftSha256": "8ef10c67b10c06d08edd43ca4ff792a04fcbb7d671e90c011981cb8d1889862e",
+        "recheckedDraftSha256": "2042bb65d2818c98f61efe0aa4f45d0ce3ed049d3ccacf77efd68ae58ae3c925",
+        "sourceSha256": "0ff78da67f1a4a507307396b178b93a02309583008e7be6d4b4628c7edfa1aa5",
+        "changedBlocks": 8,
+        "editsByLevel": {
+          "P2": 7,
+          "P1": 1
+        },
+        "resolvedIds": [],
+        "openIds": [],
+        "proofreadingSha256": "2e899b9770626a4c0fdcadf4de6ed7632faf9f4a65cc10432469739b7dd500d8",
+        "decision": "passed",
+        "verifiedCommit": "0d8217f927afde529fb635812af5187b9ab3538c",
+        "textChanges": 8
+      },
+      "translationArchive": {
+        "status": "verified_private",
+        "location": "/my-book/influence/translations/chapter-9.json",
+        "sha256": "6f2a1a180419c197988fbccae0bc27262f6eadda7f8e78e3a3e36fb03f9251f5"
+      }
     },
     {
       "id": "acknowledgments",
@@ -957,10 +2058,10 @@
       "imageReferences": 0,
       "noteReferences": 0,
       "plannedUnits": "逐段，保留人名及贡献",
-      "status": "draft",
-      "sourceAuditStatus": "source_blocks_registered",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "sourceAuditStatus": "source_rechecked_g1_complete",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "passed",
       "sourcePath": "sources/acknowledgments.json",
       "draftPath": "drafts/acknowledgments.json",
       "translationPath": "translations/acknowledgments.json",
@@ -981,7 +2082,7 @@
       "draftArchive": {
         "status": "uploaded_private_library",
         "location": "/my-book/influence/drafts/acknowledgments.json",
-        "sha256": "8651a1de2a91246a23bbb7f75f3d90d220533e6bd6c51c3c936528263e70c041"
+        "sha256": "380dbd665b0f41b6fbb47c5b64fd8afe5801b1a61b2aba12b97e49e9c8c58d21"
       },
       "sourceArchive": {
         "location": "/my-book/influence/sources/acknowledgments.json",
@@ -989,11 +2090,47 @@
       },
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/acknowledgments.md",
-        "status": "coverage_record_only"
+        "status": "passed",
+        "sha256": "7142b2ebe8e59e08994ddc493c254ea891bb5a1147d62c8658b17e3fea7b55a7"
       },
       "pendingItems": [
-        "三遍自检及独立审校未执行。"
-      ]
+        "公开传播许可待核验。"
+      ],
+      "initialReview": {
+        "date": "2026-12-12",
+        "reviewedBlockCount": 6,
+        "fullySelfReviewedBlockCount": 6,
+        "correctedBlocks": 5,
+        "sourceSha256": "497bdce6185f016c910a3e8b2aecff0adc68ede9403054115231261540e13e78",
+        "previousDraftSha256": "8651a1de2a91246a23bbb7f75f3d90d220533e6bd6c51c3c936528263e70c041",
+        "readbackSha256": "380dbd665b0f41b6fbb47c5b64fd8afe5801b1a61b2aba12b97e49e9c8c58d21",
+        "proofreadingReadbackSha256": "4576250b65ca1fbfa89e3bc9f6a1bdd310dac6138a6bd7c6bf43f036371ae99e",
+        "remainingG1": [],
+        "noteTargets": 0,
+        "independentReviewStatus": "not_started",
+        "nextUnit": "bibliography"
+      },
+      "independentReview": {
+        "date": "2026-12-12",
+        "reviewer": "commitment_g2",
+        "reviewedBlocks": 6,
+        "receivedDraftSha256": "380dbd665b0f41b6fbb47c5b64fd8afe5801b1a61b2aba12b97e49e9c8c58d21",
+        "recheckedDraftSha256": "380dbd665b0f41b6fbb47c5b64fd8afe5801b1a61b2aba12b97e49e9c8c58d21",
+        "sourceSha256": "497bdce6185f016c910a3e8b2aecff0adc68ede9403054115231261540e13e78",
+        "changedBlocks": 0,
+        "editsByLevel": {},
+        "resolvedIds": [],
+        "openIds": [],
+        "proofreadingSha256": "7142b2ebe8e59e08994ddc493c254ea891bb5a1147d62c8658b17e3fea7b55a7",
+        "decision": "passed",
+        "verifiedCommit": "ca69d6ca6e26bf65371dedbba21058d4574433f4",
+        "textChanges": 0
+      },
+      "translationArchive": {
+        "status": "verified_private",
+        "location": "/my-book/influence/translations/acknowledgments.json",
+        "sha256": "5faecb9bbf6c5fa9f523a1a60737d547b34e7b0f7f1a4e3537f363bbc88b7e07"
+      }
     },
     {
       "id": "bibliography",
@@ -1007,10 +2144,10 @@
       "imageReferences": 0,
       "noteReferences": 0,
       "plannedUnits": "按原作者排序和完整文献条目分批；保留原始作者、标题、年份、刊名、页码、DOI/URL，不另造文献；不强制翻译用于检索的标题",
-      "status": "draft",
-      "sourceAuditStatus": "source_blocks_registered",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "sourceAuditStatus": "source_rechecked_g1_complete",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "passed",
       "sourcePath": "sources/bibliography.json",
       "draftPath": "drafts/bibliography.json",
       "translationPath": "translations/bibliography.json",
@@ -1027,13 +2164,14 @@
         "missing": 0,
         "duplicate": 0,
         "unmapped": 0,
-        "retainedOriginalReferences": 898,
-        "headingsTranslated": 1
+        "retainedOriginalReferences": 899,
+        "headingsTranslated": 1,
+        "retainedOriginalParagraphs": 898
       },
       "draftArchive": {
         "status": "uploaded_private_library",
         "location": "/my-book/influence/drafts/bibliography.json",
-        "sha256": "b27c06721bf9559083d25b7d15125f29f509bd9649a1b1a246c9bba28c20524f"
+        "sha256": "1b7ad963f13b108c3eadf2f20d8de26e71a9431e7d5a4a879d517a2912e4ed42"
       },
       "sourceArchive": {
         "location": "/my-book/influence/sources/bibliography.json",
@@ -1041,11 +2179,47 @@
       },
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/bibliography.md",
-        "status": "coverage_record_only"
+        "status": "passed",
+        "sha256": "60162f033a0164eaed151008d1b80f16a3b9bf9fd0db73d25a5fcd94fa35643b"
       },
       "pendingItems": [
-        "三遍自检及独立审校未执行。"
-      ]
+        "公开传播许可待核验。"
+      ],
+      "initialReview": {
+        "date": "2026-12-12",
+        "reviewedBlockCount": 899,
+        "fullySelfReviewedBlockCount": 899,
+        "correctedBlocks": 0,
+        "sourceSha256": "e7ec672d9e6edd17d289c1ce48605520280b63f92cdd7d3a38ee1885d6dd4406",
+        "previousDraftSha256": "b27c06721bf9559083d25b7d15125f29f509bd9649a1b1a246c9bba28c20524f",
+        "readbackSha256": "1b7ad963f13b108c3eadf2f20d8de26e71a9431e7d5a4a879d517a2912e4ed42",
+        "proofreadingReadbackSha256": "68e0e7a6a7c6dffc700260e7ea0290313a5f99bc686add393b864dead6de5465",
+        "remainingG1": [],
+        "noteTargets": 0,
+        "independentReviewStatus": "not_started",
+        "nextUnit": "notes"
+      },
+      "independentReview": {
+        "date": "2026-12-12",
+        "reviewer": "commitment_g2",
+        "reviewedBlocks": 899,
+        "receivedDraftSha256": "1b7ad963f13b108c3eadf2f20d8de26e71a9431e7d5a4a879d517a2912e4ed42",
+        "recheckedDraftSha256": "1b7ad963f13b108c3eadf2f20d8de26e71a9431e7d5a4a879d517a2912e4ed42",
+        "sourceSha256": "e7ec672d9e6edd17d289c1ce48605520280b63f92cdd7d3a38ee1885d6dd4406",
+        "changedBlocks": 0,
+        "editsByLevel": {},
+        "resolvedIds": [],
+        "openIds": [],
+        "proofreadingSha256": "60162f033a0164eaed151008d1b80f16a3b9bf9fd0db73d25a5fcd94fa35643b",
+        "decision": "passed",
+        "verifiedCommit": "c84674a578af26cf77bde8f6593cf1dad0daed31",
+        "textChanges": 0
+      },
+      "translationArchive": {
+        "status": "verified_private",
+        "location": "/my-book/influence/translations/bibliography.json",
+        "sha256": "fee3c3eafbe966637dc695ec8dfdaed476435c6ae286a4fd7fa587292ad6c122"
+      }
     },
     {
       "id": "notes",
@@ -1059,10 +2233,10 @@
       "imageReferences": 0,
       "noteReferences": 0,
       "plannedUnits": "按 Preface、Introduction、第 1–9 章共 11 组分批；逐一核对 118 个正文尾注链接/目标；各章回填对应作者尾注，整书保留统一尾注索引，避免漏译和重复发布",
-      "status": "partial_draft",
-      "sourceAuditStatus": "source_blocks_registered_all_118_note_targets_matched",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "sourceAuditStatus": "source_rechecked_g1_complete",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "passed",
       "sourcePath": "sources/notes.json",
       "draftPath": "drafts/notes.json",
       "translationPath": "translations/notes.json",
@@ -1070,12 +2244,12 @@
       "todoPath": "todo/notes.md",
       "sourceBlockCount": 188,
       "mappedBlockCount": 188,
-      "translatedBlockCount": 183,
+      "translatedBlockCount": 188,
       "coverage": {
         "expected": 188,
         "mapped": 188,
-        "translated": 183,
-        "partial": 5,
+        "translated": 188,
+        "partial": 0,
         "missing": 0,
         "duplicate": 0,
         "unmapped": 0,
@@ -1086,7 +2260,7 @@
       "draftArchive": {
         "status": "uploaded_private_library",
         "location": "/my-book/influence/drafts/notes.json",
-        "sha256": "e2138dbea048df11f9165f17de2f17575ade8d2d14fb2f8690c8e83d890032e2"
+        "sha256": "1428b368f17ed5003cacbf9be1c4dc9cd2807734918cca8f7f5115f946981d5d"
       },
       "sourceArchive": {
         "location": "/my-book/influence/sources/notes.json",
@@ -1094,12 +2268,53 @@
       },
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/notes.md",
-        "status": "coverage_record_only"
+        "status": "passed",
+        "sha256": "5f5b6d8f4d5a57fb3ffc06b6cda57e5da2194f46fc1b2d245c92422f357b0ba3"
       },
       "pendingItems": [
-        "notes-0087、0128、0156、0170、0171继承各章原注草稿概括表达，未作完整逐句验收。",
-        "三遍自检及独立审校未执行。"
-      ]
+        "公开传播许可待核验。"
+      ],
+      "initialReviewPartial": {
+        "date": "2026-12-12",
+        "reviewedBlockCount": 188,
+        "fullySelfReviewedBlockCount": 187,
+        "correctedBlocks": 176,
+        "sourceSha256": "43196def8fddc037c3785c2955c02764788cd212d119b282e9dfc517f0ff93cf",
+        "previousDraftSha256": "e2138dbea048df11f9165f17de2f17575ade8d2d14fb2f8690c8e83d890032e2",
+        "readbackSha256": "2163b0d90d6757edf13cf4c01f474093bdb3b52af7fa7e3bd74a6717459d5f7f",
+        "proofreadingReadbackSha256": "47d5fe674720465b2f5b364682e3f2658ddc169141d930d355911cebe7d0d02d",
+        "remainingG1": [
+          "notes-0087"
+        ],
+        "noteTargets": 118,
+        "independentReviewStatus": "not_started",
+        "nextUnit": "index"
+      },
+      "independentReview": {
+        "date": "2026-12-12",
+        "reviewer": "social_g2",
+        "reviewedBlocks": 188,
+        "receivedDraftSha256": "2163b0d90d6757edf13cf4c01f474093bdb3b52af7fa7e3bd74a6717459d5f7f",
+        "recheckedDraftSha256": "1428b368f17ed5003cacbf9be1c4dc9cd2807734918cca8f7f5115f946981d5d",
+        "sourceSha256": "43196def8fddc037c3785c2955c02764788cd212d119b282e9dfc517f0ff93cf",
+        "changedBlocks": 29,
+        "editsByLevel": {
+          "同步": 30
+        },
+        "resolvedIds": [
+          "notes-0087"
+        ],
+        "openIds": [],
+        "proofreadingSha256": "5f5b6d8f4d5a57fb3ffc06b6cda57e5da2194f46fc1b2d245c92422f357b0ba3",
+        "decision": "passed",
+        "verifiedCommit": "8f18637290c5963597681c1e4da892e5382a1a77",
+        "textChanges": 28
+      },
+      "translationArchive": {
+        "status": "verified_private",
+        "location": "/my-book/influence/translations/notes.json",
+        "sha256": "3b71c2877fdd20c494cb2296baf4fa153282469099c0ffacfca0a12bc8ae7e1f"
+      }
     },
     {
       "id": "index",
@@ -1113,10 +2328,10 @@
       "imageReferences": 0,
       "noteReferences": 0,
       "plannedUnits": "按原字母序分批；核对原印刷页码和索引词，中文索引词保留英文检索键；不得编造中文页面位置",
-      "status": "draft",
-      "sourceAuditStatus": "source_blocks_registered_all_index_entries_mapped",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "sourceAuditStatus": "source_rechecked_g1_complete",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "passed",
       "sourcePath": "sources/index.json",
       "draftPath": "drafts/index.json",
       "translationPath": "translations/index.json",
@@ -1144,7 +2359,7 @@
       "draftArchive": {
         "status": "uploaded_private_library",
         "location": "/my-book/influence/drafts/index.json",
-        "sha256": "d3360822519fb2e3674537afca7915bd91836b8f6fdc480e128fab5f2c11a734"
+        "sha256": "2ea862d2213f5a5b95f7a3c22037ef0cee38a5c7971e297dd1c76c86c2945c98"
       },
       "sourceArchive": {
         "location": "/my-book/influence/sources/index.json",
@@ -1152,11 +2367,50 @@
       },
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/index.md",
-        "status": "coverage_record_only"
+        "status": "passed",
+        "sha256": "45000ac37d552d1b7cf1019a1c29837eb2fbe27c54ce94b193d14685aa09207e"
       },
       "pendingItems": [
-        "三遍自检及独立审校未执行；索引术语及原书交叉引用待与各章定稿统一。"
-      ]
+        "公开传播许可待核验。"
+      ],
+      "initialReview": {
+        "date": "2026-12-12",
+        "reviewedBlockCount": 2042,
+        "fullySelfReviewedBlockCount": 2042,
+        "correctedBlocks": 185,
+        "sourceSha256": "5ff0ac65893b0b37cd4fed8c690360f0ae66fae120285e721c57c7187198680d",
+        "previousDraftSha256": "d3360822519fb2e3674537afca7915bd91836b8f6fdc480e128fab5f2c11a734",
+        "readbackSha256": "cb78b1e0137389cb53594c8ddc05aa8ee9d64ec4c705fe7edb30c6a85a438f22",
+        "proofreadingReadbackSha256": "cc596082eacdeb171374aee5b8e65e74a5e9562e0e6f418d2f3d00b189780515",
+        "remainingG1": [],
+        "noteTargets": 0,
+        "independentReviewStatus": "not_started",
+        "nextUnit": "about-the-author"
+      },
+      "independentReview": {
+        "date": "2026-12-12",
+        "reviewer": "front_g2",
+        "reviewedBlocks": 2042,
+        "receivedDraftSha256": "cb78b1e0137389cb53594c8ddc05aa8ee9d64ec4c705fe7edb30c6a85a438f22",
+        "recheckedDraftSha256": "2ea862d2213f5a5b95f7a3c22037ef0cee38a5c7971e297dd1c76c86c2945c98",
+        "sourceSha256": "5ff0ac65893b0b37cd4fed8c690360f0ae66fae120285e721c57c7187198680d",
+        "changedBlocks": 37,
+        "editsByLevel": {
+          "P2": 30,
+          "P1": 7
+        },
+        "resolvedIds": [],
+        "openIds": [],
+        "proofreadingSha256": "45000ac37d552d1b7cf1019a1c29837eb2fbe27c54ce94b193d14685aa09207e",
+        "decision": "passed",
+        "verifiedCommit": "f53580881cf0a13c640d80c0e666236cb1e464f5",
+        "textChanges": 37
+      },
+      "translationArchive": {
+        "status": "verified_private",
+        "location": "/my-book/influence/translations/index.json",
+        "sha256": "91c24b24a2510642202f1f9bbb29d199478686940aeb1ca637a4f632acbd0370"
+      }
     },
     {
       "id": "about-the-author",
@@ -1170,10 +2424,10 @@
       "imageReferences": 0,
       "noteReferences": 0,
       "plannedUnits": "保留身份、经历及链接，时代性陈述不擅自更新",
-      "status": "draft",
-      "sourceAuditStatus": "source_blocks_registered",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "sourceAuditStatus": "source_rechecked_g1_complete",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "passed",
       "sourcePath": "sources/about-the-author.json",
       "draftPath": "drafts/about-the-author.json",
       "translationPath": "translations/about-the-author.json",
@@ -1194,7 +2448,7 @@
       "draftArchive": {
         "status": "uploaded_private_library",
         "location": "/my-book/influence/drafts/about-the-author.json",
-        "sha256": "68a3e51aba4d6ef8a513d1123679bf906d1b8c7564e79085d67befc7094a26cf"
+        "sha256": "5e4a728111a9fafae98b7edbc9f53b15f1f001dd8c67476190af58fcad2f6b35"
       },
       "sourceArchive": {
         "location": "/my-book/influence/sources/about-the-author.json",
@@ -1202,11 +2456,47 @@
       },
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/about-the-author.md",
-        "status": "coverage_record_only"
+        "status": "passed",
+        "sha256": "f8aae4cb1bd21be6a445fc28dba02bd0b7f00f4e27cc82e0c6b98036b832bbdd"
       },
       "pendingItems": [
-        "三遍自检及独立审校未执行。"
-      ]
+        "公开传播许可待核验。"
+      ],
+      "initialReview": {
+        "date": "2026-12-12",
+        "reviewedBlockCount": 4,
+        "fullySelfReviewedBlockCount": 4,
+        "correctedBlocks": 3,
+        "sourceSha256": "4025e2ea7dabd23d492dffdc19df0147b375d2a19823eff0ccf282b1d88d6e18",
+        "previousDraftSha256": "68a3e51aba4d6ef8a513d1123679bf906d1b8c7564e79085d67befc7094a26cf",
+        "readbackSha256": "5e4a728111a9fafae98b7edbc9f53b15f1f001dd8c67476190af58fcad2f6b35",
+        "proofreadingReadbackSha256": "7e0905d213b55a2cc35707914ecdf6070e38688690ab4cf4071f144fe11cee69",
+        "remainingG1": [],
+        "noteTargets": 0,
+        "independentReviewStatus": "not_started",
+        "nextUnit": "praise"
+      },
+      "independentReview": {
+        "date": "2026-12-12",
+        "reviewer": "unity_g2",
+        "reviewedBlocks": 4,
+        "receivedDraftSha256": "5e4a728111a9fafae98b7edbc9f53b15f1f001dd8c67476190af58fcad2f6b35",
+        "recheckedDraftSha256": "5e4a728111a9fafae98b7edbc9f53b15f1f001dd8c67476190af58fcad2f6b35",
+        "sourceSha256": "4025e2ea7dabd23d492dffdc19df0147b375d2a19823eff0ccf282b1d88d6e18",
+        "changedBlocks": 0,
+        "editsByLevel": {},
+        "resolvedIds": [],
+        "openIds": [],
+        "proofreadingSha256": "f8aae4cb1bd21be6a445fc28dba02bd0b7f00f4e27cc82e0c6b98036b832bbdd",
+        "decision": "passed",
+        "verifiedCommit": "c1286efbe9fc1c87150d27eea0009bb7db27f0dd",
+        "textChanges": 0
+      },
+      "translationArchive": {
+        "status": "verified_private",
+        "location": "/my-book/influence/translations/about-the-author.json",
+        "sha256": "eb3bb1b6326da0df9941776c18cd37021106797695d48f3163005e9c2997ea6e"
+      }
     },
     {
       "id": "praise",
@@ -1220,10 +2510,10 @@
       "imageReferences": 0,
       "noteReferences": 0,
       "plannedUnits": "完整推荐语、署名及身份；保持转述与评价边界",
-      "status": "draft",
-      "sourceAuditStatus": "source_blocks_registered",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "sourceAuditStatus": "source_rechecked_g1_complete",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "passed",
       "sourcePath": "sources/praise.json",
       "draftPath": "drafts/praise.json",
       "translationPath": "translations/praise.json",
@@ -1244,7 +2534,7 @@
       "draftArchive": {
         "status": "uploaded_private_library",
         "location": "/my-book/influence/drafts/praise.json",
-        "sha256": "32da7e2b8f687b91b23f927c83f489bf5ff30f8848c21f5d26d79d70ff6579d0"
+        "sha256": "26b1fd9a796deac2d40c67adc142f00c8532a235e83da95e111073b81ed6d7c9"
       },
       "sourceArchive": {
         "location": "/my-book/influence/sources/praise.json",
@@ -1252,11 +2542,49 @@
       },
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/praise.md",
-        "status": "coverage_record_only"
+        "status": "passed",
+        "sha256": "b5ae296bf04098b6cd53329c59325ddff2a8b00988c843780ed98bf1a7146c3c"
       },
       "pendingItems": [
-        "三遍自检及独立审校未执行。"
-      ]
+        "公开传播许可待核验。"
+      ],
+      "initialReview": {
+        "date": "2026-12-12",
+        "reviewedBlockCount": 23,
+        "fullySelfReviewedBlockCount": 23,
+        "correctedBlocks": 13,
+        "sourceSha256": "0e08d09e048982f4ba0ddabc720c0da070e389a70be4135e4357763e64e549ea",
+        "previousDraftSha256": "32da7e2b8f687b91b23f927c83f489bf5ff30f8848c21f5d26d79d70ff6579d0",
+        "readbackSha256": "f4d73a9c12a71b711120e84f1ec4c1e7b6ca396c9907fc0dd8a2a42294e03a22",
+        "proofreadingReadbackSha256": "20c4d08325884db2dba1ff1f29da552b4ca1988a809954835efdf1d76fa9c4f4",
+        "remainingG1": [],
+        "noteTargets": 0,
+        "independentReviewStatus": "not_started",
+        "nextUnit": "backmatter-image"
+      },
+      "independentReview": {
+        "date": "2026-12-12",
+        "reviewer": "unity_g2",
+        "reviewedBlocks": 23,
+        "receivedDraftSha256": "f4d73a9c12a71b711120e84f1ec4c1e7b6ca396c9907fc0dd8a2a42294e03a22",
+        "recheckedDraftSha256": "26b1fd9a796deac2d40c67adc142f00c8532a235e83da95e111073b81ed6d7c9",
+        "sourceSha256": "0e08d09e048982f4ba0ddabc720c0da070e389a70be4135e4357763e64e549ea",
+        "changedBlocks": 1,
+        "editsByLevel": {
+          "P2": 1
+        },
+        "resolvedIds": [],
+        "openIds": [],
+        "proofreadingSha256": "b5ae296bf04098b6cd53329c59325ddff2a8b00988c843780ed98bf1a7146c3c",
+        "decision": "passed",
+        "verifiedCommit": "223957ed6fc553d48292ff7ffaa6d84ccbdb7f06",
+        "textChanges": 1
+      },
+      "translationArchive": {
+        "status": "verified_private",
+        "location": "/my-book/influence/translations/praise.json",
+        "sha256": "bbb4e6fbb1db616207c4a94391c263e355fb31f71efbb967661efd36b036f104"
+      }
     },
     {
       "id": "backmatter-image",
@@ -1270,10 +2598,10 @@
       "imageReferences": 1,
       "noteReferences": 0,
       "plannedUnits": "未在 NCX 主目录列出；图像 f0570-01.jpg，须人工识别实际内容与归属，不能据文件名假定为封底",
-      "status": "draft",
-      "sourceAuditStatus": "source_blocks_registered_images_viewed",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "sourceAuditStatus": "source_rechecked_g1_complete",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "passed",
       "sourcePath": "sources/backmatter-image.json",
       "draftPath": "drafts/backmatter-image.json",
       "translationPath": "translations/backmatter-image.json",
@@ -1294,7 +2622,7 @@
       "draftArchive": {
         "status": "uploaded_private_library",
         "location": "/my-book/influence/drafts/backmatter-image.json",
-        "sha256": "65c0498d95f98b86b818f20204f5f57bf587555a70ca7845a19f5b0bd1ad5ab0"
+        "sha256": "f6ea989976fd801f45bab701f6a795de56e56a8a0c7808223dd2cd68874dc772"
       },
       "sourceArchive": {
         "location": "/my-book/influence/sources/backmatter-image.json",
@@ -1302,11 +2630,47 @@
       },
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/backmatter-image.md",
-        "status": "coverage_record_only"
+        "status": "passed",
+        "sha256": "43337d40836c36a4c2cdd4932ec0bc7dc08abf5b2c647b39355c966ca523d076"
       },
       "pendingItems": [
-        "三遍自检及独立审校未执行。"
-      ]
+        "公开传播许可待核验。"
+      ],
+      "initialReview": {
+        "date": "2026-12-12",
+        "reviewedBlockCount": 1,
+        "fullySelfReviewedBlockCount": 1,
+        "correctedBlocks": 1,
+        "sourceSha256": "0e4f5343eff5d66d4d48a728095612648ac6576066f37f67e21c88d5a05ba58d",
+        "previousDraftSha256": "65c0498d95f98b86b818f20204f5f57bf587555a70ca7845a19f5b0bd1ad5ab0",
+        "readbackSha256": "f6ea989976fd801f45bab701f6a795de56e56a8a0c7808223dd2cd68874dc772",
+        "proofreadingReadbackSha256": "79ee51c0974edc1c38bfe56bebc4603a024a3f02a76e110a5e7f8040556d005a",
+        "remainingG1": [],
+        "noteTargets": 0,
+        "independentReviewStatus": "not_started",
+        "nextUnit": "bookperk-ad"
+      },
+      "independentReview": {
+        "date": "2026-12-12",
+        "reviewer": "unity_g2",
+        "reviewedBlocks": 1,
+        "receivedDraftSha256": "f6ea989976fd801f45bab701f6a795de56e56a8a0c7808223dd2cd68874dc772",
+        "recheckedDraftSha256": "f6ea989976fd801f45bab701f6a795de56e56a8a0c7808223dd2cd68874dc772",
+        "sourceSha256": "0e4f5343eff5d66d4d48a728095612648ac6576066f37f67e21c88d5a05ba58d",
+        "changedBlocks": 0,
+        "editsByLevel": {},
+        "resolvedIds": [],
+        "openIds": [],
+        "proofreadingSha256": "43337d40836c36a4c2cdd4932ec0bc7dc08abf5b2c647b39355c966ca523d076",
+        "decision": "passed",
+        "verifiedCommit": "895b835a1d90f01b5b1c43c5b0448c16be9e879c",
+        "textChanges": 0
+      },
+      "translationArchive": {
+        "status": "verified_private",
+        "location": "/my-book/influence/translations/backmatter-image.json",
+        "sha256": "87a6378f9a8c91e81a91fa0ee0cabfb887405025e2094ed6d23769191a6baed3"
+      }
     },
     {
       "id": "bookperk-ad",
@@ -1320,10 +2684,10 @@
       "imageReferences": 1,
       "noteReferences": 0,
       "plannedUnits": "未在 NCX 主目录列出；图像 bookperk-boba-V1.jpg，按实际图文和链接记录，不作为正文或自行补写",
-      "status": "draft",
-      "sourceAuditStatus": "source_blocks_registered_images_viewed",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "sourceAuditStatus": "source_rechecked_g1_complete",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "passed",
       "sourcePath": "sources/bookperk-ad.json",
       "draftPath": "drafts/bookperk-ad.json",
       "translationPath": "translations/bookperk-ad.json",
@@ -1344,7 +2708,7 @@
       "draftArchive": {
         "status": "uploaded_private_library",
         "location": "/my-book/influence/drafts/bookperk-ad.json",
-        "sha256": "126a9bcdcfc87a128651612d222b4a15471e529a5bf0bc5f791d3970548cb2c5"
+        "sha256": "cb93d75a7602e72ec62fb843188102e965e571696de1c059740023b37f7206ed"
       },
       "sourceArchive": {
         "location": "/my-book/influence/sources/bookperk-ad.json",
@@ -1352,11 +2716,47 @@
       },
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/bookperk-ad.md",
-        "status": "coverage_record_only"
+        "status": "passed",
+        "sha256": "db790977476110f4689654305de3b46a962e6b8e5b077eeb008468f86330d54c"
       },
       "pendingItems": [
-        "三遍自检及独立审校未执行。"
-      ]
+        "公开传播许可待核验。"
+      ],
+      "initialReview": {
+        "date": "2026-12-12",
+        "reviewedBlockCount": 1,
+        "fullySelfReviewedBlockCount": 1,
+        "correctedBlocks": 1,
+        "sourceSha256": "eebdba19109869213888647b1c01ebe7f91c7588accf31324f0a0f2c5c889696",
+        "previousDraftSha256": "126a9bcdcfc87a128651612d222b4a15471e529a5bf0bc5f791d3970548cb2c5",
+        "readbackSha256": "cb93d75a7602e72ec62fb843188102e965e571696de1c059740023b37f7206ed",
+        "proofreadingReadbackSha256": "f2b35ab5adb08790fa0151d774e0e503873acb2f27b21d4de99a991d8c40f7b0",
+        "remainingG1": [],
+        "noteTargets": 0,
+        "independentReviewStatus": "not_started",
+        "nextUnit": "copyright"
+      },
+      "independentReview": {
+        "date": "2026-12-12",
+        "reviewer": "unity_g2",
+        "reviewedBlocks": 1,
+        "receivedDraftSha256": "cb93d75a7602e72ec62fb843188102e965e571696de1c059740023b37f7206ed",
+        "recheckedDraftSha256": "cb93d75a7602e72ec62fb843188102e965e571696de1c059740023b37f7206ed",
+        "sourceSha256": "eebdba19109869213888647b1c01ebe7f91c7588accf31324f0a0f2c5c889696",
+        "changedBlocks": 0,
+        "editsByLevel": {},
+        "resolvedIds": [],
+        "openIds": [],
+        "proofreadingSha256": "db790977476110f4689654305de3b46a962e6b8e5b077eeb008468f86330d54c",
+        "decision": "passed",
+        "verifiedCommit": "fbc75d825102e9d6d2fba0f9b5eb8e0cb4afa68d",
+        "textChanges": 0
+      },
+      "translationArchive": {
+        "status": "verified_private",
+        "location": "/my-book/influence/translations/bookperk-ad.json",
+        "sha256": "c3d2ef3ba051dd91f33af0f3986b99c16e3d2b373a79c2a53dfc15ce4fddf5d8"
+      }
     },
     {
       "id": "copyright",
@@ -1370,10 +2770,10 @@
       "imageReferences": 0,
       "noteReferences": 0,
       "plannedUnits": "保留版权声明、出版信息及版本事实；不宣称译本获授权",
-      "status": "draft",
-      "sourceAuditStatus": "source_blocks_registered",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "sourceAuditStatus": "source_rechecked_g1_complete",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "passed",
       "sourcePath": "sources/copyright.json",
       "draftPath": "drafts/copyright.json",
       "translationPath": "translations/copyright.json",
@@ -1394,7 +2794,7 @@
       "draftArchive": {
         "status": "uploaded_private_library",
         "location": "/my-book/influence/drafts/copyright.json",
-        "sha256": "17f6cb35d73d06f91bf6787ed1c51781d1c4fd1c05a39601f3e405d7a0191e86"
+        "sha256": "a1c5d429d164fb8d92db0a0756a3332dadafc2e831a3f0d9fc8bf5b3d5dd5208"
       },
       "sourceArchive": {
         "location": "/my-book/influence/sources/copyright.json",
@@ -1402,11 +2802,47 @@
       },
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/copyright.md",
-        "status": "coverage_record_only"
+        "status": "passed",
+        "sha256": "6badb3e72fbba4be4506d518048a031e539960304fb2786d12600ff57a6694c6"
       },
       "pendingItems": [
-        "三遍自检及独立审校未执行。"
-      ]
+        "公开传播许可待核验。"
+      ],
+      "initialReview": {
+        "date": "2026-12-12",
+        "reviewedBlockCount": 19,
+        "fullySelfReviewedBlockCount": 19,
+        "correctedBlocks": 3,
+        "sourceSha256": "8cbf7a1109c278cfe641fd8cbc9076cc1055991eba3b9dc2ff79080b279dfb71",
+        "previousDraftSha256": "17f6cb35d73d06f91bf6787ed1c51781d1c4fd1c05a39601f3e405d7a0191e86",
+        "readbackSha256": "a1c5d429d164fb8d92db0a0756a3332dadafc2e831a3f0d9fc8bf5b3d5dd5208",
+        "proofreadingReadbackSha256": "8e272dfafcd2951bcffb636499630592fee7d119e2cd4c60fe0c6882c1a1cdf2",
+        "remainingG1": [],
+        "noteTargets": 0,
+        "independentReviewStatus": "not_started",
+        "nextUnit": "about-the-publisher"
+      },
+      "independentReview": {
+        "date": "2026-12-12",
+        "reviewer": "unity_g2",
+        "reviewedBlocks": 19,
+        "receivedDraftSha256": "a1c5d429d164fb8d92db0a0756a3332dadafc2e831a3f0d9fc8bf5b3d5dd5208",
+        "recheckedDraftSha256": "a1c5d429d164fb8d92db0a0756a3332dadafc2e831a3f0d9fc8bf5b3d5dd5208",
+        "sourceSha256": "8cbf7a1109c278cfe641fd8cbc9076cc1055991eba3b9dc2ff79080b279dfb71",
+        "changedBlocks": 0,
+        "editsByLevel": {},
+        "resolvedIds": [],
+        "openIds": [],
+        "proofreadingSha256": "6badb3e72fbba4be4506d518048a031e539960304fb2786d12600ff57a6694c6",
+        "decision": "passed",
+        "verifiedCommit": "2061ea9169dee4b330c47f3adfd683dbd259b672",
+        "textChanges": 0
+      },
+      "translationArchive": {
+        "status": "verified_private",
+        "location": "/my-book/influence/translations/copyright.json",
+        "sha256": "c80ff776900c7aa2fcf80512b0ec20855b837828a0353d9bb24468db3b930b7a"
+      }
     },
     {
       "id": "about-the-publisher",
@@ -1420,10 +2856,10 @@
       "imageReferences": 0,
       "noteReferences": 0,
       "plannedUnits": "保留出版机构、地址和原有链接，不把历史地址擅自替换成当前地址",
-      "status": "draft",
-      "sourceAuditStatus": "source_blocks_registered",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "sourceAuditStatus": "source_rechecked_g1_complete",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "passed",
       "sourcePath": "sources/about-the-publisher.json",
       "draftPath": "drafts/about-the-publisher.json",
       "translationPath": "translations/about-the-publisher.json",
@@ -1444,7 +2880,7 @@
       "draftArchive": {
         "status": "uploaded_private_library",
         "location": "/my-book/influence/drafts/about-the-publisher.json",
-        "sha256": "f388635cf1b55928fec063fc9b14a2690a321c5a580e86fabe2538eaf6bda04e"
+        "sha256": "71147274ed5a61adc117e2c0201613eab44af537e0c0005daba88966245d20db"
       },
       "sourceArchive": {
         "location": "/my-book/influence/sources/about-the-publisher.json",
@@ -1452,20 +2888,131 @@
       },
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/about-the-publisher.md",
-        "status": "coverage_record_only"
+        "status": "passed",
+        "sha256": "9a142684889ef054945ce687ccd01146e95081a755d32111bffe0dafd8b2f175"
       },
       "pendingItems": [
-        "三遍自检及独立审校未执行。"
-      ]
+        "公开传播许可待核验。"
+      ],
+      "initialReview": {
+        "date": "2026-12-12",
+        "reviewedBlockCount": 34,
+        "fullySelfReviewedBlockCount": 34,
+        "correctedBlocks": 12,
+        "sourceSha256": "a6e8b9478fee11c074d446035aa9f12a0489c3b1939979943f6f2abd725dd088",
+        "previousDraftSha256": "f388635cf1b55928fec063fc9b14a2690a321c5a580e86fabe2538eaf6bda04e",
+        "readbackSha256": "71147274ed5a61adc117e2c0201613eab44af537e0c0005daba88966245d20db",
+        "proofreadingReadbackSha256": "53a99e6bda28fe4f980a2c3a49060d894799a22305ceccf2f89173ad2f4efbb6",
+        "remainingG1": [],
+        "noteTargets": 0,
+        "independentReviewStatus": "not_started",
+        "nextUnit": "99-final-review"
+      },
+      "independentReview": {
+        "date": "2026-12-12",
+        "reviewer": "unity_g2",
+        "reviewedBlocks": 34,
+        "receivedDraftSha256": "71147274ed5a61adc117e2c0201613eab44af537e0c0005daba88966245d20db",
+        "recheckedDraftSha256": "71147274ed5a61adc117e2c0201613eab44af537e0c0005daba88966245d20db",
+        "sourceSha256": "a6e8b9478fee11c074d446035aa9f12a0489c3b1939979943f6f2abd725dd088",
+        "changedBlocks": 0,
+        "editsByLevel": {},
+        "resolvedIds": [],
+        "openIds": [],
+        "proofreadingSha256": "9a142684889ef054945ce687ccd01146e95081a755d32111bffe0dafd8b2f175",
+        "decision": "passed",
+        "verifiedCommit": "2c1005d8b47b45bb86e543bdc96f8955f9cb23f9",
+        "textChanges": 0
+      },
+      "translationArchive": {
+        "status": "verified_private",
+        "location": "/my-book/influence/translations/about-the-publisher.json",
+        "sha256": "2db84e9db6437f604e139b6d878010d68cade157650c8a58d8e25f145c788221"
+      }
     }
   ],
   "progress": {
     "totalSpineEntries": 25,
     "bodyChapters": 9,
-    "draftCount": 17,
-    "independentReviewPassedCount": 0,
+    "draftCount": 0,
+    "independentReviewPassedCount": 25,
     "publishedChapterCount": 0,
     "status": "preparing",
-    "partialDraftCount": 8
+    "partialDraftCount": 0,
+    "translatorSelfReviewCompletedCount": 25,
+    "currentTask": "private-review-complete",
+    "accessibleScopeReviewCompletedButG1BlockedCount": 0,
+    "translatorSelfReviewCoverageCount": 25,
+    "initialReviewCoverageStatus": "complete_with_open_items",
+    "initialReviewCheckpoint": {
+      "date": "2026-12-12",
+      "verifiedGitBaseline": "34dc6bb9fe63a3e84a96e8ab15423a2b4d515f47",
+      "mappedSourceBlocks": 5235,
+      "completedSourceMappings": 5181,
+      "pendingMappings": 54,
+      "distinctPendingSourceBlocks": 53,
+      "reciprocalAuthorNoteLinks": 118,
+      "reconciledAuthorNoteParagraphs": 176,
+      "reviewedChapterImageOccurrences": 58
+    },
+    "independentReviewCoverageCount": 25,
+    "independentReviewOpenCount": 0,
+    "privateTranslationCount": 25,
+    "pendingMappings": 0,
+    "independentReviewCoverageStatus": "complete_with_declared_abridgments",
+    "independentReviewCheckpoint": {
+      "date": "2026-12-12",
+      "verifiedGitBaseline": "9870c2b47285c0d49a7d768cfde452bbe3c547b9",
+      "originalSpineEntries": 25,
+      "reviewedMappings": 5235,
+      "distinctOriginalBlocks": 5059,
+      "completedMappings": 5235,
+      "pendingOriginIds": [],
+      "bodyChaptersPassed": 9,
+      "initialPendingMappingsClosed": 52,
+      "changedTextMappings": 292,
+      "updatedNotesTextMappings": 28,
+      "reconciledNoteParagraphs": 176,
+      "verifiedNoteLinks": 118,
+      "staleNoteCopies": 0,
+      "originalBibliographyParagraphs": 898,
+      "originalBibliographyReferences": 899,
+      "verifiedIndexBlocks": 2042,
+      "reviewedImageOccurrencesInBody": 58,
+      "unabridgedMappings": 5233,
+      "abridgedOriginIds": [
+        "chapter-4-178",
+        "chapter-4-180"
+      ],
+      "bodyChaptersPassedUnabridged": 8,
+      "bodyChaptersPassedAbridged": 1,
+      "initialPendingMappingsAcceptedAsAbridged": 2
+    },
+    "unabridgedPassedCount": 24,
+    "abridgedPassedCount": 1,
+    "abridgedMappings": 2,
+    "unabridgedReviewCheckpoint": {
+      "date": "2026-12-12",
+      "verifiedGitBaseline": "2c1005d8b47b45bb86e543bdc96f8955f9cb23f9",
+      "originalSpineEntries": 25,
+      "reviewedMappings": 5235,
+      "distinctOriginalBlocks": 5059,
+      "completedMappings": 5233,
+      "pendingOriginIds": [
+        "chapter-4-178",
+        "chapter-4-180"
+      ],
+      "bodyChaptersPassed": 8,
+      "initialPendingMappingsClosed": 52,
+      "changedTextMappings": 292,
+      "updatedNotesTextMappings": 28,
+      "reconciledNoteParagraphs": 176,
+      "verifiedNoteLinks": 118,
+      "staleNoteCopies": 0,
+      "originalBibliographyParagraphs": 898,
+      "originalBibliographyReferences": 899,
+      "verifiedIndexBlocks": 2042,
+      "reviewedImageOccurrencesInBody": 58
+    }
   }
 }

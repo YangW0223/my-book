@@ -34,6 +34,6 @@
     "allXhtmlParsed": true,
     "localXhtmlAnchorAndResourceReferences": "checked; no unresolved targets among img/src and a/href",
     "chapterImageReferences": 58,
-    "fullVisualAndSemanticAudit": "pending"
+    "fullVisualAndSemanticAudit": "independently_reviewed_with_declared_abridgments"
   }
 }
