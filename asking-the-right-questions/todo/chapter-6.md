@@ -51,3 +51,8 @@
 - 译者三遍自检：**116/116块完成**；3块内容修订，见 `proofreading/chapter-6.md`；独审未开始。
 - 独立审校者及通过结论：无。
 - 正式发布：无。
+
+## 2026-12-12 · 审前定向核查
+
+- p100-002将polygamy对应的中文从“一夫多妻制”改为“多配偶婚姻”；复核95/96、97/98页跨页句及练习的叙述者立场，见[preflight-chapter-6.md](../proofreading/preflight-chapter-6.md)。
+- 草稿新SHA-256 `22ff217ed57fcb101a26070bc24e2e78bde280229b64a14e0cb9d2f342bded57`；P2跨页冗余和独审/发布关卡仍待完成。

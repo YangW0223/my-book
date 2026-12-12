@@ -225,10 +225,11 @@
       "draftPath": "drafts/chapter-6.json",
       "sourceBlockCount": 116,
       "sourceSha256": "93583c993736c22103cf6b7bb7f659326b4153dcd2f38792df27c32c4ea4589a",
-      "draftSha256": "68cf6e7853bd057ed011a679972fdfc1cd16af40134459664c2595754220ea32",
+      "draftSha256": "22ff217ed57fcb101a26070bc24e2e78bde280229b64a14e0cb9d2f342bded57",
       "selfReviewReportPath": "proofreading/chapter-6.md",
       "issueLogPath": "issues/chapter-6.md",
-      "openIssueCount": 7
+      "openIssueCount": 7,
+      "preflightNotePath": "proofreading/preflight-chapter-6.md"
     },
     {
       "id": "chapter-7",
