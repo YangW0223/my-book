@@ -49,3 +49,8 @@
 - 译者三遍自检：已完成44/44文本块，见[proofreading/chapter-12.md](../proofreading/chapter-12.md)；独审尚未开展。
 - 独立审校者及通过结论：无。
 - 正式发布：无。
+
+## 2026-12-12 · 审前定向核验
+
+- p172-002“should allow”的语气已修复；PDF173、175页条件式多结论及176页原书Trump说法已核验并留历史问题，见[preflight-chapter-12.md](../proofreading/preflight-chapter-12.md)。
+- 修订稿SHA-256 `d43f72bd57275726e0e8fdf5596718b9557f6a4039934347c77666407ab930c4`；独审尚未开始，相关TODO保持未完成。
