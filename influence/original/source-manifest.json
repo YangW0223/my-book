@@ -1,0 +1,39 @@
+{
+  "format": "EPUB",
+  "edition": "New and Expanded (2021)",
+  "title": "Influence: The Psychology of Persuasion, New and Expanded",
+  "authors": [
+    "Robert B. Cialdini"
+  ],
+  "publisher": "Harper Business",
+  "publicationYear": 2021,
+  "isbn": "9780062937674",
+  "language": "en",
+  "filename": "Influence-New-and-Expanded-2021-English.epub",
+  "originalUploadFilename": "Influence The Psychology of Persuasion, New and Expanded (Robert B. Cialdini) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+  "sha256": "05e73e71490f4fa8d2297f81f8326f4938a14661bcd98683c935e51d614bbc45",
+  "sizeBytes": 25463647,
+  "archive": {
+    "status": "uploaded_private_library",
+    "location": "/my-book/influence/original/Influence-New-and-Expanded-2021-English.epub",
+    "readbackSizeBytes": 25463647
+  },
+  "repositoryBinaryStatus": "not_uploaded_public_repository",
+  "publicDistributionPermission": "not_verified",
+  "opf": "OEBPS/9780062937674_content.opf",
+  "ncx": "OEBPS/9780062937674_toc.ncx",
+  "nav": "OEBPS/text/nav.xhtml",
+  "spineCount": 25,
+  "manifestCount": 89,
+  "jpegResources": 61,
+  "xhtmlResources": 26,
+  "bodyChapterCount": 9,
+  "bodyNoteLinkTargets": 118,
+  "structuralVerification": {
+    "zipIntegrity": "passed",
+    "allXhtmlParsed": true,
+    "localXhtmlAnchorAndResourceReferences": "checked; no unresolved targets among img/src and a/href",
+    "chapterImageReferences": 58,
+    "fullVisualAndSemanticAudit": "pending"
+  }
+}

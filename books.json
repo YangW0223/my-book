@@ -60,6 +60,18 @@
       "status": "preparing",
       "statusLabel": "待译 · 38 章",
       "accent": "sage"
+    },
+    {
+      "id": "influence",
+      "title": "影响力（2021 年增订版）",
+      "originalTitle": "Influence: The Psychology of Persuasion, New and Expanded",
+      "author": "Robert B. Cialdini · 罗伯特·西奥迪尼",
+      "description": "理解影响力的七项原理、自动化决策与相应防御方法。",
+      "directory": "influence",
+      "kind": "book",
+      "status": "preparing",
+      "statusLabel": "待译 · 2021 年增订版",
+      "accent": "sage"
     }
   ]
 }
