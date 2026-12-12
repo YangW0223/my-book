@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "098a333caf7cea16ae44",
+  "version": "435017187bb9867d21c0",
   "shell": [
     {
       "path": "index.html",
@@ -23,7 +23,7 @@
     {
       "path": "offline.html",
       "bytes": 733182,
-      "sha256": "d7cabea16274506ef70147e08b5ab6204f887b6bda73792895a572fd3500c22e",
+      "sha256": "31b90f29d33a798679f97156a8acbbcb03ecdd581edd66ab2220f57bde54b6f0",
       "type": "html"
     },
     {
@@ -80,7 +80,7 @@
       "id": "conversationally-speaking",
       "title": "谈话的力量",
       "directory": "conversationally-speaking",
-      "version": "2cefe3a21f20933cc2e1",
+      "version": "9f76048248956ef262f4",
       "pageCount": 21,
       "bytes": 4018700,
       "files": [
@@ -327,7 +327,7 @@
         {
           "path": "shared/reader/reader-search.css",
           "bytes": 4439,
-          "sha256": "1735be687a33d7a4a97a2282c6108ec9eb6227225042fb46a86d8819ef64cc93",
+          "sha256": "72b096256082e882758423c085657aee191622846dea2885c6c5227e817fa4b1",
           "type": "css"
         },
         {
@@ -372,7 +372,7 @@
       "id": "atomic-habits",
       "title": "原子习惯",
       "directory": "atomic-habits",
-      "version": "819cb869fc937b562d0f",
+      "version": "3490a6e8d21848a9bc29",
       "pageCount": 36,
       "bytes": 11603388,
       "files": [
@@ -655,7 +655,7 @@
         {
           "path": "shared/reader/reader-search.css",
           "bytes": 4439,
-          "sha256": "1735be687a33d7a4a97a2282c6108ec9eb6227225042fb46a86d8819ef64cc93",
+          "sha256": "72b096256082e882758423c085657aee191622846dea2885c6c5227e817fa4b1",
           "type": "css"
         },
         {
