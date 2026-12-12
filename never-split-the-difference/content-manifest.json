@@ -419,7 +419,7 @@
       "kind": "chapter",
       "title": "BEWARE “YES”—MASTER “NO”",
       "titleZhWorking": "警惕“是”，掌握“不”",
-      "status": "draft",
+      "status": "reviewed",
       "epubResources": [
         "text/part0006.html"
       ],
@@ -446,7 +446,7 @@
       "proofreadingPath": "proofreading/chapter-4.md",
       "todoPath": "todo/chapter-4.md",
       "translatorSelfReviewStatus": "completed",
-      "independentReviewStatus": "not_started",
+      "independentReviewStatus": "passed",
       "noteCount": 1,
       "draftStatus": "complete_initial_draft",
       "sourceBlockCount": 195,
@@ -454,7 +454,7 @@
       "partialBlockCount": 0,
       "notesTranslatedCount": 1,
       "sourceFileSha256": "99f62a29513766550a7baa6fdfdd06565d84e88fc12d7c1e70e9eb8eded3fa28",
-      "draftFileSha256": "f67355f1dae59c7df5fa46157370d47602ea2ee0b16ebe3d0d9222a54b80fc88",
+      "draftFileSha256": "73a5a7163c7efdbd9e33c819ff6167b94a2894e2d6d7044e36c42f1477925cd9",
       "storage": "private_library",
       "sourceArchivePath": "/my-book/never-split-the-difference/sources/chapter-4.json",
       "draftArchivePath": "/my-book/never-split-the-difference/drafts/chapter-4.json",
@@ -476,6 +476,20 @@
         "independentReview": false,
         "fullChapterPass": false,
         "priorDraftSha256": "b7b182f3f34ac4b48a61e33956aee9479ab0552eaaf54f346a4b84bb3bb737ea"
+      },
+      "translationArchivePath": "/my-book/never-split-the-difference/translations/chapter-4.json",
+      "translationFileSha256": "4624a1283ee22e0dce25396d0f4ed8c9ac865ef97125de339f946e5ce49776fb",
+      "independentReview": {
+        "date": "2026-12-12",
+        "scope": "every_mapped_block_against_epub",
+        "outcome": "passed",
+        "reviewedBlocks": 195,
+        "reviewedNotes": 1,
+        "issuesClosed": 9,
+        "remainingPartialBlocks": [],
+        "acceptedDraftSha256": "73a5a7163c7efdbd9e33c819ff6167b94a2894e2d6d7044e36c42f1477925cd9",
+        "evidenceArchivePath": "/my-book/never-split-the-difference/proofreading/chapter-4-independent-check.json",
+        "evidenceSha256": "0cd2c162f10234c0373b451e05cfd4766331b517e5bb737848ccdf6407846ca1"
       }
     },
     {
@@ -1453,12 +1467,12 @@
     "sourceSpineItems": 24,
     "plannedEntries": 22,
     "draftCount": 16,
-    "independentReviewedCount": 6,
+    "independentReviewedCount": 7,
     "publishedCount": 0,
     "partialDraftCount": 6,
-    "independentReviewedChapters": 2,
+    "independentReviewedChapters": 3,
     "annotatedScopeReviewedCount": 2,
-    "independentReviewDecisionsCount": 8
+    "independentReviewDecisionsCount": 9
   },
   "publicRights": "not_verified",
   "structureAudit": {

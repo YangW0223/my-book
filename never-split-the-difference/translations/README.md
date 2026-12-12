@@ -13,3 +13,5 @@
 - 《致谢》已通过独立审校，私人审定稿校验信息见[审校记录](../proofreading/acknowledgments.md)。
 
 - 《不必感同身受，识别并说出情绪》整篇独审通过，见[版本证据](../proofreading/chapter-3.md)。
+
+- 《警惕“是”，掌握“不”》整篇独审通过，见[版本证据](../proofreading/chapter-4.md)。

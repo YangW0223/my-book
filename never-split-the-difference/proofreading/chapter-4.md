@@ -10,3 +10,9 @@
 - 23%为原作者所述相对改善，不是百分点。历史身份、原书经验性陈述及文化概括保留为作者原述，未作外部事实核验。
 - 私人来源：`/my-book/never-split-the-difference/sources/chapter-4.json`；私人草稿：`/my-book/never-split-the-difference/drafts/chapter-4.json`；私人审校记录：`/my-book/never-split-the-difference/proofreading/chapter-4.md`。上传后回读，哈希与容器修订稿完全一致。
 - 仅第4章定向结构复验，三遍译者自检完成，独审未执行，G2未放行；无正式构建或公开发布。
+
+## 2026-12-12 独立审校与修订回对
+
+- 独审通过，私人审定稿。195 个来源块、1 条随章原注已核对。处理并回对 9 项问题。
+- 最终草稿 SHA-256 `73a5a7163c7efdbd9e33c819ff6167b94a2894e2d6d7044e36c42f1477925cd9`。私人证据 SHA-256 `0cd2c162f10234c0373b451e05cfd4766331b517e5bb737848ccdf6407846ca1`。
+- 私人审定稿 SHA-256 `4624a1283ee22e0dce25396d0f4ed8c9ac865ef97125de339f946e5ce49776fb`。
