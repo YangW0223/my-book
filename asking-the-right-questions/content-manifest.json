@@ -305,14 +305,17 @@
       "title": "Are Any Statistics Deceptive?",
       "titleZhWorking": "统计数据是否具有误导性？",
       "estimatedEnglishWords": 3782,
-      "chapterSectionAuditStatus": "60 source blocks mapped to initial draft; Graph 1/2 page 149, Exhibit 10-1 page 151 require visual comparison; no G2 review",
-      "translatorSelfReviewStatus": "not_started",
+      "chapterSectionAuditStatus": "60/60 source-draft blocks three-pass translator self-reviewed; graph PDF149 and exhibit151 visibly inspected; exact graph reproduction independent pending.",
+      "translatorSelfReviewStatus": "completed_pending_independent_review",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/chapter-10.json",
       "sourceBlockCount": 60,
       "draftPath": "drafts/chapter-10.json",
       "issueLogPath": "issues/chapter-10.md",
-      "openIssueCount": 10
+      "openIssueCount": 12,
+      "sourceSha256": "6c9681a26f82fce83eafb5a407aace5e8f7dba3e9820d2cce82a2d730a5cf792",
+      "draftSha256": "859008c333b957c216116ad1410c724ecf68216f1545ccf55b8eb5d794050f31",
+      "selfReviewReportPath": "proofreading/chapter-10.md"
     },
     {
       "id": "chapter-11",
@@ -446,5 +449,5 @@
     }
   ],
   "lastPlanningAudit": "2026-12-12: PDF metadata, TOC, bookmarks and section boundary audit completed; full visual QA not yet performed",
-  "lastContentProgressAudit": "2026-12-12: Chapter 9 three-pass self-review complete; 13 OPEN and independent review pending"
+  "lastContentProgressAudit": "2026-12-12: chapter10 60-block three-pass self-review, mean qualifier repair, 12 OPEN independent review"
 }
