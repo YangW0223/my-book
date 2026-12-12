@@ -36,7 +36,7 @@
     "chapterCount": 38,
     "partCount": 5,
     "trackedUnits": 55,
-    "draftCount": 15,
+    "draftCount": 16,
     "independentReviewedCount": 0,
     "publishedCount": 0,
     "spineCoverage": 70
@@ -813,7 +813,7 @@
         "Anchoring and the Two Systems",
         "Speaking of Anchors"
       ],
-      "status": "not_started",
+      "status": "draft",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "number": 11,
@@ -823,7 +823,29 @@
         "file": "OEBPS/9781429969352_not01.xhtml",
         "group": "11: Anchors"
       },
-      "footnotes": []
+      "footnotes": [],
+      "sourceBlockCount": 67,
+      "translatedBlockCount": 67,
+      "coverage": {
+        "expected": 67,
+        "translated": 67,
+        "missing": 0,
+        "duplicate": 0,
+        "withoutSource": 0
+      },
+      "sourceArchive": {
+        "location": "/my-book/thinking-fast-and-slow/sources/chapter-11.json",
+        "sha256": "6a444c3a8b2091cb92400fffb1860e5a8cda6a03aa8f060c835e5e4642220a51",
+        "sizeBytes": 79846
+      },
+      "draftArchive": {
+        "location": "/my-book/thinking-fast-and-slow/drafts/chapter-11.json",
+        "sha256": "1088a155e53a5d86d137631c25fa90d946a4c4b06aef343b2fc5f9e9f1d6dc5f",
+        "sizeBytes": 29543
+      },
+      "storage": "private_library",
+      "sourceAuditNotes": "正文56块、集中尾注11块。无图像或表格；内部链接和来源ID对齐检查通过。保留转盘、红杉高度、锚定指数、房地产估值、捐款、法官实验和限购等原始数据及单位。温度实验中原文5°C（41°F）与后文40°F的表述差异保留并列为待核；甘地114岁与144岁分别保留。历史启动效应研究未作当代证据核验。三遍自检与独立审校未开始。",
+      "proofreadingPath": "proofreading/chapter-11.md"
     },
     {
       "id": "chapter-12",
