@@ -78,6 +78,11 @@
         "acceptedDraftSha256": "05d49a27f77e70b69df14262aa563c5532967962111d36536f91050971d0fb67",
         "evidenceArchivePath": "/my-book/never-split-the-difference/proofreading/front-matter-independent-check.json",
         "evidenceSha256": "7db2051ec856fc36432c55cf4f4a2d717c0b0d920be0254343d4f25c348bc093"
+      },
+      "readingEdition": {
+        "file": "front-matter.html",
+        "scope": "complete",
+        "reviewedSha256": "186f8d51fbde0e97c8eb64cffbdb139f08a828aad3bfc64332c2d1e9689bf21f"
       }
     },
     {
@@ -122,6 +127,11 @@
         "acceptedDraftSha256": "c8b44f48037382eee2bfc992bbf910dfa0fdf50a6ed8d7e6ad4b705e7792a5c5",
         "evidenceArchivePath": "/my-book/never-split-the-difference/proofreading/dedication-independent-check.json",
         "evidenceSha256": "e150e4f55e56463731f071be608c9b106e357c99432907998dbb0da07b393a14"
+      },
+      "readingEdition": {
+        "file": "dedication.html",
+        "scope": "complete",
+        "reviewedSha256": "c75669fb504f2520fe983a6ae5182c3582e53eefa87da53756f4804658c5bfb3"
       }
     },
     {
@@ -167,6 +177,11 @@
         "proofSha256": "213b912cdfcf26a2a1e352520ac6b4ffdeafdf7193ac0c5b67884fcdbd24705d",
         "evidencePath": "/my-book/never-split-the-difference/proofreading/table-of-contents-reading-check.json",
         "evidenceSha256": "97b7e5c110fd58fcecbd92852cd3a5f9567b959e415c92b64a65cd5fd52fa08e"
+      },
+      "readingEdition": {
+        "file": "contents.html",
+        "scope": "complete",
+        "reviewedSha256": "8fcf9fa1c6ac50562c1ac89be003838f398625efc7476bf49990d29b63e76668"
       }
     },
     {
@@ -265,6 +280,11 @@
         "acceptedDraftSha256": "b01f3a1b55b5d2220d2c0d4427ea3f1ec14eee9cce92ac20c348cf106746d093",
         "evidenceArchivePath": "/my-book/never-split-the-difference/proofreading/chapter-1-independent-check.json",
         "evidenceSha256": "4eefcf13a690cf3791699d73b822a9dcba09dacd1e1a3a073b55929f636fc1f0"
+      },
+      "readingEdition": {
+        "file": "chapter-1.html",
+        "scope": "annotated",
+        "reviewedSha256": "b01f3a1b55b5d2220d2c0d4427ea3f1ec14eee9cce92ac20c348cf106746d093"
       }
     },
     {
@@ -360,6 +380,11 @@
         "acceptedDraftSha256": "8394cd9d0c4fc1239ac023295b3f0378e1e3fb6ba057940cfdd49d3e1a7fc176",
         "evidenceArchivePath": "/my-book/never-split-the-difference/proofreading/chapter-2-independent-check.json",
         "evidenceSha256": "9e0c5bd9b45046751a431f58e2316c21231ed0d1902eb512fa2f65f8aa1c44a3"
+      },
+      "readingEdition": {
+        "file": "chapter-2.html",
+        "scope": "annotated",
+        "reviewedSha256": "8394cd9d0c4fc1239ac023295b3f0378e1e3fb6ba057940cfdd49d3e1a7fc176"
       }
     },
     {
@@ -440,6 +465,11 @@
         "acceptedDraftSha256": "98c9ad8b03455d2a77b2878feb152a5683be4e507f8b4dc08be41ab8cc66400f",
         "evidenceArchivePath": "/my-book/never-split-the-difference/proofreading/chapter-3-independent-check.json",
         "evidenceSha256": "904fd0cc02a626f702744ffa0667a93d78773de958797aa8c6538c803a0806f5"
+      },
+      "readingEdition": {
+        "file": "chapter-3.html",
+        "scope": "complete",
+        "reviewedSha256": "7f5c6a9cc769ece74c0e9e89d6fcdada3c28d1c1b1acecfcb3a5d304dc29b85a"
       }
     },
     {
@@ -518,6 +548,11 @@
         "acceptedDraftSha256": "73a5a7163c7efdbd9e33c819ff6167b94a2894e2d6d7044e36c42f1477925cd9",
         "evidenceArchivePath": "/my-book/never-split-the-difference/proofreading/chapter-4-independent-check.json",
         "evidenceSha256": "0cd2c162f10234c0373b451e05cfd4766331b517e5bb737848ccdf6407846ca1"
+      },
+      "readingEdition": {
+        "file": "chapter-4.html",
+        "scope": "complete",
+        "reviewedSha256": "4624a1283ee22e0dce25396d0f4ed8c9ac865ef97125de339f946e5ce49776fb"
       }
     },
     {
@@ -607,6 +642,11 @@
         "acceptedDraftSha256": "5eb5dfb04b6bed9efe921795773e5809d9b8d39c0a95600c60a2f145051796a5",
         "evidenceArchivePath": "/my-book/never-split-the-difference/proofreading/chapter-5-independent-check.json",
         "evidenceSha256": "e7f283276513947b9cfcc9a94adce9064a0eae978c3af2cd723f912c815455f0"
+      },
+      "readingEdition": {
+        "file": "chapter-5.html",
+        "scope": "complete",
+        "reviewedSha256": "78c31738d00184f9d0c5e8083d725b245c7d372b0a408b47c8ea33ea89fe2dd9"
       }
     },
     {
@@ -702,6 +742,11 @@
         "acceptedDraftSha256": "aad4d3065ff3048e5717c112173b148c33cb941ea8f4d8dde1825473ab0c81ff",
         "evidenceArchivePath": "/my-book/never-split-the-difference/proofreading/chapter-6-independent-check.json",
         "evidenceSha256": "d203919007889881bdd93788257354a8f4e13b1081f0347661f3f2f80be186a9"
+      },
+      "readingEdition": {
+        "file": "chapter-6.html",
+        "scope": "annotated",
+        "reviewedSha256": "aad4d3065ff3048e5717c112173b148c33cb941ea8f4d8dde1825473ab0c81ff"
       }
     },
     {
@@ -804,6 +849,11 @@
         "acceptedDraftSha256": "22b34064dba2c8ed67a2d8f22beb7905df452feafe716762f3effeab9be772c8",
         "evidenceArchivePath": "/my-book/never-split-the-difference/proofreading/chapter-7-independent-check.json",
         "evidenceSha256": "34c1aa919f2860091723b3661bc6337f7918369c595ae860816a6e542206112a"
+      },
+      "readingEdition": {
+        "file": "chapter-7.html",
+        "scope": "annotated",
+        "reviewedSha256": "22b34064dba2c8ed67a2d8f22beb7905df452feafe716762f3effeab9be772c8"
       }
     },
     {
@@ -899,6 +949,11 @@
         "acceptedDraftSha256": "89fa66a64117effa51758a0e1cd51a52ab119dd1ececb7d67f973dcca966e93a",
         "evidenceArchivePath": "/my-book/never-split-the-difference/proofreading/chapter-8-independent-check.json",
         "evidenceSha256": "f45f1c2b14e8f4a5472c3640d4e4bf57e88a6975623bd143b5ce95da5e231d61"
+      },
+      "readingEdition": {
+        "file": "chapter-8.html",
+        "scope": "annotated",
+        "reviewedSha256": "89fa66a64117effa51758a0e1cd51a52ab119dd1ececb7d67f973dcca966e93a"
       }
     },
     {
@@ -964,6 +1019,11 @@
         "priorDraftSha256": "7682633f465c4287828fb16d8ae93a20eae6960622769c263c1eb827ee7afd06",
         "independentReview": true,
         "fullChapterPass": true
+      },
+      "readingEdition": {
+        "file": "chapter-9.html",
+        "scope": "complete",
+        "reviewedSha256": "033c77a5823b2afa9c964d2bf86f351e44cd52a03a9117639444815278286b15"
       }
     },
     {
@@ -1104,6 +1164,11 @@
         "acceptedDraftSha256": "1a14c95315915328b1e2fb0d1927524dcf2be5c92d1677b1a0297c6d2a68fbc7",
         "evidenceArchivePath": "/my-book/never-split-the-difference/proofreading/chapter-10-independent-check.json",
         "evidenceSha256": "53adc33a90a6cc5588e208558b798908b9dc060ee00608b95727dd4d6bbbc008"
+      },
+      "readingEdition": {
+        "file": "chapter-10.html",
+        "scope": "annotated",
+        "reviewedSha256": "1a14c95315915328b1e2fb0d1927524dcf2be5c92d1677b1a0297c6d2a68fbc7"
       }
     },
     {
@@ -1149,6 +1214,11 @@
         "proofSha256": "27dcff42926ee7695e5bd4df6ba1782a7dc820c85689560bdb3189ff3b8094dd",
         "evidencePath": "/my-book/never-split-the-difference/proofreading/acknowledgments-reading-check.json",
         "evidenceSha256": "0da85218967da20ca018b3c75ec0fd8048f66f40bc545eed537348014180acff"
+      },
+      "readingEdition": {
+        "file": "acknowledgments.html",
+        "scope": "complete",
+        "reviewedSha256": "889dfa91939cb446ed857f1abc1680234488925a4793be7546f3fc0d1b61093c"
       }
     },
     {
@@ -1199,6 +1269,11 @@
         "proofSha256": "0b0dc9978012f2cdbf9f2170cbed49f13ee31a94cfe5bc8806feeaec7574a8fc",
         "evidencePath": "/my-book/never-split-the-difference/proofreading/appendix-reading-check.json",
         "evidenceSha256": "ac3bafc8b90375d1b9f980a4b332b39209147e23926e7f54b8cc4bcd65375a71"
+      },
+      "readingEdition": {
+        "file": "appendix.html",
+        "scope": "complete",
+        "reviewedSha256": "6ef010d9d18e0375df50c8178afc4d53e17ed916550e4a71eec440f83da8fbe9"
       }
     },
     {
@@ -1304,6 +1379,11 @@
         "acceptedDraftSha256": "e24023c5018cd2963586c1d4e6aa82c516abcb0064920b9328317f1a23d531ac",
         "evidenceArchivePath": "/my-book/never-split-the-difference/proofreading/notes-independent-check.json",
         "evidenceSha256": "da24e82d9cfa08b03a2a7b6cd29ef646bfc429eb850e562835f44d0b8aba7fd6"
+      },
+      "readingEdition": {
+        "file": "endnotes.html",
+        "scope": "complete",
+        "reviewedSha256": "2427eb4f403051feb79ef8fbc5fc84f174ae002788fd0259fe328164db508533"
       }
     },
     {
@@ -1369,6 +1449,11 @@
         "acceptedDraftSha256": "aba87ee8c9963b5e5770ad2078605e2dec412458bb1e280c81537f6819200857",
         "evidenceArchivePath": "/my-book/never-split-the-difference/proofreading/index-independent-check.json",
         "evidenceSha256": "6293c2dcc3e1733d11273db023ee865dc1b44d26ecf97613da5037906c69c524"
+      },
+      "readingEdition": {
+        "file": "subject-index.html",
+        "scope": "complete",
+        "reviewedSha256": "918c017dd5206abcf90e582da8f04732915280f1d725506f3d08195e08603329"
       }
     },
     {
@@ -1427,6 +1512,11 @@
         "acceptedDraftSha256": "22ebe88f9098927972dad98f1b58455b92f195b460ffefba72b07239991131e0",
         "evidenceArchivePath": "/my-book/never-split-the-difference/proofreading/about-the-authors-independent-check.json",
         "evidenceSha256": "7030e420c72881a97a3e75be36dbfa9cda0a9d0e410a89fe8239d89dbe5b7838"
+      },
+      "readingEdition": {
+        "file": "about-the-authors.html",
+        "scope": "complete",
+        "reviewedSha256": "da8e059a395e81d3586fb42e3c35a3fd83a0b85d0c8a87a0f40aed18edeb2599"
       }
     },
     {
@@ -1487,6 +1577,11 @@
         "acceptedDraftSha256": "4f79cd6a544744902ea0e6030736c24b060037242d1208c5f3a9b94ebb671072",
         "evidenceArchivePath": "/my-book/never-split-the-difference/proofreading/publisher-ad-independent-check.json",
         "evidenceSha256": "a538f1493377cc9063a40c782ea29994fa665a65babb4f9b1b9bacdbde093f96"
+      },
+      "readingEdition": {
+        "file": "publisher-ad.html",
+        "scope": "complete",
+        "reviewedSha256": "162860120d2439d556616c91095ec863b5bb25997a51580b8c3b01e37b5dfba7"
       }
     },
     {
@@ -1544,6 +1639,11 @@
         "acceptedDraftSha256": "0ec7d76baec628c4a8019dd0fd30446d1df798ef6edaaa34495a93b58b39f282",
         "evidenceArchivePath": "/my-book/never-split-the-difference/proofreading/credits-independent-check.json",
         "evidenceSha256": "aa60751ad5aa26a891f42d1257efce6aa31f36fa388e03787d3830448b24ff1e"
+      },
+      "readingEdition": {
+        "file": "credits.html",
+        "scope": "complete",
+        "reviewedSha256": "aeb4260fbbf2a226c80fd9759a29065a03f416b5263364f757a1aaa1bd9aaa44"
       }
     },
     {
@@ -1601,6 +1701,11 @@
         "acceptedDraftSha256": "44f0ffe3017f6d0b3630c45a9ae0399ee4a868c4eea2a55913bd6cfc977bcaea",
         "evidenceArchivePath": "/my-book/never-split-the-difference/proofreading/copyright-independent-check.json",
         "evidenceSha256": "f4ca349eb21223eec2945d1783ab80ea6451d012e5bc2a45c6344a685097810d"
+      },
+      "readingEdition": {
+        "file": "copyright.html",
+        "scope": "complete",
+        "reviewedSha256": "cfe5ed70bb9bd164c12d8542be30e4ac826fdba6273e0ec4e7264f6807677d2a"
       }
     },
     {
@@ -1658,6 +1763,11 @@
         "acceptedDraftSha256": "1d4f6607e12d397c3d74899384e63eb9b9759056399569d10579bd9ad12a3042",
         "evidenceArchivePath": "/my-book/never-split-the-difference/proofreading/about-the-publisher-independent-check.json",
         "evidenceSha256": "641e25eea451a9b7614c255b3e9c4bf44cb0127cb7f209a4a35dde64d6c69258"
+      },
+      "readingEdition": {
+        "file": "about-the-publisher.html",
+        "scope": "complete",
+        "reviewedSha256": "39dad3e71cda27dd8e14b64cf4ac550816f0336d312b65a7a909bd164905ea06"
       }
     }
   ],
@@ -1674,7 +1784,7 @@
     "annotatedScopeReviewedCount": 6,
     "independentReviewDecisionsCount": 22
   },
-  "publicRights": "not_verified",
+  "publicRights": "user_confirmed_chinese_translation_only",
   "structureAudit": {
     "date": "2026-12-12",
     "status": "passed",
@@ -1770,5 +1880,25 @@
     "evidenceSha256": "4c2c12e2bacf3b03af11f3a1343a1bc9d5d495db65ac612a1c05cd0c0717ead8",
     "fullBookCompleteTranslationApproved": false,
     "sitePublished": false
+  },
+  "readingEdition": {
+    "date": "2026-12-12",
+    "scope": "annotated",
+    "chapters": 10,
+    "otherEntries": 12,
+    "abridgedChapters": [
+      1,
+      2,
+      6,
+      7,
+      8,
+      10
+    ],
+    "markedOmissions": 14,
+    "userConfirmedPublicDistribution": true,
+    "originalImagesIncluded": false,
+    "sourceEpubIncluded": false,
+    "catalogue": "index.html",
+    "pagesUrl": "https://yangw0223.github.io/my-book/never-split-the-difference/"
   }
 }

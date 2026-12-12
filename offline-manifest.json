@@ -1,29 +1,29 @@
 {
   "schema": 1,
-  "version": "bcd97003707f84ad4a46",
+  "version": "f03b5008744bd7df1396",
   "shell": [
     {
       "path": "index.html",
-      "bytes": 2320726,
-      "sha256": "b3da80ad75637aa710b1eac8d9a7d246ed3593dcc478b6b560e97f8f1762cbcf",
+      "bytes": 2333649,
+      "sha256": "355d40df5d049728479de225d1d686c9dc7e09540d55fcccf6c0b6c203e95038",
       "type": "html"
     },
     {
       "path": "learn.html",
-      "bytes": 1735095,
-      "sha256": "fe69403a3f1aa41e5dbfdfb3930245ec2b6360dfde9ffe8fcf25a2e14609a50e",
+      "bytes": 1748344,
+      "sha256": "e9bac98fd3ec2bb0d79f0e5688aa570c627303d94379a3b4b8b1e30e138a09d1",
       "type": "html"
     },
     {
       "path": "notes.html",
-      "bytes": 1735083,
-      "sha256": "21eb9721c674ca5db620161fc12cfbc4277f6d4b95d4a781e5a2d575e51db2fc",
+      "bytes": 1748325,
+      "sha256": "fa55844ef122a6143a403319216c33a5b23c6d5b072811e035620fa07e8bfa70",
       "type": "html"
     },
     {
       "path": "offline.html",
-      "bytes": 1658711,
-      "sha256": "35caf988b0a8d09f474af59cf87173b218a6c3489bc19e256c3cabc709270566",
+      "bytes": 1659223,
+      "sha256": "01c91050c711c4cca7a3cf496ef63d21560aeb4d69d3c980af1eaf168a8c86c0",
       "type": "html"
     },
     {
@@ -1640,6 +1640,292 @@
           "path": "influence/title-page.html",
           "bytes": 462184,
           "sha256": "458789ecf3a27e26ba23149142ea80c7eb6b217e1223095b24b5b87562b476cc",
+          "type": "html"
+        },
+        {
+          "path": "shared/offline/offline-client.js",
+          "bytes": 18377,
+          "sha256": "b5b224d8ea90d54f85b3149ec048f30e7515a38fc66196dfe8a0069c3ad29b53",
+          "type": "script"
+        },
+        {
+          "path": "shared/reader/reader-navigation.css",
+          "bytes": 105897,
+          "sha256": "ce3e9a381e22f6984738b3ce1783b763a6839f4b0e21a222253b66410e764b1a",
+          "type": "css"
+        },
+        {
+          "path": "shared/reader/reader-navigation.js",
+          "bytes": 65500,
+          "sha256": "97817cf08461484a841fefc846f9d873078875e40a205255834dcb954060fe36",
+          "type": "script"
+        },
+        {
+          "path": "shared/reader/reader-notes.css",
+          "bytes": 9017,
+          "sha256": "b4f520ee5c54186f75561c3cb0ead6fecd3a353db039b9d29d8bd562cade12db",
+          "type": "css"
+        },
+        {
+          "path": "shared/reader/reader-notes.js",
+          "bytes": 28944,
+          "sha256": "86c0a0b887eab8a73b8a46da1f467cf7969831f9be877f4b79df521a66de654d",
+          "type": "script"
+        },
+        {
+          "path": "shared/reader/reader-practice.css",
+          "bytes": 7520,
+          "sha256": "b69857c1f6307ee37b148cad868fac217269c5764ec34640c486065b0b520581",
+          "type": "css"
+        },
+        {
+          "path": "shared/reader/reader-practice.js",
+          "bytes": 25914,
+          "sha256": "c3a9469f180111d2bab59031395ae1ed84fe3e011c1f370c95d50eb633c4532c",
+          "type": "script"
+        },
+        {
+          "path": "shared/reader/reader-review.css",
+          "bytes": 9973,
+          "sha256": "2a793780d17f3c4abd3700da4832009f799aa948f6c1638ec3d22fba31a8eac2",
+          "type": "css"
+        },
+        {
+          "path": "shared/reader/reader-review.js",
+          "bytes": 30778,
+          "sha256": "dbc8eddd319b46ad5384ad48a26ce0260372a3cb1ab837f6c055c86093b095ff",
+          "type": "script"
+        },
+        {
+          "path": "shared/reader/reader-search.css",
+          "bytes": 4439,
+          "sha256": "72b096256082e882758423c085657aee191622846dea2885c6c5227e817fa4b1",
+          "type": "css"
+        },
+        {
+          "path": "shared/reader/reader-search.js",
+          "bytes": 18531,
+          "sha256": "44de17ab4b80f4b41f0d41506348dea8620ccbaf51c173f8b2c7103d9c11fa93",
+          "type": "script"
+        },
+        {
+          "path": "shared/reader/reader-store.js",
+          "bytes": 28842,
+          "sha256": "ecbf9470979a002012d55fe0297f4eb929e3b93679f2d2a4655e80a2c9ffdf88",
+          "type": "script"
+        },
+        {
+          "path": "shared/reader/reader-study-store.js",
+          "bytes": 21520,
+          "sha256": "ea75693ed61bb97ae01073b9106a6dc18377839d06b7b36ecbb0f6f6dd8042b0",
+          "type": "script"
+        },
+        {
+          "path": "shared/reader/reader-theme.js",
+          "bytes": 783,
+          "sha256": "f7652e7cb5fab1c7f0e079a461d30310b63b0dfbb957ab64a9385946319467b2",
+          "type": "script"
+        },
+        {
+          "path": "shared/ui/site.css",
+          "bytes": 9585,
+          "sha256": "1090b5fb2ac39a0d40a1e5fa343afee72bdfe63fac84a36cffe258c958eba0a9",
+          "type": "css"
+        },
+        {
+          "path": "shared/ui/site.js",
+          "bytes": 721,
+          "sha256": "f643d90f4e59365d5d10a6679ad9d56f72692b0dd10923f85a333fea76a15ab6",
+          "type": "script"
+        }
+      ]
+    },
+    {
+      "id": "never-split-the-difference",
+      "title": "掌控谈话",
+      "directory": "never-split-the-difference",
+      "version": "43c2afc2221137f1ea49",
+      "pageCount": 29,
+      "bytes": 3977921,
+      "files": [
+        {
+          "path": "never-split-the-difference/about-the-authors.html",
+          "bytes": 74053,
+          "sha256": "c1572f9fa559268097f5a2c1cadf979e4fc330baa1a9172284eb636dff623989",
+          "type": "html"
+        },
+        {
+          "path": "never-split-the-difference/about-the-publisher.html",
+          "bytes": 75304,
+          "sha256": "8aa3fa9c6fac65115305a7d5bf3012556b1e222e33625ddf40ef9765eda3513a",
+          "type": "html"
+        },
+        {
+          "path": "never-split-the-difference/acknowledgments.html",
+          "bytes": 79133,
+          "sha256": "e0e9fccb79a4de54fd95061b2ddf957f8ebf4c209362d6b3acef0be99cdc3b9f",
+          "type": "html"
+        },
+        {
+          "path": "never-split-the-difference/appendix.html",
+          "bytes": 88012,
+          "sha256": "2cc34a9b258aeefb3fd5b57b8843ef2c18e57a06cedb53d91cff8bd1e3bc61d2",
+          "type": "html"
+        },
+        {
+          "path": "never-split-the-difference/assets/reading.css",
+          "bytes": 1746,
+          "sha256": "ff53b6f5fa012974e815ebe5c0fe2520dc3e3fe91806c6afe8c40c20bfbb6828",
+          "type": "css"
+        },
+        {
+          "path": "never-split-the-difference/bookmarks.html",
+          "bytes": 80035,
+          "sha256": "a2b08d4200922678f1b46ffed65090902abc0a5579f65cc14905cf0eea236589",
+          "type": "html"
+        },
+        {
+          "path": "never-split-the-difference/chapter-1.html",
+          "bytes": 119885,
+          "sha256": "ab69e5ef4ff1b1d5e41ddada3ab4e20554db9fc84beda4cdd2833320f9acd78d",
+          "type": "html"
+        },
+        {
+          "path": "never-split-the-difference/chapter-10.html",
+          "bytes": 141702,
+          "sha256": "6f169c1e187f5df1885c3285161804cfd66dcdd7a3ec1bb87eaf4b0c2ab185cd",
+          "type": "html"
+        },
+        {
+          "path": "never-split-the-difference/chapter-2.html",
+          "bytes": 125428,
+          "sha256": "4005268367c4997a6cc6683e4f2474dd8833f239d3176bddfd97fa98c1396e2b",
+          "type": "html"
+        },
+        {
+          "path": "never-split-the-difference/chapter-3.html",
+          "bytes": 127214,
+          "sha256": "3385a6c299d4aff55a7c6c700cadc1ff4d9baf965cbd0e7eb96a0f75d0d3295a",
+          "type": "html"
+        },
+        {
+          "path": "never-split-the-difference/chapter-4.html",
+          "bytes": 120374,
+          "sha256": "7cde6d297ef74c4cd2d82a6d47c57f773e197410ee970405862c1a9186bc77b9",
+          "type": "html"
+        },
+        {
+          "path": "never-split-the-difference/chapter-5.html",
+          "bytes": 107610,
+          "sha256": "2725838c3001f07be3b889adac97a63d12bee33d40714a808eb8c7ac1092e27d",
+          "type": "html"
+        },
+        {
+          "path": "never-split-the-difference/chapter-6.html",
+          "bytes": 130074,
+          "sha256": "752f2e43961d3d0cde5c1f70808e15c7ff0d981e4d63b2faad5375d2702bac21",
+          "type": "html"
+        },
+        {
+          "path": "never-split-the-difference/chapter-7.html",
+          "bytes": 116312,
+          "sha256": "1a359b3647d4b5db2425fb63a345a9a7695b0e95b65e99d4f88a795ee67d7539",
+          "type": "html"
+        },
+        {
+          "path": "never-split-the-difference/chapter-8.html",
+          "bytes": 124997,
+          "sha256": "98779de3c8fd1f4efc041b1cbd6677ab24c83f74c78a3e1fea8b58dac7667549",
+          "type": "html"
+        },
+        {
+          "path": "never-split-the-difference/chapter-9.html",
+          "bytes": 125337,
+          "sha256": "193bb31754e95c2ebfe8d99621bf612da2492d84f70b5792d7a4d4a48afa896b",
+          "type": "html"
+        },
+        {
+          "path": "never-split-the-difference/contents.html",
+          "bytes": 106147,
+          "sha256": "c02a90425bdbbcda42754aa84b040ee9a179617c0cabd5df99f04479af2215ff",
+          "type": "html"
+        },
+        {
+          "path": "never-split-the-difference/copyright.html",
+          "bytes": 74039,
+          "sha256": "1ee0046cb7d16a838892897af329219ba38a400bc2907e644addd00470600c54",
+          "type": "html"
+        },
+        {
+          "path": "never-split-the-difference/credits.html",
+          "bytes": 73076,
+          "sha256": "10c7d06212e180b6855805ecfe2f3ae3552da46669b2aa7eed45a654fd275cee",
+          "type": "html"
+        },
+        {
+          "path": "never-split-the-difference/dedication.html",
+          "bytes": 73200,
+          "sha256": "7fe5b07f417a1affe2f31c4981c52625f9e09615721f3dc74cac76dd703ef5c8",
+          "type": "html"
+        },
+        {
+          "path": "never-split-the-difference/endnotes.html",
+          "bytes": 83748,
+          "sha256": "5e4ac11aafa029da7d5e43774bf20f8bb18897f3823f54665da2e1e066434796",
+          "type": "html"
+        },
+        {
+          "path": "never-split-the-difference/front-matter.html",
+          "bytes": 73886,
+          "sha256": "2c383ddd3c3f68e5c04aad3c58e438655f70fbd3f0311a191d6cf6a33ae3b680",
+          "type": "html"
+        },
+        {
+          "path": "never-split-the-difference/index.html",
+          "bytes": 85792,
+          "sha256": "7175ff2dcc0c411cc708fc43b124d4fafc3e9fc2347f868b7b6cb00906b1843a",
+          "type": "html"
+        },
+        {
+          "path": "never-split-the-difference/notes.html",
+          "bytes": 77790,
+          "sha256": "f8d622904e02b6597224f62e1f619e1126546fff061bb27227dcbe9432a16e97",
+          "type": "html"
+        },
+        {
+          "path": "never-split-the-difference/practice.html",
+          "bytes": 77820,
+          "sha256": "d3950093ecf9bda7167e736f7efc5534482532049761ac405ca2d9fbf00eee9c",
+          "type": "html"
+        },
+        {
+          "path": "never-split-the-difference/publisher-ad.html",
+          "bytes": 73259,
+          "sha256": "cfca92dde78008fe9b47ee8dace6f9f8eb411118a4612f308eb406c49a62a8ea",
+          "type": "html"
+        },
+        {
+          "path": "never-split-the-difference/reading-data.html",
+          "bytes": 80761,
+          "sha256": "4dea112b30179bab84949d057d81e9561e15af93d3c1404ae7ff708055bf3dc4",
+          "type": "html"
+        },
+        {
+          "path": "never-split-the-difference/review.html",
+          "bytes": 77829,
+          "sha256": "910ca035720e4a5e71352ceab6fd36ca8db965abec2f7eb6d9be0d836b885dbd",
+          "type": "html"
+        },
+        {
+          "path": "never-split-the-difference/search.html",
+          "bytes": 794443,
+          "sha256": "26ecadc52ec1df27372061e0a86b1b622e88478d05ca533e831a73c0a87a0f53",
+          "type": "html"
+        },
+        {
+          "path": "never-split-the-difference/subject-index.html",
+          "bytes": 202574,
+          "sha256": "d378ccab5af7f81bc1b19239a8d778eeac2da10138ce4359c6cf4ad942e6f4ee",
           "type": "html"
         },
         {

@@ -2,7 +2,7 @@
 
 ## 1. 来源与版本
 
-书籍 ID：`never-split-the-difference`；英文名 Never Split the Difference: Negotiating As If Your Life Depended On It；Chris Voss · Tahl Raz，HarperCollins 2016。原件 `Never-Split-the-Difference-2016-English.epub`，506,787字节，SHA-256 `84a69519add24bc910a7489056353244fc379218a386a93a1296cdc27cf74871`。原件已归档私人 Library `/my-book/never-split-the-difference/original/Never-Split-the-Difference-2016-English.epub`；公开仓库无二进制，版权许可待核验。详见 [original/source-manifest.json](original/source-manifest.json)。EPUB ZIP 检查通过，OPF 30项资源，spine 24项（均顺序可读），目录 toc.ncx。正文10章、约74,120英文词（按空白分词估算，不作验收指标）。
+书籍 ID：`never-split-the-difference`；英文名 Never Split the Difference: Negotiating As If Your Life Depended On It；Chris Voss · Tahl Raz，HarperCollins 2016。原件 `Never-Split-the-Difference-2016-English.epub`，506,787字节，SHA-256 `84a69519add24bc910a7489056353244fc379218a386a93a1296cdc27cf74871`。原件已归档私人 Library `/my-book/never-split-the-difference/original/Never-Split-the-Difference-2016-English.epub`；英文原件与图像不公开。中文译文的公开传播授权已由用户确认。详见 [original/source-manifest.json](original/source-manifest.json)。EPUB ZIP 检查通过，OPF 30项资源，spine 24项（均顺序可读），目录 toc.ncx。正文10章、约74,120英文词（按空白分词估算，不作验收指标）。
 
 ## 2. 全书范围与来源映射
 
@@ -312,3 +312,7 @@ G0：核对实际源件、结构、每章源块与尾注归属；先完成书前
 - 2026-12-12 copyright，三遍自检完成，待独审。定向复核记录见 [`copyright`](proofreading/copyright.md)。
 
 - 2026-12-12 about-the-publisher，三遍自检完成，待独审。定向复核记录见 [`about-the-publisher`](proofreading/about-the-publisher.md)。
+
+## 2026-12-12 节略阅读版
+
+按用户要求将已公开的独立阅读站同步到 GitHub Pages。10 章及 12 篇相关材料沿用已核对的 3,206 个内容块，保留 14 处删节标记。全译验收与带删节版本的审校结论分开记录。各篇映射见[内容清单](./content-manifest.json)，发布验证见[验收记录](./todo/99-final-review.md)。
