@@ -228,7 +228,7 @@
       "kind": "chapter",
       "title": "DON’T FEEL THEIR PAIN, LABEL IT",
       "titleZhWorking": "不必感同身受，识别并说出情绪",
-      "status": "not_started",
+      "status": "draft",
       "epubResources": [
         "text/part0005.html"
       ],
@@ -256,9 +256,20 @@
       "translationPath": "translations/chapter-3.json",
       "proofreadingPath": "proofreading/chapter-3.md",
       "todoPath": "todo/chapter-3.md",
-      "translatorSelfReviewStatus": "not_started",
+      "translatorSelfReviewStatus": "in_progress",
       "independentReviewStatus": "not_started",
-      "noteCount": 2
+      "noteCount": 2,
+      "draftStatus": "complete_initial_draft",
+      "sourceBlockCount": 205,
+      "translatedBlockCount": 205,
+      "partialBlockCount": 0,
+      "notesTranslatedCount": 2,
+      "sourceFileSha256": "6c6dbd780cafcf5d7c39089ba1f49ba74f8ac3d1a31903740368e89dd1b5727b",
+      "draftFileSha256": "7eaf0b9bf7542beb65f00c8f1c4552caf1cd92d4bdac12a454534683d289c207",
+      "storage": "private_library",
+      "sourceArchivePath": "/my-book/never-split-the-difference/sources/chapter-3.json",
+      "draftArchivePath": "/my-book/never-split-the-difference/drafts/chapter-3.json",
+      "reviewArchivePath": "/my-book/never-split-the-difference/proofreading/chapter-3.md"
     },
     {
       "id": "chapter-4",
@@ -787,7 +798,7 @@
     "estimatedMainChapterWords": 74120,
     "sourceSpineItems": 24,
     "plannedEntries": 22,
-    "draftCount": 3,
+    "draftCount": 4,
     "independentReviewedCount": 0,
     "publishedCount": 0,
     "partialDraftCount": 2
