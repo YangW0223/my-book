@@ -637,11 +637,27 @@
       "partialBlockCount": 1,
       "notesTranslatedCount": 2,
       "sourceFileSha256": "8ffde78e1b06db576839346cfc719d87ef6820077a1c707b7cf69eb357544fca",
-      "draftFileSha256": "13c3bacbd5f4d8633ab23efb05b4105dc641b3b9dc44628a0d52f88f0d1c48b0",
+      "draftFileSha256": "21d3930fda63777966592d6095acbf96891d47e5905f569a2eb3ac30e2e394a4",
       "storage": "private_library",
       "sourceArchivePath": "/my-book/never-split-the-difference/sources/chapter-8.json",
       "draftArchivePath": "/my-book/never-split-the-difference/drafts/chapter-8.json",
-      "reviewArchivePath": "/my-book/never-split-the-difference/proofreading/chapter-8.md"
+      "reviewArchivePath": "/my-book/never-split-the-difference/proofreading/chapter-8.md",
+      "selfReview": {
+        "date": "2026-12-12",
+        "stage": "ordinary_blocks_three_pass_review",
+        "ordinaryBlockCoverage": 213,
+        "partialContextBlocks": 1,
+        "noteCoverage": 2,
+        "revisedTextBlocks": 94,
+        "restoredBlocks": [],
+        "issueCounts": {
+          "P1": 17,
+          "P2": 77
+        },
+        "priorDraftSha256": "13c3bacbd5f4d8633ab23efb05b4105dc641b3b9dc44628a0d52f88f0d1c48b0",
+        "independentReview": false,
+        "fullChapterPass": false
+      }
     },
     {
       "id": "chapter-9",
@@ -1127,10 +1143,10 @@
     "independentReviewPassed": false,
     "publicationVerified": false,
     "latestTargetedCheck": {
-      "entryId": "chapter-7",
-      "scope": "chapter_7_only; prior whole-book snapshot retained",
-      "privateEvidencePath": "/my-book/never-split-the-difference/proofreading/chapter-7-check.json",
-      "sha256": "7f571daf2f4c4faf36efac14dd6e3dbcb644a02e87cdabad042b030c8fb41d01",
+      "entryId": "chapter-8",
+      "scope": "chapter_8_only; prior whole-book snapshot retained",
+      "privateEvidencePath": "/my-book/never-split-the-difference/proofreading/chapter-8-check.json",
+      "sha256": "3174d1f3707a67784e09962a7a87a0f975e2d67468f5818aff6308851d584bfd",
       "sourceDraftHashPairMatched": true
     }
   }

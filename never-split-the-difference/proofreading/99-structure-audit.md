@@ -21,3 +21,5 @@
 - 2026-12-12 第6章修订后定向结构复验，208/208个来源块与4/4条原注验证通过。新草稿 SHA-256 `93ffac0bab818a9cd5ba87c8818c4eb6d7c79ea98e81711b8bb2b9cad98f11ca`。定向核验证据 `/my-book/never-split-the-difference/proofreading/chapter-6-check.json`，SHA-256 `62310c968e7caa1f3e02659e224ec841a3565cce944d4cc3c2f39648bb0b2a23`。全书结构核验快照保留。
 
 - 2026-12-12 第7章修订后定向结构复验，163/163个来源块与2/2条原注验证通过。新草稿 SHA-256 `4a8e6ef08037c7ec4fd0827a8ff8b1e21f92df62b1735398c8f6004ce8989d28`。定向核验证据 `/my-book/never-split-the-difference/proofreading/chapter-7-check.json`，SHA-256 `7f571daf2f4c4faf36efac14dd6e3dbcb644a02e87cdabad042b030c8fb41d01`。全书结构核验快照保留。
+
+- 2026-12-12 第8章修订后定向结构复验，214/214个来源块与2/2条原注验证通过。新草稿 SHA-256 `21d3930fda63777966592d6095acbf96891d47e5905f569a2eb3ac30e2e394a4`。定向核验证据 `/my-book/never-split-the-difference/proofreading/chapter-8-check.json`，SHA-256 `3174d1f3707a67784e09962a7a87a0f975e2d67468f5818aff6308851d584bfd`。全书结构核验快照保留。
