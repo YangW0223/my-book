@@ -120,7 +120,12 @@
         "draftSha256": "5db37733110402e0372cd60e78dc715fab9c8cae80e45a7e52be96621db35981"
       },
       "proofStatus": "private_proof_checked",
-      "proofReport": "proofreading/independent-acceptance.md"
+      "proofReport": "proofreading/independent-acceptance.md",
+      "privateFormalVerification": {
+        "version": "1.0.0",
+        "status": "verified",
+        "evidence": "proofreading/private-edition-v1.0.0.md"
+      }
     },
     {
       "id": "C1-04",
@@ -147,7 +152,12 @@
         "draftSha256": "5db37733110402e0372cd60e78dc715fab9c8cae80e45a7e52be96621db35981"
       },
       "proofStatus": "private_proof_checked",
-      "proofReport": "proofreading/independent-acceptance.md"
+      "proofReport": "proofreading/independent-acceptance.md",
+      "privateFormalVerification": {
+        "version": "1.0.0",
+        "status": "verified",
+        "evidence": "proofreading/private-edition-v1.0.0.md"
+      }
     },
     {
       "id": "C1-05",
@@ -174,7 +184,12 @@
         "draftSha256": "5db37733110402e0372cd60e78dc715fab9c8cae80e45a7e52be96621db35981"
       },
       "proofStatus": "private_proof_checked",
-      "proofReport": "proofreading/independent-acceptance.md"
+      "proofReport": "proofreading/independent-acceptance.md",
+      "privateFormalVerification": {
+        "version": "1.0.0",
+        "status": "verified",
+        "evidence": "proofreading/private-edition-v1.0.0.md"
+      }
     },
     {
       "id": "C1-06",
@@ -376,7 +391,12 @@
         "draftSha256": "e81d1c4b05689ab18ec15be448d442ff9483d746ca696d3e62007a0ff8ed6d35"
       },
       "proofStatus": "private_proof_checked",
-      "proofReport": "proofreading/independent-acceptance.md"
+      "proofReport": "proofreading/independent-acceptance.md",
+      "privateFormalVerification": {
+        "version": "1.0.0",
+        "status": "verified",
+        "evidence": "proofreading/private-edition-v1.0.0.md"
+      }
     },
     {
       "id": "C3-03",
@@ -403,7 +423,12 @@
         "draftSha256": "e81d1c4b05689ab18ec15be448d442ff9483d746ca696d3e62007a0ff8ed6d35"
       },
       "proofStatus": "private_proof_checked",
-      "proofReport": "proofreading/independent-acceptance.md"
+      "proofReport": "proofreading/independent-acceptance.md",
+      "privateFormalVerification": {
+        "version": "1.0.0",
+        "status": "verified",
+        "evidence": "proofreading/private-edition-v1.0.0.md"
+      }
     },
     {
       "id": "C3-04",
@@ -480,7 +505,12 @@
         "draftSha256": "d8aed75374155b5b70042e2b3bf44941668e7d2c1db654406804e8e214806b1c"
       },
       "proofStatus": "private_proof_checked",
-      "proofReport": "proofreading/independent-acceptance.md"
+      "proofReport": "proofreading/independent-acceptance.md",
+      "privateFormalVerification": {
+        "version": "1.0.0",
+        "status": "verified",
+        "evidence": "proofreading/private-edition-v1.0.0.md"
+      }
     },
     {
       "id": "C4-02",
@@ -682,7 +712,12 @@
         "draftSha256": "13fe4a973afbec327f00636cbcdff3fb52a6f48e366fde8b85304460c8de1ec0"
       },
       "proofStatus": "private_proof_checked",
-      "proofReport": "proofreading/independent-acceptance.md"
+      "proofReport": "proofreading/independent-acceptance.md",
+      "privateFormalVerification": {
+        "version": "1.0.0",
+        "status": "verified",
+        "evidence": "proofreading/private-edition-v1.0.0.md"
+      }
     },
     {
       "id": "C5-03",
@@ -709,7 +744,12 @@
         "draftSha256": "13fe4a973afbec327f00636cbcdff3fb52a6f48e366fde8b85304460c8de1ec0"
       },
       "proofStatus": "private_proof_checked",
-      "proofReport": "proofreading/independent-acceptance.md"
+      "proofReport": "proofreading/independent-acceptance.md",
+      "privateFormalVerification": {
+        "version": "1.0.0",
+        "status": "verified",
+        "evidence": "proofreading/private-edition-v1.0.0.md"
+      }
     },
     {
       "id": "C5-04",
@@ -761,7 +801,12 @@
         "draftSha256": "13fe4a973afbec327f00636cbcdff3fb52a6f48e366fde8b85304460c8de1ec0"
       },
       "proofStatus": "private_proof_checked",
-      "proofReport": "proofreading/independent-acceptance.md"
+      "proofReport": "proofreading/independent-acceptance.md",
+      "privateFormalVerification": {
+        "version": "1.0.0",
+        "status": "verified",
+        "evidence": "proofreading/private-edition-v1.0.0.md"
+      }
     },
     {
       "id": "C5-06",
@@ -1113,7 +1158,12 @@
         "draftSha256": "25dab81c452b9fadf59c15fa29ac9dfb2b766578c480fef945b8f38881b9317b"
       },
       "proofStatus": "private_proof_checked",
-      "proofReport": "proofreading/independent-acceptance.md"
+      "proofReport": "proofreading/independent-acceptance.md",
+      "privateFormalVerification": {
+        "version": "1.0.0",
+        "status": "verified",
+        "evidence": "proofreading/private-edition-v1.0.0.md"
+      }
     },
     {
       "id": "C7-03",
@@ -1340,7 +1390,12 @@
         "draftSha256": "13419821c810b0396c76e2c99956fde89081f50e24017ecc5d74c7a1ba50bd5f"
       },
       "proofStatus": "private_proof_checked",
-      "proofReport": "proofreading/independent-acceptance.md"
+      "proofReport": "proofreading/independent-acceptance.md",
+      "privateFormalVerification": {
+        "version": "1.0.0",
+        "status": "verified",
+        "evidence": "proofreading/private-edition-v1.0.0.md"
+      }
     },
     {
       "id": "C8-05",
@@ -1617,7 +1672,12 @@
         "draftSha256": "dbd980c313196b0a9635228315647c7cce240ad4b8ccabc76735b8923e156c32"
       },
       "proofStatus": "private_proof_checked",
-      "proofReport": "proofreading/independent-acceptance.md"
+      "proofReport": "proofreading/independent-acceptance.md",
+      "privateFormalVerification": {
+        "version": "1.0.0",
+        "status": "verified",
+        "evidence": "proofreading/private-edition-v1.0.0.md"
+      }
     },
     {
       "id": "C9-03",
@@ -1719,7 +1779,12 @@
         "draftSha256": "dbd980c313196b0a9635228315647c7cce240ad4b8ccabc76735b8923e156c32"
       },
       "proofStatus": "private_proof_checked",
-      "proofReport": "proofreading/independent-acceptance.md"
+      "proofReport": "proofreading/independent-acceptance.md",
+      "privateFormalVerification": {
+        "version": "1.0.0",
+        "status": "verified",
+        "evidence": "proofreading/private-edition-v1.0.0.md"
+      }
     },
     {
       "id": "C9-07",
@@ -1746,7 +1811,12 @@
         "draftSha256": "dbd980c313196b0a9635228315647c7cce240ad4b8ccabc76735b8923e156c32"
       },
       "proofStatus": "private_proof_checked",
-      "proofReport": "proofreading/independent-acceptance.md"
+      "proofReport": "proofreading/independent-acceptance.md",
+      "privateFormalVerification": {
+        "version": "1.0.0",
+        "status": "verified",
+        "evidence": "proofreading/private-edition-v1.0.0.md"
+      }
     },
     {
       "id": "C9-08",
@@ -1973,7 +2043,12 @@
         "draftSha256": "85d048a92a1220c145f3589666c8e44ddd7a4ca4280c6f22dc003a6f8a304b44"
       },
       "proofStatus": "private_proof_checked",
-      "proofReport": "proofreading/independent-acceptance.md"
+      "proofReport": "proofreading/independent-acceptance.md",
+      "privateFormalVerification": {
+        "version": "1.0.0",
+        "status": "verified",
+        "evidence": "proofreading/private-edition-v1.0.0.md"
+      }
     },
     {
       "id": "C10-03",
@@ -2326,7 +2401,12 @@
         "draftSha256": "0f16df7a57c9effabc8c01b96f3b6cea3e442b5213a33bb1da6a93d67c27d506"
       },
       "proofStatus": "private_proof_checked",
-      "proofReport": "proofreading/independent-acceptance.md"
+      "proofReport": "proofreading/independent-acceptance.md",
+      "privateFormalVerification": {
+        "version": "1.0.0",
+        "status": "verified",
+        "evidence": "proofreading/private-edition-v1.0.0.md"
+      }
     },
     {
       "id": "C11-04",
@@ -3060,7 +3140,12 @@
         "draftSha256": "99354d8d0b15f662aa1163e7d5297628ed90a6a9c7e2077efd82e46c84ed97ef"
       },
       "proofStatus": "private_proof_checked",
-      "proofReport": "proofreading/independent-acceptance.md"
+      "proofReport": "proofreading/independent-acceptance.md",
+      "privateFormalVerification": {
+        "version": "1.0.0",
+        "status": "verified",
+        "evidence": "proofreading/private-edition-v1.0.0.md"
+      }
     },
     {
       "id": "C13-11",
@@ -3087,7 +3172,12 @@
         "draftSha256": "99354d8d0b15f662aa1163e7d5297628ed90a6a9c7e2077efd82e46c84ed97ef"
       },
       "proofStatus": "private_proof_checked",
-      "proofReport": "proofreading/independent-acceptance.md"
+      "proofReport": "proofreading/independent-acceptance.md",
+      "privateFormalVerification": {
+        "version": "1.0.0",
+        "status": "verified",
+        "evidence": "proofreading/private-edition-v1.0.0.md"
+      }
     },
     {
       "id": "C13-12",
@@ -3139,7 +3229,12 @@
         "draftSha256": "99354d8d0b15f662aa1163e7d5297628ed90a6a9c7e2077efd82e46c84ed97ef"
       },
       "proofStatus": "private_proof_checked",
-      "proofReport": "proofreading/independent-acceptance.md"
+      "proofReport": "proofreading/independent-acceptance.md",
+      "privateFormalVerification": {
+        "version": "1.0.0",
+        "status": "verified",
+        "evidence": "proofreading/private-edition-v1.0.0.md"
+      }
     },
     {
       "id": "INDEX-01",
@@ -3316,7 +3411,12 @@
         "draftSha256": "7759464c8b76fe5fcc3261620bc50ded40231ab772905ac25562b3dcdd7f3cd3"
       },
       "proofStatus": "private_proof_checked",
-      "proofReport": "proofreading/independent-acceptance.md"
+      "proofReport": "proofreading/independent-acceptance.md",
+      "privateFormalVerification": {
+        "version": "1.0.0",
+        "status": "verified",
+        "evidence": "proofreading/private-edition-v1.0.0.md"
+      }
     },
     {
       "id": "INDEX-08",
@@ -3343,7 +3443,12 @@
         "draftSha256": "7759464c8b76fe5fcc3261620bc50ded40231ab772905ac25562b3dcdd7f3cd3"
       },
       "proofStatus": "private_proof_checked",
-      "proofReport": "proofreading/independent-acceptance.md"
+      "proofReport": "proofreading/independent-acceptance.md",
+      "privateFormalVerification": {
+        "version": "1.0.0",
+        "status": "verified",
+        "evidence": "proofreading/private-edition-v1.0.0.md"
+      }
     },
     {
       "id": "TOC-IND-01",
@@ -5658,7 +5763,12 @@
         "draftSha256": "304becf95aa363133770467344e037d65c816dd1be9c4c8514519a8edb8c944b"
       },
       "proofStatus": "private_proof_checked",
-      "proofReport": "proofreading/independent-acceptance.md"
+      "proofReport": "proofreading/independent-acceptance.md",
+      "privateFormalVerification": {
+        "version": "1.0.0",
+        "status": "verified",
+        "evidence": "proofreading/private-edition-v1.0.0.md"
+      }
     },
     {
       "id": "C7-IND-01",
@@ -7427,7 +7537,12 @@
         "draftSha256": "85d048a92a1220c145f3589666c8e44ddd7a4ca4280c6f22dc003a6f8a304b44"
       },
       "proofStatus": "private_proof_checked",
-      "proofReport": "proofreading/independent-acceptance.md"
+      "proofReport": "proofreading/independent-acceptance.md",
+      "privateFormalVerification": {
+        "version": "1.0.0",
+        "status": "verified",
+        "evidence": "proofreading/private-edition-v1.0.0.md"
+      }
     },
     {
       "id": "C11-IND-01",

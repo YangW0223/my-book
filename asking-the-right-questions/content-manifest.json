@@ -543,5 +543,13 @@
     "report": "proofreading/independent-acceptance.md",
     "formalRelease": false,
     "pendingFormalChecks": 23
+  },
+  "privateEdition": {
+    "version": "1.0.0",
+    "state": "delivered",
+    "reviewedUnitCount": 17,
+    "verifiedFormalChecks": 23,
+    "report": "proofreading/private-edition-v1.0.0.md",
+    "publicReleaseState": "permission_unverified"
   }
 }

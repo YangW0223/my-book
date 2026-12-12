@@ -2,7 +2,7 @@
 
 英文全名：*Asking the Right Questions: A Guide to Critical Thinking*；作者 **M. Neil Browne、Stuart M. Keeley**；Pearson **Twelfth Edition (2018)**。
 
-> **第 12 版**　17/17 单元文本独审通过，私人校样已验证。正式晋级及公开发布均为 0。[独审与校样验收](./proofreading/independent-acceptance.md) · [正式验收余项](./issues/triage.md)
+> **第 12 版**　17/17 单元文本独审通过，[私人正式阅读版 v1.0.0](./proofreading/private-edition-v1.0.0.md)已交付。公开发布许可待核。[独审与校样验收](./proofreading/independent-acceptance.md) · [正式验收余项](./issues/triage.md)
 
 ## 可靠原文及原件归档
 

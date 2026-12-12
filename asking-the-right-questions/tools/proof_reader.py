@@ -1,4 +1,4 @@
-"""Build private bilingual page proofs outside the source tree. Never a site input."""
+"""Build a private proof or a reviewed personal reading edition outside the repository."""
 import argparse
 import base64
 import hashlib
@@ -11,6 +11,7 @@ import subprocess
 import sys
 
 import fitz
+from lxml import etree, html
 
 BOOK = Path(__file__).resolve().parents[1]
 ROOT = BOOK.parent
@@ -39,6 +40,11 @@ HEADINGS = {
     142: '结语（Final Words）',
 }
 HEADINGS.update({38: HEADINGS[27], 55: HEADINGS[27], 120: HEADINGS[87]})
+# Unmarked source sentences that continue onto the following printed page.
+UNMARKED_CONTINUATIONS = {18, 118, 120, 144}
+# The source has a paragraph break at these one-sided extraction marks.
+END_MARKS = {'p71-005', 'p90-006'}
+
 CSS = """
 *{box-sizing:border-box}body{margin:0}article.reader{margin:auto;padding:2rem;max-width:780px}
 .reader{overflow-wrap:anywhere}article.reader h1{font-size:1.65em}
@@ -56,6 +62,9 @@ CSS = """
 .reader th{width:36%}.reader figure li{margin-block:.45em}
 .reader .bars{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:1rem}
 .bars svg{width:100%;color:var(--nav-ink);fill:currentColor;font:13px var(--nav-font)}
+.reader [role=doc-footnote]{margin:1em 0;padding:.8em 1em;background:var(--reader-inset);
+  border-left:2px solid var(--nav-line);font-size:.9em}
+.reader .inline-folio{display:inline}
 .reader .sub{margin-left:1.4em}.reader .nested{margin-left:2.8em}
 .reader .warning{color:var(--reader-notice);background:var(--reader-notice-bg);padding:.4em}
 @media(max-width:700px){.reader-shell article.reader{padding:12px 19px 48px}.reader figure{padding:.65em}}
@@ -95,7 +104,8 @@ def bars():
 
 def figure(pdf, page, lines):
     _, _, top, bottom = FIGURES[page]
-    pix = pdf[page-1].get_pixmap(clip=fitz.Rect(34, top, 398, bottom), matrix=fitz.Matrix(3, 3))
+    left = 26 if page == 121 else 34  # The thumbs-up diagram extends into the margin.
+    pix = pdf[page-1].get_pixmap(clip=fitz.Rect(left, top, 398, bottom), matrix=fitz.Matrix(3, 3))
     png = base64.b64encode(pix.tobytes('png')).decode('ascii')
     caption = [line for line in lines if line.strip()]
     if page == 72:
@@ -167,8 +177,8 @@ def index_lines(page, text, entries, targets):
         yield f'<p class="{cls}" id="{key}">{label}</p>'
 
 
-def body(e, pdf, headings, targets):
-    tr = read(e['draftPath'])['translations']
+def body(e, pdf, headings, targets, translation, formal):
+    tr = translation['translations']
     blocks = read(e['sourcePath'])['blocks']
     if e['id'] == 'table-of-contents':
         for b in blocks:
@@ -187,7 +197,11 @@ def body(e, pdf, headings, targets):
             yield f'<span class="folio" id="pdf-{p}">{label}</span>'
             last = p
         text = tr[k]
-        if k in ('p1-001','p4-001','p5-001'):
+        if formal and k == 'p1-001':
+            png = pdf[0].get_pixmap(matrix=fitz.Matrix(2, 2)).tobytes('png')
+            yield ('<figure class="original-cover"><img alt="原书封面" src="data:image/png;base64,'
+                   + base64.b64encode(png).decode('ascii') + '"></figure>')
+        if not formal and k in ('p1-001', 'p4-001', 'p5-001'):
             png = pdf[p-1].get_pixmap(matrix=fitz.Matrix(2,2)).tobytes('png')
             yield (f'<details><summary>核对书前原页 · {p}</summary>'
                    f'<img width="100%" alt="书前原页 {p}" src="data:image/png;base64,{base64.b64encode(png).decode()}"></details>')
@@ -210,8 +224,13 @@ def body(e, pdf, headings, targets):
         if 'header' in b['kind'] or text in ('章', str(p-15)) or b['kind'] == 'layout_marker':
             continue
         if k == 'p28-006':
-            yield f'<p id="note-28">{fmt(text)} <a href="#ref-28">返回引文</a></p>'
+            yield (f'<aside id="note-28" role="doc-footnote"><p><strong>原书注</strong> '
+                   f'{fmt(text)} <a href="#ref-28">返回引文</a></p></aside>')
             continue
+        if formal and k in END_MARKS:
+            if not text.endswith('——'):
+                raise ValueError(f'Unexpected page boundary in {k}')
+            text = text[:-2]
         lines = text.splitlines()
         insert = None
         if p in FIGURES:
@@ -236,34 +255,121 @@ def body(e, pdf, headings, targets):
                 if (p, title) in headings:
                     anchor, level = headings[p, title]
                     yield f'<h{level} id="{anchor}">{escape(title)}</h{level}>'
+                elif formal and b['kind'] in ('subheading', 'section_heading') and line == lines[0]:
+                    level = 2 if b['kind'] == 'subheading' else 3
+                    yield f'<h{level} id="{k}">{fmt(line)}</h{level}>'
+                elif formal and (title == '学习目标' or title.startswith('学习目标：1. ')):
+                    yield f'<h2 id="{k}-objectives">学习目标</h2>'
+                    goals = title.removeprefix('学习目标：')
+                    if goals != title:
+                        for goal in re.split(r'(?=\d+\. )', goals):
+                            if goal:
+                                yield f'<p>{fmt(goal.strip())}</p>'
                 elif k == 'p28-003' and line.endswith('*'):
                     yield f'<p>{fmt(line[:-1])}<a id="ref-28" href="#note-28">*</a></p>'
                 else:
                     yield f'<p>{fmt(line)}</p>'
 
 
-def build(source, destination):
+def format_lists(body):
+    """Render adjacent translated list items while retaining their displayed numbering."""
+    group = None
+    current_tag = None
+    for paragraph in list(body):
+        prefix = re.match(r'(?:(\d+)\.\s+|[-•]\s+)', paragraph.text or '') if paragraph.tag == 'p' else None
+        if prefix is None:
+            group = None
+            continue
+        number = prefix.group(1)
+        tag = 'ol' if number else 'ul'
+        if group is None or current_tag != tag:
+            group = etree.Element(tag)
+            paragraph.addprevious(group)
+            current_tag = tag
+        paragraph.tag = 'li'
+        paragraph.text = paragraph.text[prefix.end():]
+        if number:
+            paragraph.set('value', number)
+        group.append(paragraph)
+
+
+def private_reading_layout(markup):
+    """Join page continuations, retaining print anchors and the linked original note."""
+    body = html.fragment_fromstring(markup, create_parent='div')
+    note = body.find('aside[@id="note-28"]')
+    if note is not None:
+        reference = body.xpath('.//a[@id="ref-28"]')[0]
+        reference.getparent().addnext(note)
+
+    joined = []
+    for folio in body.xpath('./span[@class="folio"]'):
+        previous = folio.getprevious()
+        following = folio.getnext()
+        # On page 142 the figure precedes the continuation in the printed layout.
+        if following is not None and following.get('id') == 'fig-142':
+            following = following.getnext()
+        if previous is None or following is None or previous.tag != 'p' or following.tag != 'p':
+            continue
+        leaf = previous[-1] if len(previous) else previous
+        last = leaf.tail if len(previous) else leaf.text
+        first = following.text
+        marked = (last or '').endswith('——') and (first or '').startswith('——')
+        page = int(folio.get('id').removeprefix('pdf-'))
+        if not marked and page not in UNMARKED_CONTINUATIONS:
+            continue
+        if marked:
+            if len(previous):
+                leaf.tail = last[:-2]
+            else:
+                leaf.text = last[:-2]
+        anchor = etree.SubElement(previous, 'span', {'id': f'pdf-{page}', 'class': 'inline-folio',
+                                                     'aria-label': f'原书印刷页 {page - 15}'})
+        anchor.tail = first[2:] if marked else first
+        previous.extend(list(following))
+        body.remove(following)
+        body.remove(folio)
+        joined.append(page)
+
+    format_lists(body)
+    return ''.join(etree.tostring(element, encoding='unicode', method='html') for element in body), joined
+
+
+def build(source, destination, formal=False):
     manifest = read('content-manifest.json')
     if hashlib.sha256(source.read_bytes()).hexdigest() != manifest['source']['sha256']:
         raise ValueError('Not the registered 12th edition PDF')
     if destination.resolve().is_relative_to(ROOT):
-        raise ValueError('Proofs must stay outside the repository')
+        raise ValueError('Private output must stay outside the repository')
     destination.mkdir(mode=0o700, parents=True, exist_ok=False)
     for folder in ('shared', 'tools'):
         shutil.copytree(ROOT/folder, destination/folder, ignore=shutil.ignore_patterns('__pycache__', 'covers'))
     book = destination/BOOK.name
     book.mkdir()
     config = read('book.json')
-    config['title'] += ' · 私人校样'
+    edition_label = '私人阅读版' if formal else '私人校样'
+    config['title'] += ' · ' + edition_label
     # Standalone QA site, never alter the production registry or deploy these pages.
     record = next(b for b in read('../books.json')['books'] if b['id'] == BOOK.name)
-    record.update(status='ready', title=config['title'], statusLabel='私人校样 · 未发布',
-                  description='供个人对校使用，按原书页码分段。请勿对外发布。')
-    config['catalogueCountLabel'] = '校样'
+    record.update(status='ready', title=config['title'], statusLabel=edition_label,
+                  description=('第 12 版完整中文阅读版，含 13 章、图表和索引。' if formal
+                               else '供个人对校使用，按原书页码分段。'))
+    config['catalogueCountLabel'] = '13 章' if formal else '校样'
     (destination/'books.json').write_text(json.dumps({'version':1,'books':[record]},ensure_ascii=False),encoding='utf-8')
     (book/'book.json').write_text(json.dumps(config, ensure_ascii=False), encoding='utf-8')
     (book/'proof.css').write_text(CSS, encoding='utf-8')
     entries = manifest['entries']
+    if formal:
+        approved_dir = destination/'translations'
+        approved_dir.mkdir()
+        if len(entries) != 17 or any(e['independentReviewStatus'] != 'text_approved' for e in entries):
+            raise ValueError('All 17 units must have an independent approval')
+        edition = {
+            'bookId': config['id'],
+            'edition': 12,
+            'version': '1.0.0',
+            'sourceSha256': manifest['source']['sha256'],
+            'units': [],
+        }
     names = {e['id']: ('back-index' if e['id']=='index' else e['id'])+'.html' for e in entries}
     targets = {p: names[e['id']] for e in entries for p in range(e['pdfPages'][0], e['pdfPages'][1]+1)}
     headings = {}
@@ -277,7 +383,7 @@ def build(source, destination):
     def write(name, title, content):
         (book/name).write_text('<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">'
             '<meta name="viewport" content="width=device-width,initial-scale=1">'
-            f'<title>{title} · 私人校样</title><link rel="stylesheet" href="proof.css"></head>'
+            f'<title>{title} · {edition_label}</title><link rel="stylesheet" href="proof.css"></head>'
             f'<body><main class="main">{content}</main></body></html>', encoding='utf-8')
 
     cards = []
@@ -288,7 +394,17 @@ def build(source, destination):
                     raise ValueError(e['id']+' has changed since review')
             u = e['id']
             label = '第 '+u[8:]+' 章' if u.startswith('chapter-') else e['titleZhWorking']
-            draft = read(e['draftPath'])
+            translation_path = BOOK/e['draftPath']
+            if formal:
+                report = (BOOK/e['selfReviewReportPath']).read_text(encoding='utf-8').rsplit('## 独立对校 ·', 1)[-1]
+                if e['draftSha256'] not in report or e['sourceSha256'] not in report:
+                    raise ValueError(f'Missing signed source or translation for {u}')
+                translation_path = approved_dir/(u+'.json')
+                shutil.copyfile(BOOK/e['draftPath'], translation_path)
+            draft = json.loads(translation_path.read_text(encoding='utf-8'))
+            source_ids = [b['id'] for b in read(e['sourcePath'])['blocks']]
+            if source_ids != list(draft['translations']) or len(set(source_ids)) != e['sourceBlockCount']:
+                raise ValueError(f'Translation coverage changed for {u}')
             title = escape(draft['titleZhDraft'])
             if u.startswith('chapter-'):
                 title = escape(next(v.splitlines()[0] for v in draft['translations'].values()
@@ -297,10 +413,25 @@ def build(source, destination):
                          f'<p class="chapter-number">{escape(label)}</p><h3><a href="{names[u]}">{escape(draft["titleZhDraft"])}</a></h3></article>')
             links = ''.join(f'<a href="{names[entries[j]["id"]]}">{text}</a>'
                             for j,text in [(i-1,'上一篇'),(i+1,'下一篇')] if 0<=j<len(entries))
-            content = ''.join(body(e,pdf,headings,targets))
+            content = ''.join(body(e, pdf, headings, targets, draft, formal))
+            if formal:
+                pages = []
+                if u.startswith('chapter-'):
+                    content, pages = private_reading_layout(content)
+                edition['units'].append({
+                    'id': u,
+                    'translationPath': f'translations/{u}.json',
+                    'sourceSha256': e['sourceSha256'],
+                    'translationSha256': e['draftSha256'],
+                    'independentReviewCommit': e['independentReviewCommit'],
+                    'joinedPdfPages': pages,
+                })
+            label_html = '' if formal else '<span class="proof">私人校样</span>'
             write(names[u], title, '<article class="reader" id="chapter-start">'
-                  f'<header><span class="proof">私人校样 · 未发布</span><h1>{title}</h1></header>'
+                  f'<header>{label_html}<h1>{title}</h1></header>'
                   f'<div class="chapter-body">{content}</div><footer>{links}</footer></article>')
+    if formal:
+        (destination/'edition.json').write_text(json.dumps(edition, ensure_ascii=False, indent=2)+'\n', encoding='utf-8')
     write('index.html','目录','<div class="index-reader">'+''.join(cards)+'</div>')
     subprocess.run([sys.executable, str(destination/'tools/build_site.py')],
                    cwd=destination, check=True)
@@ -310,5 +441,6 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('pdf', type=Path)
     parser.add_argument('output', type=Path, help='New private directory outside the repository')
+    parser.add_argument('--formal', action='store_true', help='Build the reviewed personal edition')
     args = parser.parse_args()
-    build(args.pdf.resolve(), args.output.resolve())
+    build(args.pdf.resolve(), args.output.resolve(), formal=args.formal)

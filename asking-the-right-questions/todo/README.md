@@ -1,11 +1,11 @@
 # 《学会提问》（第 12 版）· TODO 总索引
 
-> 17/17 单元文本独审通过，私人校样已验证。正式晋级及公开发布均为 0。[独审与校样验收](../proofreading/independent-acceptance.md) · [正式验收余项](../issues/triage.md)
+> 17/17 单元文本独审通过，[私人正式阅读版 v1.0.0](../proofreading/private-edition-v1.0.0.md)已交付。公开发布许可待核。[独审与校样验收](../proofreading/independent-acceptance.md) · [正式验收余项](../issues/triage.md)
 
 - 原文：Pearson 2018，**Twelfth Edition**，191 PDF 物理页，SHA-256 `0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544`。
 - 原文私人归档：`/my-book/asking-the-right-questions/original/Asking-the-Right-Questions-12th-Edition-English.pdf`；**GitHub 仅记录来源元数据，未上传完整 PDF**。
 - [本书详细计划](../translation-plan.md) · [版本迁移说明](../VERSION_MIGRATION.md) · [全仓翻译标准](../../TRANSLATION_STANDARDS.md)
-- 下一步核定授权和正式版面，处理 23 个成品验收编号。重新对校仅限实质变更和新增问题。
+- 私人正式版的 23 项成品验收已通过。公开版按实际授权范围复验。
 - 所有初译写入 `drafts/`；不同审校者完成独立校对之后才可进入 `translations/`。清单不预勾选内容任务。
 
 ## 新版完整篇章任务表

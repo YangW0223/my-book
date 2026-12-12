@@ -1,5 +1,5 @@
 # 第 12 版 · 独立审校通过的正式译文
 
-17/17 单元文本独审通过，私人校样已验证。正式晋级及公开发布均为 0。[独审与校样验收](../proofreading/independent-acceptance.md)。本次只交付审校与验收结果。
+17/17 单元文本独审通过，[私人正式阅读版 v1.0.0](../proofreading/private-edition-v1.0.0.md)已交付。公开发布许可待核。[独审与校样验收](../proofreading/independent-acceptance.md)。签署稿已按原字节收入私人交付包的 `translations/`。
 
 本目录仅在真实完成译者三遍自检、不同审校者的全篇英文核对及问题闭环后写入 `translations/<篇章ID>.json`；晋级后仍须经过 HTML 完整性与正式发布验证。
