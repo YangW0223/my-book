@@ -1,11 +1,11 @@
-# chapter-8｜共同身份认同：“我们”与“我”（Unity: The “We” Is the Shared Me）
+# chapter-8｜共同身份认同：“我们”，即共享的“我”（Unity: The “We” Is the Shared Me）
 
-- 状态：313/321 可完整初审，8 项 G1 遗留。
+- 状态：独审通过，已存私人审定稿。
 - 来源：`OEBPS/text/9780062937674_Chapter_8.xhtml#ch8`（spine 第 14 项），SHA-256 `05e73e71490f4fa8d2297f81f8326f4938a14661bcd98683c935e51d614bbc45`。
 - 约词数：23726（不含图中字符）；图像引用：12；正文集中尾注引用：33。
 - 上一项：[chapter-7](./chapter-7.md)；下一项：[chapter-9](./chapter-9.md)。
 - 目标：私人 `sources/chapter-8.json`、`drafts/chapter-8.json`、独审通过后 `translations/chapter-8.json`；审校记录 `proofreading/chapter-8.md`；获授权后才可生成正式阅读页面。
-- 阻塞：8 项遗留按源块登记，独立审校待执行，公开传播许可待核验。
+- 阻塞：公开传播许可待核验。
 
 ## G0 来源与拆分
 
@@ -19,7 +19,7 @@
 
 ## G1 逐单元翻译与合稿
 
-- [ ] T00 翻译章题、副标题、题记及首个小节前的内容（7/8 块完整，余项待核）
+- [x] T00 翻译章题、副标题、题记及首个小节前的内容
 - [x] T01 `h2` Unity
 - [x] T02 `h3` Business
 - [x] T03 `h4` SALES
@@ -31,18 +31,18 @@
 - [x] T09 `h4` CLOSE FRIENDSHIPS
 - [x] T10 `h4` PETS
 - [x] T11 `h2` Unity I: Belonging Together
-- [ ] T12 `h3` Kinship（26/27 块完整，余项待核）
+- [x] T12 `h3` Kinship
 - [x] T13 `h3` Place
-- [ ] T14 `h4` HOME（13/14 块完整，余项待核）
-- [ ] T15 `h4` LOCALITY（5/7 块完整，余项待核）
-- [ ] T16 `h4` REGION（10/11 块完整，余项待核）
+- [x] T14 `h4` HOME
+- [x] T15 `h4` LOCALITY
+- [x] T16 `h4` REGION
 - [x] T17 `h2` Unity II: Acting Together
 - [x] T18 `h3` Liking
 - [x] T19 `h3` Support
 - [x] T20 `h3` Music in the Struggle for Influence: It’s a Jingle Out There
 - [x] T21 `h3` Systems Engineering
 - [x] T22 `h3` Repeated Reciprocal Exchange
-- [ ] T23 `h3` Suffering Together（15/17 块完整，余项待核）
+- [x] T23 `h3` Suffering Together
 - [x] T24 `h3` Co-creation
 - [x] T25 `h3` Asking for Advice Is Good Advice
 - [x] T26 `h2` Getting Together
@@ -56,22 +56,22 @@
 - [x] T34 `h2` Defense
 - [x] T35 `h2` SUMMARY
 
-- [ ] 随本篇翻译原注及续段，保留注号和引用 ID，供全书复用。（51/51有译稿，48/51完整初译，3段概括。）
-- [ ] 完成全部自然单元，逐块保留事实、语气、条件、数字和论证边界，合稿防漏重；保存私人 drafts/chapter-8.json。（整章自检稿已存，8 块待核。）
+- [x] 随本篇翻译原注及续段，保留注号和引用 ID，供全书复用。
+- [x] 完成全部自然单元，逐块保留事实、语气、条件、数字和论证边界，合稿防漏重；保存私人 drafts/chapter-8.json。
 - [x] 按[通用准则](../../TRANSLATION_STANDARDS.md)核对任务与来源 ID，记录应译、已译、遗漏、重复及无来源译文数量。
 
 ## G2 三遍自检与独立审校
 
-- [ ] 第 1 遍：逐块英中对照核实原意、完整性、否定、限定、逻辑、研究证据与数字。
-- [ ] 第 2 遍：完整中文独立通读，调整表达并回查对应英文。
-- [ ] 第 3 遍：用最终自检稿复核关键改写、图文及尾注。
-- [ ] 核对实际图片/表格/原注/译注/练习/引用和其他材料（无则记依据）；保存真实源文与草稿哈希、三遍覆盖范围及未决问题到 proofreading/chapter-8.md。
+- [x] 第 1 遍：逐块英中对照核实原意、完整性、否定、限定、逻辑、研究证据与数字。
+- [x] 第 2 遍：完整中文独立通读，调整表达并回查对应英文。
+- [x] 第 3 遍：用最终自检稿复核关键改写、图文及尾注。
+- [x] 核对实际图片/表格/原注/译注/练习/引用和其他材料（无则记依据）；保存真实源文与草稿哈希、三遍覆盖范围及未决问题到 proofreading/chapter-8.md。
 
 ### 独立审校
 
-- [ ] 另一审校者/独立代理全篇逐块英中核对，记录身份、覆盖范围、真实哈希及问题依据。
-- [ ] 译者完成重要问题修订，独审者复核受影响内容，记录最终哈希及明确通过结论。
-- [ ] 独审通过才晋级私人 translations/chapter-8.json，同步 TODO、清单与审校证据。无独审不得晋级。
+- [x] 另一审校者/独立代理全篇逐块英中核对，记录身份、覆盖范围、真实哈希及问题依据。
+- [x] 译者完成重要问题修订，独审者复核受影响内容，记录最终哈希及明确通过结论。
+- [x] 独审通过才晋级私人 translations/chapter-8.json，同步 TODO、清单与审校证据。无独审不得晋级。
 
 ## G3–G5 发布与验证
 
@@ -134,3 +134,7 @@
 - [x] 对全章 321 块逐项审读，为其中 313 块完成三遍自检；对余下 8 块记录疑点或概括边界。
 - [x] 保存自检稿和完整审校记录，并回读核验 SHA-256。
 - [ ] 复核遗留：chapter-8-007, chapter-8-068, chapter-8-image-05, chapter-8-110, chapter-8-114, chapter-8-117, chapter-8-163, chapter-8-165。
+
+## 2026-12-12 独审结果
+
+逐块对照 321/321，完整处理 321，待核 0。缺失映射、重复及无来源译文均为 0。独审通过，已存私人审定稿。参见[审校人与版本证据](../proofreading/chapter-8.md)。
