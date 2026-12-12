@@ -1,0 +1,601 @@
+{
+  "id": "chapter-9",
+  "kind": "chapter",
+  "number": 9,
+  "titleEn": "Are There Rival Causes?",
+  "format": "PDF",
+  "originalSha256": "0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544",
+  "pdfPages": [
+    134,
+    147
+  ],
+  "printedPages": [
+    119,
+    132
+  ],
+  "blocks": [
+    {
+      "id": "p134-001",
+      "pdfPage": 134,
+      "printedPage": 119,
+      "kind": "chapter_heading",
+      "text": "C H A P T E R"
+    },
+    {
+      "id": "p134-002",
+      "pdfPage": 134,
+      "printedPage": 119,
+      "kind": "paragraph_or_section",
+      "text": "9 Are There Rival Causes?"
+    },
+    {
+      "id": "p134-003",
+      "pdfPage": 134,
+      "printedPage": 119,
+      "kind": "paragraph_or_section",
+      "text": "Learning Objectives 1. Develop awareness of the pervasive nature of rival causes. 2. Strengthen the understanding of how to uncover rival causes. 3. Develop sensitivity to the frequency and dangers of confusing correlation and causation. 4. Become sensitive to how to interact effectively with others when discussing rival causes."
+    },
+    {
+      "id": "p134-004",
+      "pdfPage": 134,
+      "printedPage": 119,
+      "kind": "paragraph_or_section",
+      "text": "W e begin this chapter with a story."
+    },
+    {
+      "id": "p134-005",
+      "pdfPage": 134,
+      "printedPage": 119,
+      "kind": "paragraph_or_section",
+      "text": "An inquisitive little boy noticed that the sun would show up in the sky in the morning and disappear at night. Puzzled by where the sun went, the boy tried to watch the sunset really closely. However, he still could not figure out where the sun was going. Then, the boy also noticed that his babysitter showed up in the mornings and left at night. One day, he asked his babysit- ter where she went at night. The babysitter responded, “I go home.” Link- ing his babysitter’s arrival and departure with the coming of day and night, he concluded that his babysitter’s leaving caused the sun to also go home."
+    },
+    {
+      "id": "p134-006",
+      "pdfPage": 134,
+      "printedPage": 119,
+      "kind": "paragraph_or_section",
+      "text": "This story clearly illustrates a common difficulty in the use of evidence: trying to figure out what caused something to happen. We cannot determine an intel- ligent approach to avoiding a problem or encouraging a particular positive"
+    },
+    {
+      "id": "p134-007",
+      "pdfPage": 134,
+      "printedPage": 119,
+      "kind": "paragraph_or_section",
+      "text": "119"
+    },
+    {
+      "id": "p135-001",
+      "pdfPage": 135,
+      "printedPage": 120,
+      "kind": "running_header",
+      "text": "120 Chapter 9 • Are There Rival Causes?"
+    },
+    {
+      "id": "p135-002",
+      "pdfPage": 135,
+      "printedPage": 120,
+      "kind": "paragraph_or_section",
+      "text": "outcome until we understand the causal pattern that gave rise to the phenom- enon in the first place. For example, we want to know what caused the finan- cial crisis of 2008. Or, why the rate of obesity has been increasing so sharply over the last 10 years. The story also shows a very common difficulty in using evidence to prove that something caused something else—the problem of rival causes. The fictional little boy offered one interpretation of his observations: “The sun sets at night because my babysitter goes home.” His “cause” seems reasonable; it makes sense. However, we expect that you can see another very plausible explanation for why the sun sets. Although rival causes will rarely be as obvious as they are in our story, you will frequently encounter experts presenting one hypothesis to explain events or research findings when other plausible hypotheses could also explain them. Usually, these experts will not reveal rival causes to you because they do not want to distract you from the sound of certainty associated with their claims; you will have to produce the rival causes yourself. Doing so can be especially helpful as you decide, “How good is the evidence?” The exis- tence of multiple, plausible rival causes for events reduces our confidence in the cause originally offered by the author."
+    },
+    {
+      "id": "p135-003",
+      "pdfPage": 135,
+      "printedPage": 120,
+      "kind": "paragraph_or_section",
+      "text": "? Critical Question: Are there rival causes? Attention: A rival cause is a plausible alternative explanation that can explain why a certain outcome occurred."
+    },
+    {
+      "id": "p135-004",
+      "pdfPage": 135,
+      "printedPage": 120,
+      "kind": "paragraph_or_section",
+      "text": "When to Look for Rival Causes You need to look for rival causes when you have good reason to believe that the writer or speaker is using evidence to support a claim about the cause of something. The word cause means “to bring about, make happen, or affect.” Communicators can indicate causal thinking to you in a number of ways. We have listed a few."
+    },
+    {
+      "id": "p135-005",
+      "pdfPage": 135,
+      "printedPage": 120,
+      "kind": "paragraph_or_section",
+      "text": "leads to... inf luences... is linked to... deters... increases the likelihood... determines... is associated with... has the ef fect of..."
+    },
+    {
+      "id": "p136-001",
+      "pdfPage": 136,
+      "printedPage": 121,
+      "kind": "running_header",
+      "text": "Chapter 9 • Are There Rival Causes? 121"
+    },
+    {
+      "id": "p136-002",
+      "pdfPage": 136,
+      "printedPage": 121,
+      "kind": "paragraph_or_section",
+      "text": "These clues to causal thinking should help you recognize when a com- municator is making a causal claim. Once you note such a claim, be alert to the possibility of rival causes."
+    },
+    {
+      "id": "p136-003",
+      "pdfPage": 136,
+      "printedPage": 121,
+      "kind": "paragraph_or_section",
+      "text": "The Pervasiveness of Rival Causes Detecting rival causes can help us better react to causal conclusions encoun- tered in (a) our everyday personal relationships, (b) past or ongoing world events, and (c) results of research studies. Following are several examples."
+    },
+    {
+      "id": "p136-004",
+      "pdfPage": 136,
+      "printedPage": 121,
+      "kind": "paragraph_or_section",
+      "text": "Example 1. Reasoning in interpersonal relationships. College student talking to a friend: It’s been over 24 hours and my boy- friend hasn’t returned my text message. He must be mad at me. Rival causes: Maybe he’s busy studying for a test, or perhaps he has mis- placed his cell phone."
+    },
+    {
+      "id": "p136-005",
+      "pdfPage": 136,
+      "printedPage": 121,
+      "kind": "paragraph_or_section",
+      "text": "Example 2. A major world event. According to news reports, on December 14, 2012, Adam Lanza, 20, fatally shot 20 children and 6 adult staff members in a mass murder at Sandy Hook Elementary School in Newtown, Connecticut. Before driv- ing to the school, Lanza had killed his mother at their Newtown home. As is very typical in major news events, everyone had his favorite causal explanation. Shortly after the killings, several possible motives for the killings had been suggested on the news and in talk shows. 1. The shooter’s actions may have been triggered by his anger at his mother’s insistence on having him committed to a psychiatric facility. 2. Playing violent video games triggered the killing rampage. It was reported that when police searched Lanza’s home after the shoot- ing, they found thousands of dollars’ worth of violent video games. 3. Lanza had been prescribed an antipsychotic drug, with docu- mented links to causing impulse-control disorder and major depres- sion in some users."
+    },
+    {
+      "id": "p136-006",
+      "pdfPage": 136,
+      "printedPage": 121,
+      "kind": "paragraph_or_section",
+      "text": "Example 3. A research study. A recent study suggests that breast-feeding benefits mothers as well as babies. The study found that women who had breast-fed for more than a year in their entire lifetimes were almost 10 percent less likely to have had a heart attack or a stroke in their postmenopausal years than those who had never breast-fed. They were also less likely to have diabetes, hypertension, and high cholesterol. The research, published in the May issue of the journal Obstetrics and Gynecology, analyzed data on some 139,681 women who had enrolled in the Women’s Health Initiative, a long-term national study of postmenopausal women."
+    },
+    {
+      "id": "p137-001",
+      "pdfPage": 137,
+      "printedPage": 122,
+      "kind": "running_header",
+      "text": "122 Chapter 9 • Are There Rival Causes?"
+    },
+    {
+      "id": "p137-002",
+      "pdfPage": 137,
+      "printedPage": 122,
+      "kind": "paragraph_or_section",
+      "text": "In this study, the researcher probably began with the hypothesis that breast-feeding causes health benefits for mothers, and she found evidence consistent with this hypothesis. But let us offer different, or rival, causes for the same findings. 1. Women who breast-feed may simply on average lead more health- ful lives than those who do not. For example, they may exercise more, or eat differently, than women who do not breast-feed. 2. Women who choose not to breast-feed may work outside the home more hours, possibly causing more life stress and thus incur- ring more health problems. 3. Reasons that women reject breast-feeding may be related to having more health problems than those who choose to breast-feed. For example, mothers who are taking medications or are smokers may be concerned about the safety of breast-feeding. In the following sections, we explore the implications of these lessons for the critical thinker."
+    },
+    {
+      "id": "p137-003",
+      "pdfPage": 137,
+      "printedPage": 122,
+      "kind": "paragraph_or_section",
+      "text": "Detecting Rival Causes Locating rival causes is much like being a good detective. When you recog- nize situations in which rival causes are possible, you want to ask yourself questions like the following:"
+    },
+    {
+      "id": "p137-004",
+      "pdfPage": 137,
+      "printedPage": 122,
+      "kind": "paragraph_or_section",
+      "text": "• Can I think of any other way to interpret the evidence? • What else might have caused this act or these findings? • If I looked at this event from another point of view, what might I see as important causes? • If this interpretation is incorrect, what other interpretation might make sense?"
+    },
+    {
+      "id": "p137-005",
+      "pdfPage": 137,
+      "printedPage": 122,
+      "kind": "paragraph_or_section",
+      "text": "The Cause or a Cause There is an alarming increase in the rate of depression among elementary- aged children in one particular local school. Talk show hosts begin to inter- view the experts about the cause. It is genetic. It is the prevalence of teasing among peer groups. It is parental neglect. It is too much TV news coverage of terrorism and wars. It is lack of religion. It is stress. The experts may claim to have the answer, but they are not likely to know it. That is because a fre- quently made error is to look for a simple, single cause of an event when “the” cause is really the result of a combination of many contributory causes— causes that help to create a total set of conditions necessary for the event to occur. For example, the impetus to commit mass murder likely results from unique combinations of many contributory causes."
+    },
+    {
+      "id": "p138-001",
+      "pdfPage": 138,
+      "printedPage": 123,
+      "kind": "running_header",
+      "text": "Chapter 9 • Are There Rival Causes? 123"
+    },
+    {
+      "id": "p138-002",
+      "pdfPage": 138,
+      "printedPage": 123,
+      "kind": "paragraph_or_section",
+      "text": "Multiple contributory causes occur more often than do single causes in situations involving the characteristics or activities of humans. The best causal explanation is often one that combines many causes that only together are suf- ficient to bring about the event. So, the best answer experts can give to the talk show hosts’ question is, “We don’t know the cause for such events, but we can speculate about possible causes that might have contributed to the event.” Thus, when we are searching for rival causes, we need to remember that any single cause that we identify is much more likely to be a contributory cause than the cause. In addition to the likelihood of multiple contributory causes for many events, we need to recognize the possibility of different people having very different causes for the same behavior. Thus, one person’s depression may be primarily caused by some biological dysfunction while another person’s may be primarily caused by a very stressful life event, such as the death of a child. We need to be wary of overgeneralizing. The appropriate question often is not what causes depression; it is what are the causes of depression for this particular individual? Different cases of depression and different cases of mass murder often have different contributing causes. When people fail to consider the complexity of causes, they commit the causal oversimplification fallacy."
+    },
+    {
+      "id": "p138-003",
+      "pdfPage": 138,
+      "printedPage": 123,
+      "kind": "paragraph_or_section",
+      "text": "Fallacy: Causal Oversimplification: Explaining an event by relying on causal factors that are insufficient to account for the event or by overemphasizing the role of one or more of these factors."
+    },
+    {
+      "id": "p138-004",
+      "pdfPage": 138,
+      "printedPage": 123,
+      "kind": "paragraph_or_section",
+      "text": "In some sense, almost all causal explanations are oversimplifications; therefore, you have to be fair to those who offer explanations that do not include every possible cause of an event. Causal conclusions, however, should include sufficient causal factors to convince you that they are not too greatly oversimplified, or the author should make clear to you that the causal factor she emphasizes in her conclusion is only one of a number of possible contrib- uting causes—a cause, not the cause."
+    },
+    {
+      "id": "p138-005",
+      "pdfPage": 138,
+      "printedPage": 123,
+      "kind": "paragraph_or_section",
+      "text": "Multiple Perspectives as a Guide to Rival Causes Different perspectives or points of view influence our choices of causes to consider when we are trying to understand why people behave the way they do. What we choose to look for influences what we are able to see. The more perspectives with which we are familiar, the more creative we can be in gen- erating possible rival causes. For example, sociologists and social workers, psychologists and psychiatrists, biologists, neurologists, nutritionists, environ- mentalists, police officers, Republicans and Democrats, and business people each are likely to favor different kinds of causes when they contemplate pos- sible causes. The more familiar you can become with multiple perspectives,"
+    },
+    {
+      "id": "p139-001",
+      "pdfPage": 139,
+      "printedPage": 124,
+      "kind": "running_header",
+      "text": "124 Chapter 9 • Are There Rival Causes?"
+    },
+    {
+      "id": "p139-002",
+      "pdfPage": 139,
+      "printedPage": 124,
+      "kind": "paragraph_or_section",
+      "text": "the more you will be able to generate possible rival causes for events. As you encounter varied perspectives in your course work, strive to expand your familiarity with possible causes. Also, when striving to identify causes, be wary of the tendency of experts and yourself to engage in the confirmation bias tendency to seek and rely on only that evidence that is consistent with what we already believe."
+    },
+    {
+      "id": "p139-003",
+      "pdfPage": 139,
+      "printedPage": 124,
+      "kind": "paragraph_or_section",
+      "text": "Confusing Causation with Association We have an inherent tendency to “see” events that are associated, or that “go together,” as events that cause one another. That is, we conclude that because characteristic X (e.g., amount of energy bars consumed) is associated with characteristic Y (e.g., performance in an athletic event), X causes Y. When we think this way, we are, however, often very wrong. Why? Usually multiple hypotheses can explain why X and Y “go together.” In fact, there are at least four different kinds of hypotheses to account for any such relationship. Knowing what these are will help you discover rival causes. Let’s illustrate each of the four with a research example."
+    },
+    {
+      "id": "p139-004",
+      "pdfPage": 139,
+      "printedPage": 124,
+      "kind": "paragraph_or_section",
+      "text": "A recent study reported that “smoking combats flu.” The researchers studied 525 smokers and found that 67 percent of the smokers did not have the flu once over the last three years and hypothesized that the nicotine in the smoke from cigarettes destroys the flu virus before it can spread and cause sickness."
+    },
+    {
+      "id": "p139-005",
+      "pdfPage": 139,
+      "printedPage": 124,
+      "kind": "paragraph_or_section",
+      "text": "Before people who are feeling sick start smoking to prevent the onset of the flu, they should consider each of the following four potential explanations for the research findings."
+    },
+    {
+      "id": "p139-006",
+      "pdfPage": 139,
+      "printedPage": 124,
+      "kind": "paragraph_or_section",
+      "text": "Explanation 1: X is a cause of Y. (Smoking does indeed kill the flu virus.) Explanation 2: Y is a cause of X. (Being free from viruses makes it more likely that people will keep smoking.) Explanation 3: X and Y are associated because of some third factor, Z. (Smoking and being without the flu are both caused by related factors, such as frequent washing of the hands after smoking, which in turn pre- vents the spread of the flu virus.) Explanation 4: X and Y influence each other. (People who do not usually catch the flu have a tendency to smoke, and the smoke may affect some potential illnesses.)"
+    },
+    {
+      "id": "p139-007",
+      "pdfPage": 139,
+      "printedPage": 124,
+      "kind": "paragraph_or_section",
+      "text": "Remember: Association or correlation does not prove causation! Yet most evidence used to prove causation is based only on association or correlation. When an author supports a hypothesis by pointing to an asso- ciation between characteristics, always ask, “Are there other causes that explain the association?” Test yourself on the following study."
+    },
+    {
+      "id": "p140-001",
+      "pdfPage": 140,
+      "printedPage": 125,
+      "kind": "running_header",
+      "text": "Chapter 9 • Are There Rival Causes? 125"
+    },
+    {
+      "id": "p140-002",
+      "pdfPage": 140,
+      "printedPage": 125,
+      "kind": "paragraph_or_section",
+      "text": "A recent study reported that “ice cream causes crime.” Researchers studied ice cream sales and crime rates over the last five years in the ten largest U.S. cities and found that as ice cream sales increase, so does the crime rate. They hypothesized that eating ice cream triggers a chemical reaction in one’s brain that results in an inclination toward crime."
+    },
+    {
+      "id": "p140-003",
+      "pdfPage": 140,
+      "printedPage": 125,
+      "kind": "paragraph_or_section",
+      "text": "We hope you can now see that ice cream eaters need not be concerned that they are about to commit a crime. What rival causes did you think of? Couldn’t the increased summer heat account for the association between ice cream sales (X) and crime (Y)? This confusion between correlation and causation is as understandable as it is dangerous. A cause will indeed precede its effect. But many things pre- ceded that effect. Most of them were not causal. You should now be able to identify two common causal reasoning falla- cies, confusion of cause and effect fallacy and neglect of a common cause fal- lacy, by attending to the four possible explanations of why events might be associated that we mentioned earlier."
+    },
+    {
+      "id": "p140-004",
+      "pdfPage": 140,
+      "printedPage": 125,
+      "kind": "paragraph_or_section",
+      "text": "Fallacy: Confusion of Cause and Effect: Confusing the cause with the effect of an event or failing to recognize that the two events may be influencing each other."
+    },
+    {
+      "id": "p140-005",
+      "pdfPage": 140,
+      "printedPage": 125,
+      "kind": "paragraph_or_section",
+      "text": "Fallacy: Neglect of a Common Cause: Failure to recognize that two events may be related because of the effects of a common third factor."
+    },
+    {
+      "id": "p140-006",
+      "pdfPage": 140,
+      "printedPage": 125,
+      "kind": "paragraph_or_section",
+      "text": "Confusing “After This” With “Because of This” Often, we try to explain a particular event as follows: Because event B fol- lowed event A, event A caused event B. Such reasoning occurs because human beings have a strong tendency to believe that if two events occur close together in time, the first one must have caused the second one. Many events that occur after other events in time are not caused by the preceding events. When we wrongly conclude that the first event caused the second because it preceded it, we commit the post hoc, ergo propter hoc (meaning “after this, therefore because of this”) fallacy, or, for short, the post hoc fallacy. For example, you may have written an excellent paper while wearing a particular hat, so now you always insist on wearing the same hat when you write papers."
+    },
+    {
+      "id": "p140-007",
+      "pdfPage": 140,
+      "printedPage": 125,
+      "kind": "paragraph_or_section",
+      "text": "Fallacy: Post Hoc: Assuming that a particular event, B, is caused by another event, A, simply because B follows A in time."
+    },
+    {
+      "id": "p141-001",
+      "pdfPage": 141,
+      "printedPage": 126,
+      "kind": "running_header",
+      "text": "126 Chapter 9 • Are There Rival Causes?"
+    },
+    {
+      "id": "p141-002",
+      "pdfPage": 141,
+      "printedPage": 126,
+      "kind": "paragraph_or_section",
+      "text": "The following example illustrates the problem with this kind of reasoning."
+    },
+    {
+      "id": "p141-003",
+      "pdfPage": 141,
+      "printedPage": 126,
+      "kind": "paragraph_or_section",
+      "text": "The quarter I found yesterday must be lucky. Since I have found it, I got an A on a really hard test, my least favorite class was canceled, and my favorite movie was on TV last night. (Never mind the fact that I studied really hard for my test, my professor has a 6-year-old who recently had the flu, and the TV schedule is made far in advance of my finding a quarter.)"
+    },
+    {
+      "id": "p141-004",
+      "pdfPage": 141,
+      "printedPage": 126,
+      "kind": "paragraph_or_section",
+      "text": "As you might guess, political and business leaders are fond of using the post hoc argument, especially when it works in their favor. For example, they tend to take credit for anything good that takes place after they assumed their leadership role and to place blame elsewhere for anything bad that happens. Remember: The finding that one event follows another in time does not by itself prove causation; it may be only a coincidence. When you see such reasoning, always ask yourself, “Are there rival causes that could account for the event?” and, “Is there any good evidence other than the fact that one event followed the other event in time?”"
+    },
+    {
+      "id": "p141-005",
+      "pdfPage": 141,
+      "printedPage": 126,
+      "kind": "paragraph_or_section",
+      "text": "Explaining Individual Events or Acts What caused the 2010 volcanic eruptions in Iceland? Why is Facebook so popular? Like our question about the Sandy Hook massacre, these questions seek explanations of individual historical events. First, as we saw in the Sandy Hook case, so many different stories for the same event can make sense. Sec- ond, the way we explain events is greatly influenced by social and political forces, as well as by individual perspectives regarding beliefs. Also, a common bias is the fundamental attribution error, in which we typically overestimate the importance of personal tendencies relative to situational factors in inter- preting the behavior of others. That is, we tend to see the cause of others’ behavior as coming from within (their personal characteristics) rather than from without (situational forces). So, for example, when people steal, we are likely to view the stealing initially as a result of their tendency to be immoral, to their lacking a conscience, or to the bad choices they made. However, we should also consider the role of outside circumstances such as poverty or peer pressure. A further major problem in constructing the causes of past events is that much evidence relies on the memories of people, and abundant research sug- gests that memories are often greatly distorted. How can we know whether we have a “good” explanation for a particu- lar event or set of events? We can never know for sure. But we can make some progress by asking critical questions. Be wary of accepting the first interpretation of an event you encounter. Search for rival causes and try to compare their credibility. Consider other perspectives from which the event of interest might be viewed. Read multiple"
+    },
+    {
+      "id": "p142-001",
+      "pdfPage": 142,
+      "printedPage": 127,
+      "kind": "running_header",
+      "text": "Chapter 9 • Are There Rival Causes? 127"
+    },
+    {
+      "id": "p142-002",
+      "pdfPage": 142,
+      "printedPage": 127,
+      "kind": "paragraph_or_section",
+      "text": "Parents"
+    },
+    {
+      "id": "p142-003",
+      "pdfPage": 142,
+      "printedPage": 127,
+      "kind": "paragraph_or_section",
+      "text": "Health Birth Nation/ War"
+    },
+    {
+      "id": "p142-004",
+      "pdfPage": 142,
+      "printedPage": 127,
+      "kind": "paragraph_or_section",
+      "text": "Money Weather/ Climate"
+    },
+    {
+      "id": "p142-005",
+      "pdfPage": 142,
+      "printedPage": 127,
+      "kind": "paragraph_or_section",
+      "text": "Race Life Emotion"
+    },
+    {
+      "id": "p142-006",
+      "pdfPage": 142,
+      "printedPage": 127,
+      "kind": "paragraph_or_section",
+      "text": "I create my own destiny! Attractiveness Gender"
+    },
+    {
+      "id": "p142-007",
+      "pdfPage": 142,
+      "printedPage": 127,
+      "kind": "paragraph_or_section",
+      "text": "Religion"
+    },
+    {
+      "id": "p142-008",
+      "pdfPage": 142,
+      "printedPage": 127,
+      "kind": "paragraph_or_section",
+      "text": "Fundamental Attribution Error"
+    },
+    {
+      "id": "p142-009",
+      "pdfPage": 142,
+      "printedPage": 127,
+      "kind": "paragraph_or_section",
+      "text": "versions of events to help expand your viewpoints. We must accept the fact that many events do not have a simple explanation."
+    },
+    {
+      "id": "p142-010",
+      "pdfPage": 142,
+      "printedPage": 127,
+      "kind": "paragraph_or_section",
+      "text": "Evaluating Rival Causes The more plausible the rival causes that you come up with, the less faith you can have in the initial explanation offered, at least until further evidence has been considered. As a critical thinker, you have to assess as best you can how each of the alternative explanations fits the available evidence, trying to be sensitive to your personal biases."
+    },
+    {
+      "id": "p142-011",
+      "pdfPage": 142,
+      "printedPage": 127,
+      "kind": "paragraph_or_section",
+      "text": "Rival Causes and Your Own Communication Causal arguments are among the most difficult for writers to construct. You have to sift through a bunch of possible causes, some that are legitimate and others that are falsely attractive. Then you must show that an actual causal relationship exists. This problem is illustrated in a classic clip of PBS’s Sesame"
+    },
+    {
+      "id": "p143-001",
+      "pdfPage": 143,
+      "printedPage": 128,
+      "kind": "running_header",
+      "text": "128 Chapter 9 • Are There Rival Causes?"
+    },
+    {
+      "id": "p143-002",
+      "pdfPage": 143,
+      "printedPage": 128,
+      "kind": "paragraph_or_section",
+      "text": "Street, during which the Muppet Bert found Ernie holding a banana to his ear. Bert asked him about his peculiar behavior and Ernie responded, “Listen, Bert, I use this banana to keep the alligators away.” An irritated Bert pointed out that there are no alligators on Sesame Street, to which Ernie proudly replied, “Right. It’s doing a good job causally, isn’t it, Bert?” Ernie mistakenly reasoned that two simultaneous events were related."
+    },
+    {
+      "id": "p143-003",
+      "pdfPage": 143,
+      "printedPage": 128,
+      "kind": "paragraph_or_section",
+      "text": "Exhibit 9-1 In Comparing Causes, Apply the Following Criteria"
+    },
+    {
+      "id": "p143-004",
+      "pdfPage": 143,
+      "printedPage": 128,
+      "kind": "paragraph_or_section",
+      "text": "✓ Their logical soundness. Which ones make the most sense to you. ✓ Their consistency with other knowledge that you have. ✓ Their previous success in explaining or predicting similar events. ✓ The extent to which the explanation is implied by a greater variety of accepted truths than other explanations. ✓ The extent to which it has been disconfirmed by fewer accepted beliefs. ✓ The extent to which it explains a larger number and variety of facts than compet- ing explanations."
+    },
+    {
+      "id": "p143-005",
+      "pdfPage": 143,
+      "printedPage": 128,
+      "kind": "paragraph_or_section",
+      "text": "After you prove that a relationship exists, you must then demonstrate that the relationship moves in the direction you suggest. That is, A caused B, not B caused A, or C caused both A and B. Or something else entirely—in J.K. Rowling’s Harry Potter series, the author recreates the classic chicken and the egg riddle about causal direction as “Which came first, the phoenix or the flame?” Luna Lovegood, a whimsical friend of the main characters, answered correctly: “A circle has no beginning.” Lastly, you may want to demonstrate that the causal relationships you focused on explain the phenomenon better than the alternatives. This entire process can be overwhelming. We suggest you break it down into steps. The first of these steps involves some creative thinking."
+    },
+    {
+      "id": "p143-006",
+      "pdfPage": 143,
+      "printedPage": 128,
+      "kind": "paragraph_or_section",
+      "text": "Exploring Potential Causes You start the writing process like any other argument. You decide on a par- ticular issue that interests you. In this instance, you are looking for an issue that explores causality. Such an issue may mention the term cause explicitly, such as “What were the causes of AMC’s The Walking Dead’s record-breaking viewership on cable television?” or “What causes diseases to become resistant to treatment?” Once you decide on an issue, your next step is to brainstorm potential answers to the question. The process can be a creative one. One excellent way to approach the task is to adopt the questioning attitude of an annoying 5-year-old. Keep asking why. Let’s return to our example of AMC’s The"
+    },
+    {
+      "id": "p144-001",
+      "pdfPage": 144,
+      "printedPage": 129,
+      "kind": "running_header",
+      "text": "Chapter 9 • Are There Rival Causes? 129"
+    },
+    {
+      "id": "p144-002",
+      "pdfPage": 144,
+      "printedPage": 129,
+      "kind": "paragraph_or_section",
+      "text": "Walking Dead to demonstrate. Why did The Walking Dead break cable records? Well, maybe because 18- to 49-year-olds like zombies. Enter the 5-year-old’s attitude: “Why do they like zombies?” How would you answer that question?"
+    },
+    {
+      "id": "p144-003",
+      "pdfPage": 144,
+      "printedPage": 129,
+      "kind": "paragraph_or_section",
+      "text": "Lessons Learned"
+    },
+    {
+      "id": "p144-004",
+      "pdfPage": 144,
+      "printedPage": 129,
+      "kind": "paragraph_or_section",
+      "text": "1. Many kinds of events are open to explanation by rival causes. 2. Experts can examine the same evidence and discover different causes to explain it. 3. Most communicators will provide you with only their favored causes; the criti- cal reader or listener must generate rival causes. 4. Generating rival causes is a creative process; usually, such causes will not be obvious. 5. Finally, the certainty of a particular causal claim is inversely related to the num- ber of plausible rival causes. Hence, identifying the multiple rival causes gives the critical thinker the proper sense of intellectual humility."
+    },
+    {
+      "id": "p144-005",
+      "pdfPage": 144,
+      "printedPage": 129,
+      "kind": "paragraph_or_section",
+      "text": "What might our inner youngster ask next? “Why else?” The Walking Dead filled a niche that no other network filled. “Why else?” The acting, writing, and directing were well executed. “Why else?” You get the picture. Your friends, classmates, and other people in your life can help you during the brainstorming stage. They might think of a cause that had not crossed your mind."
+    },
+    {
+      "id": "p144-006",
+      "pdfPage": 144,
+      "printedPage": 129,
+      "kind": "paragraph_or_section",
+      "text": "Practice Exercises Each of the following examples provides an argument to support a causal claim. Try to generate rival causes for such claims. Then try to determine how much you have weakened the author’s claim by knowledge of rival causes."
+    },
+    {
+      "id": "p144-007",
+      "pdfPage": 144,
+      "printedPage": 129,
+      "kind": "paragraph_or_section",
+      "text": "Passage 1 Are the children of parents without college degrees more likely to be poor? To find out, researchers recently sampled 552 people who were on government assistance to see how many would say that one, or both, of their parents lacked college degrees. The sample and results were obtained by sending out a voluntary survey to people on government assistance in the states of Ohio, Kentucky, and West Virginia. The survey revealed that 85 percent of the respondents had at least one parent who lacked a college degree. The researchers also randomly surveyed 552 people who did not receive government assistance in the same three states. Of this sample, only 40 percent claimed that at least one parent lacked a college degree."
+    },
+    {
+      "id": "p145-001",
+      "pdfPage": 145,
+      "printedPage": 130,
+      "kind": "running_header",
+      "text": "130 Chapter 9 • Are There Rival Causes?"
+    },
+    {
+      "id": "p145-002",
+      "pdfPage": 145,
+      "printedPage": 130,
+      "kind": "paragraph_or_section",
+      "text": "Passage 2 Why did the corporate executive steal funds from his business? A close look at his life can provide a clear and convincing answer. The executive comes from a very successful family where his parents are doctors and his siblings are lawyers. As a corporate executive, he was not making as much money as his family members. Also, the executive believes heavily in the American dream and the idea that if one works hard enough that person will succeed. However, despite his hard work, the executive has had a number of recent business failures, including losing a substantial sum of money in the stock market. To make matters worse, his children need braces. To live up to expectations, become a success, and provide for his family, the executive had to steal the money from his business."
+    },
+    {
+      "id": "p145-003",
+      "pdfPage": 145,
+      "printedPage": 130,
+      "kind": "paragraph_or_section",
+      "text": "Passage 3 Increased amounts of germs and bacteria on college campuses cause higher rates of illness in college students. College students are less likely to sanitize living areas and common areas on campus, which in turn cre- ates excessive germs on surfaces and in the air, leading to more sickness in students."
+    },
+    {
+      "id": "p145-004",
+      "pdfPage": 145,
+      "printedPage": 130,
+      "kind": "paragraph_or_section",
+      "text": "Sample Responses Passage 1 Conclusion: \u0007The children of parents without college degrees are more likely to be poor than the children of parents with college degrees. Reason: \u0007More people on government assistance reported having at least one parent without a degree than those not on government assistance."
+    },
+    {
+      "id": "p145-005",
+      "pdfPage": 145,
+      "printedPage": 130,
+      "kind": "paragraph_or_section",
+      "text": "Note that the results presented are from one study without reference to how typical these results are. We also do not know where this informa- tion was published, so we can make no assessments regarding how rigorously the study was reviewed before publication. However, we can ask some useful questions about the study. The sample size was quite large, but its breadth is questionable. Although multiple states were sampled, to what extent are the people using gov- ernment assistance programs in these states typical of poor people across the nation? For example, different states have different requirements a person must meet before a person can seek government assistance. Also, how do poor people on government assistance compare to poor people who have not sought help?"
+    },
+    {
+      "id": "p146-001",
+      "pdfPage": 146,
+      "printedPage": 131,
+      "kind": "running_header",
+      "text": "Chapter 9 • Are There Rival Causes? 131"
+    },
+    {
+      "id": "p146-002",
+      "pdfPage": 146,
+      "printedPage": 131,
+      "kind": "paragraph_or_section",
+      "text": "Perhaps the most important sampling problem was the lack of a ran- dom sample. While the people who did not use government assistance were randomly selected in the three states, the respondents who were on government assistance were selected on a voluntary basis. Do those who volunteered to take the survey differ greatly from those who did not volunteer? For example, it’s possible that males were 80 percent more likely to take the survey than females were. This would make the sample disproportionately male and prevent the sample from accurately representing the poor population at large. The researchers would have to provide us with more information about the sample to assure us that it was not biased. How accurate are the rating measurements? First, no definition for poor is given beyond those answering the survey who were on govern- ment assistance at the time. But people use government assistance for a variety of reasons. For example, Medicare could be considered govern- ment assistance, and one can become eligible for Medicare simply by being over 65 and being eligible for Social Security. Thus, not only are we uncertain of whether the population was fairly sampled, but we are also uncertain if a participant was actually poor. Also questionable is the fact that the selection of the supposed control group of people who were not poor is based on self-assess- ment. We know that there is a socially acceptable answer of not being poor, and people tend to give socially acceptable answers when they know them. Also, as previously mentioned, it’s possible for someone to be poor and not seek help. This occurrence could further slant the control group if any of the participants were indeed poor but did not report themselves as poor. We would want to know more about the accuracy of these ratings before we could have much confidence in the conclusion."
+    },
+    {
+      "id": "p146-003",
+      "pdfPage": 146,
+      "printedPage": 131,
+      "kind": "paragraph_or_section",
+      "text": "Passage 2 Conclusion: \u0007The executive stole money from his company to compete with his family members, to show that he is not a failure, and to provide for his family. Reason: \u0007The executive was probably concerned with all of the above ­elements."
+    },
+    {
+      "id": "p146-004",
+      "pdfPage": 146,
+      "printedPage": 131,
+      "kind": "paragraph_or_section",
+      "text": "It is possible that all the above factors were important in causing the corporate executive to steal from his company. But many other people in society have the same pressures put upon them, and they do not re- sort to illegal means to obtain money. Are there other possible causes for such behavior? As in the case of any act of terrorism, there may be many alternative plausible explanations. For example, we would want"
+    },
+    {
+      "id": "p147-001",
+      "pdfPage": 147,
+      "printedPage": 132,
+      "kind": "running_header",
+      "text": "132 Chapter 9 • Are There Rival Causes?"
+    },
+    {
+      "id": "p147-002",
+      "pdfPage": 147,
+      "printedPage": 132,
+      "kind": "paragraph_or_section",
+      "text": "to know more about his childhood and more about recent events in his life. • Has the corporate executive had any recent disagreements with his boss? • Has he been using drugs? • Has he had any recent highly stressful experiences? • Does he have a history of stealing? After the fact, we can always find childhood experiences that make sense as causes of adult behavior. Before we draw causal conclusions, however, we must seek more evidence to prove that one set of events caused the other than the mere fact that one set of events preceded the other set. We must also be wary not to fall victim to the fundamental attribution error and be certain to consider external causal factors, as well as internal ones."
+    }
+  ],
+  "sourceVerification": {
+    "status": "text_extracted; visual and semantic source audit pending",
+    "method": "user uploaded 12th edition PDF",
+    "sourceBlockCount": 82
+  },
+  "warnings": [
+    "All figures, exercises, sample responses and hyphenations must be compared to PDF image before G0 full approval.",
+    "This source file is untranslated English material; no Chinese draft currently exists."
+  ]
+}

@@ -26,3 +26,5 @@
 - [chapter-6.json](./chapter-6.json)：第 6 章 PDF 86–102 页，116 个英文来源块，谬误定义、练习及两份原书示范回答已定位。
 
 - [chapter-7.json](./chapter-7.json)：第 7 章 PDF 103–114 页，66 个来源块，证据类型 Exhibit 7-1、个案/证言及练习位置已记录。
+
+- [chapter-9.json](./chapter-9.json)：第 12 版第 9 章 PDF 134–147 页，共 82 个英文原文块；**仍待逐页图文检查和中文初译**。

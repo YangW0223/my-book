@@ -222,7 +222,7 @@
     {
       "id": "chapter-9",
       "kind": "chapter",
-      "status": "not_started",
+      "status": "in_progress",
       "pdfPages": [
         134,
         147
@@ -230,9 +230,11 @@
       "title": "Are There Rival Causes?",
       "titleZhWorking": "是否存在其他可能的原因？",
       "estimatedEnglishWords": 4941,
-      "chapterSectionAuditStatus": "toc_checked_full_visual_audit_pending",
+      "chapterSectionAuditStatus": "Original source text extracted, full visual audit and G1 Chinese translation pending",
       "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started"
+      "independentReviewStatus": "not_started",
+      "sourcePath": "sources/chapter-9.json",
+      "sourceBlockCount": 82
     },
     {
       "id": "chapter-10",
@@ -361,5 +363,5 @@
     }
   ],
   "lastPlanningAudit": "2026-12-12: PDF metadata, TOC, bookmarks and section boundary audit completed; full visual QA not yet performed",
-  "lastContentProgressAudit": "2026-12-12: chapter 7 initial draft complete, not reviewed"
+  "lastContentProgressAudit": "2026-12-12: chapter 8 draft complete, chapter 9 English source extracted; Chinese chapter 9 pending"
 }
