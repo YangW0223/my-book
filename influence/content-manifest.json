@@ -1523,7 +1523,7 @@
       "plannedUnits": "章首引入；Primitive Automaticity；Modern Automaticity；Shortcuts Shall Be Sacred；SUMMARY",
       "status": "draft",
       "sourceAuditStatus": "source_blocks_registered_all_1_images_viewed",
-      "translatorSelfReviewStatus": "not_started",
+      "translatorSelfReviewStatus": "completed_pending_independent_review",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/chapter-9.json",
       "draftPath": "drafts/chapter-9.json",
@@ -1565,7 +1565,7 @@
       "draftArchive": {
         "status": "uploaded_private_library",
         "location": "/my-book/influence/drafts/chapter-9.json",
-        "sha256": "0309daf9513cae13622a46687c21be02612c4f23dd6e3fa0535ebdeef2233194"
+        "sha256": "8ef10c67b10c06d08edd43ca4ff792a04fcbb7d671e90c011981cb8d1889862e"
       },
       "sourceArchive": {
         "location": "/my-book/influence/sources/chapter-9.json",
@@ -1573,12 +1573,44 @@
       },
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/chapter-9.md",
-        "status": "coverage_record_only"
+        "status": "translator_self_review_completed",
+        "sha256": "0a5f6b7aaae978f821c7e44baffe6fdf051ad5566195279346006fd631b1bf7c"
       },
       "pendingItems": [
-        "原文历史统计与作者措辞待语义审校；不作时代更新。",
-        "三遍自检及独立审校未执行。"
-      ]
+        "独立审校待执行。",
+        "公开传播许可待核验。"
+      ],
+      "initialReview": {
+        "date": "2026-12-12",
+        "status": "completed",
+        "passes": [
+          "source_comparison",
+          "chinese_readthrough",
+          "final_source_recheck"
+        ],
+        "reviewedBlockCount": 45,
+        "fullySelfReviewedBlockCount": 45,
+        "correctedBlocks": 34,
+        "closedEarlierPendingBlocks": [],
+        "remainingG1": [],
+        "completedUnits": [
+          "T00",
+          "T01",
+          "T02",
+          "T03",
+          "T04",
+          "notes"
+        ],
+        "sourceSha256": "0ff78da67f1a4a507307396b178b93a02309583008e7be6d4b4628c7edfa1aa5",
+        "previousDraftSha256": "0309daf9513cae13622a46687c21be02612c4f23dd6e3fa0535ebdeef2233194",
+        "readbackSha256": "8ef10c67b10c06d08edd43ca4ff792a04fcbb7d671e90c011981cb8d1889862e",
+        "proofreadingReadbackSha256": "0a5f6b7aaae978f821c7e44baffe6fdf051ad5566195279346006fd631b1bf7c",
+        "verifiedOriginalMarkupHashes": 45,
+        "visuallyReviewedImages": 1,
+        "verifiedNoteTargets": 1,
+        "independentReviewStatus": "not_started",
+        "nextUnit": "acknowledgments"
+      }
     },
     {
       "id": "acknowledgments",
@@ -2108,8 +2140,8 @@
     "publishedChapterCount": 0,
     "status": "preparing",
     "partialDraftCount": 7,
-    "translatorSelfReviewCompletedCount": 8,
-    "currentTask": "chapter-9",
+    "translatorSelfReviewCompletedCount": 9,
+    "currentTask": "acknowledgments",
     "accessibleScopeReviewCompletedButG1BlockedCount": 6
   }
 }
