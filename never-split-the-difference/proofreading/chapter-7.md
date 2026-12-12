@@ -15,3 +15,9 @@
 - 保留概述的来源块为 `chapter-7-b0020`、`chapter-7-b0036`。
 - 修订前草稿 SHA-256 `eb0861a6be775720dfaf9def66e882919ca7cb497664b5d256c9b43f26b7d03f`。修订后草稿 SHA-256 `4a8e6ef08037c7ec4fd0827a8ff8b1e21f92df62b1735398c8f6004ce8989d28`。
 - 私人审校记录 SHA-256 `cb775556f909a28bf839afb4aa34d481dfa74243de7185c69ea1fd0c5f3ccac7`，定向检查 SHA-256 `7f571daf2f4c4faf36efac14dd6e3dbcb644a02e87cdabad042b030c8fb41d01`。 本章ID、顺序、非空、原注和稿件回读校验通过。
+
+## 2026-12-12 概述段定向复核
+
+- 163 个来源块与原件对应。补齐 0 个，保留概述 2 个。普通块已自检，2处带提示概述。
+- 草稿 SHA-256 `6c8b2d32795320a8b5a3d1fbefb8b33c8f8ad01451770b1b58d5f868a6f658a3`。私人记录 SHA-256 `752a61fbaf5f224ec1dd11c31cffacab1f1024764c813d3eb323d351efdc0c94`，定向核验证据 SHA-256 `765e39d459978d0c536b07f16046c5c4afd54477c0062dc72f557e0cb0b44d43`。
+- 已标注的概述块：`chapter-7-b0020`、`chapter-7-b0036`。
