@@ -1,11 +1,11 @@
 # dedication｜献词（Dedication）
 
-- 状态：三遍译者自检完成，待独立审校（私人草稿）
+- 状态：独审通过，已存私人审定稿。
 - 来源：`OEBPS/text/9780062937674_Dedication.xhtml#ded`（spine 第 3 项），SHA-256 `05e73e71490f4fa8d2297f81f8326f4938a14661bcd98683c935e51d614bbc45`。
 - 约词数：43（不含图中字符）；图像引用：0；正文集中尾注引用：0。
 - 上一项：[title-page](./title-page.md)；下一项：[table-of-contents](./table-of-contents.md)。
 - 目标：私人 `sources/dedication.json`、`drafts/dedication.json`、独审通过后 `translations/dedication.json`；审校记录 `proofreading/dedication.md`；获授权后才可生成正式阅读页面。
-- 阻塞：公开传播许可未核验；独立审校尚未执行。
+- 阻塞：公开传播许可待核验。
 
 ## G0 来源与拆分
 
@@ -31,9 +31,9 @@
 
 ### 独立审校
 
-- [ ] 另一审校者/独立代理全篇逐块英中核对，记录身份、覆盖范围、真实哈希及问题依据。
-- [ ] 译者完成重要问题修订，独审者复核受影响内容，记录最终哈希及明确通过结论。
-- [ ] 独审通过才晋级私人 translations/dedication.json，同步 TODO、清单与审校证据。无独审不得晋级。
+- [x] 另一审校者/独立代理全篇逐块英中核对，记录身份、覆盖范围、真实哈希及问题依据。
+- [x] 译者完成重要问题修订，独审者复核受影响内容，记录最终哈希及明确通过结论。
+- [x] 独审通过才晋级私人 translations/dedication.json，同步 TODO、清单与审校证据。无独审不得晋级。
 
 ## G3–G5 发布与验证
 
@@ -58,3 +58,7 @@
 - 实际XHTML逐段核对4个来源块（其中一个自然句跨两段），保留既有ID和两个XPath。中文通读局部优化两处，最终逐块回核；无插图、原注或练习。 4/4块均完成第一遍原文逐块对照、第二遍中文通读、第三遍最终英中回核；缺失、重复、空译、无来源译文均0。G1通过。
 - 新草稿SHA-256 `e4660701f48543018af3456bdc3195605eac1db04705c7857c6dde6ddb8520a7`，已覆盖保存于私人 `/my-book/influence/drafts/dedication.json`，重新取回核验字节与哈希完全一致；旧稿保存在私人review-history/2026-12-12-initial/。完整私有审校报告 `/my-book/influence/proofreading/dedication.md`，SHA-256 `9a592017c65f60732ce5702087501606694c92a9149348d2fd9488bbe90b4d11`。
 - 三遍自检完成，待独立审校；无G2放行、无正式译文或公开发布，未执行构建。GitHub仅提交元数据。下一项：`table-of-contents`。
+
+## 2026-12-12 独审结果
+
+逐块对照 4/4，完整处理 4，待核 0。缺失映射、重复及无来源译文均为 0。独审通过，已存私人审定稿。参见[审校人与版本证据](../proofreading/dedication.md)。

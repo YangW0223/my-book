@@ -1,6 +1,16 @@
-# 献词｜三遍自检状态摘要（非独立审校）
+# 献词｜审校记录
 
+## 2026-12-12 独立审校
 
+- 独立审校者 `front_g2`，与初译和初审分开执行，依据 2021 年增订版 EPUB 和私人来源逐块对读。逐块对照 4/4，完整处理 4，待核 0。缺失映射、重复及无来源译文均为 0。
+- EPUB SHA-256 `05e73e71490f4fa8d2297f81f8326f4938a14661bcd98683c935e51d614bbc45`
+- `sources/dedication.json` SHA-256 `f0bab58dd39ff72a62627ff5a346e33c194b9f9eed7ff3bbfe0ed671d4abe188`
+- `drafts/dedication.json` 送审 SHA-256 `e4660701f48543018af3456bdc3195605eac1db04705c7857c6dde6ddb8520a7`，复核 SHA-256 `e4660701f48543018af3456bdc3195605eac1db04705c7857c6dde6ddb8520a7`
+- 修订 0 块（未改动原稿），关闭初审遗留 0 块。独立审校通过。4 块逐一英中对照，三则献词的指代、并列句式与情感程度准确，跨段续句完整。
+- `translations/dedication.json` SHA-256 `1fdad82b808fe8ab361244baaff6dba3477bf4b8ac8efc5d392e0f30e47dfcf4`。独审通过后仅更新外层状态和版本依据，逐块内容与复核稿完全相同。
+- 完整英文依据、原译、修订与核对说明见私人 `proofreading/dedication.md`，SHA-256 `bfd6ff2bcea81094ae26e14dc728e913f182c8ea8bc9db0c8d78b98c96e0fd8a`。
+
+## 初审历史
 
 ## 2026-12-12 · 三遍译者自检
 
