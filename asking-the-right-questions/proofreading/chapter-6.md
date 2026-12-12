@@ -30,3 +30,12 @@
 - `p97-007`（P1）：`Why did you lie to me about where you were going with your boyfriend?` 是质问去向信息为什么撒谎，旧译“说要和男朋友去别的地方”加入了原文没有的“别的地方”，现改为“你为什么要在和男朋友去哪里的事情上骗我？”。
 - `p99-007/p100-002`（P1位置）：英文第99页仅到 `passing laws`，第100页续为 `that allow gay marriage`，旧中文把“允许同性婚姻”提前译入第99页；现按源文跨页归属调整，无删改该反面练习论证。
 - 修改后草稿SHA-256：`e4fc7d7ff0b8afcf9b6fa5dc8cdecd59a67d86767a11edd1a3e745841b02ac16`。相关观点属于供谬误分析的练习，不代表确认其真实性或赞同；后续需独立审校检验。
+
+## 2026-12-12 · 并行成果保留后的审前精修（非独审）
+
+本轮基于较新的main已有内容逐项作必要改动，没有把旧审查分支整份译稿覆盖回main：
+- **p95-006**：原文The planning fallacy is a special case / of wishful thinking跨页，删除人为双破折号和重复修饰的一部分。
+- **p96-002**：与p95-006合读为‘计划谬误是愿望式思考的一种特殊形式’，正式排版仍需自然段级拼接。
+- **p100-002**：polygamy不局限一夫多妻；原书这段是论证谬误练习材料，不能当成作者赞同主张。
+
+草稿SHA-256修订前`e4fc7d7ff0b8afcf9b6fa5dc8cdecd59a67d86767a11edd1a3e745841b02ac16`，修订后`6c224da8468e48fbbfbfa8c3cf37c73d5c12b953e5516943ede76600034ec9e7`。这不是独立审校，G2不放行。
