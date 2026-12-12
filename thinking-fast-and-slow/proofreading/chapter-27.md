@@ -1,3 +1,33 @@
+# 第 27 章 · 禀赋效应 · 修订与独立复核
+
+2026-12-12　|　G2 通过　|　私人审定稿，未发布
+
+修订与自检由 AI 代理 prediction 完成，独立复核由 AI 代理 prospects 完成。覆盖 72 组，从 `chapter-27-001` 到 `chapter-27-072`。修订 8 处译文，另列 1 条译注。
+
+## 核验版本
+
+- 原版 EPUB SHA-256　`42b95962005cffe54197bc782d75ab5c75e58df8a2edbfc26ccbaad86c927bd3`
+- 英文块 `sources/chapter-27.json`　`7b49441a6d1824145381bfdd983b01956cdf76601646488e398dd049fc06ef6e`
+- 初稿 `drafts/chapter-27.json`　`793f07a7cf1658bad8b7b133f06261666b74a5dd1b4e1f4d974a78ba52112bdd`
+- 修订单 `revisions/chapter-27.json`　`9e483684800efb4959a0fbefd33108de3c948b4f9f6dcec2d3243990f65ba9e8`
+- 审定稿 `translations/chapter-27.json`　`b8dc9a5ad0e07b9b5a68c91c35e1ce6a1da7efe01f0b747bba7df76b064eaacb`
+
+## 复核范围
+
+全篇逐块对照，中文通读，复核修订及相邻内容。分篇保留校注和版本差异，审校包中可按编号查阅英文依据、原译、处理结果、定稿和独立结论。
+
+[首轮审读记录](./independent-01/chapter-27.md) · [篇章进度](../todo/chapter-27.md)
+
+- chapter-27-021.1 · P2 · 已修订 · 已复核
+- chapter-27-038.1 · P1 · 已修订 · 已复核
+- chapter-27-041.1 · P2 · 已修订 · 已复核
+- chapter-27-070.1 · P1 · 已修订 · 已复核
+- chapter-27-072.1 · P2 · 修订译文并另附译注 · 已复核
+
+---
+
+## 归档的初稿记录（仅反映当时进度）
+
 # 第27章：禀赋效应审校状态记录（初稿阶段）
 
 - 原件 SHA-256：`42b95962005cffe54197bc782d75ab5c75e58df8a2edbfc26ccbaad86c927bd3`。
