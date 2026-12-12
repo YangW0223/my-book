@@ -35,7 +35,7 @@
       "kind": "front_matter",
       "title": "Cover and title page",
       "titleZhWorking": "封面与扉页",
-      "status": "reviewed",
+      "status": "published",
       "epubResources": [
         "titlepage.xhtml",
         "text/part0000.html"
@@ -90,7 +90,7 @@
       "kind": "front_matter",
       "title": "Dedication",
       "titleZhWorking": "献词",
-      "status": "reviewed",
+      "status": "published",
       "epubResources": [
         "text/part0001.html"
       ],
@@ -139,7 +139,7 @@
       "kind": "table_of_contents",
       "title": "Contents and Guide",
       "titleZhWorking": "目录与电子书导航",
-      "status": "reviewed",
+      "status": "published",
       "epubResources": [
         "text/part0002_split_000.html",
         "text/part0002_split_001.html"
@@ -189,7 +189,7 @@
       "kind": "chapter",
       "title": "THE NEW RULES",
       "titleZhWorking": "谈判的新规则",
-      "status": "in_progress",
+      "status": "published_annotated",
       "epubResources": [
         "text/part0003.html"
       ],
@@ -292,7 +292,7 @@
       "kind": "chapter",
       "title": "BE A MIRROR",
       "titleZhWorking": "镜像回应",
-      "status": "in_progress",
+      "status": "published_annotated",
       "epubResources": [
         "text/part0004.html"
       ],
@@ -392,7 +392,7 @@
       "kind": "chapter",
       "title": "DON’T FEEL THEIR PAIN, LABEL IT",
       "titleZhWorking": "不必感同身受，识别并说出情绪",
-      "status": "reviewed",
+      "status": "published",
       "epubResources": [
         "text/part0005.html"
       ],
@@ -477,7 +477,7 @@
       "kind": "chapter",
       "title": "BEWARE “YES”—MASTER “NO”",
       "titleZhWorking": "警惕“是”，掌握“不”",
-      "status": "reviewed",
+      "status": "published",
       "epubResources": [
         "text/part0006.html"
       ],
@@ -560,7 +560,7 @@
       "kind": "chapter",
       "title": "TRIGGER THE TWO WORDS THAT IMMEDIATELY TRANSFORM ANY NEGOTIATION",
       "titleZhWorking": "让对方说出立即改变任何谈判的两个词",
-      "status": "reviewed",
+      "status": "published",
       "epubResources": [
         "text/part0007.html"
       ],
@@ -654,7 +654,7 @@
       "kind": "chapter",
       "title": "BEND THEIR REALITY",
       "titleZhWorking": "改变对方对现实的认知",
-      "status": "in_progress",
+      "status": "published_annotated",
       "epubResources": [
         "text/part0008.html"
       ],
@@ -754,7 +754,7 @@
       "kind": "chapter",
       "title": "CREATE THE ILLUSION OF CONTROL",
       "titleZhWorking": "让对方以为自己掌控着局面",
-      "status": "in_progress",
+      "status": "published_annotated",
       "epubResources": [
         "text/part0009.html"
       ],
@@ -861,7 +861,7 @@
       "kind": "chapter",
       "title": "GUARANTEE EXECUTION",
       "titleZhWorking": "确保协议得到执行",
-      "status": "in_progress",
+      "status": "published_annotated",
       "epubResources": [
         "text/part0010.html"
       ],
@@ -961,7 +961,7 @@
       "kind": "chapter",
       "title": "BARGAIN HARD",
       "titleZhWorking": "有力地讨价还价",
-      "status": "reviewed",
+      "status": "published",
       "epubResources": [
         "text/part0011.html"
       ],
@@ -1031,7 +1031,7 @@
       "kind": "chapter",
       "title": "FIND THE BLACK SWAN",
       "titleZhWorking": "寻找黑天鹅",
-      "status": "in_progress",
+      "status": "published_annotated",
       "epubResources": [
         "text/part0012.html"
       ],
@@ -1176,7 +1176,7 @@
       "kind": "back_matter",
       "title": "Acknowledgments",
       "titleZhWorking": "致谢",
-      "status": "reviewed",
+      "status": "published",
       "epubResources": [
         "text/part0013.html"
       ],
@@ -1226,7 +1226,7 @@
       "kind": "appendix",
       "title": "Prepare a Negotiation One Sheet",
       "titleZhWorking": "制作一页纸谈判准备表",
-      "status": "reviewed",
+      "status": "published",
       "epubResources": [
         "text/part0014.html"
       ],
@@ -1281,7 +1281,7 @@
       "kind": "notes",
       "title": "Notes",
       "titleZhWorking": "原书尾注",
-      "status": "reviewed",
+      "status": "published",
       "epubResources": [
         "text/part0015.html"
       ],
@@ -1391,7 +1391,7 @@
       "kind": "index",
       "title": "Index",
       "titleZhWorking": "索引",
-      "status": "reviewed",
+      "status": "published",
       "epubResources": [
         "text/part0016.html"
       ],
@@ -1461,7 +1461,7 @@
       "kind": "back_matter",
       "title": "About the Authors",
       "titleZhWorking": "关于作者",
-      "status": "reviewed",
+      "status": "published",
       "epubResources": [
         "text/part0017.html"
       ],
@@ -1524,7 +1524,7 @@
       "kind": "back_matter",
       "title": "Bookperk advertisement",
       "titleZhWorking": "出版方推广页",
-      "status": "reviewed",
+      "status": "published",
       "epubResources": [
         "text/part0018.html"
       ],
@@ -1589,7 +1589,7 @@
       "kind": "back_matter",
       "title": "Credits",
       "titleZhWorking": "制作人员",
-      "status": "reviewed",
+      "status": "published",
       "epubResources": [
         "text/part0019.html"
       ],
@@ -1651,7 +1651,7 @@
       "kind": "back_matter",
       "title": "Copyright",
       "titleZhWorking": "版权信息",
-      "status": "reviewed",
+      "status": "published",
       "epubResources": [
         "text/part0020.html"
       ],
@@ -1713,7 +1713,7 @@
       "kind": "back_matter",
       "title": "About the Publisher",
       "titleZhWorking": "关于出版社",
-      "status": "reviewed",
+      "status": "published",
       "epubResources": [
         "text/part0021.html"
       ],
@@ -1778,11 +1778,13 @@
     "plannedEntries": 22,
     "draftCount": 16,
     "independentReviewedCount": 16,
-    "publishedCount": 0,
+    "publishedCount": 22,
     "partialDraftCount": 6,
     "independentReviewedChapters": 4,
     "annotatedScopeReviewedCount": 6,
-    "independentReviewDecisionsCount": 22
+    "independentReviewDecisionsCount": 22,
+    "publishedChapters": 10,
+    "publishedAnnotatedChapters": 6
   },
   "publicRights": "user_confirmed_chinese_translation_only",
   "structureAudit": {
@@ -1899,6 +1901,9 @@
     "originalImagesIncluded": false,
     "sourceEpubIncluded": false,
     "catalogue": "index.html",
-    "pagesUrl": "https://yangw0223.github.io/my-book/never-split-the-difference/"
+    "pagesUrl": "https://yangw0223.github.io/my-book/never-split-the-difference/",
+    "status": "published",
+    "commit": "44d4e94dcced73c75adf48aa5b5a35403b63b528",
+    "pagesRunId": 48989859258
   }
 }

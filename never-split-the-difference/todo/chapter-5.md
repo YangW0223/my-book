@@ -1,11 +1,11 @@
 # chapter-5｜让对方说出立即改变任何谈判的两个词（TRIGGER THE TWO WORDS THAT IMMEDIATELY TRANSFORM ANY NEGOTIATION）
 
-- 状态：独审通过，私人审定稿
+- 状态：独审通过，中文阅读版已发布。
 - 来源：`Never-Split-the-Difference-2016-English.epub` / `text/part0007.html` / `_idParaDest-12`
 - 原件 SHA-256：`84a69519add24bc910a7489056353244fc379218a386a93a1296cdc27cf74871`
 - 上一项：chapter-4；下一项：chapter-6
 - 目标：`drafts/chapter-5.json` → 独审通过才晋级 `translations/chapter-5.json`；chapter-5.html。
-- 风险：严分 That's right 与 You're right；总结复述与情绪识别；公开传播许可未核验。
+- 风险：严分 That's right 与 You're right；总结复述与情绪识别。
 
 ## G0 来源与拆分
 - [x] 核对实际源件 SHA-256、篇章起止、完整标题、段落、资源引用和图文/注释。
@@ -37,10 +37,10 @@
 - [x] 独审通过后晋级 translations、同步内容清单与状态；未通过继续留草稿。
 
 ## G3–G5 技术与交付
-- [ ] 核实版权及发布权限（未获许可仅私人保存）。
-- [ ] 适用时生成整篇正式 HTML，核验目录、相邻链接、锚点与离线注释。
-- [ ] 运行适用构建与技术验证，确认未破坏其他书籍。
-- [ ] 实际提交，回读远端 SHA 与文件；同步 TODO 状态。
+- [x] 用户确认中文译文公开传播授权。英文原件与原图不发布。
+- [x] 核验阅读版 [HTML](../chapter-5.html)、目录、相邻链接、锚点和离线清单。
+- [x] 运行适用构建与技术验证，确认未破坏其他书籍。
+- [x] 回读发布提交 [44d4e94](https://github.com/YangW0223/my-book/commit/44d4e94dcced73c75adf48aa5b5a35403b63b528) 与对应文件。见[部署验收](./99-final-review.md)。
 
 ## 审校及提交记录
 
