@@ -1,3 +1,33 @@
+# 第 16 章 · 原因胜过统计 · 修订与独立复核
+
+2026-12-12　|　G2 通过　|　私人审定稿，未发布
+
+修订与自检由 AI 代理 prospects 完成，独立复核由 AI 代理 prediction 完成。覆盖 54 组，从 `chapter-16-001` 到 `chapter-16-054`。修订 15 处译文，另列 0 条译注。
+
+## 核验版本
+
+- 原版 EPUB SHA-256　`42b95962005cffe54197bc782d75ab5c75e58df8a2edbfc26ccbaad86c927bd3`
+- 英文块 `sources/chapter-16.json`　`2a94402baad1cd731c8e94c3c3906716977542aa2e6f7f6515cc6ae041809e03`
+- 初稿 `drafts/chapter-16.json`　`0037dc8bb4eff9203437013467a4aa8223f776e19efcae5241a598f5945a6fbb`
+- 修订单 `revisions/chapter-16.json`　`32bba3cd1900209608804ae6308ea0266360f5695104bc73ab185555762a6cae`
+- 审定稿 `translations/chapter-16.json`　`9dd9f85fdfe6ab1e9b02fb91bf0c01b3cf604464b77ed397445182faad534d0b`
+
+## 复核范围
+
+全篇逐块对照，中文通读，复核修订及相邻内容。分篇保留校注和版本差异，审校包中可按编号查阅英文依据、原译、处理结果、定稿和独立结论。
+
+[首轮审读记录](./independent-01/chapter-16.md) · [篇章进度](../todo/chapter-16.md)
+
+- chapter-16-017.1 · P2 · 已修订 · 已复核
+- chapter-16-036.1 · P2 · 已修订 · 已复核
+- chapter-16-039.1 · P2 · 已修订 · 已复核
+- chapter-16-040.1 · P2 · 已修订 · 已复核
+- chapter-16-046.1 · P2 · 已修订 · 已复核
+
+---
+
+## 归档的初稿记录（仅反映当时进度）
+
 # 第16章：原因胜过统计审校状态记录（初稿阶段）
 
 - 原件 SHA-256：`42b95962005cffe54197bc782d75ab5c75e58df8a2edbfc26ccbaad86c927bd3`。
