@@ -3,7 +3,7 @@
 - 详细计划：[translation-plan.md](../translation-plan.md)
 - 当前：25/25 项均有私人覆盖草稿，5235/5235 个来源块已映射，5181 块完整初译或按计划处理，54 块待核。正文 9/9 章有草稿，G1 完全通过 3/9，独审 0/9，发布 0/9。
 - 原文可用：私人原件已重新取回；SHA-256、ZIP CRC、OPF 25项spine均已核实。
-- 下一项：`about-the-publisher`。完整初审 17/25 单元（正文 3/9）。独审 0/25。
+- 下一项：`99-final-review`。完整初审 18/25 单元（正文 3/9）。独审 0/25。
 - 公开仓库仅存计划及许可范围的元数据，未经许可不上传完整英文原文、源抽取或译文，不发布阅读正文。
 
 ## 初始化核对
@@ -42,7 +42,7 @@
 | 22 | 书后图像资料 | [backmatter-image](./backmatter-image.md) | 1/1 初审完成，待独审 | 见审校分支历史 |
 | 23 | 出版社推广页 | [bookperk-ad](./bookperk-ad.md) | 1/1 初审完成，待独审 | 见审校分支历史 |
 | 24 | 版权页 | [copyright](./copyright.md) | 19/19 初审完成，待独审 | 见审校分支历史 |
-| 25 | 出版社信息 | [about-the-publisher](./about-the-publisher.md) | 34/34映射，34完整初译或按计划处理，待审校 | 本次元数据提交 |
+| 25 | 出版社信息 | [about-the-publisher](./about-the-publisher.md) | 34/34 初审完成，待独审 | 见审校分支历史 |
 
 ## 最近记录
 
@@ -128,3 +128,5 @@
 - 2026-12-12：出版社推广页 1/1 初审完成，待独审，修订 1 块。[审校记录](../proofreading/bookperk-ad.md)。
 
 - 2026-12-12：版权页 19/19 初审完成，待独审，修订 3 块。[审校记录](../proofreading/copyright.md)。
+
+- 2026-12-12：出版社信息 34/34 初审完成，待独审，修订 12 块。[审校记录](../proofreading/about-the-publisher.md)。

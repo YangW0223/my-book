@@ -36,7 +36,7 @@
 | 22 | [backmatter-image](./todo/backmatter-image.md) | 书后图像资料 | `9780062937674_Backmatter.xhtml` | 0 | 1 | 0 | 1/1 初审完成，待独审 |
 | 23 | [bookperk-ad](./todo/bookperk-ad.md) | 出版社推广页 | `9780062937674_BA.xhtml` | 0 | 1 | 0 | 1/1 初审完成，待独审 |
 | 24 | [copyright](./todo/copyright.md) | 版权页 | `9780062937674_Copyright.xhtml#copy` | 271 | 0 | 0 | 19/19 初审完成，待独审 |
-| 25 | [about-the-publisher](./todo/about-the-publisher.md) | 出版社信息 | `About_the_Publisher.xhtml#atp` | 111 | 0 | 0 | 34/34映射，34完整初译或按计划处理，待审校 |
+| 25 | [about-the-publisher](./todo/about-the-publisher.md) | 出版社信息 | `About_the_Publisher.xhtml#atp` | 111 | 0 | 0 | 34/34 初审完成，待独审 |
 
 每篇路径固定为 sources/<id>.json、drafts/<id>.json、translations/<id>.json、proofreading/<id>.md、todo/<id>.md；整章阅读 HTML 若未来取得公开传播许可再按 ID 生成，目录不得展示无正文的假链接。完整源译仅在私人工作区，公开 repo 不放原书/未经许可的译文。具体机器可读映射见 [content-manifest.json](./content-manifest.json)。
 
@@ -148,3 +148,5 @@
 - 2026-12-12 初审：出版社推广页 1/1 初审完成，待独审，修订 1 块。下一项 `copyright`。
 
 - 2026-12-12 初审：版权页 19/19 初审完成，待独审，修订 3 块。下一项 `about-the-publisher`。
+
+- 2026-12-12 初审：出版社信息 34/34 初审完成，待独审，修订 12 块。下一项 `99-final-review`。
