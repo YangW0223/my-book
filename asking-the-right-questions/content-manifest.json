@@ -239,7 +239,7 @@
     {
       "id": "chapter-10",
       "kind": "chapter",
-      "status": "not_started",
+      "status": "in_progress",
       "pdfPages": [
         148,
         157
@@ -247,9 +247,11 @@
       "title": "Are Any Statistics Deceptive?",
       "titleZhWorking": "统计数据是否具有误导性？",
       "estimatedEnglishWords": 3782,
-      "chapterSectionAuditStatus": "toc_checked_full_visual_audit_pending",
+      "chapterSectionAuditStatus": "English text extracted, still requires full visible PDF source audit and Chinese translation",
       "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started"
+      "independentReviewStatus": "not_started",
+      "sourcePath": "sources/chapter-10.json",
+      "sourceBlockCount": 60
     },
     {
       "id": "chapter-11",
@@ -363,5 +365,5 @@
     }
   ],
   "lastPlanningAudit": "2026-12-12: PDF metadata, TOC, bookmarks and section boundary audit completed; full visual QA not yet performed",
-  "lastContentProgressAudit": "2026-12-12: chapter 8 draft complete, chapter 9 English source extracted; Chinese chapter 9 pending"
+  "lastContentProgressAudit": "2026-12-12: chapter-10 source mapped, translation not yet started"
 }

@@ -26,7 +26,7 @@
 | 10 | 第 7 章 · 个人经历、个案、证言与权威陈述作为证据的价值 | 103–114 | ≈4,618 | 草稿完成，未审校 | [chapter-7](./todo/chapter-7.md) |
 | 11 | 第 8 章 · 证据质量如何：个人观察与研究？ | 115–133 | ≈8,028 | 未开始 | [chapter-8](./todo/chapter-8.md) |
 | 12 | 第 9 章 · 是否存在其他可能的原因？ | 134–147 | ≈4,941 | 英文来源已整理，待翻译 | [chapter-9](./todo/chapter-9.md) |
-| 13 | 第 10 章 · 统计数据是否具有误导性？ | 148–157 | ≈3,782 | 未开始 | [chapter-10](./todo/chapter-10.md) |
+| 13 | 第 10 章 · 统计数据是否具有误导性？ | 148–157 | ≈3,782 | 英文来源已整理，待翻译 | [chapter-10](./todo/chapter-10.md) |
 | 14 | 第 11 章 · 遗漏了哪些重要信息？ | 158–169 | ≈4,948 | 未开始 | [chapter-11](./todo/chapter-11.md) |
 | 15 | 第 12 章 · 可以得出哪些合理结论？ | 170–177 | ≈2,689 | 未开始 | [chapter-12](./todo/chapter-12.md) |
 | 16 | 第 13 章 · 妨碍批判性思维的障碍 | 178–187 | ≈3,952 | 未开始 | [chapter-13](./todo/chapter-13.md) |
@@ -133,3 +133,4 @@
 - 待做：逐页图表/图片/页眉页脚与文字提取对照；对这次完整 PDF 建立每章英文来源块；翻译、三遍自检、独立审校和发布。
 - 恢复顺序：根 `AGENTS.md` → `TRANSLATION_PLAN.md` → `TRANSLATION_STANDARDS.md` → 本书 `AGENTS.md` → 本计划 → [TODO 总索引](./todo/README.md) → 当前篇 TODO → 本版 PDF 真实文件和哈希 → GitHub 当前分支。
 - 旧版无效提交定位见 [VERSION_MIGRATION.md](./VERSION_MIGRATION.md)。若后续要将原版 PDF 公开推送，必须先独立确认传播权限；私人文件库已保存不等于 GitHub 文件可访问。
+

@@ -28,3 +28,5 @@
 - [chapter-7.json](./chapter-7.json)：第 7 章 PDF 103–114 页，66 个来源块，证据类型 Exhibit 7-1、个案/证言及练习位置已记录。
 
 - [chapter-9.json](./chapter-9.json)：第 12 版第 9 章 PDF 134–147 页，共 82 个英文原文块；**仍待逐页图文检查和中文初译**。
+
+- [chapter-10.json](./chapter-10.json)：第 12 版 PDF 148–157 页，60 个英文来源块；**尚未中文初译和全面图文核查**。

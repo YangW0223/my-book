@@ -1,0 +1,446 @@
+{
+  "id": "chapter-10",
+  "kind": "chapter",
+  "number": 10,
+  "titleEn": "Are Any Statistics Deceptive?",
+  "format": "PDF",
+  "originalSha256": "0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544",
+  "pdfPages": [
+    148,
+    157
+  ],
+  "printedPages": [
+    133,
+    142
+  ],
+  "blocks": [
+    {
+      "id": "p148-001",
+      "pdfPage": 148,
+      "printedPage": 133,
+      "kind": "chapter_heading",
+      "text": "C H A P T E R"
+    },
+    {
+      "id": "p148-002",
+      "pdfPage": 148,
+      "printedPage": 133,
+      "kind": "body_or_heading",
+      "text": "10 Are Any Statistics Deceptive?"
+    },
+    {
+      "id": "p148-003",
+      "pdfPage": 148,
+      "printedPage": 133,
+      "kind": "body_or_heading",
+      "text": "Learning Objectives 1. Recognize the danger of biased and unknowable statistics. 2. Increase understanding of the importance of alternative forms of averages. 3. Become aware of the dangers of measurement errors. 4. Recognize that a person using a statistic may conclude something quite different from what the statistic itself suggests."
+    },
+    {
+      "id": "p148-004",
+      "pdfPage": 148,
+      "printedPage": 133,
+      "kind": "body_or_heading",
+      "text": "H ow much should you be persuaded by the following passage?"
+    },
+    {
+      "id": "p148-005",
+      "pdfPage": 148,
+      "printedPage": 133,
+      "kind": "body_or_heading",
+      "text": "News bulletin: The economy is greatly improving. Last month alone our unemployment rate decreased by 1 percent."
+    },
+    {
+      "id": "p148-006",
+      "pdfPage": 148,
+      "printedPage": 133,
+      "kind": "body_or_heading",
+      "text": "You should not be very impressed by the above reasoning. The argu- ment might deceive us with statistics! One of the most frequent kinds of evidence that authors present is “statis- tics.” You have probably often heard people use the following phrase to help support their argument: “I have statistics to prove it.” We use statistics (often inappropriately) to reveal increases or decreases in war casualties, to alert the public to changing disease rates, to measure the sales of a new product, to"
+    },
+    {
+      "id": "p148-007",
+      "pdfPage": 148,
+      "printedPage": 133,
+      "kind": "body_or_heading",
+      "text": "133"
+    },
+    {
+      "id": "p149-001",
+      "pdfPage": 149,
+      "printedPage": 134,
+      "kind": "running_header",
+      "text": "134 Chapter 10 • Are Any Statistics Deceptive?"
+    },
+    {
+      "id": "p149-002",
+      "pdfPage": 149,
+      "printedPage": 134,
+      "kind": "body_or_heading",
+      "text": "judge the moneymaking capabilities of certain stocks, to determine the likeli- hood of the next card being the ace, to measure graduation rates for different colleges, to record the frequency of different groups having sex, and to provide input for many other issues. Statistics are evidence expressed as numbers. Such evidence can seem quite impressive because numbers make evidence appear to be very scientific and precise, as though it represents “the facts.” Statistics, however, can, and often do, lie! They do not necessarily prove what they appear to prove."
+    },
+    {
+      "id": "p149-003",
+      "pdfPage": 149,
+      "printedPage": 134,
+      "kind": "body_or_heading",
+      "text": "Graph 1 Graph 2 1,000 1,000 995 900 990 800 Number of Votes"
+    },
+    {
+      "id": "p149-004",
+      "pdfPage": 149,
+      "printedPage": 134,
+      "kind": "body_or_heading",
+      "text": "985 Number of Votes 700 980 600 975 500 970 400 965 300 960 200 955 100 950 0 Pizza Hot Dogs Hamburgers Pizza Hot Dogs Hamburgers Favorite Food Favorite Food Alternative Ways to Provide Statistics That Potentially Deceive"
+    },
+    {
+      "id": "p149-005",
+      "pdfPage": 149,
+      "printedPage": 134,
+      "kind": "body_or_heading",
+      "text": "Attention: Statistics can and often lie. They do not necessarily prove what they appear to prove."
+    },
+    {
+      "id": "p149-006",
+      "pdfPage": 149,
+      "printedPage": 134,
+      "kind": "body_or_heading",
+      "text": "As a critical thinker, you should strive to detect erroneous statistical rea- soning. In a few pages, we cannot show you all the different ways that people can “lie with statistics.” However, this chapter will provide some general strat- egies that you can use to detect such deception. Also, it will alert you to flaws in statistical reasoning by illustrating a number of the most common ways that authors misuse statistical evidence."
+    },
+    {
+      "id": "p149-007",
+      "pdfPage": 149,
+      "printedPage": 134,
+      "kind": "body_or_heading",
+      "text": "? Critical Question: Are the statistics deceptive? Unknowable and Biased Statistics"
+    },
+    {
+      "id": "p149-008",
+      "pdfPage": 149,
+      "printedPage": 134,
+      "kind": "body_or_heading",
+      "text": "Recent headline: 40 PERCENT OF COLLEGE STUDENTS SUFFER FROM ATTENTION DEFICIT DISORDER!"
+    },
+    {
+      "id": "p149-009",
+      "pdfPage": 149,
+      "printedPage": 134,
+      "kind": "body_or_heading",
+      "text": "Should you be alarmed that you sometimes find your attention wandering? How do you know that you can trust that statistic?"
+    },
+    {
+      "id": "p150-001",
+      "pdfPage": 150,
+      "printedPage": 135,
+      "kind": "running_header",
+      "text": "Chapter 10 • Are Any Statistics Deceptive? 135"
+    },
+    {
+      "id": "p150-002",
+      "pdfPage": 150,
+      "printedPage": 135,
+      "kind": "body_or_heading",
+      "text": "Any statistic requires that some events somewhere have been defined and accurately identified, but these conditions are often not met. Thus, the first strategy for locating deceptive statistics is to try to find out as much as you can about how the statistics were obtained. Can we know precisely the number of people in the United States who cheat on their taxes, read their favorite sacred text each night, talk on their cell phones while driving, or use illegal drugs? If you imagined the details of doing such counts, we suspect your answer is “Not likely.” Why? Because there are a variety of obstacles to getting accurate statistics for certain purposes, including ambiguity of key terms, dif- ficulties in identifying relevant persons or events, people’s unwillingness to provide truthful information, people’s failure to report events, and physical barriers to observing events. Consequently, statistics are often in the form of educated guesses. Such estimates can be useful; they can also be deceiving. Always ask, “How did the author arrive at the estimate?” The more detail you get, the better. One common use of unknowable statistics is to impress or alarm others with large numbers, often presenting them with suspicious precision. For example, large numbers may be used to try to alert the public to the increas- ing incidence of physical or mental disorders, such as cancer, eating disorders, or childhood diabetes. We want to be most impressed by these numbers if we know how carefully they were determined. For example, when your friends report that their interviews with 90 percent of their neighbors determined that most people enjoy living in their neighborhoods, you must be very careful about believing that such results capture how people actually feel about their neighborhoods. Remember: Before reacting to such statistics, we need to ask how they were determined."
+    },
+    {
+      "id": "p150-003",
+      "pdfPage": 150,
+      "printedPage": 135,
+      "kind": "body_or_heading",
+      "text": "Confusing Averages Examine the following statements:"
+    },
+    {
+      "id": "p150-004",
+      "pdfPage": 150,
+      "printedPage": 135,
+      "kind": "body_or_heading",
+      "text": "1. One way to make money fast is to become a professional football player. An average NFL football player made $2.2 million in 2015. 2. Making the grade in college classes is requiring less work for students; according to a recent survey, college students are studying an average of 12.8 hours per week, about half of the hours studied 20 years ago."
+    },
+    {
+      "id": "p150-005",
+      "pdfPage": 150,
+      "printedPage": 135,
+      "kind": "body_or_heading",
+      "text": "Both examples use the word “average.” But there are three different ways to determine an average, and in most cases, each will give you a different value. One way is to add all the values and divide this total by the number of values used. The result is the mean. A second way is to list all the values from highest to lowest, then find the one in the middle. This middle value is the median. Half of the values will be above the median; half will be below it. A third way is to list all the values and then count each different value or each range of values. The value that appears most frequently is called the mode, the third kind of average."
+    },
+    {
+      "id": "p151-001",
+      "pdfPage": 151,
+      "printedPage": 136,
+      "kind": "running_header",
+      "text": "136 Chapter 10 • Are Any Statistics Deceptive?"
+    },
+    {
+      "id": "p151-002",
+      "pdfPage": 151,
+      "printedPage": 136,
+      "kind": "body_or_heading",
+      "text": "EXHIBIT 10-1 Types of Averages"
+    },
+    {
+      "id": "p151-003",
+      "pdfPage": 151,
+      "printedPage": 136,
+      "kind": "body_or_heading",
+      "text": "✓ Mean \u0007Determined by adding all the values and dividing by the total ­number of values ✓ Median \u0007Determined by listing all the numbers from highest to lowest and finding the one in the middle ✓ Mode \u0007Determined by counting the frequency of different values and then finding the value that appears most frequently"
+    },
+    {
+      "id": "p151-004",
+      "pdfPage": 151,
+      "printedPage": 136,
+      "kind": "body_or_heading",
+      "text": "It makes a big difference whether a writer who uses the term “average” is talking about the mean, median, or mode. What average makes the most sense in the first example? Consider the salaries of the stars versus those of the average players in professional sports. The biggest stars, such as the star quarterback, will make much higher salaries than most other players on the team. In fact, the highest-paid football player for the year 2015 made more than $35 million—well above the average. High salaries will increase the mean dramatically, but will have no major effect on the median or mode. For example, the mean salary for NFL players in 2015 was $2.2 million, but the median salary was “only” $830,000. Thus, in most professional sports, the mean salaries will be much higher than the median or modal salaries. Consequently, if one wished to make the salaries seem extremely high, one would choose the mean as the indicator of the average. Now, let’s look carefully at the second example. If the average presented is either the mode or the median, we may be overestimating the average amount of study time. Some students likely put in a very high number of study hours, such as 30 or 40 hours per week, thus raising the value of the mean but not affecting the value of the mode or median. The modal study hour value could be significantly lower or higher than the median, depending on what number of study hours is most frequent for students. When you see “average” values, always ask, “Does it matter whether it is the mean, the median, or the mode?” To answer this question, consider how using the various meanings of average might change the significance of the information. Not only is it important to determine whether an average is a mean, median, or mode, but it is also often important to determine the gap between the smallest and largest values—the range—and how frequently each of the values occurs—the distribution. Let’s consider an example in which knowing the range and distribution would be important."
+    },
+    {
+      "id": "p151-005",
+      "pdfPage": 151,
+      "printedPage": 136,
+      "kind": "body_or_heading",
+      "text": "Doctor speaking to 20-year-old patient: The prognosis for your cancer is very poor. The median length of survival is 10 months. You should spend the next few months of your life doing those things that you have always wanted to do."
+    },
+    {
+      "id": "p152-001",
+      "pdfPage": 152,
+      "printedPage": 137,
+      "kind": "running_header",
+      "text": "Chapter 10 • Are Any Statistics Deceptive? 137"
+    },
+    {
+      "id": "p152-002",
+      "pdfPage": 152,
+      "printedPage": 137,
+      "kind": "body_or_heading",
+      "text": "How dire should the patient view his future after receiving such a diag- nosis? First, all we know for sure is that half of the people with this diagnosis die within 10 months, and half live longer than 10 months. But we don’t know the range and distribution of how much longer the surviving half lives! The range and distribution of people who live more than 10 months could reveal that some or many people live well beyond 10 more months. Some, or even many, may live past 80! Knowing the complete survival distribution could change how this cancer victim views his future. In general, a patient should consider whether different hospitals in the country have different ranges and distributions of survival for his disorder. If so, he should consider choosing treatment at the hospital with the most favor- able distribution. A general benefit of keeping the range and distribution in mind when encountering averages is that doing so should remind you that most people or events will not match the exact average value and that outcomes quite distant from the average are to be expected."
+    },
+    {
+      "id": "p152-003",
+      "pdfPage": 152,
+      "printedPage": 137,
+      "kind": "body_or_heading",
+      "text": "Measurement Errors Statistics result from measurement. But measurements are always subject to error. The New England Patriots were charged in 2015 with deflating the foot- balls in an important game against the Indianapolis Colts so that passes could be caught more easily. But did they? When the footballs were measured at halftime, there was less measured pressure in the Patriots’ balls than in those in the possession of the Colts. But wait. The balls were not measured at the same time; the Colts’ balls were mea- sured after those of the Patriots. So what? The Colts’ balls were in a warm room before they were measured. The balls had more time to react to the warmth and increase in pressure. So when the Colts’ balls were measured and found to have more pressure in them, the explanation could be “measurement error.” A court agreed with this argument made by the Patriots. Another illustration of measurement error is in the measurement of levels of alcohol consumption. One successful strategy used by defense lawyers in such cases is to require the prosecution to provide evidence of when the device used to make judgments about blood alcohol levels was last calibrated and then to require reliability data for the calibration device itself. In other words, here you have two devices being used as the basis for the claim of driving while intoxicated, but that claim has validity only to the extent that the instruments doing the measuring are accurate and consistent. When they are undependable, the blood alcohol statistic does not provide a proper basis for supporting the prosecutor’s charge."
+    },
+    {
+      "id": "p152-004",
+      "pdfPage": 152,
+      "printedPage": 137,
+      "kind": "body_or_heading",
+      "text": "Concluding One Thing, Proving Another Communicators often deceive us when they use statistics that prove one thing but then claim to have proved something quite different. The statistics"
+    },
+    {
+      "id": "p153-001",
+      "pdfPage": 153,
+      "printedPage": 138,
+      "kind": "running_header",
+      "text": "138 Chapter 10 • Are Any Statistics Deceptive?"
+    },
+    {
+      "id": "p153-002",
+      "pdfPage": 153,
+      "printedPage": 138,
+      "kind": "body_or_heading",
+      "text": "don’t prove what they seem to! We suggest two strategies for locating such deception. One strategy is to blind yourself to the communicator’s statistics and ask yourself, “What statistical evidence would be helpful in proving her conclu- sion?” Then, compare the “needed” statistics to the statistics given. If the two do not match, you may have located a statistical deception. The following example provides you with an opportunity to apply that strategy."
+    },
+    {
+      "id": "p153-003",
+      "pdfPage": 153,
+      "printedPage": 138,
+      "kind": "body_or_heading",
+      "text": "You are highly likely to have your smart phone stolen if you ride on our city’s subway. I just read a statistic that said that electronic gadgets account for 70 percent of the thefts on the subway system."
+    },
+    {
+      "id": "p153-004",
+      "pdfPage": 153,
+      "printedPage": 138,
+      "kind": "body_or_heading",
+      "text": "What study needed to be done to acquire a good idea of the likelihood of being robbed of a gadget while on the subway? You would want to know the likeli- hood of being robbed, not the likelihood of being robbed of an electronic gad- get. The data have proven one thing—most of the thefts in the metro system are of electronic gadgets. It has not proven how likely such thefts are. To answer that question you need to ask the question, “What are the odds of being robbed at all while riding the subway?” It is possible that there are very few total thefts, but most of them involve electronic gadgets. The important lesson to learn from this example is to pay very close attention to both the wording of the statistic and the wording of the conclusion to see whether both are referring to the same thing. Knowing just what statistical evidence should be provided to support a conclusion is difficult. Thus, another strategy is to examine the author’s statistics very closely while blinding yourself to the conclusion; then ask yourself, “What is the appropriate conclusion to be drawn from those statistics?” Then, compare your conclusion with the author’s. Try that strategy with the following example."
+    },
+    {
+      "id": "p153-005",
+      "pdfPage": 153,
+      "printedPage": 138,
+      "kind": "body_or_heading",
+      "text": "Almost half of all Americans cheat on their significant others. A researcher recently interviewed people at a shopping mall. Of the 75 people respond- ing to the survey, 36 reported having friends who had admitted to cheating on someone they were seeing."
+    },
+    {
+      "id": "p153-006",
+      "pdfPage": 153,
+      "printedPage": 138,
+      "kind": "body_or_heading",
+      "text": "Did you come up with the following conclusion? Almost half of the people in one given location admit to having friends who report having cheated, at least once, on someone whom they were dating or were otherwise involved with. Do you see the difference between what the statistics proved and what the author concluded? If so, you have discovered how this author has lied with statistics."
+    },
+    {
+      "id": "p153-007",
+      "pdfPage": 153,
+      "printedPage": 138,
+      "kind": "body_or_heading",
+      "text": "Deceiving by Omitting Information Statistics often deceive us because they are incomplete. Thus, a further helpful strategy for locating flaws in statistical reasoning is to ask, “What further ­information do you need before you can judge the impact of the"
+    },
+    {
+      "id": "p154-001",
+      "pdfPage": 154,
+      "printedPage": 139,
+      "kind": "running_header",
+      "text": "Chapter 10 • Are Any Statistics Deceptive? 139"
+    },
+    {
+      "id": "p154-002",
+      "pdfPage": 154,
+      "printedPage": 139,
+      "kind": "body_or_heading",
+      "text": "s­ tatistics?” Let’s look at the following examples to illustrate the usefulness of this question."
+    },
+    {
+      "id": "p154-003",
+      "pdfPage": 154,
+      "printedPage": 139,
+      "kind": "body_or_heading",
+      "text": "1. Large businesses are destroying the small town feel of our downtown area. Just last year, the number of large businesses in the city increased by 75 percent. 2. AIDS prevention programs need major funding increases. In 2009, 54,000 people were afflicted with AIDS."
+    },
+    {
+      "id": "p154-004",
+      "pdfPage": 154,
+      "printedPage": 139,
+      "kind": "body_or_heading",
+      "text": "In the first example, 75 percent seems quite impressive. But something is missing: the absolute numbers on which this percentage is based. Wouldn’t we be less alarmed if we knew that this increase was from 4 businesses to 7, rather than from 12 to 21? In our second example, we have the number, but we don’t have the percentage. Wouldn’t we need to know what this number means in terms of the percentage of people having AIDS? The second example illustrates a common occurrence in our society, an attempt to arouse the public’s attention to a societal problem by spotlighting the number of people afflicted nationally. Although clearly an urgent problem, when we divide 54,000 by the approximate population of the United States, 300 million, we get a value of about 0.02 percent. When you encounter impressive-sounding numbers or percentages, beware! You may need to get other information to decide just how impressive the numbers are. When only absolute numbers are presented, ask whether percentages might help you make a better judgment; when only percentages are presented, ask whether absolute numbers would enrich their meaning. When you encounter statistics, be sure to ask, “What relevant informa- tion is missing?”"
+    },
+    {
+      "id": "p154-005",
+      "pdfPage": 154,
+      "printedPage": 139,
+      "kind": "body_or_heading",
+      "text": "Clues for Assessing Statistics"
+    },
+    {
+      "id": "p154-006",
+      "pdfPage": 154,
+      "printedPage": 139,
+      "kind": "body_or_heading",
+      "text": "1. Try to find out as much as you can about how the statistics were obtained. Ask, “How does the author or speaker know?” Be especially vigilant when the com- municator tries to impress or alarm you with large numbers. 2. Be curious about the type of average being described; analyze whether know- ing the range and distribution of events would add a helpful perspective to the statistic. 3. Be alert to users of statistics concluding one thing, but proving another. 4. Blind yourself to the writer’s or speaker’s statistics and compare the needed statistical evidence with the statistics actually provided. 5. Form your own conclusion from the statistics. If it doesn’t match the author’s or speaker’s conclusion, then something is probably wrong. 6. Determine what information is missing. Be especially alert for misleading num- bers and percentages and for missing comparisons."
+    },
+    {
+      "id": "p155-001",
+      "pdfPage": 155,
+      "printedPage": 140,
+      "kind": "running_header",
+      "text": "140 Chapter 10 • Are Any Statistics Deceptive?"
+    },
+    {
+      "id": "p155-002",
+      "pdfPage": 155,
+      "printedPage": 140,
+      "kind": "body_or_heading",
+      "text": "Using Statistics in Your Writing We hope that you incorporate statistics into your writing. When used appro- priately, they are a valuable tool. They help us describe and understand trends and patterns. They help us to predict. Statistics can strengthen our arguments. Even so, this chapter has illuminated some of the very serious risks of incor- porating statistics into an argument. To the untrained reader, statistics look like authoritative facts, but you know how easily the facts can be manipulated. As a writer concerned with critical thinking, you are faced with an important balancing act. You must attempt to avoid deceptive techniques, but also pre­ sent often-complicated statistics in a clear and understandable way. To make careful arguments with statistics, you may have to take some time away from your argument to explain how the statistics were produced, the implications of the statistics, and the limitations of them. Doing so will improve your credibility with your readers. You are showing them that you are not trying to sneak something by them. You are also encouraging them to be strong-sensed critical thinkers and draw their own conclusions about the quality of the statistics. You may decide to include these explanations in the text of your argument, or you could choose to include them in a footnote or endnote or in an appendix. This decision will likely be based on the habit of your field and formality of the writing."
+    },
+    {
+      "id": "p155-003",
+      "pdfPage": 155,
+      "printedPage": 140,
+      "kind": "body_or_heading",
+      "text": "Practice Exercises"
+    },
+    {
+      "id": "p155-004",
+      "pdfPage": 155,
+      "printedPage": 140,
+      "kind": "body_or_heading",
+      "text": "? Critical Question: Are the statistics deceptive? For each of the practice passages, identify inadequacies in the evidence."
+    },
+    {
+      "id": "p155-005",
+      "pdfPage": 155,
+      "printedPage": 140,
+      "kind": "body_or_heading",
+      "text": "Passage 1 Campaigns for national office are getting out of hand. Money is playing a central role in more and more elections. The average winner in a sen- ate race now spends over $8 million on his campaign, while typical presidential candidates spend more than $300 million. It is time for some serious changes, because we cannot simply allow politicians to buy their seats through large expenditures on advertisements."
+    },
+    {
+      "id": "p155-006",
+      "pdfPage": 155,
+      "printedPage": 140,
+      "kind": "body_or_heading",
+      "text": "Passage 2 The home is becoming a more dangerous place to spend time. The num- ber of home-related injuries is on the rise. In 2000, approximately 2300 children aged 14 and under died from accidents in the home. Also, 4.7 million people are bitten by dogs each year. To make matters worse, even television, a relatively safe household appliance, is becoming dan- gerous. In fact, 42,000 people are injured by televisions and television"
+    },
+    {
+      "id": "p156-001",
+      "pdfPage": 156,
+      "printedPage": 141,
+      "kind": "running_header",
+      "text": "Chapter 10 • Are Any Statistics Deceptive? 141"
+    },
+    {
+      "id": "p156-002",
+      "pdfPage": 156,
+      "printedPage": 141,
+      "kind": "body_or_heading",
+      "text": "stands each year. With so many accidents in the home, perhaps people need to start spending more time outdoors."
+    },
+    {
+      "id": "p156-003",
+      "pdfPage": 156,
+      "printedPage": 141,
+      "kind": "body_or_heading",
+      "text": "Passage 3 A new study shows that teens who send excessive numbers of text messages may be at risk for unhealthy behaviors. The study focused upon a sample of students in an urban Michigan county, most of whom were from a lower socioeconomic status, were a member of a minority group, and had no father in the home. Researchers found that teens who excessively text are 50 percent more likely to have tried cigarettes, 45 percent more likely to be in a physical fight, and 35 percent more likely to be binge drinkers. This study should serve as a wake-up call to parents and prompt them to discourage their children from texting excessively."
+    },
+    {
+      "id": "p156-004",
+      "pdfPage": 156,
+      "printedPage": 141,
+      "kind": "body_or_heading",
+      "text": "Sample Responses"
+    },
+    {
+      "id": "p156-005",
+      "pdfPage": 156,
+      "printedPage": 141,
+      "kind": "body_or_heading",
+      "text": "Passage 1"
+    },
+    {
+      "id": "p156-006",
+      "pdfPage": 156,
+      "printedPage": 141,
+      "kind": "body_or_heading",
+      "text": "Conclusion: A change in campaigning for national office is necessary. Reason: \u0007Politicians are spending too much on campaigns. The average senator spends more than $8 million on his campaign. Presiden- tial candidates spend more than $300 million on their ­campaigns."
+    },
+    {
+      "id": "p156-007",
+      "pdfPage": 156,
+      "printedPage": 141,
+      "kind": "body_or_heading",
+      "text": "Are campaigns costing too much money? The words average and typi- cal should alert us to a potential deception. We need to know the kind of average used for these statistics. Was it the mean, the median, or the mode? For example, using the mean in the senate race data could poten- tially lead to a figure that is skewed because of certain particularly close, senate races where candidates spent large sums of money. However, because many senators are basically guaranteed reelection, these races probably involve less spending. We know that only a few senate race elections are unusually close. Therefore, most probably do not spend as much as was reported, if the mean was used to present the average. In other words, the median or the mode would probably show a lower value. Also, knowing the distribution and range would give you a better idea of how much you would want to be concerned about campaign spending practices. Additionally, important comparison figures are missing. How does campaign spending compare to similar spending in the past? What about for other offices? It is possible that campaign spending has actually gone down in ­recent years."
+    },
+    {
+      "id": "p157-001",
+      "pdfPage": 157,
+      "printedPage": 142,
+      "kind": "running_header",
+      "text": "142 Chapter 10 • Are Any Statistics Deceptive?"
+    },
+    {
+      "id": "p157-002",
+      "pdfPage": 157,
+      "printedPage": 142,
+      "kind": "body_or_heading",
+      "text": "Passage 2"
+    },
+    {
+      "id": "p157-003",
+      "pdfPage": 157,
+      "printedPage": 142,
+      "kind": "body_or_heading",
+      "text": "Conclusion: I\u0007t is becoming increasingly dangerous to spend time in one’s home. Reason: Household-related injuries are on the rise. Support: In one year, 2300 children died in household accidents. 4.7 million people are bitten by dogs every year. 42,000 people are injured by televisions each year."
+    },
+    {
+      "id": "p157-004",
+      "pdfPage": 157,
+      "printedPage": 142,
+      "kind": "body_or_heading",
+      "text": "To evaluate the argument, we need to first determine what the most appropriate evidence is to answer the question, “Are households more unsafe than they used to be?” In our opinion, the best statistic to use to answer this question is a comparison of the current rate of serious house- hold accidents per year with the rate in past years. Also relevant is the number of injuries per hour spent in the house versus the same statistic for past years. It is possible that more household injuries occur because people are spending more time in their houses than they used to spend. If they are inside the house more, it is only logical that the number of injuries occurring in the house would also rise. The evidence presented in the argument is questionable for a num- ber of other reasons. First, no number is given at all regarding the total number of household injuries. We know the author says they are on the rise, but no evidence is provided demonstrating a rise. Second, no de- tails are given ­regarding the deaths of children in household accidents. How does this ­statistic compare to children’s deaths in the home in the past? What types of accidents are causing these children’s deaths? Third, the number of dog bites is deceptive. We do not know whether these dog bites occur in the home. More importantly, the number of dog bites does not seem to move us toward the conclusion that being at home is unsafe. Fourth, the statistic regarding televisions is questionable. Where does the author get the impressive-sounding statistic? Also, how serious are most of these injuries?"
+    }
+  ],
+  "sourceVerification": {
+    "status": "text extracted; PDF visual/figure/semantic audit pending",
+    "sourceBlockCount": 60
+  },
+  "notes": [
+    "第12版用户指定英文原件；中文初译尚未完成。",
+    "图表、注释、练习、示范回答和跨页断句需在正式 G0 中逐页回看可视 PDF。"
+  ]
+}
