@@ -36,7 +36,7 @@
     "chapterCount": 38,
     "partCount": 5,
     "trackedUnits": 55,
-    "draftCount": 36,
+    "draftCount": 37,
     "independentReviewedCount": 0,
     "publishedCount": 0,
     "spineCoverage": 70
@@ -1875,7 +1875,7 @@
         "Decisions from Global Impressions",
         "Speaking of Rare Events"
       ],
-      "status": "not_started",
+      "status": "draft",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "number": 30,
@@ -1885,7 +1885,29 @@
         "file": "OEBPS/9781429969352_not01.xhtml",
         "group": "30: Rare Events"
       },
-      "footnotes": []
+      "footnotes": [],
+      "sourceBlockCount": 84,
+      "translatedBlockCount": 84,
+      "coverage": {
+        "expected": 84,
+        "translated": 84,
+        "missing": 0,
+        "duplicate": 0,
+        "withoutSource": 0
+      },
+      "sourceArchive": {
+        "location": "/my-book/thinking-fast-and-slow/sources/chapter-30.json",
+        "sha256": "e16f8cc7a00283f6915cc735e51feacf9cb0aebd081ee6e6db56f6cd74b9664e",
+        "sizeBytes": 95292
+      },
+      "draftArchive": {
+        "location": "/my-book/thinking-fast-and-slow/drafts/chapter-30.json",
+        "sha256": "a1d19d08f855c147fa9cabc772307d1c7ddc1a55dfaf716cca9d92ef805534b4",
+        "sizeBytes": 35890
+      },
+      "storage": "private_library",
+      "sourceAuditNotes": "对应英文源块72块（含章名、小节标题）与集中尾注12块，来源及草稿ID集合一致；正文无图、无表。保留公交车爆炸事件、球赛240%概率总和、频数与概率不同表达、司法评估、描述与经验选项等数据；结构覆盖已核，数值/术语仍待三遍自检及独立语义审校。",
+      "proofreadingPath": "proofreading/chapter-30.md"
     },
     {
       "id": "chapter-31",
