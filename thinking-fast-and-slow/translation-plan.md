@@ -54,7 +54,7 @@
 | 40 | chapter | 第 33 章 · 偏好反转 | 9781429969352_ch33.xhtml | 3579 | [chapter-33](./todo/chapter-33.md) | 私人草稿已保存，待自检 |
 | 41 | chapter | 第 34 章 · 框架与现实 | 9781429969352_ch34.xhtml | 4569 | [chapter-34](./todo/chapter-34.md) | 私人草稿已保存，待自检 |
 | 42 | part_divider | 第5部分 · 两个自我 | 9781429969352_pt05.xhtml | 4 | [part-5](./todo/part-5.md) | 私人草稿已保存，待自检 |
-| 43 | chapter | 第 35 章 · 两个自我 | 9781429969352_ch35.xhtml | 3382 | [chapter-35](./todo/chapter-35.md) | 未开始 |
+| 43 | chapter | 第 35 章 · 两个自我 | 9781429969352_ch35.xhtml | 3382 | [chapter-35](./todo/chapter-35.md) | 私人草稿已保存，待自检 |
 | 44 | chapter | 第 36 章 · 作为故事的人生 | 9781429969352_ch36.xhtml | 1990 | [chapter-36](./todo/chapter-36.md) | 未开始 |
 | 45 | chapter | 第 37 章 · 体验幸福感 | 9781429969352_ch37.xhtml | 2703 | [chapter-37](./todo/chapter-37.md) | 未开始 |
 | 46 | chapter | 第 38 章 · 思考人生 | 9781429969352_ch38.xhtml | 4127 | [chapter-38](./todo/chapter-38.md) | 未开始 |
@@ -185,3 +185,5 @@
 - 2026-12-12：newsletter 初稿9块已存私人工作区（无独立审校）；源稿 SHA 与路径详见 content-manifest.json。
 
 - 2026-12-12：part-5 两个标题源块已译为私人初稿，实际部正文为空；无独立审校。
+
+- 2026-12-12：chapter-35 初稿48块已存私人工作区（无独立审校）；图15已目视核对并译入对应源块，原文与草稿SHA详见content-manifest.json。

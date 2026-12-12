@@ -36,7 +36,7 @@
     "chapterCount": 38,
     "partCount": 5,
     "trackedUnits": 55,
-    "draftCount": 46,
+    "draftCount": 47,
     "independentReviewedCount": 0,
     "publishedCount": 0,
     "spineCoverage": 70
@@ -2176,7 +2176,7 @@
         "Biology vs. Rationality",
         "Speaking of Two Selves"
       ],
-      "status": "not_started",
+      "status": "draft",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "number": 35,
@@ -2186,7 +2186,29 @@
         "file": "OEBPS/9781429969352_not01.xhtml",
         "group": "35: Two Selves"
       },
-      "footnotes": []
+      "footnotes": [],
+      "sourceBlockCount": 48,
+      "translatedBlockCount": 48,
+      "coverage": {
+        "expected": 48,
+        "translated": 48,
+        "missing": 0,
+        "duplicate": 0,
+        "withoutSource": 0
+      },
+      "sourceArchive": {
+        "location": "/my-book/thinking-fast-and-slow/sources/chapter-35.json",
+        "sha256": "cceb4655db5fb0451912c783fd68a813ff3d95997c6a3f85db580a04f20a9872",
+        "sizeBytes": 62473
+      },
+      "draftArchive": {
+        "location": "/my-book/thinking-fast-and-slow/drafts/chapter-35.json",
+        "sha256": "226568dfe9c4e76375e5510642ba653feab770bf3a6aa6a09746f49223a5c2c1",
+        "sizeBytes": 24081
+      },
+      "storage": "private_library",
+      "sourceAuditNotes": "正文41块、集中尾注7块，来源及草稿ID集合和顺序一致。图15 OEBPS/389.jpg 目视核对患者A/B的疼痛曲线、时长及末端变化；保留结肠镜实验、冷热水试验、峰终定律、持续时间忽略等研究数据。数值和语义尚需三遍自检与独立审校。",
+      "proofreadingPath": "proofreading/chapter-35.md"
     },
     {
       "id": "chapter-36",
