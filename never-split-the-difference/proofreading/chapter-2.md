@@ -1,10 +1,12 @@
-# chapter-2 译稿阶段记录（公开校验元数据）
+# chapter-2 译者自检记录（公开校验元数据）
 
 - 原件 SHA-256：`84a69519add24bc910a7489056353244fc379218a386a93a1296cdc27cf74871`
 - 来源映射 SHA-256：`bfac3a40de5e4a75dc250f26198c05a739c944b95f7ce1a0c2bf2717ef6d28bf`
-- 草稿 SHA-256：`1edda2535d149efdc6c74ed5c8b69264b58fad5da2b3ef9074b068ec9dfa90fd`
-- 173个正文来源块均有对应稿件；172个普通初稿、b0009一个概述块；1条原注已对应正文b0031。
-- G0已完成；G1未达到完整性验收，局部自检完成，三遍自检未完成，独审未执行。
-- 局部复核：镜像回应的英语词数与中文表达、语气与态度、研究结果的比较关系；原书对步骤数量的表述及结尾的表面不一致另行记录，不擅改作者原文。
+- 修订前草稿 SHA-256：`1edda2535d149efdc6c74ed5c8b69264b58fad5da2b3ef9074b068ec9dfa90fd`
+- 修订后草稿 SHA-256：`1a536c8b2975189877bfb71aa61b7de527e99efc95163c88e77df5cc0c659315`
+- 私人逐块审校记录 SHA-256：`2cb30a46c37aa17343d59764fce93fef6d10a3f5dda231bb6cc3b386b3595889`
+- 172个普通译文块、1条作者尾注英中对照；通读现有173个中文块及1条原注；回对最终修订位置、相邻语境及核心术语。
+- 修订79个正文块（按块最高等级 P1 13、P2 66），8个原文强调块补充10个中文字符跨度。重点：assumptions/hypotheses、wants/needs、语气与声音、开放式提问、原文比较条件、中文表述。修订不等于独审闭环。
+- b0009仅保留概述及原件位置/哈希，未达到完整性验收。原书疾病比喻、研究和历史陈述、步骤数及结尾受伤叙述差异均保留原意、分列疑点。
 - 私人来源：`/my-book/never-split-the-difference/sources/chapter-2.json`；私人草稿：`/my-book/never-split-the-difference/drafts/chapter-2.json`；私人审校记录：`/my-book/never-split-the-difference/proofreading/chapter-2.md`。
-- 无正式HTML、无网站构建或公开正文发布。
+- G1及整章G2未通过，未执行独审、正式构建或公开发布。
