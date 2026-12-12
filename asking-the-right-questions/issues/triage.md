@@ -1,4 +1,35 @@
-# 《学会提问》第12版｜问题分类与状态
+# 第 12 版问题台账
+
+**451 个编号中 428 项已处理，23 项待正式页面验收。** 起点 `b2814c5` 的 314 项已逐项对照，本轮新增 137 项均已修订复验。详见[逐篇记录和提交](../proofreading/independent-acceptance.md)与[机器可读台账](./triage.json)。每个编号只计一次。
+
+| 性质 | 合计 | 已处理 | 待验成品 |
+|---|---:|---:|---:|
+| 已记录的译文或来源问题 | 348 | 347 | 1 |
+| 翻译风险 | 19 | 18 | 1 |
+| 原书或抽取疑点 | 18 | 17 | 1 |
+| 图表版式 | 19 | 0 | 19 |
+| 常规验收 | 47 | 46 | 1 |
+
+## 正式版需复验的位置
+
+所有下列项目均已在私人校样检查。C10-SRC-01 还需复验成品双图，C13-13 复验两幅总结图的图文关联，INDEX-07、INDEX-08 复验成品跳转。上述 4 项的文本结论均已签署。原书疑点处理表示已决定如何忠实呈现原印内容，不等于证实相关史实。
+
+| 单元 | 正式版复验编号 |
+|---|---|
+| [chapter-1](../proofreading/chapter-1.md) | C1-03、C1-04、C1-05 |
+| [chapter-3](../proofreading/chapter-3.md) | C3-02、C3-03 |
+| [chapter-4](../proofreading/chapter-4.md) | C4-01 |
+| [chapter-5](../proofreading/chapter-5.md) | C5-02、C5-03、C5-05 |
+| [chapter-6](../proofreading/chapter-6.md) | C6-VIS-01 |
+| [chapter-7](../proofreading/chapter-7.md) | C7-02 |
+| [chapter-8](../proofreading/chapter-8.md) | C8-04 |
+| [chapter-9](../proofreading/chapter-9.md) | C9-02、C9-06、C9-07 |
+| [chapter-10](../proofreading/chapter-10.md) | C10-02、C10-SRC-01 |
+| [chapter-11](../proofreading/chapter-11.md) | C11-03 |
+| [chapter-13](../proofreading/chapter-13.md) | C13-10、C13-11、C13-13 |
+| [index](../proofreading/index.md) | INDEX-07、INDEX-08 |
+
+## 历史快照（以下为独审前分类与当时状态）
 
 基准提交：`b3ffe256020b1dae16462b37f053e14b681a609f`。逐份读取15份历史问题记录，合计131个编号（原130项另加FM-IND-01）。此处仅进行台账分类，不是独立语义复核；保留原始编号、OPEN及历史证据，当前分类以[triage.json](./triage.json)为准。复合事项按主要性质计数一次，仍需处理原记录的所有核查要求。尚未证明未修复缺陷为零。
 

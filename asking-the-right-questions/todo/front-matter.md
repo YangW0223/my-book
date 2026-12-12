@@ -12,6 +12,8 @@
 
 ## G0｜原文与版面定位
 
+下列各项按执行先后记录。初译、自检时登记的 OPEN 以[最新台账](../issues/triage.md)为准。
+
 - [x] 重新打开第 12 版 PDF 并现场比对整份文件 SHA-256；确认本篇物理页、英文首尾及印刷页标记。
 - [x] 对照可视页核查所有主标题、子标题、列表、图、表、框图、图注、引文、作者原注、练习、答案及跨页连接；记录缺失/非适用项。
 - [x] 创建此篇 `sources/front-matter.json` 并验证稳定块 ID、源文、物理页定位及图表顺序与可视 PDF 相符。
@@ -40,16 +42,20 @@
 - [ ] G5：提交该篇所有实有产物及 TODO 更新，推送后回读 GitHub 远端文件、提交和目录信息。
 - [ ] 同步全书 TODO、translation-plan、manifest 和书架真实发布状态；**不能仅凭本地修改勾选此项**。
 
-## 待填执行证据
+## 历史执行证据（以页首状态及独审报告为准）
 
 - 来源：`sources/front-matter.json`（SHA-256 `b10fb6a0aa8e30f71cdb56647979c1f2c2ffb6d1659ebd5b48691400e03ffd27`）；译稿：`drafts/front-matter.json`（SHA-256 `6277b83a50c498aa8d89987c6d4a9a9b63f2b545e18433da6cab57162c5c8b08`）；33 个对应块，无遗漏/重复，记录见 `proofreading/front-matter.md`。
 - 本篇 PDF 可视检查：PDF 第 1、4、5 页实际图像检查；第 2 页半扉页、第 3 页特意留白提示已核对。
 - 草稿 commit：`100b0c3ddd94cbb8305e9272fa0a902eeaaf0533`（已核实 GitHub main）；非独审通过。
 - 译者三遍自检：**已完成 33/33 英中块**；详细证据见 `proofreading/front-matter.md`。独立审校尚未执行。
-- 独立审校者及通过结论：无。
+- 本轮由 `front` 对校，修订后文本通过。
 - 正式发布：无。
 
 - 2026-12-12：复查PDF第5页 `p5-019`，纠正此前遗留的 `á la carte` 大小写和重音符错误，草稿SHA-256 `f43a623dc4e2327e2f212b6d3ba561cd33a542fc3014434ddeeae26c8cb6ffef`；仍待独立审校。
 
 
 - 2026-12-12：审校准备分支已重新打开实际PDF、重新计算原件及源译稿SHA-256，逐块核对书前信息33/33；FM-IND-01当前修订已实际核实。详见[复核记录](../proofreading/front-matter.md)。独立审校者身份/隔离方式尚不可证，不勾选独审或G2，下一正式任务仍为书前信息独审签署。
+
+## 本轮交付
+
+[远端修订及独审记录](https://github.com/YangW0223/my-book/commit/d317666362a9172dec6ca333d03e0b87d9a2e7da)已回读。[私人校样验收](../proofreading/independent-acceptance.md)另列，正式发布项保留未勾选。

@@ -1,6 +1,6 @@
 # 英文来源块 · 第 12 版
 
-**本目录已清理第 8 版所有 `sources/*.json` 旧块，目前已建立书前信息来源块 `front-matter.json`，第 12 版正文章节来源块尚未建立。** 它们不能混入新版翻译。
+第 12 版共有 17 份来源稿、1,010 个源块。[独审与校样验收](../proofreading/independent-acceptance.md)。旧版来源块不得混入。
 
 新 PDF：191 页，SHA-256 `0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544`。原件保存在私人文件库 `/my-book/asking-the-right-questions/original/Asking-the-Right-Questions-12th-Edition-English.pdf`；GitHub 的 `original/` 只有版本元数据。
 

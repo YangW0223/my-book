@@ -46,7 +46,8 @@
       "draftSha256": "9f77544b2cc3268a5bfad31c21d8625d66332b693b1953a230b9434b02634230",
       "openIssueCount": 0,
       "reviewer": "front",
-      "reviewBaseline": "b2814c5fa5febf8a16a8b9ac1da61683252b1755"
+      "reviewBaseline": "b2814c5fa5febf8a16a8b9ac1da61683252b1755",
+      "independentReviewCommit": "d317666362a9172dec6ca333d03e0b87d9a2e7da"
     },
     {
       "id": "table-of-contents",
@@ -71,7 +72,8 @@
       "openIssueCount": 0,
       "issueLogPath": "issues/table-of-contents.md",
       "reviewer": "front",
-      "reviewBaseline": "b2814c5fa5febf8a16a8b9ac1da61683252b1755"
+      "reviewBaseline": "b2814c5fa5febf8a16a8b9ac1da61683252b1755",
+      "independentReviewCommit": "1beb3bbe6103c691ea296a1c78e251fed6264a86"
     },
     {
       "id": "preface",
@@ -96,7 +98,8 @@
       "issueLogPath": "issues/preface.md",
       "openIssueCount": 0,
       "reviewer": "front",
-      "reviewBaseline": "b2814c5fa5febf8a16a8b9ac1da61683252b1755"
+      "reviewBaseline": "b2814c5fa5febf8a16a8b9ac1da61683252b1755",
+      "independentReviewCommit": "e3eaf2aed1b49bd002c6ddee962fd4de9885a2c5"
     },
     {
       "id": "chapter-1",
@@ -121,7 +124,8 @@
       "issueLogPath": "issues/chapter-1.md",
       "openIssueCount": 3,
       "reviewer": "front",
-      "reviewBaseline": "b2814c5fa5febf8a16a8b9ac1da61683252b1755"
+      "reviewBaseline": "b2814c5fa5febf8a16a8b9ac1da61683252b1755",
+      "independentReviewCommit": "4eb806ae4f0745d26422001c2474dd454a29c0c8"
     },
     {
       "id": "chapter-2",
@@ -146,7 +150,8 @@
       "issueLogPath": "issues/chapter-2.md",
       "openIssueCount": 0,
       "reviewer": "logic",
-      "reviewBaseline": "b2814c5fa5febf8a16a8b9ac1da61683252b1755"
+      "reviewBaseline": "b2814c5fa5febf8a16a8b9ac1da61683252b1755",
+      "independentReviewCommit": "4ab5c4733a03f07a11e6577604ea012b3906fa09"
     },
     {
       "id": "chapter-3",
@@ -171,7 +176,8 @@
       "issueLogPath": "issues/chapter-3.md",
       "openIssueCount": 2,
       "reviewer": "logic",
-      "reviewBaseline": "b2814c5fa5febf8a16a8b9ac1da61683252b1755"
+      "reviewBaseline": "b2814c5fa5febf8a16a8b9ac1da61683252b1755",
+      "independentReviewCommit": "dad686d08b23a851704b7597f6a1e14f7adee02c"
     },
     {
       "id": "chapter-4",
@@ -196,7 +202,8 @@
       "issueLogPath": "issues/chapter-4.md",
       "openIssueCount": 1,
       "reviewer": "logic",
-      "reviewBaseline": "b2814c5fa5febf8a16a8b9ac1da61683252b1755"
+      "reviewBaseline": "b2814c5fa5febf8a16a8b9ac1da61683252b1755",
+      "independentReviewCommit": "8f495b3b1fee3a5083c95b5bf286a3a2a0842ea9"
     },
     {
       "id": "chapter-5",
@@ -221,7 +228,8 @@
       "issueLogPath": "issues/chapter-5.md",
       "openIssueCount": 3,
       "reviewer": "assumptions",
-      "reviewBaseline": "b2814c5fa5febf8a16a8b9ac1da61683252b1755"
+      "reviewBaseline": "b2814c5fa5febf8a16a8b9ac1da61683252b1755",
+      "independentReviewCommit": "d50f071ed1aaaaaba0cdc23dd51c4a78b56c179e"
     },
     {
       "id": "chapter-6",
@@ -246,7 +254,8 @@
       "issueLogPath": "issues/chapter-6.md",
       "openIssueCount": 1,
       "reviewer": "assumptions",
-      "reviewBaseline": "b2814c5fa5febf8a16a8b9ac1da61683252b1755"
+      "reviewBaseline": "b2814c5fa5febf8a16a8b9ac1da61683252b1755",
+      "independentReviewCommit": "88a23dab50220d4bfdac487d60bd7860771eff9b"
     },
     {
       "id": "chapter-7",
@@ -271,7 +280,8 @@
       "issueLogPath": "issues/chapter-7.md",
       "openIssueCount": 1,
       "reviewer": "evidence",
-      "reviewBaseline": "b2814c5fa5febf8a16a8b9ac1da61683252b1755"
+      "reviewBaseline": "b2814c5fa5febf8a16a8b9ac1da61683252b1755",
+      "independentReviewCommit": "7eac2715afec1cbdf21e50a4de97e8715f1da8b8"
     },
     {
       "id": "chapter-8",
@@ -296,7 +306,8 @@
       "draftSha256": "13419821c810b0396c76e2c99956fde89081f50e24017ecc5d74c7a1ba50bd5f",
       "selfReviewReportPath": "proofreading/chapter-8.md",
       "reviewer": "evidence",
-      "reviewBaseline": "b2814c5fa5febf8a16a8b9ac1da61683252b1755"
+      "reviewBaseline": "b2814c5fa5febf8a16a8b9ac1da61683252b1755",
+      "independentReviewCommit": "e712cfa3a25eb7b159774bed4e7ad4feefd36237"
     },
     {
       "id": "chapter-9",
@@ -321,7 +332,8 @@
       "sourceSha256": "a23d30f8f9ede166954e68ea036e885ba172b7eac6f3e2ed0a4f045fcd33e910",
       "draftSha256": "dbd980c313196b0a9635228315647c7cce240ad4b8ccabc76735b8923e156c32",
       "reviewer": "statistics",
-      "reviewBaseline": "b2814c5fa5febf8a16a8b9ac1da61683252b1755"
+      "reviewBaseline": "b2814c5fa5febf8a16a8b9ac1da61683252b1755",
+      "independentReviewCommit": "f66e8d5c9dd1bc1b3147e69624aef526752365f5"
     },
     {
       "id": "chapter-10",
@@ -346,7 +358,8 @@
       "draftSha256": "85d048a92a1220c145f3589666c8e44ddd7a4ca4280c6f22dc003a6f8a304b44",
       "selfReviewReportPath": "proofreading/chapter-10.md",
       "reviewer": "statistics",
-      "reviewBaseline": "b2814c5fa5febf8a16a8b9ac1da61683252b1755"
+      "reviewBaseline": "b2814c5fa5febf8a16a8b9ac1da61683252b1755",
+      "independentReviewCommit": "c6d037422c8689e7a32e6c8825e0c52f5a1a2b9a"
     },
     {
       "id": "chapter-11",
@@ -371,7 +384,8 @@
       "draftSha256": "0f16df7a57c9effabc8c01b96f3b6cea3e442b5213a33bb1da6a93d67c27d506",
       "selfReviewReportPath": "proofreading/chapter-11.md",
       "reviewer": "statistics",
-      "reviewBaseline": "b2814c5fa5febf8a16a8b9ac1da61683252b1755"
+      "reviewBaseline": "b2814c5fa5febf8a16a8b9ac1da61683252b1755",
+      "independentReviewCommit": "d4724b12d7c9c8defa8a600f6c6e70405865a1c9"
     },
     {
       "id": "chapter-12",
@@ -396,7 +410,8 @@
       "draftSha256": "707de23f19fee41d6a36f01b04b65bb562304e33c53678e645022eb76a6f5ea8",
       "selfReviewReportPath": "proofreading/chapter-12.md",
       "reviewer": "conclusions",
-      "reviewBaseline": "b2814c5fa5febf8a16a8b9ac1da61683252b1755"
+      "reviewBaseline": "b2814c5fa5febf8a16a8b9ac1da61683252b1755",
+      "independentReviewCommit": "099bd66a7a684f6c090c3a9a18606a25bab138d0"
     },
     {
       "id": "chapter-13",
@@ -421,7 +436,8 @@
       "draftSha256": "99354d8d0b15f662aa1163e7d5297628ed90a6a9c7e2077efd82e46c84ed97ef",
       "selfReviewReportPath": "proofreading/chapter-13.md",
       "reviewer": "conclusions",
-      "reviewBaseline": "b2814c5fa5febf8a16a8b9ac1da61683252b1755"
+      "reviewBaseline": "b2814c5fa5febf8a16a8b9ac1da61683252b1755",
+      "independentReviewCommit": "dcce93fb6ea0013fa3aabac5316434e7352229be"
     },
     {
       "id": "index",
@@ -446,7 +462,8 @@
       "draftSha256": "7759464c8b76fe5fcc3261620bc50ded40231ab772905ac25562b3dcdd7f3cd3",
       "selfReviewReportPath": "proofreading/index.md",
       "reviewer": "conclusions",
-      "reviewBaseline": "b2814c5fa5febf8a16a8b9ac1da61683252b1755"
+      "reviewBaseline": "b2814c5fa5febf8a16a8b9ac1da61683252b1755",
+      "independentReviewCommit": "68f14d9ccc7aa2827502602119f127f2d84916e1"
     }
   ],
   "ignoredPages": [
@@ -520,5 +537,11 @@
       "pending_check": 4
     },
     "meaning": "未关闭的历史编号总数含验收任务，不等于未修复译文错误数"
+  },
+  "privateProof": {
+    "status": "checked",
+    "report": "proofreading/independent-acceptance.md",
+    "formalRelease": false,
+    "pendingFormalChecks": 23
   }
 }

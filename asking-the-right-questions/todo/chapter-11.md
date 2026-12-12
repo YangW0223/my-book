@@ -1,6 +1,6 @@
 # 第 11 章 · 遗漏了哪些重要信息？ · 第 12 版逐篇 TODO
 
-> **2026-12-12 独审结果**　独立代理 `statistics` 完成 12 块对校及修订后复验。新增 12 项已修复，文本通过。另待验收 C11-03。保留草稿，未晋级或发布。[复验记录](../proofreading/chapter-11.md)。
+> **2026-12-12 独审结果**　独立代理 `statistics` 完成 12 块对校及修订后复验。新增 12 项已修复，文本通过。正式页面仍须核对 C11-03。保留草稿，未晋级或发布。[复验记录](../proofreading/chapter-11.md)。
 
 - **状态**　文本独审通过，尚未晋级。
 - **英语原名**：What Significant Information Is Omitted?。
@@ -11,6 +11,8 @@
 - [返回索引](./README.md) · [详细计划](../translation-plan.md) · [质量标准](../../TRANSLATION_STANDARDS.md)
 
 ## G0｜原文与版面定位
+
+下列各项按执行先后记录。初译、自检时登记的 OPEN 以[最新台账](../issues/triage.md)为准。
 
 - [x] 本轮重开第 12 版 PDF 并核对整份 SHA-256 `0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544`；物理页 158–169、原书印刷页 143–154 已定位。
 - [x] 对照可视页核查所有主标题、子标题、列表、图、表、框图、图注、引文、作者原注、练习、答案及跨页连接；记录缺失/非适用项。
@@ -46,16 +48,20 @@
 - [ ] G5：提交该篇所有实有产物及 TODO 更新，推送后回读 GitHub 远端文件、提交和目录信息。
 - [ ] 同步全书 TODO、translation-plan、manifest 和书架真实发布状态；**不能仅凭本地修改勾选此项**。
 
-## 待填执行证据
+## 历史执行证据（以页首状态及独审报告为准）
 
 - PDF SHA-256 `0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544`；来源 `sources/chapter-11.json` 和草稿 `drafts/chapter-11.json` 各 12 个页级块。英文JSON SHA-256 `681c6c339cc09fccf110eb25b26b9c9a2d214ea747220d033ed387d9a27950f0`，中文修订稿JSON SHA-256 `04bb23ea9aa9c7accdfa9dc85be4085a7184ed4a8bb10fcb9411d04f0f4e2e73`。
 - 本篇PDF可视检查：12页版面概览及第158、160、162、168、169页重点查阅完成；完整图形复现、自然段细分未完成，G0完整审查项仍不勾选。
 - 草稿 commit：无。
 - 译者三遍自检：已完成12/12块，详见[proofreading/chapter-11.md](../proofreading/chapter-11.md)；独审未开展。
-- 独立审校者及通过结论：无。
+- 本轮由 `statistics` 对校，修订后文本通过。
 - 正式发布：无。
 
 - 2026-12-12：PDF158/166/168页局部校正 `treatment`、书内页码、`suggested`，草稿SHA-256 `6cea7a93becad037e43b2e98ba88e262c23437d59a619fb6e062fcbc6248f273`；继续待独审。
 
 
 - 2026-12-12：第11章PDF158–169页12/12页级块复核，147个辅助对应锚点，历史12项补证；修订13项（新增10、续修3），改动11块，SHA-256 `486f89ebeffb9643dec057927a8343b2042ff4b634e6e3f18c70985cb592a5ce`。14/17单元完成本轮复核，独审0/17、发布0/17，下一可执行复核为第12章。[报告](../proofreading/chapter-11.md)。
+
+## 本轮交付
+
+[远端修订及独审记录](https://github.com/YangW0223/my-book/commit/d4724b12d7c9c8defa8a600f6c6e70405865a1c9)已回读。[私人校样验收](../proofreading/independent-acceptance.md)另列，正式发布项保留未勾选。

@@ -1,6 +1,6 @@
 # 第 7 章 · 个人经历、个案、证言与权威陈述作为证据的价值 · 第 12 版逐篇 TODO
 
-> **2026-12-12 独审结果**　独立代理 `evidence` 完成 66 块对校及修订后复验。新增 9 项已修复，文本通过。另待验收 C7-02。保留草稿，未晋级或发布。[复验记录](../proofreading/chapter-7.md)。
+> **2026-12-12 独审结果**　独立代理 `evidence` 完成 66 块对校及修订后复验。新增 9 项已修复，文本通过。正式页面仍须核对 C7-02。保留草稿，未晋级或发布。[复验记录](../proofreading/chapter-7.md)。
 
 - **状态**　文本独审通过，尚未晋级。
 - **英语原名**：The Worth of Personal Experience, Case Examples, Testimonials, and Statements of Authority as Evidence。
@@ -11,6 +11,8 @@
 - [返回索引](./README.md) · [详细计划](../translation-plan.md) · [质量标准](../../TRANSLATION_STANDARDS.md)
 
 ## G0｜原文与版面定位
+
+下列各项按执行先后记录。初译、自检时登记的 OPEN 以[最新台账](../issues/triage.md)为准。
 
 - [x] 重新打开第 12 版 PDF 并现场比对整份文件 SHA-256；确认本篇物理页、英文首尾及印刷页标记。
 - [x] 对照可视页核查所有主标题、子标题、列表、图、表、框图、图注、引文、作者原注、练习、答案及跨页连接；记录缺失/非适用项。
@@ -46,16 +48,20 @@
 - [ ] G5：提交该篇所有实有产物及 TODO 更新，推送后回读 GitHub 远端文件、提交和目录信息。
 - [ ] 同步全书 TODO、translation-plan、manifest 和书架真实发布状态；**不能仅凭本地修改勾选此项**。
 
-## 待填执行证据
+## 历史执行证据（以页首状态及独审报告为准）
 
 - 来源 `sources/chapter-7.json`、中文草稿 `drafts/chapter-7.json`，各 66 个来源块；PDF SHA-256 已核实，单独 JSON 文件哈希留待审校记录。
 - PDF 103–114 页已逐页提取、翻译和对照章内结构，图表7-1七项证据类型已登记；逐页视觉与语义正式验收仍未执行。
 - 草稿 commit：本次提交后远端核实；正式发布 G5 仍未执行。
 - 译者三遍自检：**66/66块完成**；4处译者旁白已移至 notes，详见 `proofreading/chapter-7.md`；独审未开始。
-- 独立审校者及通过结论：无。
+- 本轮由 `evidence` 对校，修订后文本通过。
 - 正式发布：无。
 
 - 2026-12-12：PDF111–113页局部复核 `p111-002/p112-002/p113-003`，修订让步关系与两处编辑增译，草稿SHA-256 `6cea3ec2c8bb39db0c1232b8751e78c57a235dfbf90e5f086bfb24b596e629b6`。独立审校未开展。
 
 
 - 2026-12-12：第7章PDF103–114页66/66块原件复核，历史7项补证；新增19项（P1 9、P2 10）已修订待独立确认，改动17个中文块，草稿SHA-256 `e8c795d970c66ac55d7dc5e5a43a9d45060ff1d6aeb6e20a91258379ad29b638`。当前10/17单元已完成本轮原件复核，独审0/17、发布0/17，下一可执行复核为第8章。[第7章报告](../proofreading/chapter-7.md)。
+
+## 本轮交付
+
+[远端修订及独审记录](https://github.com/YangW0223/my-book/commit/7eac2715afec1cbdf21e50a4de97e8715f1da8b8)已回读。[私人校样验收](../proofreading/independent-acceptance.md)另列，正式发布项保留未勾选。

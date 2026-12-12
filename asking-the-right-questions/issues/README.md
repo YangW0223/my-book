@@ -1,6 +1,6 @@
 # 《学会提问》第 12 版 · 翻译阶段问题台账
 
-> **当前入口（2026-12-12）：** [分类台账](./triage.md) · [机器可读台账](./triage.json) · [逐篇独审TODO](../todo/independent-review.md)。15份日志合计131个未闭环编号（含[书前信息](./front-matter.md) FM-IND-01）。以下130项是历史快照；原记录OPEN仅表示未闭环，不等于翻译错误。
+> 当前见[分类台账](./triage.md)、[机器可读状态](./triage.json)和[独审与校样验收](../proofreading/independent-acceptance.md)。以下为历史清单。
 
 这里仅收集**尚待审校处理**的原文损坏、歧义、跨页、图表、专名和翻译风险。翻译时登记，不在本阶段裁定通过。每个问题应有稳定编号、PDF 物理页、对应 `sources/` 块 ID、影响与审校动作。
 

@@ -12,6 +12,8 @@
 
 ## G0｜原文与版面定位
 
+下列各项按执行先后记录。初译、自检时登记的 OPEN 以[最新台账](../issues/triage.md)为准。
+
 - [x] 重新打开第 12 版 PDF 并现场比对整份文件 SHA-256；确认本篇物理页、英文首尾及印刷页标记。
 - [x] 对照可视页核查所有主标题、子标题、列表、图、表、框图、图注、引文、作者原注、练习、答案及跨页连接；记录缺失/非适用项。
 - [x] 创建此篇 `sources/table-of-contents.json` 并验证稳定块 ID、源文、物理页定位及图表顺序与可视 PDF 相符。
@@ -40,16 +42,20 @@
 - [ ] G5：提交该篇所有实有产物及 TODO 更新，推送后回读 GitHub 远端文件、提交和目录信息。
 - [ ] 同步全书 TODO、translation-plan、manifest 和书架真实发布状态；**不能仅凭本地修改勾选此项**。
 
-## 待填执行证据
+## 历史执行证据（以页首状态及独审报告为准）
 
 - 英文来源 `sources/table-of-contents.json` SHA-256 `b25b83e92546ddfe76b15ec7cb16973f3338074ecffa622ea4b1346a3edc617a`；中文草稿 `drafts/table-of-contents.json` SHA-256 `28e5f79eae6b3de4b8becf22c2a424c8f35c206ae887aaa7cfe4ceffde14ba14`；143/143 项完整对应。详见 `proofreading/table-of-contents.md`。
 - 本篇 PDF 可视检查：PDF 第 6–10 页的栏目顺序、罗马页码、13 章主标题、跨页项目均已与图像及可提取文字核对。
 - 草稿 commit：`9ea4a566c5a94e6881c85ce6715269924a7d9a06`（已核实）。
 - 译者三遍自检：**143/143 条完成**。修改和文件 SHA-256 见 `proofreading/table-of-contents.md`；独立审校仍未执行。
-- 独立审校者及通过结论：无。
+- 本轮由 `front` 对校，修订后文本通过。
 - 正式发布：无。
 
 - 2026-12-12：`toc-004/toc-006` 两条目录标题与第1章实际原文及译文一致性修订，草稿SHA-256 `96e67458aec86783fa4bbd9b6daa2597a7dddeb8a127fa889014919240da7496`；未作独审或发布。
 
 
 - 2026-12-12：目录实际PDF6–10页143/143条原文／中文复核，发现并修复11个小节的层级缺失和toc-084测量概念错译。新增TOC-IND-01/02待独立确认；源/译SHA已同步manifest。书前信息及目录复核已执行，独审0/17、发布0/17；下一可执行原文复核为序言，正式G2仍须确认独立审校身份或隔离方式。[目录报告](../proofreading/table-of-contents.md)。
+
+## 本轮交付
+
+[远端修订及独审记录](https://github.com/YangW0223/my-book/commit/1beb3bbe6103c691ea296a1c78e251fed6264a86)已回读。[私人校样验收](../proofreading/independent-acceptance.md)另列，正式发布项保留未勾选。

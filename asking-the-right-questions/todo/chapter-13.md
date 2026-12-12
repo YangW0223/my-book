@@ -1,6 +1,6 @@
 # 第 13 章 · 妨碍批判性思维的障碍 · 第 12 版逐篇 TODO
 
-> **2026-12-12 独审结果**　独立代理 `conclusions` 完成 10 块对校及修订后复验。新增 10 项已修复，文本通过。另待验收 C13-10、C13-11、C13-13。保留草稿，未晋级或发布。[复验记录](../proofreading/chapter-13.md)。
+> **2026-12-12 独审结果**　独立代理 `conclusions` 完成 10 块对校及修订后复验。新增 10 项已修复，文本通过。正式页面仍须核对 C13-10、C13-11、C13-13。保留草稿，未晋级或发布。[复验记录](../proofreading/chapter-13.md)。
 
 - **状态**　文本独审通过，尚未晋级。
 - **英语原名**：Speed Bumps Interfering with Your Critical Thinking。
@@ -11,6 +11,8 @@
 - [返回索引](./README.md) · [详细计划](../translation-plan.md) · [质量标准](../../TRANSLATION_STANDARDS.md)
 
 ## G0｜原文与版面定位
+
+下列各项按执行先后记录。初译、自检时登记的 OPEN 以[最新台账](../issues/triage.md)为准。
 
 - [x] 本轮重新读取 PDF 并核对第 12 版 SHA-256 `0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544`，确认本章物理页 178–187／印刷页 163–172。
 - [x] 对照可视页核查所有主标题、子标题、列表、图、表、框图、图注、引文、作者原注、练习、答案及跨页连接；记录缺失/非适用项。
@@ -47,16 +49,20 @@
 - [ ] G5：提交该篇所有实有产物及 TODO 更新，推送后回读 GitHub 远端文件、提交和目录信息。
 - [ ] 同步全书 TODO、translation-plan、manifest 和书架真实发布状态；**不能仅凭本地修改勾选此项**。
 
-## 待填执行证据
+## 历史执行证据（以页首状态及独审报告为准）
 
 - 整份原 PDF SHA-256 `0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544`；英文来源 `sources/chapter-13.json` 和中文 `drafts/chapter-13.json` 各 10 个页级块，英文JSON SHA-256 `2efd03da7f87dae713af5ea1c868d2020c18d9b38c2b0581c4ab0903bf2de395`；修订后中文JSON SHA-256 `060710a2bf33808e43c7df0c09b6ec4701493e2ff8971157d697d99148503a3c`。
 - 本篇PDF可视检查：已阅178–187页全部10页，重点放大第186页10种障碍和187页4种能力结构图；正式图形复现/自然段细分/独审仍未完成。
 - 草稿 commit：无。
 - 译者三遍自检：10/10页级块完成，见[proofreading/chapter-13.md](../proofreading/chapter-13.md)；独立审校未开始。
-- 独立审校者及通过结论：无。
+- 本轮由 `conclusions` 对校，修订后文本通过。
 - 正式发布：无。
 
 - 2026-12-12：PDF179/186–187页修正社交提问方式的中文、两张总结图的编辑标签分离及good reasoning术语，草稿SHA-256 `55e7d6cf9b89911d987acf88fa02a4175fbceae3cc852a4b1b844b2468a2ab04`；独审未开展。
 
 
 - 2026-12-12：第13章PDF178–187页10/10页级块复核，101个正文锚点与15个图示标签，历史13项补证；修订8项（新增5、续修3），改动8块，SHA-256 `67ee1d6188f4d4cdfed63b207ec6588d070aca744e8568a501fdadfde2506bbe`。16/17单元完成本轮复核，独审0/17、发布0/17，下一可执行复核为书后索引。[报告](../proofreading/chapter-13.md)。
+
+## 本轮交付
+
+[远端修订及独审记录](https://github.com/YangW0223/my-book/commit/dcce93fb6ea0013fa3aabac5316434e7352229be)已回读。[私人校样验收](../proofreading/independent-acceptance.md)另列，正式发布项保留未勾选。

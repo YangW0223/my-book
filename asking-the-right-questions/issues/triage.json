@@ -118,7 +118,9 @@
         "evidence": "proofreading/chapter-1.md",
         "result": "layout_pending",
         "draftSha256": "5db37733110402e0372cd60e78dc715fab9c8cae80e45a7e52be96621db35981"
-      }
+      },
+      "proofStatus": "private_proof_checked",
+      "proofReport": "proofreading/independent-acceptance.md"
     },
     {
       "id": "C1-04",
@@ -143,7 +145,9 @@
         "evidence": "proofreading/chapter-1.md",
         "result": "layout_pending",
         "draftSha256": "5db37733110402e0372cd60e78dc715fab9c8cae80e45a7e52be96621db35981"
-      }
+      },
+      "proofStatus": "private_proof_checked",
+      "proofReport": "proofreading/independent-acceptance.md"
     },
     {
       "id": "C1-05",
@@ -168,7 +172,9 @@
         "evidence": "proofreading/chapter-1.md",
         "result": "layout_pending",
         "draftSha256": "5db37733110402e0372cd60e78dc715fab9c8cae80e45a7e52be96621db35981"
-      }
+      },
+      "proofStatus": "private_proof_checked",
+      "proofReport": "proofreading/independent-acceptance.md"
     },
     {
       "id": "C1-06",
@@ -368,7 +374,9 @@
         "evidence": "proofreading/chapter-3.md",
         "result": "layout_pending",
         "draftSha256": "e81d1c4b05689ab18ec15be448d442ff9483d746ca696d3e62007a0ff8ed6d35"
-      }
+      },
+      "proofStatus": "private_proof_checked",
+      "proofReport": "proofreading/independent-acceptance.md"
     },
     {
       "id": "C3-03",
@@ -393,7 +401,9 @@
         "evidence": "proofreading/chapter-3.md",
         "result": "layout_pending",
         "draftSha256": "e81d1c4b05689ab18ec15be448d442ff9483d746ca696d3e62007a0ff8ed6d35"
-      }
+      },
+      "proofStatus": "private_proof_checked",
+      "proofReport": "proofreading/independent-acceptance.md"
     },
     {
       "id": "C3-04",
@@ -468,7 +478,9 @@
         "evidence": "proofreading/chapter-4.md",
         "result": "layout_pending",
         "draftSha256": "d8aed75374155b5b70042e2b3bf44941668e7d2c1db654406804e8e214806b1c"
-      }
+      },
+      "proofStatus": "private_proof_checked",
+      "proofReport": "proofreading/independent-acceptance.md"
     },
     {
       "id": "C4-02",
@@ -668,7 +680,9 @@
         "evidence": "proofreading/chapter-5.md",
         "result": "layout_pending",
         "draftSha256": "13fe4a973afbec327f00636cbcdff3fb52a6f48e366fde8b85304460c8de1ec0"
-      }
+      },
+      "proofStatus": "private_proof_checked",
+      "proofReport": "proofreading/independent-acceptance.md"
     },
     {
       "id": "C5-03",
@@ -693,7 +707,9 @@
         "evidence": "proofreading/chapter-5.md",
         "result": "layout_pending",
         "draftSha256": "13fe4a973afbec327f00636cbcdff3fb52a6f48e366fde8b85304460c8de1ec0"
-      }
+      },
+      "proofStatus": "private_proof_checked",
+      "proofReport": "proofreading/independent-acceptance.md"
     },
     {
       "id": "C5-04",
@@ -743,7 +759,9 @@
         "evidence": "proofreading/chapter-5.md",
         "result": "layout_pending",
         "draftSha256": "13fe4a973afbec327f00636cbcdff3fb52a6f48e366fde8b85304460c8de1ec0"
-      }
+      },
+      "proofStatus": "private_proof_checked",
+      "proofReport": "proofreading/independent-acceptance.md"
     },
     {
       "id": "C5-06",
@@ -1093,7 +1111,9 @@
         "evidence": "proofreading/chapter-7.md",
         "result": "layout_pending",
         "draftSha256": "25dab81c452b9fadf59c15fa29ac9dfb2b766578c480fef945b8f38881b9317b"
-      }
+      },
+      "proofStatus": "private_proof_checked",
+      "proofReport": "proofreading/independent-acceptance.md"
     },
     {
       "id": "C7-03",
@@ -1318,7 +1338,9 @@
         "evidence": "proofreading/chapter-8.md",
         "result": "layout_pending",
         "draftSha256": "13419821c810b0396c76e2c99956fde89081f50e24017ecc5d74c7a1ba50bd5f"
-      }
+      },
+      "proofStatus": "private_proof_checked",
+      "proofReport": "proofreading/independent-acceptance.md"
     },
     {
       "id": "C8-05",
@@ -1593,7 +1615,9 @@
         "evidence": "proofreading/chapter-9.md",
         "result": "layout_pending",
         "draftSha256": "dbd980c313196b0a9635228315647c7cce240ad4b8ccabc76735b8923e156c32"
-      }
+      },
+      "proofStatus": "private_proof_checked",
+      "proofReport": "proofreading/independent-acceptance.md"
     },
     {
       "id": "C9-03",
@@ -1693,7 +1717,9 @@
         "evidence": "proofreading/chapter-9.md",
         "result": "layout_pending",
         "draftSha256": "dbd980c313196b0a9635228315647c7cce240ad4b8ccabc76735b8923e156c32"
-      }
+      },
+      "proofStatus": "private_proof_checked",
+      "proofReport": "proofreading/independent-acceptance.md"
     },
     {
       "id": "C9-07",
@@ -1718,7 +1744,9 @@
         "evidence": "proofreading/chapter-9.md",
         "result": "layout_pending",
         "draftSha256": "dbd980c313196b0a9635228315647c7cce240ad4b8ccabc76735b8923e156c32"
-      }
+      },
+      "proofStatus": "private_proof_checked",
+      "proofReport": "proofreading/independent-acceptance.md"
     },
     {
       "id": "C9-08",
@@ -1943,7 +1971,9 @@
         "evidence": "proofreading/chapter-10.md",
         "result": "layout_pending",
         "draftSha256": "85d048a92a1220c145f3589666c8e44ddd7a4ca4280c6f22dc003a6f8a304b44"
-      }
+      },
+      "proofStatus": "private_proof_checked",
+      "proofReport": "proofreading/independent-acceptance.md"
     },
     {
       "id": "C10-03",
@@ -2294,7 +2324,9 @@
         "evidence": "proofreading/chapter-11.md",
         "result": "layout_pending",
         "draftSha256": "0f16df7a57c9effabc8c01b96f3b6cea3e442b5213a33bb1da6a93d67c27d506"
-      }
+      },
+      "proofStatus": "private_proof_checked",
+      "proofReport": "proofreading/independent-acceptance.md"
     },
     {
       "id": "C11-04",
@@ -3026,7 +3058,9 @@
         "evidence": "proofreading/chapter-13.md",
         "result": "layout_pending",
         "draftSha256": "99354d8d0b15f662aa1163e7d5297628ed90a6a9c7e2077efd82e46c84ed97ef"
-      }
+      },
+      "proofStatus": "private_proof_checked",
+      "proofReport": "proofreading/independent-acceptance.md"
     },
     {
       "id": "C13-11",
@@ -3051,7 +3085,9 @@
         "evidence": "proofreading/chapter-13.md",
         "result": "layout_pending",
         "draftSha256": "99354d8d0b15f662aa1163e7d5297628ed90a6a9c7e2077efd82e46c84ed97ef"
-      }
+      },
+      "proofStatus": "private_proof_checked",
+      "proofReport": "proofreading/independent-acceptance.md"
     },
     {
       "id": "C13-12",
@@ -3083,7 +3119,7 @@
       "unit": "chapter-13",
       "category": "recorded_defect",
       "status": "pending_check",
-      "gate": "G2",
+      "gate": "G3",
       "revisionReported": true,
       "legacyStatus": "OPEN",
       "recordPath": "issues/chapter-13.md",
@@ -3101,7 +3137,9 @@
         "evidence": "proofreading/chapter-13.md",
         "result": "pending_check",
         "draftSha256": "99354d8d0b15f662aa1163e7d5297628ed90a6a9c7e2077efd82e46c84ed97ef"
-      }
+      },
+      "proofStatus": "private_proof_checked",
+      "proofReport": "proofreading/independent-acceptance.md"
     },
     {
       "id": "INDEX-01",
@@ -3258,7 +3296,7 @@
       "unit": "index",
       "category": "acceptance_check",
       "status": "pending_check",
-      "gate": "G2",
+      "gate": "G3",
       "revisionReported": false,
       "legacyStatus": "OPEN",
       "recordPath": "issues/index.md",
@@ -3276,14 +3314,16 @@
         "evidence": "proofreading/index.md",
         "result": "pending_check",
         "draftSha256": "7759464c8b76fe5fcc3261620bc50ded40231ab772905ac25562b3dcdd7f3cd3"
-      }
+      },
+      "proofStatus": "private_proof_checked",
+      "proofReport": "proofreading/independent-acceptance.md"
     },
     {
       "id": "INDEX-08",
       "unit": "index",
       "category": "translation_risk",
       "status": "pending_check",
-      "gate": "G2",
+      "gate": "G3",
       "revisionReported": true,
       "legacyStatus": "OPEN",
       "recordPath": "issues/index.md",
@@ -3301,7 +3341,9 @@
         "evidence": "proofreading/index.md",
         "result": "pending_check",
         "draftSha256": "7759464c8b76fe5fcc3261620bc50ded40231ab772905ac25562b3dcdd7f3cd3"
-      }
+      },
+      "proofStatus": "private_proof_checked",
+      "proofReport": "proofreading/independent-acceptance.md"
     },
     {
       "id": "TOC-IND-01",
@@ -5614,7 +5656,9 @@
         "evidence": "proofreading/chapter-6.md",
         "result": "layout_pending",
         "draftSha256": "304becf95aa363133770467344e037d65c816dd1be9c4c8514519a8edb8c944b"
-      }
+      },
+      "proofStatus": "private_proof_checked",
+      "proofReport": "proofreading/independent-acceptance.md"
     },
     {
       "id": "C7-IND-01",
@@ -7363,7 +7407,7 @@
       "unit": "chapter-10",
       "category": "source_question",
       "status": "pending_check",
-      "gate": "G2/G3",
+      "gate": "G3",
       "revisionReported": false,
       "recordPath": "issues/chapter-10.md",
       "summary": "双图矢量坐标反推数值略有差别，原图未标精确数值，不应认定相同原始票数或强行统一。",
@@ -7381,7 +7425,9 @@
         "evidence": "proofreading/chapter-10.md",
         "result": "pending_check",
         "draftSha256": "85d048a92a1220c145f3589666c8e44ddd7a4ca4280c6f22dc003a6f8a304b44"
-      }
+      },
+      "proofStatus": "private_proof_checked",
+      "proofReport": "proofreading/independent-acceptance.md"
     },
     {
       "id": "C11-IND-01",
