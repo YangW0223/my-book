@@ -135,7 +135,7 @@
     {
       "id": "chapter-4",
       "kind": "chapter",
-      "status": "not_started",
+      "status": "draft",
       "pdfPages": [
         52,
         66
@@ -143,9 +143,12 @@
       "title": "What Words or Phrases Are Ambiguous?",
       "titleZhWorking": "哪些词语或短语存在歧义？",
       "estimatedEnglishWords": 6157,
-      "chapterSectionAuditStatus": "toc_checked_full_visual_audit_pending",
+      "chapterSectionAuditStatus": "PDF pages 52–66 source mapped; key term diagram page 55 recorded, final visual and semantic QA pending",
       "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started"
+      "independentReviewStatus": "not_started",
+      "sourcePath": "sources/chapter-4.json",
+      "draftPath": "drafts/chapter-4.json",
+      "sourceBlockCount": 81
     },
     {
       "id": "chapter-5",
@@ -349,5 +352,5 @@
     }
   ],
   "lastPlanningAudit": "2026-12-12: PDF metadata, TOC, bookmarks and section boundary audit completed; full visual QA not yet performed",
-  "lastContentProgressAudit": "2026-12-12 (chapter3 draft completed, no review)"
+  "lastContentProgressAudit": "2026-12-12: chapter 4 initial draft complete, independent review pending"
 }

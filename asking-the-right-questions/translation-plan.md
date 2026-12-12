@@ -8,7 +8,7 @@
 - 用户提供的 PDF：**191 物理页、8,218,457 字节、SHA-256 `0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544`**。PDF 第 16 页为正文印刷第 1 页；第 12–15 页为 Preface；第 188–191 页为 Index。
 - **原件已存私人 ChatGPT Library**：`/my-book/asking-the-right-questions/original/Asking-the-Right-Questions-12th-Edition-English.pdf`。公开 GitHub 的 `original/` 仅保存书目元数据和校验说明，**完整 PDF 并未进入 Git**；没有公开传播许可前不得推送该二进制。
 - 开始任何新的 source/或 draft/ 文件前，先取得可实际打开的完整 PDF，并现场比对 SHA-256；不能凭旧版提取块、文件名或对话记忆确认来源。
-- 当前实际状态：**第 12 版正文第 1–3 章已有初译草稿（3/13）；书前信息、目录和序言也有草稿，索引尚未翻译**。所有草稿均未完成 G2 独立审校；书架 `books.json` 仍为 `preparing`。
+- 当前实际状态：**第 12 版正文第 1–4 章已有初译草稿（4/13）；书前信息、目录和序言也有草稿，索引尚未翻译**。所有草稿均未完成 G2 独立审校；书架 `books.json` 仍为 `preparing`。
 
 ## 2. 第 12 版的篇章结构与顺序
 
@@ -20,7 +20,7 @@
 | 4 | 第 1 章 · 正确提问的益处与方法 | 16–30 | ≈6,159 | 草稿完成，未审校 | [chapter-1](./todo/chapter-1.md) |
 | 5 | 第 2 章 · 争议问题与结论是什么？ | 31–39 | ≈3,411 | 草稿完成，未审校 | [chapter-2](./todo/chapter-2.md) |
 | 6 | 第 3 章 · 理由是什么？ | 40–51 | ≈4,281 | 草稿完成，未审校 | [chapter-3](./todo/chapter-3.md) |
-| 7 | 第 4 章 · 哪些词语或短语存在歧义？ | 52–66 | ≈6,157 | 未开始 | [chapter-4](./todo/chapter-4.md) |
+| 7 | 第 4 章 · 哪些词语或短语存在歧义？ | 52–66 | ≈6,157 | 草稿完成，未审校 | [chapter-4](./todo/chapter-4.md) |
 | 8 | 第 5 章 · 有哪些价值观假设与描述性假设？ | 67–85 | ≈7,563 | 未开始 | [chapter-5](./todo/chapter-5.md) |
 | 9 | 第 6 章 · 推理中是否存在谬误？ | 86–102 | ≈6,204 | 未开始 | [chapter-6](./todo/chapter-6.md) |
 | 10 | 第 7 章 · 个人经验、个案、证言与权威陈述作为证据的价值 | 103–114 | ≈4,618 | 未开始 | [chapter-7](./todo/chapter-7.md) |
@@ -129,7 +129,7 @@
 ## 6. 当前准备阶段、风险与恢复顺序
 
 - 已核实 PDF 的版次、作者、页数、哈希、书前目录、13 章边界和内部 Final Words；并已把 PDF **私人归档**。
-- 已完成：书前信息 PDF 1–5 页、目录 PDF 6–10 页、序言 PDF 12–15 页与第 1–3 章 PDF 16–51 页的初译草稿，均尚未独立审校。
+- 已完成：书前信息 PDF 1–5 页、目录 PDF 6–10 页、序言 PDF 12–15 页与第 1–4 章 PDF 16–66 页的初译草稿，均尚未独立审校。
 - 待做：逐页图表/图片/页眉页脚与文字提取对照；对这次完整 PDF 建立每章英文来源块；翻译、三遍自检、独立审校和发布。
 - 恢复顺序：根 `AGENTS.md` → `TRANSLATION_PLAN.md` → `TRANSLATION_STANDARDS.md` → 本书 `AGENTS.md` → 本计划 → [TODO 总索引](./todo/README.md) → 当前篇 TODO → 本版 PDF 真实文件和哈希 → GitHub 当前分支。
 - 旧版无效提交定位见 [VERSION_MIGRATION.md](./VERSION_MIGRATION.md)。若后续要将原版 PDF 公开推送，必须先独立确认传播权限；私人文件库已保存不等于 GitHub 文件可访问。
