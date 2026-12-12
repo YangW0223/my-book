@@ -683,8 +683,8 @@
       "noteReferences": 18,
       "plannedUnits": "章首引入；Liking for Profit；Why Do I Like You? Let Me List the Reasons（按外貌、相似性、赞美、接触合作、条件作用与联想、新闻体育小节拆分）；Defense；SUMMARY",
       "status": "draft",
-      "sourceAuditStatus": "source_blocks_registered_all_images_viewed",
-      "translatorSelfReviewStatus": "not_started",
+      "sourceAuditStatus": "source_rechecked_all_xhtml_and_image_hashes",
+      "translatorSelfReviewStatus": "in_progress",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/chapter-3.json",
       "draftPath": "drafts/chapter-3.json",
@@ -723,7 +723,7 @@
       "draftArchive": {
         "status": "uploaded_private_library",
         "location": "/my-book/influence/drafts/chapter-3.json",
-        "sha256": "c4b872f97684897dd21ad13aad95dd6bf05d84d7a895206a2fb682560ab16226"
+        "sha256": "816a2bafa289c96fdcbd91114db9ffc6467457c7e8b4d908c1a9d8ac399892a9"
       },
       "sourceArchive": {
         "location": "/my-book/influence/sources/chapter-3.json",
@@ -731,12 +731,50 @@
       },
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/chapter-3.md",
-        "status": "coverage_record_only"
+        "status": "translator_self_review_in_progress",
+        "sha256": "d3cac7b77e84b2202bffe497b4979f46b4b2b0643c04f3575d9634d879c0e2df"
       },
       "pendingItems": [
         "chapter-3-106：原文自拍与镜像的序号看似相反，译文保留原文，审校时确认是否需要译注。",
         "chapter-3-image-06：原剪辑两栏错接，按句子连续性恢复阅读顺序，待对图复核。背景包装、表盘刻度及远处显示牌保留原图。",
-        "三遍自检及独立审校未执行。"
+        "T00–T06、图1–4、原注1–10的12段已完成120/247块分段三遍自检；剩余127块未完成语义验收，独审未执行。"
+      ],
+      "initialReviewPartial": {
+        "date": "2026-12-12",
+        "completedUnits": [
+          "T00",
+          "T01",
+          "T02",
+          "T03",
+          "T04",
+          "T05",
+          "T06"
+        ],
+        "reviewedBlockCount": 120,
+        "fullySelfReviewedBlockCount": 120,
+        "bodyRange": "chapter-3-001 through chapter-3-104",
+        "imageRange": "chapter-3-image-01 through 04",
+        "noteRange": "chapter-3-note-block-01 through 12 (targets 1–10)",
+        "correctedBlocks": 24,
+        "localReplacements": 28,
+        "severityByCorrectedBlock": {
+          "P1": 5,
+          "P2": 19
+        },
+        "sourceSha256": "6d70068f92b2bbea8f8ad744af9040cfe95c52b4659af135d338f3420464aaa8",
+        "previousDraftSha256": "c4b872f97684897dd21ad13aad95dd6bf05d84d7a895206a2fb682560ab16226",
+        "previousDraftArchive": "/my-book/influence/review-history/2026-12-12-initial/chapter-3-stage0.json",
+        "readbackSha256": "816a2bafa289c96fdcbd91114db9ffc6467457c7e8b4d908c1a9d8ac399892a9",
+        "proofreadingReadbackSha256": "d3cac7b77e84b2202bffe497b4979f46b4b2b0643c04f3575d9634d879c0e2df",
+        "verifiedXhtmlBlocks": 238,
+        "verifiedOriginalMarkupHashes": 247,
+        "verifiedImageHashes": 9,
+        "visuallyReviewedImageCount": 4,
+        "nextUnit": "T07",
+        "independentReviewStatus": "not_started"
+      },
+      "pendingCrossUnitChecks": [
+        "chapter-3-note-block-08、10修订，待集中尾注复用最终核验稿。"
       ]
     },
     {
@@ -1332,7 +1370,8 @@
         "集中尾注复用待同步：preface-note-1、preface-note-2 已在序言自检修订，notes最终验收须按源路径/XPath/原文哈希复用最终核验稿；此项不计新增未译块。",
         "集中尾注复用待同步：introduction-note-1 已在导言自检修订，notes最终验收须按源路径/XPath/原文哈希复用最终核验稿；此项不计新增未译块。",
         "集中尾注复用待同步：chapter-1-note-block-08、chapter-1-note-block-15 已于第1章初审修订；按原路径/XPath/原始标记哈希复用最终核验稿，不重复计为新增漏译。",
-        "集中尾注待同步：chapter-2-note-block-08、18、19已初审修订，最终按源路径、XPath及原文标记SHA复用。"
+        "集中尾注待同步：chapter-2-note-block-08、18、19已初审修订，最终按源路径、XPath及原文标记SHA复用。",
+        "集中尾注待同步：chapter-3-note-block-08、10已分段初审修订，按源路径、XPath及原文标记SHA复用最终稿。"
       ]
     },
     {
@@ -1703,6 +1742,7 @@
     "partialDraftCount": 7,
     "translatorSelfReviewCompletedCount": 7,
     "currentTask": "chapter-3",
-    "accessibleScopeReviewCompletedButG1BlockedCount": 1
+    "accessibleScopeReviewCompletedButG1BlockedCount": 1,
+    "currentSubtask": "T07"
   }
 }
