@@ -36,7 +36,7 @@
     "chapterCount": 38,
     "partCount": 5,
     "trackedUnits": 55,
-    "draftCount": 27,
+    "draftCount": 28,
     "independentReviewedCount": 0,
     "publishedCount": 0,
     "spineCoverage": 70
@@ -1418,7 +1418,7 @@
         "Evaluating Validity",
         "Speaking of Expert Intuition"
       ],
-      "status": "not_started",
+      "status": "draft",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "number": 22,
@@ -1428,7 +1428,29 @@
         "file": "OEBPS/9781429969352_not01.xhtml",
         "group": "22: Expert Intuition: When Can We Trust It?"
       },
-      "footnotes": []
+      "footnotes": [],
+      "sourceBlockCount": 60,
+      "translatedBlockCount": 60,
+      "coverage": {
+        "expected": 60,
+        "translated": 60,
+        "missing": 0,
+        "duplicate": 0,
+        "withoutSource": 0
+      },
+      "sourceArchive": {
+        "location": "/my-book/thinking-fast-and-slow/sources/chapter-22.json",
+        "sha256": "d137e239e3efcd6d7423e794e06f64562782b9aa4c7ab094c3cddeaef189a2b6",
+        "sizeBytes": 81590
+      },
+      "draftArchive": {
+        "location": "/my-book/thinking-fast-and-slow/drafts/chapter-22.json",
+        "sha256": "6cff409943ef36ee6e5a9fcfa87134f7466f2c90de6138c34c636e07dd16e0d6",
+        "sizeBytes": 31276
+      },
+      "storage": "private_library",
+      "sourceAuditNotes": "正文53块、集中尾注7块。保留RPD模型、技能获得的两个基本条件、1万小时练习的原书历史论述、反馈速度与质量、专业技能的任务特异性及两位作者的分歧。第20—24块所涉英文拟词诗歌保留原文及分行，因为该例意在展示对未曾见过的英文词语的识别和发音；非漏译。原书经验案例与历史研究未作外部事实核验。",
+      "proofreadingPath": "proofreading/chapter-22.md"
     },
     {
       "id": "chapter-23",
