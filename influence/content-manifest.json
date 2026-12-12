@@ -812,15 +812,67 @@
       "imageReferences": 12,
       "noteReferences": 33,
       "plannedUnits": "章首引入；Unity（商业、政治、体育、人际关系按小节）；Unity I: Belonging Together（亲缘、地点及下级小节）；Unity II: Acting Together（各 h3 分块）；Getting Together（研究发现与行动启示成对保留）；Defense；SUMMARY",
-      "status": "not_started",
-      "sourceAuditStatus": "structure_checked_content_audit_pending",
+      "status": "partial_draft",
+      "sourceAuditStatus": "source_blocks_registered_all_12_images_viewed",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/chapter-8.json",
       "draftPath": "drafts/chapter-8.json",
       "translationPath": "translations/chapter-8.json",
       "proofreadingPath": "proofreading/chapter-8.md",
-      "todoPath": "todo/chapter-8.md"
+      "todoPath": "todo/chapter-8.md",
+      "sourceBlockCount": 321,
+      "mappedBlockCount": 321,
+      "translatedBlockCount": 307,
+      "coverage": {
+        "expected": 321,
+        "mapped": 321,
+        "translated": 307,
+        "partial": 14,
+        "missing": 0,
+        "duplicate": 0,
+        "unmapped": 0,
+        "bodyText": {
+          "expected": 258,
+          "mapped": 258,
+          "translated": 248,
+          "partial": 10
+        },
+        "authorNotes": {
+          "expected": 51,
+          "mapped": 51,
+          "translated": 48,
+          "partial": 3,
+          "uniqueNoteTargets": 33,
+          "translatedNoteTargets": 33
+        },
+        "images": {
+          "expected": 12,
+          "mapped": 12,
+          "translated": 11,
+          "partial": 1
+        }
+      },
+      "draftArchive": {
+        "status": "uploaded_private_library",
+        "location": "/my-book/influence/drafts/chapter-8.json",
+        "sha256": "a6520853ee60a125f9f285edd26ffa7e12d176adadc271519ecc21f3d2394bff"
+      },
+      "sourceArchive": {
+        "location": "/my-book/influence/sources/chapter-8.json",
+        "sha256": "4ad5038ea47437856579c52e60331cb9acbe90e7889eda1016590d1cc7e07e25"
+      },
+      "proofreadingArchive": {
+        "location": "/my-book/influence/proofreading/chapter-8.md",
+        "status": "coverage_record_only"
+      },
+      "pendingItems": [
+        "正文007、068、083、098、110、114、117、118、163、165：危险或历史暴力细节、历史政治动员安排概括，或译者说明待区分。",
+        "图像05：下方告示部分遮挡。",
+        "尾注21、35、36：历史暴力细节或实验示例概括。",
+        "正文104亲属关系及107地点表述待核；原作者事实陈述不静默改写。",
+        "三遍自检及独立审校未执行。"
+      ]
     },
     {
       "id": "chapter-9",
@@ -1072,6 +1124,6 @@
     "independentReviewPassedCount": 0,
     "publishedChapterCount": 0,
     "status": "preparing",
-    "partialDraftCount": 6
+    "partialDraftCount": 7
   }
 }
