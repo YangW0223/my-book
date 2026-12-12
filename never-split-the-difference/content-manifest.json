@@ -768,7 +768,7 @@
       "kind": "index",
       "title": "Index",
       "titleZhWorking": "索引",
-      "status": "not_started",
+      "status": "draft",
       "epubResources": [
         "text/part0016.html"
       ],
@@ -783,8 +783,25 @@
       "translationPath": "translations/index.json",
       "proofreadingPath": "proofreading/index.md",
       "todoPath": "todo/index.md",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started"
+      "translatorSelfReviewStatus": "in_progress",
+      "independentReviewStatus": "not_started",
+      "draftStatus": "complete_initial_draft",
+      "sourceBlockCount": 758,
+      "translatedBlockCount": 758,
+      "partialBlockCount": 0,
+      "sourceFileSha256": "55acd826a777c43cb88cc761f720afd1d49c30317646badd2a3713cf16347d79",
+      "draftFileSha256": "9f9ad0c966e89871ef0ec05095ab2b5dd98f8c417a8c75d27dc07399ec5c80c2",
+      "storage": "private_library",
+      "sourceArchivePath": "/my-book/never-split-the-difference/sources/index.json",
+      "draftArchivePath": "/my-book/never-split-the-difference/drafts/index.json",
+      "reviewArchivePath": "/my-book/never-split-the-difference/proofreading/index.md",
+      "indexValidation": {
+        "sourcePageAnchors": 273,
+        "distinctReferencedPages": 252,
+        "pageBearingBlocks": 732,
+        "unresolvedPageAnchors": 0,
+        "crossReferenceBlocks": 16
+      }
     },
     {
       "id": "about-the-authors",
@@ -956,7 +973,7 @@
     "estimatedMainChapterWords": 74120,
     "sourceSpineItems": 24,
     "plannedEntries": 22,
-    "draftCount": 14,
+    "draftCount": 15,
     "independentReviewedCount": 0,
     "publishedCount": 0,
     "partialDraftCount": 7
