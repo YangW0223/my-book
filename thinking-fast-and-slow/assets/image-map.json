@@ -1,0 +1,118 @@
+{
+  "front-matter-001": {
+    "name": "cover.jpg",
+    "sha256": "d83ce7cfc5d59d471786fd07c57ace1bbc2858ae2ad15645cfe22b7ec87a58a0"
+  },
+  "front-matter-002": {
+    "name": "tp.jpg",
+    "sha256": "b8bc9d9c4150d5b4899164b24c4e6fb51b618eb7270eb7c88222d46871947005"
+  },
+  "table-of-contents-010": {
+    "name": "NewsletterSignup.jpg",
+    "sha256": "5a216e20fd1eceb9be5b4d560c3aaf1589a37012de341c6ebc47e16b5089a4e2"
+  },
+  "chapter-1-004": {
+    "name": "29.jpg",
+    "sha256": "5ebd8cfccc89762583db759d2df450c6d44c66be058642916525ce1836d8a1be"
+  },
+  "chapter-1-055": {
+    "name": "35.jpg",
+    "sha256": "36cd3974c4af5fc94f019bafdd0d1fe234bd0ca2e3c08901edb3fb8e61d3bd76"
+  },
+  "chapter-1-063": {
+    "name": "37.jpg",
+    "sha256": "4f636197a951121bff60f1018aaa22a9e5f2469c3f236d85fe0929156310d571"
+  },
+  "chapter-4-031": {
+    "name": "67.jpg",
+    "sha256": "8fd606437dd36141e4909188b61991008eee81b115d52a5c296396fb7cda92e6"
+  },
+  "chapter-5-006": {
+    "name": "70.jpg",
+    "sha256": "706e2730972b3ced108837909451bcc95eaf0ff9e9f178d80fee00e54a0db011"
+  },
+  "chapter-7-005": {
+    "name": "89.jpg",
+    "sha256": "c1a921871df82d3dfee63f8e1ae790fabd501297c6c98e88c6ed72babebdb10f"
+  },
+  "chapter-8-013": {
+    "name": "102a.jpg",
+    "sha256": "90ca322618e60f4d8b30eda1a2287777e0733dc9e85167e164bb86d5f983dd85"
+  },
+  "chapter-8-017": {
+    "name": "102b.jpg",
+    "sha256": "d37efa0a0846b492c7c1206afbe87251ffb5d416aeb1265666fcfcc4441688b4"
+  },
+  "chapter-9-018": {
+    "name": "110.jpg",
+    "sha256": "9331c4a54486ad5c344789c89c6a2cd12aa177ffe72783e0ef65bfb8cd785815"
+  },
+  "chapter-15-064": {
+    "name": "ta01.jpg",
+    "sha256": "e0d008457efab39c01a31998f8cf6d796a19a561f29fe1a40ed60ba39d039d6f"
+  },
+  "chapter-17-051": {
+    "name": "sp.jpg",
+    "sha256": "c55ba44871577a3fde590a26f17ac1800847ec3407883002e51d6cf27e9cc28e"
+  },
+  "chapter-25-029": {
+    "name": "283.jpg",
+    "sha256": "d51aef361f476418f3e0c1433742fcb7ba5cd9b12adfb01854fd5ba376887404"
+  },
+  "chapter-25-031": {
+    "name": "ta02.jpg",
+    "sha256": "efff8ecfc7eb78bf069d7f78509b53655e359ae7d213102d47b5fbc39e8a5bc7"
+  },
+  "chapter-26-032": {
+    "name": "293.jpg",
+    "sha256": "db4aac9158184b9e18f7c89a6e96196a1db17d6cd308e8fb168ded8717bf3c80"
+  },
+  "chapter-27-004": {
+    "name": "299.jpg",
+    "sha256": "08cad371358d8653b520a335b415c660fe0d05eb8c3ba3ae23a057c3bc4661f4"
+  },
+  "chapter-28-005": {
+    "name": "310.jpg",
+    "sha256": "d420472b1eac7afb0ead42ab9f286d4816acbdcb8149387ea7d567ad49ddf1e4"
+  },
+  "chapter-29-030": {
+    "name": "325.jpg",
+    "sha256": "8d457d18b398d95b5133305371ad05437a7f385b0fa34efa0432a53cc9e0bdcd"
+  },
+  "chapter-29-043": {
+    "name": "327.jpg",
+    "sha256": "99e9761309c3c93e5b94c3389d38ef6836f25e85f074d311e7478fcdd90accb7"
+  },
+  "chapter-31-027": {
+    "name": "ta03.jpg",
+    "sha256": "0654316fa719cdeddd90e8f3af51b7e2f44eabf60953f391876b20d4ac329f79"
+  },
+  "chapter-34-015": {
+    "name": "375.jpg",
+    "sha256": "3771f370673e333f15bdcd96afcda161c68a5b6478427f0cff582ec39115b295"
+  },
+  "chapter-35-013": {
+    "name": "389.jpg",
+    "sha256": "fdc68d53823016d0bae24116276ceff0fe6d1a71946c2926ef801239797a1fb1"
+  },
+  "chapter-38-004": {
+    "name": "408.jpg",
+    "sha256": "2ce85a5e972586c2d6993ad5585fc1801fb9d44aef6b0083e17d20f1a625ab39"
+  },
+  "appendix-b-011": {
+    "name": "445.jpg",
+    "sha256": "750fd9bad7979c18f0c63aa131676e91dfc8acbc77e2b955f835826ef546924e"
+  },
+  "appendix-b-048": {
+    "name": "449.jpg",
+    "sha256": "7332b66408d502f93426d12b5387d1ddbc586131508279fa2fb18b062f1ab576"
+  },
+  "about-the-author-002": {
+    "name": "author.jpg",
+    "sha256": "447ff6d5193469bd0b22c0f643383ce6a92e8247fa843741277aa9b27ccf22fb"
+  },
+  "newsletter-006": {
+    "name": "NewsletterSignup.jpg",
+    "sha256": "5a216e20fd1eceb9be5b4d560c3aaf1589a37012de341c6ebc47e16b5089a4e2"
+  }
+}

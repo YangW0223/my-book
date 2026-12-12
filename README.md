@@ -14,7 +14,7 @@
 | 《原子习惯》 · James Clear | 导言与部分章节已发布，持续翻译；实际范围见目录 | [全书目录](./atomic-habits/index.html) |
 | 《影响力》（2021 年增订版） · Robert B. Cialdini | 9 章及 16 篇书前书后材料，第 4 章有两处明示节略 | [全书目录](./influence/index.html) |
 | 《学会提问》（第 12 版） · M. Neil Browne / Stuart M. Keeley | 序言、13 章正文、原书目录及书后索引 | [全书目录](./asking-the-right-questions/index.html) |
-| 《思考，快与慢》 · Daniel Kahneman | 38 章及 17 篇相关材料，含中文图解和照片说明 | [全书目录](./thinking-fast-and-slow/index.html) |
+| 《思考，快与慢》 · Daniel Kahneman | 38 章及 17 篇相关材料，含原书插图、照片及中文图注 | [全书目录](./thinking-fast-and-slow/index.html) |
 | 马克思主义哲学 | 知识专题整理中，尚未接入阅读页面 | [现有整理说明](./marxist-philosophy/README.md) |
 
 ## 阅读计划

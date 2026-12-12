@@ -12,11 +12,11 @@
 
 [中文阅读目录](./index.html) · [线上入口](https://yangw0223.github.io/my-book/thinking-fast-and-slow/) · [发布核验](./todo/99-final-review.md)
 
-用户确认已获中文译文公开传播授权。公开版不包含英文 EPUB、原版封面、原图或原照片。图表按中文内容重新绘制、重排或转成说明。图像实验的视觉效果可能与原版不同，趋势示意不用于读取精确数据。
+用户确认公开传播授权涵盖中文译文、原书插图、照片和封面。英文 EPUB 未公开。28 个不同图片文件用于 29 处，原图按字节核验。图表附中文说明或中文表格，公式符号和箭头按正文排印。
 
 ## 构建
 
-从仓库根目录执行以下命令。阅读用中文数据及段落结构保存在 `reading-data.json`。合订尾注用 `author-notes.html`，书后索引用 `subject-index.html`，均与公共页面分开。审校记录中的 SHA-256 对应各篇审定稿，发布页面另在清单中记录。
+从仓库根目录执行以下命令。阅读用中文数据及段落结构保存在 `reading-data.json`。图片映射在 `assets/image-map.json`，构建时复用已嵌入页面的原图并校验 SHA-256。如从零构建，可将原图目录作为内容构建脚本的第一个参数。合订尾注用 `author-notes.html`，书后索引用 `subject-index.html`，均与公共页面分开。审校记录中的 SHA-256 对应各篇审定稿，发布页面另在清单中记录。
 
 ```sh
 python3 thinking-fast-and-slow/tools/build_content.py

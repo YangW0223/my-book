@@ -20,7 +20,6 @@ article.reader{margin:auto;max-width:790px;padding:32px 40px 76px;overflow-wrap:
 .reader td,.reader th{padding:.65em .75em;min-width:6em;border-bottom:1px solid var(--nav-line);vertical-align:top;text-align:left}
 .reader th{background:var(--reader-inset)}
 .reader figure{margin:1.7em auto .4em}
-.reader .diagram{background:#fff;display:block;max-width:100%;height:auto;margin:.5em auto;border-radius:6px;padding:8px}
 .reader footer{margin-top:2.5em;border-top:1px solid var(--nav-line);display:flex;justify-content:space-between;gap:1em;padding-top:1em}
 .reader footer a:last-child{text-align:end}
 .reader :target{outline-offset:.2em;background-color:rgba(181,163,88,.13)}
@@ -35,5 +34,10 @@ article.reader{margin:auto;max-width:790px;padding:32px 40px 76px;overflow-wrap:
 @media(max-width:700px){.reader-shell article.reader{padding:16px 20px 55px}.reader h1{font-size:1.46em}.reader .extract{margin:1em .2em}.reader td,.reader th{padding:.5em;min-width:5.2em}}
 .reader-shell.site-shell .index-reader p.reading-note{display:block;font-size:14px;line-height:1.8;padding:15px 0 0;margin-bottom:20px}
 .reader-shell.site-shell .index-reader p.reading-note a{display:inline;color:var(--nav-accent);text-decoration:underline;text-underline-offset:3px}
-.reader-shell.site-shell .index-reader .book-overview .book-cover-placeholder{display:grid;place-items:center;padding:12px 8px;background:linear-gradient(160deg,#235752,#113b3b);color:#fff9e6;line-height:1.35;font-size:21px;overflow:hidden}
-.reader-shell.site-shell .index-reader .book-cover-placeholder span{writing-mode:vertical-rl;letter-spacing:.06em;white-space:nowrap;line-height:1}
+.reader img.original{display:block;max-width:100%;width:auto;height:auto;max-height:82vh;margin:1.1em auto .6em;object-fit:contain}
+.reader img.plate{max-height:64vh}.reader img.portrait{max-width:min(80%,320px)}
+.reader img.divider{max-width:6em;margin:2em auto}
+.reader a.signup{display:flex;align-items:center;gap:1em;margin-block:1em}.reader img.signup-image{margin:0;max-width:140px}
+.reader .facsimile{padding-block:.6em 1.25em;font:14px/1.7 var(--nav-font)}
+.reader .facsimile summary{cursor:pointer;color:var(--nav-accent)}
+.reader .visual figcaption{display:block;margin-top:1em;white-space:pre-line}

@@ -29,7 +29,7 @@
       "verifiedSizeBytes": 4038963
     },
     "repositoryBinaryStatus": "not_uploaded_public_repository",
-    "publicDistributionPermission": "original_epub_and_images_excluded",
+    "publicDistributionPermission": "original_epub_excluded_images_authorized",
     "nav": "OEBPS/nav.xhtml"
   },
   "statistics": {
@@ -108,7 +108,7 @@
       },
       "proofreadingPath": "proofreading/front-matter.md",
       "page": "front-matter.html",
-      "pageSha256": "bbed7a3869c498577f24484b3b2efec4d63034293370904414f739d0c27f9208"
+      "pageSha256": "534a7527e3b251e45d09f179687d26a3856051ead33b94a0117f885774672146"
     },
     {
       "id": "table-of-contents",
@@ -172,7 +172,7 @@
       },
       "proofreadingPath": "proofreading/table-of-contents.md",
       "page": "table-of-contents.html",
-      "pageSha256": "b3cfe29f2242437b0528cf8fbb4d2334177f0ab83839a38af35955096854e872"
+      "pageSha256": "a5936ef54b778f395dd106cbff108038b53fdaea851ce560defd22fe719b97ad"
     },
     {
       "id": "introduction",
@@ -364,7 +364,7 @@
       },
       "proofreadingPath": "proofreading/chapter-1.md",
       "page": "chapter-1.html",
-      "pageSha256": "2735e7717784352cf0344d01d925ee8f09d463c5c137ebcb17d1b9bf8d18dfc7"
+      "pageSha256": "4d45c689ffddbcadb1ada51d6100c69e498d3cc25d2f46ab69eb9c1a9096c609"
     },
     {
       "id": "chapter-2",
@@ -562,7 +562,7 @@
         "independentAIReviewer": "systems"
       },
       "page": "chapter-4.html",
-      "pageSha256": "bafa4f9165c7df689fde06e3542ebf1cb8bc5596b405d2b92a5789259c2d9deb"
+      "pageSha256": "6f76594e1b09cb49f95e85bb7d5e252507997ee0104aed333f74f5d067d8f9bd"
     },
     {
       "id": "chapter-5",
@@ -635,7 +635,7 @@
         "independentAIReviewer": "systems"
       },
       "page": "chapter-5.html",
-      "pageSha256": "7cca9a39ea6b7e236263db570761058195e3cfb61e0a63452c61cad0c864977b"
+      "pageSha256": "dd247ddfe993720ba735acfb944fa22ae26d441356b5fcee3f8c9b3443bcc015"
     },
     {
       "id": "chapter-6",
@@ -769,7 +769,7 @@
         "independentAIReviewer": "systems"
       },
       "page": "chapter-7.html",
-      "pageSha256": "12a532ae51ad151dfc45e6e1eb2820013295320e7959057910c2ed78a30f65b0"
+      "pageSha256": "873cd3bb66d6a949eb6d39d9bca90de317b4d493d7591f18562e53aa81e36249"
     },
     {
       "id": "chapter-8",
@@ -837,7 +837,7 @@
         "independentAIReviewer": "judgment"
       },
       "page": "chapter-8.html",
-      "pageSha256": "e9b9c90aab99079fba38eb2c34079115881485e5b373171857fcad186ef73563"
+      "pageSha256": "44eee58de699f1cd5bb9f7049a61e125dd0f63e9b5bc6bf6e476eb51ce7170dd"
     },
     {
       "id": "chapter-9",
@@ -916,7 +916,7 @@
         "independentAIReviewer": "judgment"
       },
       "page": "chapter-9.html",
-      "pageSha256": "4df14ebf3d38a075aec9df8df8e079d2eb2f58a5b5ed21d7be092b1855a4d6d6"
+      "pageSha256": "f6157502c8939961660e1e536409c03de9e3784f9d4c9fd03bb30d7f104dea2c"
     },
     {
       "id": "part-2",
@@ -1376,7 +1376,7 @@
         "independentAIReviewer": "judgment"
       },
       "page": "chapter-15.html",
-      "pageSha256": "1a9aa73ca066b074123998243cb957ebc7e3580483337e60006d6f3198828755"
+      "pageSha256": "58026807cfefa8b10ea3a0b63759bdfcb674c11995d480c47c12f28ff44fac2e"
     },
     {
       "id": "chapter-16",
@@ -1509,7 +1509,7 @@
         "independentAIReviewer": "prediction"
       },
       "page": "chapter-17.html",
-      "pageSha256": "39c3a2672667734a15104dfc3d6c306646e1bc1f152ff2c780b5abb9f7c1f2ef"
+      "pageSha256": "0cea11136341144e147e4b20fb7c8367764c354d200c0043d2e871e5ff955172"
     },
     {
       "id": "chapter-18",
@@ -2174,7 +2174,7 @@
         "independentAIReviewer": "prospects"
       },
       "page": "chapter-25.html",
-      "pageSha256": "e9c37405412a00f1a4ca85f412448b81eed17f34b652b76be7bd97b67ae8cfa3"
+      "pageSha256": "cb3adeb2def32eff79c8c90654ea3c79b1269cd9c831230080b56e739ad33aed"
     },
     {
       "id": "chapter-26",
@@ -2240,7 +2240,7 @@
         "independentAIReviewer": "prospects"
       },
       "page": "chapter-26.html",
-      "pageSha256": "9c31ab315c4723e809ff9fab9e702a6fd88c6c3fa825e1e37ce673f6fcd0e3ab"
+      "pageSha256": "43339f29e6ced6c9ebb933d2e253e47e94f632a1a4b7863072121415491726bf"
     },
     {
       "id": "chapter-27",
@@ -2306,7 +2306,7 @@
         "independentAIReviewer": "prospects"
       },
       "page": "chapter-27.html",
-      "pageSha256": "7f8477be4a4d227892ef9540d1111831d7b7ca1b2136eb47c6a9f8d527022a29"
+      "pageSha256": "e32b40af8c2e7d80fe004959f0e4707440e258cd8880b22961408975bdf5342c"
     },
     {
       "id": "chapter-28",
@@ -2374,7 +2374,7 @@
         "independentAIReviewer": "prospects"
       },
       "page": "chapter-28.html",
-      "pageSha256": "71b16dcb99c07c9720a220f839efe616532aec3ed1731c73ba67e6c606e088d2"
+      "pageSha256": "d85d0249226e2824a55a98a094460413ee30e98cb8a4e6c9985f8328fe88fe83"
     },
     {
       "id": "chapter-29",
@@ -2443,7 +2443,7 @@
         "independentAIReviewer": "prospects"
       },
       "page": "chapter-29.html",
-      "pageSha256": "2587a4b9715de002b80f196d5b3d9218c7661d0920fb89967661da4e57a1bbb3"
+      "pageSha256": "ac5737e3384ef29eb280bf4987511238f7b94d383da7fc8aebb13dd4c3fe793b"
     },
     {
       "id": "chapter-30",
@@ -2578,7 +2578,7 @@
         "independentAIReviewer": "choices"
       },
       "page": "chapter-31.html",
-      "pageSha256": "d64173e23eb248422b9eed6241249b99ef69dae46b31afd937b2689883d2415d"
+      "pageSha256": "4faf344dc9fb073e663202711e0da82a27864f8c163c9b39afc7b594ca2107d3"
     },
     {
       "id": "chapter-32",
@@ -2779,7 +2779,7 @@
         "independentAIReviewer": "choices"
       },
       "page": "chapter-34.html",
-      "pageSha256": "884e21436f45b2fc35755c06f83cd2cc257847e4b313cc06b8cfd48bbbcb8e9f"
+      "pageSha256": "b3a64b0174869192b0f7a9b10f989aba54a62866242a3b3a9d3e383f1603cca8"
     },
     {
       "id": "part-5",
@@ -2908,7 +2908,7 @@
         "independentAIReviewer": "choices"
       },
       "page": "chapter-35.html",
-      "pageSha256": "0654e914f127ccc8e5ce028f626682393f14880782a89352efd4f9854927bde3"
+      "pageSha256": "b4942d1fdffbbfc4ecbd0442d5a401349b53ef0dc2eb7878161a11190d49e198"
     },
     {
       "id": "chapter-36",
@@ -3104,7 +3104,7 @@
         "independentAIReviewer": "wellbeing"
       },
       "page": "chapter-38.html",
-      "pageSha256": "554cfaed59ec9fdfa4ff55c2db3dfb64b161b85535c3bac691f26405b37613c0"
+      "pageSha256": "594822a54816b9d83d61df2263a3e2e80eb90343c30723e7b24f7d117a780948"
     },
     {
       "id": "conclusions",
@@ -3307,7 +3307,7 @@
         "independentAIReviewer": "wellbeing"
       },
       "page": "appendix-b.html",
-      "pageSha256": "c05231cb62356295b6d2b6ba646d2e9b4a421d25cea88b5d26af5383dcd6d024"
+      "pageSha256": "1053f8376efac591ee3bb70191b4bda763738e3bc75953008cb9263253ca25b8"
     },
     {
       "id": "acknowledgments",
@@ -3573,7 +3573,7 @@
         "independentAIReviewer": "wellbeing"
       },
       "page": "about-the-author.html",
-      "pageSha256": "7ba1e71e94ce3ae025201d8e3a95d2e7326d1c13b648740f0a88dab14a0ee1dd"
+      "pageSha256": "b29b0a26833860d266478721a90fc41e7c3ed3a8627e797f4598f4e27a8a342d"
     },
     {
       "id": "also-by",
@@ -3685,18 +3685,20 @@
         "independentAIReviewer": "wellbeing"
       },
       "page": "newsletter.html",
-      "pageSha256": "c21539a9de8f3bdb870ba74810a8e533d4d206de142d7c08b59d7bc35ed82a22"
+      "pageSha256": "7728a596098ed8059a32c88909dfa19b0d547fd3bfeec669fb0b433b914c29d7"
     }
   ],
   "release": {
     "format": "Chinese reading edition",
-    "authorization": "user_confirmed_public_distribution_of_chinese_translation",
+    "authorization": "user_confirmed_public_distribution_of_chinese_translation_illustrations_photographs_and_cover",
     "date": "2026-12-12",
-    "images": "Original artwork and photographs are excluded. Reading aids consist of diagrams, tables and Chinese descriptions.",
+    "images": "28 distinct original images in 29 locations, including cover. Inline mathematical symbols and arrows are typeset.",
     "url": "https://yangw0223.github.io/my-book/thinking-fast-and-slow/",
-    "offlineVersion": "1e09d4f149be17a916e8",
+    "offlineVersion": "bcd97003707f84ad4a46",
     "status": "built",
     "reviewCommit": "53c333f2e137ee9c297241e324af01f27655c2a7",
-    "readingDataSha256": "84d3a2f3dead177c80faf2bd96df9d46dce7d160a4ebc29954bc67ef096bb1b6"
+    "readingDataSha256": "84d3a2f3dead177c80faf2bd96df9d46dce7d160a4ebc29954bc67ef096bb1b6",
+    "mergeCommit": "355018cfcc1b375e1b6ffe136eec503358b33b93",
+    "imageMap": "assets/image-map.json"
   }
 }
