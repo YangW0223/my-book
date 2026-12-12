@@ -109,7 +109,7 @@
       "sourceBlockCount": 76,
       "selfReviewReportPath": "proofreading/chapter-1.md",
       "sourceSha256": "6305b7f06f1f6faa7cff7d9352dcf773a991d67c4a839b6c33c2b3c3fc11615f",
-      "draftSha256": "e37e7f6a94c21e7878738f9d62ec709986a61b11f1da5520a46df6a4ae0712dc",
+      "draftSha256": "229a47a3b5366dd236ea7beee3c4712e9b4205013d018f5cccd46a1c279fa2d2",
       "issueLogPath": "issues/chapter-1.md",
       "openIssueCount": 7,
       "preflightNotePath": "proofreading/preflight-chapter-1.md"
@@ -156,7 +156,7 @@
       "draftPath": "drafts/chapter-3.json",
       "sourceBlockCount": 65,
       "sourceSha256": "9dbdb2783ab9a11c9c3796fbf692e730ed5f4dba6c939935f4ebe49972125a86",
-      "draftSha256": "9bae92a236fadf4773e5592eb435cfb2cd8fbe754d181c7ff93d8a126e0f34ed",
+      "draftSha256": "bb57906eba84b101d0638b6ef5dbdf87db56477f350b22b1491b83f9ad086d1a",
       "selfReviewReportPath": "proofreading/chapter-3.md",
       "issueLogPath": "issues/chapter-3.md",
       "openIssueCount": 5,
@@ -228,7 +228,7 @@
       "draftPath": "drafts/chapter-6.json",
       "sourceBlockCount": 116,
       "sourceSha256": "93583c993736c22103cf6b7bb7f659326b4153dcd2f38792df27c32c4ea4589a",
-      "draftSha256": "22ff217ed57fcb101a26070bc24e2e78bde280229b64a14e0cb9d2f342bded57",
+      "draftSha256": "dec4d0ef2f7b37959dfa209cdbe20bddedd9193777ea6f7d37459430da5d480a",
       "selfReviewReportPath": "proofreading/chapter-6.md",
       "issueLogPath": "issues/chapter-6.md",
       "openIssueCount": 7,
@@ -303,7 +303,7 @@
       "openIssueCount": 13,
       "selfReviewReportPath": "proofreading/chapter-9.md",
       "sourceSha256": "a23d30f8f9ede166954e68ea036e885ba172b7eac6f3e2ed0a4f045fcd33e910",
-      "draftSha256": "f22148d190ac0a5d7379c3b84790383577e24af88c0345d8b103f45ce85d2742",
+      "draftSha256": "983b5da31fb22fa3e468844a47ce88e469f432a7c997023ac600aa79db2c46dc",
       "preflightNotePath": "proofreading/preflight-chapter-9.md"
     },
     {
@@ -479,5 +479,6 @@
     }
   ],
   "lastPlanningAudit": "2026-12-12: PDF metadata, TOC, bookmarks and section boundary audit completed; full visual QA not yet performed",
-  "lastContentProgressAudit": "2026-12-12: Full 17/17 units source-to-draft ID structural audit passed; 1010/1010 non-empty translations, 34/34 JSON SHA-256 matched manifest, source PDFs consistent; 0 independently reviewed, 0 published"
+  "lastContentProgressAudit": "2026-12-12: Full 17/17 units source-to-draft ID structural audit passed; 1010/1010 non-empty translations, 34/34 JSON SHA-256 matched manifest, source PDFs consistent; 0 independently reviewed, 0 published",
+  "lastPreflightTextBoundaryAudit": "2026-12-12: translator/editor/source boundaries corrected in chapters1,3,6,9; awaiting independent review"
 }

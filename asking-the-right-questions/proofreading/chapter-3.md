@@ -30,3 +30,8 @@
 ## 2026-12-12 · 审前定向复核补记
 
 教授观点归属p43-003已修，PDF42页图和45页漫画已核对可视结构。详情在[preflight-chapter-3.md](./preflight-chapter-3.md)。草稿新SHA-256 `9bae92a236fadf4773e5592eb435cfb2cd8fbe754d181c7ff93d8a126e0f34ed`；本轮并非不同审校者独立审校。
+
+## 2026-12-12 · 全书文字边界交叉复核
+
+- p43-002：括号确来自英文原作者(The indicator word for the conclusion has been italicized.)，因此仅精修译文，不删除作者括注。
+- 当前草稿SHA-256：`bb57906eba84b101d0638b6ef5dbdf87db56477f350b22b1491b83f9ad086d1a`（此前`9bae92a236fadf4773e5592eb435cfb2cd8fbe754d181c7ff93d8a126e0f34ed`），本次仍非独立审校，独审待办保持未完成。

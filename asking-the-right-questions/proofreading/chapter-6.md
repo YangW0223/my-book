@@ -27,3 +27,9 @@
 ## 2026-12-12 · 审前定向补记
 
 p100-002 polygamy范围修复，计划谬误、退学同义反复的跨页句已再次核对，详见[preflight-chapter-6.md](./preflight-chapter-6.md)。草稿新SHA-256 `22ff217ed57fcb101a26070bc24e2e78bde280229b64a14e0cb9d2f342bded57`；没有独审签署。
+
+## 2026-12-12 · 全书文字边界交叉复核
+
+- p95-006：原文The planning fallacy is a special case / of wishful thinking跨页，精简中文重复修饰。
+- p96-002：与上块合读为‘计划谬误是愿望式思考的一种特殊形式’，正文阅读器未来须拼接两个页块。
+- 当前草稿SHA-256：`dec4d0ef2f7b37959dfa209cdbe20bddedd9193777ea6f7d37459430da5d480a`（此前`22ff217ed57fcb101a26070bc24e2e78bde280229b64a14e0cb9d2f342bded57`），本次仍非独立审校，独审待办保持未完成。
