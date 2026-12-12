@@ -1,3 +1,34 @@
+# 第 9 章 · 回答一个更容易的问题 · 修订与独立复核
+
+2026-12-12　|　G2 通过　|　私人审定稿，未发布
+
+修订与自检由 AI 代理 systems 完成，独立复核由 AI 代理 judgment 完成。覆盖 80 组，从 `chapter-9-001` 到 `chapter-9-080`。修订 8 处译文，另列 1 条译注。
+
+## 核验版本
+
+- 原版 EPUB SHA-256　`42b95962005cffe54197bc782d75ab5c75e58df8a2edbfc26ccbaad86c927bd3`
+- 英文块 `sources/chapter-9.json`　`981e077f462f087b6c3b44f4781b85d3906374bd7d714e6c1635934d0cd17d80`
+- 初稿 `drafts/chapter-9.json`　`07496fbd69e52f895f7fb44fd9d4fa5718a574efc000ad971000cb7c1e190f46`
+- 修订单 `revisions/chapter-9.json`　`93a525d43699f58c5d503959952ba716bc996433d5842114545be79b98a2cae6`
+- 审定稿 `translations/chapter-9.json`　`48d07e322ab5bacdbda026a6519a65e0e4a5328c9cc221e52b24035821dc7dd3`
+
+## 复核范围
+
+全篇逐块对照，中文通读，复核修订及相邻内容。分篇保留校注和版本差异，审校包中可按编号查阅英文依据、原译、处理结果、定稿和独立结论。
+
+[首轮审读记录](./independent-01/chapter-9.md) · [篇章进度](../todo/chapter-9.md)
+
+- chapter-9-009.1 · P2 · 已修订 · 已复核
+- chapter-9-011.1 · P1 · 已修订 · 已复核
+- chapter-9-012.1 · 原书 · 保留原文，另列译注 · 已复核
+- chapter-9-013.1 · P2 · 已修订 · 已复核
+- chapter-9-036.1 · P2 · 已修订 · 已复核
+- chapter-9-074.1 · P2 · 已修订 · 已复核
+
+---
+
+## 归档的初稿记录（仅反映当时进度）
+
 # 第9章审校状态记录（初稿阶段）
 
 - 原件 SHA-256：`42b95962005cffe54197bc782d75ab5c75e58df8a2edbfc26ccbaad86c927bd3`。
