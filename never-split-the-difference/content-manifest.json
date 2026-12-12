@@ -322,7 +322,7 @@
       "kind": "chapter",
       "title": "TRIGGER THE TWO WORDS THAT IMMEDIATELY TRANSFORM ANY NEGOTIATION",
       "titleZhWorking": "让对方说出改变谈判的两个词",
-      "status": "not_started",
+      "status": "in_progress",
       "epubResources": [
         "text/part0007.html"
       ],
@@ -349,9 +349,20 @@
       "translationPath": "translations/chapter-5.json",
       "proofreadingPath": "proofreading/chapter-5.md",
       "todoPath": "todo/chapter-5.md",
-      "translatorSelfReviewStatus": "not_started",
+      "translatorSelfReviewStatus": "in_progress",
       "independentReviewStatus": "not_started",
-      "noteCount": 0
+      "noteCount": 0,
+      "draftStatus": "partial_draft",
+      "sourceBlockCount": 144,
+      "translatedBlockCount": 143,
+      "partialBlockCount": 1,
+      "notesTranslatedCount": 0,
+      "sourceFileSha256": "2ce14bca46dc92e2769a06d8710ca2c0b0307f4c667a19c43fadc5f541781f83",
+      "draftFileSha256": "35a2d1adcde01f1babe8de9c38728f544463374753a7657264753ffab5a26c28",
+      "storage": "private_library",
+      "sourceArchivePath": "/my-book/never-split-the-difference/sources/chapter-5.json",
+      "draftArchivePath": "/my-book/never-split-the-difference/drafts/chapter-5.json",
+      "reviewArchivePath": "/my-book/never-split-the-difference/proofreading/chapter-5.md"
     },
     {
       "id": "chapter-6",
@@ -812,7 +823,7 @@
     "draftCount": 5,
     "independentReviewedCount": 0,
     "publishedCount": 0,
-    "partialDraftCount": 2
+    "partialDraftCount": 3
   },
   "publicRights": "not_verified"
 }
