@@ -36,7 +36,7 @@
     "chapterCount": 38,
     "partCount": 5,
     "trackedUnits": 55,
-    "draftCount": 16,
+    "draftCount": 17,
     "independentReviewedCount": 0,
     "publishedCount": 0,
     "spineCoverage": 70
@@ -862,7 +862,7 @@
         "The Psychology of Availability",
         "Speaking of Availability"
       ],
-      "status": "not_started",
+      "status": "draft",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "number": 12,
@@ -872,7 +872,29 @@
         "file": "OEBPS/9781429969352_not01.xhtml",
         "group": "12: The Science of Availability"
       },
-      "footnotes": []
+      "footnotes": [],
+      "sourceBlockCount": 64,
+      "translatedBlockCount": 64,
+      "coverage": {
+        "expected": 64,
+        "translated": 64,
+        "missing": 0,
+        "duplicate": 0,
+        "withoutSource": 0
+      },
+      "sourceArchive": {
+        "location": "/my-book/thinking-fast-and-slow/sources/chapter-12.json",
+        "sha256": "ff5dcd8858b5bf5d273f72fc5a9583a0c45ea9d0c80af2190985c490a6c89d28",
+        "sizeBytes": 65189
+      },
+      "draftArchive": {
+        "location": "/my-book/thinking-fast-and-slow/drafts/chapter-12.json",
+        "sha256": "fe1d53a382065b0c2c6ea786e67954b090324bc47637b0d13dfceaea6ee0b91d",
+        "sizeBytes": 23598
+      },
+      "storage": "private_library",
+      "sourceAuditNotes": "正文51块（含四组列表的15条）、集中尾注13块；无图像或表格。保留两组英文刺激字母、6/12实例及3/8心脏风险行为等对照和实验顺序。区分实例数量、提取容易程度与流畅度；assertiveness 暂译敢于表达主张。原书历史研究与引用照原文，不作当代外部核验。内部链接和来源ID检查通过，未开始三遍自检或独立审校。",
+      "proofreadingPath": "proofreading/chapter-12.md"
     },
     {
       "id": "chapter-13",
