@@ -1,11 +1,11 @@
 # title-page｜扉页（Title Page）
 
-- 状态：三遍译者自检完成，待独立审校（私人草稿）
+- 状态：独审通过，已存私人审定稿。
 - 来源：`OEBPS/text/9780062937674_Titlepage.xhtml#title`（spine 第 2 项），SHA-256 `05e73e71490f4fa8d2297f81f8326f4938a14661bcd98683c935e51d614bbc45`。
 - 约词数：0（不含图中字符）；图像引用：1；正文集中尾注引用：0。
 - 上一项：[cover](./cover.md)；下一项：[dedication](./dedication.md)。
 - 目标：私人 `sources/title-page.json`、`drafts/title-page.json`、独审通过后 `translations/title-page.json`；审校记录 `proofreading/title-page.md`；获授权后才可生成正式阅读页面。
-- 阻塞：公开传播许可未核验；独立审校尚未执行。
+- 阻塞：公开传播许可待核验。
 
 ## G0 来源与拆分
 
@@ -31,9 +31,9 @@
 
 ### 独立审校
 
-- [ ] 另一审校者/独立代理全篇逐块英中核对，记录身份、覆盖范围、真实哈希及问题依据。
-- [ ] 译者完成重要问题修订，独审者复核受影响内容，记录最终哈希及明确通过结论。
-- [ ] 独审通过才晋级私人 translations/title-page.json，同步 TODO、清单与审校证据。无独审不得晋级。
+- [x] 另一审校者/独立代理全篇逐块英中核对，记录身份、覆盖范围、真实哈希及问题依据。
+- [x] 译者完成重要问题修订，独审者复核受影响内容，记录最终哈希及明确通过结论。
+- [x] 独审通过才晋级私人 translations/title-page.json，同步 TODO、清单与审校证据。无独审不得晋级。
 
 ## G3–G5 发布与验证
 
@@ -58,3 +58,7 @@
 - 实际扉页图逐区核对7项文字、署名、版次、出版品牌及标志年份。原图SHA及目录返回锚点核验通过。原译保留。 7/7块均完成第一遍原文逐块对照、第二遍中文通读、第三遍最终英中回核；缺失、重复、空译、无来源译文均0。G1通过。
 - 新草稿SHA-256 `5294314a4dc1bc14df18fce4d0cc2ea931115f2a86c0d6ed5f8b3686aa403aac`，已覆盖保存于私人 `/my-book/influence/drafts/title-page.json`，重新取回核验字节与哈希完全一致；旧稿保存在私人review-history/2026-12-12-initial/。完整私有审校报告 `/my-book/influence/proofreading/title-page.md`，SHA-256 `e654ae84347f3abde3ae5cbba95d7f063dc952b2e3766bb68d41bd3c528d312d`。
 - 三遍自检完成，待独立审校；无G2放行、无正式译文或公开发布，未执行构建。GitHub仅提交元数据。下一项：`dedication`。
+
+## 2026-12-12 独审结果
+
+逐块对照 7/7，完整处理 7，待核 0。缺失映射、重复及无来源译文均为 0。独审通过，已存私人审定稿。参见[审校人与版本证据](../proofreading/title-page.md)。

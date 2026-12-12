@@ -13,7 +13,7 @@
 | 顺序 | ID / TODO | 中文工作标题 | XHTML 与入口锚点 | 约词数 | 图像引用 | 尾注引用 | 状态 |
 | --- | --- | --- | --- | ---: | ---: | ---: | --- |
 | 1 | [cover](./todo/cover.md) | 封面 | `9780062937674_Cover.xhtml#cover` | 0 | 1 | 0 | 独审通过，已存私人审定稿 |
-| 2 | [title-page](./todo/title-page.md) | 扉页 | `9780062937674_Titlepage.xhtml#title` | 0 | 1 | 0 | 待审校（私人初稿） |
+| 2 | [title-page](./todo/title-page.md) | 扉页 | `9780062937674_Titlepage.xhtml#title` | 0 | 1 | 0 | 独审通过，已存私人审定稿 |
 | 3 | [dedication](./todo/dedication.md) | 献词 | `9780062937674_Dedication.xhtml#ded` | 43 | 0 | 0 | 待审校（私人初稿） |
 | 4 | [table-of-contents](./todo/table-of-contents.md) | 原书目录 | `9780062937674_Contents.xhtml` | 91 | 0 | 0 | 待审校（私人初稿） |
 | 5 | [preface](./todo/preface.md) | 序言 | `9780062937674_Preface.xhtml#pre` | 889 | 0 | 2 | 待审校（私人初稿） |
@@ -85,7 +85,7 @@
 
 ## 6. 当前进度与阻塞
 
-- 全书 25 项，独审覆盖 1/25，通过 1/25（正文 0/9），共 5235 块映射，54 块仍待核。公开发布 0/9 章。
+- 全书 25 项，独审覆盖 2/25，通过 2/25（正文 0/9），共 5235 块映射，54 块仍待核。公开发布 0/9 章。
 - 图像、实验、文献和索引随篇独立复核，遗留按块登记。
 - 公开传播许可未核验；如私人归档无法读取或 SHA 不一致，阻塞相关翻译，不能依据摘要补写。
 - 书架保持 preparing；没有正式 HTML，不构建或发布阅读正文。
