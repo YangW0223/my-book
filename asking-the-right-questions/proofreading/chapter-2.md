@@ -23,3 +23,9 @@
 - PDF **38 页 p38-002** 的示范回答出现 `Few parents who homeschool their child are capable of doing so`，但 PDF 36–37 页的练习原文未直接说出这句话。记录为来源一致性疑点，不擅改。
 - 其他 OPEN 事项见 `issues/chapter-2.md`，包含练习第三篇没有原书示范回答、版式问号和例题来源。
 - **独立审校未执行**；没有另一位审校者完整对照 54 块及复核 P1/P2，不能升级 `translations/`、生成正式 HTML 或将 G2 标为通过。
+
+## 2026-12-12 · 第31页源文对照修订（尚非独立审校）
+
+- 对照实际第12版PDF第31页的手机论证示例和来源块 `p31-005`。
+- `p31-005`（P1）：`try to reduce accidents` 指尝试减少事故，旧译未体现尝试性，改为“试图减少”；`law against the use of a cell phone` 应为驾车使用手机禁令，旧译缩窄为仅禁止发短信；`growing population of cell phones` 修改为“手机日益普及”，避免无依据地只计手机使用者。
+- 修改后草稿SHA-256：`6233649c633aa58c9bcb2475d4d025965f40ccb1919bb048d1d2498d130ed4d0`。仅为已定位局部修订，不代表全章独立审校或审校问题闭环；G2未通过。
