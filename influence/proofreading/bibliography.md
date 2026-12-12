@@ -1,4 +1,16 @@
-# 参考文献｜初审记录
+# 参考文献｜审校记录
+
+## 2026-12-12 独立审校
+
+- 独立审校者 `commitment_g2`，与初译和初审分开执行，依据 2021 年增订版 EPUB 和私人来源逐块对读。逐块对照 899/899，完整处理 899，待核 0。缺失映射、重复及无来源译文均为 0。
+- EPUB SHA-256 `05e73e71490f4fa8d2297f81f8326f4938a14661bcd98683c935e51d614bbc45`
+- `sources/bibliography.json` SHA-256 `e7ec672d9e6edd17d289c1ce48605520280b63f92cdd7d3a38ee1885d6dd4406`
+- `drafts/bibliography.json` 送审 SHA-256 `1b7ad963f13b108c3eadf2f20d8de26e71a9431e7d5a4a879d517a2912e4ed42`，复核 SHA-256 `1b7ad963f13b108c3eadf2f20d8de26e71a9431e7d5a4a879d517a2912e4ed42`
+- 修订 0 块（未改动原稿），关闭初审遗留 0 块。通过。已全数核对标题和898个书目段落，正文、内联标记和顺序均与原件相符，未见移位、脱漏或改写。0613为一段两项，合计899项文献。原有题名缺项、检索串及章注异文已登记，结论限于忠实保留原件，不代表外部书目资料或网址已经核实。
+- `translations/bibliography.json` SHA-256 `fee3c3eafbe966637dc695ec8dfdaed476435c6ae286a4fd7fa587292ad6c122`。独审通过后仅更新外层状态和版本依据，逐块内容与复核稿完全相同。
+- 完整英文依据、原译、修订与核对说明见私人 `proofreading/bibliography.md`，SHA-256 `60162f033a0164eaed151008d1b80f16a3b9bf9fd0db73d25a5fcd94fa35643b`。
+
+## 初审历史
 
 2026-12-12
 

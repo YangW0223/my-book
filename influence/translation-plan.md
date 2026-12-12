@@ -28,7 +28,7 @@
 | 14 | [chapter-8](./todo/chapter-8.md) | 共同身份认同：“我们”，即共享的“我” | `9780062937674_Chapter_8.xhtml#ch8` | 23,726 | 12 | 33 | 独审通过，已存私人审定稿 |
 | 15 | [chapter-9](./todo/chapter-9.md) | 即时影响力：自动化时代的本能应允 | `9780062937674_Chapter_9.xhtml#ch9` | 3,050 | 1 | 1 | 独审通过，已存私人审定稿 |
 | 16 | [acknowledgments](./todo/acknowledgments.md) | 致谢 | `9780062937674_Acknowledgments.xhtml#ack` | 568 | 0 | 0 | 独审通过，已存私人审定稿 |
-| 17 | [bibliography](./todo/bibliography.md) | 参考文献 | `9780062937674_Bibliography.xhtml#bib` | 24,397 | 0 | 0 | 899/899 初审完成，待独审 |
+| 17 | [bibliography](./todo/bibliography.md) | 参考文献 | `9780062937674_Bibliography.xhtml#bib` | 24,397 | 0 | 0 | 独审通过，已存私人审定稿 |
 | 18 | [notes](./todo/notes.md) | 尾注 | `9780062937674_Notes.xhtml#notes` | 22,208 | 0 | 0 | 187/188 可完整初审，1 项遗留 |
 | 19 | [index](./todo/index.md) | 索引 | `9780062937674_Index.xhtml#ind` | 9,024 | 0 | 0 | 2042/2042 初审完成，待独审 |
 | 20 | [about-the-author](./todo/about-the-author.md) | 作者简介 | `About_the_Author.xhtml#ata` | 174 | 0 | 0 | 4/4 初审完成，待独审 |
@@ -85,7 +85,7 @@
 
 ## 6. 当前进度与阻塞
 
-- 全书 25 项，独审覆盖 16/25，通过 15/25（正文 8/9），共 5235 块映射，3 块仍待核。公开发布 0/9 章。
+- 全书 25 项，独审覆盖 17/25，通过 16/25（正文 8/9），共 5235 块映射，3 块仍待核。公开发布 0/9 章。
 - 图像、实验、文献和索引随篇独立复核，遗留按块登记。
 - 公开传播许可未核验；如私人归档无法读取或 SHA 不一致，阻塞相关翻译，不能依据摘要补写。
 - 书架保持 preparing；没有正式 HTML，不构建或发布阅读正文。
