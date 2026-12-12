@@ -57,7 +57,7 @@
 | 43 | chapter | 第 35 章 · 两个自我 | 9781429969352_ch35.xhtml | 3382 | [chapter-35](./todo/chapter-35.md) | 私人草稿已保存，待自检 |
 | 44 | chapter | 第 36 章 · 作为故事的人生 | 9781429969352_ch36.xhtml | 1990 | [chapter-36](./todo/chapter-36.md) | 私人草稿已保存，待自检 |
 | 45 | chapter | 第 37 章 · 体验幸福感 | 9781429969352_ch37.xhtml | 2703 | [chapter-37](./todo/chapter-37.md) | 私人草稿已保存，待自检 |
-| 46 | chapter | 第 38 章 · 思考人生 | 9781429969352_ch38.xhtml | 4127 | [chapter-38](./todo/chapter-38.md) | 未开始 |
+| 46 | chapter | 第 38 章 · 思考人生 | 9781429969352_ch38.xhtml | 4127 | [chapter-38](./todo/chapter-38.md) | 私人草稿已保存，待自检 |
 | 47 | conclusion | 结语 | 9781429969352_bm01.xhtml | 4690 | [conclusions](./todo/conclusions.md) | 未开始 |
 | 48 | appendix | 不确定性下的判断：启发式与偏差 | 9781429969352_bm02.xhtml、9781429969352_dm02.xhtml、footnote7.xhtml | 8304 | [appendix-a](./todo/appendix-a.md) | 未开始 |
 | 49 | appendix | 选择、价值与框架 | 9781429969352_bm03.xhtml、footnote8.xhtml | 8442 | [appendix-b](./todo/appendix-b.md) | 未开始 |
@@ -191,3 +191,5 @@
 - 2026-12-12：chapter-36 初稿28块已存私人工作区（无独立审校）；源稿与草稿SHA详见content-manifest.json。
 
 - 2026-12-12：chapter-37 初稿45块已存私人工作区（无独立审校）；源稿与草稿SHA详见content-manifest.json。
+
+- 2026-12-12：chapter-38 初稿61块已存私人工作区（无独立审校）；图16已目视核对并译入对应源块。正文38/38章均已有私人初稿；源稿与草稿SHA详见content-manifest.json。

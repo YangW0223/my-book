@@ -36,7 +36,7 @@
     "chapterCount": 38,
     "partCount": 5,
     "trackedUnits": 55,
-    "draftCount": 49,
+    "draftCount": 50,
     "independentReviewedCount": 0,
     "publishedCount": 0,
     "spineCoverage": 70
@@ -2324,7 +2324,7 @@
         "Time and Time Again",
         "Speaking of Thinking About Life"
       ],
-      "status": "not_started",
+      "status": "draft",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "number": 38,
@@ -2334,7 +2334,29 @@
         "file": "OEBPS/9781429969352_not01.xhtml",
         "group": "38: Thinking About Life"
       },
-      "footnotes": []
+      "footnotes": [],
+      "sourceBlockCount": 61,
+      "translatedBlockCount": 61,
+      "coverage": {
+        "expected": 61,
+        "translated": 61,
+        "missing": 0,
+        "duplicate": 0,
+        "withoutSource": 0
+      },
+      "sourceArchive": {
+        "location": "/my-book/thinking-fast-and-slow/sources/chapter-38.json",
+        "sha256": "7cb990de0b8e18a851a5d779f7166ae03f6e4047dba486c71273d720e6754c12",
+        "sizeBytes": 82938
+      },
+      "draftArchive": {
+        "location": "/my-book/thinking-fast-and-slow/drafts/chapter-38.json",
+        "sha256": "c56b246385aaf97f28cd330a2e2cd7062ab322b6796f70dc64fc172bbe94e836",
+        "sizeBytes": 33011
+      },
+      "storage": "private_library",
+      "sourceAuditNotes": "正文45块（含图16 OEBPS/408.jpg 的一处独立图片块）与集中尾注16块，来源/草稿ID集合及顺序一致。图16已目视核对结婚前后年份、生活满意度纵轴及折线变化并翻译图中文字。原书对婚姻曲线的解释是一种判断启发式假说，不能误写成婚姻必然改变日常幸福。医学实验、年龄与金额均待三遍自检及独立审校。",
+      "proofreadingPath": "proofreading/chapter-38.md"
     },
     {
       "id": "conclusions",
