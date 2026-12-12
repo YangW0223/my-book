@@ -2155,7 +2155,7 @@
       "plannedUnits": "未在 NCX 主目录列出；图像 bookperk-boba-V1.jpg，按实际图文和链接记录，不作为正文或自行补写",
       "status": "draft",
       "sourceAuditStatus": "source_blocks_registered_images_viewed",
-      "translatorSelfReviewStatus": "not_started",
+      "translatorSelfReviewStatus": "completed_pending_independent_review",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/bookperk-ad.json",
       "draftPath": "drafts/bookperk-ad.json",
@@ -2177,7 +2177,7 @@
       "draftArchive": {
         "status": "uploaded_private_library",
         "location": "/my-book/influence/drafts/bookperk-ad.json",
-        "sha256": "126a9bcdcfc87a128651612d222b4a15471e529a5bf0bc5f791d3970548cb2c5"
+        "sha256": "cb93d75a7602e72ec62fb843188102e965e571696de1c059740023b37f7206ed"
       },
       "sourceArchive": {
         "location": "/my-book/influence/sources/bookperk-ad.json",
@@ -2185,11 +2185,27 @@
       },
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/bookperk-ad.md",
-        "status": "coverage_record_only"
+        "status": "translator_self_review_completed",
+        "sha256": "f2b35ab5adb08790fa0151d774e0e503873acb2f27b21d4de99a991d8c40f7b0"
       },
       "pendingItems": [
-        "三遍自检及独立审校未执行。"
-      ]
+        "独立审校待执行。",
+        "公开传播许可待核验。"
+      ],
+      "initialReview": {
+        "date": "2026-12-12",
+        "reviewedBlockCount": 1,
+        "fullySelfReviewedBlockCount": 1,
+        "correctedBlocks": 1,
+        "sourceSha256": "eebdba19109869213888647b1c01ebe7f91c7588accf31324f0a0f2c5c889696",
+        "previousDraftSha256": "126a9bcdcfc87a128651612d222b4a15471e529a5bf0bc5f791d3970548cb2c5",
+        "readbackSha256": "cb93d75a7602e72ec62fb843188102e965e571696de1c059740023b37f7206ed",
+        "proofreadingReadbackSha256": "f2b35ab5adb08790fa0151d774e0e503873acb2f27b21d4de99a991d8c40f7b0",
+        "remainingG1": [],
+        "noteTargets": 0,
+        "independentReviewStatus": "not_started",
+        "nextUnit": "copyright"
+      }
     },
     {
       "id": "copyright",
@@ -2300,8 +2316,8 @@
     "publishedChapterCount": 0,
     "status": "preparing",
     "partialDraftCount": 7,
-    "translatorSelfReviewCompletedCount": 15,
-    "currentTask": "bookperk-ad",
+    "translatorSelfReviewCompletedCount": 16,
+    "currentTask": "copyright",
     "accessibleScopeReviewCompletedButG1BlockedCount": 7
   }
 }
