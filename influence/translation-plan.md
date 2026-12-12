@@ -28,7 +28,7 @@
 | 14 | [chapter-8](./todo/chapter-8.md) | 共同身份认同：“我们”与“我” | `9780062937674_Chapter_8.xhtml#ch8` | 23,726 | 12 | 33 | 313/321 可完整初审，8 项 G1 遗留 |
 | 15 | [chapter-9](./todo/chapter-9.md) | 即时影响力：自动化时代的本能应允 | `9780062937674_Chapter_9.xhtml#ch9` | 3,050 | 1 | 1 | 45/45 三遍初审完成，待独审 |
 | 16 | [acknowledgments](./todo/acknowledgments.md) | 致谢 | `9780062937674_Acknowledgments.xhtml#ack` | 568 | 0 | 0 | 6/6 初审完成，待独审 |
-| 17 | [bibliography](./todo/bibliography.md) | 参考文献 | `9780062937674_Bibliography.xhtml#bib` | 24,397 | 0 | 0 | 899/899映射，899完整初译或按计划处理，待审校 |
+| 17 | [bibliography](./todo/bibliography.md) | 参考文献 | `9780062937674_Bibliography.xhtml#bib` | 24,397 | 0 | 0 | 899/899 初审完成，待独审 |
 | 18 | [notes](./todo/notes.md) | 尾注 | `9780062937674_Notes.xhtml#notes` | 22,208 | 0 | 0 | 188/188映射，183完整初译或按计划处理，5待核 |
 | 19 | [index](./todo/index.md) | 索引 | `9780062937674_Index.xhtml#ind` | 9,024 | 0 | 0 | 2042/2042映射，1820中文、222原名保留，待审校 |
 | 20 | [about-the-author](./todo/about-the-author.md) | 作者简介 | `About_the_Author.xhtml#ata` | 174 | 0 | 0 | 4/4映射，4完整初译或按计划处理，待审校 |
@@ -132,3 +132,5 @@
 - 2026-12-12 初审：第9章已对照全部 45 块，45 块完成三遍自检，修订 34 块，处理初稿遗留 0 项。G1 通过，待独审。下一项 `acknowledgments`。
 
 - 2026-12-12 初审：致谢 6/6 初审完成，待独审，修订 5 块。下一项 `bibliography`。
+
+- 2026-12-12 初审：参考文献 899/899 初审完成，待独审，修订 0 块。下一项 `notes`。
