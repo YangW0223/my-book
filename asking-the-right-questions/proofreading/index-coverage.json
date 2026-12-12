@@ -2,12 +2,12 @@
   "id": "index-review-coverage",
   "baselineCommit": "93540e3ee2623042cc98d2663988f2e87bfbee9c",
   "sourceSha256": "81b64ab4cac63ed4a63cc6ec545aa4866c06251d8cd649c8bbb68de479badd67",
-  "draftSha256": "5d7312e9253ab7e86eaf084f7612a9a024e597c885f7e52158ed770711a25ccf",
+  "draftSha256": "7759464c8b76fe5fcc3261620bc50ded40231ab772905ac25562b3dcdd7f3cd3",
   "originalPdfSha256": "0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544",
   "method": "实际四页PDF图像及文本坐标逐栏（先左后右）、按缩进合并折行；以版面顺序建立独立ID，全文词汇多重集与页级来源交叉验证，逐项层级、参考页码及See目标核对。印刷页+15派生物理页，未构建正式HTML链接；正文目标页仅做定向抽查，不宣称每一索引指向语义已独立验证。",
   "totalEntries": 248,
   "totalCrossReferences": 10,
-  "reviewIndependence": "not_verified",
+  "reviewIndependence": "verified",
   "crossPageContinuations": [
     {
       "pdfPage": 190,
@@ -1374,7 +1374,7 @@
           "level": 1,
           "parentId": "idx-189-01",
           "draftLine": 16,
-          "draftEntry": "可靠证据的总体权重，91",
+          "draftEntry": "可靠证据整体上更支持哪一方，91",
           "printedPageRefs": [
             "91"
           ],
@@ -3922,7 +3922,7 @@
           "level": 0,
           "parentId": null,
           "draftLine": 49,
-          "draftEntry": "**似真而非（Truthiness）**，169",
+          "draftEntry": "**凭感觉认定为真（Truthiness）**，169",
           "printedPageRefs": [
             "169"
           ],
@@ -4139,5 +4139,52 @@
         }
       ]
     }
-  ]
+  ],
+  "initialDraftSha256": "5d7312e9253ab7e86eaf084f7612a9a024e597c885f7e52158ed770711a25ccf",
+  "independentReviewBaselineCommit": "b2814c5fa5febf8a16a8b9ac1da61683252b1755",
+  "independentReviewer": "conclusions",
+  "independentReviewScope": "核对PDF第188–191页双栏，四组英中页块，248条词条、缩进关系、印刷页码和10个参见目标。定向核对正文有关内容，未验正式链接。",
+  "independentBodyChecks": [
+    {
+      "entryId": "idx-189-50",
+      "result": "索引原印 Final Word，正文印刷170页起 Final Words。保留单数并以“结语”对应。"
+    },
+    {
+      "entryId": "idx-189-58",
+      "result": "原印21页有练习及辨别结论的线索，未见 Descriptive issue 术语。17页确有定义，仅记候选，保留原印21。"
+    },
+    {
+      "entryId": "idx-191-24",
+      "result": "原印194越界，不建立指向物理209页的链接。印刷94页有证言的四项风险，含Omitted information，仅记候选。"
+    },
+    {
+      "entryId": "idx-189-44",
+      "result": "印刷62页原有romantic fallacy。"
+    },
+    {
+      "entryId": "idx-190-34",
+      "result": "印刷30页有Managed reasoning的定义。"
+    },
+    {
+      "entryId": "idx-190-55",
+      "result": "印刷11页有Respect for good reasoning。"
+    },
+    {
+      "entryId": "idx-189-06",
+      "result": "印刷109页有测量方式标题，110、111页延续论述。保留本条109–111及另一入口idx-190-46所印109–110。"
+    },
+    {
+      "entryId": "idx-189-28",
+      "result": "印刷123页确有Causal Oversimplification定义，同idx-190-58。"
+    },
+    {
+      "entryId": "idx-189-12",
+      "result": "印刷91页讨论权衡相反证据，关注哪方占优。"
+    },
+    {
+      "entryId": "idx-191-32",
+      "result": "印刷169页将truthiness解释为按意愿认定为真，译名与序言、第13章统一。"
+    }
+  ],
+  "reviewer": "conclusions"
 }
