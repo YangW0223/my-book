@@ -1,0 +1,1370 @@
+{
+  "id": "chapter-8-review-coverage",
+  "baselineCommit": "aeff315b3876bfd1826ca1715c29009e999965ab",
+  "sourceSha256": "ee5f1a517ad1fa148cdf27d6d7744c97ab18d281be1cd5198d07489e8c4e8f54",
+  "draftSha256": "6227c6cd7e999e16919bfbc70241dc78dccb13acdfe951582a8faee74faa4124",
+  "originalPdfSha256": "0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544",
+  "method": "依据实际PDF页和逐段英中通读建立标题、自然段、清单/例题及图表文字的辅助对应锚点；原19个来源ID不变。偏移以空白规范化字符串为基准，非PDF坐标；锚点不是逐句语义自动证明。运行页眉/页码不作为正文新增块。",
+  "reviewIndependence": "not_verified",
+  "totalUnits": 175,
+  "pages": [
+    {
+      "pdfPage": 115,
+      "sourceId": "p115-001",
+      "units": [
+        {
+          "id": "p115-001-u01",
+          "sourceAnchor": "How Good Is the Evidence:",
+          "draftAnchor": "第 8 章",
+          "normalizedSourceStart": 16,
+          "normalizedDraftStart": 0
+        },
+        {
+          "id": "p115-001-u02",
+          "sourceAnchor": "Learning Objectives",
+          "draftAnchor": "学习目标",
+          "normalizedSourceStart": 85,
+          "normalizedDraftStart": 22
+        },
+        {
+          "id": "p115-001-u03",
+          "sourceAnchor": "1. Acquire awareness",
+          "draftAnchor": "1. 认识",
+          "normalizedSourceStart": 105,
+          "normalizedDraftStart": 27
+        },
+        {
+          "id": "p115-001-u04",
+          "sourceAnchor": "2. Develop understanding",
+          "draftAnchor": "2. 理解",
+          "normalizedSourceStart": 199,
+          "normalizedDraftStart": 55
+        },
+        {
+          "id": "p115-001-u05",
+          "sourceAnchor": "I n this chapter",
+          "draftAnchor": "本章继续学习",
+          "normalizedSourceStart": 292,
+          "normalizedDraftStart": 80
+        },
+        {
+          "id": "p115-001-u06",
+          "sourceAnchor": "Critical Question: How good",
+          "draftAnchor": "批判性问题：",
+          "normalizedSourceStart": 507,
+          "normalizedDraftStart": 143
+        },
+        {
+          "id": "p115-001-u07",
+          "sourceAnchor": "Personal Observation as Evidence",
+          "draftAnchor": "个人观察作为证据",
+          "normalizedSourceStart": 595,
+          "normalizedDraftStart": 166
+        },
+        {
+          "id": "p115-001-u08",
+          "sourceAnchor": "The policeman who",
+          "draftAnchor": "有一名警察",
+          "normalizedSourceStart": 628,
+          "normalizedDraftStart": 175
+        }
+      ],
+      "layoutNotes": "页眉及印刷页码保留在来源页级块；中文以正文语义块为主，最终页面布局由G3决定。"
+    },
+    {
+      "pdfPage": 116,
+      "sourceId": "p116-001",
+      "units": [
+        {
+          "id": "p116-001-u01",
+          "sourceAnchor": "How much can we count",
+          "draftAnchor": "我们能在多大程度上",
+          "normalizedSourceStart": 41,
+          "normalizedDraftStart": 0
+        },
+        {
+          "id": "p116-001-u02",
+          "sourceAnchor": "Observers, unlike",
+          "draftAnchor": "观察者不同于",
+          "normalizedSourceStart": 434,
+          "normalizedDraftStart": 110
+        },
+        {
+          "id": "p116-001-u03",
+          "sourceAnchor": "When reports of observations",
+          "draftAnchor": "当报纸、杂志",
+          "normalizedSourceStart": 1111,
+          "normalizedDraftStart": 292
+        },
+        {
+          "id": "p116-001-u04",
+          "sourceAnchor": "Biased Surveys and Questionnaires",
+          "draftAnchor": "存在偏差的调查与问卷",
+          "normalizedSourceStart": 1545,
+          "normalizedDraftStart": 401
+        },
+        {
+          "id": "p116-001-u05",
+          "sourceAnchor": "It’s early evening",
+          "draftAnchor": "傍晚时分",
+          "normalizedSourceStart": 1579,
+          "normalizedDraftStart": 412
+        },
+        {
+          "id": "p116-001-u06",
+          "sourceAnchor": "Surveys and questionnaires are usually",
+          "draftAnchor": "调查与问卷通常",
+          "normalizedSourceStart": 1939,
+          "normalizedDraftStart": 518
+        },
+        {
+          "id": "p116-001-u07",
+          "sourceAnchor": "First, for survey responses",
+          "draftAnchor": "首先，要让回答",
+          "normalizedSourceStart": 2230,
+          "normalizedDraftStart": 594
+        },
+        {
+          "id": "p116-001-u08",
+          "sourceAnchor": "Attention: You cannot assume",
+          "draftAnchor": "注意：不能假定",
+          "normalizedSourceStart": 2800,
+          "normalizedDraftStart": 745
+        }
+      ],
+      "layoutNotes": "页眉及印刷页码保留在来源页级块；中文以正文语义块为主，最终页面布局由G3决定。"
+    },
+    {
+      "pdfPage": 117,
+      "sourceId": "p117-001",
+      "units": [
+        {
+          "id": "p117-001-u01",
+          "sourceAnchor": "Second, many survey questions",
+          "draftAnchor": "其次，许多调查问题",
+          "normalizedSourceStart": 41,
+          "normalizedDraftStart": 0
+        },
+        {
+          "id": "p117-001-u02",
+          "sourceAnchor": "You should always ask",
+          "draftAnchor": "始终要问",
+          "normalizedSourceStart": 480,
+          "normalizedDraftStart": 112
+        },
+        {
+          "id": "p117-001-u03",
+          "sourceAnchor": "Third, surveys contain",
+          "draftAnchor": "第三，调查还存在",
+          "normalizedSourceStart": 681,
+          "normalizedDraftStart": 157
+        },
+        {
+          "id": "p117-001-u04",
+          "sourceAnchor": "A college professor found",
+          "draftAnchor": "某位大学教授发现",
+          "normalizedSourceStart": 1059,
+          "normalizedDraftStart": 259
+        },
+        {
+          "id": "p117-001-u05",
+          "sourceAnchor": "Now look closely",
+          "draftAnchor": "仔细看原问卷",
+          "normalizedSourceStart": 1220,
+          "normalizedDraftStart": 306
+        },
+        {
+          "id": "p117-001-u06",
+          "sourceAnchor": "Survey and questionnaire data",
+          "draftAnchor": "评价调查和问卷数据",
+          "normalizedSourceStart": 1859,
+          "normalizedDraftStart": 484
+        },
+        {
+          "id": "p117-001-u07",
+          "sourceAnchor": "The effect of context",
+          "draftAnchor": "上下文同样",
+          "normalizedSourceStart": 1980,
+          "normalizedDraftStart": 518
+        },
+        {
+          "id": "p117-001-u08",
+          "sourceAnchor": "Another important contextual factor",
+          "draftAnchor": "问卷长度",
+          "normalizedSourceStart": 2661,
+          "normalizedDraftStart": 685
+        },
+        {
+          "id": "p117-001-u09",
+          "sourceAnchor": "Because the way people respond",
+          "draftAnchor": "既然人们回答问卷",
+          "normalizedSourceStart": 2887,
+          "normalizedDraftStart": 752
+        }
+      ],
+      "layoutNotes": "页眉及印刷页码保留在来源页级块；中文以正文语义块为主，最终页面布局由G3决定。"
+    },
+    {
+      "pdfPage": 118,
+      "sourceId": "p118-001",
+      "units": [
+        {
+          "id": "p118-001-u01",
+          "sourceAnchor": "question, should we ever",
+          "draftAnchor": "问题作出不同解释",
+          "normalizedSourceStart": 41,
+          "normalizedDraftStart": 0
+        },
+        {
+          "id": "p118-001-u02",
+          "sourceAnchor": "Our recommendation is",
+          "draftAnchor": "我们建议",
+          "normalizedSourceStart": 379,
+          "normalizedDraftStart": 106
+        },
+        {
+          "id": "p118-001-u03",
+          "sourceAnchor": "Research Studies as Evidence",
+          "draftAnchor": "研究作为证据",
+          "normalizedSourceStart": 771,
+          "normalizedDraftStart": 202
+        },
+        {
+          "id": "p118-001-u04",
+          "sourceAnchor": "“Studies show",
+          "draftAnchor": "“研究表明",
+          "normalizedSourceStart": 800,
+          "normalizedDraftStart": 209
+        },
+        {
+          "id": "p118-001-u05",
+          "sourceAnchor": "“Research investigators",
+          "draftAnchor": "“研究人员在最近",
+          "normalizedSourceStart": 821,
+          "normalizedDraftStart": 218
+        },
+        {
+          "id": "p118-001-u06",
+          "sourceAnchor": "“A report in the New England",
+          "draftAnchor": "“《新英格兰医学杂志》",
+          "normalizedSourceStart": 887,
+          "normalizedDraftStart": 237
+        },
+        {
+          "id": "p118-001-u07",
+          "sourceAnchor": "Research studies that systematically",
+          "draftAnchor": "由受过科研训练",
+          "normalizedSourceStart": 953,
+          "normalizedDraftStart": 259
+        },
+        {
+          "id": "p118-001-u08",
+          "sourceAnchor": "Society has turned",
+          "draftAnchor": "世界上各种事件",
+          "normalizedSourceStart": 1314,
+          "normalizedDraftStart": 358
+        },
+        {
+          "id": "p118-001-u09",
+          "sourceAnchor": "What is special about",
+          "draftAnchor": "科学方法有什么独到之处",
+          "normalizedSourceStart": 1703,
+          "normalizedDraftStart": 448
+        },
+        {
+          "id": "p118-001-u10",
+          "sourceAnchor": "A second major characteristic",
+          "draftAnchor": "科学方法的第二个重要特点",
+          "normalizedSourceStart": 2269,
+          "normalizedDraftStart": 603
+        }
+      ],
+      "layoutNotes": "页眉及印刷页码保留在来源页级块；中文以正文语义块为主，最终页面布局由G3决定。"
+    },
+    {
+      "pdfPage": 119,
+      "sourceId": "p119-001",
+      "units": [
+        {
+          "id": "p119-001-u01",
+          "sourceAnchor": "more difficult in the social world",
+          "draftAnchor": "——往往更难",
+          "normalizedSourceStart": 41,
+          "normalizedDraftStart": 0
+        },
+        {
+          "id": "p119-001-u02",
+          "sourceAnchor": "Precision in language",
+          "draftAnchor": "科学方法的第三个",
+          "normalizedSourceStart": 223,
+          "normalizedDraftStart": 38
+        },
+        {
+          "id": "p119-001-u03",
+          "sourceAnchor": "While there is much more",
+          "draftAnchor": "科学还有许多内容",
+          "normalizedSourceStart": 429,
+          "normalizedDraftStart": 101
+        },
+        {
+          "id": "p119-001-u04",
+          "sourceAnchor": "General Problems with Research Findings",
+          "draftAnchor": "研究发现的常见问题",
+          "normalizedSourceStart": 660,
+          "normalizedDraftStart": 167
+        },
+        {
+          "id": "p119-001-u05",
+          "sourceAnchor": "Unfortunately, the fact",
+          "draftAnchor": "遗憾的是，一个问题",
+          "normalizedSourceStart": 700,
+          "normalizedDraftStart": 177
+        },
+        {
+          "id": "p119-001-u06",
+          "sourceAnchor": "When communicators appeal",
+          "draftAnchor": "有人引用科学研究",
+          "normalizedSourceStart": 1285,
+          "normalizedDraftStart": 324
+        },
+        {
+          "id": "p119-001-u07",
+          "sourceAnchor": "1. Research varies greatly",
+          "draftAnchor": "1. **研究质量差异很大",
+          "normalizedSourceStart": 1383,
+          "normalizedDraftStart": 347
+        },
+        {
+          "id": "p119-001-u08",
+          "sourceAnchor": "2. Research findings often contradict",
+          "draftAnchor": "2. **研究结果经常",
+          "normalizedSourceStart": 1839,
+          "normalizedDraftStart": 466
+        },
+        {
+          "id": "p119-001-u09",
+          "sourceAnchor": "3. Research findings do not prove",
+          "draftAnchor": "3. **研究发现并不能",
+          "normalizedSourceStart": 2728,
+          "normalizedDraftStart": 735
+        }
+      ],
+      "layoutNotes": "页眉及印刷页码保留在来源页级块；中文以正文语义块为主，最终页面布局由G3决定。"
+    },
+    {
+      "pdfPage": 120,
+      "sourceId": "p120-001",
+      "units": [
+        {
+          "id": "p120-001-u01",
+          "sourceAnchor": "always interpret",
+          "draftAnchor": "始终解释",
+          "normalizedSourceStart": 41,
+          "normalizedDraftStart": 0
+        },
+        {
+          "id": "p120-001-u02",
+          "sourceAnchor": "4. Like all of us",
+          "draftAnchor": "4. **与每个人一样",
+          "normalizedSourceStart": 413,
+          "normalizedDraftStart": 108
+        },
+        {
+          "id": "p120-001-u03",
+          "sourceAnchor": "5. Speakers and writers",
+          "draftAnchor": "5. **说话者和写作者",
+          "normalizedSourceStart": 1309,
+          "normalizedDraftStart": 352
+        },
+        {
+          "id": "p120-001-u04",
+          "sourceAnchor": "6. Research “facts” change",
+          "draftAnchor": "6. **研究中的",
+          "normalizedSourceStart": 1705,
+          "normalizedDraftStart": 457
+        },
+        {
+          "id": "p120-001-u05",
+          "sourceAnchor": "Prozac, Zoloft, and Paxil",
+          "draftAnchor": "对大多数抑郁症病例",
+          "normalizedSourceStart": 1928,
+          "normalizedDraftStart": 532
+        },
+        {
+          "id": "p120-001-u06",
+          "sourceAnchor": "Taking fish oil",
+          "draftAnchor": "服用鱼油",
+          "normalizedSourceStart": 2020,
+          "normalizedDraftStart": 593
+        },
+        {
+          "id": "p120-001-u07",
+          "sourceAnchor": "Measles vaccine causes autism",
+          "draftAnchor": "麻疹疫苗会导致自闭症",
+          "normalizedSourceStart": 2105,
+          "normalizedDraftStart": 621
+        },
+        {
+          "id": "p120-001-u08",
+          "sourceAnchor": "7. Research varies",
+          "draftAnchor": "7. **研究情境",
+          "normalizedSourceStart": 2136,
+          "normalizedDraftStart": 633
+        }
+      ],
+      "layoutNotes": "页眉及印刷页码保留在来源页级块；中文以正文语义块为主，最终页面布局由G3决定。"
+    },
+    {
+      "pdfPage": 121,
+      "sourceId": "p121-001",
+      "units": [
+        {
+          "id": "p121-001-u01",
+          "sourceAnchor": "us much about",
+          "draftAnchor": "——人们在真正的生活困境",
+          "normalizedSourceStart": 41,
+          "normalizedDraftStart": 0
+        },
+        {
+          "id": "p121-001-u02",
+          "sourceAnchor": "8. The need for financial gain",
+          "draftAnchor": "8. **经济利益",
+          "normalizedSourceStart": 122,
+          "normalizedDraftStart": 21
+        },
+        {
+          "id": "p121-001-u03",
+          "sourceAnchor": "PROS",
+          "draftAnchor": "优点（PROS）",
+          "normalizedSourceStart": 985,
+          "normalizedDraftStart": 250
+        },
+        {
+          "id": "p121-001-u04",
+          "sourceAnchor": "Scientific research is subject",
+          "draftAnchor": "科学研究可以公开验证",
+          "normalizedSourceStart": 990,
+          "normalizedDraftStart": 262
+        },
+        {
+          "id": "p121-001-u05",
+          "sourceAnchor": "Research uses control",
+          "draftAnchor": "研究采用控制方法",
+          "normalizedSourceStart": 1046,
+          "normalizedDraftStart": 276
+        },
+        {
+          "id": "p121-001-u06",
+          "sourceAnchor": "Scientific research is precise",
+          "draftAnchor": "科学研究使用语言",
+          "normalizedSourceStart": 1100,
+          "normalizedDraftStart": 300
+        },
+        {
+          "id": "p121-001-u07",
+          "sourceAnchor": "CONS",
+          "draftAnchor": "局限（CONS）",
+          "normalizedSourceStart": 1170,
+          "normalizedDraftStart": 318
+        },
+        {
+          "id": "p121-001-u08",
+          "sourceAnchor": "Research varies greatly",
+          "draftAnchor": "研究在质量",
+          "normalizedSourceStart": 1175,
+          "normalizedDraftStart": 330
+        },
+        {
+          "id": "p121-001-u09",
+          "sourceAnchor": "Research findings often contradict",
+          "draftAnchor": "研究结果经常彼此矛盾",
+          "normalizedSourceStart": 1229,
+          "normalizedDraftStart": 349
+        },
+        {
+          "id": "p121-001-u10",
+          "sourceAnchor": "Research findings can only support",
+          "draftAnchor": "研究发现只能支持结论",
+          "normalizedSourceStart": 1308,
+          "normalizedDraftStart": 377
+        },
+        {
+          "id": "p121-001-u11",
+          "sourceAnchor": "Scientific research is a human activity",
+          "draftAnchor": "科学研究是人类活动",
+          "normalizedSourceStart": 1356,
+          "normalizedDraftStart": 391
+        },
+        {
+          "id": "p121-001-u12",
+          "sourceAnchor": "Scientific Research as Evidence",
+          "draftAnchor": "科学研究作为证据",
+          "normalizedSourceStart": 1450,
+          "normalizedDraftStart": 241
+        }
+      ],
+      "layoutNotes": "图题原在图下，中文移至图前；锚点顺序在中文中不同。PROS/CONS分别3/4项。"
+    },
+    {
+      "pdfPage": 122,
+      "sourceId": "p122-001",
+      "units": [
+        {
+          "id": "p122-001-u01",
+          "sourceAnchor": "As you can see",
+          "draftAnchor": "正如你看到的",
+          "normalizedSourceStart": 41,
+          "normalizedDraftStart": 0
+        },
+        {
+          "id": "p122-001-u02",
+          "sourceAnchor": "Fallacy: Impossible Certainty",
+          "draftAnchor": "谬误：要求绝对确定性",
+          "normalizedSourceStart": 698,
+          "normalizedDraftStart": 192
+        },
+        {
+          "id": "p122-001-u03",
+          "sourceAnchor": "Clues for Evaluating Research Studies",
+          "draftAnchor": "评价科学研究的线索",
+          "normalizedSourceStart": 817,
+          "normalizedDraftStart": 250
+        },
+        {
+          "id": "p122-001-u04",
+          "sourceAnchor": "Apply the following questions",
+          "draftAnchor": "利用以下问题",
+          "normalizedSourceStart": 855,
+          "normalizedDraftStart": 260
+        },
+        {
+          "id": "p122-001-u05",
+          "sourceAnchor": "1. What is the quality",
+          "draftAnchor": "1. **研究报告",
+          "normalizedSourceStart": 965,
+          "normalizedDraftStart": 282
+        },
+        {
+          "id": "p122-001-u06",
+          "sourceAnchor": "2. Other than the quality",
+          "draftAnchor": "2. **除来源信誉外",
+          "normalizedSourceStart": 1353,
+          "normalizedDraftStart": 396
+        },
+        {
+          "id": "p122-001-u07",
+          "sourceAnchor": "3. How recently",
+          "draftAnchor": "3. **研究距今多久",
+          "normalizedSourceStart": 1787,
+          "normalizedDraftStart": 501
+        },
+        {
+          "id": "p122-001-u08",
+          "sourceAnchor": "4. Have the study’s findings",
+          "draftAnchor": "4. **其他研究是否",
+          "normalizedSourceStart": 2074,
+          "normalizedDraftStart": 591
+        },
+        {
+          "id": "p122-001-u09",
+          "sourceAnchor": "5. How selective",
+          "draftAnchor": "5. **引用者",
+          "normalizedSourceStart": 2395,
+          "normalizedDraftStart": 673
+        },
+        {
+          "id": "p122-001-u10",
+          "sourceAnchor": "6. Is there any evidence",
+          "draftAnchor": "6. **有没有强式",
+          "normalizedSourceStart": 2606,
+          "normalizedDraftStart": 729
+        }
+      ],
+      "layoutNotes": "页眉及印刷页码保留在来源页级块；中文以正文语义块为主，最终页面布局由G3决定。"
+    },
+    {
+      "pdfPage": 123,
+      "sourceId": "p123-001",
+      "units": [
+        {
+          "id": "p123-001-u01",
+          "sourceAnchor": "7. Is there any reason",
+          "draftAnchor": "7. **有没有理由",
+          "normalizedSourceStart": 41,
+          "normalizedDraftStart": 0
+        },
+        {
+          "id": "p123-001-u02",
+          "sourceAnchor": "8. Are conditions",
+          "draftAnchor": "8. **研究条件",
+          "normalizedSourceStart": 205,
+          "normalizedDraftStart": 50
+        },
+        {
+          "id": "p123-001-u03",
+          "sourceAnchor": "9. How far can we generalize",
+          "draftAnchor": "9. **考虑到研究样本",
+          "normalizedSourceStart": 420,
+          "normalizedDraftStart": 111
+        },
+        {
+          "id": "p123-001-u04",
+          "sourceAnchor": "10. Are there any biases",
+          "draftAnchor": "10. **研究所使用",
+          "normalizedSourceStart": 562,
+          "normalizedDraftStart": 161
+        },
+        {
+          "id": "p123-001-u05",
+          "sourceAnchor": "Generalizing from the Research Sample",
+          "draftAnchor": "从研究样本进行概括",
+          "normalizedSourceStart": 925,
+          "normalizedDraftStart": 260
+        },
+        {
+          "id": "p123-001-u06",
+          "sourceAnchor": "Speakers and writers usually",
+          "draftAnchor": "作者和演讲者常用",
+          "normalizedSourceStart": 963,
+          "normalizedDraftStart": 270
+        },
+        {
+          "id": "p123-001-u07",
+          "sourceAnchor": "First, how we sample",
+          "draftAnchor": "首先，抽样方法",
+          "normalizedSourceStart": 1393,
+          "normalizedDraftStart": 396
+        },
+        {
+          "id": "p123-001-u08",
+          "sourceAnchor": "Because researchers can never",
+          "draftAnchor": "由于研究人员不可能",
+          "normalizedSourceStart": 1689,
+          "normalizedDraftStart": 475
+        },
+        {
+          "id": "p123-001-u09",
+          "sourceAnchor": "1. The sample must be large",
+          "draftAnchor": "1. **样本规模",
+          "normalizedSourceStart": 1955,
+          "normalizedDraftStart": 542
+        },
+        {
+          "id": "p123-001-u10",
+          "sourceAnchor": "2. The sample must possess",
+          "draftAnchor": "2. **样本必须具有",
+          "normalizedSourceStart": 2314,
+          "normalizedDraftStart": 653
+        },
+        {
+          "id": "p123-001-u11",
+          "sourceAnchor": "3. The more random",
+          "draftAnchor": "3. **样本越随机",
+          "normalizedSourceStart": 2687,
+          "normalizedDraftStart": 740
+        }
+      ],
+      "layoutNotes": "页眉及印刷页码保留在来源页级块；中文以正文语义块为主，最终页面布局由G3决定。"
+    },
+    {
+      "pdfPage": 124,
+      "sourceId": "p124-001",
+      "units": [
+        {
+          "id": "p124-001-u01",
+          "sourceAnchor": "biased sample. Major polls",
+          "draftAnchor": "——带有偏差的样本",
+          "normalizedSourceStart": 41,
+          "normalizedDraftStart": 0
+        },
+        {
+          "id": "p124-001-u02",
+          "sourceAnchor": "a. People who volunteer",
+          "draftAnchor": "a. 自愿接受",
+          "normalizedSourceStart": 298,
+          "normalizedDraftStart": 74
+        },
+        {
+          "id": "p124-001-u03",
+          "sourceAnchor": "b. People who have",
+          "draftAnchor": "b. 只拥有",
+          "normalizedSourceStart": 376,
+          "normalizedDraftStart": 97
+        },
+        {
+          "id": "p124-001-u04",
+          "sourceAnchor": "c. Students in an introductory",
+          "draftAnchor": "c. 某门心理学",
+          "normalizedSourceStart": 417,
+          "normalizedDraftStart": 111
+        },
+        {
+          "id": "p124-001-u05",
+          "sourceAnchor": "d. Viewers of particular",
+          "draftAnchor": "d. 某些特定电视",
+          "normalizedSourceStart": 466,
+          "normalizedDraftStart": 128
+        },
+        {
+          "id": "p124-001-u06",
+          "sourceAnchor": "Thus, we want to ask",
+          "draftAnchor": "因此，面对任何研究",
+          "normalizedSourceStart": 534,
+          "normalizedDraftStart": 158
+        },
+        {
+          "id": "p124-001-u07",
+          "sourceAnchor": "Failure to pay sufficient attention",
+          "draftAnchor": "如果没有充分考虑抽样",
+          "normalizedSourceStart": 694,
+          "normalizedDraftStart": 200
+        },
+        {
+          "id": "p124-001-u08",
+          "sourceAnchor": "People who join online dating",
+          "draftAnchor": "“参加网上交友",
+          "normalizedSourceStart": 1027,
+          "normalizedDraftStart": 287
+        },
+        {
+          "id": "p124-001-u09",
+          "sourceAnchor": "Sampling procedures prohibit",
+          "draftAnchor": "这样的抽样程序",
+          "normalizedSourceStart": 1487,
+          "normalizedDraftStart": 430
+        },
+        {
+          "id": "p124-001-u10",
+          "sourceAnchor": "Attention: We can generalize",
+          "draftAnchor": "注意：只能把研究结果",
+          "normalizedSourceStart": 2060,
+          "normalizedDraftStart": 576
+        },
+        {
+          "id": "p124-001-u11",
+          "sourceAnchor": "Generalizing from the Research Measures",
+          "draftAnchor": "从研究测量方式进行概括",
+          "normalizedSourceStart": 2173,
+          "normalizedDraftStart": 607
+        },
+        {
+          "id": "p124-001-u12",
+          "sourceAnchor": "All research requires decisions",
+          "draftAnchor": "所有研究都必须",
+          "normalizedSourceStart": 2213,
+          "normalizedDraftStart": 619
+        }
+      ],
+      "layoutNotes": "页眉及印刷页码保留在来源页级块；中文以正文语义块为主，最终页面布局由G3决定。"
+    },
+    {
+      "pdfPage": 125,
+      "sourceId": "p125-001",
+      "units": [
+        {
+          "id": "p125-001-u01",
+          "sourceAnchor": "how to measure critical thinking",
+          "draftAnchor": "——如何测量批判性思维",
+          "normalizedSourceStart": 41,
+          "normalizedDraftStart": 0
+        },
+        {
+          "id": "p125-001-u02",
+          "sourceAnchor": "Many different devices",
+          "draftAnchor": "人们已经设计出",
+          "normalizedSourceStart": 358,
+          "normalizedDraftStart": 110
+        },
+        {
+          "id": "p125-001-u03",
+          "sourceAnchor": "Because results of research",
+          "draftAnchor": "由于研究结果只能",
+          "normalizedSourceStart": 913,
+          "normalizedDraftStart": 245
+        },
+        {
+          "id": "p125-001-u04",
+          "sourceAnchor": "When you evaluate research studies",
+          "draftAnchor": "评价研究时，要始终",
+          "normalizedSourceStart": 1673,
+          "normalizedDraftStart": 447
+        },
+        {
+          "id": "p125-001-u05",
+          "sourceAnchor": "An important component",
+          "draftAnchor": "评价所有研究时",
+          "normalizedSourceStart": 2303,
+          "normalizedDraftStart": 617
+        },
+        {
+          "id": "p125-001-u06",
+          "sourceAnchor": "The decision about how satisfactory",
+          "draftAnchor": "判定某项测量",
+          "normalizedSourceStart": 2773,
+          "normalizedDraftStart": 732
+        }
+      ],
+      "layoutNotes": "页眉及印刷页码保留在来源页级块；中文以正文语义块为主，最终页面布局由G3决定。"
+    },
+    {
+      "pdfPage": 126,
+      "sourceId": "p126-001",
+      "units": [
+        {
+          "id": "p126-001-u01",
+          "sourceAnchor": "Always ask of a research study",
+          "draftAnchor": "面对科学研究",
+          "normalizedSourceStart": 41,
+          "normalizedDraftStart": 0
+        },
+        {
+          "id": "p126-001-u02",
+          "sourceAnchor": "When You Can Most Trust Expert Opinion",
+          "draftAnchor": "什么时候最能信赖专家意见",
+          "normalizedSourceStart": 218,
+          "normalizedDraftStart": 57
+        },
+        {
+          "id": "p126-001-u03",
+          "sourceAnchor": "It should be clear",
+          "draftAnchor": "根据前面关于接受",
+          "normalizedSourceStart": 257,
+          "normalizedDraftStart": 70
+        },
+        {
+          "id": "p126-001-u04",
+          "sourceAnchor": "In the context of much questionable",
+          "draftAnchor": "既然许多专家意见",
+          "normalizedSourceStart": 575,
+          "normalizedDraftStart": 200
+        },
+        {
+          "id": "p126-001-u05",
+          "sourceAnchor": "You have avoided System 1",
+          "draftAnchor": "在评价建议时",
+          "normalizedSourceStart": 695,
+          "normalizedDraftStart": 239
+        },
+        {
+          "id": "p126-001-u06",
+          "sourceAnchor": "You have let thinking lead",
+          "draftAnchor": "你让思考先行",
+          "normalizedSourceStart": 755,
+          "normalizedDraftStart": 263
+        },
+        {
+          "id": "p126-001-u07",
+          "sourceAnchor": "It passes the scrutiny",
+          "draftAnchor": "这项意见经得起",
+          "normalizedSourceStart": 1188,
+          "normalizedDraftStart": 427
+        },
+        {
+          "id": "p126-001-u08",
+          "sourceAnchor": "It includes qualifying",
+          "draftAnchor": "它明确说明",
+          "normalizedSourceStart": 1410,
+          "normalizedDraftStart": 487
+        },
+        {
+          "id": "p126-001-u09",
+          "sourceAnchor": "It is not universal",
+          "draftAnchor": "它不声称普遍",
+          "normalizedSourceStart": 1447,
+          "normalizedDraftStart": 503
+        },
+        {
+          "id": "p126-001-u10",
+          "sourceAnchor": "It is presented within",
+          "draftAnchor": "它被放在广泛",
+          "normalizedSourceStart": 1639,
+          "normalizedDraftStart": 549
+        },
+        {
+          "id": "p126-001-u11",
+          "sourceAnchor": "It has held up",
+          "draftAnchor": "它经受了其他",
+          "normalizedSourceStart": 2146,
+          "normalizedDraftStart": 688
+        },
+        {
+          "id": "p126-001-u12",
+          "sourceAnchor": "You have sought out",
+          "draftAnchor": "你还主动寻找",
+          "normalizedSourceStart": 2220,
+          "normalizedDraftStart": 711
+        }
+      ],
+      "layoutNotes": "页眉及印刷页码保留在来源页级块；中文以正文语义块为主，最终页面布局由G3决定。"
+    },
+    {
+      "pdfPage": 127,
+      "sourceId": "p127-001",
+      "units": [
+        {
+          "id": "p127-001-u01",
+          "sourceAnchor": "Obviously, it is impossible",
+          "draftAnchor": "显然，我们不可能",
+          "normalizedSourceStart": 41,
+          "normalizedDraftStart": 0
+        },
+        {
+          "id": "p127-001-u02",
+          "sourceAnchor": "Research and the Internet",
+          "draftAnchor": "研究与互联网",
+          "normalizedSourceStart": 240,
+          "normalizedDraftStart": 57
+        },
+        {
+          "id": "p127-001-u03",
+          "sourceAnchor": "It’s the 21st century",
+          "draftAnchor": "现在已是二十一世纪",
+          "normalizedSourceStart": 266,
+          "normalizedDraftStart": 64
+        },
+        {
+          "id": "p127-001-u04",
+          "sourceAnchor": "Earlier in this chapter",
+          "draftAnchor": "本章前面已经讨论过",
+          "normalizedSourceStart": 944,
+          "normalizedDraftStart": 264
+        },
+        {
+          "id": "p127-001-u05",
+          "sourceAnchor": "The importance of investigating",
+          "draftAnchor": "把网络来源加入",
+          "normalizedSourceStart": 1942,
+          "normalizedDraftStart": 542
+        },
+        {
+          "id": "p127-001-u06",
+          "sourceAnchor": "Even after you decide",
+          "draftAnchor": "即使已经认定",
+          "normalizedSourceStart": 2615,
+          "normalizedDraftStart": 785
+        }
+      ],
+      "layoutNotes": "小型装饰图标已目视检查；URL断行恢复。"
+    },
+    {
+      "pdfPage": 128,
+      "sourceId": "p128-001",
+      "units": [
+        {
+          "id": "p128-001-u01",
+          "sourceAnchor": "this very real concern",
+          "draftAnchor": "——可参见",
+          "normalizedSourceStart": 41,
+          "normalizedDraftStart": 0
+        },
+        {
+          "id": "p128-001-u02",
+          "sourceAnchor": "To combat this problem",
+          "draftAnchor": "为应对这一问题",
+          "normalizedSourceStart": 258,
+          "normalizedDraftStart": 68
+        },
+        {
+          "id": "p128-001-u03",
+          "sourceAnchor": "Writing and Speaking as Critical Thinkers",
+          "draftAnchor": "以批判性思考者",
+          "normalizedSourceStart": 558,
+          "normalizedDraftStart": 153
+        },
+        {
+          "id": "p128-001-u04",
+          "sourceAnchor": "One of the most exciting parts",
+          "draftAnchor": "写文章或准备演讲时",
+          "normalizedSourceStart": 600,
+          "normalizedDraftStart": 169
+        },
+        {
+          "id": "p128-001-u05",
+          "sourceAnchor": "1. Evidence is explicit",
+          "draftAnchor": "1. 证据是",
+          "normalizedSourceStart": 1056,
+          "normalizedDraftStart": 286
+        },
+        {
+          "id": "p128-001-u06",
+          "sourceAnchor": "2. All good arguments",
+          "draftAnchor": "2. 好论证",
+          "normalizedSourceStart": 1141,
+          "normalizedDraftStart": 313
+        },
+        {
+          "id": "p128-001-u07",
+          "sourceAnchor": "3. Assumptions also",
+          "draftAnchor": "3. 假设也需要",
+          "normalizedSourceStart": 1258,
+          "normalizedDraftStart": 348
+        },
+        {
+          "id": "p128-001-u08",
+          "sourceAnchor": "4. Almost no evidence",
+          "draftAnchor": "4. 几乎没有",
+          "normalizedSourceStart": 1296,
+          "normalizedDraftStart": 362
+        },
+        {
+          "id": "p128-001-u09",
+          "sourceAnchor": "5. Most individual evidence",
+          "draftAnchor": "5. 单项证据",
+          "normalizedSourceStart": 1378,
+          "normalizedDraftStart": 390
+        },
+        {
+          "id": "p128-001-u10",
+          "sourceAnchor": "6. Scientific evidence",
+          "draftAnchor": "6. 科学证据",
+          "normalizedSourceStart": 1504,
+          "normalizedDraftStart": 427
+        },
+        {
+          "id": "p128-001-u11",
+          "sourceAnchor": "But good writers",
+          "draftAnchor": "不过，优秀的写作者",
+          "normalizedSourceStart": 1581,
+          "normalizedDraftStart": 449
+        },
+        {
+          "id": "p128-001-u12",
+          "sourceAnchor": "So, to the above list",
+          "draftAnchor": "因此，作为写作者",
+          "normalizedSourceStart": 2179,
+          "normalizedDraftStart": 618
+        },
+        {
+          "id": "p128-001-u13",
+          "sourceAnchor": "7. Carefully use",
+          "draftAnchor": "7. 谨慎使用",
+          "normalizedSourceStart": 2240,
+          "normalizedDraftStart": 642
+        },
+        {
+          "id": "p128-001-u14",
+          "sourceAnchor": "In Chapter 7 and this chapter, we evaluated",
+          "draftAnchor": "第 7 章和本章评价",
+          "normalizedSourceStart": 2297,
+          "normalizedDraftStart": 662
+        }
+      ],
+      "layoutNotes": "页眉及印刷页码保留在来源页级块；中文以正文语义块为主，最终页面布局由G3决定。"
+    },
+    {
+      "pdfPage": 129,
+      "sourceId": "p129-001",
+      "units": [
+        {
+          "id": "p129-001-u01",
+          "sourceAnchor": "First, many of us",
+          "draftAnchor": "首先，在评价别人",
+          "normalizedSourceStart": 41,
+          "normalizedDraftStart": 0
+        },
+        {
+          "id": "p129-001-u02",
+          "sourceAnchor": "Second, most of us",
+          "draftAnchor": "其次，我们多数人",
+          "normalizedSourceStart": 862,
+          "normalizedDraftStart": 204
+        },
+        {
+          "id": "p129-001-u03",
+          "sourceAnchor": "Let’s take a look",
+          "draftAnchor": "先看看把科学研究",
+          "normalizedSourceStart": 1234,
+          "normalizedDraftStart": 309
+        },
+        {
+          "id": "p129-001-u04",
+          "sourceAnchor": "Also, even when we can’t",
+          "draftAnchor": "即使无法保证",
+          "normalizedSourceStart": 1827,
+          "normalizedDraftStart": 460
+        },
+        {
+          "id": "p129-001-u05",
+          "sourceAnchor": "In addition to research studies",
+          "draftAnchor": "除了研究报告",
+          "normalizedSourceStart": 2438,
+          "normalizedDraftStart": 618
+        },
+        {
+          "id": "p129-001-u06",
+          "sourceAnchor": "And to make matters",
+          "draftAnchor": "事情还更加复杂",
+          "normalizedSourceStart": 2852,
+          "normalizedDraftStart": 733
+        }
+      ],
+      "layoutNotes": "页眉及印刷页码保留在来源页级块；中文以正文语义块为主，最终页面布局由G3决定。"
+    },
+    {
+      "pdfPage": 130,
+      "sourceId": "p130-001",
+      "units": [
+        {
+          "id": "p130-001-u01",
+          "sourceAnchor": "natural but indeed responsible",
+          "draftAnchor": "——是自然而然的",
+          "normalizedSourceStart": 41,
+          "normalizedDraftStart": 0
+        },
+        {
+          "id": "p130-001-u02",
+          "sourceAnchor": "Another limitation",
+          "draftAnchor": "依赖专家的另一项局限",
+          "normalizedSourceStart": 125,
+          "normalizedDraftStart": 32
+        },
+        {
+          "id": "p130-001-u03",
+          "sourceAnchor": "Once we’ve determined",
+          "draftAnchor": "一旦确认",
+          "normalizedSourceStart": 679,
+          "normalizedDraftStart": 169
+        },
+        {
+          "id": "p130-001-u04",
+          "sourceAnchor": "Finding high-quality evidence",
+          "draftAnchor": "找到高质量证据",
+          "normalizedSourceStart": 949,
+          "normalizedDraftStart": 234
+        },
+        {
+          "id": "p130-001-u05",
+          "sourceAnchor": "Other filters",
+          "draftAnchor": "收集研究材料时",
+          "normalizedSourceStart": 1613,
+          "normalizedDraftStart": 416
+        },
+        {
+          "id": "p130-001-u06",
+          "sourceAnchor": "Clearly, evidence can be",
+          "draftAnchor": "显然，证据对写作者",
+          "normalizedSourceStart": 2278,
+          "normalizedDraftStart": 610
+        },
+        {
+          "id": "p130-001-u07",
+          "sourceAnchor": "In our writing and speaking",
+          "draftAnchor": "在写作和演讲中，我们可以",
+          "normalizedSourceStart": 2763,
+          "normalizedDraftStart": 756
+        }
+      ],
+      "layoutNotes": "页眉及印刷页码保留在来源页级块；中文以正文语义块为主，最终页面布局由G3决定。"
+    },
+    {
+      "pdfPage": 131,
+      "sourceId": "p131-001",
+      "units": [
+        {
+          "id": "p131-001-u01",
+          "sourceAnchor": "argument is not strong enough",
+          "draftAnchor": "——论证的材料",
+          "normalizedSourceStart": 41,
+          "normalizedDraftStart": 0
+        },
+        {
+          "id": "p131-001-u02",
+          "sourceAnchor": "Finally, you may have noticed",
+          "draftAnchor": "最后，随着本书",
+          "normalizedSourceStart": 149,
+          "normalizedDraftStart": 50
+        },
+        {
+          "id": "p131-001-u03",
+          "sourceAnchor": "In fact, research suggests",
+          "draftAnchor": "事实上，研究指出",
+          "normalizedSourceStart": 1057,
+          "normalizedDraftStart": 293
+        },
+        {
+          "id": "p131-001-u04",
+          "sourceAnchor": "Practice Exercises",
+          "draftAnchor": "练习题",
+          "normalizedSourceStart": 1890,
+          "normalizedDraftStart": 547
+        },
+        {
+          "id": "p131-001-u05",
+          "sourceAnchor": "Critical Question: How good",
+          "draftAnchor": "批判性问题：",
+          "normalizedSourceStart": 1911,
+          "normalizedDraftStart": 551
+        },
+        {
+          "id": "p131-001-u06",
+          "sourceAnchor": "Evaluate each of these",
+          "draftAnchor": "请通过评价",
+          "normalizedSourceStart": 1956,
+          "normalizedDraftStart": 565
+        },
+        {
+          "id": "p131-001-u07",
+          "sourceAnchor": "Passage 1",
+          "draftAnchor": "材料 1",
+          "normalizedSourceStart": 2048,
+          "normalizedDraftStart": 591
+        },
+        {
+          "id": "p131-001-u08",
+          "sourceAnchor": "Are children of alcoholics",
+          "draftAnchor": "酗酒者的子女是否",
+          "normalizedSourceStart": 2058,
+          "normalizedDraftStart": 596
+        },
+        {
+          "id": "p131-001-u09",
+          "sourceAnchor": "The research found",
+          "draftAnchor": "研究发现，77%",
+          "normalizedSourceStart": 2478,
+          "normalizedDraftStart": 725
+        }
+      ],
+      "layoutNotes": "页眉及印刷页码保留在来源页级块；中文以正文语义块为主，最终页面布局由G3决定。"
+    },
+    {
+      "pdfPage": 132,
+      "sourceId": "p132-001",
+      "units": [
+        {
+          "id": "p132-001-u01",
+          "sourceAnchor": "drinkers. Of the nonheavy",
+          "draftAnchor": "在这些自称不大量饮酒",
+          "normalizedSourceStart": 41,
+          "normalizedDraftStart": 0
+        },
+        {
+          "id": "p132-001-u02",
+          "sourceAnchor": "Passage 2",
+          "draftAnchor": "材料 2",
+          "normalizedSourceStart": 144,
+          "normalizedDraftStart": 33
+        },
+        {
+          "id": "p132-001-u03",
+          "sourceAnchor": "Why shouldn’t 18-year-olds",
+          "draftAnchor": "为什么不允许",
+          "normalizedSourceStart": 154,
+          "normalizedDraftStart": 38
+        },
+        {
+          "id": "p132-001-u04",
+          "sourceAnchor": "Passage 3",
+          "draftAnchor": "材料 3",
+          "normalizedSourceStart": 343,
+          "normalizedDraftStart": 100
+        },
+        {
+          "id": "p132-001-u05",
+          "sourceAnchor": "Medical marijuana could be",
+          "draftAnchor": "医用大麻可能成为",
+          "normalizedSourceStart": 353,
+          "normalizedDraftStart": 105
+        },
+        {
+          "id": "p132-001-u06",
+          "sourceAnchor": "Sample Responses",
+          "draftAnchor": "示范回答",
+          "normalizedSourceStart": 991,
+          "normalizedDraftStart": 282
+        },
+        {
+          "id": "p132-001-u07",
+          "sourceAnchor": "Passage 1",
+          "draftAnchor": "材料 1",
+          "normalizedSourceStart": 1008,
+          "normalizedDraftStart": 287
+        },
+        {
+          "id": "p132-001-u08",
+          "sourceAnchor": "Conclusion:",
+          "draftAnchor": "结论：",
+          "normalizedSourceStart": 1018,
+          "normalizedDraftStart": 292
+        },
+        {
+          "id": "p132-001-u09",
+          "sourceAnchor": "Reason:",
+          "draftAnchor": "理由：",
+          "normalizedSourceStart": 1127,
+          "normalizedDraftStart": 319
+        },
+        {
+          "id": "p132-001-u10",
+          "sourceAnchor": "Note that the results",
+          "draftAnchor": "注意，这里只介绍",
+          "normalizedSourceStart": 1218,
+          "normalizedDraftStart": 351
+        },
+        {
+          "id": "p132-001-u11",
+          "sourceAnchor": "Perhaps the most important",
+          "draftAnchor": "也许最重要的抽样问题",
+          "normalizedSourceStart": 1824,
+          "normalizedDraftStart": 516
+        }
+      ],
+      "layoutNotes": "页眉及印刷页码保留在来源页级块；中文以正文语义块为主，最终页面布局由G3决定。"
+    },
+    {
+      "pdfPage": 133,
+      "sourceId": "p133-001",
+      "units": [
+        {
+          "id": "p133-001-u01",
+          "sourceAnchor": "who did not volunteer",
+          "draftAnchor": "——没有自愿参加",
+          "normalizedSourceStart": 41,
+          "normalizedDraftStart": 0
+        },
+        {
+          "id": "p133-001-u02",
+          "sourceAnchor": "How accurate are the rating",
+          "draftAnchor": "测量及分类判断",
+          "normalizedSourceStart": 158,
+          "normalizedDraftStart": 35
+        },
+        {
+          "id": "p133-001-u03",
+          "sourceAnchor": "Also, problematic",
+          "draftAnchor": "所谓非酗酒者对照组",
+          "normalizedSourceStart": 510,
+          "normalizedDraftStart": 160
+        },
+        {
+          "id": "p133-001-u04",
+          "sourceAnchor": "Passage 2",
+          "draftAnchor": "材料 2",
+          "normalizedSourceStart": 988,
+          "normalizedDraftStart": 301
+        },
+        {
+          "id": "p133-001-u05",
+          "sourceAnchor": "Conclusion:",
+          "draftAnchor": "结论：",
+          "normalizedSourceStart": 998,
+          "normalizedDraftStart": 306
+        },
+        {
+          "id": "p133-001-u06",
+          "sourceAnchor": "Reason:",
+          "draftAnchor": "理由：",
+          "normalizedSourceStart": 1069,
+          "normalizedDraftStart": 325
+        },
+        {
+          "id": "p133-001-u07",
+          "sourceAnchor": "First, we note",
+          "draftAnchor": "首先注意",
+          "normalizedSourceStart": 1170,
+          "normalizedDraftStart": 363
+        }
+      ],
+      "layoutNotes": "页眉及印刷页码保留在来源页级块；中文以正文语义块为主，最终页面布局由G3决定。"
+    }
+  ]
+}

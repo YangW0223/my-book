@@ -264,16 +264,16 @@
       "title": "How Good Is the Evidence: Personal Observation and Research Studies?",
       "titleZhWorking": "证据质量如何：个人观察与研究？",
       "estimatedEnglishWords": 8028,
-      "chapterSectionAuditStatus": "PDF115–133 19 page-level English/Chinese blocks translator three-pass self-reviewed; P1 causal subject repaired; figure121 text checked 3 PROS/4 CONS, other visual paragraph-level audit independent pending.",
+      "chapterSectionAuditStatus": "Actual PDF pages 115–133 and 19 page-level source/draft blocks reviewed, 175 paragraph/list/figure anchor mappings added; 13 historical items rechecked; 26 local defects corrected (16 translation blocks); independent confirmation pending.",
       "translatorSelfReviewStatus": "completed_pending_independent_review",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/chapter-8.json",
       "draftPath": "drafts/chapter-8.json",
       "sourceBlockCount": 19,
       "issueLogPath": "issues/chapter-8.md",
-      "openIssueCount": 13,
+      "openIssueCount": 39,
       "sourceSha256": "ee5f1a517ad1fa148cdf27d6d7744c97ab18d281be1cd5198d07489e8c4e8f54",
-      "draftSha256": "794738be687ce21a27acc4272a2661cb688bffd67c41ae0234a7a05384ba2cc4",
+      "draftSha256": "6227c6cd7e999e16919bfbc70241dc78dccb13acdfe951582a8faee74faa4124",
       "selfReviewReportPath": "proofreading/chapter-8.md"
     },
     {
@@ -470,16 +470,16 @@
   "issueTriage": {
     "path": "issues/triage.json",
     "sourceSnapshot": "b3ffe256020b1dae16462b37f053e14b681a609f",
-    "totalUnclosed": 239,
+    "totalUnclosed": 265,
     "counts": {
-      "recorded_defect": 129,
+      "recorded_defect": 155,
       "translation_risk": 27,
       "source_question": 17,
       "visual_task": 19,
       "acceptance_check": 47
     },
     "statusCounts": {
-      "fixed_pending_review": 129,
+      "fixed_pending_review": 155,
       "needs_verification": 44,
       "layout_pending": 19,
       "pending_check": 47

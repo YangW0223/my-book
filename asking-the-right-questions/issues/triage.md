@@ -4,12 +4,12 @@
 
 | 性质 | 数量 | 处理状态 |
 |---|---:|---|
-| 有具体修订记录的缺陷（`recorded_defect`） | 129 | `fixed_pending_review` |
+| 有具体修订记录的缺陷（`recorded_defect`） | 155 | `fixed_pending_review` |
 | 待验证的翻译风险（`translation_risk`） | 27 | `needs_verification` |
 | 原书或抽取疑点（`source_question`） | 17 | `needs_verification` |
 | 图表与排版任务（`visual_task`） | 19 | `layout_pending` |
 | 常规验收任务（`acceptance_check`） | 47 | `pending_check` |
-| 合计 | 239 | 未关闭 |
+| 合计 | 265 | 未关闭 |
 
 ## 逐篇分流
 
@@ -80,3 +80,7 @@ FM-IND-01 已在实际PDF与当前草稿中确认修订正确，见[书前信息
 ## 2026-12-12 · 第7章复核发现
 
 历史7项补证，新增19项已修订待独立确认（C7-IND-01、C7-IND-02、C7-IND-03、C7-IND-04、C7-IND-05、C7-IND-06、C7-IND-07、C7-IND-08、C7-IND-09、C7-IND-10、C7-IND-11、C7-IND-12、C7-IND-13、C7-IND-14、C7-IND-15、C7-IND-16、C7-IND-17、C7-IND-18、C7-IND-19）。总239项，已修订待复核129项，其余分类不变。[第7章问题日志](./chapter-7.md)。
+
+## 2026-12-12 · 第8章复核发现
+
+历史13项补证，新增26项已修订待独立确认（C8-IND-01、C8-IND-02、C8-IND-03、C8-IND-04、C8-IND-05、C8-IND-06、C8-IND-07、C8-IND-08、C8-IND-09、C8-IND-10、C8-IND-11、C8-IND-12、C8-IND-13、C8-IND-14、C8-IND-15、C8-IND-16、C8-IND-17、C8-IND-18、C8-IND-19、C8-IND-20、C8-IND-21、C8-IND-22、C8-IND-23、C8-IND-24、C8-IND-25、C8-IND-26）。总265项，已修订待复核155项，其余分类不变。[第8章问题日志](./chapter-8.md)。
