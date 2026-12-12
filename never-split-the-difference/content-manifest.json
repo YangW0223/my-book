@@ -273,15 +273,15 @@
       "proofreadingPath": "proofreading/chapter-2.md",
       "todoPath": "todo/chapter-2.md",
       "translatorSelfReviewStatus": "in_progress",
-      "independentReviewStatus": "not_started",
+      "independentReviewStatus": "annotated_scope_reviewed",
       "noteCount": 1,
       "draftStatus": "partial_draft",
       "sourceBlockCount": 173,
-      "translatedBlockCount": 172,
-      "partialBlockCount": 1,
+      "translatedBlockCount": 170,
+      "partialBlockCount": 3,
       "notesTranslatedCount": 1,
       "sourceFileSha256": "bfac3a40de5e4a75dc250f26198c05a739c944b95f7ce1a0c2bf2717ef6d28bf",
-      "draftFileSha256": "b4af919f9a1cb4bd16abef0b3bb7fac51b5a81ca45fca82873f8fd63406ae639",
+      "draftFileSha256": "8394cd9d0c4fc1239ac023295b3f0378e1e3fb6ba057940cfdd49d3e1a7fc176",
       "storage": "private_library",
       "sourceArchivePath": "/my-book/never-split-the-difference/sources/chapter-2.json",
       "draftArchivePath": "/my-book/never-split-the-difference/drafts/chapter-2.json",
@@ -316,6 +316,22 @@
         "proofSha256": "ae31bb9f85a56f0e89220f13cf6125d5c388d99ba7f193955b91a2ac7902bb2d",
         "evidencePath": "/my-book/never-split-the-difference/proofreading/chapter-2-reading-check.json",
         "evidenceSha256": "ade0ce8e86ecc692f9a45838231b333ba1c314c73ee919ed05077d5742a3a819"
+      },
+      "independentReview": {
+        "date": "2026-12-12",
+        "scope": "every_mapped_block_against_epub",
+        "outcome": "annotated",
+        "reviewedBlocks": 173,
+        "reviewedNotes": 1,
+        "issuesClosed": 11,
+        "remainingPartialBlocks": [
+          "chapter-2-b0004",
+          "chapter-2-b0005",
+          "chapter-2-b0009"
+        ],
+        "acceptedDraftSha256": "8394cd9d0c4fc1239ac023295b3f0378e1e3fb6ba057940cfdd49d3e1a7fc176",
+        "evidenceArchivePath": "/my-book/never-split-the-difference/proofreading/chapter-2-independent-check.json",
+        "evidenceSha256": "9e0c5bd9b45046751a431f58e2316c21231ed0d1902eb512fa2f65f8aa1c44a3"
       }
     },
     {
@@ -1427,8 +1443,8 @@
     "publishedCount": 0,
     "partialDraftCount": 6,
     "independentReviewedChapters": 1,
-    "annotatedScopeReviewedCount": 1,
-    "independentReviewDecisionsCount": 6
+    "annotatedScopeReviewedCount": 2,
+    "independentReviewDecisionsCount": 7
   },
   "publicRights": "not_verified",
   "structureAudit": {
