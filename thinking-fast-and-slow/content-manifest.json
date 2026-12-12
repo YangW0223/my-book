@@ -36,7 +36,7 @@
     "chapterCount": 38,
     "partCount": 5,
     "trackedUnits": 55,
-    "draftCount": 34,
+    "draftCount": 35,
     "independentReviewedCount": 0,
     "publishedCount": 0,
     "spineCoverage": 70
@@ -1770,7 +1770,7 @@
         "Loss Aversion in the Law",
         "Speaking of Losses"
       ],
-      "status": "not_started",
+      "status": "draft",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "number": 28,
@@ -1780,7 +1780,29 @@
         "file": "OEBPS/9781429969352_not01.xhtml",
         "group": "28: Bad Events"
       },
-      "footnotes": []
+      "footnotes": [],
+      "sourceBlockCount": 62,
+      "translatedBlockCount": 62,
+      "coverage": {
+        "expected": 62,
+        "translated": 62,
+        "missing": 0,
+        "duplicate": 0,
+        "withoutSource": 0
+      },
+      "sourceArchive": {
+        "location": "/my-book/thinking-fast-and-slow/sources/chapter-28.json",
+        "sha256": "72a6ee8dda1b367e0bd45b42a77a0c43706c4042bfa7be5d38913247e30e5ec0",
+        "sizeBytes": 80913
+      },
+      "draftArchive": {
+        "location": "/my-book/thinking-fast-and-slow/drafts/chapter-28.json",
+        "sha256": "fb7a7a2b34f9af64462514a0fb0967a81941f9447c0944b57f102dca6b79c451",
+        "sizeBytes": 29928
+      },
+      "storage": "private_library",
+      "sourceAuditNotes": "图12刺激图片已目视核对，无文字标签；保留杏仁核研究时间、戈特曼5:1、高尔夫推杆样本及公平调查数据。保留出租车研究受到质疑的尾注。原书有关生物学、法律与公平的论述按作者陈述，未作外部事实核验。",
+      "proofreadingPath": "proofreading/chapter-28.md"
     },
     {
       "id": "chapter-29",
