@@ -739,15 +739,66 @@
       "imageReferences": 6,
       "noteReferences": 12,
       "plannedUnits": "章首引入；Streaming Along；Commitment Is the Key；Hearts and Minds（各 h3 分块）；Defense（体感、内心、易感条件分块）；SUMMARY",
-      "status": "not_started",
-      "sourceAuditStatus": "structure_checked_content_audit_pending",
+      "status": "partial_draft",
+      "sourceAuditStatus": "source_blocks_registered_all_6_images_viewed",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/chapter-7.json",
       "draftPath": "drafts/chapter-7.json",
       "translationPath": "translations/chapter-7.json",
       "proofreadingPath": "proofreading/chapter-7.md",
-      "todoPath": "todo/chapter-7.md"
+      "todoPath": "todo/chapter-7.md",
+      "sourceBlockCount": 325,
+      "mappedBlockCount": 325,
+      "translatedBlockCount": 306,
+      "coverage": {
+        "expected": 325,
+        "mapped": 325,
+        "translated": 306,
+        "partial": 19,
+        "missing": 0,
+        "duplicate": 0,
+        "unmapped": 0,
+        "bodyText": {
+          "expected": 302,
+          "mapped": 302,
+          "translated": 285,
+          "partial": 17
+        },
+        "authorNotes": {
+          "expected": 17,
+          "mapped": 17,
+          "translated": 16,
+          "partial": 1,
+          "uniqueNoteTargets": 12,
+          "translatedNoteTargets": 12
+        },
+        "images": {
+          "expected": 6,
+          "mapped": 6,
+          "translated": 5,
+          "partial": 1
+        }
+      },
+      "draftArchive": {
+        "status": "uploaded_private_library",
+        "location": "/my-book/influence/drafts/chapter-7.json",
+        "sha256": "2d51d91b7e2232637c08c00327d18b829ff402514657f9e3c962f7c90a73e934"
+      },
+      "sourceArchive": {
+        "location": "/my-book/influence/sources/chapter-7.json",
+        "sha256": "4057b92dc3b4eaeea8c8050f54b4f1da49b0666dab8348b17b8d0be0ba9207db"
+      },
+      "proofreadingArchive": {
+        "location": "/my-book/influence/proofreading/chapter-7.md",
+        "status": "coverage_record_only"
+      },
+      "pendingItems": [
+        "正文079、094、111、119、162、163、166–171、184、201、207–209：历史胁迫、盗窃、危险欺凌或欺骗性操作作概括，另有作者观点边界说明；均不作完整逐句验收。",
+        "图像04：历史广告底部小字与部分标签细节模糊。",
+        "原注段落11：历史死亡事件时间跨度采用概括。",
+        "三遍自检及独立审校未执行。"
+      ]
     },
     {
       "id": "chapter-8",
@@ -1021,6 +1072,6 @@
     "independentReviewPassedCount": 0,
     "publishedChapterCount": 0,
     "status": "preparing",
-    "partialDraftCount": 5
+    "partialDraftCount": 6
   }
 }
