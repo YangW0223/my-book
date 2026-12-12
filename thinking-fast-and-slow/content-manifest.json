@@ -36,7 +36,7 @@
     "chapterCount": 38,
     "partCount": 5,
     "trackedUnits": 55,
-    "draftCount": 19,
+    "draftCount": 20,
     "independentReviewedCount": 0,
     "publishedCount": 0,
     "spineCoverage": 70
@@ -1012,7 +1012,7 @@
         "Less Is More, Sometimes Even In Joint Evaluation",
         "Speaking of Less is More"
       ],
-      "status": "not_started",
+      "status": "draft",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "number": 15,
@@ -1022,7 +1022,29 @@
         "file": "OEBPS/9781429969352_not01.xhtml",
         "group": "15: Linda: Less is More"
       },
-      "footnotes": []
+      "footnotes": [],
+      "sourceBlockCount": 81,
+      "translatedBlockCount": 81,
+      "coverage": {
+        "expected": 81,
+        "translated": 81,
+        "missing": 0,
+        "duplicate": 0,
+        "withoutSource": 0
+      },
+      "sourceArchive": {
+        "location": "/my-book/thinking-fast-and-slow/sources/chapter-15.json",
+        "sha256": "64c20b82dfd20ff1434ba94c978630d81703be7d7cfe43b787236dc77f6d2e4f",
+        "sizeBytes": 83022
+      },
+      "draftArchive": {
+        "location": "/my-book/thinking-fast-and-slow/drafts/chapter-15.json",
+        "sha256": "06bf8c93554bd142789426b39057f55ced6845c4a9ece6c27ffc0b6d51a4f3a3",
+        "sizeBytes": 30636
+      },
+      "storage": "private_library",
+      "sourceAuditNotes": "正文77块（含餐具表格、原图ta01.jpg）、集中尾注4块。原图左右调查题已目视转录，保留原图、中文两栏文字及原始条件；表格保存结构化行列、空白格和A/B组数据。原图超过55岁与后文不足55岁分别保留并登记待核。保留概率加法公式、合取谬误、组间/组内实验、联合/单独评价与R/G序列。内部链接及来源ID检查通过；三遍自检与独立审校未开始。",
+      "proofreadingPath": "proofreading/chapter-15.md"
     },
     {
       "id": "chapter-16",
