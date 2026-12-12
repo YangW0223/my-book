@@ -36,7 +36,7 @@
     "chapterCount": 38,
     "partCount": 5,
     "trackedUnits": 55,
-    "draftCount": 38,
+    "draftCount": 39,
     "independentReviewedCount": 0,
     "publishedCount": 0,
     "spineCoverage": 70
@@ -1977,7 +1977,7 @@
         "Responsibility",
         "Speaking of Keeping Score"
       ],
-      "status": "not_started",
+      "status": "draft",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "number": 32,
@@ -1987,7 +1987,29 @@
         "file": "OEBPS/9781429969352_not01.xhtml",
         "group": "32: Keeping Score"
       },
-      "footnotes": []
+      "footnotes": [],
+      "sourceBlockCount": 73,
+      "translatedBlockCount": 73,
+      "coverage": {
+        "expected": 73,
+        "translated": 73,
+        "missing": 0,
+        "duplicate": 0,
+        "withoutSource": 0
+      },
+      "sourceArchive": {
+        "location": "/my-book/thinking-fast-and-slow/sources/chapter-32.json",
+        "sha256": "1f5dd6ad87f96c116179868002fe6e3576b03e39412b593b54f8e8c2cdd3e0b2",
+        "sizeBytes": 92048
+      },
+      "draftArchive": {
+        "location": "/my-book/thinking-fast-and-slow/drafts/chapter-32.json",
+        "sha256": "15e9451ed1ac2bdbad2546dd09df8e2928aaacf214a6edab5087a6663f66919c",
+        "sizeBytes": 35351
+      },
+      "storage": "private_library",
+      "sourceAuditNotes": "正文55块、集中尾注18块，来源和草稿ID集合一致。章内无图表。核对处置效应、沉没成本、责任及后悔案例中的核心数字；第三遍自检与独立审校仍未开始。尾注“Toward a Positive Theory of Consumer Choice”书目记录中的卷期39(1980):36–90疑似有误，严格照录源并待核。",
+      "proofreadingPath": "proofreading/chapter-32.md"
     },
     {
       "id": "chapter-33",
