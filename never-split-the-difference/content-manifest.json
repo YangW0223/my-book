@@ -1679,13 +1679,13 @@
     "date": "2026-12-12",
     "status": "passed",
     "privateEvidencePath": "/my-book/never-split-the-difference/proofreading/99-structure-audit.json",
-    "sha256": "33acd3d130d643f3433475e299f0e93e0e4c21ecee0adc90aff1a3cdc3df964c",
+    "sha256": "c3f019d1b9e2e36a2a169266c5fe1e6adb5ce30af3bd251a188aa57adc12d227",
     "items": 22,
     "spineResources": 24,
     "imageResources": 3,
     "totalBlocks": 3206,
-    "ordinaryDraftBlocks": 3193,
-    "partialBlocks": 13,
+    "ordinaryDraftBlocks": 3192,
+    "partialBlocks": 14,
     "notes": 23,
     "sourceDraftHashPairsMatched": 22,
     "fullSemanticReviewPassed": false,
@@ -1723,24 +1723,52 @@
           "0": 256,
           "1": 500
         },
-        "independentReviewPassed": false
+        "independentReviewPassed": true
       },
       "appendixSections": 5,
       "partialBlockIds": [
         "chapter-1-b0085",
+        "chapter-2-b0004",
+        "chapter-2-b0005",
         "chapter-2-b0009",
         "chapter-6-b0007",
         "chapter-7-b0020",
         "chapter-7-b0036",
+        "chapter-8-b0020",
         "chapter-8-b0096",
-        "chapter-10-b0004",
         "chapter-10-b0009",
         "chapter-10-b0017",
         "chapter-10-b0018",
         "chapter-10-b0020",
-        "chapter-10-b0021",
         "chapter-10-b0095"
       ]
     }
+  },
+  "independentAudit": {
+    "date": "2026-12-12",
+    "status": "decisions_recorded_for_all_entries",
+    "items": 22,
+    "completeItemsPassed": 16,
+    "annotatedItemsReviewed": 6,
+    "remainingPartialBlocks": [
+      "chapter-1-b0085",
+      "chapter-2-b0004",
+      "chapter-2-b0005",
+      "chapter-2-b0009",
+      "chapter-6-b0007",
+      "chapter-7-b0020",
+      "chapter-7-b0036",
+      "chapter-8-b0020",
+      "chapter-8-b0096",
+      "chapter-10-b0009",
+      "chapter-10-b0017",
+      "chapter-10-b0018",
+      "chapter-10-b0020",
+      "chapter-10-b0095"
+    ],
+    "evidencePath": "/my-book/never-split-the-difference/proofreading/99-independent-review.json",
+    "evidenceSha256": "4c2c12e2bacf3b03af11f3a1343a1bc9d5d495db65ac612a1c05cd0c0717ead8",
+    "fullBookCompleteTranslationApproved": false,
+    "sitePublished": false
   }
 }
