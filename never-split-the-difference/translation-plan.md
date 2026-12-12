@@ -23,7 +23,7 @@
 | 13 | `chapter-10` | 寻找黑天鹅 | `text/part0012.html` | 9848 | 普通块已自检，7处带提示概述 |
 | 14 | `acknowledgments` | 致谢 | `text/part0013.html` | 892 | 未开始 |
 | 15 | `appendix` | 制作一页纸谈判准备表 | `text/part0014.html` | 2089 | 独审通过，私人审定稿 |
-| 16 | `notes` | 原书尾注 | `text/part0015.html` | 620 | 未开始 |
+| 16 | `notes` | 原书尾注 | `text/part0015.html` | 620 | 独审通过，私人审定稿 |
 | 17 | `index` | 索引 | `text/part0016.html` | 3786 | 未开始 |
 | 18 | `about-the-authors` | 关于作者 | `text/part0017.html` | 157 | 未开始 |
 | 19 | `publisher-ad` | 出版方推广页 | `text/part0018.html` | 0 | 未开始 |
@@ -294,3 +294,5 @@ G0：核对实际源件、结构、每章源块与尾注归属；先完成书前
 - 2026-12-12 chapter-10，普通块已自检，7处带提示概述。定向复核记录见 [`chapter-10`](proofreading/chapter-10.md)。
 
 - 2026-12-12 appendix，独审通过，私人审定稿。定向复核记录见 [`appendix`](proofreading/appendix.md)。
+
+- 2026-12-12 notes，独审通过，私人审定稿。定向复核记录见 [`notes`](proofreading/notes.md)。
