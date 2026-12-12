@@ -17,15 +17,43 @@
 - [ ] 逐一查看 10 个图像引用，核对实际内容、图中文字、图题、署名和与正文的关系；如不能公开复制则私人保存并记录权限。
 - [ ] 核对本篇 16 个集中尾注引用的正文 ID、Notes 目标、返回位置与内容，保持作者原注身份。
 
-## G1 初稿及译者自检
+## G1 逐单元翻译与合稿
 
+- [ ] T00 翻译章题、副标题、题记及首个小节前的内容。
+- [ ] T01 `h2` Social Proof
+- [ ] T02 `h3` People Power
+- [ ] T03 `h3` After the Deluge
+- [ ] T04 `h2` Optimizers
+- [ ] T05 `h3` Uncertainty: In Its Throes, Conformity Grows
+- [ ] T06 `h3` A Scientific Summary
+- [ ] T07 `h3` Devictimizing Yourself
+- [ ] T08 `h3` The Many: The More We See, the More There Will Be
+- [ ] T09 `h3` Why Does “The Many” Work So Well?
+- [ ] T10 `h4` VALIDITY
+- [ ] T11 `h4` FEASIBILITY
+- [ ] T12 `h4` SOCIAL ACCEPTANCE
+- [ ] T13 `h3` Similarity: Peer-suasion
+- [ ] T14 `h3` Monkey See, Monkey Do . . . Monkey Die
+- [ ] T15 `h3` Monkey Island
+- [ ] T16 `h2` The Big Mistake
+- [ ] T17 `h3` A Social-Proof Shortcut (to the Future)
+- [ ] T18 `h2` Defense
+- [ ] T19 `h3` Sabotage
+- [ ] T20 `h3` Looking Up
+- [ ] T21 `h2` SUMMARY
+
+- [ ] 随本篇翻译原注及续段，保留注号和引用 ID，供全书复用。
 - [ ] 完成全部自然单元，逐块保留事实、语气、条件、数字和论证边界，合稿防漏重；保存私人 drafts/chapter-4.json。
+- [ ] 按[通用准则](../../TRANSLATION_STANDARDS.md)核对任务与来源 ID，记录应译、已译、遗漏、重复及无来源译文数量。
+
+## G2 三遍自检与独立审校
+
 - [ ] 第 1 遍：逐块英中对照核实原意、完整性、否定、限定、逻辑、研究证据与数字。
 - [ ] 第 2 遍：完整中文独立通读，调整表达并回查对应英文。
 - [ ] 第 3 遍：用最终自检稿复核关键改写、图文及尾注。
 - [ ] 核对实际图片/表格/原注/译注/练习/引用和其他材料（无则记依据）；保存真实源文与草稿哈希、三遍覆盖范围及未决问题到 proofreading/chapter-4.md。
 
-## G2 强制独立审校
+### 独立审校
 
 - [ ] 另一审校者/独立代理全篇逐块英中核对，记录身份、覆盖范围、真实哈希及问题依据。
 - [ ] 译者完成重要问题修订，独审者复核受影响内容，记录最终哈希及明确通过结论。
@@ -40,6 +68,7 @@
 
 ## 实际记录
 
+- 应译 / 已译 / 遗漏 / 重复 / 无来源译文：未统计。
 - 源块/图表/尾注核验：未执行。
 - 译者三遍自检：未执行。
 - 独立审校：无。

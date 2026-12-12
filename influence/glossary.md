@@ -20,7 +20,7 @@
 | psychological reactance | 心理逆反 | 不泛化为所有反对行为 |
 | commitment | 承诺 | 区分公开、书面、主动及自愿承诺 |
 | consistency | 一致性 | 不等于观点正确 |
-| unity | 联盟（共同身份） | 强调共享身份与归属；暂定，需第 8 章确认 |
+| unity | 共同身份认同（暂定） | 突出归属感，避免误读为利益联盟。第 8 章独审时结合语境定稿 |
 | automaticity | 自动化反应 | 区分自动化决策和有意识判断 |
 | shortcut | 捷径 | 在心理决策语境可用判断捷径 |
 | perceptual contrast | 知觉对比 | 与实验中的具体比较条件对应 |

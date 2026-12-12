@@ -1,7 +1,7 @@
 # about-the-publisher｜出版社信息（About the Publisher）
 
 - 状态：未开始
-- 来源：`OEBPS/text/9780062937674_About_the_Publisher.xhtml#atp`（spine 第 25 项），SHA-256 `05e73e71490f4fa8d2297f81f8326f4938a14661bcd98683c935e51d614bbc45`。
+- 来源：`OEBPS/text/About_the_Publisher.xhtml#atp`（spine 第 25 项），SHA-256 `05e73e71490f4fa8d2297f81f8326f4938a14661bcd98683c935e51d614bbc45`。
 - 约词数：111（不含图中字符）；图像引用：0；正文集中尾注引用：0。
 - 上一项：[copyright](./copyright.md)；下一项：无。
 - 目标：私人 `sources/about-the-publisher.json`、`drafts/about-the-publisher.json`、独审通过后 `translations/about-the-publisher.json`；审校记录 `proofreading/about-the-publisher.md`；获授权后才可生成正式阅读页面。
@@ -17,15 +17,19 @@
 - [ ] 确认实际图文/方框/资源引用，若确无相关项目记录核验依据。
 - [ ] 核对本篇原有链接、引用与注释，确认有无、归属及保留方式。
 
-## G1 初稿及译者自检
+## G1 逐单元翻译与合稿
 
 - [ ] 完成全部自然单元，逐块保留事实、语气、条件、数字和论证边界，合稿防漏重；保存私人 drafts/about-the-publisher.json。
+- [ ] 按[通用准则](../../TRANSLATION_STANDARDS.md)核对任务与来源 ID，记录应译、已译、遗漏、重复及无来源译文数量。
+
+## G2 三遍自检与独立审校
+
 - [ ] 第 1 遍：逐块英中对照核实原意、完整性、否定、限定、逻辑、研究证据与数字。
 - [ ] 第 2 遍：完整中文独立通读，调整表达并回查对应英文。
 - [ ] 第 3 遍：用最终自检稿复核关键改写、图文及尾注。
 - [ ] 核对实际图片/表格/原注/译注/练习/引用和其他材料（无则记依据）；保存真实源文与草稿哈希、三遍覆盖范围及未决问题到 proofreading/about-the-publisher.md。
 
-## G2 强制独立审校
+### 独立审校
 
 - [ ] 另一审校者/独立代理全篇逐块英中核对，记录身份、覆盖范围、真实哈希及问题依据。
 - [ ] 译者完成重要问题修订，独审者复核受影响内容，记录最终哈希及明确通过结论。
@@ -40,6 +44,7 @@
 
 ## 实际记录
 
+- 应译 / 已译 / 遗漏 / 重复 / 无来源译文：未统计。
 - 源块/图表/尾注核验：未执行。
 - 译者三遍自检：未执行。
 - 独立审校：无。

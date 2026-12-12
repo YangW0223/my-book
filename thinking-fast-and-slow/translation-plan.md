@@ -4,7 +4,7 @@
 
 本计划基于 **2026-12-12 用户上传 EPUB**，而非通行译本或网络目录。书名、作者、出版方、标识和版权见 [原文说明](./original/README.md)，SHA-256 为 `42b95962005cffe54197bc782d75ab5c75e58df8a2edbfc26ccbaad86c927bd3`。原件已上传私人文件库 `/my-book/thinking-fast-and-slow/original/Thinking-Fast-and-Slow-English.epub`。公开仓库未上传二进制；原文全文与未授权的译文留在受限工作区，公开发布前核实权限。
 
-已完成 ZIP 完整性校验、OPF manifest 的 103 个资源路径检查、70 项 spine 阅读顺序检查、NCX 与 XHTML 小节线索及图表元素计数提取。未做逐段人工核查、图像视觉核查和实际尾注定位，以上不得作为 G0 全部通过。OPF 日期 2017-02-02 是元数据日期，版次未独立核实。
+已完成 ZIP 完整性校验、OPF manifest 的 103 个资源路径检查、70 项 spine 阅读顺序检查、NCX、nav.xhtml 及 XHTML 小节线索及图表元素计数提取。未做逐段人工核查、图像视觉核查和实际尾注定位，以上不得作为 G0 全部通过。OPF 日期 2017-02-02 是元数据日期，版次未独立核实。
 
 ## 2. 全书拆分
 
@@ -13,7 +13,7 @@
 | 顺序 | 类型 | 篇章 / 工作标题 | 原文文件（OEBPS/） | 估计词数 | TODO | 状态 |
 | ---: | --- | --- | --- | ---: | --- | --- |
 | 1 | front_matter | 封面、扉页、版权信息与献词 | 9781429969352_cov.xhtml、9781429969352_tp01.xhtml、notice.xhtml、9781429969352_ded01.xhtml、9781429969352_cop01.xhtml | 278 | [front-matter](./todo/front-matter.md) | 未开始 |
-| 2 | table_of_contents | 原书目录与简要导航 | mini_toc.xhtml、9781429969352_con01.xhtml、toc.ncx | 264 | [table-of-contents](./todo/table-of-contents.md) | 未开始 |
+| 2 | table_of_contents | 原书目录与简要导航 | mini_toc.xhtml、9781429969352_con01.xhtml、toc.ncx、nav.xhtml | 264 | [table-of-contents](./todo/table-of-contents.md) | 未开始 |
 | 3 | introduction | 导言 | 9781429969352_dm01.xhtml | 5286 | [introduction](./todo/introduction.md) | 未开始 |
 | 4 | part_divider | 第1部分 · 两个系统 | 9781429969352_pt01.xhtml | 4 | [part-1](./todo/part-1.md) | 未开始 |
 | 5 | chapter | 第 1 章 · 故事的主角 | 9781429969352_ch01.xhtml | 4201 | [chapter-1](./todo/chapter-1.md) | 未开始 |
@@ -76,14 +76,20 @@
 - G2：根 TRANSLATION_STANDARDS.md 的三遍自检与不同审校者全篇独立审校均完成，记录原文、稿件及最终 SHA、逐块覆盖范围、问题闭环和明确通过结论于 proofreading/<id>.md，才允许晋级 translations/<id>.json。
 - G3：整篇通过语义审校且许可已核验，按原章构建正式阅读页，保留图表、注释、稳定锚点与实际目录关系。
 - G4：依根规范验证全站构建、检查和适用 Node 测试；不以技术验证代替语义验收。
-- G5：一篇一提交，核对实际远端 SHA 和文件；若只归档私人草稿，则如实记录私人状态，未正式发布不能标记 G5 发布完成。并行时先同步 main，不改其他书正文与生成物。
+- G5：逐篇交付，可按阶段提交，核对实际远端 SHA 和文件；若只归档私人草稿，则如实记录私人状态，未正式发布不能标记 G5 发布完成。并行时先同步 main，不改其他书正文与生成物。
 - 现阶段无发布章节，无须生成空 HTML，书架为 preparing。正式发布前核实构建器对五部分、附录、注释与索引的分类能力。
 
 ## 4. 特殊检查
 - 通用质量标准只维护在根 TRANSLATION_STANDARDS.md；本书特殊风险见 [AGENTS.md](./AGENTS.md)，译名前核对 [glossary.md](./glossary.md)。
-- 第 5/9 章、附录 A/B 有独立脚注；集中尾注按 40 个分组核验且与逐篇关联，最后执行一次全书完整性检查，避免二次翻译造成重复。第 29 章图片元素包括潜在内联符号，逐一检查实际用途；不能将图片元素数当图数。
+- 第 5/9 章、附录 A/B 有独立脚注；集中尾注按 40 个分组核验且与逐篇关联，最后执行一次全书完整性检查，避免二次翻译造成重复。第 29 章按 6 个内联箭头位置核对 12 个兼容图片元素，另查两幅图。
 - 索引保留原书定位与交叉引用，术语稳定后再处理。出版社信息与营销链接按实际收录范围保存，不将外链内容补写为书中内容。
 
 ## 5. 开工与恢复
 
 按根 AGENTS.md → 根 TRANSLATION_PLAN.md → 根 TRANSLATION_STANDARDS.md → 本书 AGENTS.md → 本计划 → todo/README.md → 当前任务 → 实际 EPUB 与远端分支。先从 front-matter、table-of-contents、introduction 开始，按原书次序推进；每次实际完成并核验后才勾选。当前正文 **0/38**，所有 TODO 未开始；私人原件归档已完成。
+
+## 覆盖核验与收尾
+
+按[统一准则](../TRANSLATION_STANDARDS.md)核对 G1 来源块覆盖，G2 记录三遍自检、独审、问题等级、修订与复核结果。每篇可分阶段提交。私人稿件与审校证据留在受限位置，仅提交允许公开的内容。未获公开许可时如实登记私人进度，公开发布保持受阻。
+
+全部 55 项内容完成后执行[全书最终验收](./todo/99-final-review.md)。跨章检查发现实质性问题时重新打开受影响任务，修订并独立复核。

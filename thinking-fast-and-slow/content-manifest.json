@@ -29,7 +29,8 @@
       "verifiedSizeBytes": 4038963
     },
     "repositoryBinaryStatus": "not_uploaded_public_repository",
-    "publicDistributionPermission": "not_verified"
+    "publicDistributionPermission": "not_verified",
+    "nav": "OEBPS/nav.xhtml"
   },
   "statistics": {
     "chapterCount": 38,
@@ -73,20 +74,22 @@
       "sourceFiles": [
         "OEBPS/mini_toc.xhtml",
         "OEBPS/9781429969352_con01.xhtml",
-        "OEBPS/toc.ncx"
+        "OEBPS/toc.ncx",
+        "OEBPS/nav.xhtml"
       ],
       "estimatedEnglishWords": 264,
       "imageElements": 2,
       "tableElements": 0,
       "sections": [
         "短目录与跳转关系",
-        "完整目录与 NCX/spine 交叉核对"
+        "完整目录与 NCX、nav.xhtml、spine 交叉核对"
       ],
       "status": "not_started",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "nonSpineResources": [
-        "OEBPS/toc.ncx"
+        "OEBPS/toc.ncx",
+        "OEBPS/nav.xhtml"
       ]
     },
     {
@@ -585,7 +588,7 @@
     {
       "id": "chapter-15",
       "kind": "chapter",
-      "title": "Linda: Less is More",
+      "title": "Linda: Less Is More",
       "titleZhWorking": "琳达：少即是多",
       "sourceFiles": [
         "OEBPS/9781429969352_ch15.xhtml"
@@ -781,7 +784,7 @@
     {
       "id": "chapter-21",
       "kind": "chapter",
-      "title": "Intuitions Vs. Formulas",
+      "title": "Intuitions vs. Formulas",
       "titleZhWorking": "直觉与公式",
       "sourceFiles": [
         "OEBPS/9781429969352_ch21.xhtml"
@@ -803,7 +806,7 @@
       "anchor": "#ch21",
       "endnotes": {
         "file": "OEBPS/9781429969352_not01.xhtml",
-        "group": "21: Intuitions Vs. Formulas"
+        "group": "21: Intuitions vs. Formulas"
       },
       "footnotes": []
     },
@@ -1491,7 +1494,7 @@
         "18: Taming Intuitive Predictions",
         "19: The Illusion of Understanding",
         "20: The Illusion of Validity",
-        "21: Intuitions Vs. Formulas",
+        "21: Intuitions vs. Formulas",
         "22: Expert Intuition: When Can We Trust It?",
         "23: The Outside View",
         "24: The Engine of Capitalism",

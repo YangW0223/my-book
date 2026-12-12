@@ -26,5 +26,6 @@
     "verifiedSizeBytes": 4038963
   },
   "repositoryBinaryStatus": "not_uploaded_public_repository",
-  "publicDistributionPermission": "not_verified"
+  "publicDistributionPermission": "not_verified",
+  "nav": "OEBPS/nav.xhtml"
 }

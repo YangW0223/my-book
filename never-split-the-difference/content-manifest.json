@@ -93,7 +93,7 @@
       "estimatedEnglishWords": 438,
       "workUnits": [
         "原目录",
-        "电子书Guide"
+        "电子书导航 Guide"
       ],
       "risk": "区分原书目录与电子阅读器导航；不得伪造页码",
       "sourcePath": "sources/table-of-contents.json",
@@ -127,8 +127,8 @@
       "chapterNumber": 1,
       "headingAnchor": "_idParaDest-4",
       "supElementCount": 4,
-      "notesGroupPresent": false,
-      "notesResource": null,
+      "notesGroupPresent": true,
+      "notesResource": "text/part0015.html",
       "bodyImageCount": 0,
       "publicationTarget": "chapter-1.html",
       "sourcePath": "sources/chapter-1.json",
@@ -137,7 +137,8 @@
       "proofreadingPath": "proofreading/chapter-1.md",
       "todoPath": "todo/chapter-1.md",
       "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started"
+      "independentReviewStatus": "not_started",
+      "noteCount": 4
     },
     {
       "id": "chapter-2",
@@ -173,7 +174,8 @@
       "proofreadingPath": "proofreading/chapter-2.md",
       "todoPath": "todo/chapter-2.md",
       "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started"
+      "independentReviewStatus": "not_started",
+      "noteCount": 1
     },
     {
       "id": "chapter-3",
@@ -209,7 +211,8 @@
       "proofreadingPath": "proofreading/chapter-3.md",
       "todoPath": "todo/chapter-3.md",
       "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started"
+      "independentReviewStatus": "not_started",
+      "noteCount": 2
     },
     {
       "id": "chapter-4",
@@ -223,9 +226,9 @@
       "estimatedEnglishWords": 6484,
       "workUnits": [
         "开篇",
-        "从不开始谈判",
+        "谈判从“不”开始",
         "在对方的世界里说服",
-        "不的保护作用",
+        "说“不”的保护作用",
         "邮件技巧",
         "要点总结"
       ],
@@ -243,13 +246,14 @@
       "proofreadingPath": "proofreading/chapter-4.md",
       "todoPath": "todo/chapter-4.md",
       "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started"
+      "independentReviewStatus": "not_started",
+      "noteCount": 1
     },
     {
       "id": "chapter-5",
       "kind": "chapter",
       "title": "TRIGGER THE TWO WORDS THAT IMMEDIATELY TRANSFORM ANY NEGOTIATION",
-      "titleZhWorking": "说出改变谈判的两个词",
+      "titleZhWorking": "让对方说出改变谈判的两个词",
       "status": "not_started",
       "epubResources": [
         "text/part0007.html"
@@ -258,8 +262,8 @@
       "workUnits": [
         "开篇",
         "促成领悟",
-        "用总结引出没错",
-        "区别没错与你说得对",
+        "用总结引出“没错”",
+        "区分“没错”和“你说得对”",
         "销售案例",
         "职业案例",
         "要点总结"
@@ -278,7 +282,8 @@
       "proofreadingPath": "proofreading/chapter-5.md",
       "todoPath": "todo/chapter-5.md",
       "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started"
+      "independentReviewStatus": "not_started",
+      "noteCount": 0
     },
     {
       "id": "chapter-6",
@@ -315,13 +320,14 @@
       "proofreadingPath": "proofreading/chapter-6.md",
       "todoPath": "todo/chapter-6.md",
       "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started"
+      "independentReviewStatus": "not_started",
+      "noteCount": 4
     },
     {
       "id": "chapter-7",
       "kind": "chapter",
       "title": "CREATE THE ILLUSION OF CONTROL",
-      "titleZhWorking": "营造掌控感",
+      "titleZhWorking": "让对方以为自己掌控着局面",
       "status": "not_started",
       "epubResources": [
         "text/part0009.html"
@@ -351,7 +357,8 @@
       "proofreadingPath": "proofreading/chapter-7.md",
       "todoPath": "todo/chapter-7.md",
       "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started"
+      "independentReviewStatus": "not_started",
+      "noteCount": 2
     },
     {
       "id": "chapter-8",
@@ -365,7 +372,7 @@
       "estimatedEnglishWords": 7868,
       "workUnits": [
         "开篇",
-        "是与如何",
+        "没有“怎么做”，答应也没用",
         "桌后利益相关者",
         "识别谎言等情境",
         "7-38-55规则",
@@ -390,7 +397,8 @@
       "proofreadingPath": "proofreading/chapter-8.md",
       "todoPath": "todo/chapter-8.md",
       "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started"
+      "independentReviewStatus": "not_started",
+      "noteCount": 2
     },
     {
       "id": "chapter-9",
@@ -425,7 +433,8 @@
       "proofreadingPath": "proofreading/chapter-9.md",
       "todoPath": "todo/chapter-9.md",
       "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started"
+      "independentReviewStatus": "not_started",
+      "noteCount": 3
     },
     {
       "id": "chapter-10",
@@ -468,7 +477,8 @@
       "proofreadingPath": "proofreading/chapter-10.md",
       "todoPath": "todo/chapter-10.md",
       "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started"
+      "independentReviewStatus": "not_started",
+      "noteCount": 4
     },
     {
       "id": "acknowledgments",
@@ -531,6 +541,7 @@
       "estimatedEnglishWords": 620,
       "workUnits": [
         "电子版页码说明",
+        "第1章尾注",
         "第2章尾注",
         "第3章尾注",
         "第4章尾注",
@@ -540,14 +551,52 @@
         "第9章尾注",
         "第10章尾注"
       ],
-      "risk": "24个 notes 类段落、8个分组标题；逐条确认正文定位；不把上标数量直接当尾注条数",
+      "risk": "9 个分组标题、23 条编号尾注；逐条确认正文定位；不把上标数量直接当尾注条数",
       "sourcePath": "sources/notes.json",
       "draftPath": "drafts/notes.json",
       "translationPath": "translations/notes.json",
       "proofreadingPath": "proofreading/notes.md",
       "todoPath": "todo/notes.md",
       "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started"
+      "independentReviewStatus": "not_started",
+      "noteGroups": [
+        {
+          "chapter": 1,
+          "noteCount": 4
+        },
+        {
+          "chapter": 2,
+          "noteCount": 1
+        },
+        {
+          "chapter": 3,
+          "noteCount": 2
+        },
+        {
+          "chapter": 4,
+          "noteCount": 1
+        },
+        {
+          "chapter": 6,
+          "noteCount": 4
+        },
+        {
+          "chapter": 7,
+          "noteCount": 2
+        },
+        {
+          "chapter": 8,
+          "noteCount": 2
+        },
+        {
+          "chapter": 9,
+          "noteCount": 3
+        },
+        {
+          "chapter": 10,
+          "noteCount": 4
+        }
+      ]
     },
     {
       "id": "index",
