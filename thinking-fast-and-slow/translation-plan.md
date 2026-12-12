@@ -49,7 +49,7 @@
 | 35 | chapter | 第 28 章 · 坏事 | 9781429969352_ch28.xhtml | 3793 | [chapter-28](./todo/chapter-28.md) | 私人草稿已保存，待自检 |
 | 36 | chapter | 第 29 章 · 四重模式 | 9781429969352_ch29.xhtml | 4545 | [chapter-29](./todo/chapter-29.md) | 私人草稿已保存，待自检 |
 | 37 | chapter | 第 30 章 · 罕见事件 | 9781429969352_ch30.xhtml | 4720 | [chapter-30](./todo/chapter-30.md) | 私人草稿已保存，待自检 |
-| 38 | chapter | 第 31 章 · 风险策略 | 9781429969352_ch31.xhtml | 2798 | [chapter-31](./todo/chapter-31.md) | 未开始 |
+| 38 | chapter | 第 31 章 · 风险策略 | 9781429969352_ch31.xhtml | 2798 | [chapter-31](./todo/chapter-31.md) | 私人草稿已保存，待自检 |
 | 39 | chapter | 第 32 章 · 心理记账 | 9781429969352_ch32.xhtml | 4458 | [chapter-32](./todo/chapter-32.md) | 未开始 |
 | 40 | chapter | 第 33 章 · 偏好反转 | 9781429969352_ch33.xhtml | 3579 | [chapter-33](./todo/chapter-33.md) | 未开始 |
 | 41 | chapter | 第 34 章 · 框架与现实 | 9781429969352_ch34.xhtml | 4569 | [chapter-34](./todo/chapter-34.md) | 未开始 |
@@ -167,3 +167,5 @@
 - 2026-12-12：chapter-29 初稿 80 块已存私人工作区（无独立审校）；源稿 SHA 与路径详见 content-manifest.json。
 
 - 2026-12-12：chapter-30 初稿 84 块已存私人工作区（无独立审校）；源稿 SHA 与路径详见 content-manifest.json。
+
+- 2026-12-12：chapter-31 初稿 50 块已存私人工作区（无独立审校）；表格图像文字已目视对照并转录，源稿 SHA 与路径详见 content-manifest.json。

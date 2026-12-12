@@ -36,7 +36,7 @@
     "chapterCount": 38,
     "partCount": 5,
     "trackedUnits": 55,
-    "draftCount": 37,
+    "draftCount": 38,
     "independentReviewedCount": 0,
     "publishedCount": 0,
     "spineCoverage": 70
@@ -1926,7 +1926,7 @@
         "Risk Policies",
         "Speaking of Risk Policies"
       ],
-      "status": "not_started",
+      "status": "draft",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "number": 31,
@@ -1936,7 +1936,29 @@
         "file": "OEBPS/9781429969352_not01.xhtml",
         "group": "31: Risk Policies"
       },
-      "footnotes": []
+      "footnotes": [],
+      "sourceBlockCount": 50,
+      "translatedBlockCount": 50,
+      "coverage": {
+        "expected": 50,
+        "translated": 50,
+        "missing": 0,
+        "duplicate": 0,
+        "withoutSource": 0
+      },
+      "sourceArchive": {
+        "location": "/my-book/thinking-fast-and-slow/sources/chapter-31.json",
+        "sha256": "b7130af4f77b27d91f10e3d80c58d42a33c486ee6349bb030da98427d2bff581",
+        "sizeBytes": 53003
+      },
+      "draftArchive": {
+        "location": "/my-book/thinking-fast-and-slow/drafts/chapter-31.json",
+        "sha256": "27fc11aa1e800c16668f52ee5d3f600bd7793970a3796b3dda8ad7ef34d2e80c",
+        "sizeBytes": 21548
+      },
+      "storage": "private_library",
+      "sourceAuditNotes": "正文48块、集中尾注2块，已对齐所有来源ID并按序翻译。第27块含图片ta03.jpg，目视检查6行抛硬币方案、概率和期望值，并在对应中文稿中转录为中文表格。原尾注短语“inferior option BC”与正文“BC优于AD”疑似不一致，待独审复核。数据、术语与逻辑尚未经过三遍自检和独立审校。",
+      "proofreadingPath": "proofreading/chapter-31.md"
     },
     {
       "id": "chapter-32",
