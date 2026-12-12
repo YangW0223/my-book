@@ -2630,10 +2630,10 @@
       "imageReferences": 1,
       "noteReferences": 0,
       "plannedUnits": "未在 NCX 主目录列出；图像 bookperk-boba-V1.jpg，按实际图文和链接记录，不作为正文或自行补写",
-      "status": "draft",
-      "sourceAuditStatus": "source_blocks_registered_images_viewed",
-      "translatorSelfReviewStatus": "completed_pending_independent_review",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "sourceAuditStatus": "source_rechecked_g1_complete",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "passed",
       "sourcePath": "sources/bookperk-ad.json",
       "draftPath": "drafts/bookperk-ad.json",
       "translationPath": "translations/bookperk-ad.json",
@@ -2662,11 +2662,10 @@
       },
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/bookperk-ad.md",
-        "status": "translator_self_review_completed",
-        "sha256": "f2b35ab5adb08790fa0151d774e0e503873acb2f27b21d4de99a991d8c40f7b0"
+        "status": "passed",
+        "sha256": "db790977476110f4689654305de3b46a962e6b8e5b077eeb008468f86330d54c"
       },
       "pendingItems": [
-        "独立审校待执行。",
         "公开传播许可待核验。"
       ],
       "initialReview": {
@@ -2682,6 +2681,25 @@
         "noteTargets": 0,
         "independentReviewStatus": "not_started",
         "nextUnit": "copyright"
+      },
+      "independentReview": {
+        "date": "2026-12-12",
+        "reviewer": "unity_g2",
+        "reviewedBlocks": 1,
+        "receivedDraftSha256": "cb93d75a7602e72ec62fb843188102e965e571696de1c059740023b37f7206ed",
+        "recheckedDraftSha256": "cb93d75a7602e72ec62fb843188102e965e571696de1c059740023b37f7206ed",
+        "sourceSha256": "eebdba19109869213888647b1c01ebe7f91c7588accf31324f0a0f2c5c889696",
+        "changedBlocks": 0,
+        "editsByLevel": {},
+        "resolvedIds": [],
+        "openIds": [],
+        "proofreadingSha256": "db790977476110f4689654305de3b46a962e6b8e5b077eeb008468f86330d54c",
+        "decision": "passed"
+      },
+      "translationArchive": {
+        "status": "verified_private",
+        "location": "/my-book/influence/translations/bookperk-ad.json",
+        "sha256": "c3d2ef3ba051dd91f33af0f3986b99c16e3d2b373a79c2a53dfc15ce4fddf5d8"
       }
     },
     {
@@ -2820,13 +2838,13 @@
   "progress": {
     "totalSpineEntries": 25,
     "bodyChapters": 9,
-    "draftCount": 3,
-    "independentReviewPassedCount": 21,
+    "draftCount": 2,
+    "independentReviewPassedCount": 22,
     "publishedChapterCount": 0,
     "status": "preparing",
     "partialDraftCount": 1,
     "translatorSelfReviewCompletedCount": 24,
-    "currentTask": "independent-review:bookperk-ad",
+    "currentTask": "independent-review:copyright",
     "accessibleScopeReviewCompletedButG1BlockedCount": 1,
     "translatorSelfReviewCoverageCount": 25,
     "initialReviewCoverageStatus": "complete_with_open_items",
@@ -2841,9 +2859,9 @@
       "reconciledAuthorNoteParagraphs": 176,
       "reviewedChapterImageOccurrences": 58
     },
-    "independentReviewCoverageCount": 22,
+    "independentReviewCoverageCount": 23,
     "independentReviewOpenCount": 1,
-    "privateTranslationCount": 21,
+    "privateTranslationCount": 22,
     "pendingMappings": 2
   }
 }
