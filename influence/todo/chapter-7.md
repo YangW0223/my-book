@@ -1,11 +1,11 @@
-# chapter-7｜承诺与一致：思维的执念（Commitment and Consistency: Hobgoblins of the Mind）
+# chapter-7｜承诺与一致：思维中的执念（Commitment and Consistency: Hobgoblins of the Mind）
 
-- 状态：307/325 可完整初审，18 项 G1 遗留。
+- 状态：独审通过，已存私人审定稿。
 - 来源：`OEBPS/text/9780062937674_Chapter_7.xhtml#ch7`（spine 第 13 项），SHA-256 `05e73e71490f4fa8d2297f81f8326f4938a14661bcd98683c935e51d614bbc45`。
 - 约词数：23829（不含图中字符）；图像引用：6；正文集中尾注引用：12。
 - 上一项：[chapter-6](./chapter-6.md)；下一项：[chapter-8](./chapter-8.md)。
 - 目标：私人 `sources/chapter-7.json`、`drafts/chapter-7.json`、独审通过后 `translations/chapter-7.json`；审校记录 `proofreading/chapter-7.md`；获授权后才可生成正式阅读页面。
-- 阻塞：18 项遗留按源块登记，独立审校待执行，公开传播许可待核验。
+- 阻塞：公开传播许可待核验。
 
 ## G0 来源与拆分
 
@@ -25,13 +25,13 @@
 - [x] T03 `h3` The Foolish Fortress
 - [x] T04 `h3` Seek and Hide
 - [x] T05 `h2` Commitment Is the Key
-- [ ] T06 `h3` Imprisonments, Self-Imposed（25/27 块完整，余项待核）
+- [x] T06 `h3` Imprisonments, Self-Imposed
 - [x] T07 `h2` Hearts and Minds
-- [ ] T08 `h3` The Magic Act（26/29 块完整，余项待核）
+- [x] T08 `h3` The Magic Act
 - [x] T09 `h3` The Public Eye
-- [ ] T10 `h3` The Effort Extra（20/29 块完整，余项待核）
-- [ ] T11 `h3` The Inner Choice（15/16 块完整，余项待核）
-- [ ] T12 `h3` Growing Legs to Stand On（9/12 块完整，余项待核）
+- [x] T10 `h3` The Effort Extra
+- [x] T11 `h3` The Inner Choice
+- [x] T12 `h3` Growing Legs to Stand On
 - [x] T13 `h3` Standing Up for the Public Good
 - [x] T14 `h3` Cueing Consistency: Reminders as Regenerators
 - [x] T15 `h2` Defense
@@ -42,22 +42,22 @@
 - [x] T20 `h4` INDIVIDUALISM
 - [x] T21 `h2` SUMMARY
 
-- [ ] 随本篇翻译原注及续段，保留注号和引用 ID，供全书复用。（17/17有译稿，16/17完整初译，1段概括。）
-- [ ] 完成全部自然单元，逐块保留事实、语气、条件、数字和论证边界，合稿防漏重；保存私人 drafts/chapter-7.json。（整章自检稿已存，18 块待核。）
+- [x] 随本篇翻译原注及续段，保留注号和引用 ID，供全书复用。
+- [x] 完成全部自然单元，逐块保留事实、语气、条件、数字和论证边界，合稿防漏重；保存私人 drafts/chapter-7.json。
 - [x] 按[通用准则](../../TRANSLATION_STANDARDS.md)核对任务与来源 ID，记录应译、已译、遗漏、重复及无来源译文数量。
 
 ## G2 三遍自检与独立审校
 
-- [ ] 第 1 遍：逐块英中对照核实原意、完整性、否定、限定、逻辑、研究证据与数字。
-- [ ] 第 2 遍：完整中文独立通读，调整表达并回查对应英文。
-- [ ] 第 3 遍：用最终自检稿复核关键改写、图文及尾注。
-- [ ] 核对实际图片/表格/原注/译注/练习/引用和其他材料（无则记依据）；保存真实源文与草稿哈希、三遍覆盖范围及未决问题到 proofreading/chapter-7.md。
+- [x] 第 1 遍：逐块英中对照核实原意、完整性、否定、限定、逻辑、研究证据与数字。
+- [x] 第 2 遍：完整中文独立通读，调整表达并回查对应英文。
+- [x] 第 3 遍：用最终自检稿复核关键改写、图文及尾注。
+- [x] 核对实际图片/表格/原注/译注/练习/引用和其他材料（无则记依据）；保存真实源文与草稿哈希、三遍覆盖范围及未决问题到 proofreading/chapter-7.md。
 
 ### 独立审校
 
-- [ ] 另一审校者/独立代理全篇逐块英中核对，记录身份、覆盖范围、真实哈希及问题依据。
-- [ ] 译者完成重要问题修订，独审者复核受影响内容，记录最终哈希及明确通过结论。
-- [ ] 独审通过才晋级私人 translations/chapter-7.json，同步 TODO、清单与审校证据。无独审不得晋级。
+- [x] 另一审校者/独立代理全篇逐块英中核对，记录身份、覆盖范围、真实哈希及问题依据。
+- [x] 译者完成重要问题修订，独审者复核受影响内容，记录最终哈希及明确通过结论。
+- [x] 独审通过才晋级私人 translations/chapter-7.json，同步 TODO、清单与审校证据。无独审不得晋级。
 
 ## G3–G5 发布与验证
 
@@ -106,3 +106,7 @@
 - [x] 对全章 325 块逐项审读，为其中 307 块完成三遍自检；对余下 18 块记录疑点或概括边界。
 - [x] 保存自检稿和完整审校记录，并回读核验 SHA-256。
 - [ ] 复核遗留：chapter-7-079, chapter-7-094, chapter-7-111, chapter-7-119, chapter-7-image-04, chapter-7-162, chapter-7-163, chapter-7-166, chapter-7-167, chapter-7-168, chapter-7-169, chapter-7-170, chapter-7-171, chapter-7-184, chapter-7-201, chapter-7-207, chapter-7-208, chapter-7-209。
+
+## 2026-12-12 独审结果
+
+逐块对照 325/325，完整处理 325，待核 0。缺失映射、重复及无来源译文均为 0。独审通过，已存私人审定稿。参见[审校人与版本证据](../proofreading/chapter-7.md)。

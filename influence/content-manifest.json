@@ -1537,7 +1537,7 @@
       "id": "chapter-7",
       "kind": "chapter",
       "title": "Commitment and Consistency: Hobgoblins of the Mind",
-      "titleZhWorking": "承诺与一致：思维的执念",
+      "titleZhWorking": "承诺与一致：思维中的执念",
       "spineOrder": 13,
       "epubPath": "OEBPS/text/9780062937674_Chapter_7.xhtml",
       "anchor": "ch7",
@@ -1545,10 +1545,10 @@
       "imageReferences": 6,
       "noteReferences": 12,
       "plannedUnits": "章首引入；Streaming Along；Commitment Is the Key；Hearts and Minds（各 h3 分块）；Defense（体感、内心、易感条件分块）；SUMMARY",
-      "status": "partial_draft",
-      "sourceAuditStatus": "source_blocks_registered_all_6_images_viewed",
-      "translatorSelfReviewStatus": "reviewed_accessible_blocks_pending_g1_resolution",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "sourceAuditStatus": "source_rechecked_g1_complete",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "passed",
       "sourcePath": "sources/chapter-7.json",
       "draftPath": "drafts/chapter-7.json",
       "translationPath": "translations/chapter-7.json",
@@ -1556,20 +1556,20 @@
       "todoPath": "todo/chapter-7.md",
       "sourceBlockCount": 325,
       "mappedBlockCount": 325,
-      "translatedBlockCount": 307,
+      "translatedBlockCount": 325,
       "coverage": {
         "expected": 325,
         "mapped": 325,
-        "translated": 307,
-        "partial": 18,
+        "translated": 325,
+        "partial": 0,
         "missing": 0,
         "duplicate": 0,
         "unmapped": 0,
         "bodyText": {
           "expected": 302,
           "mapped": 302,
-          "translated": 285,
-          "partial": 17
+          "translated": 302,
+          "partial": 0
         },
         "authorNotes": {
           "expected": 17,
@@ -1582,14 +1582,14 @@
         "images": {
           "expected": 6,
           "mapped": 6,
-          "translated": 5,
-          "partial": 1
+          "translated": 6,
+          "partial": 0
         }
       },
       "draftArchive": {
         "status": "uploaded_private_library",
         "location": "/my-book/influence/drafts/chapter-7.json",
-        "sha256": "126a7ba640604ea2680e30b4e2c31276b63723edc1b5d7ac9e6c0544fe8ff2bf"
+        "sha256": "9b0755198cd33d850ca727b441c6291216fc339592abdfcc2323512cd7e5d9cf"
       },
       "sourceArchive": {
         "location": "/my-book/influence/sources/chapter-7.json",
@@ -1597,29 +1597,10 @@
       },
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/chapter-7.md",
-        "status": "translator_self_review_accessible_scope_complete_g1_blocked",
-        "sha256": "2c65854ab9e36e46fa33f4bb3fa477ae42615aaa69133933dbb98ed0751aa6fc"
+        "status": "passed",
+        "sha256": "92fb2214c72880fa6d833e420d2e727710d5e7b04b45abea8be3a54667814a62"
       },
       "pendingItems": [
-        "chapter-7-079：历史审讯具体过程采用概括表达。",
-        "chapter-7-094：盗窃操作细节采用概括表达。",
-        "chapter-7-111：胁迫性引语采用概括表达。",
-        "chapter-7-119：胁迫策略细节概括处理。",
-        "chapter-7-image-04：表单主文、寄送期限的月日及主要规则已补译。年份、邮址细数字、瓶签遮挡处和极小页脚仍无法可靠核实。",
-        "chapter-7-162：伤害性入会仪式的具体实施过程作非操作性概括。",
-        "chapter-7-163：危险体罚与伤害实施细节概括处理。",
-        "chapter-7-166：具体施暴过程作概括。",
-        "chapter-7-167：危险欺凌的具体地点条件作概括。",
-        "chapter-7-168：危险欺凌方法作概括。",
-        "chapter-7-169：危险任务的具体规格及执行过程作概括。",
-        "chapter-7-170：具体致伤操作作概括。",
-        "chapter-7-171：危险操作作概括。",
-        "chapter-7-184：增加说明区分作者对群体功能的解释与伤害行为的正当性。",
-        "chapter-7-201：具体体罚威胁作概括。",
-        "chapter-7-207：欺骗性销售的具体操作细节概括处理。",
-        "chapter-7-208：掩饰欺骗的具体手法概括处理。",
-        "chapter-7-209：欺骗性销售的具体操作细节概括处理。",
-        "独立审校待执行。",
         "公开传播许可待核验。"
       ],
       "initialReviewPartial": {
@@ -1685,6 +1666,47 @@
         "verifiedNoteTargets": 12,
         "independentReviewStatus": "not_started",
         "nextUnit": "chapter-8"
+      },
+      "independentReview": {
+        "date": "2026-12-12",
+        "reviewer": "commitment_g2",
+        "reviewedBlocks": 325,
+        "receivedDraftSha256": "126a7ba640604ea2680e30b4e2c31276b63723edc1b5d7ac9e6c0544fe8ff2bf",
+        "recheckedDraftSha256": "9b0755198cd33d850ca727b441c6291216fc339592abdfcc2323512cd7e5d9cf",
+        "sourceSha256": "4057b92dc3b4eaeea8c8050f54b4f1da49b0666dab8348b17b8d0be0ba9207db",
+        "changedBlocks": 40,
+        "editsByLevel": {
+          "P2": 50,
+          "P1": 14
+        },
+        "resolvedIds": [
+          "chapter-7-079",
+          "chapter-7-094",
+          "chapter-7-111",
+          "chapter-7-119",
+          "chapter-7-image-04",
+          "chapter-7-162",
+          "chapter-7-163",
+          "chapter-7-166",
+          "chapter-7-167",
+          "chapter-7-168",
+          "chapter-7-169",
+          "chapter-7-170",
+          "chapter-7-171",
+          "chapter-7-184",
+          "chapter-7-201",
+          "chapter-7-207",
+          "chapter-7-208",
+          "chapter-7-209"
+        ],
+        "openIds": [],
+        "proofreadingSha256": "92fb2214c72880fa6d833e420d2e727710d5e7b04b45abea8be3a54667814a62",
+        "decision": "passed"
+      },
+      "translationArchive": {
+        "status": "verified_private",
+        "location": "/my-book/influence/translations/chapter-7.json",
+        "sha256": "2a4a30abcb88b58fbfecfc8179244b876556c49c9837c8c35acbcae83c72ae39"
       }
     },
     {
@@ -2622,13 +2644,13 @@
     "totalSpineEntries": 25,
     "bodyChapters": 9,
     "draftCount": 10,
-    "independentReviewPassedCount": 11,
+    "independentReviewPassedCount": 12,
     "publishedChapterCount": 0,
     "status": "preparing",
-    "partialDraftCount": 4,
-    "translatorSelfReviewCompletedCount": 21,
-    "currentTask": "independent-review:chapter-7",
-    "accessibleScopeReviewCompletedButG1BlockedCount": 4,
+    "partialDraftCount": 3,
+    "translatorSelfReviewCompletedCount": 22,
+    "currentTask": "independent-review:chapter-8",
+    "accessibleScopeReviewCompletedButG1BlockedCount": 3,
     "translatorSelfReviewCoverageCount": 25,
     "initialReviewCoverageStatus": "complete_with_open_items",
     "initialReviewCheckpoint": {
@@ -2642,9 +2664,9 @@
       "reconciledAuthorNoteParagraphs": 176,
       "reviewedChapterImageOccurrences": 58
     },
-    "independentReviewCoverageCount": 12,
+    "independentReviewCoverageCount": 13,
     "independentReviewOpenCount": 1,
-    "privateTranslationCount": 11,
-    "pendingMappings": 29
+    "privateTranslationCount": 12,
+    "pendingMappings": 11
   }
 }
