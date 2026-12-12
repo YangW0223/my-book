@@ -664,7 +664,7 @@
       "kind": "chapter",
       "title": "BARGAIN HARD",
       "titleZhWorking": "有力地讨价还价",
-      "status": "draft",
+      "status": "reviewed",
       "epubResources": [
         "text/part0011.html"
       ],
@@ -691,8 +691,8 @@
       "translationPath": "translations/chapter-9.json",
       "proofreadingPath": "proofreading/chapter-9.md",
       "todoPath": "todo/chapter-9.md",
-      "translatorSelfReviewStatus": "in_progress",
-      "independentReviewStatus": "not_started",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "passed",
       "noteCount": 3,
       "draftStatus": "complete_initial_draft",
       "sourceBlockCount": 221,
@@ -700,11 +700,29 @@
       "partialBlockCount": 0,
       "notesTranslatedCount": 3,
       "sourceFileSha256": "0bb59e198c2c6098499b3926ce1ebea9249aa6a282bff68d597ef8db2fd67628",
-      "draftFileSha256": "7682633f465c4287828fb16d8ae93a20eae6960622769c263c1eb827ee7afd06",
+      "draftFileSha256": "b8e75e13fc50865ce27e6eeb350099234c725dbe693fada59922b35d6dfaa99e",
       "storage": "private_library",
       "sourceArchivePath": "/my-book/never-split-the-difference/sources/chapter-9.json",
       "draftArchivePath": "/my-book/never-split-the-difference/drafts/chapter-9.json",
-      "reviewArchivePath": "/my-book/never-split-the-difference/proofreading/chapter-9.md"
+      "reviewArchivePath": "/my-book/never-split-the-difference/proofreading/chapter-9.md",
+      "translationArchivePath": "/my-book/never-split-the-difference/translations/chapter-9.json",
+      "translationFileSha256": "033c77a5823b2afa9c964d2bf86f351e44cd52a03a9117639444815278286b15",
+      "selfReview": {
+        "date": "2026-12-12",
+        "stage": "full_chapter_three_pass_review",
+        "ordinaryBlockCoverage": 221,
+        "partialContextBlocks": 0,
+        "noteCoverage": 3,
+        "revisedTextBlocks": 78,
+        "restoredBlocks": [],
+        "issueCounts": {
+          "P1": 8,
+          "P2": 70
+        },
+        "priorDraftSha256": "7682633f465c4287828fb16d8ae93a20eae6960622769c263c1eb827ee7afd06",
+        "independentReview": true,
+        "fullChapterPass": true
+      }
     },
     {
       "id": "chapter-10",
@@ -1121,7 +1139,7 @@
     "sourceSpineItems": 24,
     "plannedEntries": 22,
     "draftCount": 15,
-    "independentReviewedCount": 0,
+    "independentReviewedCount": 1,
     "publishedCount": 0,
     "partialDraftCount": 7
   },
@@ -1143,10 +1161,10 @@
     "independentReviewPassed": false,
     "publicationVerified": false,
     "latestTargetedCheck": {
-      "entryId": "chapter-8",
-      "scope": "chapter_8_only; prior whole-book snapshot retained",
-      "privateEvidencePath": "/my-book/never-split-the-difference/proofreading/chapter-8-check.json",
-      "sha256": "3174d1f3707a67784e09962a7a87a0f975e2d67468f5818aff6308851d584bfd",
+      "entryId": "chapter-9",
+      "scope": "chapter_9_only; prior whole-book snapshot retained",
+      "privateEvidencePath": "/my-book/never-split-the-difference/proofreading/chapter-9-check.json",
+      "sha256": "b1597776ebd59283e15d8b5175e6db801ea9b4f7aca0c8a47018da073051676f",
       "sourceDraftHashPairMatched": true
     }
   }
