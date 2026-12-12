@@ -44,7 +44,7 @@
 | 30 | chapter | 第 24 章 · 资本主义的引擎 | 9781429969352_ch24.xhtml | 4228 | [chapter-24](./todo/chapter-24.md) | 私人草稿已保存，待自检 |
 | 31 | part_divider | 第4部分 · 选择 | 9781429969352_pt04.xhtml | 3 | [part-4](./todo/part-4.md) | 私人草稿已保存，待自检 |
 | 32 | chapter | 第 25 章 · 伯努利的错误 | 9781429969352_ch25.xhtml | 3447 | [chapter-25](./todo/chapter-25.md) | 私人草稿已保存，待自检 |
-| 33 | chapter | 第 26 章 · 前景理论 | 9781429969352_ch26.xhtml | 4102 | [chapter-26](./todo/chapter-26.md) | 未开始 |
+| 33 | chapter | 第 26 章 · 前景理论 | 9781429969352_ch26.xhtml | 4102 | [chapter-26](./todo/chapter-26.md) | 私人草稿已保存，待自检 |
 | 34 | chapter | 第 27 章 · 禀赋效应 | 9781429969352_ch27.xhtml | 4263 | [chapter-27](./todo/chapter-27.md) | 未开始 |
 | 35 | chapter | 第 28 章 · 坏事 | 9781429969352_ch28.xhtml | 3793 | [chapter-28](./todo/chapter-28.md) | 未开始 |
 | 36 | chapter | 第 29 章 · 四重模式 | 9781429969352_ch29.xhtml | 4545 | [chapter-29](./todo/chapter-29.md) | 未开始 |
@@ -157,3 +157,5 @@
 - 2026-12-12：part-4 初稿 2 块已存私人工作区（无独立审校）；源稿 SHA 与路径详见 content-manifest.json。
 
 - 2026-12-12：chapter-25 初稿 62 块已存私人工作区（无独立审校）；源稿 SHA 与路径详见 content-manifest.json。
+
+- 2026-12-12：chapter-26 初稿 84 块已存私人工作区（无独立审校）；源稿 SHA 与路径详见 content-manifest.json。

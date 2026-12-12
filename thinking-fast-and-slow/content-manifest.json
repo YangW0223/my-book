@@ -36,7 +36,7 @@
     "chapterCount": 38,
     "partCount": 5,
     "trackedUnits": 55,
-    "draftCount": 32,
+    "draftCount": 33,
     "independentReviewedCount": 0,
     "publishedCount": 0,
     "spineCoverage": 70
@@ -1668,7 +1668,7 @@
         "Blind Spots of Prospect Theory",
         "Speaking of Prospect Theory"
       ],
-      "status": "not_started",
+      "status": "draft",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "number": 26,
@@ -1678,7 +1678,29 @@
         "file": "OEBPS/9781429969352_not01.xhtml",
         "group": "26: Prospect Theory"
       },
-      "footnotes": []
+      "footnotes": [],
+      "sourceBlockCount": 84,
+      "translatedBlockCount": 84,
+      "coverage": {
+        "expected": 84,
+        "translated": 84,
+        "missing": 0,
+        "duplicate": 0,
+        "withoutSource": 0
+      },
+      "sourceArchive": {
+        "location": "/my-book/thinking-fast-and-slow/sources/chapter-26.json",
+        "sha256": "d85621c3670c07df5f8f9dd719de24bc872395817a1911a4badebefd113b4d9c",
+        "sizeBytes": 87595
+      },
+      "draftArchive": {
+        "location": "/my-book/thinking-fast-and-slow/drafts/chapter-26.json",
+        "sha256": "9475cd2632b9e771a7d82793a87be46542c8359251e1b1c14aa08db66596b37b",
+        "sizeBytes": 31155
+      },
+      "storage": "private_library",
+      "sourceAuditNotes": "正文76块，集中尾注8块；目视核对图10并译录轴标签、金额和曲线特征。保留全部七个问题、概率与金额，区分风险寻求、损失厌恶、敏感性递减、失望与后悔；原注末条刊年1966照录待核。历史研究与数学论证按原书陈述，未作外部事实核验。",
+      "proofreadingPath": "proofreading/chapter-26.md"
     },
     {
       "id": "chapter-27",
