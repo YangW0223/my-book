@@ -1217,7 +1217,7 @@
       "plannedUnits": "章首引入；Streaming Along；Commitment Is the Key；Hearts and Minds（各 h3 分块）；Defense（体感、内心、易感条件分块）；SUMMARY",
       "status": "partial_draft",
       "sourceAuditStatus": "source_blocks_registered_all_6_images_viewed",
-      "translatorSelfReviewStatus": "not_started",
+      "translatorSelfReviewStatus": "reviewed_accessible_blocks_pending_g1_resolution",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/chapter-7.json",
       "draftPath": "drafts/chapter-7.json",
@@ -1226,12 +1226,12 @@
       "todoPath": "todo/chapter-7.md",
       "sourceBlockCount": 325,
       "mappedBlockCount": 325,
-      "translatedBlockCount": 306,
+      "translatedBlockCount": 307,
       "coverage": {
         "expected": 325,
         "mapped": 325,
-        "translated": 306,
-        "partial": 19,
+        "translated": 307,
+        "partial": 18,
         "missing": 0,
         "duplicate": 0,
         "unmapped": 0,
@@ -1244,8 +1244,8 @@
         "authorNotes": {
           "expected": 17,
           "mapped": 17,
-          "translated": 16,
-          "partial": 1,
+          "translated": 17,
+          "partial": 0,
           "uniqueNoteTargets": 12,
           "translatedNoteTargets": 12
         },
@@ -1259,7 +1259,7 @@
       "draftArchive": {
         "status": "uploaded_private_library",
         "location": "/my-book/influence/drafts/chapter-7.json",
-        "sha256": "2d51d91b7e2232637c08c00327d18b829ff402514657f9e3c962f7c90a73e934"
+        "sha256": "126a7ba640604ea2680e30b4e2c31276b63723edc1b5d7ac9e6c0544fe8ff2bf"
       },
       "sourceArchive": {
         "location": "/my-book/influence/sources/chapter-7.json",
@@ -1267,14 +1267,95 @@
       },
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/chapter-7.md",
-        "status": "coverage_record_only"
+        "status": "translator_self_review_accessible_scope_complete_g1_blocked",
+        "sha256": "2c65854ab9e36e46fa33f4bb3fa477ae42615aaa69133933dbb98ed0751aa6fc"
       },
       "pendingItems": [
-        "正文079、094、111、119、162、163、166–171、184、201、207–209：历史胁迫、盗窃、危险欺凌或欺骗性操作作概括，另有作者观点边界说明；均不作完整逐句验收。",
-        "图像04：历史广告底部小字与部分标签细节模糊。",
-        "原注段落11：历史死亡事件时间跨度采用概括。",
-        "三遍自检及独立审校未执行。"
-      ]
+        "chapter-7-079：历史审讯具体过程采用概括表达。",
+        "chapter-7-094：盗窃操作细节采用概括表达。",
+        "chapter-7-111：胁迫性引语采用概括表达。",
+        "chapter-7-119：胁迫策略细节概括处理。",
+        "chapter-7-image-04：表单主文、寄送期限的月日及主要规则已补译。年份、邮址细数字、瓶签遮挡处和极小页脚仍无法可靠核实。",
+        "chapter-7-162：伤害性入会仪式的具体实施过程作非操作性概括。",
+        "chapter-7-163：危险体罚与伤害实施细节概括处理。",
+        "chapter-7-166：具体施暴过程作概括。",
+        "chapter-7-167：危险欺凌的具体地点条件作概括。",
+        "chapter-7-168：危险欺凌方法作概括。",
+        "chapter-7-169：危险任务的具体规格及执行过程作概括。",
+        "chapter-7-170：具体致伤操作作概括。",
+        "chapter-7-171：危险操作作概括。",
+        "chapter-7-184：增加说明区分作者对群体功能的解释与伤害行为的正当性。",
+        "chapter-7-201：具体体罚威胁作概括。",
+        "chapter-7-207：欺骗性销售的具体操作细节概括处理。",
+        "chapter-7-208：掩饰欺骗的具体手法概括处理。",
+        "chapter-7-209：欺骗性销售的具体操作细节概括处理。",
+        "独立审校待执行。",
+        "公开传播许可待核验。"
+      ],
+      "initialReviewPartial": {
+        "date": "2026-12-12",
+        "status": "all_accessible_blocks_self_reviewed_g1_blocked",
+        "passes": [
+          "source_comparison",
+          "chinese_readthrough",
+          "final_source_recheck"
+        ],
+        "reviewedBlockCount": 325,
+        "fullySelfReviewedBlockCount": 307,
+        "correctedBlocks": 233,
+        "closedEarlierPendingBlocks": [
+          "chapter-7-note-block-11"
+        ],
+        "remainingG1": [
+          "chapter-7-079",
+          "chapter-7-094",
+          "chapter-7-111",
+          "chapter-7-119",
+          "chapter-7-image-04",
+          "chapter-7-162",
+          "chapter-7-163",
+          "chapter-7-166",
+          "chapter-7-167",
+          "chapter-7-168",
+          "chapter-7-169",
+          "chapter-7-170",
+          "chapter-7-171",
+          "chapter-7-184",
+          "chapter-7-201",
+          "chapter-7-207",
+          "chapter-7-208",
+          "chapter-7-209"
+        ],
+        "completedUnits": [
+          "T00",
+          "T01",
+          "T02",
+          "T03",
+          "T04",
+          "T05",
+          "T07",
+          "T09",
+          "T13",
+          "T14",
+          "T15",
+          "T16",
+          "T17",
+          "T18",
+          "T19",
+          "T20",
+          "T21",
+          "notes"
+        ],
+        "sourceSha256": "4057b92dc3b4eaeea8c8050f54b4f1da49b0666dab8348b17b8d0be0ba9207db",
+        "previousDraftSha256": "2d51d91b7e2232637c08c00327d18b829ff402514657f9e3c962f7c90a73e934",
+        "readbackSha256": "126a7ba640604ea2680e30b4e2c31276b63723edc1b5d7ac9e6c0544fe8ff2bf",
+        "proofreadingReadbackSha256": "2c65854ab9e36e46fa33f4bb3fa477ae42615aaa69133933dbb98ed0751aa6fc",
+        "verifiedOriginalMarkupHashes": 325,
+        "visuallyReviewedImages": 6,
+        "verifiedNoteTargets": 12,
+        "independentReviewStatus": "not_started",
+        "nextUnit": "chapter-8"
+      }
     },
     {
       "id": "chapter-8",
@@ -1950,7 +2031,7 @@
     "status": "preparing",
     "partialDraftCount": 7,
     "translatorSelfReviewCompletedCount": 8,
-    "currentTask": "chapter-7",
-    "accessibleScopeReviewCompletedButG1BlockedCount": 4
+    "currentTask": "chapter-8",
+    "accessibleScopeReviewCompletedButG1BlockedCount": 5
   }
 }
