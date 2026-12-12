@@ -36,7 +36,7 @@
     "chapterCount": 38,
     "partCount": 5,
     "trackedUnits": 55,
-    "draftCount": 4,
+    "draftCount": 5,
     "independentReviewedCount": 0,
     "publishedCount": 0,
     "spineCoverage": 70
@@ -242,7 +242,7 @@
         "Useful Fictions",
         "Speaking of System 1 and System 2"
       ],
-      "status": "not_started",
+      "status": "draft",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "number": 1,
@@ -252,7 +252,28 @@
         "file": "OEBPS/9781429969352_not01.xhtml",
         "group": "1: The Characters of the Story"
       },
-      "footnotes": []
+      "footnotes": [],
+      "sourceBlockCount": 85,
+      "translatedBlockCount": 85,
+      "coverage": {
+        "expected": 85,
+        "translated": 85,
+        "missing": 0,
+        "duplicate": 0,
+        "withoutSource": 0
+      },
+      "sourceArchive": {
+        "location": "/my-book/thinking-fast-and-slow/sources/chapter-1.json",
+        "sha256": "9c79f3b668096be15f2f072cbc0e8cd2a8f563a7a6f5151329a6103730fcbf5b",
+        "sizeBytes": 88508
+      },
+      "draftArchive": {
+        "location": "/my-book/thinking-fast-and-slow/drafts/chapter-1.json",
+        "sha256": "cc251e7875ca7715f3fb365056eb8b163015d265030adaad6665db1761d51945",
+        "sizeBytes": 31650
+      },
+      "storage": "private_library",
+      "sourceAuditNotes": "正文78块含3个图片资源块；集中尾注7块，按定位短语逐条关联。图1/3无文字并保留原图定位，图2翻译操作说明、保留两列英文刺激词的大小写及位置，实际图像已查阅。空排版段落排除；全书尾注任务复核时不得重复翻译。未完成独立审校或正式图文排版。"
     },
     {
       "id": "chapter-2",
