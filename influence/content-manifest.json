@@ -666,15 +666,66 @@
       "imageReferences": 6,
       "noteReferences": 8,
       "plannedUnits": "章首引入；Scarcity: Less Is Best and Loss Is Worst；Psychological Reactance（按年龄、审查、降低逆反小节拆分）；Optimal Conditions（按小节）；Defense；SUMMARY",
-      "status": "not_started",
-      "sourceAuditStatus": "structure_checked_content_audit_pending",
+      "status": "partial_draft",
+      "sourceAuditStatus": "source_blocks_registered_all_6_images_viewed",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/chapter-6.json",
       "draftPath": "drafts/chapter-6.json",
       "translationPath": "translations/chapter-6.json",
       "proofreadingPath": "proofreading/chapter-6.md",
-      "todoPath": "todo/chapter-6.md"
+      "todoPath": "todo/chapter-6.md",
+      "sourceBlockCount": 212,
+      "mappedBlockCount": 212,
+      "translatedBlockCount": 211,
+      "coverage": {
+        "expected": 212,
+        "mapped": 212,
+        "translated": 211,
+        "partial": 1,
+        "missing": 0,
+        "duplicate": 0,
+        "unmapped": 0,
+        "bodyText": {
+          "expected": 195,
+          "mapped": 195,
+          "translated": 194,
+          "partial": 1
+        },
+        "authorNotes": {
+          "expected": 11,
+          "mapped": 11,
+          "translated": 11,
+          "partial": 0,
+          "uniqueNoteTargets": 8,
+          "translatedNoteTargets": 8
+        },
+        "images": {
+          "expected": 6,
+          "mapped": 6,
+          "translated": 6,
+          "partial": 0
+        }
+      },
+      "draftArchive": {
+        "status": "uploaded_private_library",
+        "location": "/my-book/influence/drafts/chapter-6.json",
+        "sha256": "69d8d347909211f4583156ac4765d8aa1fe70df097b9397499919fb406040155"
+      },
+      "sourceArchive": {
+        "location": "/my-book/influence/sources/chapter-6.json",
+        "sha256": "1ca9bae6bac0c5b1c2037d2557779aa804fb7f422be8aaf1c19e7a203cf0a8f2"
+      },
+      "proofreadingArchive": {
+        "location": "/my-book/influence/proofreading/chapter-6.md",
+        "status": "coverage_record_only"
+      },
+      "pendingItems": [
+        "chapter-6-085：文学作品悲剧性自杀的原文措辞采用非浪漫化表达；非逐句完整翻译。",
+        "chapter-6-119、121：原文 additional 6 percent 按原文保留，独审时核对百分比与百分点的区分。",
+        "chapter-6-111：原文喜好原理一处主语指代待独审核对。",
+        "三遍自检及独立审校未执行。"
+      ]
     },
     {
       "id": "chapter-7",
@@ -970,6 +1021,6 @@
     "independentReviewPassedCount": 0,
     "publishedChapterCount": 0,
     "status": "preparing",
-    "partialDraftCount": 4
+    "partialDraftCount": 5
   }
 }

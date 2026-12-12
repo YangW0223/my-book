@@ -1,43 +1,43 @@
 # chapter-6｜稀缺：少数之物的法则（Scarcity: The Rule of the Few）
 
-- 状态：未开始
+- 状态：私人整章草稿已保存，212/212 映射，211 完整初译或图文处理、1 处非浪漫化表达；G1 未完全通过
 - 来源：`OEBPS/text/9780062937674_Chapter_6.xhtml#ch6`（spine 第 12 项），SHA-256 `05e73e71490f4fa8d2297f81f8326f4938a14661bcd98683c935e51d614bbc45`。
 - 约词数：16498（不含图中字符）；图像引用：6；正文集中尾注引用：8。
 - 上一项：[chapter-5](./chapter-5.md)；下一项：[chapter-7](./chapter-7.md)。
 - 目标：私人 `sources/chapter-6.json`、`drafts/chapter-6.json`、独审通过后 `translations/chapter-6.json`；审校记录 `proofreading/chapter-6.md`；获授权后才可生成正式阅读页面。
-- 阻塞：公开传播许可未核验；图像及原文逐块内容审计未做。
+- 阻塞：公开传播许可未核验；正文085采用非浪漫化表达；三遍自检和独立审校未执行。
 
 ## G0 来源与拆分
 
 计划自然单元：章首引入；Scarcity: Less Is Best and Loss Is Worst；Psychological Reactance（按年龄、审查、降低逆反小节拆分）；Optimal Conditions（按小节）；Defense；SUMMARY。实际执行先核对起止并记录每单元精确源块 ID、首末定位和依赖；长单元依自然下级标题及完整案例继续拆分。不要用计划取代实际核对。
 
-- [ ] 取回原件并复算 SHA-256；读根规则、书内 AGENTS.md、计划、术语、TODO。
-- [ ] 核对本篇起止、标题、层级、正文、方框、引文、列表、章末小结和所有实际内容。
-- [ ] 建立稳定源块 ID、XHTML/DOM 定位、资源引用及来源清单，逐单元记录实际边界。
-- [ ] 逐一查看 6 个图像引用，核对实际内容、图中文字、图题、署名和与正文的关系；如不能公开复制则私人保存并记录权限。
-- [ ] 核对本篇 8 个集中尾注引用的正文 ID、Notes 目标、返回位置与内容，保持作者原注身份。
+- [x] 取回原件并复算 SHA-256；读根规则、书内 AGENTS.md、计划、术语、TODO。
+- [x] 核对本篇起止、标题、层级、正文、方框、引文、列表、章末小结和所有实际内容。
+- [x] 建立稳定源块 ID、XHTML/DOM 定位、资源引用及来源清单，逐单元记录实际边界。
+- [x] 逐一查看 6 个图像引用，核对实际内容、图中文字、图题、署名和与正文的关系；如不能公开复制则私人保存并记录权限。
+- [x] 核对本篇 8 个集中尾注引用的正文 ID、Notes 目标、返回位置与内容，保持作者原注身份。
 
 ## G1 逐单元翻译与合稿
 
-- [ ] T00 翻译章题、副标题、题记及首个小节前的内容。
-- [ ] T01 `h2` Scarcity: Less Is Best and Loss Is Worst
-- [ ] T02 `h3` Limited Numbers
-- [ ] T03 `h3` Limited Time
-- [ ] T04 `h2` Psychological Reactance
-- [ ] T05 `h3` Young Reactance: Playthings and Heartstrings
-- [ ] T06 `h3` Adult Reactance: Guns and Suds
-- [ ] T07 `h3` Censorship
-- [ ] T08 `h3` Reactance Reduction
-- [ ] T09 `h2` Optimal Conditions
-- [ ] T10 `h3` New Scarcity: Costlier Cookies and Civil Conflict
-- [ ] T11 `h3` Competition for Scarce Resources: Foolish Fury
-- [ ] T12 `h3` The Distinctiveness Distinction
-- [ ] T13 `h2` Defense
-- [ ] T14 `h2` SUMMARY
+- [x] T00 翻译章题、副标题、题记及首个小节前的内容。
+- [x] T01 `h2` Scarcity: Less Is Best and Loss Is Worst
+- [x] T02 `h3` Limited Numbers
+- [x] T03 `h3` Limited Time
+- [x] T04 `h2` Psychological Reactance
+- [ ] T05 `h3` Young Reactance: Playthings and Heartstrings（12/13完整初译，085 非浪漫化表达，全部有草稿记录）
+- [x] T06 `h3` Adult Reactance: Guns and Suds
+- [x] T07 `h3` Censorship
+- [x] T08 `h3` Reactance Reduction
+- [x] T09 `h2` Optimal Conditions
+- [x] T10 `h3` New Scarcity: Costlier Cookies and Civil Conflict
+- [x] T11 `h3` Competition for Scarce Resources: Foolish Fury
+- [x] T12 `h3` The Distinctiveness Distinction
+- [x] T13 `h2` Defense
+- [x] T14 `h2` SUMMARY
 
-- [ ] 随本篇翻译原注及续段，保留注号和引用 ID，供全书复用。
-- [ ] 完成全部自然单元，逐块保留事实、语气、条件、数字和论证边界，合稿防漏重；保存私人 drafts/chapter-6.json。
-- [ ] 按[通用准则](../../TRANSLATION_STANDARDS.md)核对任务与来源 ID，记录应译、已译、遗漏、重复及无来源译文数量。
+- [x] 随本篇翻译原注及续段，保留注号和引用 ID，供全书复用。
+- [ ] 完成全部自然单元，逐块保留事实、语气、条件、数字和论证边界，合稿防漏重；保存私人 drafts/chapter-6.json。（整章草稿已存，1块未作完整验收。）
+- [x] 按[通用准则](../../TRANSLATION_STANDARDS.md)核对任务与来源 ID，记录应译、已译、遗漏、重复及无来源译文数量。
 
 ## G2 三遍自检与独立审校
 
@@ -61,9 +61,28 @@
 
 ## 实际记录
 
-- 应译 / 已译 / 遗漏 / 重复 / 无来源译文：未统计。
-- 源块/图表/尾注核验：未执行。
+- 登记 / 映射 / 完整初译或图文处理 / 待核或概括 / 尚未映射 / 重复 / 无来源译文：212 / 212 / 211 / 1 / 0 / 0 / 0。
+- 来源结构：195正文块、6图像块、11尾注段落（8个原注目标）；正文引用与尾注目标集合相符；6幅图已目视查看。
 - 译者三遍自检：未执行。
 - 独立审校：无。
 - 技术验证：未执行。
-- 实际完成范围、问题、修订、审校证据和提交：待填写。
+- 实际完成范围：T00–T14及原注；正文194/195完整初译，1处采用非浪漫化表达；图像6/6；尾注11/11。来源 SHA-256 `1ca9bae6bac0c5b1c2037d2557779aa804fb7f422be8aaf1c19e7a203cf0a8f2`；草稿 SHA-256 `69d8d347909211f4583156ac4765d8aa1fe70df097b9397499919fb406040155`。119、121原文百分比表达以及111主语指代留待独审核对。详见私人覆盖记录；不宣称独审或正式译文通过。
+
+## 实际自然单元边界
+
+- T00：chapter-6-001 至 chapter-6-021（含区间内图像块），已写草稿。
+- T01：chapter-6-022 至 chapter-6-032（含区间内图像块），已写草稿。
+- T02：chapter-6-033 至 chapter-6-042（含区间内图像块），已写草稿。
+- T03：chapter-6-043 至 chapter-6-074（含区间内图像块），已写草稿。
+- T04：chapter-6-075 至 chapter-6-078（含区间内图像块），已写草稿。
+- T05：chapter-6-079 至 chapter-6-091（含区间内图像块），已写草稿。
+- T06：chapter-6-092 至 chapter-6-098（含区间内图像块），已写草稿。
+- T07：chapter-6-099 至 chapter-6-109（含区间内图像块），已写草稿。
+- T08：chapter-6-110 至 chapter-6-113（含区间内图像块），已写草稿。
+- T09：chapter-6-114 至 chapter-6-122（含区间内图像块），已写草稿。
+- T10：chapter-6-123 至 chapter-6-140（含区间内图像块），已写草稿。
+- T11：chapter-6-141 至 chapter-6-161（含区间内图像块），已写草稿。
+- T12：chapter-6-162 至 chapter-6-167（含区间内图像块），已写草稿。
+- T13：chapter-6-168 至 chapter-6-188（含区间内图像块），已写草稿。
+- T14：chapter-6-189 至 chapter-6-195（含区间内图像块），已写草稿。
+- 原注：chapter-6-note-block-01 至 11，8个引用目标。
