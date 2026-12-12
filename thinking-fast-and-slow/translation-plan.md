@@ -32,7 +32,7 @@
 | 18 | chapter | 第 13 章 · 可得性、情绪与风险 | 9781429969352_ch13.xhtml | 3391 | [chapter-13](./todo/chapter-13.md) | 私人草稿已保存，待自检 |
 | 19 | chapter | 第 14 章 · 汤姆 W 的专业 | 9781429969352_ch14.xhtml | 3525 | [chapter-14](./todo/chapter-14.md) | 私人草稿已保存，待自检 |
 | 20 | chapter | 第 15 章 · 琳达：少即是多 | 9781429969352_ch15.xhtml | 3734 | [chapter-15](./todo/chapter-15.md) | 私人草稿已保存，待自检 |
-| 21 | chapter | 第 16 章 · 原因胜过统计 | 9781429969352_ch16.xhtml | 3414 | [chapter-16](./todo/chapter-16.md) | 未开始 |
+| 21 | chapter | 第 16 章 · 原因胜过统计 | 9781429969352_ch16.xhtml | 3414 | [chapter-16](./todo/chapter-16.md) | 私人草稿已保存，待自检 |
 | 22 | chapter | 第 17 章 · 均值回归 | 9781429969352_ch17.xhtml | 3750 | [chapter-17](./todo/chapter-17.md) | 未开始 |
 | 23 | chapter | 第 18 章 · 约束直觉预测 | 9781429969352_ch18.xhtml | 3921 | [chapter-18](./todo/chapter-18.md) | 未开始 |
 | 24 | part_divider | 第3部分 · 过度自信 | 9781429969352_pt03.xhtml | 3 | [part-3](./todo/part-3.md) | 未开始 |
@@ -133,3 +133,5 @@
 - 2026-12-12：chapter-14 初稿 77 块已存私人工作区（无独立审校）；源稿 SHA 与路径详见 content-manifest.json。
 
 - 2026-12-12：chapter-15 初稿 81 块已存私人工作区（无独立审校）；源稿 SHA 与路径详见 content-manifest.json。
+
+- 2026-12-12：chapter-16 初稿 54 块已存私人工作区（无独立审校）；源稿 SHA 与路径详见 content-manifest.json。

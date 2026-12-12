@@ -36,7 +36,7 @@
     "chapterCount": 38,
     "partCount": 5,
     "trackedUnits": 55,
-    "draftCount": 20,
+    "draftCount": 21,
     "independentReviewedCount": 0,
     "publishedCount": 0,
     "spineCoverage": 70
@@ -1063,7 +1063,7 @@
         "Can Psychology be Taught?",
         "Speaking of Causes and Statistics"
       ],
-      "status": "not_started",
+      "status": "draft",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "number": 16,
@@ -1073,7 +1073,29 @@
         "file": "OEBPS/9781429969352_not01.xhtml",
         "group": "16: Causes Trump Statistics"
       },
-      "footnotes": []
+      "footnotes": [],
+      "sourceBlockCount": 54,
+      "translatedBlockCount": 54,
+      "coverage": {
+        "expected": 54,
+        "translated": 54,
+        "missing": 0,
+        "duplicate": 0,
+        "withoutSource": 0
+      },
+      "sourceArchive": {
+        "location": "/my-book/thinking-fast-and-slow/sources/chapter-16.json",
+        "sha256": "2a94402baad1cd731c8e94c3c3906716977542aa2e6f7f6515cc6ae041809e03",
+        "sizeBytes": 65474
+      },
+      "draftArchive": {
+        "location": "/my-book/thinking-fast-and-slow/drafts/chapter-16.json",
+        "sha256": "0037dc8bb4eff9203437013467a4aa8223f776e19efcae5241a598f5945a6fbb",
+        "sizeBytes": 24864
+      },
+      "storage": "private_library",
+      "sourceAuditNotes": "正文50块（含两类基础概率列表）、集中尾注4块。保留出租车实验、耶鲁考试、助人实验原数据、贝叶斯算式及实验叙述顺序。区分统计性/因果性基础概率、刻板印象和责任分散，并保留作者在敏感社会情境中的道德限定。内部链接与来源ID对齐检查通过；历史研究按原书，未作当代核验；三遍自检及独立审校未开始。",
+      "proofreadingPath": "proofreading/chapter-16.md"
     },
     {
       "id": "chapter-17",
