@@ -356,16 +356,16 @@
       "title": "What Reasonable Conclusions Are Possible?",
       "titleZhWorking": "可以得出哪些合理结论？",
       "estimatedEnglishWords": 2689,
-      "chapterSectionAuditStatus": "PDF170–177, 44/44 blocks three-pass translator text check; 8 PDF pages visually reviewed, five peacekeeping conditions and three advertising alternatives checked; independent review pending",
+      "chapterSectionAuditStatus": "Actual PDF pages 170–177 and 44 source/draft blocks reviewed; 10 historical items rechecked; 10 local corrections (7 newly recorded defects, 3 existing issue updates; 10 changed blocks); independent confirmation pending.",
       "translatorSelfReviewStatus": "completed_pending_independent_review",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/chapter-12.json",
       "sourceBlockCount": 44,
       "draftPath": "drafts/chapter-12.json",
       "issueLogPath": "issues/chapter-12.md",
-      "openIssueCount": 10,
+      "openIssueCount": 17,
       "sourceSha256": "91e1680f36f667e976074be781d224b56aad1aada307b4ba9d6dcbc6578b3957",
-      "draftSha256": "c9e02c504067a1b2150a7c6d9f9cf3dddd33b0cd2288e61e967045af89d1e253",
+      "draftSha256": "db7fefd761da3dcb90c58369e155e267a1a37214be0feb5fba6a3461d8857525",
       "selfReviewReportPath": "proofreading/chapter-12.md"
     },
     {
@@ -470,17 +470,17 @@
   "issueTriage": {
     "path": "issues/triage.json",
     "sourceSnapshot": "b3ffe256020b1dae16462b37f053e14b681a609f",
-    "totalUnclosed": 298,
+    "totalUnclosed": 305,
     "counts": {
-      "recorded_defect": 191,
-      "translation_risk": 23,
+      "recorded_defect": 199,
+      "translation_risk": 22,
       "source_question": 18,
       "visual_task": 19,
       "acceptance_check": 47
     },
     "statusCounts": {
-      "fixed_pending_review": 191,
-      "needs_verification": 41,
+      "fixed_pending_review": 199,
+      "needs_verification": 40,
       "layout_pending": 19,
       "pending_check": 47
     },

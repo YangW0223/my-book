@@ -4,17 +4,17 @@
   "sourceSnapshot": "b3ffe256020b1dae16462b37f053e14b681a609f",
   "date": "2026-12-12",
   "scope": "历史编号保留，新增原件复核发现；分类及复核不构成独立G2放行",
-  "count": 298,
+  "count": 305,
   "counts": {
-    "recorded_defect": 191,
-    "translation_risk": 23,
+    "recorded_defect": 199,
+    "translation_risk": 22,
     "source_question": 18,
     "visual_task": 19,
     "acceptance_check": 47
   },
   "statusCounts": {
-    "fixed_pending_review": 191,
-    "needs_verification": 41,
+    "fixed_pending_review": 199,
+    "needs_verification": 40,
     "layout_pending": 19,
     "pending_check": 47
   },
@@ -1931,7 +1931,16 @@
       "gate": "G2",
       "revisionReported": true,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-12.md"
+      "recordPath": "issues/chapter-12.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "7e39972d4a434e674cd0e36733bac937e870c985",
+        "scope": "p170-007",
+        "result": "刑事定罪比一般违法更强；保留原书在设问中使用的法律力度，不把例题当作法律事实。 待独立确认。",
+        "independence": "not_verified",
+        "sourceSha256": "91e1680f36f667e976074be781d224b56aad1aada307b4ba9d6dcbc6578b3957",
+        "draftSha256": "db7fefd761da3dcb90c58369e155e267a1a37214be0feb5fba6a3461d8857525"
+      }
     },
     {
       "id": "C12-02",
@@ -1941,7 +1950,16 @@
       "gate": "G2",
       "revisionReported": true,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-12.md"
+      "recordPath": "issues/chapter-12.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "7e39972d4a434e674cd0e36733bac937e870c985",
+        "scope": "p172-002",
+        "result": "保留特定条件下的规范性主张should allow，不弱化为许可的可能性，也不改成要求开展研究。 待独立确认。",
+        "independence": "not_verified",
+        "sourceSha256": "91e1680f36f667e976074be781d224b56aad1aada307b4ba9d6dcbc6578b3957",
+        "draftSha256": "db7fefd761da3dcb90c58369e155e267a1a37214be0feb5fba6a3461d8857525"
+      }
     },
     {
       "id": "C12-03",
@@ -1951,7 +1969,16 @@
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-12.md"
+      "recordPath": "issues/chapter-12.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "7e39972d4a434e674cd0e36733bac937e870c985",
+        "scope": "p172-003",
+        "result": "灰度思维的定义、化学专业的职业前景与AI设备修饰关系核对。",
+        "independence": "not_verified",
+        "sourceSha256": "91e1680f36f667e976074be781d224b56aad1aada307b4ba9d6dcbc6578b3957",
+        "draftSha256": "db7fefd761da3dcb90c58369e155e267a1a37214be0feb5fba6a3461d8857525"
+      }
     },
     {
       "id": "C12-04",
@@ -1961,7 +1988,16 @@
       "gate": "G2",
       "revisionReported": true,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-12.md"
+      "recordPath": "issues/chapter-12.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "7e39972d4a434e674cd0e36733bac937e870c985",
+        "scope": "p172-005/p173-002",
+        "result": "跨页信息衔接无重复，恢复暂定决定的承诺和行动要求。",
+        "independence": "not_verified",
+        "sourceSha256": "91e1680f36f667e976074be781d224b56aad1aada307b4ba9d6dcbc6578b3957",
+        "draftSha256": "db7fefd761da3dcb90c58369e155e267a1a37214be0feb5fba6a3461d8857525"
+      }
     },
     {
       "id": "C12-05",
@@ -1971,17 +2007,36 @@
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-12.md"
+      "recordPath": "issues/chapter-12.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "7e39972d4a434e674cd0e36733bac937e870c985",
+        "scope": "p173-003…p174-003",
+        "result": "五条维和条件、三条if-clauses逐项对照，保留框内条件分支。",
+        "independence": "not_verified",
+        "sourceSha256": "91e1680f36f667e976074be781d224b56aad1aada307b4ba9d6dcbc6578b3957",
+        "draftSha256": "db7fefd761da3dcb90c58369e155e267a1a37214be0feb5fba6a3461d8857525"
+      }
     },
     {
       "id": "C12-06",
       "unit": "chapter-12",
-      "category": "translation_risk",
-      "status": "needs_verification",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
       "gate": "G2",
-      "revisionReported": false,
+      "revisionReported": true,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-12.md"
+      "recordPath": "issues/chapter-12.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "7e39972d4a434e674cd0e36733bac937e870c985",
+        "scope": "p175-002",
+        "result": "原文不额外限定全面禁止；维持监管与定为违法之间的区别。 待独立确认。",
+        "independence": "not_verified",
+        "sourceSha256": "91e1680f36f667e976074be781d224b56aad1aada307b4ba9d6dcbc6578b3957",
+        "draftSha256": "db7fefd761da3dcb90c58369e155e267a1a37214be0feb5fba6a3461d8857525"
+      },
+      "severity": "P1"
     },
     {
       "id": "C12-07",
@@ -1991,7 +2046,16 @@
       "gate": "G2",
       "revisionReported": true,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-12.md"
+      "recordPath": "issues/chapter-12.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "7e39972d4a434e674cd0e36733bac937e870c985",
+        "scope": "p176-003",
+        "result": "确认特朗普与社区学院计划为原版练习表述；未做外部史实认证，不改写原作者。",
+        "independence": "not_verified",
+        "sourceSha256": "91e1680f36f667e976074be781d224b56aad1aada307b4ba9d6dcbc6578b3957",
+        "draftSha256": "db7fefd761da3dcb90c58369e155e267a1a37214be0feb5fba6a3461d8857525"
+      }
     },
     {
       "id": "C12-08",
@@ -2001,7 +2065,16 @@
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-12.md"
+      "recordPath": "issues/chapter-12.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "7e39972d4a434e674cd0e36733bac937e870c985",
+        "scope": "p175-006…p177-003",
+        "result": "三篇练习、两篇示范回答；原书宪法解释的条件性主张核对，不补写第三篇。",
+        "independence": "not_verified",
+        "sourceSha256": "91e1680f36f667e976074be781d224b56aad1aada307b4ba9d6dcbc6578b3957",
+        "draftSha256": "db7fefd761da3dcb90c58369e155e267a1a37214be0feb5fba6a3461d8857525"
+      }
     },
     {
       "id": "C12-09",
@@ -2011,7 +2084,16 @@
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-12.md"
+      "recordPath": "issues/chapter-12.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "7e39972d4a434e674cd0e36733bac937e870c985",
+        "scope": "170–177",
+        "result": "全部8页实际图像查阅、44个源译块对照，正式视觉验收及独立审校待完成。",
+        "independence": "not_verified",
+        "sourceSha256": "91e1680f36f667e976074be781d224b56aad1aada307b4ba9d6dcbc6578b3957",
+        "draftSha256": "db7fefd761da3dcb90c58369e155e267a1a37214be0feb5fba6a3461d8857525"
+      }
     },
     {
       "id": "C12-10",
@@ -2021,7 +2103,16 @@
       "gate": "G2",
       "revisionReported": true,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-12.md"
+      "recordPath": "issues/chapter-12.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "7e39972d4a434e674cd0e36733bac937e870c985",
+        "scope": "p175-002",
+        "result": "企业法律人格以法律意义上的人表达，保留if条件，不推断法律成立与否。",
+        "independence": "not_verified",
+        "sourceSha256": "91e1680f36f667e976074be781d224b56aad1aada307b4ba9d6dcbc6578b3957",
+        "draftSha256": "db7fefd761da3dcb90c58369e155e267a1a37214be0feb5fba6a3461d8857525"
+      }
     },
     {
       "id": "C13-01",
@@ -5569,6 +5660,146 @@
         "independence": "not_verified",
         "sourceSha256": "681c6c339cc09fccf110eb25b26b9c9a2d214ea747220d033ed387d9a27950f0",
         "draftSha256": "486f89ebeffb9643dec057927a8343b2042ff4b634e6e3f18c70985cb592a5ce"
+      }
+    },
+    {
+      "id": "C12-IND-01",
+      "unit": "chapter-12",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-12.md",
+      "severity": "P2",
+      "summary": "仅指更有条件发现更强结论，不保证一定能发现。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "7e39972d4a434e674cd0e36733bac937e870c985",
+        "scope": "p171-002",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "91e1680f36f667e976074be781d224b56aad1aada307b4ba9d6dcbc6578b3957",
+        "draftSha256": "db7fefd761da3dcb90c58369e155e267a1a37214be0feb5fba6a3461d8857525"
+      }
+    },
+    {
+      "id": "C12-IND-02",
+      "unit": "chapter-12",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-12.md",
+      "severity": "P2",
+      "summary": "恢复deceptively所指的误导性，不仅描述思考速度。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "7e39972d4a434e674cd0e36733bac937e870c985",
+        "scope": "p172-003",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "91e1680f36f667e976074be781d224b56aad1aada307b4ba9d6dcbc6578b3957",
+        "draftSha256": "db7fefd761da3dcb90c58369e155e267a1a37214be0feb5fba6a3461d8857525"
+      }
+    },
+    {
+      "id": "C12-IND-03",
+      "unit": "chapter-12",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-12.md",
+      "severity": "P2",
+      "summary": "恢复暂定判断也要求承诺及最终行动的含义。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "7e39972d4a434e674cd0e36733bac937e870c985",
+        "scope": "p172-005",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "91e1680f36f667e976074be781d224b56aad1aada307b4ba9d6dcbc6578b3957",
+        "draftSha256": "db7fefd761da3dcb90c58369e155e267a1a37214be0feb5fba6a3461d8857525"
+      }
+    },
+    {
+      "id": "C12-IND-04",
+      "unit": "chapter-12",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-12.md",
+      "severity": "P2",
+      "summary": "原书说缺乏任何数据或定义，而不是缺少进一步资料。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "7e39972d4a434e674cd0e36733bac937e870c985",
+        "scope": "p173-002",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "91e1680f36f667e976074be781d224b56aad1aada307b4ba9d6dcbc6578b3957",
+        "draftSha256": "db7fefd761da3dcb90c58369e155e267a1a37214be0feb5fba6a3461d8857525"
+      }
+    },
+    {
+      "id": "C12-IND-05",
+      "unit": "chapter-12",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-12.md",
+      "severity": "P2",
+      "summary": "经济处境不限于收入单一指标。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "7e39972d4a434e674cd0e36733bac937e870c985",
+        "scope": "p173-006",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "91e1680f36f667e976074be781d224b56aad1aada307b4ba9d6dcbc6578b3957",
+        "draftSha256": "db7fefd761da3dcb90c58369e155e267a1a37214be0feb5fba6a3461d8857525"
+      }
+    },
+    {
+      "id": "C12-IND-06",
+      "unit": "chapter-12",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-12.md",
+      "severity": "P2",
+      "summary": "与主人公对立的角色并非必然是道德上的反派。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "7e39972d4a434e674cd0e36733bac937e870c985",
+        "scope": "p174-002",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "91e1680f36f667e976074be781d224b56aad1aada307b4ba9d6dcbc6578b3957",
+        "draftSha256": "db7fefd761da3dcb90c58369e155e267a1a37214be0feb5fba6a3461d8857525"
+      }
+    },
+    {
+      "id": "C12-IND-07",
+      "unit": "chapter-12",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-12.md",
+      "severity": "P1",
+      "summary": "保留maybe need的规范性力度及通过法律解释调整的方式，不擅自认定实际法律可行。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "7e39972d4a434e674cd0e36733bac937e870c985",
+        "scope": "p177-003",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "91e1680f36f667e976074be781d224b56aad1aada307b4ba9d6dcbc6578b3957",
+        "draftSha256": "db7fefd761da3dcb90c58369e155e267a1a37214be0feb5fba6a3461d8857525"
       }
     }
   ]

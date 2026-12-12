@@ -4,12 +4,12 @@
 
 | 性质 | 数量 | 处理状态 |
 |---|---:|---|
-| 有具体修订记录的缺陷（`recorded_defect`） | 191 | `fixed_pending_review` |
-| 待验证的翻译风险（`translation_risk`） | 23 | `needs_verification` |
+| 有具体修订记录的缺陷（`recorded_defect`） | 199 | `fixed_pending_review` |
+| 待验证的翻译风险（`translation_risk`） | 22 | `needs_verification` |
 | 原书或抽取疑点（`source_question`） | 18 | `needs_verification` |
 | 图表与排版任务（`visual_task`） | 19 | `layout_pending` |
 | 常规验收任务（`acceptance_check`） | 47 | `pending_check` |
-| 合计 | 298 | 未关闭 |
+| 合计 | 305 | 未关闭 |
 
 ## 逐篇分流
 
@@ -29,7 +29,7 @@
 | [chapter-9](./chapter-9.md) | C9-12、C9-13、C9-14、C9-IND-01、C9-IND-02、C9-IND-03、C9-IND-04、C9-IND-05、C9-IND-06、C9-IND-07、C9-IND-08、C9-IND-09、C9-IND-10、C9-IND-11、C9-IND-12、C9-IND-13 | C9-04、C9-08 | C9-01、C9-10 | C9-02、C9-06、C9-07 | C9-03、C9-05、C9-09、C9-11 |
 | [chapter-10](./chapter-10.md) | C10-07、C10-11、C10-12、C10-13、C10-IND-01、C10-IND-02、C10-IND-03、C10-IND-04、C10-IND-05、C10-IND-06、C10-IND-07、C10-IND-08、C10-IND-09 | C10-01、C10-04 | C10-06、C10-SRC-01 | C10-02 | C10-03、C10-05、C10-08、C10-09、C10-10 |
 | [chapter-11](./chapter-11.md) | C11-06、C11-07、C11-12、C11-IND-01、C11-IND-02、C11-IND-03、C11-IND-04、C11-IND-05、C11-IND-06、C11-IND-07、C11-IND-08、C11-IND-09、C11-IND-10 | C11-08 | — | C11-03 | C11-01、C11-02、C11-04、C11-05、C11-09、C11-10、C11-11 |
-| [chapter-12](./chapter-12.md) | C12-01、C12-02、C12-04、C12-10 | C12-03、C12-06 | C12-07 | — | C12-05、C12-08、C12-09 |
+| [chapter-12](./chapter-12.md) | C12-01、C12-02、C12-04、C12-06、C12-10、C12-IND-01、C12-IND-02、C12-IND-03、C12-IND-04、C12-IND-05、C12-IND-06、C12-IND-07 | C12-03 | C12-07 | — | C12-05、C12-08、C12-09 |
 | [chapter-13](./chapter-13.md) | C13-13 | C13-01、C13-02、C13-03、C13-04、C13-07、C13-08 | — | C13-10、C13-11 | C13-05、C13-06、C13-09、C13-12 |
 | [index](./index.md) | — | INDEX-08 | INDEX-03、INDEX-04、INDEX-06 | — | INDEX-01、INDEX-02、INDEX-05、INDEX-07 |
 
@@ -96,3 +96,7 @@ FM-IND-01 已在实际PDF与当前草稿中确认修订正确，见[书前信息
 ## 2026-12-12 · 第11章复核发现
 
 历史12项补证，修订13项（新增10、原编号续修3），总台账298项，见[第11章记录](./chapter-11.md)。
+
+## 2026-12-12 · 第12章复核发现
+
+历史10项补证，修订10项（新增7、原编号续修3），总台账305项，见[第12章记录](./chapter-12.md)。

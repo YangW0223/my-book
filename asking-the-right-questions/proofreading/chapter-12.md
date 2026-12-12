@@ -39,3 +39,24 @@
 - **P1概念**：原文条件 `If corporations are to be treated as persons` 是探讨公司具有法律上主体地位的假设性前提；译作“具有个人身份的主体”容易被理解为自然人身份，现用“法律意义上的‘人’”，明确这里是附条件的论证，不确认该法律主张正确。
 - **P2**：`p170-008` 原文仅为印刷页码155，移走编辑性的“原书印刷页码”提示。
 - 修订后草稿SHA-256：`c9e02c504067a1b2150a7c6d9f9cf3dddd33b0cd2288e61e967045af89d1e253`。原书关于总统历史政策的争议仍保持OPEN；本次没有独立审校，也未生成正式HTML。
+
+
+## 2026-12-12 · 第12章全单元原件复核
+
+- 固定基准 `7e39972d4a434e674cd0e36733bac937e870c985`，本轮继续使用经实际核验的第12版191页PDF（SHA-256 `0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544`）。查看170–177页全部8页渲染，逐项对照44/44英文及中文块。源/旧稿SHA-256 `91e1680f36f667e976074be781d224b56aad1aada307b4ba9d6dcbc6578b3957` / `c9e02c504067a1b2150a7c6d9f9cf3dddd33b0cd2288e61e967045af89d1e253` 与manifest一致。
+- 重点检查五条维和备选条件、三条if-clauses、儿童广告三条替代结论、三篇练习和两篇示范回答。保留原书时代例证与限定，不擅自验证或更改法律及历史事实。复核历史10项；局部修订10项（P1 4、P2 6；新增编号7、续修3），实际修改10个译文块。
+
+| ID／来源块 | 等级 | 英文依据 | 修订原因 |
+|---|---|---|---|
+| C12-01 · p170-007 | P1 | criminalize | 刑事定罪比一般违法更强；保留原书在设问中使用的法律力度，不把例题当作法律事实。 |
+| C12-IND-01 · p171-002 | P2 | will be better prepared to discover | 仅指更有条件发现更强结论，不保证一定能发现。 |
+| C12-02 · p172-002 | P1 | one should allow stem cell research | 保留特定条件下的规范性主张should allow，不弱化为许可的可能性，也不改成要求开展研究。 |
+| C12-IND-02 · p172-003 | P2 | Black-and-white thinking is deceptively quick and satisfying | 恢复deceptively所指的误导性，不仅描述思考速度。 |
+| C12-IND-03 · p172-005 | P2 | a tentative decision or opinion that calls for commitment and eventual action | 恢复暂定判断也要求承诺及最终行动的含义。 |
+| C12-IND-04 · p173-002 | P2 | in the absence of any data or definitions | 原书说缺乏任何数据或定义，而不是缺少进一步资料。 |
+| C12-IND-05 · p173-006 | P2 | lower end of the economic spectrum | 经济处境不限于收入单一指标。 |
+| C12-IND-06 · p174-002 | P2 | a clear antagonist | 与主人公对立的角色并非必然是道德上的反派。 |
+| C12-06 · p175-002 | P1 | should not make such ads illegal | 原文不额外限定全面禁止；维持监管与定为违法之间的区别。 |
+| C12-IND-07 · p177-003 | P1 | perhaps we need to modify the Constitution via legal interpretations | 保留maybe need的规范性力度及通过法律解释调整的方式，不擅自认定实际法律可行。 |
+
+- 新稿SHA-256 `db7fefd761da3dcb90c58369e155e267a1a37214be0feb5fba6a3461d8857525`；原文及44个稳定ID不变。未获得独立审校者的身份与审查证据，G2–G5未放行；无正式发布。

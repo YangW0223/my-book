@@ -23,3 +23,36 @@
 - **九项依旧OPEN**，因为独立审校、图形正式复现及议题事实核验未完成；不可将本轮自检记为已独审。
 
 - **C12-10（OPEN）**：PDF175页 `p175-002` 企业作为 `persons` 的条件性法律概念已修订以防自然人/法人混淆；独立审校仍须检查原文条件与各项备选结论的关系。
+
+
+## 2026-12-12 · 原件复核及局部修订
+
+| 历史编号 | 本轮核对结果 |
+|---|---|
+| C12-01 | 核对儿童广告论证和跨页衔接，恢复criminalize的力度。 |
+| C12-02 | 核对二元思维与条件式允许研究；恢复should allow的规范性力度。 |
+| C12-03 | 灰度思维的定义、化学专业的职业前景与AI设备修饰关系核对。 |
+| C12-04 | 跨页信息衔接无重复，恢复暂定决定的承诺和行动要求。 |
+| C12-05 | 五条维和条件、三条if-clauses逐项对照，保留框内条件分支。 |
+| C12-06 | 三项备选结论与事实/逻辑/价值偏好的关系核对，恢复第三项禁止与监管的区别。 |
+| C12-07 | 确认特朗普与社区学院计划为原版练习表述；未做外部史实认证，不改写原作者。 |
+| C12-08 | 三篇练习、两篇示范回答；原书宪法解释的条件性主张核对，不补写第三篇。 |
+| C12-09 | 全部8页实际图像查阅、44个源译块对照，正式视觉验收及独立审校待完成。 |
+| C12-10 | 企业法律人格以法律意义上的人表达，保留if条件，不推断法律成立与否。 |
+
+### 本轮修订
+
+| ID／来源块 | 等级 | 英文依据 | 修订原因 |
+|---|---|---|---|
+| C12-01 · p170-007 | P1 | criminalize | 刑事定罪比一般违法更强；保留原书在设问中使用的法律力度，不把例题当作法律事实。 |
+| C12-IND-01 · p171-002 | P2 | will be better prepared to discover | 仅指更有条件发现更强结论，不保证一定能发现。 |
+| C12-02 · p172-002 | P1 | one should allow stem cell research | 保留特定条件下的规范性主张should allow，不弱化为许可的可能性，也不改成要求开展研究。 |
+| C12-IND-02 · p172-003 | P2 | Black-and-white thinking is deceptively quick and satisfying | 恢复deceptively所指的误导性，不仅描述思考速度。 |
+| C12-IND-03 · p172-005 | P2 | a tentative decision or opinion that calls for commitment and eventual action | 恢复暂定判断也要求承诺及最终行动的含义。 |
+| C12-IND-04 · p173-002 | P2 | in the absence of any data or definitions | 原书说缺乏任何数据或定义，而不是缺少进一步资料。 |
+| C12-IND-05 · p173-006 | P2 | lower end of the economic spectrum | 经济处境不限于收入单一指标。 |
+| C12-IND-06 · p174-002 | P2 | a clear antagonist | 与主人公对立的角色并非必然是道德上的反派。 |
+| C12-06 · p175-002 | P1 | should not make such ads illegal | 原文不额外限定全面禁止；维持监管与定为违法之间的区别。 |
+| C12-IND-07 · p177-003 | P1 | perhaps we need to modify the Constitution via legal interpretations | 保留maybe need的规范性力度及通过法律解释调整的方式，不擅自认定实际法律可行。 |
+
+- 所有修订待独立确认；原编号续修不重复登记，未关闭任何历史项。新稿SHA-256 `db7fefd761da3dcb90c58369e155e267a1a37214be0feb5fba6a3461d8857525`。
