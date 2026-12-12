@@ -1102,7 +1102,7 @@
       "plannedUnits": "章首引入；Scarcity: Less Is Best and Loss Is Worst；Psychological Reactance（按年龄、审查、降低逆反小节拆分）；Optimal Conditions（按小节）；Defense；SUMMARY",
       "status": "partial_draft",
       "sourceAuditStatus": "source_blocks_registered_all_6_images_viewed",
-      "translatorSelfReviewStatus": "not_started",
+      "translatorSelfReviewStatus": "reviewed_accessible_blocks_pending_g1_resolution",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/chapter-6.json",
       "draftPath": "drafts/chapter-6.json",
@@ -1144,7 +1144,7 @@
       "draftArchive": {
         "status": "uploaded_private_library",
         "location": "/my-book/influence/drafts/chapter-6.json",
-        "sha256": "69d8d347909211f4583156ac4765d8aa1fe70df097b9397499919fb406040155"
+        "sha256": "f7d7f0cfaacbb2f243f2e945ad11c075aa1674a30d69de10c961fa64adefffff"
       },
       "sourceArchive": {
         "location": "/my-book/influence/sources/chapter-6.json",
@@ -1152,14 +1152,56 @@
       },
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/chapter-6.md",
-        "status": "coverage_record_only"
+        "status": "translator_self_review_accessible_scope_complete_g1_blocked",
+        "sha256": "2b14c1d853c8c388e4f20b85e84c28667c090ec848fd8153e2ddb1b703b17da7"
       },
       "pendingItems": [
-        "chapter-6-085：文学作品悲剧性自杀的原文措辞采用非浪漫化表达；非逐句完整翻译。",
-        "chapter-6-119、121：原文 additional 6 percent 按原文保留，独审时核对百分比与百分点的区分。",
-        "chapter-6-111：原文喜好原理一处主语指代待独审核对。",
-        "三遍自检及独立审校未执行。"
-      ]
+        "chapter-6-085：原文将两位虚构人物的悲剧性自杀描述为获得永久结合的行为；初稿保留悲剧事实与心理逆反论点，避免浪漫化表述，非完全逐句翻译。",
+        "独立审校待执行。",
+        "公开传播许可待核验。"
+      ],
+      "initialReviewPartial": {
+        "date": "2026-12-12",
+        "status": "all_accessible_blocks_self_reviewed_g1_blocked",
+        "passes": [
+          "source_comparison",
+          "chinese_readthrough",
+          "final_source_recheck"
+        ],
+        "reviewedBlockCount": 212,
+        "fullySelfReviewedBlockCount": 211,
+        "correctedBlocks": 149,
+        "closedEarlierPendingBlocks": [],
+        "remainingG1": [
+          "chapter-6-085"
+        ],
+        "completedUnits": [
+          "T00",
+          "T01",
+          "T02",
+          "T03",
+          "T04",
+          "T06",
+          "T07",
+          "T08",
+          "T09",
+          "T10",
+          "T11",
+          "T12",
+          "T13",
+          "T14",
+          "notes"
+        ],
+        "sourceSha256": "1ca9bae6bac0c5b1c2037d2557779aa804fb7f422be8aaf1c19e7a203cf0a8f2",
+        "previousDraftSha256": "69d8d347909211f4583156ac4765d8aa1fe70df097b9397499919fb406040155",
+        "readbackSha256": "f7d7f0cfaacbb2f243f2e945ad11c075aa1674a30d69de10c961fa64adefffff",
+        "proofreadingReadbackSha256": "2b14c1d853c8c388e4f20b85e84c28667c090ec848fd8153e2ddb1b703b17da7",
+        "verifiedOriginalMarkupHashes": 212,
+        "visuallyReviewedImages": 6,
+        "verifiedNoteTargets": 8,
+        "independentReviewStatus": "not_started",
+        "nextUnit": "chapter-7"
+      }
     },
     {
       "id": "chapter-7",
@@ -1908,7 +1950,7 @@
     "status": "preparing",
     "partialDraftCount": 7,
     "translatorSelfReviewCompletedCount": 8,
-    "currentTask": "chapter-6",
-    "accessibleScopeReviewCompletedButG1BlockedCount": 3
+    "currentTask": "chapter-7",
+    "accessibleScopeReviewCompletedButG1BlockedCount": 4
   }
 }
