@@ -1,3 +1,33 @@
+# 第 19 章 · 理解的错觉 · 修订与独立复核
+
+2026-12-12　|　G2 通过　|　私人审定稿，未发布
+
+修订与自检由 AI 代理 prospects 完成，独立复核由 AI 代理 prediction 完成。覆盖 60 组，从 `chapter-19-001` 到 `chapter-19-060`。修订 12 处译文，另列 1 条译注。
+
+## 核验版本
+
+- 原版 EPUB SHA-256　`42b95962005cffe54197bc782d75ab5c75e58df8a2edbfc26ccbaad86c927bd3`
+- 英文块 `sources/chapter-19.json`　`0b634cbe04763a6936a755cadebc96b6de8882f0d5ca363677dc77d15f891788`
+- 初稿 `drafts/chapter-19.json`　`c7366f1b14b7d91735394a3b0ddee37262f73053826f3b54163203ed5fb1a03e`
+- 修订单 `revisions/chapter-19.json`　`bcd8a00898b567eef3111a61872db1881ad7c61e816de1a78d4a7618e3a2c23a`
+- 审定稿 `translations/chapter-19.json`　`078a38d7ae7d8a97156f0f85f28abd589670fb78d020b3f7992194aa368fea5d`
+
+## 复核范围
+
+全篇逐块对照，中文通读，复核修订及相邻内容。分篇保留校注和版本差异，审校包中可按编号查阅英文依据、原译、处理结果、定稿和独立结论。
+
+[首轮审读记录](./independent-01/chapter-19.md) · [篇章进度](../todo/chapter-19.md)
+
+- chapter-19-007.1 · P2 · 已修订 · 已复核
+- chapter-19-014.1 · P1 · 已修订 · 已复核
+- chapter-19-027.1 · P2 · 已修订 · 已复核
+- chapter-19-030.1 · P2 · 已修订 · 已复核
+- chapter-19-040.1 · P2 · 已修订 · 已复核
+
+---
+
+## 归档的初稿记录（仅反映当时进度）
+
 # 第19章：理解的错觉审校状态记录（初稿阶段）
 
 - 原件 SHA-256：`42b95962005cffe54197bc782d75ab5c75e58df8a2edbfc26ccbaad86c927bd3`。
