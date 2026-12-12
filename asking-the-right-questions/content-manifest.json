@@ -180,7 +180,8 @@
       "draftSha256": "a48460b68d30cec9126866bc7a74f57635de764b1b6e9fff4c02ec7681a6a8b7",
       "selfReviewReportPath": "proofreading/chapter-4.md",
       "issueLogPath": "issues/chapter-4.md",
-      "openIssueCount": 6
+      "openIssueCount": 6,
+      "preflightNotePath": "proofreading/preflight-chapter-4.md"
     },
     {
       "id": "chapter-5",

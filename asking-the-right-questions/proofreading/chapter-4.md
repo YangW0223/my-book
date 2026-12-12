@@ -33,3 +33,7 @@
 ## 未完成
 - 独立审校：没有第二审校者独立逐块确认 81/81 块，仍有 `issues/chapter-4.md` 所列开放事项。
 - G2 还未正式放行，不写 `translations/chapter-4.json`，不发布 HTML。
+
+## 2026-12-12 · 审前定向复核补记
+
+第55页图形、53/54与60/61跨页句、62页Brandeis年代及66页cost/paper指代已查阅并记录在[preflight-chapter-4.md](./preflight-chapter-4.md)。没有第二位审校者全篇校验，译文未变，G2仍未通过。

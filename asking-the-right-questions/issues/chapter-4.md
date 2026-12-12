@@ -12,3 +12,11 @@
 | C4-06 | PDF 63–66 · p63-005…p66-002 | 三篇练习只提供材料 1、2 的示范回答，第三篇无原书示范答案；核对全部实际内容及引文。 | OPEN |
 
 所有疑点须由未参与译者自检的审校者独立复核后才能闭环。
+
+## 2026-12-12 · 审前定向核对证据
+
+- C4-01：PDF55页已目视确认4条带勾的灰色向右箭头标签及图题，顺序与当前英中源块对应。
+- C4-02/C4-03：PDF53–54和60–61页的两组跨页句重新按原版检查，当前草稿对应关系一致，建议正式页面自动合并跨页段落。
+- C4-04：Brandeis关于“right to be let alone”的用语已见于1890年的[馆藏原文](https://www.brandeis.edu/library/archives/exhibits/ldb-100/career/privacy.shtml)，并见于1928年[异议意见](https://www.law.cornell.edu/constitution-conan/amendment-5/right-to-privacy-pre-modern-doctrine)；目前没有证据确认原书所写1923年的具体来源，不能断言其绝对错误，保留原书说法，待独立审校考证。
+- C4-05：PDF66页确为reduced cost argument而非paper usage，译文忠实保留；两者逻辑衔接可疑但未擅改。
+- 本项是定向预核不是独审，详情见[preflight-chapter-4.md](../proofreading/preflight-chapter-4.md)。全部C4事项仍OPEN。
