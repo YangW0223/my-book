@@ -2282,10 +2282,10 @@
       "imageReferences": 0,
       "noteReferences": 0,
       "plannedUnits": "按原字母序分批；核对原印刷页码和索引词，中文索引词保留英文检索键；不得编造中文页面位置",
-      "status": "draft",
-      "sourceAuditStatus": "source_blocks_registered_all_index_entries_mapped",
-      "translatorSelfReviewStatus": "completed_pending_independent_review",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "sourceAuditStatus": "source_rechecked_g1_complete",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "passed",
       "sourcePath": "sources/index.json",
       "draftPath": "drafts/index.json",
       "translationPath": "translations/index.json",
@@ -2313,7 +2313,7 @@
       "draftArchive": {
         "status": "uploaded_private_library",
         "location": "/my-book/influence/drafts/index.json",
-        "sha256": "cb78b1e0137389cb53594c8ddc05aa8ee9d64ec4c705fe7edb30c6a85a438f22"
+        "sha256": "2ea862d2213f5a5b95f7a3c22037ef0cee38a5c7971e297dd1c76c86c2945c98"
       },
       "sourceArchive": {
         "location": "/my-book/influence/sources/index.json",
@@ -2321,11 +2321,10 @@
       },
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/index.md",
-        "status": "translator_self_review_completed",
-        "sha256": "cc596082eacdeb171374aee5b8e65e74a5e9562e0e6f418d2f3d00b189780515"
+        "status": "passed",
+        "sha256": "45000ac37d552d1b7cf1019a1c29837eb2fbe27c54ce94b193d14685aa09207e"
       },
       "pendingItems": [
-        "独立审校待执行。",
         "公开传播许可待核验。"
       ],
       "initialReview": {
@@ -2341,6 +2340,28 @@
         "noteTargets": 0,
         "independentReviewStatus": "not_started",
         "nextUnit": "about-the-author"
+      },
+      "independentReview": {
+        "date": "2026-12-12",
+        "reviewer": "front_g2",
+        "reviewedBlocks": 2042,
+        "receivedDraftSha256": "cb78b1e0137389cb53594c8ddc05aa8ee9d64ec4c705fe7edb30c6a85a438f22",
+        "recheckedDraftSha256": "2ea862d2213f5a5b95f7a3c22037ef0cee38a5c7971e297dd1c76c86c2945c98",
+        "sourceSha256": "5ff0ac65893b0b37cd4fed8c690360f0ae66fae120285e721c57c7187198680d",
+        "changedBlocks": 37,
+        "editsByLevel": {
+          "P2": 30,
+          "P1": 7
+        },
+        "resolvedIds": [],
+        "openIds": [],
+        "proofreadingSha256": "45000ac37d552d1b7cf1019a1c29837eb2fbe27c54ce94b193d14685aa09207e",
+        "decision": "passed"
+      },
+      "translationArchive": {
+        "status": "verified_private",
+        "location": "/my-book/influence/translations/index.json",
+        "sha256": "91c24b24a2510642202f1f9bbb29d199478686940aeb1ca637a4f632acbd0370"
       }
     },
     {
@@ -2743,13 +2764,13 @@
   "progress": {
     "totalSpineEntries": 25,
     "bodyChapters": 9,
-    "draftCount": 7,
-    "independentReviewPassedCount": 17,
+    "draftCount": 6,
+    "independentReviewPassedCount": 18,
     "publishedChapterCount": 0,
     "status": "preparing",
     "partialDraftCount": 1,
     "translatorSelfReviewCompletedCount": 24,
-    "currentTask": "independent-review:index",
+    "currentTask": "independent-review:about-the-author",
     "accessibleScopeReviewCompletedButG1BlockedCount": 1,
     "translatorSelfReviewCoverageCount": 25,
     "initialReviewCoverageStatus": "complete_with_open_items",
@@ -2764,9 +2785,9 @@
       "reconciledAuthorNoteParagraphs": 176,
       "reviewedChapterImageOccurrences": 58
     },
-    "independentReviewCoverageCount": 18,
+    "independentReviewCoverageCount": 19,
     "independentReviewOpenCount": 1,
-    "privateTranslationCount": 17,
+    "privateTranslationCount": 18,
     "pendingMappings": 2
   }
 }
