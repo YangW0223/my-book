@@ -14,7 +14,7 @@
 
 | 顺序 | 任务 | PDF 物理页 | 英文词数（估计） | 状态 | TODO |
 | ---: | --- | ---: | ---: | --- | --- |
-| 1 | 封面、扉页与版权页 | 1–5 | ≈397 | 未开始 | [front-matter](./todo/front-matter.md) |
+| 1 | 封面、扉页与版权页 | 1–5 | ≈397 | 草稿完成，未审校 | [front-matter](./todo/front-matter.md) |
 | 2 | 原书目录 | 6–10 | ≈675 | 未开始 | [table-of-contents](./todo/table-of-contents.md) |
 | 3 | 序言 | 12–15 | ≈1,635 | 未开始 | [preface](./todo/preface.md) |
 | 4 | 第 1 章 · 正确提问的益处与方法 | 16–30 | ≈6,159 | 未开始 | [chapter-1](./todo/chapter-1.md) |
@@ -129,6 +129,7 @@
 ## 6. 当前准备阶段、风险与恢复顺序
 
 - 已核实 PDF 的版次、作者、页数、哈希、书前目录、13 章边界和内部 Final Words；并已把 PDF **私人归档**。
+- 已完成：书前信息 PDF 1–5 页初译草稿，尚未独立审校。
 - 待做：逐页图表/图片/页眉页脚与文字提取对照；对这次完整 PDF 建立每章英文来源块；翻译、三遍自检、独立审校和发布。
 - 恢复顺序：根 `AGENTS.md` → `TRANSLATION_PLAN.md` → `TRANSLATION_STANDARDS.md` → 本书 `AGENTS.md` → 本计划 → [TODO 总索引](./todo/README.md) → 当前篇 TODO → 本版 PDF 真实文件和哈希 → GitHub 当前分支。
 - 旧版无效提交定位见 [VERSION_MIGRATION.md](./VERSION_MIGRATION.md)。若后续要将原版 PDF 公开推送，必须先独立确认传播权限；私人文件库已保存不等于 GitHub 文件可访问。

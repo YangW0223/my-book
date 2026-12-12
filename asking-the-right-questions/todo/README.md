@@ -5,14 +5,14 @@
 - 原文：Pearson 2018，**Twelfth Edition**，191 PDF 物理页，SHA-256 `0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544`。
 - 原文私人归档：`/my-book/asking-the-right-questions/original/Asking-the-Right-Questions-12th-Edition-English.pdf`；**GitHub 仅记录来源元数据，未上传完整 PDF**。
 - [本书详细计划](../translation-plan.md) · [版本迁移说明](../VERSION_MIGRATION.md) · [全仓翻译标准](../../TRANSLATION_STANDARDS.md)
-- **下一篇**：[书前信息](./front-matter.md) → [目录](./table-of-contents.md) → [序言](./preface.md) → [第 1 章](./chapter-1.md)；可根据翻译工作优先处理序言，但不能跳过版本校验与来源完整性检查。
+- **下一篇**：[目录](./table-of-contents.md) → [序言](./preface.md) → [序言](./preface.md) → [第 1 章](./chapter-1.md)；可根据翻译工作优先处理序言，但不能跳过版本校验与来源完整性检查。
 - 所有初译写入 `drafts/`；不同审校者完成独立校对之后才可进入 `translations/`。清单不预勾选内容任务。
 
 ## 新版完整篇章任务表
 
 | 顺序 | 任务 | PDF 物理页 | 英文词数（估计） | 状态 | TODO |
 | ---: | --- | ---: | ---: | --- | --- |
-| 1 | 封面、扉页与版权页 | 1–5 | ≈397 | 未开始 | [front-matter](./todo/front-matter.md) |
+| 1 | 封面、扉页与版权页 | 1–5 | ≈397 | 草稿完成，未审校 | [front-matter](./front-matter.md) |
 | 2 | 原书目录 | 6–10 | ≈675 | 未开始 | [table-of-contents](./todo/table-of-contents.md) |
 | 3 | 序言 | 12–15 | ≈1,635 | 未开始 | [preface](./todo/preface.md) |
 | 4 | 第 1 章 · 正确提问的益处与方法 | 16–30 | ≈6,159 | 未开始 | [chapter-1](./todo/chapter-1.md) |
@@ -35,11 +35,15 @@
 - [x] 读取用户新上传的 PDF，确定第 12 版/2018年、书名和作者。
 - [x] 计算新 PDF 文件大小、191 页数及 SHA-256，并核实主要 TOC 与章节分界。
 - [x] 将 PDF 二进制保存至私人文件库对应书籍原文路径。
-- [ ] 在开始逐章翻译时，现场重新取得并计算本版 PDF SHA；确认工作环境能访问上述私人归档。
+- [x] 本轮重新读取用户上传的第 12 版 PDF，在当前工作环境计算 SHA-256 并确认与私人归档登记哈希一致。
 - [ ] 对整份 PDF 逐页人工校对插图、文字、表格、图题、练习、示范回答及跨页断句。
 - [ ] 为每章建立真实来源块及图片/图表索引；不得移植第 8 版 `sources/` 数据。
 - [ ] 如计划在公开 GitHub 发布完整英文原书，先确认有合法公开传播权限；未确认时继续私人归档。
 - [ ] 在第一篇正式发布前，确认当前构建/阅读模板对图表、插图和印刷页码的支持。
+
+## 实际草稿进度
+
+- **2026-12-12**：书前信息 PDF 1–5 页已初译（33 个来源块，对应简体中文）；G2 独立审校及发布未开始。第 1–13 章仍为 0/13。
 
 ## 历史废止与注意事项
 

@@ -27,7 +27,7 @@
     {
       "id": "front-matter",
       "kind": "front_matter",
-      "status": "not_started",
+      "status": "draft",
       "pdfPages": [
         1,
         5
@@ -35,9 +35,12 @@
       "title": "Cover, Title Page and Copyright Page",
       "titleZhWorking": "封面、扉页与版权页",
       "estimatedEnglishWords": 397,
-      "chapterSectionAuditStatus": "toc_checked_full_visual_audit_pending",
+      "chapterSectionAuditStatus": "PDF pages 1-5 visually/text inspected; cover illustration referenced, not copied",
       "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started"
+      "independentReviewStatus": "not_started",
+      "sourcePath": "sources/front-matter.json",
+      "draftPath": "drafts/front-matter.json",
+      "sourceBlockCount": 33
     },
     {
       "id": "table-of-contents",
@@ -331,5 +334,5 @@
     }
   ],
   "lastPlanningAudit": "2026-12-12: PDF metadata, TOC, bookmarks and section boundary audit completed; full visual QA not yet performed",
-  "lastContentProgressAudit": "2026-12-12: eighth-edition translations withdrawn; twelfth-edition translation not started"
+  "lastContentProgressAudit": "2026-12-12: twelfth-edition front-matter draft complete; no reviews"
 }

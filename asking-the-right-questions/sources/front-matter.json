@@ -1,0 +1,233 @@
+{
+  "id": "front-matter",
+  "kind": "front_matter",
+  "titleEn": "Cover, Title Page and Copyright Page",
+  "originalSha256": "0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544",
+  "pdfPages": [
+    1,
+    5
+  ],
+  "format": "PDF",
+  "blocks": [
+    {
+      "id": "p1-001",
+      "pdfPage": 1,
+      "kind": "cover_title",
+      "text": "ASKING THE RIGHT QUESTIONS\nA GUIDE TO CRITICAL THINKING"
+    },
+    {
+      "id": "p1-002",
+      "pdfPage": 1,
+      "kind": "cover_credit",
+      "text": "M. NEIL BROWNE\nSTUART M. KEELEY\nTWELFTH EDITION"
+    },
+    {
+      "id": "p2-001",
+      "pdfPage": 2,
+      "kind": "half_title",
+      "text": "Asking the Right Questions"
+    },
+    {
+      "id": "p3-001",
+      "pdfPage": 3,
+      "kind": "blank_page_note",
+      "text": "This page intentionally left blank"
+    },
+    {
+      "id": "p4-001",
+      "pdfPage": 4,
+      "kind": "edition",
+      "text": "Twelfth Edition"
+    },
+    {
+      "id": "p4-002",
+      "pdfPage": 4,
+      "kind": "title_and_subtitle",
+      "text": "Asking the Right Questions\nA Guide to Critical Thinking"
+    },
+    {
+      "id": "p4-003",
+      "pdfPage": 4,
+      "kind": "author_affiliation",
+      "text": "M. Neil Browne\nStuart M. Keeley\nBowling Green State University"
+    },
+    {
+      "id": "p4-004",
+      "pdfPage": 4,
+      "kind": "contributor",
+      "text": "Mary Vasudeva\nCritical Thinking and Writing Contributor"
+    },
+    {
+      "id": "p4-005",
+      "pdfPage": 4,
+      "kind": "publisher_imprint",
+      "text": "330 Hudson Street, NY, NY 10013\nPearson"
+    },
+    {
+      "id": "p5-001",
+      "pdfPage": 5,
+      "kind": "production_credit",
+      "text": "VP & Portfolio Manager: Eric Stano"
+    },
+    {
+      "id": "p5-002",
+      "pdfPage": 5,
+      "kind": "production_credit",
+      "text": "Development Editor: Kassi Radomski"
+    },
+    {
+      "id": "p5-003",
+      "pdfPage": 5,
+      "kind": "production_credit",
+      "text": "Marketing Manager: Nicholas Bolt"
+    },
+    {
+      "id": "p5-004",
+      "pdfPage": 5,
+      "kind": "production_credit",
+      "text": "Program Manager: Rachel Harbour"
+    },
+    {
+      "id": "p5-005",
+      "pdfPage": 5,
+      "kind": "production_credit",
+      "text": "Project Manager: iEnergizer Aptara®, Ltd."
+    },
+    {
+      "id": "p5-006",
+      "pdfPage": 5,
+      "kind": "production_credit",
+      "text": "Cover Designer: Pentagram"
+    },
+    {
+      "id": "p5-007",
+      "pdfPage": 5,
+      "kind": "production_credit",
+      "text": "Cover Illustration: Anuj Shrestha"
+    },
+    {
+      "id": "p5-008",
+      "pdfPage": 5,
+      "kind": "production_credit",
+      "text": "Manufacturing Buyer: Roy L. Pickering, Jr."
+    },
+    {
+      "id": "p5-009",
+      "pdfPage": 5,
+      "kind": "production_credit",
+      "text": "Printer/Binder: R.R. Donnelley/Crawfordsville"
+    },
+    {
+      "id": "p5-010",
+      "pdfPage": 5,
+      "kind": "production_credit",
+      "text": "Cover Printer: Phoenix Color/Hagerstown"
+    },
+    {
+      "id": "p5-011",
+      "pdfPage": 5,
+      "kind": "permissions_note",
+      "text": "Credits and acknowledgments borrowed from other sources and reproduced, with permission, in this textbook appear on appropriate page within text."
+    },
+    {
+      "id": "p5-012",
+      "pdfPage": 5,
+      "kind": "trademark_note",
+      "text": "PEARSON, ALWAYS LEARNING, and MYWRITINGLAB are exclusive trademarks in the United States and/or other countries owned by Pearson Education, Inc., or its affiliates."
+    },
+    {
+      "id": "p5-013",
+      "pdfPage": 5,
+      "kind": "third_party_trademarks",
+      "text": "Unless otherwise indicated herein, any third-party trademarks that may appear in this work are the property of their respective owners and any references to third-party trademarks, logos, or other trade dress are for demonstrative or descriptive purposes only. Such references are not intended to imply any sponsorship, endorsement, authorization, or promotion of Pearson’s products by the owners of such marks, or any relationship between the owner and Pearson Education, Inc., or its affiliates, authors, licensees, or distributors."
+    },
+    {
+      "id": "p5-014",
+      "pdfPage": 5,
+      "kind": "copyright_notice",
+      "text": "Copyright © 2018, 2015, 2012 by Pearson Education, Inc. All Rights Reserved. Printed in the United States of America. This publication is protected by copyright, and permission should be obtained from the publisher prior to any prohibited reproduction, storage in a retrieval system, or transmission in any form or by any means, electronic, mechanical, photocopying, recording, or otherwise. For information regarding permissions, request forms and the appropriate contacts within the Pearson Education Global Rights & Permissions Department, please visit www.pearsoned.com/permissions/."
+    },
+    {
+      "id": "p5-015",
+      "pdfPage": 5,
+      "kind": "catalog_heading",
+      "text": "Library of Congress Cataloging-in-Publication Data"
+    },
+    {
+      "id": "p5-016",
+      "pdfPage": 5,
+      "kind": "catalog_names",
+      "text": "Names: Browne, M. Neil, 1944- author. | Keeley, Stuart M., 1941- author."
+    },
+    {
+      "id": "p5-017",
+      "pdfPage": 5,
+      "kind": "catalog_title",
+      "text": "Title: Asking the right questions: a guide to critical thinking/M. Neil Browne, Stuart M. Keeley."
+    },
+    {
+      "id": "p5-018",
+      "pdfPage": 5,
+      "kind": "catalog_description",
+      "text": "Description: Twelfth edition. | New York, NY : Pearson, [2018] | Includes index."
+    },
+    {
+      "id": "p5-019",
+      "pdfPage": 5,
+      "kind": "catalog_identifiers",
+      "text": "Identifiers: LCCN 2017017978 | ISBN 9780134431994 (pbk.) | ISBN 0134431995 (pbk.) | ISBN 9780134425610 (á la carte) | ISBN 0134425618 (á la carte) | ISBN 9780134425603 (instructor’s review copy) | ISBN 013442560X (instructor’s review copy)"
+    },
+    {
+      "id": "p5-020",
+      "pdfPage": 5,
+      "kind": "catalog_subjects",
+      "text": "Subjects: LCSH: Criticism. | Critical thinking."
+    },
+    {
+      "id": "p5-021",
+      "pdfPage": 5,
+      "kind": "catalog_classification",
+      "text": "Classification: LCC PN83 .B785 2018 | DDC 808—dc23 LC record available at https://lccn.loc.gov/2017017978"
+    },
+    {
+      "id": "p5-022",
+      "pdfPage": 5,
+      "kind": "student_isbn",
+      "text": "Student Edition\nISBN-13: 978-0-13-443199-4\nISBN-10: 0-13-443199-5"
+    },
+    {
+      "id": "p5-023",
+      "pdfPage": 5,
+      "kind": "a_la_carte_isbn",
+      "text": "À la Carte\nISBN-13: 978-0-13-442561-0\nISBN-10: 0-13-442561-8"
+    },
+    {
+      "id": "p5-024",
+      "pdfPage": 5,
+      "kind": "printer_key",
+      "text": "1 17"
+    }
+  ],
+  "visualAssets": [
+    {
+      "pdfPage": 1,
+      "type": "cover_illustration",
+      "status": "not_reproduced_in_draft",
+      "note": "封面是对话场景的插画；译稿仅存文字，不宣称复制或修改图片。封面版权署名在第 5 页。"
+    },
+    {
+      "pdfPage": 4,
+      "type": "publisher_logo",
+      "status": "text_and_identity_recorded"
+    },
+    {
+      "pdfPage": 5,
+      "type": "publisher_logo",
+      "status": "text_and_identity_recorded"
+    }
+  ],
+  "notes": [
+    "PDF 第 3 页带有“This page intentionally left blank”提示，单独保留为元信息。",
+    "法律/商标和编目页内容按第 12 版逐项草译，英文专有名称、LCCN、ISBN 和 URL 原样保留；不能将翻译视为出版许可。"
+  ]
+}

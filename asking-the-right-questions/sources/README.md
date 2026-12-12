@@ -1,7 +1,10 @@
 # 英文来源块 · 第 12 版
 
-**本目录已清理第 8 版所有 `sources/*.json` 旧块，当前没有第 12 版逐章来源块。** 它们不能混入新版翻译。
+**本目录已清理第 8 版所有 `sources/*.json` 旧块，目前已建立书前信息来源块 `front-matter.json`，第 12 版正文章节来源块尚未建立。** 它们不能混入新版翻译。
 
 新 PDF：191 页，SHA-256 `0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544`。原件保存在私人文件库 `/my-book/asking-the-right-questions/original/Asking-the-Right-Questions-12th-Edition-English.pdf`；GitHub 的 `original/` 只有版本元数据。
 
 开始翻译时，对照本版 PDF 实际可视页面创建 `sources/<篇章ID>.json`，每个块记录稳定 ID、PDF 物理页、英文原文、标题/表格/图像定位。按 `content-manifest.json` 中的第 12 版页码边界执行，严禁沿用第 8 版源块。PDF 提取的文本未必包含图中文字，必须人工核实。
+
+
+- [front-matter.json](./front-matter.json)：第 12 版 PDF 1–5 页，33 块，封面图、商标页及版权资料定位已登记，待独立校验。
