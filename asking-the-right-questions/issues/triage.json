@@ -4,16 +4,16 @@
   "sourceSnapshot": "b3ffe256020b1dae16462b37f053e14b681a609f",
   "date": "2026-12-12",
   "scope": "历史编号保留，新增原件复核发现；分类及复核不构成独立G2放行",
-  "count": 220,
+  "count": 239,
   "counts": {
-    "recorded_defect": 110,
+    "recorded_defect": 129,
     "translation_risk": 27,
     "source_question": 17,
     "visual_task": 19,
     "acceptance_check": 47
   },
   "statusCounts": {
-    "fixed_pending_review": 110,
+    "fixed_pending_review": 129,
     "needs_verification": 44,
     "layout_pending": 19,
     "pending_check": 47
@@ -806,7 +806,16 @@
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-7.md"
+      "recordPath": "issues/chapter-7.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "abc57fffa358a5927da16ca2e78f40302a307679",
+        "scope": "p104-002",
+        "result": "原书将伊朗主张作为可能可疑的事实陈述例子，并非证明其真实；恢复all of us的衡量关系。",
+        "independence": "not_verified",
+        "sourceSha256": "75efb60f74f3ff1f7a2d3b38f5c4f513e9856c34ed1e529fca66f4de87d9d93b",
+        "draftSha256": "e8c795d970c66ac55d7dc5e5a43a9d45060ff1d6aeb6e20a91258379ad29b638"
+      }
     },
     {
       "id": "C7-02",
@@ -816,7 +825,16 @@
       "gate": "G2/G3",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-7.md"
+      "recordPath": "issues/chapter-7.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "abc57fffa358a5927da16ca2e78f40302a307679",
+        "scope": "p106-007/p106-008",
+        "result": "实际Exhibit 7-1七种证据项目、顺序及勾选式布局已核对；正式布局待G3。",
+        "independence": "not_verified",
+        "sourceSha256": "75efb60f74f3ff1f7a2d3b38f5c4f513e9856c34ed1e529fca66f4de87d9d93b",
+        "draftSha256": "e8c795d970c66ac55d7dc5e5a43a9d45060ff1d6aeb6e20a91258379ad29b638"
+      }
     },
     {
       "id": "C7-03",
@@ -826,7 +844,16 @@
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-7.md"
+      "recordPath": "issues/chapter-7.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "abc57fffa358a5927da16ca2e78f40302a307679",
+        "scope": "p110-006/p110-007",
+        "result": "实际原文沃森1943年、扎纳克约1946年引语及出处已核对，未独立证实历史归属，保留疑点。",
+        "independence": "not_verified",
+        "sourceSha256": "75efb60f74f3ff1f7a2d3b38f5c4f513e9856c34ed1e529fca66f4de87d9d93b",
+        "draftSha256": "e8c795d970c66ac55d7dc5e5a43a9d45060ff1d6aeb6e20a91258379ad29b638"
+      }
     },
     {
       "id": "C7-04",
@@ -836,7 +863,16 @@
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-7.md"
+      "recordPath": "issues/chapter-7.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "abc57fffa358a5927da16ca2e78f40302a307679",
+        "scope": "p111-002/p112-002",
+        "result": "核对网络评论比例1/3及60%；恢复many及研究报告语气，不作现代统计确认。",
+        "independence": "not_verified",
+        "sourceSha256": "75efb60f74f3ff1f7a2d3b38f5c4f513e9856c34ed1e529fca66f4de87d9d93b",
+        "draftSha256": "e8c795d970c66ac55d7dc5e5a43a9d45060ff1d6aeb6e20a91258379ad29b638"
+      }
     },
     {
       "id": "C7-05",
@@ -846,7 +882,16 @@
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-7.md"
+      "recordPath": "issues/chapter-7.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "abc57fffa358a5927da16ca2e78f40302a307679",
+        "scope": "p113-005/p114-007/p114-008",
+        "result": "医生与企业安全主张为反面练习，示范回答指出利益偏见和证据不足；不作为医疗建议。",
+        "independence": "not_verified",
+        "sourceSha256": "75efb60f74f3ff1f7a2d3b38f5c4f513e9856c34ed1e529fca66f4de87d9d93b",
+        "draftSha256": "e8c795d970c66ac55d7dc5e5a43a9d45060ff1d6aeb6e20a91258379ad29b638"
+      }
     },
     {
       "id": "C7-06",
@@ -856,7 +901,16 @@
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-7.md"
+      "recordPath": "issues/chapter-7.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "abc57fffa358a5927da16ca2e78f40302a307679",
+        "scope": "p113-003…p114-008",
+        "result": "三篇练习、两篇示范回答对应；未补第三篇。",
+        "independence": "not_verified",
+        "sourceSha256": "75efb60f74f3ff1f7a2d3b38f5c4f513e9856c34ed1e529fca66f4de87d9d93b",
+        "draftSha256": "e8c795d970c66ac55d7dc5e5a43a9d45060ff1d6aeb6e20a91258379ad29b638"
+      }
     },
     {
       "id": "C7-07",
@@ -866,7 +920,16 @@
       "gate": "G2",
       "revisionReported": true,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-7.md"
+      "recordPath": "issues/chapter-7.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "abc57fffa358a5927da16ca2e78f40302a307679",
+        "scope": "p111-002/p112-002/p113-003",
+        "result": "even though跨页接续完整，Proactiv品牌及时间保留；历史评论统计仍有量词和断言残留，本轮修订。",
+        "independence": "not_verified",
+        "sourceSha256": "75efb60f74f3ff1f7a2d3b38f5c4f513e9856c34ed1e529fca66f4de87d9d93b",
+        "draftSha256": "e8c795d970c66ac55d7dc5e5a43a9d45060ff1d6aeb6e20a91258379ad29b638"
+      }
     },
     {
       "id": "C8-01",
@@ -3475,6 +3538,386 @@
         "independence": "not_verified",
         "sourceSha256": "f568ff153c3a3ab5c999355174c517d0a83dcbd8851f4e9c2d7e9e2feec02047",
         "draftSha256": "09579444e71e3aeb4e5d1967d55d0bdc9dfbd80e3d3b5095d52c019533ef8d31"
+      }
+    },
+    {
+      "id": "C7-IND-01",
+      "unit": "chapter-7",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-7.md",
+      "severity": "P2",
+      "summary": "阴影影响的是判定符合实际的可能性，不单是好球区的判定。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "abc57fffa358a5927da16ca2e78f40302a307679",
+        "scope": "p104-002/p104-002",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "75efb60f74f3ff1f7a2d3b38f5c4f513e9856c34ed1e529fca66f4de87d9d93b",
+        "draftSha256": "e8c795d970c66ac55d7dc5e5a43a9d45060ff1d6aeb6e20a91258379ad29b638"
+      }
+    },
+    {
+      "id": "C7-IND-02",
+      "unit": "chapter-7",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-7.md",
+      "severity": "P1",
+      "summary": "恢复all量词、可能性与可靠程度之间的衡量关系；许多人不等于所有观察者。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "abc57fffa358a5927da16ca2e78f40302a307679",
+        "scope": "p104-002",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "75efb60f74f3ff1f7a2d3b38f5c4f513e9856c34ed1e529fca66f4de87d9d93b",
+        "draftSha256": "e8c795d970c66ac55d7dc5e5a43a9d45060ff1d6aeb6e20a91258379ad29b638"
+      }
+    },
+    {
+      "id": "C7-IND-03",
+      "unit": "chapter-7",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-7.md",
+      "severity": "P2",
+      "summary": "恢复作者的断言力度及对情绪原因的明确解释。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "abc57fffa358a5927da16ca2e78f40302a307679",
+        "scope": "p105-005/p105-005",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "75efb60f74f3ff1f7a2d3b38f5c4f513e9856c34ed1e529fca66f4de87d9d93b",
+        "draftSha256": "e8c795d970c66ac55d7dc5e5a43a9d45060ff1d6aeb6e20a91258379ad29b638"
+      }
+    },
+    {
+      "id": "C7-IND-04",
+      "unit": "chapter-7",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-7.md",
+      "severity": "P1",
+      "summary": "证据支持或说明可靠性，并不一定能证明事实；与本章核心定义一致。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "abc57fffa358a5927da16ca2e78f40302a307679",
+        "scope": "p106-006",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "75efb60f74f3ff1f7a2d3b38f5c4f513e9856c34ed1e529fca66f4de87d9d93b",
+        "draftSha256": "e8c795d970c66ac55d7dc5e5a43a9d45060ff1d6aeb6e20a91258379ad29b638"
+      }
+    },
+    {
+      "id": "C7-IND-05",
+      "unit": "chapter-7",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-7.md",
+      "severity": "P1",
+      "summary": "原文指证据不能决定性解决所讨论的问题，不是说不能证明世间一切。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "abc57fffa358a5927da16ca2e78f40302a307679",
+        "scope": "p107-002",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "75efb60f74f3ff1f7a2d3b38f5c4f513e9856c34ed1e529fca66f4de87d9d93b",
+        "draftSha256": "e8c795d970c66ac55d7dc5e5a43a9d45060ff1d6aeb6e20a91258379ad29b638"
+      }
+    },
+    {
+      "id": "C7-IND-06",
+      "unit": "chapter-7",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-7.md",
+      "severity": "P1",
+      "summary": "恢复样本不足的判断及典型性/可能性区别。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "abc57fffa358a5927da16ca2e78f40302a307679",
+        "scope": "p107-005/p107-005",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "75efb60f74f3ff1f7a2d3b38f5c4f513e9856c34ed1e529fca66f4de87d9d93b",
+        "draftSha256": "e8c795d970c66ac55d7dc5e5a43a9d45060ff1d6aeb6e20a91258379ad29b638"
+      }
+    },
+    {
+      "id": "C7-IND-07",
+      "unit": "chapter-7",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-7.md",
+      "severity": "P1",
+      "summary": "草率概括依据与少数成员有关的经历，而不特指少数成员自己的个人经历。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "abc57fffa358a5927da16ca2e78f40302a307679",
+        "scope": "p107-006",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "75efb60f74f3ff1f7a2d3b38f5c4f513e9856c34ed1e529fca66f4de87d9d93b",
+        "draftSha256": "e8c795d970c66ac55d7dc5e5a43a9d45060ff1d6aeb6e20a91258379ad29b638"
+      }
+    },
+    {
+      "id": "C7-IND-08",
+      "unit": "chapter-7",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-7.md",
+      "severity": "P2",
+      "summary": "大型大学不等同一流大学，且保留工作的具体对象与持续成绩。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "abc57fffa358a5927da16ca2e78f40302a307679",
+        "scope": "p108-002/p108-002",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "75efb60f74f3ff1f7a2d3b38f5c4f513e9856c34ed1e529fca66f4de87d9d93b",
+        "draftSha256": "e8c795d970c66ac55d7dc5e5a43a9d45060ff1d6aeb6e20a91258379ad29b638"
+      }
+    },
+    {
+      "id": "C7-IND-09",
+      "unit": "chapter-7",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-7.md",
+      "severity": "P1",
+      "summary": "恢复证言定义中缺少所需判断信息的条件，不将它改写成通常信息不足。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "abc57fffa358a5927da16ca2e78f40302a307679",
+        "scope": "p109-002",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "75efb60f74f3ff1f7a2d3b38f5c4f513e9856c34ed1e529fca66f4de87d9d93b",
+        "draftSha256": "e8c795d970c66ac55d7dc5e5a43a9d45060ff1d6aeb6e20a91258379ad29b638"
+      }
+    },
+    {
+      "id": "C7-IND-10",
+      "unit": "chapter-7",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-7.md",
+      "severity": "P2",
+      "summary": "保留原文对频率的陈述，区分作者历史例证与译者事实核验。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "abc57fffa358a5927da16ca2e78f40302a307679",
+        "scope": "p109-003/p109-003/p109-003",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "75efb60f74f3ff1f7a2d3b38f5c4f513e9856c34ed1e529fca66f4de87d9d93b",
+        "draftSha256": "e8c795d970c66ac55d7dc5e5a43a9d45060ff1d6aeb6e20a91258379ad29b638"
+      }
+    },
+    {
+      "id": "C7-IND-11",
+      "unit": "chapter-7",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-7.md",
+      "severity": "P1",
+      "summary": "权威是被认为掌握更多知识的来源，不是规范上应该知道；原句限定个人只能熟悉少数方面。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "abc57fffa358a5927da16ca2e78f40302a307679",
+        "scope": "p110-003/p110-003",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "75efb60f74f3ff1f7a2d3b38f5c4f513e9856c34ed1e529fca66f4de87d9d93b",
+        "draftSha256": "e8c795d970c66ac55d7dc5e5a43a9d45060ff1d6aeb6e20a91258379ad29b638"
+      }
+    },
+    {
+      "id": "C7-IND-12",
+      "unit": "chapter-7",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-7.md",
+      "severity": "P2",
+      "summary": "video在此历史引语中是视频媒介，不限录像制品；不自行改动引语归属。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "abc57fffa358a5927da16ca2e78f40302a307679",
+        "scope": "p110-007",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "75efb60f74f3ff1f7a2d3b38f5c4f513e9856c34ed1e529fca66f4de87d9d93b",
+        "draftSha256": "e8c795d970c66ac55d7dc5e5a43a9d45060ff1d6aeb6e20a91258379ad29b638"
+      }
+    },
+    {
+      "id": "C7-IND-13",
+      "unit": "chapter-7",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-7.md",
+      "severity": "P1",
+      "summary": "special knowledge并非特殊经验；good修饰获取事实的条件而不是事实质量。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "abc57fffa358a5927da16ca2e78f40302a307679",
+        "scope": "p111-002/p111-002",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "75efb60f74f3ff1f7a2d3b38f5c4f513e9856c34ed1e529fca66f4de87d9d93b",
+        "draftSha256": "e8c795d970c66ac55d7dc5e5a43a9d45060ff1d6aeb6e20a91258379ad29b638"
+      }
+    },
+    {
+      "id": "C7-IND-14",
+      "unit": "chapter-7",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-7.md",
+      "severity": "P2",
+      "summary": "frequently不是一向；保留原文描述内置机制的判断，不额外添加通常。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "abc57fffa358a5927da16ca2e78f40302a307679",
+        "scope": "p111-002/p111-002",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "75efb60f74f3ff1f7a2d3b38f5c4f513e9856c34ed1e529fca66f4de87d9d93b",
+        "draftSha256": "e8c795d970c66ac55d7dc5e5a43a9d45060ff1d6aeb6e20a91258379ad29b638"
+      }
+    },
+    {
+      "id": "C7-IND-15",
+      "unit": "chapter-7",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-7.md",
+      "severity": "P1",
+      "summary": "恢复many及研究报告所述伪造比例，保留研究归属；被评价对象并不限于产品。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "abc57fffa358a5927da16ca2e78f40302a307679",
+        "scope": "p112-002",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "75efb60f74f3ff1f7a2d3b38f5c4f513e9856c34ed1e529fca66f4de87d9d93b",
+        "draftSha256": "e8c795d970c66ac55d7dc5e5a43a9d45060ff1d6aeb6e20a91258379ad29b638"
+      }
+    },
+    {
+      "id": "C7-IND-16",
+      "unit": "chapter-7",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-7.md",
+      "severity": "P2",
+      "summary": "指公平给予论证充分获得更好证据的机会，而非仅给审查机会。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "abc57fffa358a5927da16ca2e78f40302a307679",
+        "scope": "p112-003",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "75efb60f74f3ff1f7a2d3b38f5c4f513e9856c34ed1e529fca66f4de87d9d93b",
+        "draftSha256": "e8c795d970c66ac55d7dc5e5a43a9d45060ff1d6aeb6e20a91258379ad29b638"
+      }
+    },
+    {
+      "id": "C7-IND-17",
+      "unit": "chapter-7",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-7.md",
+      "severity": "P2",
+      "summary": "保留被引用的健康主张和烟油产生吸入蒸气的因果关系，不将vapor直接译成烟雾。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "abc57fffa358a5927da16ca2e78f40302a307679",
+        "scope": "p113-005",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "75efb60f74f3ff1f7a2d3b38f5c4f513e9856c34ed1e529fca66f4de87d9d93b",
+        "draftSha256": "e8c795d970c66ac55d7dc5e5a43a9d45060ff1d6aeb6e20a91258379ad29b638"
+      }
+    },
+    {
+      "id": "C7-IND-18",
+      "unit": "chapter-7",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-7.md",
+      "severity": "P2",
+      "summary": "many并不必然表示数量相对过去增加。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "abc57fffa358a5927da16ca2e78f40302a307679",
+        "scope": "p113-006",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "75efb60f74f3ff1f7a2d3b38f5c4f513e9856c34ed1e529fca66f4de87d9d93b",
+        "draftSha256": "e8c795d970c66ac55d7dc5e5a43a9d45060ff1d6aeb6e20a91258379ad29b638"
+      }
+    },
+    {
+      "id": "C7-IND-19",
+      "unit": "chapter-7",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-7.md",
+      "severity": "P2",
+      "summary": "降低可疑程度不等于积极确认说服力，保持作者谨慎的评价。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "abc57fffa358a5927da16ca2e78f40302a307679",
+        "scope": "p114-008",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "75efb60f74f3ff1f7a2d3b38f5c4f513e9856c34ed1e529fca66f4de87d9d93b",
+        "draftSha256": "e8c795d970c66ac55d7dc5e5a43a9d45060ff1d6aeb6e20a91258379ad29b638"
       }
     }
   ]

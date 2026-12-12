@@ -4,12 +4,12 @@
 
 | 性质 | 数量 | 处理状态 |
 |---|---:|---|
-| 有具体修订记录的缺陷（`recorded_defect`） | 110 | `fixed_pending_review` |
+| 有具体修订记录的缺陷（`recorded_defect`） | 129 | `fixed_pending_review` |
 | 待验证的翻译风险（`translation_risk`） | 27 | `needs_verification` |
 | 原书或抽取疑点（`source_question`） | 17 | `needs_verification` |
 | 图表与排版任务（`visual_task`） | 19 | `layout_pending` |
 | 常规验收任务（`acceptance_check`） | 47 | `pending_check` |
-| 合计 | 220 | 未关闭 |
+| 合计 | 239 | 未关闭 |
 
 ## 逐篇分流
 
@@ -76,3 +76,7 @@ FM-IND-01 已在实际PDF与当前草稿中确认修订正确，见[书前信息
 ## 2026-12-12 · 第6章复核发现
 
 历史8项补证，新增18项已修订待独立确认（C6-IND-01、C6-IND-02、C6-IND-03、C6-IND-04、C6-IND-05、C6-IND-06、C6-IND-07、C6-IND-08、C6-IND-09、C6-IND-10、C6-IND-11、C6-IND-12、C6-IND-13、C6-IND-14、C6-IND-15、C6-IND-16、C6-IND-17、C6-IND-18），另补登C6-VIS-01总结框图形任务。总220项，已修订待复核110项、图表任务19项。[第6章问题日志](./chapter-6.md)。
+
+## 2026-12-12 · 第7章复核发现
+
+历史7项补证，新增19项已修订待独立确认（C7-IND-01、C7-IND-02、C7-IND-03、C7-IND-04、C7-IND-05、C7-IND-06、C7-IND-07、C7-IND-08、C7-IND-09、C7-IND-10、C7-IND-11、C7-IND-12、C7-IND-13、C7-IND-14、C7-IND-15、C7-IND-16、C7-IND-17、C7-IND-18、C7-IND-19）。总239项，已修订待复核129项，其余分类不变。[第7章问题日志](./chapter-7.md)。

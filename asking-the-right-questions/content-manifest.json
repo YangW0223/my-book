@@ -241,17 +241,17 @@
       "title": "The Worth of Personal Experience, Case Examples, Testimonials, and Statements of Authority as Evidence",
       "titleZhWorking": "个人经历、个案、证言与权威陈述作为证据的价值",
       "estimatedEnglishWords": 4618,
-      "chapterSectionAuditStatus": "PDF103–114 66/66 source-draft blocks translator three-pass self-reviewed; removed translator parentheticals, Exhibit7-1 and historical citations still pending independent review.",
+      "chapterSectionAuditStatus": "Actual PDF pages 103–114 and 66 source/draft blocks reviewed; 7 historical items rechecked; 19 local defects corrected (17 translation blocks); independent confirmation pending.",
       "translatorSelfReviewStatus": "completed_pending_independent_review",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/chapter-7.json",
       "draftPath": "drafts/chapter-7.json",
       "sourceBlockCount": 66,
       "sourceSha256": "75efb60f74f3ff1f7a2d3b38f5c4f513e9856c34ed1e529fca66f4de87d9d93b",
-      "draftSha256": "6cea3ec2c8bb39db0c1232b8751e78c57a235dfbf90e5f086bfb24b596e629b6",
+      "draftSha256": "e8c795d970c66ac55d7dc5e5a43a9d45060ff1d6aeb6e20a91258379ad29b638",
       "selfReviewReportPath": "proofreading/chapter-7.md",
       "issueLogPath": "issues/chapter-7.md",
-      "openIssueCount": 7
+      "openIssueCount": 26
     },
     {
       "id": "chapter-8",
@@ -470,16 +470,16 @@
   "issueTriage": {
     "path": "issues/triage.json",
     "sourceSnapshot": "b3ffe256020b1dae16462b37f053e14b681a609f",
-    "totalUnclosed": 220,
+    "totalUnclosed": 239,
     "counts": {
-      "recorded_defect": 110,
+      "recorded_defect": 129,
       "translation_risk": 27,
       "source_question": 17,
       "visual_task": 19,
       "acceptance_check": 47
     },
     "statusCounts": {
-      "fixed_pending_review": 110,
+      "fixed_pending_review": 129,
       "needs_verification": 44,
       "layout_pending": 19,
       "pending_check": 47
