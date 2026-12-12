@@ -84,17 +84,19 @@
       "title": "Preface",
       "titleZhWorking": "序言",
       "estimatedEnglishWords": 1635,
-      "chapterSectionAuditStatus": "Actual PDF pages 12–15 and all 32 source/draft blocks reviewed; 6 local corrections to scope, degree, terms, and action; independent reviewer confirmation pending.",
-      "translatorSelfReviewStatus": "completed_pending_independent_review",
-      "independentReviewStatus": "not_started",
+      "chapterSectionAuditStatus": "Independent text comparison and post-edit verification complete. See proofreading/preface.md. Draft retained, no publication or promotion.",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "text_approved",
       "sourcePath": "sources/preface.json",
       "draftPath": "drafts/preface.json",
       "sourceBlockCount": 32,
       "selfReviewReportPath": "proofreading/preface.md",
       "sourceSha256": "76e2bdc2673021bd654dae7cbbaa8e6507a13d658cadbdcb7dcef4beabc8e8cc",
-      "draftSha256": "07eb5db9c5c1da96f7453d2282020bb90ebdfa8100cde68597b05de45e1ea916",
+      "draftSha256": "a8bb5bea4356c8cc41a2b68920ed73591e3f642cf8a9053ebe32883c2c3dff76",
       "issueLogPath": "issues/preface.md",
-      "openIssueCount": 6
+      "openIssueCount": 0,
+      "reviewer": "front",
+      "reviewBaseline": "b2814c5fa5febf8a16a8b9ac1da61683252b1755"
     },
     {
       "id": "chapter-1",
@@ -470,24 +472,24 @@
     }
   ],
   "lastPlanningAudit": "2026-12-12: PDF metadata, TOC, bookmarks and section boundary audit completed; full visual QA not yet performed",
-  "lastContentProgressAudit": "2026-12-12 · 2/17 单元文本独审通过。原件及逐篇最终哈希见各篇报告。所有稿件保留在 drafts，未发布。",
+  "lastContentProgressAudit": "2026-12-12 · 3/17 单元文本独审通过。原件及逐篇最终哈希见各篇报告。所有稿件保留在 drafts，未发布。",
   "issueTriage": {
     "path": "issues/triage.json",
     "sourceSnapshot": "b2814c5fa5febf8a16a8b9ac1da61683252b1755",
-    "totalUnclosed": 311,
+    "totalUnclosed": 305,
     "counts": {
-      "recorded_defect": 213,
+      "recorded_defect": 217,
       "source_question": 18,
       "visual_task": 19,
       "acceptance_check": 47,
       "translation_risk": 19
     },
     "statusCounts": {
-      "verified_fixed": 5,
+      "verified_fixed": 15,
       "needs_verification": 37,
       "layout_pending": 19,
       "pending_check": 47,
-      "fixed_pending_review": 208
+      "fixed_pending_review": 202
     },
     "meaning": "未关闭的历史编号总数含验收任务，不等于未修复译文错误数"
   }

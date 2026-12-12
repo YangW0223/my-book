@@ -4,20 +4,20 @@
   "sourceSnapshot": "b2814c5fa5febf8a16a8b9ac1da61683252b1755",
   "date": "2026-12-12",
   "scope": "独立对校。previousVerification 保存前轮记录，latestVerification 对应本轮稿件。source_documented 表示已确认原书写法及译法，不代表外部事实已证实。",
-  "count": 316,
+  "count": 320,
   "counts": {
-    "recorded_defect": 213,
+    "recorded_defect": 217,
     "source_question": 18,
     "visual_task": 19,
     "acceptance_check": 47,
     "translation_risk": 19
   },
   "statusCounts": {
-    "verified_fixed": 5,
+    "verified_fixed": 15,
     "needs_verification": 37,
     "layout_pending": 19,
     "pending_check": 47,
-    "fixed_pending_review": 208
+    "fixed_pending_review": 202
   },
   "items": [
     {
@@ -2579,13 +2579,13 @@
       "id": "PF-IND-01",
       "unit": "preface",
       "category": "recorded_defect",
-      "status": "fixed_pending_review",
+      "status": "verified_fixed",
       "gate": "G2",
       "revisionReported": true,
       "recordPath": "issues/preface.md",
       "severity": "P1",
       "summary": "原句描述最佳运行状态，不是排他性的必要条件；删除无依据的“才”。",
-      "latestVerification": {
+      "previousVerification": {
         "date": "2026-12-12",
         "reviewedCommit": "513757d85a2209ba906bb0ad56dc79cd4fd75a2c",
         "scope": "p12-004",
@@ -2593,19 +2593,25 @@
         "independence": "not_verified",
         "sourceSha256": "76e2bdc2673021bd654dae7cbbaa8e6507a13d658cadbdcb7dcef4beabc8e8cc",
         "draftSha256": "07eb5db9c5c1da96f7453d2282020bb90ebdfa8100cde68597b05de45e1ea916"
+      },
+      "latestVerification": {
+        "reviewer": "front",
+        "evidence": "proofreading/preface.md",
+        "result": "verified_fixed",
+        "draftSha256": "a8bb5bea4356c8cc41a2b68920ed73591e3f642cf8a9053ebe32883c2c3dff76"
       }
     },
     {
       "id": "PF-IND-02",
       "unit": "preface",
       "category": "recorded_defect",
-      "status": "fixed_pending_review",
+      "status": "verified_fixed",
       "gate": "G2",
       "revisionReported": true,
       "recordPath": "issues/preface.md",
       "severity": "P2",
       "summary": "原句积极认可对事实争议与不完整性的承认；“无可厚非”弱化为仅可容忍。",
-      "latestVerification": {
+      "previousVerification": {
         "date": "2026-12-12",
         "reviewedCommit": "513757d85a2209ba906bb0ad56dc79cd4fd75a2c",
         "scope": "p12-006",
@@ -2613,19 +2619,25 @@
         "independence": "not_verified",
         "sourceSha256": "76e2bdc2673021bd654dae7cbbaa8e6507a13d658cadbdcb7dcef4beabc8e8cc",
         "draftSha256": "07eb5db9c5c1da96f7453d2282020bb90ebdfa8100cde68597b05de45e1ea916"
+      },
+      "latestVerification": {
+        "reviewer": "front",
+        "evidence": "proofreading/preface.md",
+        "result": "verified_fixed",
+        "draftSha256": "a8bb5bea4356c8cc41a2b68920ed73591e3f642cf8a9053ebe32883c2c3dff76"
       }
     },
     {
       "id": "PF-IND-03",
       "unit": "preface",
       "category": "recorded_defect",
-      "status": "fixed_pending_review",
+      "status": "verified_fixed",
       "gate": "G2",
       "revisionReported": true,
       "recordPath": "issues/preface.md",
       "severity": "P2",
       "summary": "原句不只强调提出问题，而是寻找答案；补回该行为。",
-      "latestVerification": {
+      "previousVerification": {
         "date": "2026-12-12",
         "reviewedCommit": "513757d85a2209ba906bb0ad56dc79cd4fd75a2c",
         "scope": "p13-002",
@@ -2633,19 +2645,25 @@
         "independence": "not_verified",
         "sourceSha256": "76e2bdc2673021bd654dae7cbbaa8e6507a13d658cadbdcb7dcef4beabc8e8cc",
         "draftSha256": "07eb5db9c5c1da96f7453d2282020bb90ebdfa8100cde68597b05de45e1ea916"
+      },
+      "latestVerification": {
+        "reviewer": "front",
+        "evidence": "proofreading/preface.md",
+        "result": "verified_fixed",
+        "draftSha256": "a8bb5bea4356c8cc41a2b68920ed73591e3f642cf8a9053ebe32883c2c3dff76"
       }
     },
     {
       "id": "PF-IND-04",
       "unit": "preface",
       "category": "recorded_defect",
-      "status": "fixed_pending_review",
+      "status": "verified_fixed",
       "gate": "G2",
       "revisionReported": true,
       "recordPath": "issues/preface.md",
       "severity": "P2",
       "summary": "恢复原文often、听者及举例关系；去掉无来源的“总是”和“只要”。",
-      "latestVerification": {
+      "previousVerification": {
         "date": "2026-12-12",
         "reviewedCommit": "513757d85a2209ba906bb0ad56dc79cd4fd75a2c",
         "scope": "p14-003",
@@ -2653,19 +2671,25 @@
         "independence": "not_verified",
         "sourceSha256": "76e2bdc2673021bd654dae7cbbaa8e6507a13d658cadbdcb7dcef4beabc8e8cc",
         "draftSha256": "07eb5db9c5c1da96f7453d2282020bb90ebdfa8100cde68597b05de45e1ea916"
+      },
+      "latestVerification": {
+        "reviewer": "front",
+        "evidence": "proofreading/preface.md",
+        "result": "verified_fixed",
+        "draftSha256": "a8bb5bea4356c8cc41a2b68920ed73591e3f642cf8a9053ebe32883c2c3dff76"
       }
     },
     {
       "id": "PF-IND-05",
       "unit": "preface",
       "category": "recorded_defect",
-      "status": "fixed_pending_review",
+      "status": "verified_fixed",
       "gate": "G2",
       "revisionReported": true,
       "recordPath": "issues/preface.md",
       "severity": "P2",
       "summary": "描述性原译意思基本正确，但作为原书新增小节名称应与既有术语表统一。",
-      "latestVerification": {
+      "previousVerification": {
         "date": "2026-12-12",
         "reviewedCommit": "513757d85a2209ba906bb0ad56dc79cd4fd75a2c",
         "scope": "p14-004",
@@ -2673,19 +2697,25 @@
         "independence": "not_verified",
         "sourceSha256": "76e2bdc2673021bd654dae7cbbaa8e6507a13d658cadbdcb7dcef4beabc8e8cc",
         "draftSha256": "07eb5db9c5c1da96f7453d2282020bb90ebdfa8100cde68597b05de45e1ea916"
+      },
+      "latestVerification": {
+        "reviewer": "front",
+        "evidence": "proofreading/preface.md",
+        "result": "verified_fixed",
+        "draftSha256": "a8bb5bea4356c8cc41a2b68920ed73591e3f642cf8a9053ebe32883c2c3dff76"
       }
     },
     {
       "id": "PF-IND-06",
       "unit": "preface",
       "category": "recorded_defect",
-      "status": "fixed_pending_review",
+      "status": "verified_fixed",
       "gate": "G2",
       "revisionReported": true,
       "recordPath": "issues/preface.md",
       "severity": "P2",
       "summary": "enter the course指开始该课程，不是进入学校；修正适用范围。",
-      "latestVerification": {
+      "previousVerification": {
         "date": "2026-12-12",
         "reviewedCommit": "513757d85a2209ba906bb0ad56dc79cd4fd75a2c",
         "scope": "p15-007",
@@ -2693,6 +2723,12 @@
         "independence": "not_verified",
         "sourceSha256": "76e2bdc2673021bd654dae7cbbaa8e6507a13d658cadbdcb7dcef4beabc8e8cc",
         "draftSha256": "07eb5db9c5c1da96f7453d2282020bb90ebdfa8100cde68597b05de45e1ea916"
+      },
+      "latestVerification": {
+        "reviewer": "front",
+        "evidence": "proofreading/preface.md",
+        "result": "verified_fixed",
+        "draftSha256": "a8bb5bea4356c8cc41a2b68920ed73591e3f642cf8a9053ebe32883c2c3dff76"
       }
     },
     {
@@ -6223,6 +6259,70 @@
         "evidence": "proofreading/table-of-contents.md",
         "result": "verified_fixed",
         "draftSha256": "dd1155a353fbe5ba533ef67a3374fc7e50ba1a8d8ebde4dbdea0678b090e3b93"
+      }
+    },
+    {
+      "id": "PF-R2-01",
+      "unit": "preface",
+      "category": "recorded_defect",
+      "severity": "P2",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "proofreading/preface.md",
+      "status": "verified_fixed",
+      "latestVerification": {
+        "reviewer": "front",
+        "evidence": "proofreading/preface.md",
+        "result": "verified_fixed",
+        "draftSha256": "a8bb5bea4356c8cc41a2b68920ed73591e3f642cf8a9053ebe32883c2c3dff76"
+      }
+    },
+    {
+      "id": "PF-R2-02",
+      "unit": "preface",
+      "category": "recorded_defect",
+      "severity": "P2",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "proofreading/preface.md",
+      "status": "verified_fixed",
+      "latestVerification": {
+        "reviewer": "front",
+        "evidence": "proofreading/preface.md",
+        "result": "verified_fixed",
+        "draftSha256": "a8bb5bea4356c8cc41a2b68920ed73591e3f642cf8a9053ebe32883c2c3dff76"
+      }
+    },
+    {
+      "id": "PF-R2-03",
+      "unit": "preface",
+      "category": "recorded_defect",
+      "severity": "P2",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "proofreading/preface.md",
+      "status": "verified_fixed",
+      "latestVerification": {
+        "reviewer": "front",
+        "evidence": "proofreading/preface.md",
+        "result": "verified_fixed",
+        "draftSha256": "a8bb5bea4356c8cc41a2b68920ed73591e3f642cf8a9053ebe32883c2c3dff76"
+      }
+    },
+    {
+      "id": "PF-R2-04",
+      "unit": "preface",
+      "category": "recorded_defect",
+      "severity": "P2",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "proofreading/preface.md",
+      "status": "verified_fixed",
+      "latestVerification": {
+        "reviewer": "front",
+        "evidence": "proofreading/preface.md",
+        "result": "verified_fixed",
+        "draftSha256": "a8bb5bea4356c8cc41a2b68920ed73591e3f642cf8a9053ebe32883c2c3dff76"
       }
     }
   ]
