@@ -33,7 +33,7 @@
 | 19 | [index](./todo/index.md) | 索引 | `9780062937674_Index.xhtml#ind` | 9,024 | 0 | 0 | 2042/2042 初审完成，待独审 |
 | 20 | [about-the-author](./todo/about-the-author.md) | 作者简介 | `About_the_Author.xhtml#ata` | 174 | 0 | 0 | 4/4 初审完成，待独审 |
 | 21 | [praise](./todo/praise.md) | 新版推荐语 | `9780062937674_Praise.xhtml#praise` | 574 | 0 | 0 | 23/23 初审完成，待独审 |
-| 22 | [backmatter-image](./todo/backmatter-image.md) | 书后图像资料 | `9780062937674_Backmatter.xhtml` | 0 | 1 | 0 | 1/1映射，1完整初译或按计划处理，待审校 |
+| 22 | [backmatter-image](./todo/backmatter-image.md) | 书后图像资料 | `9780062937674_Backmatter.xhtml` | 0 | 1 | 0 | 1/1 初审完成，待独审 |
 | 23 | [bookperk-ad](./todo/bookperk-ad.md) | 出版社推广页 | `9780062937674_BA.xhtml` | 0 | 1 | 0 | 1/1映射，1完整初译或按计划处理，待审校 |
 | 24 | [copyright](./todo/copyright.md) | 版权页 | `9780062937674_Copyright.xhtml#copy` | 271 | 0 | 0 | 19/19映射，19完整初译或按计划处理，待审校 |
 | 25 | [about-the-publisher](./todo/about-the-publisher.md) | 出版社信息 | `About_the_Publisher.xhtml#atp` | 111 | 0 | 0 | 34/34映射，34完整初译或按计划处理，待审校 |
@@ -142,3 +142,5 @@
 - 2026-12-12 初审：作者简介 4/4 初审完成，待独审，修订 3 块。下一项 `praise`。
 
 - 2026-12-12 初审：新版推荐语 23/23 初审完成，待独审，修订 13 块。下一项 `backmatter-image`。
+
+- 2026-12-12 初审：书后图像资料 1/1 初审完成，待独审，修订 1 块。下一项 `bookperk-ad`。

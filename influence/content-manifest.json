@@ -2089,7 +2089,7 @@
       "plannedUnits": "未在 NCX 主目录列出；图像 f0570-01.jpg，须人工识别实际内容与归属，不能据文件名假定为封底",
       "status": "draft",
       "sourceAuditStatus": "source_blocks_registered_images_viewed",
-      "translatorSelfReviewStatus": "not_started",
+      "translatorSelfReviewStatus": "completed_pending_independent_review",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/backmatter-image.json",
       "draftPath": "drafts/backmatter-image.json",
@@ -2111,7 +2111,7 @@
       "draftArchive": {
         "status": "uploaded_private_library",
         "location": "/my-book/influence/drafts/backmatter-image.json",
-        "sha256": "65c0498d95f98b86b818f20204f5f57bf587555a70ca7845a19f5b0bd1ad5ab0"
+        "sha256": "f6ea989976fd801f45bab701f6a795de56e56a8a0c7808223dd2cd68874dc772"
       },
       "sourceArchive": {
         "location": "/my-book/influence/sources/backmatter-image.json",
@@ -2119,11 +2119,27 @@
       },
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/backmatter-image.md",
-        "status": "coverage_record_only"
+        "status": "translator_self_review_completed",
+        "sha256": "79ee51c0974edc1c38bfe56bebc4603a024a3f02a76e110a5e7f8040556d005a"
       },
       "pendingItems": [
-        "三遍自检及独立审校未执行。"
-      ]
+        "独立审校待执行。",
+        "公开传播许可待核验。"
+      ],
+      "initialReview": {
+        "date": "2026-12-12",
+        "reviewedBlockCount": 1,
+        "fullySelfReviewedBlockCount": 1,
+        "correctedBlocks": 1,
+        "sourceSha256": "0e4f5343eff5d66d4d48a728095612648ac6576066f37f67e21c88d5a05ba58d",
+        "previousDraftSha256": "65c0498d95f98b86b818f20204f5f57bf587555a70ca7845a19f5b0bd1ad5ab0",
+        "readbackSha256": "f6ea989976fd801f45bab701f6a795de56e56a8a0c7808223dd2cd68874dc772",
+        "proofreadingReadbackSha256": "79ee51c0974edc1c38bfe56bebc4603a024a3f02a76e110a5e7f8040556d005a",
+        "remainingG1": [],
+        "noteTargets": 0,
+        "independentReviewStatus": "not_started",
+        "nextUnit": "bookperk-ad"
+      }
     },
     {
       "id": "bookperk-ad",
@@ -2284,8 +2300,8 @@
     "publishedChapterCount": 0,
     "status": "preparing",
     "partialDraftCount": 7,
-    "translatorSelfReviewCompletedCount": 14,
-    "currentTask": "backmatter-image",
+    "translatorSelfReviewCompletedCount": 15,
+    "currentTask": "bookperk-ad",
     "accessibleScopeReviewCompletedButG1BlockedCount": 7
   }
 }
