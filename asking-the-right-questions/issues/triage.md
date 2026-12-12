@@ -4,12 +4,12 @@
 
 | 性质 | 数量 | 处理状态 |
 |---|---:|---|
-| 有具体修订记录的缺陷（`recorded_defect`） | 51 | `fixed_pending_review` |
+| 有具体修订记录的缺陷（`recorded_defect`） | 62 | `fixed_pending_review` |
 | 待验证的翻译风险（`translation_risk`） | 27 | `needs_verification` |
 | 原书或抽取疑点（`source_question`） | 17 | `needs_verification` |
 | 图表与排版任务（`visual_task`） | 18 | `layout_pending` |
 | 常规验收任务（`acceptance_check`） | 47 | `pending_check` |
-| 合计 | 160 | 未关闭 |
+| 合计 | 171 | 未关闭 |
 
 ## 逐篇分流
 
@@ -60,3 +60,7 @@ FM-IND-01 已在实际PDF与当前草稿中确认修订正确，见[书前信息
 ## 2026-12-12 · 第2章复核发现
 
 原有4项补证，新增8项已修订待独立确认（C2-IND-01、C2-IND-02、C2-IND-03、C2-IND-04、C2-IND-05、C2-IND-06、C2-IND-07、C2-IND-08）；当前160个未闭环编号，已修订待复核51项，其余分类不变。详见[第2章问题日志](./chapter-2.md)。
+
+## 2026-12-12 · 第3章复核发现
+
+历史5项补证，新增11项已修订待独立确认（C3-IND-01、C3-IND-02、C3-IND-03、C3-IND-04、C3-IND-05、C3-IND-06、C3-IND-07、C3-IND-08、C3-IND-09、C3-IND-10、C3-IND-11）。总171项，已修订待复核62项，其余分类不变。[第3章问题日志](./chapter-3.md)。

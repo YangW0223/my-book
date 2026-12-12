@@ -4,16 +4,16 @@
   "sourceSnapshot": "b3ffe256020b1dae16462b37f053e14b681a609f",
   "date": "2026-12-12",
   "scope": "历史编号保留，新增原件复核发现；分类及复核不构成独立G2放行",
-  "count": 160,
+  "count": 171,
   "counts": {
-    "recorded_defect": 51,
+    "recorded_defect": 62,
     "translation_risk": 27,
     "source_question": 17,
     "visual_task": 18,
     "acceptance_check": 47
   },
   "statusCounts": {
-    "fixed_pending_review": 51,
+    "fixed_pending_review": 62,
     "needs_verification": 44,
     "layout_pending": 18,
     "pending_check": 47
@@ -255,7 +255,16 @@
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-3.md"
+      "recordPath": "issues/chapter-3.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "63deaecd27d52b81d2db6eb845b93436d160d159",
+        "scope": "p41-002",
+        "result": "原书明确warrants包含理由和证据，现统一为支持性依据；待独审。",
+        "independence": "not_verified",
+        "sourceSha256": "dc14f81d018353fdfea1b7215790d7ac9918ea205f1de859e4840950295624d3",
+        "draftSha256": "1a5666ca3a5cf34c34adbc73bfdd419cad82c788bbbc658ca9257fc674bda76e"
+      }
     },
     {
       "id": "C3-02",
@@ -265,7 +274,16 @@
       "gate": "G2/G3",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-3.md"
+      "recordPath": "issues/chapter-3.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "63deaecd27d52b81d2db6eb845b93436d160d159",
+        "scope": "p42-002/p42-003",
+        "result": "实际原图为加油泵与汽车及箭头，左为给结论提供燃料的理由和证据，右为清晰简明结论，文本正确；原图复现待G3。",
+        "independence": "not_verified",
+        "sourceSha256": "dc14f81d018353fdfea1b7215790d7ac9918ea205f1de859e4840950295624d3",
+        "draftSha256": "1a5666ca3a5cf34c34adbc73bfdd419cad82c788bbbc658ca9257fc674bda76e"
+      }
     },
     {
       "id": "C3-03",
@@ -275,7 +293,16 @@
       "gate": "G2/G3",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-3.md"
+      "recordPath": "issues/chapter-3.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "63deaecd27d52b81d2db6eb845b93436d160d159",
+        "scope": "p45-002/p45-003/p45-004",
+        "result": "漫画气泡先有结论再找理由，图题已正确，正文一处残留旧译名及图像元数据已统一；图形未复现。",
+        "independence": "not_verified",
+        "sourceSha256": "dc14f81d018353fdfea1b7215790d7ac9918ea205f1de859e4840950295624d3",
+        "draftSha256": "1a5666ca3a5cf34c34adbc73bfdd419cad82c788bbbc658ca9257fc674bda76e"
+      }
     },
     {
       "id": "C3-04",
@@ -285,7 +312,16 @@
       "gate": "G2",
       "revisionReported": true,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-3.md"
+      "recordPath": "issues/chapter-3.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "63deaecd27d52b81d2db6eb845b93436d160d159",
+        "scope": "p43-007/p43-008",
+        "result": "severely changed确实没有下降方向，保留示例中的判断，未外部核实医疗事实；新增C3-IND-04、06另行修订。",
+        "independence": "not_verified",
+        "sourceSha256": "dc14f81d018353fdfea1b7215790d7ac9918ea205f1de859e4840950295624d3",
+        "draftSha256": "1a5666ca3a5cf34c34adbc73bfdd419cad82c788bbbc658ca9257fc674bda76e"
+      }
     },
     {
       "id": "C3-05",
@@ -295,7 +331,16 @@
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-3.md"
+      "recordPath": "issues/chapter-3.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "63deaecd27d52b81d2db6eb845b93436d160d159",
+        "scope": "p49-003…p51-002",
+        "result": "原书三篇练习、仅两篇示范回答；核对支持性理由及下级理由的缩进层级，不补第三篇答案。",
+        "independence": "not_verified",
+        "sourceSha256": "dc14f81d018353fdfea1b7215790d7ac9918ea205f1de859e4840950295624d3",
+        "draftSha256": "1a5666ca3a5cf34c34adbc73bfdd419cad82c788bbbc658ca9257fc674bda76e"
+      }
     },
     {
       "id": "C4-01",
@@ -2015,6 +2060,226 @@
         "independence": "not_verified",
         "sourceSha256": "49aeaf39e8d691d3d459f619e06ec012d44bd0dc098cb002baac00b46915add8",
         "draftSha256": "fed5165ad5f8f1843b1118953edb2432fdb12095da8ebaff75de7b44dabf1726"
+      }
+    },
+    {
+      "id": "C3-IND-01",
+      "unit": "chapter-3",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-3.md",
+      "severity": "P2",
+      "summary": "原译将两句压缩为追问，遗漏没有依据决定是否同意的明确判断。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "63deaecd27d52b81d2db6eb845b93436d160d159",
+        "scope": "p40-006",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "dc14f81d018353fdfea1b7215790d7ac9918ea205f1de859e4840950295624d3",
+        "draftSha256": "1a5666ca3a5cf34c34adbc73bfdd419cad82c788bbbc658ca9257fc674bda76e"
+      }
+    },
+    {
+      "id": "C3-IND-02",
+      "unit": "chapter-3",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-3.md",
+      "severity": "P2",
+      "summary": "justify 是给出合理依据，不一定是证明；维持本章理由和证据层次区分。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "63deaecd27d52b81d2db6eb845b93436d160d159",
+        "scope": "p41-002",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "dc14f81d018353fdfea1b7215790d7ac9918ea205f1de859e4840950295624d3",
+        "draftSha256": "1a5666ca3a5cf34c34adbc73bfdd419cad82c788bbbc658ca9257fc674bda76e"
+      }
+    },
+    {
+      "id": "C3-IND-03",
+      "unit": "chapter-3",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-3.md",
+      "severity": "P2",
+      "summary": "与术语表统一为支持性依据，并保留原书明示的两部分定义。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "63deaecd27d52b81d2db6eb845b93436d160d159",
+        "scope": "p41-002",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "dc14f81d018353fdfea1b7215790d7ac9918ea205f1de859e4840950295624d3",
+        "draftSha256": "1a5666ca3a5cf34c34adbc73bfdd419cad82c788bbbc658ca9257fc674bda76e"
+      }
+    },
+    {
+      "id": "C3-IND-04",
+      "unit": "chapter-3",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-3.md",
+      "severity": "P1",
+      "summary": "恢复调查中教授的信念归属，避免把受访者意见转述成关于学生的确定事实。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "63deaecd27d52b81d2db6eb845b93436d160d159",
+        "scope": "p43-003",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "dc14f81d018353fdfea1b7215790d7ac9918ea205f1de859e4840950295624d3",
+        "draftSha256": "1a5666ca3a5cf34c34adbc73bfdd419cad82c788bbbc658ca9257fc674bda76e"
+      }
+    },
+    {
+      "id": "C3-IND-05",
+      "unit": "chapter-3",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-3.md",
+      "severity": "P2",
+      "summary": "原书明确用斜体指示线索，草稿未保留强调；恢复两处结论提示词的视觉功能。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "63deaecd27d52b81d2db6eb845b93436d160d159",
+        "scope": "p43-003/p43-007",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "dc14f81d018353fdfea1b7215790d7ac9918ea205f1de859e4840950295624d3",
+        "draftSha256": "1a5666ca3a5cf34c34adbc73bfdd419cad82c788bbbc658ca9257fc674bda76e"
+      }
+    },
+    {
+      "id": "C3-IND-06",
+      "unit": "chapter-3",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-3.md",
+      "severity": "P1",
+      "summary": "decide to do 指决定去做，原译误为决定是否去做，改变原论证的行为范围。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "63deaecd27d52b81d2db6eb845b93436d160d159",
+        "scope": "p43-008",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "dc14f81d018353fdfea1b7215790d7ac9918ea205f1de859e4840950295624d3",
+        "draftSha256": "1a5666ca3a5cf34c34adbc73bfdd419cad82c788bbbc658ca9257fc674bda76e"
+      }
+    },
+    {
+      "id": "C3-IND-07",
+      "unit": "chapter-3",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-3.md",
+      "severity": "P1",
+      "summary": "原书44页两栏共6条理由提示语；此项在右栏同一行，不能拆为because与the evidence is两项。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "63deaecd27d52b81d2db6eb845b93436d160d159",
+        "scope": "p44-005",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "dc14f81d018353fdfea1b7215790d7ac9918ea205f1de859e4840950295624d3",
+        "draftSha256": "1a5666ca3a5cf34c34adbc73bfdd419cad82c788bbbc658ca9257fc674bda76e"
+      }
+    },
+    {
+      "id": "C3-IND-08",
+      "unit": "chapter-3",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-3.md",
+      "severity": "P2",
+      "summary": "正文定义已修正，但后续律师例子仍用受控推理，统一术语。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "63deaecd27d52b81d2db6eb845b93436d160d159",
+        "scope": "p45-002",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "dc14f81d018353fdfea1b7215790d7ac9918ea205f1de859e4840950295624d3",
+        "draftSha256": "1a5666ca3a5cf34c34adbc73bfdd419cad82c788bbbc658ca9257fc674bda76e"
+      }
+    },
+    {
+      "id": "C3-IND-09",
+      "unit": "chapter-3",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-3.md",
+      "severity": "P2",
+      "summary": "争议问题是允许复活的等级范围，不是玩家应实际在哪些等级复活。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "63deaecd27d52b81d2db6eb845b93436d160d159",
+        "scope": "p47-002/p47-002",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "dc14f81d018353fdfea1b7215790d7ac9918ea205f1de859e4840950295624d3",
+        "draftSha256": "1a5666ca3a5cf34c34adbc73bfdd419cad82c788bbbc658ca9257fc674bda76e"
+      }
+    },
+    {
+      "id": "C3-IND-10",
+      "unit": "chapter-3",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-3.md",
+      "severity": "P1",
+      "summary": "原句为薄弱或出自不知名博客的析取条件，原译误为同时满足；并弱化应重新形成结论的要求。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "63deaecd27d52b81d2db6eb845b93436d160d159",
+        "scope": "p48-002",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "dc14f81d018353fdfea1b7215790d7ac9918ea205f1de859e4840950295624d3",
+        "draftSha256": "1a5666ca3a5cf34c34adbc73bfdd419cad82c788bbbc658ca9257fc674bda76e"
+      }
+    },
+    {
+      "id": "C3-IND-11",
+      "unit": "chapter-3",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-3.md",
+      "severity": "P2",
+      "summary": "most parents 不是许多家庭，且工作主体为家长。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "63deaecd27d52b81d2db6eb845b93436d160d159",
+        "scope": "p49-005",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "dc14f81d018353fdfea1b7215790d7ac9918ea205f1de859e4840950295624d3",
+        "draftSha256": "1a5666ca3a5cf34c34adbc73bfdd419cad82c788bbbc658ca9257fc674bda76e"
       }
     }
   ]
