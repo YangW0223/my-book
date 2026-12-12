@@ -59,3 +59,7 @@
 
 - 移出p120-001混入原文的医学类译者提示；核对115/121/122/123/131/132/133页关键图文和练习。见[preflight-chapter-8.md](../proofreading/preflight-chapter-8.md)。
 - 修订稿SHA-256 `a5c23008dff9f27f33e706d13a0dccaf51fb01da4e1a5d10e87cfb1ba974ef48`；全章自然段源译映射、正式图形重建和独立审校仍待开展。
+
+## 2026-12-12 跨页自然段重建阻塞项
+
+- 第8章已定位7组页级译文前后双破折号，**尚未按原PDF重新合并为稳定自然段**，见[跨页专项报告](../proofreading/cross-page-artifact-audit.md)；G0完整内容与独审继续未勾选。
