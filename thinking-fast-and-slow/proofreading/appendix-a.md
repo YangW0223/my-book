@@ -1,3 +1,38 @@
+# 不确定性下的判断：启发式与偏差 · 修订与独立复核
+
+2026-12-12　|　G2 通过　|　私人审定稿，未发布
+
+修订与自检由 AI 代理 choices 完成，独立复核由 AI 代理 wellbeing 完成。覆盖 99 组，从 `appendix-a-001` 到 `appendix-a-099`。修订 11 处译文，另列 4 条译注。
+
+## 核验版本
+
+- 原版 EPUB SHA-256　`42b95962005cffe54197bc782d75ab5c75e58df8a2edbfc26ccbaad86c927bd3`
+- 英文块 `sources/appendix-a.json`　`07240a0fe200922bfc447bcda762a4a5b15c8354b3d9c982de5c46ae47965a6b`
+- 初稿 `drafts/appendix-a.json`　`20f88936fcd1759011e867491d7f990b5f1439992c7b26080260e629efbff391`
+- 修订单 `revisions/appendix-a.json`　`c3f0338175273f0745cc6d11a2ec1ad8dc0e80a86580abe23566e43bbbbcb975`
+- 审定稿 `translations/appendix-a.json`　`a3bfe3714a9ed09e1faec08bf6b11f47f30b7ddec5536c18c107859cdbfed49c`
+
+## 复核范围
+
+全篇逐块对照，中文通读，复核修订及相邻内容。分篇保留校注和版本差异，审校包中可按编号查阅英文依据、原译、处理结果、定稿和独立结论。
+
+[首轮审读记录](./independent-01/appendix-a.md) · [篇章进度](../todo/appendix-a.md)
+
+- appendix-a-008.1 · P1 · 已修订 · 已复核
+- appendix-a-028.1 · P2 · 已修订 · 已复核
+- appendix-a-038.1 · P1 · 已修订 · 已复核
+- appendix-a-040.1 · P1 · 已修订 · 已复核
+- appendix-a-041.1 · P2 · 修订译文并另附译注 · 已复核
+- appendix-a-056.1 · P1 · 已修订 · 已复核
+- appendix-a-058.1 · P2 · 修订译文并另附译注 · 已复核
+- appendix-a-067.1 · P1 · 已修订 · 已复核
+- appendix-a-070.1 · P2 · 已修订 · 已复核
+- appendix-a-093.1 · 原书 · 修订译文并另附译注 · 已复核
+
+---
+
+## 归档的初稿记录（仅反映当时进度）
+
 # 附录A《不确定情境下的判断：启发式与偏差》审校状态记录（初稿阶段）
 
 - 原件SHA-256：`42b95962005cffe54197bc782d75ab5c75e58df8a2edbfc26ccbaad86c927bd3`。

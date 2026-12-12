@@ -1,3 +1,33 @@
+# 第 31 章 · 风险策略 · 修订与独立复核
+
+2026-12-12　|　G2 通过　|　私人审定稿，未发布
+
+修订与自检由 AI 代理 wellbeing 完成，独立复核由 AI 代理 choices 完成。覆盖 50 组，从 `chapter-31-001` 到 `chapter-31-050`。修订 5 处译文，另列 1 条译注。
+
+## 核验版本
+
+- 原版 EPUB SHA-256　`42b95962005cffe54197bc782d75ab5c75e58df8a2edbfc26ccbaad86c927bd3`
+- 英文块 `sources/chapter-31.json`　`b7130af4f77b27d91f10e3d80c58d42a33c486ee6349bb030da98427d2bff581`
+- 初稿 `drafts/chapter-31.json`　`27fc11aa1e800c16668f52ee5d3f600bd7793970a3796b3dda8ad7ef34d2e80c`
+- 修订单 `revisions/chapter-31.json`　`4ae65d10a47791a73361f2cf66d07eadb6399044dc75acf580e25f582fbdb842`
+- 审定稿 `translations/chapter-31.json`　`c5bacdb6b0bb9298e7db14ec22ddf6cc751bc871344c2d5cac1c9dfbec91d707`
+
+## 复核范围
+
+全篇逐块对照，中文通读，复核修订及相邻内容。分篇保留校注和版本差异，审校包中可按编号查阅英文依据、原译、处理结果、定稿和独立结论。
+
+[首轮审读记录](./independent-01/chapter-31.md) · [篇章进度](../todo/chapter-31.md)
+
+- chapter-31-025.1 · P1 · 已修订 · 已复核
+- chapter-31-026.1 · P3 · 已修订 · 已复核
+- chapter-31-037.1 · P2 · 已修订 · 已复核
+- chapter-31-040.1 · P2 · 已修订 · 已复核
+- chapter-31-049.1 · 原书 · 保留原文，另列译注 · 已复核
+
+---
+
+## 归档的初稿记录（仅反映当时进度）
+
 # 第31章：风险策略审校状态记录（初稿阶段）
 
 - 原件 SHA-256：`42b95962005cffe54197bc782d75ab5c75e58df8a2edbfc26ccbaad86c927bd3`。

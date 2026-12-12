@@ -1,3 +1,33 @@
+# 第 25 章 · 伯努利的错误 · 修订与独立复核
+
+2026-12-12　|　G2 通过　|　私人审定稿，未发布
+
+修订与自检由 AI 代理 prediction 完成，独立复核由 AI 代理 prospects 完成。覆盖 62 组，从 `chapter-25-001` 到 `chapter-25-062`。修订 9 处译文，另列 0 条译注。
+
+## 核验版本
+
+- 原版 EPUB SHA-256　`42b95962005cffe54197bc782d75ab5c75e58df8a2edbfc26ccbaad86c927bd3`
+- 英文块 `sources/chapter-25.json`　`e1c0c028475f7d71ccf8cf778582c807e8cc9cb35def115c006dbca115d34501`
+- 初稿 `drafts/chapter-25.json`　`d44fc72175196e75f2b9b7972ac86612b384011073e3f780ab02d3267cdb61a9`
+- 修订单 `revisions/chapter-25.json`　`4388a91b105d999b3e42832170fb378ba3435bc519a33b9fb4fb2abf2c190f18`
+- 审定稿 `translations/chapter-25.json`　`a7aecc4bfdb5e378a36aec8acf08f58d78adcd70584ca99bbc8b3bbf13c4d051`
+
+## 复核范围
+
+全篇逐块对照，中文通读，复核修订及相邻内容。分篇保留校注和版本差异，审校包中可按编号查阅英文依据、原译、处理结果、定稿和独立结论。
+
+[首轮审读记录](./independent-01/chapter-25.md) · [篇章进度](../todo/chapter-25.md)
+
+- chapter-25-005.1 · P2 · 已修订 · 已复核
+- chapter-25-008.1 · P1 · 已修订 · 已复核
+- chapter-25-032.1 · P1 · 已修订 · 已复核
+- chapter-25-053.1 · P2 · 已修订 · 已复核
+- chapter-25-061.1 · P2 · 已修订 · 已复核
+
+---
+
+## 归档的初稿记录（仅反映当时进度）
+
 # 第25章：伯努利的错误审校状态记录（初稿阶段）
 
 - 原件 SHA-256：`42b95962005cffe54197bc782d75ab5c75e58df8a2edbfc26ccbaad86c927bd3`。

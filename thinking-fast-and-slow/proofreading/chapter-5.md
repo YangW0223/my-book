@@ -1,3 +1,34 @@
+# 第 5 章 · 认知轻松感 · 修订与独立复核
+
+2026-12-12　|　G2 通过　|　私人审定稿，未发布
+
+修订与自检由 AI 代理 judgment 完成，独立复核由 AI 代理 systems 完成。覆盖 102 组，从 `chapter-5-001` 到 `chapter-5-102`。修订 15 处译文，另列 0 条译注。
+
+## 核验版本
+
+- 原版 EPUB SHA-256　`42b95962005cffe54197bc782d75ab5c75e58df8a2edbfc26ccbaad86c927bd3`
+- 英文块 `sources/chapter-5.json`　`6344cf07566896369662f566404a39c1f1485b919864780ca16d48ff826c20d0`
+- 初稿 `drafts/chapter-5.json`　`fb398b16020b3267ff0aa6b91831e1451ceb5dff2421877e16a18156eb7edeb8`
+- 修订单 `revisions/chapter-5.json`　`9f867be46b5e5cdf940c12a733fb39ac63177e480d57f0f6737ec5f488e13279`
+- 审定稿 `translations/chapter-5.json`　`23083b6d9246868c77bfdd2ddc63bc4f54f516288521e325678c65385a0da96d`
+
+## 复核范围
+
+全篇逐块对照，中文通读，复核修订及相邻内容。分篇保留校注和版本差异，审校包中可按编号查阅英文依据、原译、处理结果、定稿和独立结论。
+
+[首轮审读记录](./independent-01/chapter-5.md) · [篇章进度](../todo/chapter-5.md)
+
+- chapter-5-005.1 · P2 · 已修订 · 已复核
+- chapter-5-027.1 · P3 · 已修订 · 已复核
+- chapter-5-047.1 · P2 · 已修订 · 已复核
+- chapter-5-063.1 · P2 · 已修订 · 已复核
+- chapter-5-064.1 · P2 · 已修订 · 已复核
+- chapter-5-070.1 · P2 · 已修订 · 已复核
+
+---
+
+## 归档的初稿记录（仅反映当时进度）
+
 # 第5章审校状态记录（初稿阶段）
 
 - 原件 SHA-256：`42b95962005cffe54197bc782d75ab5c75e58df8a2edbfc26ccbaad86c927bd3`。

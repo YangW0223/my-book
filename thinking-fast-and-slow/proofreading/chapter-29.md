@@ -1,3 +1,35 @@
+# 第 29 章 · 四重模式 · 修订与独立复核
+
+2026-12-12　|　G2 通过　|　私人审定稿，未发布
+
+修订与自检由 AI 代理 prediction 完成，独立复核由 AI 代理 prospects 完成。覆盖 80 组，从 `chapter-29-001` 到 `chapter-29-080`。修订 14 处译文，另列 1 条译注。
+
+## 核验版本
+
+- 原版 EPUB SHA-256　`42b95962005cffe54197bc782d75ab5c75e58df8a2edbfc26ccbaad86c927bd3`
+- 英文块 `sources/chapter-29.json`　`ffcac089759a5fdabe8759b3cb80b2ec5d55a74cabd3b7a00d8859c64439dc7a`
+- 初稿 `drafts/chapter-29.json`　`7e603822a80690bf53565993dcf992bf3e0fab34962594d870f91780024555fe`
+- 修订单 `revisions/chapter-29.json`　`1f674d3dc0726cdaa9df7a10c496236161ba6e891536b414724460eaf920a58e`
+- 审定稿 `translations/chapter-29.json`　`fb5c68ef496f18e23edd38bf1c88615b99c214b888423d45b7f30768ba173ef3`
+
+## 复核范围
+
+全篇逐块对照，中文通读，复核修订及相邻内容。分篇保留校注和版本差异，审校包中可按编号查阅英文依据、原译、处理结果、定稿和独立结论。
+
+[首轮审读记录](./independent-01/chapter-29.md) · [篇章进度](../todo/chapter-29.md)
+
+- chapter-29-029.1 · P1 · 已修订 · 已复核
+- chapter-29-040.1 · P2 · 已修订 · 已复核
+- chapter-29-055.1 · P2 · 修订译文并另附译注 · 已复核
+- chapter-29-059.1 · P2 · 已修订 · 已复核
+- chapter-29-061.1 · P2 · 已修订 · 已复核
+- chapter-29-072.1 · P2 · 已修订 · 已复核
+- chapter-29-074.1 · P1 · 已修订 · 已复核
+
+---
+
+## 归档的初稿记录（仅反映当时进度）
+
 # 第29章：四重模式审校状态记录（初稿阶段）
 
 - 原件 SHA-256：`42b95962005cffe54197bc782d75ab5c75e58df8a2edbfc26ccbaad86c927bd3`。

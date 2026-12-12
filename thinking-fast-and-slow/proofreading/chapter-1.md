@@ -1,3 +1,35 @@
+# 第 1 章 · 故事的主角 · 修订与独立复核
+
+2026-12-12　|　G2 通过　|　私人审定稿，未发布
+
+修订与自检由 AI 代理 judgment 完成，独立复核由 AI 代理 systems 完成。覆盖 85 组，从 `chapter-1-001` 到 `chapter-1-085`。修订 12 处译文，另列 0 条译注。
+
+## 核验版本
+
+- 原版 EPUB SHA-256　`42b95962005cffe54197bc782d75ab5c75e58df8a2edbfc26ccbaad86c927bd3`
+- 英文块 `sources/chapter-1.json`　`9c79f3b668096be15f2f072cbc0e8cd2a8f563a7a6f5151329a6103730fcbf5b`
+- 初稿 `drafts/chapter-1.json`　`cc251e7875ca7715f3fb365056eb8b163015d265030adaad6665db1761d51945`
+- 修订单 `revisions/chapter-1.json`　`eed5fdc1ddf80bce5293b90138d609610529dedfd1f801c64a887de748880084`
+- 审定稿 `translations/chapter-1.json`　`3b013bbf5429ec18b8568d815a7d30f6b80286c8d6db4edf0e8505ffa9ec16be`
+
+## 复核范围
+
+全篇逐块对照，中文通读，复核修订及相邻内容。分篇保留校注和版本差异，审校包中可按编号查阅英文依据、原译、处理结果、定稿和独立结论。
+
+[首轮审读记录](./independent-01/chapter-1.md) · [篇章进度](../todo/chapter-1.md)
+
+- chapter-1-006.1 · P3 · 已修订 · 已复核
+- chapter-1-014.1 · P2 · 已修订 · 已复核
+- chapter-1-045.1 · P2 · 已修订 · 已复核
+- chapter-1-048.1 · P2 · 已修订 · 已复核
+- chapter-1-052.1 · P2 · 已修订 · 已复核
+- chapter-1-055.1 · P2 · 已修订 · 已复核
+- chapter-1-059.1 · P2 · 已修订 · 已复核
+
+---
+
+## 归档的初稿记录（仅反映当时进度）
+
 # 第 1 章《故事的主角》｜阶段性译者自检记录
 
 > 2026-12-12。此文件仅记录本轮**局部原文对照**，不是全章三遍自检，不是独立审校，也不是 G2 放行证据。

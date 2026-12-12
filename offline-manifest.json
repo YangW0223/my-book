@@ -1,29 +1,29 @@
 {
   "schema": 1,
-  "version": "96f75937670f2e2cf506",
+  "version": "1e09d4f149be17a916e8",
   "shell": [
     {
       "path": "index.html",
-      "bytes": 1418196,
-      "sha256": "e96ddbc8e25a441fb560f970a4255d9e1bce464db11ff74e0a90d2548fc4914d",
+      "bytes": 1442910,
+      "sha256": "43ed01c2b7421e62f78ca408e2ebd3cec1f1fa1975912396f856b6f6338dfd42",
       "type": "html"
     },
     {
       "path": "learn.html",
-      "bytes": 832238,
-      "sha256": "6d21262846c79d785aacb9ad23872ffe68d134f7890cd8cdc7cf4e7c7790e874",
+      "bytes": 857276,
+      "sha256": "4f85156cdd2e1bf4febe94705159e3726239a395dca93d583d7a3c2f82c9bb64",
       "type": "html"
     },
     {
       "path": "notes.html",
-      "bytes": 832233,
-      "sha256": "4ef7a89764e74afe88ff87a7e1206e9bb35a52a46eb9248116e2d1d6524cd302",
+      "bytes": 857264,
+      "sha256": "6e45492a6ffb97beac43eeac8b0ad1775076a2aa104076288330bd9f6eb94039",
       "type": "html"
     },
     {
       "path": "offline.html",
-      "bytes": 779925,
-      "sha256": "64facc258e11aa3e50536cf3cd356ebd6125a9579afd7d4f1d6b6f60e7461ca1",
+      "bytes": 780440,
+      "sha256": "e14d56bf0676eb609cac5a0ad2b73a9a173d1b39eeb7bafeeb6c79fd47d23686",
       "type": "html"
     },
     {
@@ -949,6 +949,490 @@
           "bytes": 721,
           "sha256": "f643d90f4e59365d5d10a6679ad9d56f72692b0dd10923f85a333fea76a15ab6",
           "type": "script"
+        }
+      ]
+    },
+    {
+      "id": "thinking-fast-and-slow",
+      "title": "思考，快与慢",
+      "directory": "thinking-fast-and-slow",
+      "version": "b2aca8828a8d540590a6",
+      "pageCount": 62,
+      "bytes": 12190930,
+      "files": [
+        {
+          "path": "shared/offline/offline-client.js",
+          "bytes": 18377,
+          "sha256": "b5b224d8ea90d54f85b3149ec048f30e7515a38fc66196dfe8a0069c3ad29b53",
+          "type": "script"
+        },
+        {
+          "path": "shared/reader/reader-navigation.css",
+          "bytes": 105897,
+          "sha256": "ce3e9a381e22f6984738b3ce1783b763a6839f4b0e21a222253b66410e764b1a",
+          "type": "css"
+        },
+        {
+          "path": "shared/reader/reader-navigation.js",
+          "bytes": 65500,
+          "sha256": "97817cf08461484a841fefc846f9d873078875e40a205255834dcb954060fe36",
+          "type": "script"
+        },
+        {
+          "path": "shared/reader/reader-notes.css",
+          "bytes": 9017,
+          "sha256": "b4f520ee5c54186f75561c3cb0ead6fecd3a353db039b9d29d8bd562cade12db",
+          "type": "css"
+        },
+        {
+          "path": "shared/reader/reader-notes.js",
+          "bytes": 28944,
+          "sha256": "86c0a0b887eab8a73b8a46da1f467cf7969831f9be877f4b79df521a66de654d",
+          "type": "script"
+        },
+        {
+          "path": "shared/reader/reader-practice.css",
+          "bytes": 7520,
+          "sha256": "b69857c1f6307ee37b148cad868fac217269c5764ec34640c486065b0b520581",
+          "type": "css"
+        },
+        {
+          "path": "shared/reader/reader-practice.js",
+          "bytes": 25914,
+          "sha256": "c3a9469f180111d2bab59031395ae1ed84fe3e011c1f370c95d50eb633c4532c",
+          "type": "script"
+        },
+        {
+          "path": "shared/reader/reader-review.css",
+          "bytes": 9973,
+          "sha256": "2a793780d17f3c4abd3700da4832009f799aa948f6c1638ec3d22fba31a8eac2",
+          "type": "css"
+        },
+        {
+          "path": "shared/reader/reader-review.js",
+          "bytes": 30778,
+          "sha256": "dbc8eddd319b46ad5384ad48a26ce0260372a3cb1ab837f6c055c86093b095ff",
+          "type": "script"
+        },
+        {
+          "path": "shared/reader/reader-search.css",
+          "bytes": 4439,
+          "sha256": "72b096256082e882758423c085657aee191622846dea2885c6c5227e817fa4b1",
+          "type": "css"
+        },
+        {
+          "path": "shared/reader/reader-search.js",
+          "bytes": 18531,
+          "sha256": "44de17ab4b80f4b41f0d41506348dea8620ccbaf51c173f8b2c7103d9c11fa93",
+          "type": "script"
+        },
+        {
+          "path": "shared/reader/reader-store.js",
+          "bytes": 28842,
+          "sha256": "ecbf9470979a002012d55fe0297f4eb929e3b93679f2d2a4655e80a2c9ffdf88",
+          "type": "script"
+        },
+        {
+          "path": "shared/reader/reader-study-store.js",
+          "bytes": 21520,
+          "sha256": "ea75693ed61bb97ae01073b9106a6dc18377839d06b7b36ecbb0f6f6dd8042b0",
+          "type": "script"
+        },
+        {
+          "path": "shared/reader/reader-theme.js",
+          "bytes": 783,
+          "sha256": "f7652e7cb5fab1c7f0e079a461d30310b63b0dfbb957ab64a9385946319467b2",
+          "type": "script"
+        },
+        {
+          "path": "shared/ui/site.css",
+          "bytes": 9585,
+          "sha256": "1090b5fb2ac39a0d40a1e5fa343afee72bdfe63fac84a36cffe258c958eba0a9",
+          "type": "css"
+        },
+        {
+          "path": "shared/ui/site.js",
+          "bytes": 721,
+          "sha256": "f643d90f4e59365d5d10a6679ad9d56f72692b0dd10923f85a333fea76a15ab6",
+          "type": "script"
+        },
+        {
+          "path": "thinking-fast-and-slow/about-the-author.html",
+          "bytes": 140350,
+          "sha256": "7ba1e71e94ce3ae025201d8e3a95d2e7326d1c13b648740f0a88dab14a0ee1dd",
+          "type": "html"
+        },
+        {
+          "path": "thinking-fast-and-slow/acknowledgments.html",
+          "bytes": 141247,
+          "sha256": "7051f9615c823005c4974687d0a92a1bcdfbbdeb25312b085f01085ad9cfb3ae",
+          "type": "html"
+        },
+        {
+          "path": "thinking-fast-and-slow/also-by.html",
+          "bytes": 140748,
+          "sha256": "9834480115f3af0d87ea0f571d6a97b155d069039d0dcea482760f8fa4676dc3",
+          "type": "html"
+        },
+        {
+          "path": "thinking-fast-and-slow/appendix-a.html",
+          "bytes": 191917,
+          "sha256": "495414c314fe5cdcc5cf8a1622babe91adfab6cf0b44aeb2f3e9bc5da3494097",
+          "type": "html"
+        },
+        {
+          "path": "thinking-fast-and-slow/appendix-b.html",
+          "bytes": 198272,
+          "sha256": "c05231cb62356295b6d2b6ba646d2e9b4a421d25cea88b5d26af5383dcd6d024",
+          "type": "html"
+        },
+        {
+          "path": "thinking-fast-and-slow/assets/reading.css",
+          "bytes": 3348,
+          "sha256": "92143265c66d485ce369084d209173a9c3fc49535449a385c595432cd76de1f4",
+          "type": "css"
+        },
+        {
+          "path": "thinking-fast-and-slow/author-notes.html",
+          "bytes": 309916,
+          "sha256": "39b9d55e1541a53c339599e5840b073a98c81e14253074d0f5d446e2012134c0",
+          "type": "html"
+        },
+        {
+          "path": "thinking-fast-and-slow/bookmarks.html",
+          "bytes": 146653,
+          "sha256": "b6786dae226da2bbde1eba02ff722d1371be94f020447715605be7a0a1bc0163",
+          "type": "html"
+        },
+        {
+          "path": "thinking-fast-and-slow/chapter-1.html",
+          "bytes": 171174,
+          "sha256": "2735e7717784352cf0344d01d925ee8f09d463c5c137ebcb17d1b9bf8d18dfc7",
+          "type": "html"
+        },
+        {
+          "path": "thinking-fast-and-slow/chapter-10.html",
+          "bytes": 166779,
+          "sha256": "baaeecff9cb15d3f005a9c45330d606c70973ab92f72558ac289ed8140b38025",
+          "type": "html"
+        },
+        {
+          "path": "thinking-fast-and-slow/chapter-11.html",
+          "bytes": 166896,
+          "sha256": "7357bd34c8e89652af1a9165fece59219834fe9fc24226a979556507dbbc29ae",
+          "type": "html"
+        },
+        {
+          "path": "thinking-fast-and-slow/chapter-12.html",
+          "bytes": 160606,
+          "sha256": "aadab1779dd8237607494f2b1f53823d0c302275099fc16032a753adb4123a57",
+          "type": "html"
+        },
+        {
+          "path": "thinking-fast-and-slow/chapter-13.html",
+          "bytes": 164419,
+          "sha256": "10d8ee123a0534b0aad76da0da582d2b648cc237ec7c7858e045aa4eaaf5391a",
+          "type": "html"
+        },
+        {
+          "path": "thinking-fast-and-slow/chapter-14.html",
+          "bytes": 164378,
+          "sha256": "3d18e19b71cb2c4864b1129e501a60dc951869a28716bd0fe9f5c6b1ad754bf6",
+          "type": "html"
+        },
+        {
+          "path": "thinking-fast-and-slow/chapter-15.html",
+          "bytes": 166150,
+          "sha256": "1a9aa73ca066b074123998243cb957ebc7e3580483337e60006d6f3198828755",
+          "type": "html"
+        },
+        {
+          "path": "thinking-fast-and-slow/chapter-16.html",
+          "bytes": 161872,
+          "sha256": "4d955fc0f1f6cce44fc735d47cb08fe22cc15f71d6013658c2ee5fb4d40ae095",
+          "type": "html"
+        },
+        {
+          "path": "thinking-fast-and-slow/chapter-17.html",
+          "bytes": 165856,
+          "sha256": "39c3a2672667734a15104dfc3d6c306646e1bc1f152ff2c780b5abb9f7c1f2ef",
+          "type": "html"
+        },
+        {
+          "path": "thinking-fast-and-slow/chapter-18.html",
+          "bytes": 164537,
+          "sha256": "357e75d9a5de557e065e17021041c17d348b6da7fff95dc633815047c66361f6",
+          "type": "html"
+        },
+        {
+          "path": "thinking-fast-and-slow/chapter-19.html",
+          "bytes": 168668,
+          "sha256": "fc5a2b359c11b14267349cfe0c91f7f20ebde993b574c7ad15552628f729a52f",
+          "type": "html"
+        },
+        {
+          "path": "thinking-fast-and-slow/chapter-2.html",
+          "bytes": 164913,
+          "sha256": "75852141cc42f65c72b380d9867365706b413df634f5ffa0a71fded13a591266",
+          "type": "html"
+        },
+        {
+          "path": "thinking-fast-and-slow/chapter-20.html",
+          "bytes": 171937,
+          "sha256": "7bf504c8e096789e555117b3a5917285f0910e599b98a646732b1357e886891f",
+          "type": "html"
+        },
+        {
+          "path": "thinking-fast-and-slow/chapter-21.html",
+          "bytes": 169477,
+          "sha256": "bdf7cab9a9e901140c0c6d6f0778dc96ba98c60fa409d5567027942083126793",
+          "type": "html"
+        },
+        {
+          "path": "thinking-fast-and-slow/chapter-22.html",
+          "bytes": 168370,
+          "sha256": "d61ea55f391dab18fd471cbe0a4f5191b30b0d349ff2ee097c14a525ee83d919",
+          "type": "html"
+        },
+        {
+          "path": "thinking-fast-and-slow/chapter-23.html",
+          "bytes": 164485,
+          "sha256": "ca94146518587d3d5f6e420baf16f5d6c7fb68a1686d9fd9584d6955adea9a9d",
+          "type": "html"
+        },
+        {
+          "path": "thinking-fast-and-slow/chapter-24.html",
+          "bytes": 171054,
+          "sha256": "8c700b948b8666e225e76dc832ea542d595e5c64d5cd0de0b7bc69adf5cdb83c",
+          "type": "html"
+        },
+        {
+          "path": "thinking-fast-and-slow/chapter-25.html",
+          "bytes": 163107,
+          "sha256": "e9c37405412a00f1a4ca85f412448b81eed17f34b652b76be7bd97b67ae8cfa3",
+          "type": "html"
+        },
+        {
+          "path": "thinking-fast-and-slow/chapter-26.html",
+          "bytes": 169178,
+          "sha256": "9c31ab315c4723e809ff9fab9e702a6fd88c6c3fa825e1e37ce673f6fcd0e3ab",
+          "type": "html"
+        },
+        {
+          "path": "thinking-fast-and-slow/chapter-27.html",
+          "bytes": 173966,
+          "sha256": "7f8477be4a4d227892ef9540d1111831d7b7ca1b2136eb47c6a9f8d527022a29",
+          "type": "html"
+        },
+        {
+          "path": "thinking-fast-and-slow/chapter-28.html",
+          "bytes": 167198,
+          "sha256": "71b16dcb99c07c9720a220f839efe616532aec3ed1731c73ba67e6c606e088d2",
+          "type": "html"
+        },
+        {
+          "path": "thinking-fast-and-slow/chapter-29.html",
+          "bytes": 170355,
+          "sha256": "2587a4b9715de002b80f196d5b3d9218c7661d0920fb89967661da4e57a1bbb3",
+          "type": "html"
+        },
+        {
+          "path": "thinking-fast-and-slow/chapter-3.html",
+          "bytes": 170699,
+          "sha256": "dac3d1a453940ce1877fe2df2e11e43fe74650e84a2d8cd681891f50c0f20243",
+          "type": "html"
+        },
+        {
+          "path": "thinking-fast-and-slow/chapter-30.html",
+          "bytes": 172890,
+          "sha256": "98c54e7925f64347466bc7156d8e05cb1d5d472060c3eb167dc3a966f0848a43",
+          "type": "html"
+        },
+        {
+          "path": "thinking-fast-and-slow/chapter-31.html",
+          "bytes": 159206,
+          "sha256": "d64173e23eb248422b9eed6241249b99ef69dae46b31afd937b2689883d2415d",
+          "type": "html"
+        },
+        {
+          "path": "thinking-fast-and-slow/chapter-32.html",
+          "bytes": 172874,
+          "sha256": "d69483b3d750bd8b2084b3aef54f5fe7f26e5b4b57eebf07ed5e6a69fdeb1e7a",
+          "type": "html"
+        },
+        {
+          "path": "thinking-fast-and-slow/chapter-33.html",
+          "bytes": 165069,
+          "sha256": "9c29cba464812a414693e13fa903acb5115f18c1f57c99dac654419d4454a4c4",
+          "type": "html"
+        },
+        {
+          "path": "thinking-fast-and-slow/chapter-34.html",
+          "bytes": 171380,
+          "sha256": "884e21436f45b2fc35755c06f83cd2cc257847e4b313cc06b8cfd48bbbcb8e9f",
+          "type": "html"
+        },
+        {
+          "path": "thinking-fast-and-slow/chapter-35.html",
+          "bytes": 165290,
+          "sha256": "0654e914f127ccc8e5ce028f626682393f14880782a89352efd4f9854927bde3",
+          "type": "html"
+        },
+        {
+          "path": "thinking-fast-and-slow/chapter-36.html",
+          "bytes": 152621,
+          "sha256": "1652ee183222e9c0f42c3f12ade2331d1576d07fb6be18943d558c90a3de68dd",
+          "type": "html"
+        },
+        {
+          "path": "thinking-fast-and-slow/chapter-37.html",
+          "bytes": 161035,
+          "sha256": "4f01c3248c5c6fa3d5f8becdfd72c2762c1e841717b5e1cb9156da2097bc9a92",
+          "type": "html"
+        },
+        {
+          "path": "thinking-fast-and-slow/chapter-38.html",
+          "bytes": 173907,
+          "sha256": "554cfaed59ec9fdfa4ff55c2db3dfb64b161b85535c3bac691f26405b37613c0",
+          "type": "html"
+        },
+        {
+          "path": "thinking-fast-and-slow/chapter-4.html",
+          "bytes": 170726,
+          "sha256": "bafa4f9165c7df689fde06e3542ebf1cb8bc5596b405d2b92a5789259c2d9deb",
+          "type": "html"
+        },
+        {
+          "path": "thinking-fast-and-slow/chapter-5.html",
+          "bytes": 178120,
+          "sha256": "7cca9a39ea6b7e236263db570761058195e3cfb61e0a63452c61cad0c864977b",
+          "type": "html"
+        },
+        {
+          "path": "thinking-fast-and-slow/chapter-6.html",
+          "bytes": 160575,
+          "sha256": "9e06536123bb83eee4c27d2b57fab67488b9f536753e8f954176bcd18018dba0",
+          "type": "html"
+        },
+        {
+          "path": "thinking-fast-and-slow/chapter-7.html",
+          "bytes": 166310,
+          "sha256": "12a532ae51ad151dfc45e6e1eb2820013295320e7959057910c2ed78a30f65b0",
+          "type": "html"
+        },
+        {
+          "path": "thinking-fast-and-slow/chapter-8.html",
+          "bytes": 167280,
+          "sha256": "e9b9c90aab99079fba38eb2c34079115881485e5b373171857fcad186ef73563",
+          "type": "html"
+        },
+        {
+          "path": "thinking-fast-and-slow/chapter-9.html",
+          "bytes": 166596,
+          "sha256": "4df14ebf3d38a075aec9df8df8e079d2eb2f58a5b5ed21d7be092b1855a4d6d6",
+          "type": "html"
+        },
+        {
+          "path": "thinking-fast-and-slow/conclusions.html",
+          "bytes": 170767,
+          "sha256": "f96454bc56c649aa44c990ee7bb5d01e6cf95b8748a2363412d84452a58d8ae3",
+          "type": "html"
+        },
+        {
+          "path": "thinking-fast-and-slow/front-matter.html",
+          "bytes": 142888,
+          "sha256": "bbed7a3869c498577f24484b3b2efec4d63034293370904414f739d0c27f9208",
+          "type": "html"
+        },
+        {
+          "path": "thinking-fast-and-slow/index.html",
+          "bytes": 161872,
+          "sha256": "26db260d50c9d33390e20d648e633b9bcf6f2e7b621f38217948e955c4ff9539",
+          "type": "html"
+        },
+        {
+          "path": "thinking-fast-and-slow/introduction.html",
+          "bytes": 174736,
+          "sha256": "b33388a943cdeaaecb195446dbcfe68fd3891122cad2005928a8ae2259ba0e4b",
+          "type": "html"
+        },
+        {
+          "path": "thinking-fast-and-slow/newsletter.html",
+          "bytes": 140939,
+          "sha256": "c21539a9de8f3bdb870ba74810a8e533d4d206de142d7c08b59d7bc35ed82a22",
+          "type": "html"
+        },
+        {
+          "path": "thinking-fast-and-slow/notes.html",
+          "bytes": 144408,
+          "sha256": "276866cc69f7c4a6eceefd2ea140abfe4afe765e09710922aeb723566ab4b3dc",
+          "type": "html"
+        },
+        {
+          "path": "thinking-fast-and-slow/part-1.html",
+          "bytes": 140176,
+          "sha256": "a5cccaea41dac42bd455f9cc26dceec477abf04004fb1c397b827e25da132a0a",
+          "type": "html"
+        },
+        {
+          "path": "thinking-fast-and-slow/part-2.html",
+          "bytes": 140194,
+          "sha256": "3c0597ceb83a956eaf0d92329c13b7eab54c352132dcf0010490e1b73675c149",
+          "type": "html"
+        },
+        {
+          "path": "thinking-fast-and-slow/part-3.html",
+          "bytes": 139999,
+          "sha256": "719f5237ba13e5b29bc34ed2225433d7e3868fbc6f319124f419632d9a3e8127",
+          "type": "html"
+        },
+        {
+          "path": "thinking-fast-and-slow/part-4.html",
+          "bytes": 140174,
+          "sha256": "8bd5a64522f989147a8fbb1904616d21921aa0a37557874946230f5316f61099",
+          "type": "html"
+        },
+        {
+          "path": "thinking-fast-and-slow/part-5.html",
+          "bytes": 139853,
+          "sha256": "76f646c9e933c25f6546b5e57493c31d5c3cc8e17f10ea8c4be5c93f617335c0",
+          "type": "html"
+        },
+        {
+          "path": "thinking-fast-and-slow/practice.html",
+          "bytes": 144438,
+          "sha256": "b37f06eb1f1b1ad7e9cbd826a79b6721b0cdbe7a4968e78d1c694dc45884b3a8",
+          "type": "html"
+        },
+        {
+          "path": "thinking-fast-and-slow/reading-data.html",
+          "bytes": 147379,
+          "sha256": "4d612e3cceec3a6c7c5fd13838aaaa8bc39a99b7070c66157386f02f41ea2ecb",
+          "type": "html"
+        },
+        {
+          "path": "thinking-fast-and-slow/review.html",
+          "bytes": 144447,
+          "sha256": "e98c3ca15d898c90dabdac51cd0c2d7ffde4cc8d243b09e41b3c560fee9366f4",
+          "type": "html"
+        },
+        {
+          "path": "thinking-fast-and-slow/search.html",
+          "bytes": 1748671,
+          "sha256": "8877fa362c0a339d2244ce9323109795cf1f4642136a536faca9712df14fbbc0",
+          "type": "html"
+        },
+        {
+          "path": "thinking-fast-and-slow/subject-index.html",
+          "bytes": 212989,
+          "sha256": "6236a14bfb2f83d9bd094e961e78a77d94dcf6712d7f25f7e710a0e897a7399b",
+          "type": "html"
+        },
+        {
+          "path": "thinking-fast-and-slow/table-of-contents.html",
+          "bytes": 148255,
+          "sha256": "b3cfe29f2242437b0528cf8fbb4d2334177f0ab83839a38af35955096854e872",
+          "type": "html"
         }
       ]
     },

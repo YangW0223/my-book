@@ -1,3 +1,34 @@
+# 第 22 章 · 专家直觉：何时可以信任？ · 修订与独立复核
+
+2026-12-12　|　G2 通过　|　私人审定稿，未发布
+
+修订与自检由 AI 代理 prospects 完成，独立复核由 AI 代理 prediction 完成。覆盖 60 组，从 `chapter-22-001` 到 `chapter-22-060`。修订 11 处译文，另列 0 条译注。
+
+## 核验版本
+
+- 原版 EPUB SHA-256　`42b95962005cffe54197bc782d75ab5c75e58df8a2edbfc26ccbaad86c927bd3`
+- 英文块 `sources/chapter-22.json`　`d137e239e3efcd6d7423e794e06f64562782b9aa4c7ab094c3cddeaef189a2b6`
+- 初稿 `drafts/chapter-22.json`　`6cff409943ef36ee6e5a9fcfa87134f7466f2c90de6138c34c636e07dd16e0d6`
+- 修订单 `revisions/chapter-22.json`　`61070f18b8076c551afbf851f68bbe460f7a90a6721fdc8f8462d458e044eaf3`
+- 审定稿 `translations/chapter-22.json`　`ffbfb67feb432fcdc0cf0cfd709476c0844dbb8e80cca38c122840a5250fcae7`
+
+## 复核范围
+
+全篇逐块对照，中文通读，复核修订及相邻内容。分篇保留校注和版本差异，审校包中可按编号查阅英文依据、原译、处理结果、定稿和独立结论。
+
+[首轮审读记录](./independent-01/chapter-22.md) · [篇章进度](../todo/chapter-22.md)
+
+- chapter-22-005.1 · P2 · 已修订 · 已复核
+- chapter-22-012.1 · P2 · 已修订 · 已复核
+- chapter-22-013.1 · P1 · 已修订 · 已复核
+- chapter-22-035.1 · P2 · 已修订 · 已复核
+- chapter-22-041.1 · P1 · 已修订 · 已复核
+- chapter-22-046.1 · P2 · 已修订 · 已复核
+
+---
+
+## 归档的初稿记录（仅反映当时进度）
+
 # 第22章：专家直觉：何时可以信任？审校状态记录（初稿阶段）
 
 - 原件 SHA-256：`42b95962005cffe54197bc782d75ab5c75e58df8a2edbfc26ccbaad86c927bd3`。

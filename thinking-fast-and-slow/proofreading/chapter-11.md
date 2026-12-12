@@ -1,3 +1,35 @@
+# 第 11 章 · 锚定效应 · 修订与独立复核
+
+2026-12-12　|　G2 通过　|　私人审定稿，未发布
+
+修订与自检由 AI 代理 systems 完成，独立复核由 AI 代理 judgment 完成。覆盖 67 组，从 `chapter-11-001` 到 `chapter-11-067`。修订 11 处译文，另列 2 条译注。
+
+## 核验版本
+
+- 原版 EPUB SHA-256　`42b95962005cffe54197bc782d75ab5c75e58df8a2edbfc26ccbaad86c927bd3`
+- 英文块 `sources/chapter-11.json`　`6a444c3a8b2091cb92400fffb1860e5a8cda6a03aa8f060c835e5e4642220a51`
+- 初稿 `drafts/chapter-11.json`　`1088a155e53a5d86d137631c25fa90d946a4c4b06aef343b2fc5f9e9f1d6dc5f`
+- 修订单 `revisions/chapter-11.json`　`aeff13256727dfa9a2d98813ff2032459272e2274d4423bc84a3025d5520ad7c`
+- 审定稿 `translations/chapter-11.json`　`769dcc32023a7d4351946673192ed5c188fc40845cfb4fd9fd17bb41d9fff28b`
+
+## 复核范围
+
+全篇逐块对照，中文通读，复核修订及相邻内容。分篇保留校注和版本差异，审校包中可按编号查阅英文依据、原译、处理结果、定稿和独立结论。
+
+[首轮审读记录](./independent-01/chapter-11.md) · [篇章进度](../todo/chapter-11.md)
+
+- chapter-11-007.1 · P2 · 已修订 · 已复核
+- chapter-11-009.1 · P2 · 已修订 · 已复核
+- chapter-11-025.1 · P1 · 已修订 · 已复核
+- chapter-11-037.1 · P2 · 已修订 · 已复核
+- chapter-11-039.1 · 原书 · 保留原文，另列译注 · 已复核
+- chapter-11-040.1 · P2 · 已修订 · 已复核
+- chapter-11-043.1 · P2 · 已修订 · 已复核
+
+---
+
+## 归档的初稿记录（仅反映当时进度）
+
 # 第11章：锚定效应审校状态记录（初稿阶段）
 
 - 原件 SHA-256：`42b95962005cffe54197bc782d75ab5c75e58df8a2edbfc26ccbaad86c927bd3`。

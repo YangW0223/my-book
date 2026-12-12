@@ -1,3 +1,33 @@
+# 第 13 章 · 可得性、情绪与风险 · 修订与独立复核
+
+2026-12-12　|　G2 通过　|　私人审定稿，未发布
+
+修订与自检由 AI 代理 systems 完成，独立复核由 AI 代理 judgment 完成。覆盖 43 组，从 `chapter-13-001` 到 `chapter-13-043`。修订 10 处译文，另列 3 条译注。
+
+## 核验版本
+
+- 原版 EPUB SHA-256　`42b95962005cffe54197bc782d75ab5c75e58df8a2edbfc26ccbaad86c927bd3`
+- 英文块 `sources/chapter-13.json`　`72a9682188a5e4e637796eafc9e7bee088c28e8e185e65652166c0eac043bde3`
+- 初稿 `drafts/chapter-13.json`　`c8985f9863a6b1f8170ed513f4b24ad95483da4936aa2ee7062c8a080f9aca70`
+- 修订单 `revisions/chapter-13.json`　`b1d3167231a19af7c02a4b81c0752c07d49065c135efa10ff15f8adb73ca28b9`
+- 审定稿 `translations/chapter-13.json`　`3c58699894897b8f78b3b2df4f64db964f4752d719668c97b35623a0a77b90c9`
+
+## 复核范围
+
+全篇逐块对照，中文通读，复核修订及相邻内容。分篇保留校注和版本差异，审校包中可按编号查阅英文依据、原译、处理结果、定稿和独立结论。
+
+[首轮审读记录](./independent-01/chapter-13.md) · [篇章进度](../todo/chapter-13.md)
+
+- chapter-13-008.1 · P1 · 已修订 · 已复核
+- chapter-13-011.1 · P2 · 已修订 · 已复核
+- chapter-13-016.1 · P2 · 已修订 · 已复核
+- chapter-13-022.1 · P2 · 已修订 · 已复核
+- chapter-13-029.1 · P2 · 已修订 · 已复核
+
+---
+
+## 归档的初稿记录（仅反映当时进度）
+
 # 第13章：可得性、情绪与风险审校状态记录（初稿阶段）
 
 - 原件 SHA-256：`42b95962005cffe54197bc782d75ab5c75e58df8a2edbfc26ccbaad86c927bd3`。

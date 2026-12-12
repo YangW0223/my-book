@@ -1,3 +1,37 @@
+# 第 38 章 · 思考人生 · 修订与独立复核
+
+2026-12-12　|　G2 通过　|　私人审定稿，未发布
+
+修订与自检由 AI 代理 choices 完成，独立复核由 AI 代理 wellbeing 完成。覆盖 61 组，从 `chapter-38-001` 到 `chapter-38-061`。修订 9 处译文，另列 1 条译注。
+
+## 核验版本
+
+- 原版 EPUB SHA-256　`42b95962005cffe54197bc782d75ab5c75e58df8a2edbfc26ccbaad86c927bd3`
+- 英文块 `sources/chapter-38.json`　`7cb990de0b8e18a851a5d779f7166ae03f6e4047dba486c71273d720e6754c12`
+- 初稿 `drafts/chapter-38.json`　`c56b246385aaf97f28cd330a2e2cd7062ab322b6796f70dc64fc172bbe94e836`
+- 修订单 `revisions/chapter-38.json`　`0ef495c78a6815a1250b2741aa20936d8b6932b708399a1ae2647d0bcc3a98fc`
+- 审定稿 `translations/chapter-38.json`　`4c8ced0ea52b794c9199bd22e28921c9d7c38cb34254942c4d13a688cba0a4bd`
+
+## 复核范围
+
+全篇逐块对照，中文通读，复核修订及相邻内容。分篇保留校注和版本差异，审校包中可按编号查阅英文依据、原译、处理结果、定稿和独立结论。
+
+[首轮审读记录](./independent-01/chapter-38.md) · [篇章进度](../todo/chapter-38.md)
+
+- chapter-38-004.1 · P1 · 修订译文并另附译注 · 已复核
+- chapter-38-007.1 · P2 · 已修订 · 已复核
+- chapter-38-012.1 · P2 · 已修订 · 已复核
+- chapter-38-013.1 · P1 · 已修订 · 已复核
+- chapter-38-015.1 · P2 · 已修订 · 已复核
+- chapter-38-028.1 · P1 · 已修订 · 已复核
+- chapter-38-033.1 · P1 · 已修订 · 已复核
+- chapter-38-038.1 · P2 · 已修订 · 已复核
+- chapter-38-043.1 · P2 · 已修订 · 已复核
+
+---
+
+## 归档的初稿记录（仅反映当时进度）
+
 # 第38章：思考人生审校状态记录（初稿阶段）
 
 - 原件SHA-256：`42b95962005cffe54197bc782d75ab5c75e58df8a2edbfc26ccbaad86c927bd3`。
