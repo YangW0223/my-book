@@ -12,7 +12,7 @@
 
 | 顺序 | 类型 | 篇章 / 工作标题 | 原文文件（OEBPS/） | 估计词数 | TODO | 状态 |
 | ---: | --- | --- | --- | ---: | --- | --- |
-| 1 | front_matter | 封面、扉页、版权信息与献词 | 9781429969352_cov.xhtml、9781429969352_tp01.xhtml、notice.xhtml、9781429969352_ded01.xhtml、9781429969352_cop01.xhtml | 278 | [front-matter](./todo/front-matter.md) | 未开始 |
+| 1 | front_matter | 封面、扉页、版权信息与献词 | 9781429969352_cov.xhtml、9781429969352_tp01.xhtml、notice.xhtml、9781429969352_ded01.xhtml、9781429969352_cop01.xhtml | 278 | [front-matter](./todo/front-matter.md) | 私人草稿已保存，待自检 |
 | 2 | table_of_contents | 原书目录与简要导航 | mini_toc.xhtml、9781429969352_con01.xhtml、toc.ncx、nav.xhtml | 264 | [table-of-contents](./todo/table-of-contents.md) | 未开始 |
 | 3 | introduction | 导言 | 9781429969352_dm01.xhtml | 5286 | [introduction](./todo/introduction.md) | 未开始 |
 | 4 | part_divider | 第1部分 · 两个系统 | 9781429969352_pt01.xhtml | 4 | [part-1](./todo/part-1.md) | 未开始 |
@@ -86,10 +86,12 @@
 
 ## 5. 开工与恢复
 
-按根 AGENTS.md → 根 TRANSLATION_PLAN.md → 根 TRANSLATION_STANDARDS.md → 本书 AGENTS.md → 本计划 → todo/README.md → 当前任务 → 实际 EPUB 与远端分支。先从 front-matter、table-of-contents、introduction 开始，按原书次序推进；每次实际完成并核验后才勾选。当前正文 **0/38**，所有 TODO 未开始；私人原件归档已完成。
+按根 AGENTS.md → 根 TRANSLATION_PLAN.md → 根 TRANSLATION_STANDARDS.md → 本书 AGENTS.md → 本计划 → todo/README.md → 当前任务 → 实际 EPUB 与远端分支。先从 front-matter、table-of-contents、introduction 开始，按原书次序推进；每次实际完成并核验后才勾选。当前正文 **0/38**，私人原件归档已完成；已开始逐篇翻译，实际状态见下表和 TODO。
 
 ## 覆盖核验与收尾
 
 按[统一准则](../TRANSLATION_STANDARDS.md)核对 G1 来源块覆盖，G2 记录三遍自检、独审、问题等级、修订与复核结果。每篇可分阶段提交。私人稿件与审校证据留在受限位置，仅提交允许公开的内容。未获公开许可时如实登记私人进度，公开发布保持受阻。
 
 全部 55 项内容完成后执行[全书最终验收](./todo/99-final-review.md)。跨章检查发现实质性问题时重新打开受影响任务，修订并独立复核。
+
+- 2026-12-12：front-matter 初稿 11 块已存私人工作区（无独立审校）；源稿 SHA 与路径详见 content-manifest.json。

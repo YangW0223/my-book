@@ -36,7 +36,7 @@
     "chapterCount": 38,
     "partCount": 5,
     "trackedUnits": 55,
-    "draftCount": 0,
+    "draftCount": 1,
     "independentReviewedCount": 0,
     "publishedCount": 0,
     "spineCoverage": 70
@@ -62,9 +62,30 @@
         "版权声明与献词",
         "后置版权页"
       ],
-      "status": "not_started",
+      "status": "draft",
       "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started"
+      "independentReviewStatus": "not_started",
+      "sourceBlockCount": 11,
+      "translatedBlockCount": 11,
+      "coverage": {
+        "expected": 11,
+        "translated": 11,
+        "missing": 0,
+        "duplicate": 0,
+        "withoutSource": 0
+      },
+      "sourceArchive": {
+        "location": "/my-book/thinking-fast-and-slow/sources/front-matter.json",
+        "sha256": "f1876e9ae6b9571af9684d6282324a15b13fd637846d626955c1666f896c8968",
+        "sizeBytes": 9806
+      },
+      "draftArchive": {
+        "location": "/my-book/thinking-fast-and-slow/drafts/front-matter.json",
+        "sha256": "8153366886fd9eaafe6b5ae88e5a56dc7e9b0ba2f8887c192047c7439c3bf011",
+        "sizeBytes": 3677
+      },
+      "storage": "private_library",
+      "sourceAuditNotes": "封面、扉页图内文字与版权声明、献词、后置版权页；空白排版段落与重复 head 标题排除。"
     },
     {
       "id": "table-of-contents",
