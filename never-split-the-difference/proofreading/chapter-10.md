@@ -21,3 +21,9 @@
 - 266 个来源块与原件对应。补齐 2 个，保留概述 7 个。普通块已自检，7处带提示概述。
 - 草稿 SHA-256 `92ccc18cd3802831892a80c97ee4b4691f536ca8bf146004f11bab9fccbad423`。私人记录 SHA-256 `c2d08bf02de5aa9c0abd981ed6bfd7f10d359b9c6f4209b53eb7b519eb0dcfca`，定向核验证据 SHA-256 `e46d878b18600e61c45f7b692a431fdffd4bc1af23c1c7ca344c5cb17e191b1c`。
 - 已标注的概述块：`chapter-10-b0004`、`chapter-10-b0009`、`chapter-10-b0017`、`chapter-10-b0018`、`chapter-10-b0020`、`chapter-10-b0021`、`chapter-10-b0095`。
+
+## 2026-12-12 独立审校与修订回对
+
+- 带删节范围独审通过（5处概述）。266 个来源块、4 条随章原注已核对。处理并回对 11 项问题。
+- 最终草稿 SHA-256 `1a14c95315915328b1e2fb0d1927524dcf2be5c92d1677b1a0297c6d2a68fbc7`。私人证据 SHA-256 `53adc33a90a6cc5588e208558b798908b9dc060ee00608b95727dd4d6bbbc008`。
+- 保留正文内提示的来源块：`chapter-10-b0009`、`chapter-10-b0017`、`chapter-10-b0018`、`chapter-10-b0020`、`chapter-10-b0095`。

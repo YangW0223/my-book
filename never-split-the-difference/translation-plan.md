@@ -20,7 +20,7 @@
 | 10 | `chapter-7` | 让对方以为自己掌控着局面 | `text/part0009.html` | 6552 | 带删节范围独审通过（2处概述） |
 | 11 | `chapter-8` | 确保协议得到执行 | `text/part0010.html` | 7868 | 带删节范围独审通过（2处概述） |
 | 12 | `chapter-9` | 有力地讨价还价 | `text/part0011.html` | 7529 | 已完成独立审校（私人正式译稿） |
-| 13 | `chapter-10` | 寻找黑天鹅 | `text/part0012.html` | 9848 | 普通块已自检，7处带提示概述 |
+| 13 | `chapter-10` | 寻找黑天鹅 | `text/part0012.html` | 9848 | 带删节范围独审通过（5处概述） |
 | 14 | `acknowledgments` | 致谢 | `text/part0013.html` | 892 | 独审通过，私人审定稿 |
 | 15 | `appendix` | 制作一页纸谈判准备表 | `text/part0014.html` | 2089 | 独审通过，私人审定稿 |
 | 16 | `notes` | 原书尾注 | `text/part0015.html` | 620 | 独审通过，私人审定稿 |

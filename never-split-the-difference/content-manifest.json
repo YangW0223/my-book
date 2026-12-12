@@ -979,15 +979,15 @@
       "proofreadingPath": "proofreading/chapter-10.md",
       "todoPath": "todo/chapter-10.md",
       "translatorSelfReviewStatus": "in_progress",
-      "independentReviewStatus": "not_started",
+      "independentReviewStatus": "annotated_scope_reviewed",
       "noteCount": 4,
       "draftStatus": "partial_draft",
       "sourceBlockCount": 266,
-      "translatedBlockCount": 259,
-      "partialBlockCount": 7,
+      "translatedBlockCount": 261,
+      "partialBlockCount": 5,
       "notesTranslatedCount": 4,
       "sourceFileSha256": "d0b5b62d7de71bcea4762a9b8990bf4b01ecf6139ab47bcc39a28e013a659f21",
-      "draftFileSha256": "92ccc18cd3802831892a80c97ee4b4691f536ca8bf146004f11bab9fccbad423",
+      "draftFileSha256": "1a14c95315915328b1e2fb0d1927524dcf2be5c92d1677b1a0297c6d2a68fbc7",
       "storage": "private_library",
       "sourceArchivePath": "/my-book/never-split-the-difference/sources/chapter-10.json",
       "draftArchivePath": "/my-book/never-split-the-difference/drafts/chapter-10.json",
@@ -1058,6 +1058,24 @@
         "proofSha256": "c2d08bf02de5aa9c0abd981ed6bfd7f10d359b9c6f4209b53eb7b519eb0dcfca",
         "evidencePath": "/my-book/never-split-the-difference/proofreading/chapter-10-reading-check.json",
         "evidenceSha256": "e46d878b18600e61c45f7b692a431fdffd4bc1af23c1c7ca344c5cb17e191b1c"
+      },
+      "independentReview": {
+        "date": "2026-12-12",
+        "scope": "every_mapped_block_against_epub",
+        "outcome": "annotated",
+        "reviewedBlocks": 266,
+        "reviewedNotes": 4,
+        "issuesClosed": 11,
+        "remainingPartialBlocks": [
+          "chapter-10-b0009",
+          "chapter-10-b0017",
+          "chapter-10-b0018",
+          "chapter-10-b0020",
+          "chapter-10-b0095"
+        ],
+        "acceptedDraftSha256": "1a14c95315915328b1e2fb0d1927524dcf2be5c92d1677b1a0297c6d2a68fbc7",
+        "evidenceArchivePath": "/my-book/never-split-the-difference/proofreading/chapter-10-independent-check.json",
+        "evidenceSha256": "53adc33a90a6cc5588e208558b798908b9dc060ee00608b95727dd4d6bbbc008"
       }
     },
     {
@@ -1529,8 +1547,8 @@
     "publishedCount": 0,
     "partialDraftCount": 6,
     "independentReviewedChapters": 4,
-    "annotatedScopeReviewedCount": 5,
-    "independentReviewDecisionsCount": 13
+    "annotatedScopeReviewedCount": 6,
+    "independentReviewDecisionsCount": 14
   },
   "publicRights": "not_verified",
   "structureAudit": {
