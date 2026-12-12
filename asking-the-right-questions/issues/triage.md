@@ -4,12 +4,12 @@
 
 | 性质 | 数量 | 处理状态 |
 |---|---:|---|
-| 有具体修订记录的缺陷（`recorded_defect`） | 207 | `fixed_pending_review` |
+| 有具体修订记录的缺陷（`recorded_defect`） | 211 | `fixed_pending_review` |
 | 待验证的翻译风险（`translation_risk`） | 19 | `needs_verification` |
 | 原书或抽取疑点（`source_question`） | 18 | `needs_verification` |
 | 图表与排版任务（`visual_task`） | 19 | `layout_pending` |
 | 常规验收任务（`acceptance_check`） | 47 | `pending_check` |
-| 合计 | 310 | 未关闭 |
+| 合计 | 314 | 未关闭 |
 
 ## 逐篇分流
 
@@ -31,7 +31,7 @@
 | [chapter-11](./chapter-11.md) | C11-06、C11-07、C11-12、C11-IND-01、C11-IND-02、C11-IND-03、C11-IND-04、C11-IND-05、C11-IND-06、C11-IND-07、C11-IND-08、C11-IND-09、C11-IND-10 | C11-08 | — | C11-03 | C11-01、C11-02、C11-04、C11-05、C11-09、C11-10、C11-11 |
 | [chapter-12](./chapter-12.md) | C12-01、C12-02、C12-04、C12-06、C12-10、C12-IND-01、C12-IND-02、C12-IND-03、C12-IND-04、C12-IND-05、C12-IND-06、C12-IND-07 | C12-03 | C12-07 | — | C12-05、C12-08、C12-09 |
 | [chapter-13](./chapter-13.md) | C13-03、C13-04、C13-08、C13-13、C13-IND-01、C13-IND-02、C13-IND-03、C13-IND-04、C13-IND-05 | C13-01、C13-02、C13-07 | — | C13-10、C13-11 | C13-05、C13-06、C13-09、C13-12 |
-| [index](./index.md) | — | INDEX-08 | INDEX-03、INDEX-04、INDEX-06 | — | INDEX-01、INDEX-02、INDEX-05、INDEX-07 |
+| [index](./index.md) | INDEX-IND-01、INDEX-IND-02、INDEX-IND-03、INDEX-IND-04 | INDEX-08 | INDEX-03、INDEX-04、INDEX-06 | — | INDEX-01、INDEX-02、INDEX-05、INDEX-07 |
 
 ## 状态与处理规则
 
@@ -104,3 +104,7 @@ FM-IND-01 已在实际PDF与当前草稿中确认修订正确，见[书前信息
 ## 2026-12-12 · 第13章复核发现
 
 历史13项补证，修订8项（新增5、原编号续修3），总台账310项，见[第13章记录](./chapter-13.md)。
+
+## 2026-12-12 · 索引复核发现
+
+历史8项补证，新增4项修订，全书台账314项；17/17单元本轮原件复核完成，未独审签署或关闭历史项。见[索引记录](./index.md)。

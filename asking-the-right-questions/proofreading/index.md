@@ -39,3 +39,19 @@
 - **P2译者元标签**：四页原书印刷页码173–176均保留，移去“——原书印刷第…页”的非原书说明，仅保留紧凑“索引（Index） 页码”。
 - 原书 `Final Word`（单数）及 `Testimonials, Omitted information, 194` 两个历史疑点**未更改**，见INDEX-03/04，必须由独立审校者确认。
 - 本轮中文索引 SHA-256：`dfd9009f78b48ac54c76dc4b558bf74d70f4edb0987024309487907f63b65b7b`；仍未逐索引词条建立稳定 ID，未独审、未生成可点击锚点，G2未通过。
+
+
+## 2026-12-12 · 书后索引全单元原件复核与条目定位
+
+- 固定受审基准 `93540e3ee2623042cc98d2663988f2e87bfbee9c`。实读PDF188–191四页（印刷173–176），原件191页，重新计算PDF SHA-256 `0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544`。英文JSON `81b64ab4cac63ed4a63cc6ec545aa4866c06251d8cd649c8bbb68de479badd67`、原译文JSON `dfd9009f78b48ac54c76dc4b558bf74d70f4edb0987024309487907f63b65b7b` 均与manifest相符。
+- 根据实际PDF版面和缩进合并折行，先左后右。各页独立条目66、70、67、45，共248项；不含字母分组、续标题及页眉。英文词汇多重集与页级源文一致，248/248译文行、缩进层级及逐条印刷页码范围一致，10/10 See交叉引用唯一目标及中文名称核对，跨页子项保留正确父项。详见[条目定位记录](./index-coverage.json)。没有改动原4个源块ID。
+- 历史8项补证；新增4项修订（P1 1项、P2 3项），实际变动2个页级译文块。源词条Final Word与正文Final Words的差异、194越界页及Descriptive issue 21的可能原书问题保留，印刷94和17仅为定向核查候选，未自行改写。印刷62页Romantic fallacy已查证。没有验证所有正文目标页的语义关联，也未生成正式HTML跳转。
+
+| ID | 等级 | 原文依据 | 修订原因 |
+|---|---|---|---|
+| INDEX-IND-01 | P1 | Generalizing from the research measures | measure指研究采用的测量方式而非研究测量结果；与第8章对应标题统一。 |
+| INDEX-IND-02 | P2 | Romantic fallacy | 统一第5章印刷62页术语，已查原文确有romantic fallacy。 |
+| INDEX-IND-03 | P2 | Causal oversimplification | 统一第9章术语及同一索引内两个入口。 |
+| INDEX-IND-04 | P2 | Preponderance of reliable evidence | 与第7章原文及草稿所说的可靠证据的相对总体权重一致，避免被理解为时间趋势。 |
+
+- 新草稿SHA-256 `5d7312e9253ab7e86eaf084f7612a9a024e597c885f7e52158ed770711a25ccf`；17/17单元本轮原件复核及局部修订完成，独立审校0/17、正式发布0/17。待不同审校者核验最新译稿、修订闭环、原书疑点、图表复现及发布验收，G2–G5未放行。

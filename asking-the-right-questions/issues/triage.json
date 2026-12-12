@@ -4,16 +4,16 @@
   "sourceSnapshot": "b3ffe256020b1dae16462b37f053e14b681a609f",
   "date": "2026-12-12",
   "scope": "历史编号保留，新增原件复核发现；分类及复核不构成独立G2放行",
-  "count": 310,
+  "count": 314,
   "counts": {
-    "recorded_defect": 207,
+    "recorded_defect": 211,
     "translation_risk": 19,
     "source_question": 18,
     "visual_task": 19,
     "acceptance_check": 47
   },
   "statusCounts": {
-    "fixed_pending_review": 207,
+    "fixed_pending_review": 211,
     "needs_verification": 37,
     "layout_pending": 19,
     "pending_check": 47
@@ -2372,7 +2372,16 @@
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/index.md"
+      "recordPath": "issues/index.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "93540e3ee2623042cc98d2663988f2e87bfbee9c",
+        "scope": "188–191",
+        "result": "双栏视觉顺序、全部248个独立词条及主/子项缩进、折行与跨页承接核对。",
+        "independence": "not_verified",
+        "sourceSha256": "81b64ab4cac63ed4a63cc6ec545aa4866c06251d8cd649c8bbb68de479badd67",
+        "draftSha256": "5d7312e9253ab7e86eaf084f7612a9a024e597c885f7e52158ed770711a25ccf"
+      }
     },
     {
       "id": "INDEX-02",
@@ -2382,7 +2391,16 @@
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/index.md"
+      "recordPath": "issues/index.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "93540e3ee2623042cc98d2663988f2e87bfbee9c",
+        "scope": "188–191",
+        "result": "逐项原印页码及范围比对，页+15派生定位；定向抽查正文，完整HTML链接验收待执行。",
+        "independence": "not_verified",
+        "sourceSha256": "81b64ab4cac63ed4a63cc6ec545aa4866c06251d8cd649c8bbb68de479badd67",
+        "draftSha256": "5d7312e9253ab7e86eaf084f7612a9a024e597c885f7e52158ed770711a25ccf"
+      }
     },
     {
       "id": "INDEX-03",
@@ -2392,7 +2410,16 @@
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/index.md"
+      "recordPath": "issues/index.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "93540e3ee2623042cc98d2663988f2e87bfbee9c",
+        "scope": "189/170印刷页",
+        "result": "原索引Final Word单数，正文Final Words；保留英文原貌，中文结语一致。",
+        "independence": "not_verified",
+        "sourceSha256": "81b64ab4cac63ed4a63cc6ec545aa4866c06251d8cd649c8bbb68de479badd67",
+        "draftSha256": "5d7312e9253ab7e86eaf084f7612a9a024e597c885f7e52158ed770711a25ccf"
+      }
     },
     {
       "id": "INDEX-04",
@@ -2402,7 +2429,16 @@
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/index.md"
+      "recordPath": "issues/index.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "93540e3ee2623042cc98d2663988f2e87bfbee9c",
+        "scope": "191/94印刷页",
+        "result": "原索引确印194，正文94确有Omitted information；保留194，不把候选页当成正式勘误。",
+        "independence": "not_verified",
+        "sourceSha256": "81b64ab4cac63ed4a63cc6ec545aa4866c06251d8cd649c8bbb68de479badd67",
+        "draftSha256": "5d7312e9253ab7e86eaf084f7612a9a024e597c885f7e52158ed770711a25ccf"
+      }
     },
     {
       "id": "INDEX-05",
@@ -2412,7 +2448,16 @@
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/index.md"
+      "recordPath": "issues/index.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "93540e3ee2623042cc98d2663988f2e87bfbee9c",
+        "scope": "189–191",
+        "result": "10处See方向及唯一目标ID、中文引用名核验通过；未建立正式链接。",
+        "independence": "not_verified",
+        "sourceSha256": "81b64ab4cac63ed4a63cc6ec545aa4866c06251d8cd649c8bbb68de479badd67",
+        "draftSha256": "5d7312e9253ab7e86eaf084f7612a9a024e597c885f7e52158ed770711a25ccf"
+      }
     },
     {
       "id": "INDEX-06",
@@ -2422,7 +2467,16 @@
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/index.md"
+      "recordPath": "issues/index.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "93540e3ee2623042cc98d2663988f2e87bfbee9c",
+        "scope": "188–191",
+        "result": "已核实romantic fallacy实际在印刷62页。Descriptive issue原印21页未见该术语，17页有定义；保留原印21，记录候选17待独立确认。",
+        "independence": "not_verified",
+        "sourceSha256": "81b64ab4cac63ed4a63cc6ec545aa4866c06251d8cd649c8bbb68de479badd67",
+        "draftSha256": "5d7312e9253ab7e86eaf084f7612a9a024e597c885f7e52158ed770711a25ccf"
+      }
     },
     {
       "id": "INDEX-07",
@@ -2432,7 +2486,16 @@
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/index.md"
+      "recordPath": "issues/index.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "93540e3ee2623042cc98d2663988f2e87bfbee9c",
+        "scope": "188–191",
+        "result": "248个独立条目ID与层级/父项/译文行/页码/交叉引用对应保存至coverage.json；原4个页级ID不变。",
+        "independence": "not_verified",
+        "sourceSha256": "81b64ab4cac63ed4a63cc6ec545aa4866c06251d8cd649c8bbb68de479badd67",
+        "draftSha256": "5d7312e9253ab7e86eaf084f7612a9a024e597c885f7e52158ed770711a25ccf"
+      }
     },
     {
       "id": "INDEX-08",
@@ -2442,7 +2505,16 @@
       "gate": "G2",
       "revisionReported": true,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/index.md"
+      "recordPath": "issues/index.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "93540e3ee2623042cc98d2663988f2e87bfbee9c",
+        "scope": "p190-001",
+        "result": "Managed reasoning和Respect for Good Reasoning与第3章印刷30页、第1章印刷11页及现有草稿术语核对，保留原编号待独立确认。",
+        "independence": "not_verified",
+        "sourceSha256": "81b64ab4cac63ed4a63cc6ec545aa4866c06251d8cd649c8bbb68de479badd67",
+        "draftSha256": "5d7312e9253ab7e86eaf084f7612a9a024e597c885f7e52158ed770711a25ccf"
+      }
     },
     {
       "id": "TOC-IND-01",
@@ -6020,6 +6092,86 @@
         "independence": "not_verified",
         "sourceSha256": "2efd03da7f87dae713af5ea1c868d2020c18d9b38c2b0581c4ab0903bf2de395",
         "draftSha256": "67ee1d6188f4d4cdfed63b207ec6588d070aca744e8568a501fdadfde2506bbe"
+      }
+    },
+    {
+      "id": "INDEX-IND-01",
+      "unit": "index",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/index.md",
+      "severity": "P1",
+      "summary": "measure指研究采用的测量方式而非研究测量结果；与第8章对应标题统一。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "93540e3ee2623042cc98d2663988f2e87bfbee9c",
+        "scope": "p189-001/p190-001",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "81b64ab4cac63ed4a63cc6ec545aa4866c06251d8cd649c8bbb68de479badd67",
+        "draftSha256": "5d7312e9253ab7e86eaf084f7612a9a024e597c885f7e52158ed770711a25ccf"
+      }
+    },
+    {
+      "id": "INDEX-IND-02",
+      "unit": "index",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/index.md",
+      "severity": "P2",
+      "summary": "统一第5章印刷62页术语，已查原文确有romantic fallacy。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "93540e3ee2623042cc98d2663988f2e87bfbee9c",
+        "scope": "p189-001",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "81b64ab4cac63ed4a63cc6ec545aa4866c06251d8cd649c8bbb68de479badd67",
+        "draftSha256": "5d7312e9253ab7e86eaf084f7612a9a024e597c885f7e52158ed770711a25ccf"
+      }
+    },
+    {
+      "id": "INDEX-IND-03",
+      "unit": "index",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/index.md",
+      "severity": "P2",
+      "summary": "统一第9章术语及同一索引内两个入口。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "93540e3ee2623042cc98d2663988f2e87bfbee9c",
+        "scope": "p189-001",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "81b64ab4cac63ed4a63cc6ec545aa4866c06251d8cd649c8bbb68de479badd67",
+        "draftSha256": "5d7312e9253ab7e86eaf084f7612a9a024e597c885f7e52158ed770711a25ccf"
+      }
+    },
+    {
+      "id": "INDEX-IND-04",
+      "unit": "index",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/index.md",
+      "severity": "P2",
+      "summary": "与第7章原文及草稿所说的可靠证据的相对总体权重一致，避免被理解为时间趋势。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "93540e3ee2623042cc98d2663988f2e87bfbee9c",
+        "scope": "p189-001",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "81b64ab4cac63ed4a63cc6ec545aa4866c06251d8cd649c8bbb68de479badd67",
+        "draftSha256": "5d7312e9253ab7e86eaf084f7612a9a024e597c885f7e52158ed770711a25ccf"
       }
     }
   ]

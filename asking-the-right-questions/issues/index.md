@@ -22,3 +22,28 @@
 - **七项依旧OPEN**：另一审校者独立复核、可点击索引锚点与逐独立词条ID结构尚未完成。
 
 - **INDEX-08（OPEN）**：原书 `p190-001` 的 `Managed reasoning, 30`、`Respect for Good Reasoning, 11` 已与正文统一，尚需独立逐词条核验章内位置及正式索引链接；未完成G2。
+
+
+## 2026-12-12 · 原件复核及条目定位
+
+| 历史编号 | 本轮核验 |
+|---|---|
+| INDEX-01 | 双栏视觉顺序、全部248个独立词条及主/子项缩进、折行与跨页承接核对。 |
+| INDEX-02 | 逐项原印页码及范围比对，页+15派生定位；定向抽查正文，完整HTML链接验收待执行。 |
+| INDEX-03 | 原索引Final Word单数，正文Final Words；保留英文原貌，中文结语一致。 |
+| INDEX-04 | 原索引确印194，正文94确有Omitted information；保留194，不把候选页当成正式勘误。 |
+| INDEX-05 | 10处See方向及唯一目标ID、中文引用名核验通过；未建立正式链接。 |
+| INDEX-06 | 已核实romantic fallacy实际在印刷62页。Descriptive issue原印21页未见该术语，17页有定义；保留原印21，记录候选17待独立确认。 |
+| INDEX-07 | 248个独立条目ID与层级/父项/译文行/页码/交叉引用对应保存至coverage.json；原4个页级ID不变。 |
+| INDEX-08 | Managed reasoning和Respect for Good Reasoning与第3章印刷30页、第1章印刷11页及现有草稿术语核对，保留原编号待独立确认。 |
+
+### 新增局部修订（全部待独立确认）
+
+| ID | 等级 | 原文依据 | 修订原因 |
+|---|---|---|---|
+| INDEX-IND-01 | P1 | Generalizing from the research measures | measure指研究采用的测量方式而非研究测量结果；与第8章对应标题统一。 |
+| INDEX-IND-02 | P2 | Romantic fallacy | 统一第5章印刷62页术语，已查原文确有romantic fallacy。 |
+| INDEX-IND-03 | P2 | Causal oversimplification | 统一第9章术语及同一索引内两个入口。 |
+| INDEX-IND-04 | P2 | Preponderance of reliable evidence | 与第7章原文及草稿所说的可靠证据的相对总体权重一致，避免被理解为时间趋势。 |
+
+- 源词条及印刷页码保留；新稿SHA-256 `5d7312e9253ab7e86eaf084f7612a9a024e597c885f7e52158ed770711a25ccf`。见[独立词条定位记录](../proofreading/index-coverage.json)。未关闭历史事项。

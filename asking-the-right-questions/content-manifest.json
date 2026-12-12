@@ -402,16 +402,16 @@
       "title": "Index",
       "titleZhWorking": "索引",
       "estimatedEnglishWords": 764,
-      "chapterSectionAuditStatus": "4/4 source/draft page blocks completed three-pass translator text check; all four index pages visually checked and 10 See crossrefs & numerals spot-verified; individual-entry IDs and independent review pending",
+      "chapterSectionAuditStatus": "Actual PDF pages 188–191 and 4 page-level blocks reviewed; 248 individual index entry anchors, all printed page references and 10 See targets checked; 8 historical items rechecked, 4 new local corrections in 2 blocks; source anomalies and final HTML links pending independent verification.",
       "translatorSelfReviewStatus": "completed_pending_independent_review",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/index.json",
       "draftPath": "drafts/index.json",
       "sourceBlockCount": 4,
       "issueLogPath": "issues/index.md",
-      "openIssueCount": 8,
+      "openIssueCount": 12,
       "sourceSha256": "81b64ab4cac63ed4a63cc6ec545aa4866c06251d8cd649c8bbb68de479badd67",
-      "draftSha256": "dfd9009f78b48ac54c76dc4b558bf74d70f4edb0987024309487907f63b65b7b",
+      "draftSha256": "5d7312e9253ab7e86eaf084f7612a9a024e597c885f7e52158ed770711a25ccf",
       "selfReviewReportPath": "proofreading/index.md"
     }
   ],
@@ -470,16 +470,16 @@
   "issueTriage": {
     "path": "issues/triage.json",
     "sourceSnapshot": "b3ffe256020b1dae16462b37f053e14b681a609f",
-    "totalUnclosed": 310,
+    "totalUnclosed": 314,
     "counts": {
-      "recorded_defect": 207,
+      "recorded_defect": 211,
       "translation_risk": 19,
       "source_question": 18,
       "visual_task": 19,
       "acceptance_check": 47
     },
     "statusCounts": {
-      "fixed_pending_review": 207,
+      "fixed_pending_review": 211,
       "needs_verification": 37,
       "layout_pending": 19,
       "pending_check": 47

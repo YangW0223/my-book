@@ -1,0 +1,4143 @@
+{
+  "id": "index-review-coverage",
+  "baselineCommit": "93540e3ee2623042cc98d2663988f2e87bfbee9c",
+  "sourceSha256": "81b64ab4cac63ed4a63cc6ec545aa4866c06251d8cd649c8bbb68de479badd67",
+  "draftSha256": "5d7312e9253ab7e86eaf084f7612a9a024e597c885f7e52158ed770711a25ccf",
+  "originalPdfSha256": "0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544",
+  "method": "实际四页PDF图像及文本坐标逐栏（先左后右）、按缩进合并折行；以版面顺序建立独立ID，全文词汇多重集与页级来源交叉验证，逐项层级、参考页码及See目标核对。印刷页+15派生物理页，未构建正式HTML链接；正文目标页仅做定向抽查，不宣称每一索引指向语义已独立验证。",
+  "totalEntries": 248,
+  "totalCrossReferences": 10,
+  "reviewIndependence": "not_verified",
+  "crossPageContinuations": [
+    {
+      "pdfPage": 190,
+      "parentId": "idx-189-65"
+    },
+    {
+      "pdfPage": 191,
+      "parentId": "idx-190-57"
+    }
+  ],
+  "sourceLexicalChecks": [
+    {
+      "page": 188,
+      "match": true
+    },
+    {
+      "page": 189,
+      "match": true
+    },
+    {
+      "page": 190,
+      "match": true
+    },
+    {
+      "page": 191,
+      "match": true
+    }
+  ],
+  "referenceWarnings": [
+    {
+      "id": "idx-191-24",
+      "sourceEntry": "Omitted information, 194",
+      "printedPageRefs": [
+        "194"
+      ]
+    }
+  ],
+  "targetedBodyChecks": [
+    {
+      "sourceEntry": "Descriptive issue, 21",
+      "printedPage": 21,
+      "bodyCandidate": 17,
+      "result": "印刷21页未见该词；17页明确定义Descriptive issues，保留原书21，作为待独立确认的疑点。"
+    },
+    {
+      "sourceEntry": "Omitted information, 194",
+      "printedPage": 194,
+      "bodyCandidate": 94,
+      "result": "印刷94页确有Testimonials下Omitted information小标题；原索引194越界，保留原印页码，94仅作为核查候选，不自动改页。"
+    },
+    {
+      "sourceEntry": "Final Word, 170–172",
+      "printedPage": 170,
+      "bodyCandidate": 170,
+      "result": "正文标题Final Words，原索引单数，中文结语一致。"
+    },
+    {
+      "sourceEntry": "Romantic fallacy, 62",
+      "printedPage": 62,
+      "bodyCandidate": 62,
+      "result": "正文确有该术语。"
+    },
+    {
+      "sourceEntry": "Managed reasoning, 30",
+      "printedPage": 30,
+      "bodyCandidate": 30,
+      "result": "正文确有该术语。"
+    },
+    {
+      "sourceEntry": "Respect for Good Reasoning, 11",
+      "printedPage": 11,
+      "bodyCandidate": 11,
+      "result": "正文确有该术语。"
+    }
+  ],
+  "pages": [
+    {
+      "pdfPage": 188,
+      "printedPage": 173,
+      "sourceId": "p188-001",
+      "entryCount": 66,
+      "entries": [
+        {
+          "id": "idx-188-01",
+          "sourceId": "p188-001",
+          "sourceEntry": "Alternative Thinking Styles, 5–7",
+          "sourceTerm": "Alternative Thinking Styles",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 5,
+          "draftEntry": "**两种思维方式（Alternative Thinking Styles）**，5–7",
+          "printedPageRefs": [
+            "5–7"
+          ],
+          "derivedPdfPageRefs": [
+            "20–22"
+          ]
+        },
+        {
+          "id": "idx-188-02",
+          "sourceId": "p188-001",
+          "sourceEntry": "Ambiguity, 37–51, 55, 61",
+          "sourceTerm": "Ambiguity",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 7,
+          "draftEntry": "**歧义（Ambiguity）**，37–51、55、61",
+          "printedPageRefs": [
+            "37–51",
+            "55",
+            "61"
+          ],
+          "derivedPdfPageRefs": [
+            "52–66",
+            "70",
+            "76"
+          ]
+        },
+        {
+          "id": "idx-188-03",
+          "sourceId": "p188-001",
+          "sourceEntry": "Abstract words, 40, 46",
+          "sourceTerm": "Abstract words",
+          "level": 1,
+          "parentId": "idx-188-02",
+          "draftLine": 8,
+          "draftEntry": "抽象词语，40、46",
+          "printedPageRefs": [
+            "40",
+            "46"
+          ],
+          "derivedPdfPageRefs": [
+            "55",
+            "61"
+          ]
+        },
+        {
+          "id": "idx-188-04",
+          "sourceId": "p188-001",
+          "sourceEntry": "Ambiguity and loaded language, 48–50",
+          "sourceTerm": "Ambiguity and loaded language",
+          "level": 1,
+          "parentId": "idx-188-02",
+          "draftLine": 9,
+          "draftEntry": "歧义与带有感情色彩的语言，48–50",
+          "printedPageRefs": [
+            "48–50"
+          ],
+          "derivedPdfPageRefs": [
+            "63–65"
+          ]
+        },
+        {
+          "id": "idx-188-05",
+          "sourceId": "p188-001",
+          "sourceEntry": "Checking for ambiguity, 40–41",
+          "sourceTerm": "Checking for ambiguity",
+          "level": 1,
+          "parentId": "idx-188-02",
+          "draftLine": 10,
+          "draftEntry": "检查是否存在歧义，40–41",
+          "printedPageRefs": [
+            "40–41"
+          ],
+          "derivedPdfPageRefs": [
+            "55–56"
+          ]
+        },
+        {
+          "id": "idx-188-06",
+          "sourceId": "p188-001",
+          "sourceEntry": "Confusing flexibility of words, 38–39",
+          "sourceTerm": "Confusing flexibility of words",
+          "level": 1,
+          "parentId": "idx-188-02",
+          "draftLine": 11,
+          "draftEntry": "词语灵活多义造成的困惑，38–39",
+          "printedPageRefs": [
+            "38–39"
+          ],
+          "derivedPdfPageRefs": [
+            "53–54"
+          ]
+        },
+        {
+          "id": "idx-188-07",
+          "sourceId": "p188-001",
+          "sourceEntry": "Definition, 39",
+          "sourceTerm": "Definition",
+          "level": 1,
+          "parentId": "idx-188-02",
+          "draftLine": 12,
+          "draftEntry": "定义，39",
+          "printedPageRefs": [
+            "39"
+          ],
+          "derivedPdfPageRefs": [
+            "54"
+          ]
+        },
+        {
+          "id": "idx-188-08",
+          "sourceId": "p188-001",
+          "sourceEntry": "Determining ambiguity, 41–43",
+          "sourceTerm": "Determining ambiguity",
+          "level": 1,
+          "parentId": "idx-188-02",
+          "draftLine": 13,
+          "draftEntry": "判断歧义，41–43",
+          "printedPageRefs": [
+            "41–43"
+          ],
+          "derivedPdfPageRefs": [
+            "56–58"
+          ]
+        },
+        {
+          "id": "idx-188-09",
+          "sourceId": "p188-001",
+          "sourceEntry": "Examine the context, 43",
+          "sourceTerm": "Examine the context",
+          "level": 1,
+          "parentId": "idx-188-02",
+          "draftLine": 14,
+          "draftEntry": "考察语境，43",
+          "printedPageRefs": [
+            "43"
+          ],
+          "derivedPdfPageRefs": [
+            "58"
+          ]
+        },
+        {
+          "id": "idx-188-10",
+          "sourceId": "p188-001",
+          "sourceEntry": "Identification through inverse role playing, 40, 50",
+          "sourceTerm": "Identification through inverse role playing",
+          "level": 1,
+          "parentId": "idx-188-02",
+          "draftLine": 15,
+          "draftEntry": "通过反向角色扮演识别歧义，40、50",
+          "printedPageRefs": [
+            "40",
+            "50"
+          ],
+          "derivedPdfPageRefs": [
+            "55",
+            "65"
+          ]
+        },
+        {
+          "id": "idx-188-11",
+          "sourceId": "p188-001",
+          "sourceEntry": "Implications for writing and speaking, 45–48",
+          "sourceTerm": "Implications for writing and speaking",
+          "level": 1,
+          "parentId": "idx-188-02",
+          "draftLine": 16,
+          "draftEntry": "对写作与口头表达的启示，45–48",
+          "printedPageRefs": [
+            "45–48"
+          ],
+          "derivedPdfPageRefs": [
+            "60–63"
+          ]
+        },
+        {
+          "id": "idx-188-12",
+          "sourceId": "p188-001",
+          "sourceEntry": "Limits of your responsibility to clarify ambiguity, 45",
+          "sourceTerm": "Limits of your responsibility to clarify ambiguity",
+          "level": 1,
+          "parentId": "idx-188-02",
+          "draftLine": 17,
+          "draftEntry": "澄清歧义的责任边界，45",
+          "printedPageRefs": [
+            "45"
+          ],
+          "derivedPdfPageRefs": [
+            "60"
+          ]
+        },
+        {
+          "id": "idx-188-13",
+          "sourceId": "p188-001",
+          "sourceEntry": "Locate key terms and phrases, 39–40",
+          "sourceTerm": "Locate key terms and phrases",
+          "level": 1,
+          "parentId": "idx-188-02",
+          "draftLine": 18,
+          "draftEntry": "寻找关键词语和短语，39–40",
+          "printedPageRefs": [
+            "39–40"
+          ],
+          "derivedPdfPageRefs": [
+            "54–55"
+          ]
+        },
+        {
+          "id": "idx-188-14",
+          "sourceId": "p188-001",
+          "sourceEntry": "Sources of definitions, 43–45",
+          "sourceTerm": "Sources of definitions",
+          "level": 1,
+          "parentId": "idx-188-02",
+          "draftLine": 19,
+          "draftEntry": "定义的来源，43–45",
+          "printedPageRefs": [
+            "43–45"
+          ],
+          "derivedPdfPageRefs": [
+            "58–60"
+          ]
+        },
+        {
+          "id": "idx-188-15",
+          "sourceId": "p188-001",
+          "sourceEntry": "Argument, 12, 26",
+          "sourceTerm": "Argument",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 21,
+          "draftEntry": "**论证（Argument）**，12、26",
+          "printedPageRefs": [
+            "12",
+            "26"
+          ],
+          "derivedPdfPageRefs": [
+            "27",
+            "41"
+          ]
+        },
+        {
+          "id": "idx-188-16",
+          "sourceId": "p188-001",
+          "sourceEntry": "Definition, 28",
+          "sourceTerm": "Definition",
+          "level": 1,
+          "parentId": "idx-188-15",
+          "draftLine": 22,
+          "draftEntry": "定义，28",
+          "printedPageRefs": [
+            "28"
+          ],
+          "derivedPdfPageRefs": [
+            "43"
+          ]
+        },
+        {
+          "id": "idx-188-17",
+          "sourceId": "p188-001",
+          "sourceEntry": "Assumption, 52–70",
+          "sourceTerm": "Assumption",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 24,
+          "draftEntry": "**假设（Assumption）**，52–70",
+          "printedPageRefs": [
+            "52–70"
+          ],
+          "derivedPdfPageRefs": [
+            "67–85"
+          ]
+        },
+        {
+          "id": "idx-188-18",
+          "sourceId": "p188-001",
+          "sourceEntry": "Clues for locating assumptions, 63–64",
+          "sourceTerm": "Clues for locating assumptions",
+          "level": 1,
+          "parentId": "idx-188-17",
+          "draftLine": 25,
+          "draftEntry": "寻找假设的线索，63–64",
+          "printedPageRefs": [
+            "63–64"
+          ],
+          "derivedPdfPageRefs": [
+            "78–79"
+          ]
+        },
+        {
+          "id": "idx-188-19",
+          "sourceId": "p188-001",
+          "sourceEntry": "Definition, 54–55",
+          "sourceTerm": "Definition",
+          "level": 1,
+          "parentId": "idx-188-17",
+          "draftLine": 26,
+          "draftEntry": "定义，54–55",
+          "printedPageRefs": [
+            "54–55"
+          ],
+          "derivedPdfPageRefs": [
+            "69–70"
+          ]
+        },
+        {
+          "id": "idx-188-20",
+          "sourceId": "p188-001",
+          "sourceEntry": "Descriptive assumptions, 60–63",
+          "sourceTerm": "Descriptive assumptions",
+          "level": 1,
+          "parentId": "idx-188-17",
+          "draftLine": 27,
+          "draftEntry": "描述性假设，60–63",
+          "printedPageRefs": [
+            "60–63"
+          ],
+          "derivedPdfPageRefs": [
+            "75–78"
+          ]
+        },
+        {
+          "id": "idx-188-21",
+          "sourceId": "p188-001",
+          "sourceEntry": "Erroneous assumptions, 73",
+          "sourceTerm": "Erroneous assumptions",
+          "level": 1,
+          "parentId": "idx-188-17",
+          "draftLine": 28,
+          "draftEntry": "错误假设，73",
+          "printedPageRefs": [
+            "73"
+          ],
+          "derivedPdfPageRefs": [
+            "88"
+          ]
+        },
+        {
+          "id": "idx-188-22",
+          "sourceId": "p188-001",
+          "sourceEntry": "General guide for identifying assumptions, 54–55",
+          "sourceTerm": "General guide for identifying assumptions",
+          "level": 1,
+          "parentId": "idx-188-17",
+          "draftLine": 29,
+          "draftEntry": "识别假设的一般方法，54–55",
+          "printedPageRefs": [
+            "54–55"
+          ],
+          "derivedPdfPageRefs": [
+            "69–70"
+          ]
+        },
+        {
+          "id": "idx-188-23",
+          "sourceId": "p188-001",
+          "sourceEntry": "Implications for writing and speaking, 64–67",
+          "sourceTerm": "Implications for writing and speaking",
+          "level": 1,
+          "parentId": "idx-188-17",
+          "draftLine": 30,
+          "draftEntry": "对写作与口头表达的启示，64–67",
+          "printedPageRefs": [
+            "64–67"
+          ],
+          "derivedPdfPageRefs": [
+            "79–82"
+          ]
+        },
+        {
+          "id": "idx-188-24",
+          "sourceId": "p188-001",
+          "sourceEntry": "Value assumptions, 55–60",
+          "sourceTerm": "Value assumptions",
+          "level": 1,
+          "parentId": "idx-188-17",
+          "draftLine": 31,
+          "draftEntry": "价值观假设，55–60",
+          "printedPageRefs": [
+            "55–60"
+          ],
+          "derivedPdfPageRefs": [
+            "70–75"
+          ]
+        },
+        {
+          "id": "idx-188-25",
+          "sourceId": "p188-001",
+          "sourceEntry": "Authority, 77, 95–97, 103, 112, 114–115",
+          "sourceTerm": "Authority",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 33,
+          "draftEntry": "**权威（Authority）**，77、95–97、103、112、114–115",
+          "printedPageRefs": [
+            "77",
+            "95–97",
+            "103",
+            "112",
+            "114–115"
+          ],
+          "derivedPdfPageRefs": [
+            "92",
+            "110–112",
+            "118",
+            "127",
+            "129–130"
+          ]
+        },
+        {
+          "id": "idx-188-26",
+          "sourceId": "p188-001",
+          "sourceEntry": "Author’s Background, 18",
+          "sourceTerm": "Author’s Background",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 35,
+          "draftEntry": "**作者背景（Author’s Background）**，18",
+          "printedPageRefs": [
+            "18"
+          ],
+          "derivedPdfPageRefs": [
+            "33"
+          ]
+        },
+        {
+          "id": "idx-188-27",
+          "sourceId": "p188-001",
+          "sourceEntry": "Causal Thinking, 120–121",
+          "sourceTerm": "Causal Thinking",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 39,
+          "draftEntry": "**因果思维（Causal Thinking）**，120–121",
+          "printedPageRefs": [
+            "120–121"
+          ],
+          "derivedPdfPageRefs": [
+            "135–136"
+          ]
+        },
+        {
+          "id": "idx-188-28",
+          "sourceId": "p188-001",
+          "sourceEntry": "Cognitive Biases",
+          "sourceTerm": "Cognitive Biases",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 41,
+          "draftEntry": "**认知偏差（Cognitive Biases）**",
+          "printedPageRefs": [],
+          "derivedPdfPageRefs": []
+        },
+        {
+          "id": "idx-188-29",
+          "sourceId": "p188-001",
+          "sourceEntry": "Availability heuristic, 167",
+          "sourceTerm": "Availability heuristic",
+          "level": 1,
+          "parentId": "idx-188-28",
+          "draftLine": 42,
+          "draftEntry": "可得性启发式，167",
+          "printedPageRefs": [
+            "167"
+          ],
+          "derivedPdfPageRefs": [
+            "182"
+          ]
+        },
+        {
+          "id": "idx-188-30",
+          "sourceId": "p188-001",
+          "sourceEntry": "Belief perseverance, 166",
+          "sourceTerm": "Belief perseverance",
+          "level": 1,
+          "parentId": "idx-188-28",
+          "draftLine": 43,
+          "draftEntry": "信念固着，166",
+          "printedPageRefs": [
+            "166"
+          ],
+          "derivedPdfPageRefs": [
+            "181"
+          ]
+        },
+        {
+          "id": "idx-188-31",
+          "sourceId": "p188-001",
+          "sourceEntry": "Confirmation bias, 124, 166",
+          "sourceTerm": "Confirmation bias",
+          "level": 1,
+          "parentId": "idx-188-28",
+          "draftLine": 44,
+          "draftEntry": "确认偏误，124、166",
+          "printedPageRefs": [
+            "124",
+            "166"
+          ],
+          "derivedPdfPageRefs": [
+            "139",
+            "181"
+          ]
+        },
+        {
+          "id": "idx-188-32",
+          "sourceId": "p188-001",
+          "sourceEntry": "Halo effect, 165–166",
+          "sourceTerm": "Halo effect",
+          "level": 1,
+          "parentId": "idx-188-28",
+          "draftLine": 45,
+          "draftEntry": "光环效应，165–166",
+          "printedPageRefs": [
+            "165–166"
+          ],
+          "derivedPdfPageRefs": [
+            "180–181"
+          ]
+        },
+        {
+          "id": "idx-188-33",
+          "sourceId": "p188-001",
+          "sourceEntry": "Recency effect, 167",
+          "sourceTerm": "Recency effect",
+          "level": 1,
+          "parentId": "idx-188-28",
+          "draftLine": 46,
+          "draftEntry": "近因效应，167",
+          "printedPageRefs": [
+            "167"
+          ],
+          "derivedPdfPageRefs": [
+            "182"
+          ]
+        },
+        {
+          "id": "idx-188-34",
+          "sourceId": "p188-001",
+          "sourceEntry": "Conclusion, 16–21",
+          "sourceTerm": "Conclusion",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 48,
+          "draftEntry": "**结论（Conclusion）**，16–21",
+          "printedPageRefs": [
+            "16–21"
+          ],
+          "derivedPdfPageRefs": [
+            "31–36"
+          ]
+        },
+        {
+          "id": "idx-188-35",
+          "sourceId": "p188-001",
+          "sourceEntry": "Author’s background, 18, 21",
+          "sourceTerm": "Author’s background",
+          "level": 1,
+          "parentId": "idx-188-34",
+          "draftLine": 49,
+          "draftEntry": "作者背景，18、21",
+          "printedPageRefs": [
+            "18",
+            "21"
+          ],
+          "derivedPdfPageRefs": [
+            "33",
+            "36"
+          ]
+        },
+        {
+          "id": "idx-188-36",
+          "sourceId": "p188-001",
+          "sourceEntry": "Causal conclusions, 121, 123",
+          "sourceTerm": "Causal conclusions",
+          "level": 1,
+          "parentId": "idx-188-34",
+          "draftLine": 50,
+          "draftEntry": "因果结论，121、123",
+          "printedPageRefs": [
+            "121",
+            "123"
+          ],
+          "derivedPdfPageRefs": [
+            "136",
+            "138"
+          ]
+        },
+        {
+          "id": "idx-188-37",
+          "sourceId": "p188-001",
+          "sourceEntry": "Discovering the conclusion, 19–21",
+          "sourceTerm": "Discovering the conclusion",
+          "level": 1,
+          "parentId": "idx-188-34",
+          "draftLine": 51,
+          "draftEntry": "发现结论，19–21",
+          "printedPageRefs": [
+            "19–21"
+          ],
+          "derivedPdfPageRefs": [
+            "34–36"
+          ]
+        },
+        {
+          "id": "idx-188-38",
+          "sourceId": "p188-001",
+          "sourceEntry": "Indicator words, 20",
+          "sourceTerm": "Indicator words",
+          "level": 1,
+          "parentId": "idx-188-34",
+          "draftLine": 52,
+          "draftEntry": "提示词，20",
+          "printedPageRefs": [
+            "20"
+          ],
+          "derivedPdfPageRefs": [
+            "35"
+          ]
+        },
+        {
+          "id": "idx-188-39",
+          "sourceId": "p188-001",
+          "sourceEntry": "Likely locations, 20",
+          "sourceTerm": "Likely locations",
+          "level": 1,
+          "parentId": "idx-188-34",
+          "draftLine": 53,
+          "draftEntry": "常见出现位置，20",
+          "printedPageRefs": [
+            "20"
+          ],
+          "derivedPdfPageRefs": [
+            "35"
+          ]
+        },
+        {
+          "id": "idx-188-40",
+          "sourceId": "p188-001",
+          "sourceEntry": "What a conclusion is not, 21",
+          "sourceTerm": "What a conclusion is not",
+          "level": 1,
+          "parentId": "idx-188-34",
+          "draftLine": 54,
+          "draftEntry": "哪些内容不是结论，21",
+          "printedPageRefs": [
+            "21"
+          ],
+          "derivedPdfPageRefs": [
+            "36"
+          ]
+        },
+        {
+          "id": "idx-188-41",
+          "sourceId": "p188-001",
+          "sourceEntry": "Common Reasoning Errors, 84",
+          "sourceTerm": "Common Reasoning Errors",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 56,
+          "draftEntry": "**常见推理错误（Common Reasoning Errors）**，84",
+          "printedPageRefs": [
+            "84"
+          ],
+          "derivedPdfPageRefs": [
+            "99"
+          ]
+        },
+        {
+          "id": "idx-188-42",
+          "sourceId": "p188-001",
+          "sourceEntry": "Creating a Friendly Environment for Communication, 13",
+          "sourceTerm": "Creating a Friendly Environment for Communication",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 58,
+          "draftEntry": "**营造友好的沟通氛围（Creating a Friendly Environment for Communication）**，13",
+          "printedPageRefs": [
+            "13"
+          ],
+          "derivedPdfPageRefs": [
+            "28"
+          ]
+        },
+        {
+          "id": "idx-188-43",
+          "sourceId": "p188-001",
+          "sourceEntry": "Critical Reading, 71",
+          "sourceTerm": "Critical Reading",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 60,
+          "draftEntry": "**批判性阅读（Critical Reading）**，71",
+          "printedPageRefs": [
+            "71"
+          ],
+          "derivedPdfPageRefs": [
+            "86"
+          ]
+        },
+        {
+          "id": "idx-188-44",
+          "sourceId": "p188-001",
+          "sourceEntry": "Critical Thinking",
+          "sourceTerm": "Critical Thinking",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 62,
+          "draftEntry": "**批判性思维（Critical Thinking）**",
+          "printedPageRefs": [],
+          "derivedPdfPageRefs": []
+        },
+        {
+          "id": "idx-188-45",
+          "sourceId": "p188-001",
+          "sourceEntry": "Ability, 4–5",
+          "sourceTerm": "Ability",
+          "level": 1,
+          "parentId": "idx-188-44",
+          "draftLine": 63,
+          "draftEntry": "能力，4–5",
+          "printedPageRefs": [
+            "4–5"
+          ],
+          "derivedPdfPageRefs": [
+            "19–20"
+          ]
+        },
+        {
+          "id": "idx-188-46",
+          "sourceId": "p188-001",
+          "sourceEntry": "Awareness, 4–5",
+          "sourceTerm": "Awareness",
+          "level": 1,
+          "parentId": "idx-188-44",
+          "draftLine": 64,
+          "draftEntry": "意识，4–5",
+          "printedPageRefs": [
+            "4–5"
+          ],
+          "derivedPdfPageRefs": [
+            "19–20"
+          ]
+        },
+        {
+          "id": "idx-188-47",
+          "sourceId": "p188-001",
+          "sourceEntry": "Desire, 4–5",
+          "sourceTerm": "Desire",
+          "level": 1,
+          "parentId": "idx-188-44",
+          "draftLine": 65,
+          "draftEntry": "意愿，4–5",
+          "printedPageRefs": [
+            "4–5"
+          ],
+          "derivedPdfPageRefs": [
+            "19–20"
+          ]
+        },
+        {
+          "id": "idx-188-48",
+          "sourceId": "p188-001",
+          "sourceEntry": "Implications for writing and speaking, 13–15",
+          "sourceTerm": "Implications for writing and speaking",
+          "level": 1,
+          "parentId": "idx-188-44",
+          "draftLine": 66,
+          "draftEntry": "对写作与口头表达的启示，13–15",
+          "printedPageRefs": [
+            "13–15"
+          ],
+          "derivedPdfPageRefs": [
+            "28–30"
+          ]
+        },
+        {
+          "id": "idx-188-49",
+          "sourceId": "p188-001",
+          "sourceEntry": "Speedbumps to critical thinking, 163–170",
+          "sourceTerm": "Speedbumps to critical thinking",
+          "level": 1,
+          "parentId": "idx-188-44",
+          "draftLine": 67,
+          "draftEntry": "妨碍批判性思维的“减速带”，163–170",
+          "printedPageRefs": [
+            "163–170"
+          ],
+          "derivedPdfPageRefs": [
+            "178–185"
+          ]
+        },
+        {
+          "id": "idx-188-50",
+          "sourceId": "p188-001",
+          "sourceEntry": "Primary Values, 10–11",
+          "sourceTerm": "Primary Values",
+          "level": 1,
+          "parentId": "idx-188-44",
+          "draftLine": 68,
+          "draftEntry": "核心价值观，10–11",
+          "printedPageRefs": [
+            "10–11"
+          ],
+          "derivedPdfPageRefs": [
+            "25–26"
+          ]
+        },
+        {
+          "id": "idx-188-51",
+          "sourceId": "p188-001",
+          "sourceEntry": "Social activity, 9–14, 163",
+          "sourceTerm": "Social activity",
+          "level": 1,
+          "parentId": "idx-188-44",
+          "draftLine": 69,
+          "draftEntry": "社会性活动，9–14、163",
+          "printedPageRefs": [
+            "9–14",
+            "163"
+          ],
+          "derivedPdfPageRefs": [
+            "24–29",
+            "178"
+          ]
+        },
+        {
+          "id": "idx-188-52",
+          "sourceId": "p188-001",
+          "sourceEntry": "Strong–sense critical thinking, 7–8",
+          "sourceTerm": "Strong–sense critical thinking",
+          "level": 1,
+          "parentId": "idx-188-44",
+          "draftLine": 70,
+          "draftEntry": "强式批判性思维，7–8",
+          "printedPageRefs": [
+            "7–8"
+          ],
+          "derivedPdfPageRefs": [
+            "22–23"
+          ]
+        },
+        {
+          "id": "idx-188-53",
+          "sourceId": "p188-001",
+          "sourceEntry": "Weak–sense critical thinking, 7–8, 29–30",
+          "sourceTerm": "Weak–sense critical thinking",
+          "level": 1,
+          "parentId": "idx-188-44",
+          "draftLine": 71,
+          "draftEntry": "弱式批判性思维，7–8、29–30",
+          "printedPageRefs": [
+            "7–8",
+            "29–30"
+          ],
+          "derivedPdfPageRefs": [
+            "22–23",
+            "44–45"
+          ]
+        },
+        {
+          "id": "idx-188-54",
+          "sourceId": "p188-001",
+          "sourceEntry": "Curiosity, 10",
+          "sourceTerm": "Curiosity",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 73,
+          "draftEntry": "**好奇心（Curiosity）**，10",
+          "printedPageRefs": [
+            "10"
+          ],
+          "derivedPdfPageRefs": [
+            "25"
+          ]
+        },
+        {
+          "id": "idx-188-55",
+          "sourceId": "p188-001",
+          "sourceEntry": "Curse of Knowledge, 169",
+          "sourceTerm": "Curse of Knowledge",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 75,
+          "draftEntry": "**知识的诅咒（Curse of Knowledge）**，169",
+          "printedPageRefs": [
+            "169"
+          ],
+          "derivedPdfPageRefs": [
+            "184"
+          ]
+        },
+        {
+          "id": "idx-188-56",
+          "sourceId": "p188-001",
+          "sourceEntry": "Descriptive Assumptions, 60–63",
+          "sourceTerm": "Descriptive Assumptions",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 79,
+          "draftEntry": "**描述性假设（Descriptive Assumptions）**，60–63",
+          "printedPageRefs": [
+            "60–63"
+          ],
+          "derivedPdfPageRefs": [
+            "75–78"
+          ]
+        },
+        {
+          "id": "idx-188-57",
+          "sourceId": "p188-001",
+          "sourceEntry": "Clues for discovering descriptive assumptions, 63–64",
+          "sourceTerm": "Clues for discovering descriptive assumptions",
+          "level": 1,
+          "parentId": "idx-188-56",
+          "draftLine": 80,
+          "draftEntry": "发现描述性假设的线索，63–64",
+          "printedPageRefs": [
+            "63–64"
+          ],
+          "derivedPdfPageRefs": [
+            "78–79"
+          ]
+        },
+        {
+          "id": "idx-188-58",
+          "sourceId": "p188-001",
+          "sourceEntry": "Common descriptive assumptions, 62–63",
+          "sourceTerm": "Common descriptive assumptions",
+          "level": 1,
+          "parentId": "idx-188-56",
+          "draftLine": 81,
+          "draftEntry": "常见的描述性假设，62–63",
+          "printedPageRefs": [
+            "62–63"
+          ],
+          "derivedPdfPageRefs": [
+            "77–78"
+          ]
+        },
+        {
+          "id": "idx-188-59",
+          "sourceId": "p188-001",
+          "sourceEntry": "Definition, 62",
+          "sourceTerm": "Definition",
+          "level": 1,
+          "parentId": "idx-188-56",
+          "draftLine": 82,
+          "draftEntry": "定义，62",
+          "printedPageRefs": [
+            "62"
+          ],
+          "derivedPdfPageRefs": [
+            "77"
+          ]
+        },
+        {
+          "id": "idx-188-60",
+          "sourceId": "p188-001",
+          "sourceEntry": "Definitional assumptions, 61",
+          "sourceTerm": "Definitional assumptions",
+          "level": 1,
+          "parentId": "idx-188-56",
+          "draftLine": 83,
+          "draftEntry": "定义性假设，61",
+          "printedPageRefs": [
+            "61"
+          ],
+          "derivedPdfPageRefs": [
+            "76"
+          ]
+        },
+        {
+          "id": "idx-188-61",
+          "sourceId": "p188-001",
+          "sourceEntry": "Illustrations of descriptive assumptions, 61",
+          "sourceTerm": "Illustrations of descriptive assumptions",
+          "level": 1,
+          "parentId": "idx-188-56",
+          "draftLine": 84,
+          "draftEntry": "描述性假设的示例，61",
+          "printedPageRefs": [
+            "61"
+          ],
+          "derivedPdfPageRefs": [
+            "76"
+          ]
+        },
+        {
+          "id": "idx-188-62",
+          "sourceId": "p188-001",
+          "sourceEntry": "Dichotomous Thinking, 156–157",
+          "sourceTerm": "Dichotomous Thinking",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 86,
+          "draftEntry": "**二元思维（Dichotomous Thinking）**，156–157",
+          "printedPageRefs": [
+            "156–157"
+          ],
+          "derivedPdfPageRefs": [
+            "171–172"
+          ]
+        },
+        {
+          "id": "idx-188-63",
+          "sourceId": "p188-001",
+          "sourceEntry": "Definition, 156",
+          "sourceTerm": "Definition",
+          "level": 1,
+          "parentId": "idx-188-62",
+          "draftLine": 87,
+          "draftEntry": "定义，156",
+          "printedPageRefs": [
+            "156"
+          ],
+          "derivedPdfPageRefs": [
+            "171"
+          ]
+        },
+        {
+          "id": "idx-188-64",
+          "sourceId": "p188-001",
+          "sourceEntry": "Egocentrism, 168–169",
+          "sourceTerm": "Egocentrism",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 91,
+          "draftEntry": "**自我中心倾向（Egocentrism）**，168–169",
+          "printedPageRefs": [
+            "168–169"
+          ],
+          "derivedPdfPageRefs": [
+            "183–184"
+          ]
+        },
+        {
+          "id": "idx-188-65",
+          "sourceId": "p188-001",
+          "sourceEntry": "Elephant and the Rider, 2–3",
+          "sourceTerm": "Elephant and the Rider",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 93,
+          "draftEntry": "**大象与骑手（Elephant and the Rider）**，2–3",
+          "printedPageRefs": [
+            "2–3"
+          ],
+          "derivedPdfPageRefs": [
+            "17–18"
+          ]
+        },
+        {
+          "id": "idx-188-66",
+          "sourceId": "p188-001",
+          "sourceEntry": "Evaluation, 4, 6, 18–20, 60, 71–72, 110, 159",
+          "sourceTerm": "Evaluation",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 95,
+          "draftEntry": "**评价（Evaluation）**，4、6、18–20、60、71–72、110、159",
+          "printedPageRefs": [
+            "4",
+            "6",
+            "18–20",
+            "60",
+            "71–72",
+            "110",
+            "159"
+          ],
+          "derivedPdfPageRefs": [
+            "19",
+            "21",
+            "33–35",
+            "75",
+            "86–87",
+            "125",
+            "174"
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 189,
+      "printedPage": 174,
+      "sourceId": "p189-001",
+      "entryCount": 70,
+      "entries": [
+        {
+          "id": "idx-189-01",
+          "sourceId": "p189-001",
+          "sourceEntry": "Evidence, 88–97",
+          "sourceTerm": "Evidence",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 5,
+          "draftEntry": "**证据（Evidence）**，88–97",
+          "printedPageRefs": [
+            "88–97"
+          ],
+          "derivedPdfPageRefs": [
+            "103–112"
+          ]
+        },
+        {
+          "id": "idx-189-02",
+          "sourceId": "p189-001",
+          "sourceEntry": "Appeals to authority, 95",
+          "sourceTerm": "Appeals to authority",
+          "level": 1,
+          "parentId": "idx-189-01",
+          "draftLine": 6,
+          "draftEntry": "诉诸权威，95",
+          "printedPageRefs": [
+            "95"
+          ],
+          "derivedPdfPageRefs": [
+            "110"
+          ]
+        },
+        {
+          "id": "idx-189-03",
+          "sourceId": "p189-001",
+          "sourceEntry": "Case examples, 93",
+          "sourceTerm": "Case examples",
+          "level": 1,
+          "parentId": "idx-189-01",
+          "draftLine": 7,
+          "draftEntry": "个案，93",
+          "printedPageRefs": [
+            "93"
+          ],
+          "derivedPdfPageRefs": [
+            "108"
+          ]
+        },
+        {
+          "id": "idx-189-04",
+          "sourceId": "p189-001",
+          "sourceEntry": "Definition, 26, 91",
+          "sourceTerm": "Definition",
+          "level": 1,
+          "parentId": "idx-189-01",
+          "draftLine": 8,
+          "draftEntry": "定义，26、91",
+          "printedPageRefs": [
+            "26",
+            "91"
+          ],
+          "derivedPdfPageRefs": [
+            "41",
+            "106"
+          ]
+        },
+        {
+          "id": "idx-189-05",
+          "sourceId": "p189-001",
+          "sourceEntry": "Facts vs. opinions, 89",
+          "sourceTerm": "Facts vs. opinions",
+          "level": 1,
+          "parentId": "idx-189-01",
+          "draftLine": 9,
+          "draftEntry": "事实与意见，89",
+          "printedPageRefs": [
+            "89"
+          ],
+          "derivedPdfPageRefs": [
+            "104"
+          ]
+        },
+        {
+          "id": "idx-189-06",
+          "sourceId": "p189-001",
+          "sourceEntry": "Generalizing from the research measures, 109–111",
+          "sourceTerm": "Generalizing from the research measures",
+          "level": 1,
+          "parentId": "idx-189-01",
+          "draftLine": 10,
+          "draftEntry": "从研究测量方式进行概括，109–111",
+          "printedPageRefs": [
+            "109–111"
+          ],
+          "derivedPdfPageRefs": [
+            "124–126"
+          ]
+        },
+        {
+          "id": "idx-189-07",
+          "sourceId": "p189-001",
+          "sourceEntry": "Generalizing from the research sample, 108–109",
+          "sourceTerm": "Generalizing from the research sample",
+          "level": 1,
+          "parentId": "idx-189-01",
+          "draftLine": 11,
+          "draftEntry": "从研究样本进行概括，108–109",
+          "printedPageRefs": [
+            "108–109"
+          ],
+          "derivedPdfPageRefs": [
+            "123–124"
+          ]
+        },
+        {
+          "id": "idx-189-08",
+          "sourceId": "p189-001",
+          "sourceEntry": "Major kinds of evidence, 91",
+          "sourceTerm": "Major kinds of evidence",
+          "level": 1,
+          "parentId": "idx-189-01",
+          "draftLine": 12,
+          "draftEntry": "主要证据类型，91",
+          "printedPageRefs": [
+            "91"
+          ],
+          "derivedPdfPageRefs": [
+            "106"
+          ]
+        },
+        {
+          "id": "idx-189-09",
+          "sourceId": "p189-001",
+          "sourceEntry": "Personal experience, 92",
+          "sourceTerm": "Personal experience",
+          "level": 1,
+          "parentId": "idx-189-01",
+          "draftLine": 13,
+          "draftEntry": "个人经历，92",
+          "printedPageRefs": [
+            "92"
+          ],
+          "derivedPdfPageRefs": [
+            "107"
+          ]
+        },
+        {
+          "id": "idx-189-10",
+          "sourceId": "p189-001",
+          "sourceEntry": "Personal observation, 100–101",
+          "sourceTerm": "Personal observation",
+          "level": 1,
+          "parentId": "idx-189-01",
+          "draftLine": 14,
+          "draftEntry": "个人观察，100–101",
+          "printedPageRefs": [
+            "100–101"
+          ],
+          "derivedPdfPageRefs": [
+            "115–116"
+          ]
+        },
+        {
+          "id": "idx-189-11",
+          "sourceId": "p189-001",
+          "sourceEntry": "Practice exercises, 97–98, 116–117",
+          "sourceTerm": "Practice exercises",
+          "level": 1,
+          "parentId": "idx-189-01",
+          "draftLine": 15,
+          "draftEntry": "练习题，97–98、116–117",
+          "printedPageRefs": [
+            "97–98",
+            "116–117"
+          ],
+          "derivedPdfPageRefs": [
+            "112–113",
+            "131–132"
+          ]
+        },
+        {
+          "id": "idx-189-12",
+          "sourceId": "p189-001",
+          "sourceEntry": "Preponderance of reliable evidence, 91",
+          "sourceTerm": "Preponderance of reliable evidence",
+          "level": 1,
+          "parentId": "idx-189-01",
+          "draftLine": 16,
+          "draftEntry": "可靠证据的总体权重，91",
+          "printedPageRefs": [
+            "91"
+          ],
+          "derivedPdfPageRefs": [
+            "106"
+          ]
+        },
+        {
+          "id": "idx-189-13",
+          "sourceId": "p189-001",
+          "sourceEntry": "Research and the internet, 112–113",
+          "sourceTerm": "Research and the internet",
+          "level": 1,
+          "parentId": "idx-189-01",
+          "draftLine": 17,
+          "draftEntry": "研究与互联网，112–113",
+          "printedPageRefs": [
+            "112–113"
+          ],
+          "derivedPdfPageRefs": [
+            "127–128"
+          ]
+        },
+        {
+          "id": "idx-189-14",
+          "sourceId": "p189-001",
+          "sourceEntry": "Research studies, 103–111",
+          "sourceTerm": "Research studies",
+          "level": 1,
+          "parentId": "idx-189-01",
+          "draftLine": 18,
+          "draftEntry": "科学研究，103–111",
+          "printedPageRefs": [
+            "103–111"
+          ],
+          "derivedPdfPageRefs": [
+            "118–126"
+          ]
+        },
+        {
+          "id": "idx-189-15",
+          "sourceId": "p189-001",
+          "sourceEntry": "Sample responses, 99, 117–118",
+          "sourceTerm": "Sample responses",
+          "level": 1,
+          "parentId": "idx-189-01",
+          "draftLine": 19,
+          "draftEntry": "示范回答，99、117–118",
+          "printedPageRefs": [
+            "99",
+            "117–118"
+          ],
+          "derivedPdfPageRefs": [
+            "114",
+            "132–133"
+          ]
+        },
+        {
+          "id": "idx-189-16",
+          "sourceId": "p189-001",
+          "sourceEntry": "Sources of evidence, 91",
+          "sourceTerm": "Sources of evidence",
+          "level": 1,
+          "parentId": "idx-189-01",
+          "draftLine": 20,
+          "draftEntry": "证据的来源，91",
+          "printedPageRefs": [
+            "91"
+          ],
+          "derivedPdfPageRefs": [
+            "106"
+          ]
+        },
+        {
+          "id": "idx-189-17",
+          "sourceId": "p189-001",
+          "sourceEntry": "Surveys and questionnaires, 101–103",
+          "sourceTerm": "Surveys and questionnaires",
+          "level": 1,
+          "parentId": "idx-189-01",
+          "draftLine": 21,
+          "draftEntry": "调查与问卷，101–103",
+          "printedPageRefs": [
+            "101–103"
+          ],
+          "derivedPdfPageRefs": [
+            "116–118"
+          ]
+        },
+        {
+          "id": "idx-189-18",
+          "sourceId": "p189-001",
+          "sourceEntry": "Testimonials, 93–94",
+          "sourceTerm": "Testimonials",
+          "level": 1,
+          "parentId": "idx-189-01",
+          "draftLine": 22,
+          "draftEntry": "个人证言，93–94",
+          "printedPageRefs": [
+            "93–94"
+          ],
+          "derivedPdfPageRefs": [
+            "108–109"
+          ]
+        },
+        {
+          "id": "idx-189-19",
+          "sourceId": "p189-001",
+          "sourceEntry": "Using evidence in your writing, 113–116",
+          "sourceTerm": "Using evidence in your writing",
+          "level": 1,
+          "parentId": "idx-189-01",
+          "draftLine": 23,
+          "draftEntry": "在自己的写作中使用证据，113–116",
+          "printedPageRefs": [
+            "113–116"
+          ],
+          "derivedPdfPageRefs": [
+            "128–131"
+          ]
+        },
+        {
+          "id": "idx-189-20",
+          "sourceId": "p189-001",
+          "sourceEntry": "Expert Opinion See Relying on Experts",
+          "sourceTerm": "Expert Opinion",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 25,
+          "draftEntry": "**专家意见（Expert Opinion）**：参见“依靠专家”",
+          "printedPageRefs": [],
+          "derivedPdfPageRefs": [],
+          "see": "Relying on Experts",
+          "seeZh": "依靠专家",
+          "seeTargetId": "idx-190-39"
+        },
+        {
+          "id": "idx-189-21",
+          "sourceId": "p189-001",
+          "sourceEntry": "Factual Claims, 89–91",
+          "sourceTerm": "Factual Claims",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 29,
+          "draftEntry": "**事实性主张（Factual Claims）**，89–91",
+          "printedPageRefs": [
+            "89–91"
+          ],
+          "derivedPdfPageRefs": [
+            "104–106"
+          ]
+        },
+        {
+          "id": "idx-189-22",
+          "sourceId": "p189-001",
+          "sourceEntry": "Fallacies, 71–87",
+          "sourceTerm": "Fallacies",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 31,
+          "draftEntry": "**谬误（Fallacies）**，71–87",
+          "printedPageRefs": [
+            "71–87"
+          ],
+          "derivedPdfPageRefs": [
+            "86–102"
+          ]
+        },
+        {
+          "id": "idx-189-23",
+          "sourceId": "p189-001",
+          "sourceEntry": "Ad hominem, 73",
+          "sourceTerm": "Ad hominem",
+          "level": 1,
+          "parentId": "idx-189-22",
+          "draftLine": 32,
+          "draftEntry": "人身攻击，73",
+          "printedPageRefs": [
+            "73"
+          ],
+          "derivedPdfPageRefs": [
+            "88"
+          ]
+        },
+        {
+          "id": "idx-189-24",
+          "sourceId": "p189-001",
+          "sourceEntry": "Appeal to emotions, 78",
+          "sourceTerm": "Appeal to emotions",
+          "level": 1,
+          "parentId": "idx-189-22",
+          "draftLine": 33,
+          "draftEntry": "诉诸情感，78",
+          "printedPageRefs": [
+            "78"
+          ],
+          "derivedPdfPageRefs": [
+            "93"
+          ]
+        },
+        {
+          "id": "idx-189-25",
+          "sourceId": "p189-001",
+          "sourceEntry": "Appeal to popularity (Ad populum), 76",
+          "sourceTerm": "Appeal to popularity (Ad populum)",
+          "level": 1,
+          "parentId": "idx-189-22",
+          "draftLine": 34,
+          "draftEntry": "诉诸大众意见（Ad populum），76",
+          "printedPageRefs": [
+            "76"
+          ],
+          "derivedPdfPageRefs": [
+            "91"
+          ]
+        },
+        {
+          "id": "idx-189-26",
+          "sourceId": "p189-001",
+          "sourceEntry": "Appeal to questionable authority, 77",
+          "sourceTerm": "Appeal to questionable authority",
+          "level": 1,
+          "parentId": "idx-189-22",
+          "draftLine": 35,
+          "draftEntry": "诉诸可疑权威，77",
+          "printedPageRefs": [
+            "77"
+          ],
+          "derivedPdfPageRefs": [
+            "92"
+          ]
+        },
+        {
+          "id": "idx-189-27",
+          "sourceId": "p189-001",
+          "sourceEntry": "Begging the question, 83",
+          "sourceTerm": "Begging the question",
+          "level": 1,
+          "parentId": "idx-189-22",
+          "draftLine": 36,
+          "draftEntry": "预设结论，83",
+          "printedPageRefs": [
+            "83"
+          ],
+          "derivedPdfPageRefs": [
+            "98"
+          ]
+        },
+        {
+          "id": "idx-189-28",
+          "sourceId": "p189-001",
+          "sourceEntry": "Causal oversimplification, 123",
+          "sourceTerm": "Causal oversimplification",
+          "level": 1,
+          "parentId": "idx-189-22",
+          "draftLine": 37,
+          "draftEntry": "因果关系过度简化，123",
+          "printedPageRefs": [
+            "123"
+          ],
+          "derivedPdfPageRefs": [
+            "138"
+          ]
+        },
+        {
+          "id": "idx-189-29",
+          "sourceId": "p189-001",
+          "sourceEntry": "Confusion of cause and effect, 125",
+          "sourceTerm": "Confusion of cause and effect",
+          "level": 1,
+          "parentId": "idx-189-22",
+          "draftLine": 38,
+          "draftEntry": "混淆原因与结果，125",
+          "printedPageRefs": [
+            "125"
+          ],
+          "derivedPdfPageRefs": [
+            "140"
+          ]
+        },
+        {
+          "id": "idx-189-30",
+          "sourceId": "p189-001",
+          "sourceEntry": "Definition, 72",
+          "sourceTerm": "Definition",
+          "level": 1,
+          "parentId": "idx-189-22",
+          "draftLine": 39,
+          "draftEntry": "定义，72",
+          "printedPageRefs": [
+            "72"
+          ],
+          "derivedPdfPageRefs": [
+            "87"
+          ]
+        },
+        {
+          "id": "idx-189-31",
+          "sourceId": "p189-001",
+          "sourceEntry": "Either–or (false dilemma), 79",
+          "sourceTerm": "Either–or (false dilemma)",
+          "level": 1,
+          "parentId": "idx-189-22",
+          "draftLine": 40,
+          "draftEntry": "非此即彼（虚假两难），79",
+          "printedPageRefs": [
+            "79"
+          ],
+          "derivedPdfPageRefs": [
+            "94"
+          ]
+        },
+        {
+          "id": "idx-189-32",
+          "sourceId": "p189-001",
+          "sourceEntry": "Explaining by naming, 80",
+          "sourceTerm": "Explaining by naming",
+          "level": 1,
+          "parentId": "idx-189-22",
+          "draftLine": 41,
+          "draftEntry": "以命名代替解释，80",
+          "printedPageRefs": [
+            "80"
+          ],
+          "derivedPdfPageRefs": [
+            "95"
+          ]
+        },
+        {
+          "id": "idx-189-33",
+          "sourceId": "p189-001",
+          "sourceEntry": "Glittering generality, 82",
+          "sourceTerm": "Glittering generality",
+          "level": 1,
+          "parentId": "idx-189-22",
+          "draftLine": 42,
+          "draftEntry": "闪光的空泛赞词，82",
+          "printedPageRefs": [
+            "82"
+          ],
+          "derivedPdfPageRefs": [
+            "97"
+          ]
+        },
+        {
+          "id": "idx-189-34",
+          "sourceId": "p189-001",
+          "sourceEntry": "Hasty generalization, 92",
+          "sourceTerm": "Hasty generalization",
+          "level": 1,
+          "parentId": "idx-189-22",
+          "draftLine": 43,
+          "draftEntry": "草率概括，92",
+          "printedPageRefs": [
+            "92"
+          ],
+          "derivedPdfPageRefs": [
+            "107"
+          ]
+        },
+        {
+          "id": "idx-189-35",
+          "sourceId": "p189-001",
+          "sourceEntry": "Impossible certainty, 107",
+          "sourceTerm": "Impossible certainty",
+          "level": 1,
+          "parentId": "idx-189-22",
+          "draftLine": 44,
+          "draftEntry": "要求绝对确定性，107",
+          "printedPageRefs": [
+            "107"
+          ],
+          "derivedPdfPageRefs": [
+            "122"
+          ]
+        },
+        {
+          "id": "idx-189-36",
+          "sourceId": "p189-001",
+          "sourceEntry": "Narrative, 74",
+          "sourceTerm": "Narrative",
+          "level": 1,
+          "parentId": "idx-189-22",
+          "draftLine": 45,
+          "draftEntry": "叙事谬误，74",
+          "printedPageRefs": [
+            "74"
+          ],
+          "derivedPdfPageRefs": [
+            "89"
+          ]
+        },
+        {
+          "id": "idx-189-37",
+          "sourceId": "p189-001",
+          "sourceEntry": "Neglect of a common cause, 125",
+          "sourceTerm": "Neglect of a common cause",
+          "level": 1,
+          "parentId": "idx-189-22",
+          "draftLine": 46,
+          "draftEntry": "忽略共同原因，125",
+          "printedPageRefs": [
+            "125"
+          ],
+          "derivedPdfPageRefs": [
+            "140"
+          ]
+        },
+        {
+          "id": "idx-189-38",
+          "sourceId": "p189-001",
+          "sourceEntry": "The planning fallacy, 81",
+          "sourceTerm": "The planning fallacy",
+          "level": 1,
+          "parentId": "idx-189-22",
+          "draftLine": 47,
+          "draftEntry": "计划谬误，81",
+          "printedPageRefs": [
+            "81"
+          ],
+          "derivedPdfPageRefs": [
+            "96"
+          ]
+        },
+        {
+          "id": "idx-189-39",
+          "sourceId": "p189-001",
+          "sourceEntry": "Post hoc, 125",
+          "sourceTerm": "Post hoc",
+          "level": 1,
+          "parentId": "idx-189-22",
+          "draftLine": 48,
+          "draftEntry": "后此谬误，125",
+          "printedPageRefs": [
+            "125"
+          ],
+          "derivedPdfPageRefs": [
+            "140"
+          ]
+        },
+        {
+          "id": "idx-189-40",
+          "sourceId": "p189-001",
+          "sourceEntry": "Practice exercises, 84–85",
+          "sourceTerm": "Practice exercises",
+          "level": 1,
+          "parentId": "idx-189-22",
+          "draftLine": 49,
+          "draftEntry": "练习题，84–85",
+          "printedPageRefs": [
+            "84–85"
+          ],
+          "derivedPdfPageRefs": [
+            "99–100"
+          ]
+        },
+        {
+          "id": "idx-189-41",
+          "sourceId": "p189-001",
+          "sourceEntry": "Questionable assumptions, 75",
+          "sourceTerm": "Questionable assumptions",
+          "level": 1,
+          "parentId": "idx-189-22",
+          "draftLine": 50,
+          "draftEntry": "可疑假设，75",
+          "printedPageRefs": [
+            "75"
+          ],
+          "derivedPdfPageRefs": [
+            "90"
+          ]
+        },
+        {
+          "id": "idx-189-42",
+          "sourceId": "p189-001",
+          "sourceEntry": "Questioning approach to finding reasoning fallacies, 73",
+          "sourceTerm": "Questioning approach to finding reasoning fallacies",
+          "level": 1,
+          "parentId": "idx-189-22",
+          "draftLine": 51,
+          "draftEntry": "通过提问寻找推理谬误，73",
+          "printedPageRefs": [
+            "73"
+          ],
+          "derivedPdfPageRefs": [
+            "88"
+          ]
+        },
+        {
+          "id": "idx-189-43",
+          "sourceId": "p189-001",
+          "sourceEntry": "Red Herring, 82",
+          "sourceTerm": "Red Herring",
+          "level": 1,
+          "parentId": "idx-189-22",
+          "draftLine": 52,
+          "draftEntry": "红鲱鱼（转移话题），82",
+          "printedPageRefs": [
+            "82"
+          ],
+          "derivedPdfPageRefs": [
+            "97"
+          ]
+        },
+        {
+          "id": "idx-189-44",
+          "sourceId": "p189-001",
+          "sourceEntry": "Romantic fallacy, 62",
+          "sourceTerm": "Romantic fallacy",
+          "level": 1,
+          "parentId": "idx-189-22",
+          "draftLine": 53,
+          "draftEntry": "浪漫主义谬误（Romantic fallacy），62",
+          "printedPageRefs": [
+            "62"
+          ],
+          "derivedPdfPageRefs": [
+            "77"
+          ]
+        },
+        {
+          "id": "idx-189-45",
+          "sourceId": "p189-001",
+          "sourceEntry": "Sample responses, 86–87",
+          "sourceTerm": "Sample responses",
+          "level": 1,
+          "parentId": "idx-189-22",
+          "draftLine": 54,
+          "draftEntry": "示范回答，86–87",
+          "printedPageRefs": [
+            "86–87"
+          ],
+          "derivedPdfPageRefs": [
+            "101–102"
+          ]
+        },
+        {
+          "id": "idx-189-46",
+          "sourceId": "p189-001",
+          "sourceEntry": "Searching for perfect solution, 76",
+          "sourceTerm": "Searching for perfect solution",
+          "level": 1,
+          "parentId": "idx-189-22",
+          "draftLine": 55,
+          "draftEntry": "追求完美解决方案，76",
+          "printedPageRefs": [
+            "76"
+          ],
+          "derivedPdfPageRefs": [
+            "91"
+          ]
+        },
+        {
+          "id": "idx-189-47",
+          "sourceId": "p189-001",
+          "sourceEntry": "Slippery slope, 75",
+          "sourceTerm": "Slippery slope",
+          "level": 1,
+          "parentId": "idx-189-22",
+          "draftLine": 56,
+          "draftEntry": "滑坡谬误，75",
+          "printedPageRefs": [
+            "75"
+          ],
+          "derivedPdfPageRefs": [
+            "90"
+          ]
+        },
+        {
+          "id": "idx-189-48",
+          "sourceId": "p189-001",
+          "sourceEntry": "Straw person, 78",
+          "sourceTerm": "Straw person",
+          "level": 1,
+          "parentId": "idx-189-22",
+          "draftLine": 57,
+          "draftEntry": "稻草人谬误，78",
+          "printedPageRefs": [
+            "78"
+          ],
+          "derivedPdfPageRefs": [
+            "93"
+          ]
+        },
+        {
+          "id": "idx-189-49",
+          "sourceId": "p189-001",
+          "sourceEntry": "Fast Thinking See System 1 Thinking",
+          "sourceTerm": "Fast Thinking",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 59,
+          "draftEntry": "**快速思考（Fast Thinking）**：参见“系统一思考”",
+          "printedPageRefs": [],
+          "derivedPdfPageRefs": [],
+          "see": "System 1 Thinking",
+          "seeZh": "系统一思考",
+          "seeTargetId": "idx-191-21"
+        },
+        {
+          "id": "idx-189-50",
+          "sourceId": "p189-001",
+          "sourceEntry": "Final Word, 170–172",
+          "sourceTerm": "Final Word",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 61,
+          "draftEntry": "**结语（Final Word）**，170–172",
+          "printedPageRefs": [
+            "170–172"
+          ],
+          "derivedPdfPageRefs": [
+            "185–187"
+          ]
+        },
+        {
+          "id": "idx-189-51",
+          "sourceId": "p189-001",
+          "sourceEntry": "Fundamental Attribution Error, 126–127, 133",
+          "sourceTerm": "Fundamental Attribution Error",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 63,
+          "draftEntry": "**基本归因错误（Fundamental Attribution Error）**，126–127、133",
+          "printedPageRefs": [
+            "126–127",
+            "133"
+          ],
+          "derivedPdfPageRefs": [
+            "141–142",
+            "148"
+          ]
+        },
+        {
+          "id": "idx-189-52",
+          "sourceId": "p189-001",
+          "sourceEntry": "Humility, 10–11",
+          "sourceTerm": "Humility",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 67,
+          "draftEntry": "**谦逊（Humility）**，10–11",
+          "printedPageRefs": [
+            "10–11"
+          ],
+          "derivedPdfPageRefs": [
+            "25–26"
+          ]
+        },
+        {
+          "id": "idx-189-53",
+          "sourceId": "p189-001",
+          "sourceEntry": "If-clauses, 158–159",
+          "sourceTerm": "If-clauses",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 71,
+          "draftEntry": "**条件句（If-clauses）**，158–159",
+          "printedPageRefs": [
+            "158–159"
+          ],
+          "derivedPdfPageRefs": [
+            "173–174"
+          ]
+        },
+        {
+          "id": "idx-189-54",
+          "sourceId": "p189-001",
+          "sourceEntry": "Importance of Practice, 8",
+          "sourceTerm": "Importance of Practice",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 73,
+          "draftEntry": "**练习的重要性（Importance of Practice）**，8",
+          "printedPageRefs": [
+            "8"
+          ],
+          "derivedPdfPageRefs": [
+            "23"
+          ]
+        },
+        {
+          "id": "idx-189-55",
+          "sourceId": "p189-001",
+          "sourceEntry": "Inferred, 18–19, 156",
+          "sourceTerm": "Inferred",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 75,
+          "draftEntry": "**推论（Inferred）**，18–19、156",
+          "printedPageRefs": [
+            "18–19",
+            "156"
+          ],
+          "derivedPdfPageRefs": [
+            "33–34",
+            "171"
+          ]
+        },
+        {
+          "id": "idx-189-56",
+          "sourceId": "p189-001",
+          "sourceEntry": "Issue, 16–24",
+          "sourceTerm": "Issue",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 77,
+          "draftEntry": "**争议问题（Issue）**，16–24",
+          "printedPageRefs": [
+            "16–24"
+          ],
+          "derivedPdfPageRefs": [
+            "31–39"
+          ]
+        },
+        {
+          "id": "idx-189-57",
+          "sourceId": "p189-001",
+          "sourceEntry": "Definition, 17",
+          "sourceTerm": "Definition",
+          "level": 1,
+          "parentId": "idx-189-56",
+          "draftLine": 78,
+          "draftEntry": "定义，17",
+          "printedPageRefs": [
+            "17"
+          ],
+          "derivedPdfPageRefs": [
+            "32"
+          ]
+        },
+        {
+          "id": "idx-189-58",
+          "sourceId": "p189-001",
+          "sourceEntry": "Descriptive issue, 21",
+          "sourceTerm": "Descriptive issue",
+          "level": 1,
+          "parentId": "idx-189-56",
+          "draftLine": 79,
+          "draftEntry": "描述性问题，21",
+          "printedPageRefs": [
+            "21"
+          ],
+          "derivedPdfPageRefs": [
+            "36"
+          ]
+        },
+        {
+          "id": "idx-189-59",
+          "sourceId": "p189-001",
+          "sourceEntry": "Prescriptive issue, 18",
+          "sourceTerm": "Prescriptive issue",
+          "level": 1,
+          "parentId": "idx-189-56",
+          "draftLine": 80,
+          "draftEntry": "规范性问题，18",
+          "printedPageRefs": [
+            "18"
+          ],
+          "derivedPdfPageRefs": [
+            "33"
+          ]
+        },
+        {
+          "id": "idx-189-60",
+          "sourceId": "p189-001",
+          "sourceEntry": "Learning",
+          "sourceTerm": "Learning",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 84,
+          "draftEntry": "**学习（Learning）**",
+          "printedPageRefs": [],
+          "derivedPdfPageRefs": []
+        },
+        {
+          "id": "idx-189-61",
+          "sourceId": "p189-001",
+          "sourceEntry": "Active reading, 7",
+          "sourceTerm": "Active reading",
+          "level": 1,
+          "parentId": "idx-189-60",
+          "draftLine": 85,
+          "draftEntry": "主动阅读，7",
+          "printedPageRefs": [
+            "7"
+          ],
+          "derivedPdfPageRefs": [
+            "22"
+          ]
+        },
+        {
+          "id": "idx-189-62",
+          "sourceId": "p189-001",
+          "sourceEntry": "Panning for gold method, 5–7",
+          "sourceTerm": "Panning for gold method",
+          "level": 1,
+          "parentId": "idx-189-60",
+          "draftLine": 86,
+          "draftEntry": "淘金式方法，5–7",
+          "printedPageRefs": [
+            "5–7"
+          ],
+          "derivedPdfPageRefs": [
+            "20–22"
+          ]
+        },
+        {
+          "id": "idx-189-63",
+          "sourceId": "p189-001",
+          "sourceEntry": "Sponge approach, 5–7",
+          "sourceTerm": "Sponge approach",
+          "level": 1,
+          "parentId": "idx-189-60",
+          "draftLine": 87,
+          "draftEntry": "海绵式方法，5–7",
+          "printedPageRefs": [
+            "5–7"
+          ],
+          "derivedPdfPageRefs": [
+            "20–22"
+          ]
+        },
+        {
+          "id": "idx-189-64",
+          "sourceId": "p189-001",
+          "sourceEntry": "Magical Thinking See Wishful thinking",
+          "sourceTerm": "Magical Thinking",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 91,
+          "draftEntry": "**魔法式思考（Magical Thinking）**：参见“愿望式思考”",
+          "printedPageRefs": [],
+          "derivedPdfPageRefs": [],
+          "see": "Wishful thinking",
+          "seeZh": "愿望式思考",
+          "seeTargetId": "idx-191-45"
+        },
+        {
+          "id": "idx-189-65",
+          "sourceId": "p189-001",
+          "sourceEntry": "Omitted Information, 143–154",
+          "sourceTerm": "Omitted Information",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 95,
+          "draftEntry": "**遗漏信息（Omitted Information）**，143–154",
+          "printedPageRefs": [
+            "143–154"
+          ],
+          "derivedPdfPageRefs": [
+            "158–169"
+          ]
+        },
+        {
+          "id": "idx-189-66",
+          "sourceId": "p189-001",
+          "sourceEntry": "The benefits of detecting omitted information, 144",
+          "sourceTerm": "The benefits of detecting omitted information",
+          "level": 1,
+          "parentId": "idx-189-65",
+          "draftLine": 96,
+          "draftEntry": "发现遗漏信息的好处，144",
+          "printedPageRefs": [
+            "144"
+          ],
+          "derivedPdfPageRefs": [
+            "159"
+          ]
+        },
+        {
+          "id": "idx-189-67",
+          "sourceId": "p189-001",
+          "sourceEntry": "The certainty of incomplete reasoning, 145",
+          "sourceTerm": "The certainty of incomplete reasoning",
+          "level": 1,
+          "parentId": "idx-189-65",
+          "draftLine": 97,
+          "draftEntry": "论证必然不完整，145",
+          "printedPageRefs": [
+            "145"
+          ],
+          "derivedPdfPageRefs": [
+            "160"
+          ]
+        },
+        {
+          "id": "idx-189-68",
+          "sourceId": "p189-001",
+          "sourceEntry": "Clues for finding common kinds of significant information, 147",
+          "sourceTerm": "Clues for finding common kinds of significant information",
+          "level": 1,
+          "parentId": "idx-189-65",
+          "draftLine": 98,
+          "draftEntry": "寻找常见重要遗漏信息的线索，147",
+          "printedPageRefs": [
+            "147"
+          ],
+          "derivedPdfPageRefs": [
+            "162"
+          ]
+        },
+        {
+          "id": "idx-189-69",
+          "sourceId": "p189-001",
+          "sourceEntry": "Definition, 144",
+          "sourceTerm": "Definition",
+          "level": 1,
+          "parentId": "idx-189-65",
+          "draftLine": 99,
+          "draftEntry": "定义，144",
+          "printedPageRefs": [
+            "144"
+          ],
+          "derivedPdfPageRefs": [
+            "159"
+          ]
+        },
+        {
+          "id": "idx-189-70",
+          "sourceId": "p189-001",
+          "sourceEntry": "Implications for writing and speaking, 150–152",
+          "sourceTerm": "Implications for writing and speaking",
+          "level": 1,
+          "parentId": "idx-189-65",
+          "draftLine": 100,
+          "draftEntry": "对写作与口头表达的启示，150–152",
+          "printedPageRefs": [
+            "150–152"
+          ],
+          "derivedPdfPageRefs": [
+            "165–167"
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 190,
+      "printedPage": 175,
+      "sourceId": "p190-001",
+      "entryCount": 67,
+      "entries": [
+        {
+          "id": "idx-190-01",
+          "sourceId": "p190-001",
+          "sourceEntry": "The importance of the negative view, 148–149",
+          "sourceTerm": "The importance of the negative view",
+          "level": 1,
+          "parentId": "idx-189-65",
+          "draftLine": 4,
+          "draftEntry": "重视负面观点，148–149",
+          "printedPageRefs": [
+            "148–149"
+          ],
+          "derivedPdfPageRefs": [
+            "163–164"
+          ]
+        },
+        {
+          "id": "idx-190-02",
+          "sourceId": "p190-001",
+          "sourceEntry": "Omitted information that remains missing, 149",
+          "sourceTerm": "Omitted information that remains missing",
+          "level": 1,
+          "parentId": "idx-189-65",
+          "draftLine": 5,
+          "draftEntry": "仍然无法获得的遗漏信息，149",
+          "printedPageRefs": [
+            "149"
+          ],
+          "derivedPdfPageRefs": [
+            "164"
+          ]
+        },
+        {
+          "id": "idx-190-03",
+          "sourceId": "p190-001",
+          "sourceEntry": "Omitting numbers, 146",
+          "sourceTerm": "Omitting numbers",
+          "level": 1,
+          "parentId": "idx-189-65",
+          "draftLine": 6,
+          "draftEntry": "遗漏的具体数字，146",
+          "printedPageRefs": [
+            "146"
+          ],
+          "derivedPdfPageRefs": [
+            "161"
+          ]
+        },
+        {
+          "id": "idx-190-04",
+          "sourceId": "p190-001",
+          "sourceEntry": "Questions that identify omitted information, 146",
+          "sourceTerm": "Questions that identify omitted information",
+          "level": 1,
+          "parentId": "idx-189-65",
+          "draftLine": 7,
+          "draftEntry": "发现遗漏信息的提问，146",
+          "printedPageRefs": [
+            "146"
+          ],
+          "derivedPdfPageRefs": [
+            "161"
+          ]
+        },
+        {
+          "id": "idx-190-05",
+          "sourceId": "p190-001",
+          "sourceEntry": "Reasons for incomplete reasoning, 145",
+          "sourceTerm": "Reasons for incomplete reasoning",
+          "level": 1,
+          "parentId": "idx-189-65",
+          "draftLine": 8,
+          "draftEntry": "论证不完整的原因，145",
+          "printedPageRefs": [
+            "145"
+          ],
+          "derivedPdfPageRefs": [
+            "160"
+          ]
+        },
+        {
+          "id": "idx-190-06",
+          "sourceId": "p190-001",
+          "sourceEntry": "Using this critical question, 149",
+          "sourceTerm": "Using this critical question",
+          "level": 1,
+          "parentId": "idx-189-65",
+          "draftLine": 9,
+          "draftEntry": "运用这一批判性问题，149",
+          "printedPageRefs": [
+            "149"
+          ],
+          "derivedPdfPageRefs": [
+            "164"
+          ]
+        },
+        {
+          "id": "idx-190-07",
+          "sourceId": "p190-001",
+          "sourceEntry": "Panning for Gold, 5–7, 166",
+          "sourceTerm": "Panning for Gold",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 13,
+          "draftEntry": "**淘金式思维（Panning for Gold）**，5–7、166",
+          "printedPageRefs": [
+            "5–7",
+            "166"
+          ],
+          "derivedPdfPageRefs": [
+            "20–22",
+            "181"
+          ]
+        },
+        {
+          "id": "idx-190-08",
+          "sourceId": "p190-001",
+          "sourceEntry": "Personal Testimony See Testimonials",
+          "sourceTerm": "Personal Testimony",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 15,
+          "draftEntry": "**个人证言（Personal Testimony）**：参见“证言”",
+          "printedPageRefs": [],
+          "derivedPdfPageRefs": [],
+          "see": "Testimonials",
+          "seeZh": "证言",
+          "seeTargetId": "idx-191-23"
+        },
+        {
+          "id": "idx-190-09",
+          "sourceId": "p190-001",
+          "sourceEntry": "Primary Values See Critical Thinking",
+          "sourceTerm": "Primary Values",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 17,
+          "draftEntry": "**核心价值观（Primary Values）**：参见“批判性思维”",
+          "printedPageRefs": [],
+          "derivedPdfPageRefs": [],
+          "see": "Critical Thinking",
+          "seeZh": "批判性思维",
+          "seeTargetId": "idx-188-44"
+        },
+        {
+          "id": "idx-190-10",
+          "sourceId": "p190-001",
+          "sourceEntry": "Prescriptive issues, 18",
+          "sourceTerm": "Prescriptive issues",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 19,
+          "draftEntry": "**规范性问题（Prescriptive Issues）**，18",
+          "printedPageRefs": [
+            "18"
+          ],
+          "derivedPdfPageRefs": [
+            "33"
+          ]
+        },
+        {
+          "id": "idx-190-11",
+          "sourceId": "p190-001",
+          "sourceEntry": "Proof See Evidence",
+          "sourceTerm": "Proof",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 21,
+          "draftEntry": "**证明（Proof）**：参见“证据”",
+          "printedPageRefs": [],
+          "derivedPdfPageRefs": [],
+          "see": "Evidence",
+          "seeZh": "证据",
+          "seeTargetId": "idx-189-01"
+        },
+        {
+          "id": "idx-190-12",
+          "sourceId": "p190-001",
+          "sourceEntry": "Publicly Verifiable Data See Scientific Method",
+          "sourceTerm": "Publicly Verifiable Data",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 23,
+          "draftEntry": "**可公开验证的数据（Publicly Verifiable Data）**：参见“科学方法”",
+          "printedPageRefs": [],
+          "derivedPdfPageRefs": [],
+          "see": "Scientific Method",
+          "seeZh": "科学方法",
+          "seeTargetId": "idx-191-03"
+        },
+        {
+          "id": "idx-190-13",
+          "sourceId": "p190-001",
+          "sourceEntry": "Qualified Generalization, 103",
+          "sourceTerm": "Qualified Generalization",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 27,
+          "draftEntry": "**有条件的概括（Qualified Generalization）**，103",
+          "printedPageRefs": [
+            "103"
+          ],
+          "derivedPdfPageRefs": [
+            "118"
+          ]
+        },
+        {
+          "id": "idx-190-14",
+          "sourceId": "p190-001",
+          "sourceEntry": "Reason",
+          "sourceTerm": "Reason",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 31,
+          "draftEntry": "**理由（Reason）**",
+          "printedPageRefs": [],
+          "derivedPdfPageRefs": []
+        },
+        {
+          "id": "idx-190-15",
+          "sourceId": "p190-001",
+          "sourceEntry": "Definition, 26",
+          "sourceTerm": "Definition",
+          "level": 1,
+          "parentId": "idx-190-14",
+          "draftLine": 32,
+          "draftEntry": "定义，26",
+          "printedPageRefs": [
+            "26"
+          ],
+          "derivedPdfPageRefs": [
+            "41"
+          ]
+        },
+        {
+          "id": "idx-190-16",
+          "sourceId": "p190-001",
+          "sourceEntry": "Initiating the questioning process, 27–29",
+          "sourceTerm": "Initiating the questioning process",
+          "level": 1,
+          "parentId": "idx-190-14",
+          "draftLine": 33,
+          "draftEntry": "开始提问，27–29",
+          "printedPageRefs": [
+            "27–29"
+          ],
+          "derivedPdfPageRefs": [
+            "42–44"
+          ]
+        },
+        {
+          "id": "idx-190-17",
+          "sourceId": "p190-001",
+          "sourceEntry": "Practice exercises, 33–34",
+          "sourceTerm": "Practice exercises",
+          "level": 1,
+          "parentId": "idx-190-14",
+          "draftLine": 34,
+          "draftEntry": "练习题，33–34",
+          "printedPageRefs": [
+            "33–34"
+          ],
+          "derivedPdfPageRefs": [
+            "48–49"
+          ]
+        },
+        {
+          "id": "idx-190-18",
+          "sourceId": "p190-001",
+          "sourceEntry": "Sample responses, 35–36",
+          "sourceTerm": "Sample responses",
+          "level": 1,
+          "parentId": "idx-190-14",
+          "draftLine": 35,
+          "draftEntry": "示范回答，35–36",
+          "printedPageRefs": [
+            "35–36"
+          ],
+          "derivedPdfPageRefs": [
+            "50–51"
+          ]
+        },
+        {
+          "id": "idx-190-19",
+          "sourceId": "p190-001",
+          "sourceEntry": "Warrants, 26, 30",
+          "sourceTerm": "Warrants",
+          "level": 1,
+          "parentId": "idx-190-14",
+          "draftLine": 36,
+          "draftEntry": "支持性依据（warrants），26、30",
+          "printedPageRefs": [
+            "26",
+            "30"
+          ],
+          "derivedPdfPageRefs": [
+            "41",
+            "45"
+          ]
+        },
+        {
+          "id": "idx-190-20",
+          "sourceId": "p190-001",
+          "sourceEntry": "What are the reasons, 26",
+          "sourceTerm": "What are the reasons",
+          "level": 1,
+          "parentId": "idx-190-14",
+          "draftLine": 37,
+          "draftEntry": "理由是什么，26",
+          "printedPageRefs": [
+            "26"
+          ],
+          "derivedPdfPageRefs": [
+            "41"
+          ]
+        },
+        {
+          "id": "idx-190-21",
+          "sourceId": "p190-001",
+          "sourceEntry": "Words that identify reasons, 29",
+          "sourceTerm": "Words that identify reasons",
+          "level": 1,
+          "parentId": "idx-190-14",
+          "draftLine": 38,
+          "draftEntry": "识别理由的提示词，29",
+          "printedPageRefs": [
+            "29"
+          ],
+          "derivedPdfPageRefs": [
+            "44"
+          ]
+        },
+        {
+          "id": "idx-190-22",
+          "sourceId": "p190-001",
+          "sourceEntry": "Reasonable Conclusions, 155–162",
+          "sourceTerm": "Reasonable Conclusions",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 40,
+          "draftEntry": "**合理结论（Reasonable Conclusions）**，155–162",
+          "printedPageRefs": [
+            "155–162"
+          ],
+          "derivedPdfPageRefs": [
+            "170–177"
+          ]
+        },
+        {
+          "id": "idx-190-23",
+          "sourceId": "p190-001",
+          "sourceEntry": "Dichotomous thinking, 156–157",
+          "sourceTerm": "Dichotomous thinking",
+          "level": 1,
+          "parentId": "idx-190-22",
+          "draftLine": 41,
+          "draftEntry": "二元思维，156–157",
+          "printedPageRefs": [
+            "156–157"
+          ],
+          "derivedPdfPageRefs": [
+            "171–172"
+          ]
+        },
+        {
+          "id": "idx-190-24",
+          "sourceId": "p190-001",
+          "sourceEntry": "Grey thinking, 157–158",
+          "sourceTerm": "Grey thinking",
+          "level": 1,
+          "parentId": "idx-190-22",
+          "draftLine": 42,
+          "draftEntry": "灰度思维，157–158",
+          "printedPageRefs": [
+            "157–158"
+          ],
+          "derivedPdfPageRefs": [
+            "172–173"
+          ]
+        },
+        {
+          "id": "idx-190-25",
+          "sourceId": "p190-001",
+          "sourceEntry": "Productivity of if-clauses, 158–159",
+          "sourceTerm": "Productivity of if-clauses",
+          "level": 1,
+          "parentId": "idx-190-22",
+          "draftLine": 43,
+          "draftEntry": "“如果……”条件句的作用，158–159",
+          "printedPageRefs": [
+            "158–159"
+          ],
+          "derivedPdfPageRefs": [
+            "173–174"
+          ]
+        },
+        {
+          "id": "idx-190-26",
+          "sourceId": "p190-001",
+          "sourceEntry": "Recognizing alternative conclusions, 159",
+          "sourceTerm": "Recognizing alternative conclusions",
+          "level": 1,
+          "parentId": "idx-190-22",
+          "draftLine": 44,
+          "draftEntry": "认识替代结论，159",
+          "printedPageRefs": [
+            "159"
+          ],
+          "derivedPdfPageRefs": [
+            "174"
+          ]
+        },
+        {
+          "id": "idx-190-27",
+          "sourceId": "p190-001",
+          "sourceEntry": "Summary, 159–160",
+          "sourceTerm": "Summary",
+          "level": 1,
+          "parentId": "idx-190-22",
+          "draftLine": 45,
+          "draftEntry": "本章小结，159–160",
+          "printedPageRefs": [
+            "159–160"
+          ],
+          "derivedPdfPageRefs": [
+            "174–175"
+          ]
+        },
+        {
+          "id": "idx-190-28",
+          "sourceId": "p190-001",
+          "sourceEntry": "Reasonable People, 10, 13",
+          "sourceTerm": "Reasonable People",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 47,
+          "draftEntry": "**讲理的人（Reasonable People）**，10、13",
+          "printedPageRefs": [
+            "10",
+            "13"
+          ],
+          "derivedPdfPageRefs": [
+            "25",
+            "28"
+          ]
+        },
+        {
+          "id": "idx-190-29",
+          "sourceId": "p190-001",
+          "sourceEntry": "Reasoning",
+          "sourceTerm": "Reasoning",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 49,
+          "draftEntry": "**推理（Reasoning）**",
+          "printedPageRefs": [],
+          "derivedPdfPageRefs": []
+        },
+        {
+          "id": "idx-190-30",
+          "sourceId": "p190-001",
+          "sourceEntry": "Argument, 28",
+          "sourceTerm": "Argument",
+          "level": 1,
+          "parentId": "idx-190-29",
+          "draftLine": 50,
+          "draftEntry": "论证，28",
+          "printedPageRefs": [
+            "28"
+          ],
+          "derivedPdfPageRefs": [
+            "43"
+          ]
+        },
+        {
+          "id": "idx-190-31",
+          "sourceId": "p190-001",
+          "sourceEntry": "Ambiguity in the reasoning, 42",
+          "sourceTerm": "Ambiguity in the reasoning",
+          "level": 1,
+          "parentId": "idx-190-29",
+          "draftLine": 51,
+          "draftEntry": "推理中的歧义，42",
+          "printedPageRefs": [
+            "42"
+          ],
+          "derivedPdfPageRefs": [
+            "57"
+          ]
+        },
+        {
+          "id": "idx-190-32",
+          "sourceId": "p190-001",
+          "sourceEntry": "Backward reasoning, 31",
+          "sourceTerm": "Backward reasoning",
+          "level": 1,
+          "parentId": "idx-190-29",
+          "draftLine": 52,
+          "draftEntry": "倒着推理，31",
+          "printedPageRefs": [
+            "31"
+          ],
+          "derivedPdfPageRefs": [
+            "46"
+          ]
+        },
+        {
+          "id": "idx-190-33",
+          "sourceId": "p190-001",
+          "sourceEntry": "Keeping reasons and conclusions straight, 29",
+          "sourceTerm": "Keeping reasons and conclusions straight",
+          "level": 1,
+          "parentId": "idx-190-29",
+          "draftLine": 53,
+          "draftEntry": "理清理由与结论，29",
+          "printedPageRefs": [
+            "29"
+          ],
+          "derivedPdfPageRefs": [
+            "44"
+          ]
+        },
+        {
+          "id": "idx-190-34",
+          "sourceId": "p190-001",
+          "sourceEntry": "Managed reasoning, 30",
+          "sourceTerm": "Managed reasoning",
+          "level": 1,
+          "parentId": "idx-190-29",
+          "draftLine": 54,
+          "draftEntry": "预设结论式推理（Managed reasoning），30",
+          "printedPageRefs": [
+            "30"
+          ],
+          "derivedPdfPageRefs": [
+            "45"
+          ]
+        },
+        {
+          "id": "idx-190-35",
+          "sourceId": "p190-001",
+          "sourceEntry": "Reasoning errors, 107",
+          "sourceTerm": "Reasoning errors",
+          "level": 1,
+          "parentId": "idx-190-29",
+          "draftLine": 55,
+          "draftEntry": "推理错误，107",
+          "printedPageRefs": [
+            "107"
+          ],
+          "derivedPdfPageRefs": [
+            "122"
+          ]
+        },
+        {
+          "id": "idx-190-36",
+          "sourceId": "p190-001",
+          "sourceEntry": "Reverse logic, 31",
+          "sourceTerm": "Reverse logic",
+          "level": 1,
+          "parentId": "idx-190-29",
+          "draftLine": 56,
+          "draftEntry": "逆向逻辑，31",
+          "printedPageRefs": [
+            "31"
+          ],
+          "derivedPdfPageRefs": [
+            "46"
+          ]
+        },
+        {
+          "id": "idx-190-37",
+          "sourceId": "p190-001",
+          "sourceEntry": "Writing suggestions, 31–33",
+          "sourceTerm": "Writing suggestions",
+          "level": 1,
+          "parentId": "idx-190-29",
+          "draftLine": 57,
+          "draftEntry": "写作建议，31–33",
+          "printedPageRefs": [
+            "31–33"
+          ],
+          "derivedPdfPageRefs": [
+            "46–48"
+          ]
+        },
+        {
+          "id": "idx-190-38",
+          "sourceId": "p190-001",
+          "sourceEntry": "Reasoning Structure, 28–29, 39, 41, 53, 61, 72, 97",
+          "sourceTerm": "Reasoning Structure",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 59,
+          "draftEntry": "**推理结构（Reasoning Structure）**，28–29、39、41、53、61、72、97",
+          "printedPageRefs": [
+            "28–29",
+            "39",
+            "41",
+            "53",
+            "61",
+            "72",
+            "97"
+          ],
+          "derivedPdfPageRefs": [
+            "43–44",
+            "54",
+            "56",
+            "68",
+            "76",
+            "87",
+            "112"
+          ]
+        },
+        {
+          "id": "idx-190-39",
+          "sourceId": "p190-001",
+          "sourceEntry": "Relying on Experts, 3–4, 14–15, 95, 111",
+          "sourceTerm": "Relying on Experts",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 61,
+          "draftEntry": "**依靠专家（Relying on Experts）**，3–4、14–15、95、111",
+          "printedPageRefs": [
+            "3–4",
+            "14–15",
+            "95",
+            "111"
+          ],
+          "derivedPdfPageRefs": [
+            "18–19",
+            "29–30",
+            "110",
+            "126"
+          ]
+        },
+        {
+          "id": "idx-190-40",
+          "sourceId": "p190-001",
+          "sourceEntry": "Research Studies, 100–116",
+          "sourceTerm": "Research Studies",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 63,
+          "draftEntry": "**研究（Research Studies）**，100–116",
+          "printedPageRefs": [
+            "100–116"
+          ],
+          "derivedPdfPageRefs": [
+            "115–131"
+          ]
+        },
+        {
+          "id": "idx-190-41",
+          "sourceId": "p190-001",
+          "sourceEntry": "Biased surveys and questionnaires, 101–103",
+          "sourceTerm": "Biased surveys and questionnaires",
+          "level": 1,
+          "parentId": "idx-190-40",
+          "draftLine": 64,
+          "draftEntry": "有偏差的调查与问卷，101–103",
+          "printedPageRefs": [
+            "101–103"
+          ],
+          "derivedPdfPageRefs": [
+            "116–118"
+          ]
+        },
+        {
+          "id": "idx-190-42",
+          "sourceId": "p190-001",
+          "sourceEntry": "Causal conclusions, 121",
+          "sourceTerm": "Causal conclusions",
+          "level": 1,
+          "parentId": "idx-190-40",
+          "draftLine": 65,
+          "draftEntry": "因果结论，121",
+          "printedPageRefs": [
+            "121"
+          ],
+          "derivedPdfPageRefs": [
+            "136"
+          ]
+        },
+        {
+          "id": "idx-190-43",
+          "sourceId": "p190-001",
+          "sourceEntry": "Clues for evaluating research studies, 107–108",
+          "sourceTerm": "Clues for evaluating research studies",
+          "level": 1,
+          "parentId": "idx-190-40",
+          "draftLine": 66,
+          "draftEntry": "评价科学研究的线索，107–108",
+          "printedPageRefs": [
+            "107–108"
+          ],
+          "derivedPdfPageRefs": [
+            "122–123"
+          ]
+        },
+        {
+          "id": "idx-190-44",
+          "sourceId": "p190-001",
+          "sourceEntry": "Findings often contradict one another, 104",
+          "sourceTerm": "Findings often contradict one another",
+          "level": 1,
+          "parentId": "idx-190-40",
+          "draftLine": 67,
+          "draftEntry": "研究发现经常相互矛盾，104",
+          "printedPageRefs": [
+            "104"
+          ],
+          "derivedPdfPageRefs": [
+            "119"
+          ]
+        },
+        {
+          "id": "idx-190-45",
+          "sourceId": "p190-001",
+          "sourceEntry": "General problems with research findings, 104–107",
+          "sourceTerm": "General problems with research findings",
+          "level": 1,
+          "parentId": "idx-190-40",
+          "draftLine": 68,
+          "draftEntry": "研究发现的常见问题，104–107",
+          "printedPageRefs": [
+            "104–107"
+          ],
+          "derivedPdfPageRefs": [
+            "119–122"
+          ]
+        },
+        {
+          "id": "idx-190-46",
+          "sourceId": "p190-001",
+          "sourceEntry": "Generalizing from the research measures, 109–110",
+          "sourceTerm": "Generalizing from the research measures",
+          "level": 1,
+          "parentId": "idx-190-40",
+          "draftLine": 69,
+          "draftEntry": "从研究测量方式进行概括，109–110",
+          "printedPageRefs": [
+            "109–110"
+          ],
+          "derivedPdfPageRefs": [
+            "124–125"
+          ]
+        },
+        {
+          "id": "idx-190-47",
+          "sourceId": "p190-001",
+          "sourceEntry": "Generalizing from the research sample, 108–109",
+          "sourceTerm": "Generalizing from the research sample",
+          "level": 1,
+          "parentId": "idx-190-40",
+          "draftLine": 70,
+          "draftEntry": "从研究样本进行概括，108–109",
+          "printedPageRefs": [
+            "108–109"
+          ],
+          "derivedPdfPageRefs": [
+            "123–124"
+          ]
+        },
+        {
+          "id": "idx-190-48",
+          "sourceId": "p190-001",
+          "sourceEntry": "Need for financial gain, status, security and other factors, 105",
+          "sourceTerm": "Need for financial gain, status, security and other factors",
+          "level": 1,
+          "parentId": "idx-190-40",
+          "draftLine": 71,
+          "draftEntry": "经济收益、地位、安全感及其他因素的需要，105",
+          "printedPageRefs": [
+            "105"
+          ],
+          "derivedPdfPageRefs": [
+            "120"
+          ]
+        },
+        {
+          "id": "idx-190-49",
+          "sourceId": "p190-001",
+          "sourceEntry": "Pros and cons of scientific research as evidence, 106",
+          "sourceTerm": "Pros and cons of scientific research as evidence",
+          "level": 1,
+          "parentId": "idx-190-40",
+          "draftLine": 72,
+          "draftEntry": "科学研究作为证据的优点与局限，106",
+          "printedPageRefs": [
+            "106"
+          ],
+          "derivedPdfPageRefs": [
+            "121"
+          ]
+        },
+        {
+          "id": "idx-190-50",
+          "sourceId": "p190-001",
+          "sourceEntry": "Research “facts” change over time, 105",
+          "sourceTerm": "Research “facts” change over time",
+          "level": 1,
+          "parentId": "idx-190-40",
+          "draftLine": 73,
+          "draftEntry": "研究中的“事实”会随时间变化，105",
+          "printedPageRefs": [
+            "105"
+          ],
+          "derivedPdfPageRefs": [
+            "120"
+          ]
+        },
+        {
+          "id": "idx-190-51",
+          "sourceId": "p190-001",
+          "sourceEntry": "Research lacks real world qualities, 105–106",
+          "sourceTerm": "Research lacks real world qualities",
+          "level": 1,
+          "parentId": "idx-190-40",
+          "draftLine": 74,
+          "draftEntry": "研究缺少真实世界特征，105–106",
+          "printedPageRefs": [
+            "105–106"
+          ],
+          "derivedPdfPageRefs": [
+            "120–121"
+          ]
+        },
+        {
+          "id": "idx-190-52",
+          "sourceId": "p190-001",
+          "sourceEntry": "Researchers distort or oversimplify research conclusions, 105",
+          "sourceTerm": "Researchers distort or oversimplify research conclusions",
+          "level": 1,
+          "parentId": "idx-190-40",
+          "draftLine": 75,
+          "draftEntry": "研究人员扭曲或过度简化研究结论，105",
+          "printedPageRefs": [
+            "105"
+          ],
+          "derivedPdfPageRefs": [
+            "120"
+          ]
+        },
+        {
+          "id": "idx-190-53",
+          "sourceId": "p190-001",
+          "sourceEntry": "Subjective elements affect research, 104–105",
+          "sourceTerm": "Subjective elements affect research",
+          "level": 1,
+          "parentId": "idx-190-40",
+          "draftLine": 76,
+          "draftEntry": "主观因素影响研究，104–105",
+          "printedPageRefs": [
+            "104–105"
+          ],
+          "derivedPdfPageRefs": [
+            "119–120"
+          ]
+        },
+        {
+          "id": "idx-190-54",
+          "sourceId": "p190-001",
+          "sourceEntry": "Varying in quality, 104",
+          "sourceTerm": "Varying in quality",
+          "level": 1,
+          "parentId": "idx-190-40",
+          "draftLine": 77,
+          "draftEntry": "研究质量不一，104",
+          "printedPageRefs": [
+            "104"
+          ],
+          "derivedPdfPageRefs": [
+            "119"
+          ]
+        },
+        {
+          "id": "idx-190-55",
+          "sourceId": "p190-001",
+          "sourceEntry": "Respect for Good Reasoning, 11",
+          "sourceTerm": "Respect for Good Reasoning",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 79,
+          "draftEntry": "**尊重合理的推理（Respect for Good Reasoning）**，11",
+          "printedPageRefs": [
+            "11"
+          ],
+          "derivedPdfPageRefs": [
+            "26"
+          ]
+        },
+        {
+          "id": "idx-190-56",
+          "sourceId": "p190-001",
+          "sourceEntry": "The Right Questions, 163–164",
+          "sourceTerm": "The Right Questions",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 81,
+          "draftEntry": "**正确的问题（The Right Questions）**，163–164",
+          "printedPageRefs": [
+            "163–164"
+          ],
+          "derivedPdfPageRefs": [
+            "178–179"
+          ]
+        },
+        {
+          "id": "idx-190-57",
+          "sourceId": "p190-001",
+          "sourceEntry": "Rival Causes, 119–129",
+          "sourceTerm": "Rival Causes",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 83,
+          "draftEntry": "**其他可能原因（Rival Causes）**，119–129",
+          "printedPageRefs": [
+            "119–129"
+          ],
+          "derivedPdfPageRefs": [
+            "134–144"
+          ]
+        },
+        {
+          "id": "idx-190-58",
+          "sourceId": "p190-001",
+          "sourceEntry": "Causal oversimplification, 123",
+          "sourceTerm": "Causal oversimplification",
+          "level": 1,
+          "parentId": "idx-190-57",
+          "draftLine": 84,
+          "draftEntry": "因果关系过度简化，123",
+          "printedPageRefs": [
+            "123"
+          ],
+          "derivedPdfPageRefs": [
+            "138"
+          ]
+        },
+        {
+          "id": "idx-190-59",
+          "sourceId": "p190-001",
+          "sourceEntry": "The cause vs. a cause, 122–123",
+          "sourceTerm": "The cause vs. a cause",
+          "level": 1,
+          "parentId": "idx-190-57",
+          "draftLine": 85,
+          "draftEntry": "唯一原因与原因之一，122–123",
+          "printedPageRefs": [
+            "122–123"
+          ],
+          "derivedPdfPageRefs": [
+            "137–138"
+          ]
+        },
+        {
+          "id": "idx-190-60",
+          "sourceId": "p190-001",
+          "sourceEntry": "Confusing “after this” with “because of this”, 125–126",
+          "sourceTerm": "Confusing “after this” with “because of this”",
+          "level": 1,
+          "parentId": "idx-190-57",
+          "draftLine": 86,
+          "draftEntry": "混淆“发生在之后”与“由此造成”，125–126",
+          "printedPageRefs": [
+            "125–126"
+          ],
+          "derivedPdfPageRefs": [
+            "140–141"
+          ]
+        },
+        {
+          "id": "idx-190-61",
+          "sourceId": "p190-001",
+          "sourceEntry": "Confusing causation with association, 124–125",
+          "sourceTerm": "Confusing causation with association",
+          "level": 1,
+          "parentId": "idx-190-57",
+          "draftLine": 87,
+          "draftEntry": "混淆因果关系与关联，124–125",
+          "printedPageRefs": [
+            "124–125"
+          ],
+          "derivedPdfPageRefs": [
+            "139–140"
+          ]
+        },
+        {
+          "id": "idx-190-62",
+          "sourceId": "p190-001",
+          "sourceEntry": "Definition, 120",
+          "sourceTerm": "Definition",
+          "level": 1,
+          "parentId": "idx-190-57",
+          "draftLine": 88,
+          "draftEntry": "定义，120",
+          "printedPageRefs": [
+            "120"
+          ],
+          "derivedPdfPageRefs": [
+            "135"
+          ]
+        },
+        {
+          "id": "idx-190-63",
+          "sourceId": "p190-001",
+          "sourceEntry": "Evaluating rival causes, 127",
+          "sourceTerm": "Evaluating rival causes",
+          "level": 1,
+          "parentId": "idx-190-57",
+          "draftLine": 89,
+          "draftEntry": "评价其他可能原因，127",
+          "printedPageRefs": [
+            "127"
+          ],
+          "derivedPdfPageRefs": [
+            "142"
+          ]
+        },
+        {
+          "id": "idx-190-64",
+          "sourceId": "p190-001",
+          "sourceEntry": "Exploring potential causes, 128–129",
+          "sourceTerm": "Exploring potential causes",
+          "level": 1,
+          "parentId": "idx-190-57",
+          "draftLine": 90,
+          "draftEntry": "探索潜在原因，128–129",
+          "printedPageRefs": [
+            "128–129"
+          ],
+          "derivedPdfPageRefs": [
+            "143–144"
+          ]
+        },
+        {
+          "id": "idx-190-65",
+          "sourceId": "p190-001",
+          "sourceEntry": "Fundamental attribution error, 127",
+          "sourceTerm": "Fundamental attribution error",
+          "level": 1,
+          "parentId": "idx-190-57",
+          "draftLine": 91,
+          "draftEntry": "基本归因错误，127",
+          "printedPageRefs": [
+            "127"
+          ],
+          "derivedPdfPageRefs": [
+            "142"
+          ]
+        },
+        {
+          "id": "idx-190-66",
+          "sourceId": "p190-001",
+          "sourceEntry": "How to detect rival causes, 122",
+          "sourceTerm": "How to detect rival causes",
+          "level": 1,
+          "parentId": "idx-190-57",
+          "draftLine": 92,
+          "draftEntry": "如何发现其他可能原因，122",
+          "printedPageRefs": [
+            "122"
+          ],
+          "derivedPdfPageRefs": [
+            "137"
+          ]
+        },
+        {
+          "id": "idx-190-67",
+          "sourceId": "p190-001",
+          "sourceEntry": "The pervasiveness of rival causes, 121–122",
+          "sourceTerm": "The pervasiveness of rival causes",
+          "level": 1,
+          "parentId": "idx-190-57",
+          "draftLine": 93,
+          "draftEntry": "其他可能原因无处不在，121–122",
+          "printedPageRefs": [
+            "121–122"
+          ],
+          "derivedPdfPageRefs": [
+            "136–137"
+          ]
+        }
+      ]
+    },
+    {
+      "pdfPage": 191,
+      "printedPage": 176,
+      "sourceId": "p191-001",
+      "entryCount": 45,
+      "entries": [
+        {
+          "id": "idx-191-01",
+          "sourceId": "p191-001",
+          "sourceEntry": "Rival causes and how you communicate, 127–128",
+          "sourceTerm": "Rival causes and how you communicate",
+          "level": 1,
+          "parentId": "idx-190-57",
+          "draftLine": 4,
+          "draftEntry": "其他可能原因与你的沟通方式，127–128",
+          "printedPageRefs": [
+            "127–128"
+          ],
+          "derivedPdfPageRefs": [
+            "142–143"
+          ]
+        },
+        {
+          "id": "idx-191-02",
+          "sourceId": "p191-001",
+          "sourceEntry": "When to look for rival causes, 120–121",
+          "sourceTerm": "When to look for rival causes",
+          "level": 1,
+          "parentId": "idx-190-57",
+          "draftLine": 5,
+          "draftEntry": "何时寻找其他可能原因，120–121",
+          "printedPageRefs": [
+            "120–121"
+          ],
+          "derivedPdfPageRefs": [
+            "135–136"
+          ]
+        },
+        {
+          "id": "idx-191-03",
+          "sourceId": "p191-001",
+          "sourceEntry": "Scientific Method, 103–104",
+          "sourceTerm": "Scientific Method",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 9,
+          "draftEntry": "**科学方法（Scientific Method）**，103–104",
+          "printedPageRefs": [
+            "103–104"
+          ],
+          "derivedPdfPageRefs": [
+            "118–119"
+          ]
+        },
+        {
+          "id": "idx-191-04",
+          "sourceId": "p191-001",
+          "sourceEntry": "Control, 103–104",
+          "sourceTerm": "Control",
+          "level": 1,
+          "parentId": "idx-191-03",
+          "draftLine": 10,
+          "draftEntry": "控制，103–104",
+          "printedPageRefs": [
+            "103–104"
+          ],
+          "derivedPdfPageRefs": [
+            "118–119"
+          ]
+        },
+        {
+          "id": "idx-191-05",
+          "sourceId": "p191-001",
+          "sourceEntry": "Precision in language, 104",
+          "sourceTerm": "Precision in language",
+          "level": 1,
+          "parentId": "idx-191-03",
+          "draftLine": 11,
+          "draftEntry": "语言的精确性，104",
+          "printedPageRefs": [
+            "104"
+          ],
+          "derivedPdfPageRefs": [
+            "119"
+          ]
+        },
+        {
+          "id": "idx-191-06",
+          "sourceId": "p191-001",
+          "sourceEntry": "Publicly verifiable data, 103",
+          "sourceTerm": "Publicly verifiable data",
+          "level": 1,
+          "parentId": "idx-191-03",
+          "draftLine": 12,
+          "draftEntry": "可公开验证的数据，103",
+          "printedPageRefs": [
+            "103"
+          ],
+          "derivedPdfPageRefs": [
+            "118"
+          ]
+        },
+        {
+          "id": "idx-191-07",
+          "sourceId": "p191-001",
+          "sourceEntry": "Slow–Thinking See System 2 Thinking",
+          "sourceTerm": "Slow–Thinking",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 14,
+          "draftEntry": "**慢思考（Slow-Thinking）**：参见“系统二思考”",
+          "printedPageRefs": [],
+          "derivedPdfPageRefs": [],
+          "see": "System 2 Thinking",
+          "seeZh": "系统二思考",
+          "seeTargetId": "idx-191-22"
+        },
+        {
+          "id": "idx-191-08",
+          "sourceId": "p191-001",
+          "sourceEntry": "Statistics, 133–142",
+          "sourceTerm": "Statistics",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 16,
+          "draftEntry": "**统计数据（Statistics）**，133–142",
+          "printedPageRefs": [
+            "133–142"
+          ],
+          "derivedPdfPageRefs": [
+            "148–157"
+          ]
+        },
+        {
+          "id": "idx-191-09",
+          "sourceId": "p191-001",
+          "sourceEntry": "Absolute numbers, 139",
+          "sourceTerm": "Absolute numbers",
+          "level": 1,
+          "parentId": "idx-191-08",
+          "draftLine": 17,
+          "draftEntry": "绝对数量，139",
+          "printedPageRefs": [
+            "139"
+          ],
+          "derivedPdfPageRefs": [
+            "154"
+          ]
+        },
+        {
+          "id": "idx-191-10",
+          "sourceId": "p191-001",
+          "sourceEntry": "Clues for evaluating statistics, 139",
+          "sourceTerm": "Clues for evaluating statistics",
+          "level": 1,
+          "parentId": "idx-191-08",
+          "draftLine": 18,
+          "draftEntry": "评价统计数据的线索，139",
+          "printedPageRefs": [
+            "139"
+          ],
+          "derivedPdfPageRefs": [
+            "154"
+          ]
+        },
+        {
+          "id": "idx-191-11",
+          "sourceId": "p191-001",
+          "sourceEntry": "Concluding one thing, proving another, 137–138",
+          "sourceTerm": "Concluding one thing, proving another",
+          "level": 1,
+          "parentId": "idx-191-08",
+          "draftLine": 19,
+          "draftEntry": "证明一件事，却得出另一种结论，137–138",
+          "printedPageRefs": [
+            "137–138"
+          ],
+          "derivedPdfPageRefs": [
+            "152–153"
+          ]
+        },
+        {
+          "id": "idx-191-12",
+          "sourceId": "p191-001",
+          "sourceEntry": "Confusing averages, 135–137",
+          "sourceTerm": "Confusing averages",
+          "level": 1,
+          "parentId": "idx-191-08",
+          "draftLine": 20,
+          "draftEntry": "混淆不同平均数，135–137",
+          "printedPageRefs": [
+            "135–137"
+          ],
+          "derivedPdfPageRefs": [
+            "150–152"
+          ]
+        },
+        {
+          "id": "idx-191-13",
+          "sourceId": "p191-001",
+          "sourceEntry": "Deceiving by omitting information, 138–139",
+          "sourceTerm": "Deceiving by omitting information",
+          "level": 1,
+          "parentId": "idx-191-08",
+          "draftLine": 21,
+          "draftEntry": "通过遗漏信息误导，138–139",
+          "printedPageRefs": [
+            "138–139"
+          ],
+          "derivedPdfPageRefs": [
+            "153–154"
+          ]
+        },
+        {
+          "id": "idx-191-14",
+          "sourceId": "p191-001",
+          "sourceEntry": "Definition, 134",
+          "sourceTerm": "Definition",
+          "level": 1,
+          "parentId": "idx-191-08",
+          "draftLine": 22,
+          "draftEntry": "定义，134",
+          "printedPageRefs": [
+            "134"
+          ],
+          "derivedPdfPageRefs": [
+            "149"
+          ]
+        },
+        {
+          "id": "idx-191-15",
+          "sourceId": "p191-001",
+          "sourceEntry": "Implications for your writing, 140",
+          "sourceTerm": "Implications for your writing",
+          "level": 1,
+          "parentId": "idx-191-08",
+          "draftLine": 23,
+          "draftEntry": "对写作的启示，140",
+          "printedPageRefs": [
+            "140"
+          ],
+          "derivedPdfPageRefs": [
+            "155"
+          ]
+        },
+        {
+          "id": "idx-191-16",
+          "sourceId": "p191-001",
+          "sourceEntry": "Measurement error, 137",
+          "sourceTerm": "Measurement error",
+          "level": 1,
+          "parentId": "idx-191-08",
+          "draftLine": 24,
+          "draftEntry": "测量误差，137",
+          "printedPageRefs": [
+            "137"
+          ],
+          "derivedPdfPageRefs": [
+            "152"
+          ]
+        },
+        {
+          "id": "idx-191-17",
+          "sourceId": "p191-001",
+          "sourceEntry": "Types of averages, 136",
+          "sourceTerm": "Types of averages",
+          "level": 1,
+          "parentId": "idx-191-08",
+          "draftLine": 25,
+          "draftEntry": "平均数的类型，136",
+          "printedPageRefs": [
+            "136"
+          ],
+          "derivedPdfPageRefs": [
+            "151"
+          ]
+        },
+        {
+          "id": "idx-191-18",
+          "sourceId": "p191-001",
+          "sourceEntry": "Unknowable and biased statistics, 134–135",
+          "sourceTerm": "Unknowable and biased statistics",
+          "level": 1,
+          "parentId": "idx-191-08",
+          "draftLine": 26,
+          "draftEntry": "无法确知与存在偏差的统计数字，134–135",
+          "printedPageRefs": [
+            "134–135"
+          ],
+          "derivedPdfPageRefs": [
+            "149–150"
+          ]
+        },
+        {
+          "id": "idx-191-19",
+          "sourceId": "p191-001",
+          "sourceEntry": "Stereotypes, 164–165",
+          "sourceTerm": "Stereotypes",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 28,
+          "draftEntry": "**刻板印象（Stereotypes）**，164–165",
+          "printedPageRefs": [
+            "164–165"
+          ],
+          "derivedPdfPageRefs": [
+            "179–180"
+          ]
+        },
+        {
+          "id": "idx-191-20",
+          "sourceId": "p191-001",
+          "sourceEntry": "Strong–Sense Critical Thinking See Critical Thinking",
+          "sourceTerm": "Strong–Sense Critical Thinking",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 30,
+          "draftEntry": "**强式批判性思维（Strong-Sense Critical Thinking）**：参见“批判性思维”",
+          "printedPageRefs": [],
+          "derivedPdfPageRefs": [],
+          "see": "Critical Thinking",
+          "seeZh": "批判性思维",
+          "seeTargetId": "idx-188-44"
+        },
+        {
+          "id": "idx-191-21",
+          "sourceId": "p191-001",
+          "sourceEntry": "System 1 thinking, 2–3, 111, 164, 167, 169",
+          "sourceTerm": "System 1 thinking",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 32,
+          "draftEntry": "**系统一思考（System 1 Thinking）**，2–3、111、164、167、169",
+          "printedPageRefs": [
+            "2–3",
+            "111",
+            "164",
+            "167",
+            "169"
+          ],
+          "derivedPdfPageRefs": [
+            "17–18",
+            "126",
+            "179",
+            "182",
+            "184"
+          ]
+        },
+        {
+          "id": "idx-191-22",
+          "sourceId": "p191-001",
+          "sourceEntry": "System 2 Thinking, 148, 164",
+          "sourceTerm": "System 2 Thinking",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 34,
+          "draftEntry": "**系统二思考（System 2 Thinking）**，148、164",
+          "printedPageRefs": [
+            "148",
+            "164"
+          ],
+          "derivedPdfPageRefs": [
+            "163",
+            "179"
+          ]
+        },
+        {
+          "id": "idx-191-23",
+          "sourceId": "p191-001",
+          "sourceEntry": "Testimonials, 94",
+          "sourceTerm": "Testimonials",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 38,
+          "draftEntry": "**证言（Testimonials）**，94",
+          "printedPageRefs": [
+            "94"
+          ],
+          "derivedPdfPageRefs": [
+            "109"
+          ]
+        },
+        {
+          "id": "idx-191-24",
+          "sourceId": "p191-001",
+          "sourceEntry": "Omitted information, 194",
+          "sourceTerm": "Omitted information",
+          "level": 1,
+          "parentId": "idx-191-23",
+          "draftLine": 39,
+          "draftEntry": "遗漏的信息，194",
+          "printedPageRefs": [
+            "194"
+          ],
+          "derivedPdfPageRefs": [
+            "209"
+          ],
+          "referenceWarning": "原书所印页码超出正文1–172页，保留原样；派生页码仅用于检测，不建立链接。"
+        },
+        {
+          "id": "idx-191-25",
+          "sourceId": "p191-001",
+          "sourceEntry": "Personal interest, 94",
+          "sourceTerm": "Personal interest",
+          "level": 1,
+          "parentId": "idx-191-23",
+          "draftLine": 40,
+          "draftEntry": "个人利益，94",
+          "printedPageRefs": [
+            "94"
+          ],
+          "derivedPdfPageRefs": [
+            "109"
+          ]
+        },
+        {
+          "id": "idx-191-26",
+          "sourceId": "p191-001",
+          "sourceEntry": "Selectivity, 94",
+          "sourceTerm": "Selectivity",
+          "level": 1,
+          "parentId": "idx-191-23",
+          "draftLine": 41,
+          "draftEntry": "选择性，94",
+          "printedPageRefs": [
+            "94"
+          ],
+          "derivedPdfPageRefs": [
+            "109"
+          ]
+        },
+        {
+          "id": "idx-191-27",
+          "sourceId": "p191-001",
+          "sourceEntry": "The human factor, 94",
+          "sourceTerm": "The human factor",
+          "level": 1,
+          "parentId": "idx-191-23",
+          "draftLine": 42,
+          "draftEntry": "人的因素，94",
+          "printedPageRefs": [
+            "94"
+          ],
+          "derivedPdfPageRefs": [
+            "109"
+          ]
+        },
+        {
+          "id": "idx-191-28",
+          "sourceId": "p191-001",
+          "sourceEntry": "Three dimensions of Critical thinking, 4–5",
+          "sourceTerm": "Three dimensions of Critical thinking",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 44,
+          "draftEntry": "**批判性思维的三个维度（Three Dimensions of Critical Thinking）**，4–5",
+          "printedPageRefs": [
+            "4–5"
+          ],
+          "derivedPdfPageRefs": [
+            "19–20"
+          ]
+        },
+        {
+          "id": "idx-191-29",
+          "sourceId": "p191-001",
+          "sourceEntry": "Ability, 4–5",
+          "sourceTerm": "Ability",
+          "level": 1,
+          "parentId": "idx-191-28",
+          "draftLine": 45,
+          "draftEntry": "能力，4–5",
+          "printedPageRefs": [
+            "4–5"
+          ],
+          "derivedPdfPageRefs": [
+            "19–20"
+          ]
+        },
+        {
+          "id": "idx-191-30",
+          "sourceId": "p191-001",
+          "sourceEntry": "Awareness, 4–5",
+          "sourceTerm": "Awareness",
+          "level": 1,
+          "parentId": "idx-191-28",
+          "draftLine": 46,
+          "draftEntry": "意识，4–5",
+          "printedPageRefs": [
+            "4–5"
+          ],
+          "derivedPdfPageRefs": [
+            "19–20"
+          ]
+        },
+        {
+          "id": "idx-191-31",
+          "sourceId": "p191-001",
+          "sourceEntry": "Desire, 4–5",
+          "sourceTerm": "Desire",
+          "level": 1,
+          "parentId": "idx-191-28",
+          "draftLine": 47,
+          "draftEntry": "意愿，4–5",
+          "printedPageRefs": [
+            "4–5"
+          ],
+          "derivedPdfPageRefs": [
+            "19–20"
+          ]
+        },
+        {
+          "id": "idx-191-32",
+          "sourceId": "p191-001",
+          "sourceEntry": "Truthiness, 169",
+          "sourceTerm": "Truthiness",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 49,
+          "draftEntry": "**似真而非（Truthiness）**，169",
+          "printedPageRefs": [
+            "169"
+          ],
+          "derivedPdfPageRefs": [
+            "184"
+          ]
+        },
+        {
+          "id": "idx-191-33",
+          "sourceId": "p191-001",
+          "sourceEntry": "Value Assumptions, 55–60",
+          "sourceTerm": "Value Assumptions",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 53,
+          "draftEntry": "**价值观假设（Value Assumptions）**，55–60",
+          "printedPageRefs": [
+            "55–60"
+          ],
+          "derivedPdfPageRefs": [
+            "70–75"
+          ]
+        },
+        {
+          "id": "idx-191-34",
+          "sourceId": "p191-001",
+          "sourceEntry": "Communicator’s background as a clue to value assumptions, 57–58",
+          "sourceTerm": "Communicator’s background as a clue to value assumptions",
+          "level": 1,
+          "parentId": "idx-191-33",
+          "draftLine": 54,
+          "draftEntry": "以表达者的背景为线索，57–58",
+          "printedPageRefs": [
+            "57–58"
+          ],
+          "derivedPdfPageRefs": [
+            "72–73"
+          ]
+        },
+        {
+          "id": "idx-191-35",
+          "sourceId": "p191-001",
+          "sourceEntry": "Consequences as clues to value assumptions, 58–59",
+          "sourceTerm": "Consequences as clues to value assumptions",
+          "level": 1,
+          "parentId": "idx-191-33",
+          "draftLine": 55,
+          "draftEntry": "以后果为线索，58–59",
+          "printedPageRefs": [
+            "58–59"
+          ],
+          "derivedPdfPageRefs": [
+            "73–74"
+          ]
+        },
+        {
+          "id": "idx-191-36",
+          "sourceId": "p191-001",
+          "sourceEntry": "Definition, 56",
+          "sourceTerm": "Definition",
+          "level": 1,
+          "parentId": "idx-191-33",
+          "draftLine": 56,
+          "draftEntry": "定义，56",
+          "printedPageRefs": [
+            "56"
+          ],
+          "derivedPdfPageRefs": [
+            "71"
+          ]
+        },
+        {
+          "id": "idx-191-37",
+          "sourceId": "p191-001",
+          "sourceEntry": "More hints for finding value assumptions, 59",
+          "sourceTerm": "More hints for finding value assumptions",
+          "level": 1,
+          "parentId": "idx-191-33",
+          "draftLine": 57,
+          "draftEntry": "寻找价值观假设的更多线索，59",
+          "printedPageRefs": [
+            "59"
+          ],
+          "derivedPdfPageRefs": [
+            "74"
+          ]
+        },
+        {
+          "id": "idx-191-38",
+          "sourceId": "p191-001",
+          "sourceEntry": "The value of knowing the value priorities of others, 59",
+          "sourceTerm": "The value of knowing the value priorities of others",
+          "level": 1,
+          "parentId": "idx-191-33",
+          "draftLine": 58,
+          "draftEntry": "了解他人价值优先顺序的意义，59",
+          "printedPageRefs": [
+            "59"
+          ],
+          "derivedPdfPageRefs": [
+            "74"
+          ]
+        },
+        {
+          "id": "idx-191-39",
+          "sourceId": "p191-001",
+          "sourceEntry": "Value conflicts, 55–59",
+          "sourceTerm": "Value conflicts",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 60,
+          "draftEntry": "**价值观冲突（Value Conflicts）**，55–59",
+          "printedPageRefs": [
+            "55–59"
+          ],
+          "derivedPdfPageRefs": [
+            "70–74"
+          ]
+        },
+        {
+          "id": "idx-191-40",
+          "sourceId": "p191-001",
+          "sourceEntry": "Value preferences, 56",
+          "sourceTerm": "Value preferences",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 62,
+          "draftEntry": "**价值偏好（Value Preferences）**，56",
+          "printedPageRefs": [
+            "56"
+          ],
+          "derivedPdfPageRefs": [
+            "71"
+          ]
+        },
+        {
+          "id": "idx-191-41",
+          "sourceId": "p191-001",
+          "sourceEntry": "Values, 9–10",
+          "sourceTerm": "Values",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 64,
+          "draftEntry": "**价值观（Values）**，9–10",
+          "printedPageRefs": [
+            "9–10"
+          ],
+          "derivedPdfPageRefs": [
+            "24–25"
+          ]
+        },
+        {
+          "id": "idx-191-42",
+          "sourceId": "p191-001",
+          "sourceEntry": "Primary values of a critical thinker, 10–11",
+          "sourceTerm": "Primary values of a critical thinker",
+          "level": 1,
+          "parentId": "idx-191-41",
+          "draftLine": 65,
+          "draftEntry": "批判性思考者的核心价值观，10–11",
+          "printedPageRefs": [
+            "10–11"
+          ],
+          "derivedPdfPageRefs": [
+            "25–26"
+          ]
+        },
+        {
+          "id": "idx-191-43",
+          "sourceId": "p191-001",
+          "sourceEntry": "Relativism, 60",
+          "sourceTerm": "Relativism",
+          "level": 1,
+          "parentId": "idx-191-41",
+          "draftLine": 66,
+          "draftEntry": "相对主义，60",
+          "printedPageRefs": [
+            "60"
+          ],
+          "derivedPdfPageRefs": [
+            "75"
+          ]
+        },
+        {
+          "id": "idx-191-44",
+          "sourceId": "p191-001",
+          "sourceEntry": "Weak–Sense Critical Thinking See Critical Thinking",
+          "sourceTerm": "Weak–Sense Critical Thinking",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 70,
+          "draftEntry": "**弱式批判性思维（Weak-Sense Critical Thinking）**：参见“批判性思维”",
+          "printedPageRefs": [],
+          "derivedPdfPageRefs": [],
+          "see": "Critical Thinking",
+          "seeZh": "批判性思维",
+          "seeTargetId": "idx-188-44"
+        },
+        {
+          "id": "idx-191-45",
+          "sourceId": "p191-001",
+          "sourceEntry": "Wishful thinking, 169–170",
+          "sourceTerm": "Wishful thinking",
+          "level": 0,
+          "parentId": null,
+          "draftLine": 72,
+          "draftEntry": "**愿望式思考（Wishful Thinking）**，169–170",
+          "printedPageRefs": [
+            "169–170"
+          ],
+          "derivedPdfPageRefs": [
+            "184–185"
+          ]
+        }
+      ]
+    }
+  ]
+}
