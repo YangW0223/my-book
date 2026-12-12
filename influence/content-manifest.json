@@ -2189,10 +2189,10 @@
       "imageReferences": 0,
       "noteReferences": 0,
       "plannedUnits": "按 Preface、Introduction、第 1–9 章共 11 组分批；逐一核对 118 个正文尾注链接/目标；各章回填对应作者尾注，整书保留统一尾注索引，避免漏译和重复发布",
-      "status": "partial_draft",
-      "sourceAuditStatus": "source_blocks_registered_all_118_note_targets_matched",
-      "translatorSelfReviewStatus": "reviewed_accessible_blocks_pending_g1_resolution",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "sourceAuditStatus": "source_rechecked_g1_complete",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "passed",
       "sourcePath": "sources/notes.json",
       "draftPath": "drafts/notes.json",
       "translationPath": "translations/notes.json",
@@ -2200,12 +2200,12 @@
       "todoPath": "todo/notes.md",
       "sourceBlockCount": 188,
       "mappedBlockCount": 188,
-      "translatedBlockCount": 187,
+      "translatedBlockCount": 188,
       "coverage": {
         "expected": 188,
         "mapped": 188,
-        "translated": 187,
-        "partial": 1,
+        "translated": 188,
+        "partial": 0,
         "missing": 0,
         "duplicate": 0,
         "unmapped": 0,
@@ -2216,7 +2216,7 @@
       "draftArchive": {
         "status": "uploaded_private_library",
         "location": "/my-book/influence/drafts/notes.json",
-        "sha256": "2163b0d90d6757edf13cf4c01f474093bdb3b52af7fa7e3bd74a6717459d5f7f"
+        "sha256": "1428b368f17ed5003cacbf9be1c4dc9cd2807734918cca8f7f5115f946981d5d"
       },
       "sourceArchive": {
         "location": "/my-book/influence/sources/notes.json",
@@ -2224,12 +2224,10 @@
       },
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/notes.md",
-        "status": "translator_self_review_accessible_scope_complete_g1_blocked",
-        "sha256": "47d5fe674720465b2f5b364682e3f2658ddc169141d930d355911cebe7d0d02d"
+        "status": "passed",
+        "sha256": "5f5b6d8f4d5a57fb3ffc06b6cda57e5da2194f46fc1b2d245c92422f357b0ba3"
       },
       "pendingItems": [
-        "notes-0087：关于具体自伤方式的引文题材概括表达；保留研究出处与年度汇总统计。",
-        "独立审校待执行。",
         "公开传播许可待核验。"
       ],
       "initialReviewPartial": {
@@ -2247,6 +2245,29 @@
         "noteTargets": 118,
         "independentReviewStatus": "not_started",
         "nextUnit": "index"
+      },
+      "independentReview": {
+        "date": "2026-12-12",
+        "reviewer": "social_g2",
+        "reviewedBlocks": 188,
+        "receivedDraftSha256": "2163b0d90d6757edf13cf4c01f474093bdb3b52af7fa7e3bd74a6717459d5f7f",
+        "recheckedDraftSha256": "1428b368f17ed5003cacbf9be1c4dc9cd2807734918cca8f7f5115f946981d5d",
+        "sourceSha256": "43196def8fddc037c3785c2955c02764788cd212d119b282e9dfc517f0ff93cf",
+        "changedBlocks": 29,
+        "editsByLevel": {
+          "同步": 30
+        },
+        "resolvedIds": [
+          "notes-0087"
+        ],
+        "openIds": [],
+        "proofreadingSha256": "5f5b6d8f4d5a57fb3ffc06b6cda57e5da2194f46fc1b2d245c92422f357b0ba3",
+        "decision": "passed"
+      },
+      "translationArchive": {
+        "status": "verified_private",
+        "location": "/my-book/influence/translations/notes.json",
+        "sha256": "3b71c2877fdd20c494cb2296baf4fa153282469099c0ffacfca0a12bc8ae7e1f"
       }
     },
     {
@@ -2723,13 +2744,13 @@
     "totalSpineEntries": 25,
     "bodyChapters": 9,
     "draftCount": 7,
-    "independentReviewPassedCount": 16,
+    "independentReviewPassedCount": 17,
     "publishedChapterCount": 0,
     "status": "preparing",
-    "partialDraftCount": 2,
-    "translatorSelfReviewCompletedCount": 23,
-    "currentTask": "independent-review:notes",
-    "accessibleScopeReviewCompletedButG1BlockedCount": 2,
+    "partialDraftCount": 1,
+    "translatorSelfReviewCompletedCount": 24,
+    "currentTask": "independent-review:index",
+    "accessibleScopeReviewCompletedButG1BlockedCount": 1,
     "translatorSelfReviewCoverageCount": 25,
     "initialReviewCoverageStatus": "complete_with_open_items",
     "initialReviewCheckpoint": {
@@ -2743,9 +2764,9 @@
       "reconciledAuthorNoteParagraphs": 176,
       "reviewedChapterImageOccurrences": 58
     },
-    "independentReviewCoverageCount": 17,
+    "independentReviewCoverageCount": 18,
     "independentReviewOpenCount": 1,
-    "privateTranslationCount": 16,
-    "pendingMappings": 3
+    "privateTranslationCount": 17,
+    "pendingMappings": 2
   }
 }
