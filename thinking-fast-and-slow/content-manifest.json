@@ -36,7 +36,7 @@
     "chapterCount": 38,
     "partCount": 5,
     "trackedUnits": 55,
-    "draftCount": 29,
+    "draftCount": 30,
     "independentReviewedCount": 0,
     "publishedCount": 0,
     "spineCoverage": 70
@@ -1524,7 +1524,7 @@
         "The Premortem: A Partial Remedy",
         "Speaking of Optimism"
       ],
-      "status": "not_started",
+      "status": "draft",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "number": 24,
@@ -1534,7 +1534,29 @@
         "file": "OEBPS/9781429969352_not01.xhtml",
         "group": "24: The Engine of Capitalism"
       },
-      "footnotes": []
+      "footnotes": [],
+      "sourceBlockCount": 68,
+      "translatedBlockCount": 68,
+      "coverage": {
+        "expected": 68,
+        "translated": 68,
+        "missing": 0,
+        "duplicate": 0,
+        "withoutSource": 0
+      },
+      "sourceArchive": {
+        "location": "/my-book/thinking-fast-and-slow/sources/chapter-24.json",
+        "sha256": "044226d4b29f9a74e4e0497453f311ca89928f9b69523f9120304c19144ebca7",
+        "sizeBytes": 91105
+      },
+      "draftArchive": {
+        "location": "/my-book/thinking-fast-and-slow/drafts/chapter-24.json",
+        "sha256": "b728464ed5359e62d173bb9a4d8e5ae62a1a1cc178c88af20208ebe28a96671e",
+        "sizeBytes": 33770
+      },
+      "storage": "private_library",
+      "sourceAuditNotes": "正文49块、集中尾注19块。保留创业者调查、发明项目411/5、CFO预测11,600项及80%置信区间和67%意外率等数据，完整保留事前验尸分析的流程与5—10分钟时限。历史创业存活率、医学及投资研究结果按原书时间背景呈现，不作当代事实核验或个体建议。原文书目卷期/拼写可能存在疑点，保留原样供复查。",
+      "proofreadingPath": "proofreading/chapter-24.md"
     },
     {
       "id": "part-4",

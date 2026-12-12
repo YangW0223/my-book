@@ -41,7 +41,7 @@
 | 27 | chapter | 第 21 章 · 直觉与公式 | 9781429969352_ch21.xhtml | 4644 | [chapter-21](./todo/chapter-21.md) | 私人草稿已保存，待自检 |
 | 28 | chapter | 第 22 章 · 专家直觉：何时可以信任？ | 9781429969352_ch22.xhtml | 4407 | [chapter-22](./todo/chapter-22.md) | 私人草稿已保存，待自检 |
 | 29 | chapter | 第 23 章 · 外部视角 | 9781429969352_ch23.xhtml | 3851 | [chapter-23](./todo/chapter-23.md) | 私人草稿已保存，待自检 |
-| 30 | chapter | 第 24 章 · 资本主义的引擎 | 9781429969352_ch24.xhtml | 4228 | [chapter-24](./todo/chapter-24.md) | 未开始 |
+| 30 | chapter | 第 24 章 · 资本主义的引擎 | 9781429969352_ch24.xhtml | 4228 | [chapter-24](./todo/chapter-24.md) | 私人草稿已保存，待自检 |
 | 31 | part_divider | 第4部分 · 选择 | 9781429969352_pt04.xhtml | 3 | [part-4](./todo/part-4.md) | 未开始 |
 | 32 | chapter | 第 25 章 · 伯努利的错误 | 9781429969352_ch25.xhtml | 3447 | [chapter-25](./todo/chapter-25.md) | 未开始 |
 | 33 | chapter | 第 26 章 · 前景理论 | 9781429969352_ch26.xhtml | 4102 | [chapter-26](./todo/chapter-26.md) | 未开始 |
@@ -151,3 +151,5 @@
 - 2026-12-12：chapter-22 初稿 60 块已存私人工作区（无独立审校）；源稿 SHA 与路径详见 content-manifest.json。
 
 - 2026-12-12：chapter-23 初稿 63 块已存私人工作区（无独立审校）；源稿 SHA 与路径详见 content-manifest.json。
+
+- 2026-12-12：chapter-24 初稿 68 块已存私人工作区（无独立审校）；源稿 SHA 与路径详见 content-manifest.json。
