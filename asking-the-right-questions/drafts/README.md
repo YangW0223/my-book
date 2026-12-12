@@ -37,6 +37,6 @@
 
 - [chapter-12.json](./chapter-12.json)：PDF170–177页44个英中对应块；完成译者三遍文本自检，独立审校仍未执行。[英文来源](../sources/chapter-12.json) · [待审问题](../issues/chapter-12.md)。
 
-- [chapter-13.json](./chapter-13.json)：PDF 178–187 页，10 个英中页级初译块，包含 Final Words；两张总结图等待正式可视核对，**没有三遍自检或独立审校**。[原文](../sources/chapter-13.json) · [问题](../issues/chapter-13.md)。
+- [chapter-13.json](./chapter-13.json)：PDF178–187页10个英中页级对应块，包含章内Final Words；已完成译者三遍文本自检，两张总结图已目视核对但未复现；**独立审校未开始**。[原文](../sources/chapter-13.json) · [问题](../issues/chapter-13.md)。
 
 - [index.json](./index.json)：原书印刷 173–176 页（PDF 188–191），双栏索引的四页完整中文初译草稿，保留术语、词条层级、See 引用与原书页码；**待全项核对和独立审校**。[来源](../sources/index.json) · [问题](../issues/index.md)。

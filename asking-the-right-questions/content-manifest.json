@@ -374,14 +374,17 @@
       "title": "Speed Bumps Interfering with Your Critical Thinking",
       "titleZhWorking": "妨碍批判性思维的障碍",
       "estimatedEnglishWords": 3952,
-      "chapterSectionAuditStatus": "PDF pages 178-187 English source and Chinese draft paired, two radial diagrams need visual alignment and G2 audit",
-      "translatorSelfReviewStatus": "not_started",
+      "chapterSectionAuditStatus": "10/10 page-level source/draft blocks triple translator text self-check; original 186 speed bump 10-node radial and 187 critical thinker 4-node figures visually inspected; formal graphic reconstruction, paragraph mapping and independent review pending",
+      "translatorSelfReviewStatus": "completed_pending_independent_review",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/chapter-13.json",
       "draftPath": "drafts/chapter-13.json",
       "sourceBlockCount": 10,
       "issueLogPath": "issues/chapter-13.md",
-      "openIssueCount": 12
+      "openIssueCount": 12,
+      "sourceSha256": "2efd03da7f87dae713af5ea1c868d2020c18d9b38c2b0581c4ab0903bf2de395",
+      "draftSha256": "060710a2bf33808e43c7df0c09b6ec4701493e2ff8971157d697d99148503a3c",
+      "selfReviewReportPath": "proofreading/chapter-13.md"
     },
     {
       "id": "index",
@@ -455,5 +458,5 @@
     }
   ],
   "lastPlanningAudit": "2026-12-12: PDF metadata, TOC, bookmarks and section boundary audit completed; full visual QA not yet performed",
-  "lastContentProgressAudit": "2026-12-12: chapter12 44/44 source/draft blocks translator three-pass self-check; cross-page duplicate repaired, 9 issues OPEN, no independent review"
+  "lastContentProgressAudit": "2026-12-12: all 13/13 main chapters passed translator three-pass text self-review; chapter13 10/10 blocks; no independent reviews/published chapters"
 }
