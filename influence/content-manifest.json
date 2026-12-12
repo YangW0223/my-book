@@ -521,15 +521,63 @@
       "imageReferences": 10,
       "noteReferences": 16,
       "plannedUnits": "章首引入；Social Proof；Optimizers（不确定性、多数人、相似性及相关案例分别拆分）；The Big Mistake；Defense；SUMMARY",
-      "status": "not_started",
-      "sourceAuditStatus": "structure_checked_content_audit_pending",
+      "status": "partial_draft",
+      "sourceAuditStatus": "source_blocks_registered_2_of_10_images_viewed",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/chapter-4.json",
       "draftPath": "drafts/chapter-4.json",
       "translationPath": "translations/chapter-4.json",
       "proofreadingPath": "proofreading/chapter-4.md",
-      "todoPath": "todo/chapter-4.md"
+      "todoPath": "todo/chapter-4.md",
+      "sourceBlockCount": 307,
+      "mappedBlockCount": 113,
+      "translatedBlockCount": 113,
+      "coverage": {
+        "expected": 307,
+        "mapped": 113,
+        "translated": 113,
+        "partial": 0,
+        "missing": 194,
+        "duplicate": 0,
+        "unmapped": 0,
+        "bodyText": {
+          "expected": 274,
+          "mapped": 102,
+          "translated": 102,
+          "partial": 0
+        },
+        "authorNotes": {
+          "expected": 23,
+          "mapped": 9,
+          "translated": 9,
+          "uniqueNoteTargets": 16,
+          "translatedNoteTargets": 5
+        },
+        "images": {
+          "expected": 10,
+          "mapped": 2,
+          "translated": 2,
+          "partial": 0
+        }
+      },
+      "draftArchive": {
+        "status": "uploaded_private_library",
+        "location": "/my-book/influence/drafts/chapter-4.json",
+        "sha256": "29ebbd24447c1c03056202957f7ecaf9691b784947ac3dde5a62573553179de5"
+      },
+      "sourceArchive": {
+        "location": "/my-book/influence/sources/chapter-4.json",
+        "sha256": "3670aba15d19565884505782bd94cd3394d9c52c887d9f8d1576f5c522ce330d"
+      },
+      "proofreadingArchive": {
+        "location": "/my-book/influence/proofreading/chapter-4.md",
+        "status": "coverage_record_only"
+      },
+      "pendingItems": [
+        "待继续 T08–T21；正文 chapter-4-103 起，图像03–10，原注段落10–23。",
+        "三遍自检及独立审校未执行。"
+      ]
     },
     {
       "id": "chapter-5",
@@ -869,6 +917,6 @@
     "independentReviewPassedCount": 0,
     "publishedChapterCount": 0,
     "status": "preparing",
-    "partialDraftCount": 2
+    "partialDraftCount": 3
   }
 }

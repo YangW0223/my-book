@@ -1,32 +1,32 @@
 # chapter-4｜社会认同：众人的选择（Social Proof: Truths Are Us）
 
-- 状态：未开始
+- 状态：私人部分初稿 113/307，完成 T00–T07 与前5条原注；T08 起待续
 - 来源：`OEBPS/text/9780062937674_Chapter_4.xhtml#ch4`（spine 第 10 项），SHA-256 `05e73e71490f4fa8d2297f81f8326f4938a14661bcd98683c935e51d614bbc45`。
 - 约词数：23198（不含图中字符）；图像引用：10；正文集中尾注引用：16。
 - 上一项：[chapter-3](./chapter-3.md)；下一项：[chapter-5](./chapter-5.md)。
 - 目标：私人 `sources/chapter-4.json`、`drafts/chapter-4.json`、独审通过后 `translations/chapter-4.json`；审校记录 `proofreading/chapter-4.md`；获授权后才可生成正式阅读页面。
-- 阻塞：公开传播许可未核验；图像及原文逐块内容审计未做。
+- 阻塞：公开传播许可未核验；8幅图待查看，剩余194块待译；三遍语义自检与独立审校未执行。
 
 ## G0 来源与拆分
 
 计划自然单元：章首引入；Social Proof；Optimizers（不确定性、多数人、相似性及相关案例分别拆分）；The Big Mistake；Defense；SUMMARY。实际执行先核对起止并记录每单元精确源块 ID、首末定位和依赖；长单元依自然下级标题及完整案例继续拆分。不要用计划取代实际核对。
 
-- [ ] 取回原件并复算 SHA-256；读根规则、书内 AGENTS.md、计划、术语、TODO。
-- [ ] 核对本篇起止、标题、层级、正文、方框、引文、列表、章末小结和所有实际内容。
-- [ ] 建立稳定源块 ID、XHTML/DOM 定位、资源引用及来源清单，逐单元记录实际边界。
+- [x] 取回原件并复算 SHA-256；读根规则、书内 AGENTS.md、计划、术语、TODO。
+- [x] 核对本篇起止、标题、层级、正文、方框、引文、列表、章末小结和所有实际内容。
+- [x] 建立稳定源块 ID、XHTML/DOM 定位、资源引用及来源清单，逐单元记录实际边界。
 - [ ] 逐一查看 10 个图像引用，核对实际内容、图中文字、图题、署名和与正文的关系；如不能公开复制则私人保存并记录权限。
-- [ ] 核对本篇 16 个集中尾注引用的正文 ID、Notes 目标、返回位置与内容，保持作者原注身份。
+- [x] 核对本篇 16 个集中尾注引用的正文 ID、Notes 目标、返回位置与内容，保持作者原注身份。
 
 ## G1 逐单元翻译与合稿
 
-- [ ] T00 翻译章题、副标题、题记及首个小节前的内容。
-- [ ] T01 `h2` Social Proof
-- [ ] T02 `h3` People Power
-- [ ] T03 `h3` After the Deluge
-- [ ] T04 `h2` Optimizers
-- [ ] T05 `h3` Uncertainty: In Its Throes, Conformity Grows
-- [ ] T06 `h3` A Scientific Summary
-- [ ] T07 `h3` Devictimizing Yourself
+- [x] T00 翻译章题、副标题、题记及首个小节前的内容。
+- [x] T01 `h2` Social Proof
+- [x] T02 `h3` People Power
+- [x] T03 `h3` After the Deluge
+- [x] T04 `h2` Optimizers
+- [x] T05 `h3` Uncertainty: In Its Throes, Conformity Grows
+- [x] T06 `h3` A Scientific Summary
+- [x] T07 `h3` Devictimizing Yourself
 - [ ] T08 `h3` The Many: The More We See, the More There Will Be
 - [ ] T09 `h3` Why Does “The Many” Work So Well?
 - [ ] T10 `h4` VALIDITY
@@ -68,9 +68,35 @@
 
 ## 实际记录
 
-- 应译 / 已译 / 遗漏 / 重复 / 无来源译文：未统计。
-- 源块/图表/尾注核验：未执行。
+- 应译 / 已译或图文处理 / 待译 / 重复 / 无来源译文：307 / 113 / 194 / 0 / 0。仅初稿覆盖核验。
+- 来源结构：274 正文块、10 图像块、23 尾注段落（16 个目标）；正文引用与尾注目标集合相符。已初译正文001–102、图01–02及原注段落01–09（前5条原注）。
 - 译者三遍自检：未执行。
 - 独立审校：无。
 - 技术验证：未执行。
-- 实际完成范围、问题、修订、审校证据和提交：待填写。
+- 实际完成范围：T00–T07；原文 SHA-256 `3670aba15d19565884505782bd94cd3394d9c52c887d9f8d1576f5c522ce330d`，草稿 SHA-256 `29ebbd24447c1c03056202957f7ecaf9691b784947ac3dde5a62573553179de5`。私人来源、草稿及覆盖记录已上传。待续 T08–T21；下一个来源块 chapter-4-103。公开仓库仅提交进度元数据。
+
+## 实际自然单元边界
+
+- T00：chapter-4-001 至 chapter-4-012（含区间内图像块），已初译。
+- T01：chapter-4-013 至 chapter-4-016（含区间内图像块），已初译。
+- T02：chapter-4-017 至 chapter-4-027（含区间内图像块），已初译。
+- T03：chapter-4-028 至 chapter-4-058（含区间内图像块），已初译。
+- T04：chapter-4-059 至 chapter-4-060（含区间内图像块），已初译。
+- T05：chapter-4-061 至 chapter-4-077（含区间内图像块），已初译。
+- T06：chapter-4-078 至 chapter-4-079（含区间内图像块），已初译。
+- T07：chapter-4-080 至 chapter-4-102（含区间内图像块），已初译。
+- T08：chapter-4-103 至 chapter-4-115（含区间内图像块）。
+- T09：chapter-4-116 至 chapter-4-118（含区间内图像块）。
+- T10：chapter-4-119 至 chapter-4-131（含区间内图像块）。
+- T11：chapter-4-132 至 chapter-4-135（含区间内图像块）。
+- T12：chapter-4-136 至 chapter-4-140（含区间内图像块）。
+- T13：chapter-4-141 至 chapter-4-164（含区间内图像块）。
+- T14：chapter-4-165 至 chapter-4-192（含区间内图像块）。
+- T15：chapter-4-193 至 chapter-4-214（含区间内图像块）。
+- T16：chapter-4-215 至 chapter-4-228（含区间内图像块）。
+- T17：chapter-4-229 至 chapter-4-237（含区间内图像块）。
+- T18：chapter-4-238 至 chapter-4-241（含区间内图像块）。
+- T19：chapter-4-242 至 chapter-4-252（含区间内图像块）。
+- T20：chapter-4-253 至 chapter-4-266（含区间内图像块）。
+- T21：chapter-4-267 至 chapter-4-274（含区间内图像块）。
+- 原注：chapter-4-note-block-01 至 23；01–09 已初译。
