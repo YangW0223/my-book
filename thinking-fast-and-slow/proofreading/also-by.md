@@ -1,3 +1,29 @@
+# 作者其他作品 · 修订与独立复核
+
+2026-12-12　|　G2 通过　|　私人审定稿，未发布
+
+修订与自检由 AI 代理 主编 完成，独立复核由 AI 代理 wellbeing 完成。覆盖 7 组，从 `also-by-001` 到 `also-by-007`。修订 2 处译文，另列 0 条译注。
+
+## 核验版本
+
+- 原版 EPUB SHA-256　`42b95962005cffe54197bc782d75ab5c75e58df8a2edbfc26ccbaad86c927bd3`
+- 英文块 `sources/also-by.json`　`d6e4d18092229ad18a358bbcb117d5307a4d8c0b4c601a979d822f0ffc9e5ec0`
+- 初稿 `drafts/also-by.json`　`70a6f27faaba296d665dd3665f41e18b87e73e0cdbbdffa1389fa0175f28a1c8`
+- 修订单 `revisions/also-by.json`　`a3e91f1e57aa497f2896648ee237139b8ab629fba897a76bfa89ffb1b89813ac`
+- 审定稿 `translations/also-by.json`　`237e5e5561329995b2c7a30d6db517085ce543c3b0f158bad2d50557f2fa3051`
+
+## 复核范围
+
+全篇逐块对照，中文通读，复核修订及相邻内容。分篇保留校注和版本差异，审校包中可按编号查阅英文依据、原译、处理结果、定稿和独立结论。
+
+[首轮审读记录](./independent-01/also-by.md) · [篇章进度](../todo/also-by.md)
+
+- also-by-001.1 · P3 · 保留条目标题，改导航 table-of-contents-074 与之统一。 · 已复核
+
+---
+
+## 归档的初稿记录（仅反映当时进度）
+
 # 作者其他著作审校状态记录（初稿阶段）
 
 - 原件 SHA-256：`42b95962005cffe54197bc782d75ab5c75e58df8a2edbfc26ccbaad86c927bd3`。
