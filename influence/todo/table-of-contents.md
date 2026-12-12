@@ -1,11 +1,11 @@
 # table-of-contents｜原书目录（Contents）
 
-- 状态：三遍译者自检完成，待独立审校（私人草稿）
+- 状态：独审通过，已存私人审定稿。
 - 来源：`OEBPS/text/9780062937674_Contents.xhtml`（spine 第 4 项），SHA-256 `05e73e71490f4fa8d2297f81f8326f4938a14661bcd98683c935e51d614bbc45`。
 - 约词数：91（不含图中字符）；图像引用：0；正文集中尾注引用：0。
 - 上一项：[dedication](./dedication.md)；下一项：[preface](./preface.md)。
 - 目标：私人 `sources/table-of-contents.json`、`drafts/table-of-contents.json`、独审通过后 `translations/table-of-contents.json`；审校记录 `proofreading/table-of-contents.md`；获授权后才可生成正式阅读页面。
-- 阻塞：公开传播许可未核验；独立审校尚未执行。
+- 阻塞：公开传播许可待核验。
 
 ## G0 来源与拆分
 
@@ -32,9 +32,9 @@
 
 ### 独立审校
 
-- [ ] 另一审校者/独立代理全篇逐块英中核对，记录身份、覆盖范围、真实哈希及问题依据。
-- [ ] 译者完成重要问题修订，独审者复核受影响内容，记录最终哈希及明确通过结论。
-- [ ] 独审通过才晋级私人 translations/table-of-contents.json，同步 TODO、清单与审校证据。无独审不得晋级。
+- [x] 另一审校者/独立代理全篇逐块英中核对，记录身份、覆盖范围、真实哈希及问题依据。
+- [x] 译者完成重要问题修订，独审者复核受影响内容，记录最终哈希及明确通过结论。
+- [x] 独审通过才晋级私人 translations/table-of-contents.json，同步 TODO、清单与审校证据。无独审不得晋级。
 
 ## G3–G5 发布与验证
 
@@ -70,3 +70,7 @@
 
 - 对照原章首和目录的原文链接，统一五个私人目录与章首的副标题。公开任务表保留既定工作标题。
 - 来源 SHA-256 `1767a4da3271148fee964b938daa032c5a9ded38898225cbc6ae4b1e332f32d4`，回查稿 `7fee34368b6e1370092da649602fab87c43fb1e0917adf31bf107c61fad10064`，详细记录 `3756bb9fcd322f775d73ea31d3b452303dd10152629a31a2f3fdfb2a230dad5a`。已回读核验回查稿和详细记录。
+
+## 2026-12-12 独审结果
+
+逐块对照 23/23，完整处理 23，待核 0。缺失映射、重复及无来源译文均为 0。独审通过，已存私人审定稿。参见[审校人与版本证据](../proofreading/table-of-contents.md)。
