@@ -13,3 +13,10 @@
 | INDEX-07 | 188–191 | 本次以每页一个英文源块和一个中文稿块保存，不能证明逐项完整、版面链接可用或语义无误。 | G2 时重新按条目细分稳定 ID，全文复查两栏、所有页码、专名、关键术语及跨页项。 | OPEN |
 
 问题在本阶段保持 OPEN；不能将初译当作已通过出版级索引检查。
+
+## 2026-12-12 译者自检补充（非独立结论）
+
+- 已查看四页PDF的双栏版面，核查10处See交叉引用、A–W组首词与原书页码；源译阿拉伯数字匹配，惟System 1/System 2翻译为中文数字造成两处差异，见[proofreading/index.md](../proofreading/index.md)。
+- 189页原书确印Final Word（单数），191页确印Omitted information 194，均保留原样，不凭推测更改。原来混入中文词条的译者校验括注已转移到notes。
+- 修正“Rival causes and how you communicate”及“Preponderance of reliable evidence”两项的译法。
+- **七项依旧OPEN**：另一审校者独立复核、可点击索引锚点与逐独立词条ID结构尚未完成。

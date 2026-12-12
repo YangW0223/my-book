@@ -397,14 +397,17 @@
       "title": "Index",
       "titleZhWorking": "索引",
       "estimatedEnglishWords": 764,
-      "chapterSectionAuditStatus": "Index four two-column page text blocks paired; all-entry visual and cross-reference audit pending",
-      "translatorSelfReviewStatus": "not_started",
+      "chapterSectionAuditStatus": "4/4 source/draft page blocks completed three-pass translator text check; all four index pages visually checked and 10 See crossrefs & numerals spot-verified; individual-entry IDs and independent review pending",
+      "translatorSelfReviewStatus": "completed_pending_independent_review",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/index.json",
       "draftPath": "drafts/index.json",
       "sourceBlockCount": 4,
       "issueLogPath": "issues/index.md",
-      "openIssueCount": 7
+      "openIssueCount": 7,
+      "sourceSha256": "81b64ab4cac63ed4a63cc6ec545aa4866c06251d8cd649c8bbb68de479badd67",
+      "draftSha256": "36ec62e182630b2c4c4cd08dbd685b3e7b3ed2414d8828a6044b0199673f29cd",
+      "selfReviewReportPath": "proofreading/index.md"
     }
   ],
   "ignoredPages": [
@@ -458,5 +461,5 @@
     }
   ],
   "lastPlanningAudit": "2026-12-12: PDF metadata, TOC, bookmarks and section boundary audit completed; full visual QA not yet performed",
-  "lastContentProgressAudit": "2026-12-12: all 13/13 main chapters passed translator three-pass text self-review; chapter13 10/10 blocks; no independent reviews/published chapters"
+  "lastContentProgressAudit": "2026-12-12: all 17/17 tracking units (front matter, TOC, preface, chapters1-13, index) drafted & 3-pass translator text checked; zero independent reviewed, zero published; index 4/4 blocks with two original source anomalies preserved"
 }
