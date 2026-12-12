@@ -37,7 +37,7 @@
       "allXhtmlParsed": true,
       "localXhtmlAnchorAndResourceReferences": "checked; no unresolved targets among img/src and a/href",
       "chapterImageReferences": 58,
-      "fullVisualAndSemanticAudit": "independently_reviewed_with_open_items"
+      "fullVisualAndSemanticAudit": "independently_reviewed_with_declared_abridgments"
     }
   },
   "entries": [
@@ -1066,10 +1066,10 @@
       "imageReferences": 10,
       "noteReferences": 16,
       "plannedUnits": "章首引入；Social Proof；Optimizers（不确定性、多数人、相似性及相关案例分别拆分）；The Big Mistake；Defense；SUMMARY",
-      "status": "partial_draft",
-      "sourceAuditStatus": "g1_open_items",
-      "translatorSelfReviewStatus": "reviewed_accessible_blocks_pending_g1_resolution",
-      "independentReviewStatus": "reviewed_with_open_items",
+      "status": "reviewed_abridged",
+      "sourceAuditStatus": "verified_with_declared_abridgments",
+      "translatorSelfReviewStatus": "completed_for_abridged_scope",
+      "independentReviewStatus": "passed_abridged",
       "sourcePath": "sources/chapter-4.json",
       "draftPath": "drafts/chapter-4.json",
       "translationPath": "translations/chapter-4.json",
@@ -1105,7 +1105,9 @@
           "mapped": 10,
           "translated": 10,
           "partial": 0
-        }
+        },
+        "accepted": 307,
+        "abridged": 2
       },
       "draftArchive": {
         "status": "uploaded_private_library",
@@ -1118,12 +1120,10 @@
       },
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/chapter-4.md",
-        "status": "reviewed_with_open_items",
-        "sha256": "2aef5dfc1432963c4ead3d65cb74e5e5cf13f14433d2600a337e0a2d620a6e86"
+        "status": "passed_abridged",
+        "sha256": "61d33873bc67c611f82729d76cc4984469e0641f1082388b737c94aa7bd3f48f"
       },
       "pendingItems": [
-        "chapter-4-178：见独审未决清单。",
-        "chapter-4-180：见独审未决清单。",
         "公开传播许可待核验。"
       ],
       "initialReviewPartial": {
@@ -1206,7 +1206,7 @@
           "resolvedBlocks": []
         }
       },
-      "independentReview": {
+      "unabridgedReview": {
         "date": "2026-12-12",
         "reviewer": "social_g2",
         "reviewedBlocks": 307,
@@ -1242,6 +1242,33 @@
         "openByLevel": {
           "P1": 2
         }
+      },
+      "translationArchive": {
+        "status": "verified_private_abridged",
+        "location": "/my-book/influence/translations/chapter-4.json",
+        "sha256": "c1ee618a7d2449f5114db1a510d90f0acb21d524aca75e618af89e23a4610b47"
+      },
+      "independentReview": {
+        "date": "2026-12-12",
+        "reviewer": "abridged_g2",
+        "priorReviewer": "social_g2",
+        "reviewedBlocks": 307,
+        "receivedDraftSha256": "36b5732935879f45bd455fe9edd4b7871793542b028d569320f9158076da2c25",
+        "recheckedDraftSha256": "36b5732935879f45bd455fe9edd4b7871793542b028d569320f9158076da2c25",
+        "sourceSha256": "43b72bc2f0331ff8a76272a343bf221ddfd0b74279cc6d107bdc733245540313",
+        "changedBlocks": 0,
+        "textChanges": 0,
+        "decision": "passed_abridged",
+        "label": "审校通过（有节略）",
+        "abridgedIds": [
+          "chapter-4-178",
+          "chapter-4-180"
+        ],
+        "openIds": [],
+        "unabridgedApproved": false,
+        "proofreadingSha256": "61d33873bc67c611f82729d76cc4984469e0641f1082388b737c94aa7bd3f48f",
+        "translationSha256": "c1ee618a7d2449f5114db1a510d90f0acb21d524aca75e618af89e23a4610b47",
+        "baselineCommit": "9870c2b47285c0d49a7d768cfde452bbe3c547b9"
       }
     },
     {
@@ -2908,13 +2935,13 @@
     "totalSpineEntries": 25,
     "bodyChapters": 9,
     "draftCount": 0,
-    "independentReviewPassedCount": 24,
+    "independentReviewPassedCount": 25,
     "publishedChapterCount": 0,
     "status": "preparing",
-    "partialDraftCount": 1,
-    "translatorSelfReviewCompletedCount": 24,
-    "currentTask": "chapter-4:unabridged-review",
-    "accessibleScopeReviewCompletedButG1BlockedCount": 1,
+    "partialDraftCount": 0,
+    "translatorSelfReviewCompletedCount": 25,
+    "currentTask": "private-review-complete",
+    "accessibleScopeReviewCompletedButG1BlockedCount": 0,
     "translatorSelfReviewCoverageCount": 25,
     "initialReviewCoverageStatus": "complete_with_open_items",
     "initialReviewCheckpoint": {
@@ -2929,11 +2956,42 @@
       "reviewedChapterImageOccurrences": 58
     },
     "independentReviewCoverageCount": 25,
-    "independentReviewOpenCount": 1,
-    "privateTranslationCount": 24,
-    "pendingMappings": 2,
-    "independentReviewCoverageStatus": "complete_with_open_items",
+    "independentReviewOpenCount": 0,
+    "privateTranslationCount": 25,
+    "pendingMappings": 0,
+    "independentReviewCoverageStatus": "complete_with_declared_abridgments",
     "independentReviewCheckpoint": {
+      "date": "2026-12-12",
+      "verifiedGitBaseline": "9870c2b47285c0d49a7d768cfde452bbe3c547b9",
+      "originalSpineEntries": 25,
+      "reviewedMappings": 5235,
+      "distinctOriginalBlocks": 5059,
+      "completedMappings": 5235,
+      "pendingOriginIds": [],
+      "bodyChaptersPassed": 9,
+      "initialPendingMappingsClosed": 52,
+      "changedTextMappings": 292,
+      "updatedNotesTextMappings": 28,
+      "reconciledNoteParagraphs": 176,
+      "verifiedNoteLinks": 118,
+      "staleNoteCopies": 0,
+      "originalBibliographyParagraphs": 898,
+      "originalBibliographyReferences": 899,
+      "verifiedIndexBlocks": 2042,
+      "reviewedImageOccurrencesInBody": 58,
+      "unabridgedMappings": 5233,
+      "abridgedOriginIds": [
+        "chapter-4-178",
+        "chapter-4-180"
+      ],
+      "bodyChaptersPassedUnabridged": 8,
+      "bodyChaptersPassedAbridged": 1,
+      "initialPendingMappingsAcceptedAsAbridged": 2
+    },
+    "unabridgedPassedCount": 24,
+    "abridgedPassedCount": 1,
+    "abridgedMappings": 2,
+    "unabridgedReviewCheckpoint": {
       "date": "2026-12-12",
       "verifiedGitBaseline": "2c1005d8b47b45bb86e543bdc96f8955f9cb23f9",
       "originalSpineEntries": 25,

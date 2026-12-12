@@ -1,7 +1,7 @@
 # 《影响力》翻译任务索引
 
 - 详细计划：[translation-plan.md](../translation-plan.md)
-- 当前：全书 25 项，独审覆盖 25/25，通过 24/25（正文 8/9），共 5235 块映射，2 块仍待核。公开发布 0/9 章。
+- 当前：全书验收 25/25 项（正文 9/9 章），其中 24 项按全译标准通过，第 4 章审校通过（有节略）。5235 个映射块中，5233 块完整，2 块明示节略。公开发布 0/9 章。
 - 原文可用：私人原件已重新取回；SHA-256、ZIP CRC、OPF 25项spine均已核实。
 - 初审基线见[全书初审记录](../proofreading/99-final-review.md)，当前状态以本表为准。
 - 公开仓库仅存计划及许可范围的元数据，未经许可不上传完整英文原文、源抽取或译文，不发布阅读正文。
@@ -27,7 +27,7 @@
 | 7 | 影响力的杠杆：各行各业的（威力强大的）工具 | [chapter-1](./chapter-1.md) | 独审通过，已存私人审定稿 | [`a0cfb93`](https://github.com/YangW0223/my-book/commit/a0cfb93af2dac8f92393f7e51f70f42f59a64ef5) |
 | 8 | 互惠：给予与回报 | [chapter-2](./chapter-2.md) | 独审通过，已存私人审定稿 | [`d767475`](https://github.com/YangW0223/my-book/commit/d767475837a17dadef4f0664f34e2834519aa961) |
 | 9 | 喜好：友善的窃贼 | [chapter-3](./chapter-3.md) | 独审通过，已存私人审定稿 | [`00bb642`](https://github.com/YangW0223/my-book/commit/00bb642c00c8d8f835a021a0fb26f50e4e8487e3) |
-| 10 | 社会认同：众人眼中的真相 | [chapter-4](./chapter-4.md) | 已独审，2 块未通过，保留草稿 | [`3257fa1`](https://github.com/YangW0223/my-book/commit/3257fa194ed3e7774927654e7f16509a3ff7c371) |
+| 10 | 社会认同：众人眼中的真相 | [chapter-4](./chapter-4.md) | 审校通过（有节略） | [原审 `3257fa1`](https://github.com/YangW0223/my-book/commit/3257fa194ed3e7774927654e7f16509a3ff7c371) · [节略版验收](../proofreading/chapter-4.md) |
 | 11 | 权威：有指向的服从 | [chapter-5](./chapter-5.md) | 独审通过，已存私人审定稿 | [`45e8eb6`](https://github.com/YangW0223/my-book/commit/45e8eb6f36545443610b74e80452b9c043c0ed02) |
 | 12 | 稀缺：稀少之物的法则 | [chapter-6](./chapter-6.md) | 独审通过，已存私人审定稿 | [`8373863`](https://github.com/YangW0223/my-book/commit/8373863d91acccf9b71daf137f255645471df9c3) |
 | 13 | 承诺与一致：思维中的执念 | [chapter-7](./chapter-7.md) | 独审通过，已存私人审定稿 | [`6794351`](https://github.com/YangW0223/my-book/commit/67943519439aede773aad713c4b660300a75ba96) |
@@ -46,7 +46,7 @@
 
 ## 独审结论
 
-独立审校覆盖全书 25 项，通过 24 项，其中正文通过 8/9 章。第 4 章第 178、180 块保留节略，整章仍为草稿。[全书独审报告](../proofreading/99-independent-review.md)
+全书 25 项均已验收。24 项按全译标准通过，第 4 章单独验收为「审校通过（有节略）」。正文 9 章中，8 章按全译标准通过，第 4 章第 178、180 块保留节略。[全书独审报告](../proofreading/99-independent-review.md)
 
 ## 初审历史
 
