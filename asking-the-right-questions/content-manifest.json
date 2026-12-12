@@ -461,5 +461,5 @@
     }
   ],
   "lastPlanningAudit": "2026-12-12: PDF metadata, TOC, bookmarks and section boundary audit completed; full visual QA not yet performed",
-  "lastContentProgressAudit": "2026-12-12: all 17/17 tracking units (front matter, TOC, preface, chapters1-13, index) drafted & 3-pass translator text checked; zero independent reviewed, zero published; index 4/4 blocks with two original source anomalies preserved"
+  "lastContentProgressAudit": "2026-12-12: Full 17/17 units source-to-draft ID structural audit passed; 1010/1010 non-empty translations, 34/34 JSON SHA-256 matched manifest, source PDFs consistent; 0 independently reviewed, 0 published"
 }
