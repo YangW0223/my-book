@@ -69,3 +69,5 @@
 - 2026-12-12：`preface-note-1`、`preface-note-2` 已在序言三遍自检修订；集中尾注对应段落尚未同步，待最终复用已核验稿，保留T01/T02未勾选。新章内稿 SHA-256 `dc83e6e4e4a436fc8e9d91f9a344f390d4719d438c9d206ec1883910fdf6dcf9`。
 
 - 2026-12-12：`introduction-note-1` 已在导言三遍自检修订；集中尾注对应段落尚未同步，待最终复用已核验稿，保留T01/T02未勾选。新章内稿 SHA-256 `8b2fd875d0dbaeb81e08ecb4bb205f7c09f44180513221a502c34af5e788b8b6`。
+
+- 2026-12-12：第1章 `chapter-1-note-block-08`、`chapter-1-note-block-15` 已初审修订；集中尾注按原路径、XPath及原文标记SHA复用最终核验稿，T03保持未勾选。新草稿SHA-256 `506741d282013ad2e6763a44fa754361f84edc4c39fdc3361cbc99f194cb6a7f`。

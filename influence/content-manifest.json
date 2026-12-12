@@ -428,9 +428,9 @@
       "imageReferences": 3,
       "noteReferences": 8,
       "plannedUnits": "章首引入；Click, Run；Simplifying by Betting the Shortcut Odds；The Profiteers；Jujitsu；SUMMARY",
-      "status": "partial_draft",
-      "sourceAuditStatus": "source_blocks_registered_image_small_print_pending",
-      "translatorSelfReviewStatus": "not_started",
+      "status": "draft",
+      "sourceAuditStatus": "source_rechecked_g1_complete",
+      "translatorSelfReviewStatus": "completed_pending_independent_review",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/chapter-1.json",
       "draftPath": "drafts/chapter-1.json",
@@ -438,13 +438,13 @@
       "proofreadingPath": "proofreading/chapter-1.md",
       "todoPath": "todo/chapter-1.md",
       "sourceBlockCount": 116,
-      "translatedBlockCount": 115,
+      "translatedBlockCount": 116,
       "mappedBlockCount": 116,
       "coverage": {
         "expected": 116,
         "mapped": 116,
-        "translated": 115,
-        "partial": 1,
+        "translated": 116,
+        "partial": 0,
         "missing": 0,
         "duplicate": 0,
         "unmapped": 0,
@@ -460,25 +460,63 @@
         "images": {
           "expected": 3,
           "mapped": 3,
-          "partial": 1
+          "partial": 0,
+          "translated": 3
         }
       },
       "draftArchive": {
         "status": "uploaded_private_library",
         "location": "/my-book/influence/drafts/chapter-1.json",
-        "sha256": "84a2f2f87371298d0d0c1064b5a37c709483e878eaf1f93a4e73783a5ad3fa04"
+        "sha256": "506741d282013ad2e6763a44fa754361f84edc4c39fdc3361cbc99f194cb6a7f"
       },
       "sourceArchive": {
         "location": "/my-book/influence/sources/chapter-1.json",
-        "sha256": "437a2ec2279400687c5ac59878074fd376739bef4661b047698a518d96b88597"
+        "sha256": "771d8651d41c0077acee48e2ddfa5558be3a47a74dccb473f3e2a0bfc1b1f7c9"
       },
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/chapter-1.md",
-        "status": "coverage_record_only"
+        "status": "translator_self_review_completed",
+        "sha256": "9c43b5557015a13f80fd84c86ee9e59dcf4c347fbea9d045eb8676d241950bd0"
       },
       "pendingItems": [
-        "chapter-1-image-01: 图1.1底部一行细小文字待可靠辨认；G1 未完全通过。",
-        "三遍自检及独立审校均未执行。"
+        "原注5中的转述指代含混，保持原书引语边界，待独立审校确认。",
+        "集中尾注复用与目录工作译名待跨篇统一。",
+        "独立审校尚未执行，公开传播许可未核验。"
+      ],
+      "initialReview": {
+        "date": "2026-12-12",
+        "reviewedBlocks": 116,
+        "passes": [
+          "source_comparison",
+          "chinese_readthrough",
+          "final_source_recheck"
+        ],
+        "correctedBlocks": 15,
+        "severityByCorrectedBlock": {
+          "P1": 8,
+          "P2": 7
+        },
+        "previousDraftSha256": "84a2f2f87371298d0d0c1064b5a37c709483e878eaf1f93a4e73783a5ad3fa04",
+        "previousSourceSha256": "437a2ec2279400687c5ac59878074fd376739bef4661b047698a518d96b88597",
+        "previousDraftArchive": "/my-book/influence/review-history/2026-12-12-initial/chapter-1.json",
+        "previousSourceArchive": "/my-book/influence/review-history/2026-12-12-initial/source-chapter-1.json",
+        "readbackSha256": "506741d282013ad2e6763a44fa754361f84edc4c39fdc3361cbc99f194cb6a7f",
+        "sourceReadbackSha256": "771d8651d41c0077acee48e2ddfa5558be3a47a74dccb473f3e2a0bfc1b1f7c9",
+        "proofreadingReadbackSha256": "9c43b5557015a13f80fd84c86ee9e59dcf4c347fbea9d045eb8676d241950bd0",
+        "g1": "complete",
+        "independentReviewStatus": "not_started",
+        "publicRelease": "blocked_permission_unverified",
+        "evidence": {
+          "originalXhtmlBlocks": 113,
+          "imageBlocks": 3,
+          "originalMarkupHashesMatched": 116,
+          "authorNoteTargets": 8,
+          "figure11": "Original image bottom crop and grayscale contrast adjustment allowed manual reading of craftsmanship and designer attribution; image bytes unchanged."
+        }
+      },
+      "pendingCrossUnitChecks": [
+        "chapter-1-note-block-08、chapter-1-note-block-15 集中尾注待复用最终核验稿。",
+        "目录与本章工作译名待跨篇统一。"
       ]
     },
     {
@@ -1211,7 +1249,8 @@
         "notes-0087、0128、0156、0170、0171继承各章原注草稿概括表达，未作完整逐句验收。",
         "三遍自检及独立审校未执行。",
         "集中尾注复用待同步：preface-note-1、preface-note-2 已在序言自检修订，notes最终验收须按源路径/XPath/原文哈希复用最终核验稿；此项不计新增未译块。",
-        "集中尾注复用待同步：introduction-note-1 已在导言自检修订，notes最终验收须按源路径/XPath/原文哈希复用最终核验稿；此项不计新增未译块。"
+        "集中尾注复用待同步：introduction-note-1 已在导言自检修订，notes最终验收须按源路径/XPath/原文哈希复用最终核验稿；此项不计新增未译块。",
+        "集中尾注复用待同步：chapter-1-note-block-08、chapter-1-note-block-15 已于第1章初审修订；按原路径/XPath/原始标记哈希复用最终核验稿，不重复计为新增漏译。"
       ]
     },
     {
@@ -1575,12 +1614,12 @@
   "progress": {
     "totalSpineEntries": 25,
     "bodyChapters": 9,
-    "draftCount": 17,
+    "draftCount": 18,
     "independentReviewPassedCount": 0,
     "publishedChapterCount": 0,
     "status": "preparing",
-    "partialDraftCount": 8,
-    "translatorSelfReviewCompletedCount": 6,
-    "currentTask": "chapter-1"
+    "partialDraftCount": 7,
+    "translatorSelfReviewCompletedCount": 7,
+    "currentTask": "chapter-2"
   }
 }
