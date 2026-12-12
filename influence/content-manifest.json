@@ -970,7 +970,7 @@
       "plannedUnits": "章首引入；The Power of Authority Pressure；The Allures and Dangers of Blind Obedience；Connotation, Not Content（头衔、服装、外在标志）；The Credible Authority（专业性、可信度）；Defense；SUMMARY",
       "status": "partial_draft",
       "sourceAuditStatus": "source_blocks_registered_all_5_images_viewed",
-      "translatorSelfReviewStatus": "not_started",
+      "translatorSelfReviewStatus": "reviewed_accessible_blocks_pending_g1_resolution",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/chapter-5.json",
       "draftPath": "drafts/chapter-5.json",
@@ -979,20 +979,20 @@
       "todoPath": "todo/chapter-5.md",
       "sourceBlockCount": 172,
       "mappedBlockCount": 172,
-      "translatedBlockCount": 158,
+      "translatedBlockCount": 161,
       "coverage": {
         "expected": 172,
         "mapped": 172,
-        "translated": 158,
-        "partial": 14,
+        "translated": 161,
+        "partial": 11,
         "missing": 0,
         "duplicate": 0,
         "unmapped": 0,
         "bodyText": {
           "expected": 156,
           "mapped": 156,
-          "translated": 144,
-          "partial": 12
+          "translated": 146,
+          "partial": 10
         },
         "authorNotes": {
           "expected": 11,
@@ -1005,14 +1005,14 @@
         "images": {
           "expected": 5,
           "mapped": 5,
-          "translated": 3,
-          "partial": 2
+          "translated": 4,
+          "partial": 1
         }
       },
       "draftArchive": {
         "status": "uploaded_private_library",
         "location": "/my-book/influence/drafts/chapter-5.json",
-        "sha256": "96f85cf621d9995421ceda2c831456f9135c1fa6b703f1ab294bfcd67e0c2130"
+        "sha256": "1abed193ce8c5baf0b6a874be03f715b367961b76d52f0cb861ebffed2aef137"
       },
       "sourceArchive": {
         "location": "/my-book/influence/sources/chapter-5.json",
@@ -1020,13 +1020,73 @@
       },
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/chapter-5.md",
-        "status": "coverage_record_only"
+        "status": "translator_self_review_accessible_scope_complete_g1_blocked",
+        "sha256": "1117a3bb4f00196663b7faeb871bfd6ba446cf1c69e1013491ece0a3c1027170"
       },
       "pendingItems": [
-        "正文018、021、027、032、033、036、068、075、083–085、141：涉及危险行为、欺骗性操作或案例的具体细节采用概括表达；未作为完整逐句翻译验收。",
-        "图5.4广告小字、图5.5模糊对白待核。",
-        "三遍自检及独立审校未执行。"
-      ]
+        "chapter-5-018：戏剧化情境中的具体伤害过程与逐级危险细节采用非操作性概括；下一节完整保留没有真实电击、实验目的和统计结果。",
+        "chapter-5-027：不详述被试自伤细节。",
+        "chapter-5-032：抗议事件中的具体危险位置与伤害经过采用非操作性概括。",
+        "chapter-5-036：宗教故事中具体伤害方式采用概括表述，保留作者对服从的解释。",
+        "chapter-5-068：保留实验药物、处方错误、最高剂量的相对关系及结果；不列具体危险给药剂量。",
+        "chapter-5-075：安全测试案例的具体绕过身份核验、获取设备和数据的操作过程采用防御性概括。",
+        "chapter-5-083：冒充稽核员骗局的详细装束规格略为概括。",
+        "chapter-5-084：诈骗话术及诱导交付存款的具体操作采用概括，保留权威误导机制。",
+        "chapter-5-085：诈骗同伙协作及骗取资金的具体过程采用概括。",
+        "chapter-5-image-04：广告主要引文、活动截止日期、参与资格、联系方式及规则网址已补齐。底条《华尔街日报》引文日期及后续极小字符仍无法可靠辨认。",
+        "chapter-5-141：保留作者的餐饮案例及价格较低的替代菜品所产生的可信度机制；表演细节与逐句说辞以概括方式呈现。",
+        "独立审校待执行。",
+        "公开传播许可待核验。"
+      ],
+      "initialReviewPartial": {
+        "date": "2026-12-12",
+        "status": "all_accessible_blocks_self_reviewed_g1_blocked",
+        "passes": [
+          "source_comparison",
+          "chinese_readthrough",
+          "final_source_recheck"
+        ],
+        "reviewedBlockCount": 172,
+        "fullySelfReviewedBlockCount": 161,
+        "correctedBlocks": 132,
+        "closedEarlierPendingBlocks": [
+          "chapter-5-021",
+          "chapter-5-033",
+          "chapter-5-image-05"
+        ],
+        "remainingG1": [
+          "chapter-5-018",
+          "chapter-5-027",
+          "chapter-5-032",
+          "chapter-5-036",
+          "chapter-5-068",
+          "chapter-5-075",
+          "chapter-5-083",
+          "chapter-5-084",
+          "chapter-5-085",
+          "chapter-5-image-04",
+          "chapter-5-141"
+        ],
+        "completedUnits": [
+          "T03",
+          "T06",
+          "T07",
+          "T09",
+          "T10",
+          "T11",
+          "T13",
+          "notes"
+        ],
+        "sourceSha256": "2b637948179cad55b4a9ddf3551935db2e833ca41d167e702c361a0f839b76f7",
+        "previousDraftSha256": "96f85cf621d9995421ceda2c831456f9135c1fa6b703f1ab294bfcd67e0c2130",
+        "readbackSha256": "1abed193ce8c5baf0b6a874be03f715b367961b76d52f0cb861ebffed2aef137",
+        "proofreadingReadbackSha256": "1117a3bb4f00196663b7faeb871bfd6ba446cf1c69e1013491ece0a3c1027170",
+        "verifiedOriginalMarkupHashes": 172,
+        "visuallyReviewedImages": 5,
+        "verifiedNoteTargets": 7,
+        "independentReviewStatus": "not_started",
+        "nextUnit": "chapter-6"
+      }
     },
     {
       "id": "chapter-6",
@@ -1848,7 +1908,7 @@
     "status": "preparing",
     "partialDraftCount": 7,
     "translatorSelfReviewCompletedCount": 8,
-    "currentTask": "chapter-5",
-    "accessibleScopeReviewCompletedButG1BlockedCount": 2
+    "currentTask": "chapter-6",
+    "accessibleScopeReviewCompletedButG1BlockedCount": 3
   }
 }
