@@ -1,0 +1,28 @@
+{
+  "format": "EPUB",
+  "title": "Never Split the Difference: Negotiating As If Your Life Depended On It",
+  "authors": [
+    "Chris Voss",
+    "Tahl Raz"
+  ],
+  "publisher": "HarperCollins",
+  "publicationYear": 2016,
+  "edition": "2016年英文版（OPF date 2016-05-17；未另行核实印次）",
+  "language": "en",
+  "identifier": "B014DUR7L2",
+  "filename": "Never-Split-the-Difference-2016-English.epub",
+  "originalUploadedFilename": "Never Split the Difference Negotiating As If Your Life Depended On It (Chris Voss, Tahl Raz) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+  "sha256": "84a69519add24bc910a7489056353244fc379218a386a93a1296cdc27cf74871",
+  "sizeBytes": 506787,
+  "epubPackage": "content.opf",
+  "navigation": "toc.ncx",
+  "manifestCount": 30,
+  "spineCount": 24,
+  "zipIntegrity": "passed",
+  "archive": {
+    "status": "uploaded_private_library",
+    "location": "/my-book/never-split-the-difference/original/Never-Split-the-Difference-2016-English.epub"
+  },
+  "repositoryBinaryStatus": "not_uploaded_public_repository",
+  "publicDistributionPermission": "not_verified"
+}

@@ -72,6 +72,18 @@
       "status": "preparing",
       "statusLabel": "待译 · 2021 年增订版",
       "accent": "sage"
+    },
+    {
+      "id": "never-split-the-difference",
+      "title": "绝不妥协",
+      "originalTitle": "Never Split the Difference: Negotiating As If Your Life Depended On It",
+      "author": "Chris Voss · Tahl Raz",
+      "description": "通过倾听、战术性共情、校准式提问和谈判筹码，理解谈判与协议执行。",
+      "directory": "never-split-the-difference",
+      "kind": "book",
+      "status": "preparing",
+      "statusLabel": "待译 · 0/10 章",
+      "accent": "blue"
     }
   ]
 }

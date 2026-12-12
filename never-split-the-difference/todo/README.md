@@ -1,0 +1,42 @@
+# 本书翻译 TODO
+
+- [详细翻译计划](../translation-plan.md)；[原文归档](../original/README.md)；[统一术语](../glossary.md)。
+- 正文 0/10，初稿0，独审0，正式发布0。当前尚未开工。
+- 下一项：验证原件、处理 front-matter，再按原序推进。
+- 原件已保存私人 Library；公开传播许可未核验，阻塞公开全文及未经许可图像/译文发布，不阻塞私人翻译准备。
+
+| 顺序 | 篇章 | TODO | 状态 | 已核验提交 |
+|---|---|---|---|---|
+| 1 | 封面与扉页 | [front-matter](front-matter.md) | 未开始 | — |
+| 2 | 献词 | [dedication](dedication.md) | 未开始 | — |
+| 3 | 目录与电子书导航 | [table-of-contents](table-of-contents.md) | 未开始 | — |
+| 4 | 谈判的新规则 | [chapter-1](chapter-1.md) | 未开始 | — |
+| 5 | 镜像回应 | [chapter-2](chapter-2.md) | 未开始 | — |
+| 6 | 不必感同身受，识别并说出情绪 | [chapter-3](chapter-3.md) | 未开始 | — |
+| 7 | 警惕“是”，掌握“不” | [chapter-4](chapter-4.md) | 未开始 | — |
+| 8 | 说出改变谈判的两个词 | [chapter-5](chapter-5.md) | 未开始 | — |
+| 9 | 改变对方对现实的认知 | [chapter-6](chapter-6.md) | 未开始 | — |
+| 10 | 营造掌控感 | [chapter-7](chapter-7.md) | 未开始 | — |
+| 11 | 确保协议得到执行 | [chapter-8](chapter-8.md) | 未开始 | — |
+| 12 | 有力地讨价还价 | [chapter-9](chapter-9.md) | 未开始 | — |
+| 13 | 寻找黑天鹅 | [chapter-10](chapter-10.md) | 未开始 | — |
+| 14 | 致谢 | [acknowledgments](acknowledgments.md) | 未开始 | — |
+| 15 | 制作一页纸谈判准备表 | [appendix](appendix.md) | 未开始 | — |
+| 16 | 原书尾注 | [notes](notes.md) | 未开始 | — |
+| 17 | 索引 | [index](index.md) | 未开始 | — |
+| 18 | 关于作者 | [about-the-authors](about-the-authors.md) | 未开始 | — |
+| 19 | 出版方推广页 | [publisher-ad](publisher-ad.md) | 未开始 | — |
+| 20 | 制作人员 | [credits](credits.md) | 未开始 | — |
+| 21 | 版权信息 | [copyright](copyright.md) | 未开始 | — |
+| 22 | 关于出版社 | [about-the-publisher](about-the-publisher.md) | 未开始 | — |
+
+## 初始化
+
+- [x] 实际打开原件，核对 ZIP、OPF、spine、NCX、SHA-256 和原书结构。
+- [x] 完整原件保存私人 Library。
+- [x] 制定工作计划、来源映射、术语初稿与逐篇任务。
+- [ ] 核实公开传播许可（未核验）。
+- [ ] 逐章完整原文块及资源引用审计（尚未开始）。
+- [ ] 独审、发布与站点技术检查（尚未开始）。
+
+2026-12-12：初始化；实际提交 SHA 需远端核验后补记。

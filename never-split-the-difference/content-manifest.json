@@ -1,0 +1,700 @@
+{
+  "version": 1,
+  "bookId": "never-split-the-difference",
+  "source": {
+    "format": "EPUB",
+    "title": "Never Split the Difference: Negotiating As If Your Life Depended On It",
+    "authors": [
+      "Chris Voss",
+      "Tahl Raz"
+    ],
+    "publisher": "HarperCollins",
+    "publicationYear": 2016,
+    "edition": "2016年英文版（OPF date 2016-05-17；未另行核实印次）",
+    "language": "en",
+    "identifier": "B014DUR7L2",
+    "filename": "Never-Split-the-Difference-2016-English.epub",
+    "originalUploadedFilename": "Never Split the Difference Negotiating As If Your Life Depended On It (Chris Voss, Tahl Raz) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+    "sha256": "84a69519add24bc910a7489056353244fc379218a386a93a1296cdc27cf74871",
+    "sizeBytes": 506787,
+    "epubPackage": "content.opf",
+    "navigation": "toc.ncx",
+    "manifestCount": 30,
+    "spineCount": 24,
+    "zipIntegrity": "passed",
+    "archive": {
+      "status": "uploaded_private_library",
+      "location": "/my-book/never-split-the-difference/original/Never-Split-the-Difference-2016-English.epub"
+    },
+    "repositoryBinaryStatus": "not_uploaded_public_repository",
+    "publicDistributionPermission": "not_verified"
+  },
+  "entries": [
+    {
+      "id": "front-matter",
+      "kind": "front_matter",
+      "title": "Cover and title page",
+      "titleZhWorking": "封面与扉页",
+      "status": "not_started",
+      "epubResources": [
+        "titlepage.xhtml",
+        "text/part0000.html"
+      ],
+      "estimatedEnglishWords": 0,
+      "workUnits": [
+        "封面",
+        "扉页图像"
+      ],
+      "risk": "图像内文字需在原件中核对；仅在许可范围内复用图片",
+      "imageRefs": [
+        "images/00002.jpeg",
+        "images/00001.jpeg"
+      ],
+      "sourcePath": "sources/front-matter.json",
+      "draftPath": "drafts/front-matter.json",
+      "translationPath": "translations/front-matter.json",
+      "proofreadingPath": "proofreading/front-matter.md",
+      "todoPath": "todo/front-matter.md",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started"
+    },
+    {
+      "id": "dedication",
+      "kind": "front_matter",
+      "title": "Dedication",
+      "titleZhWorking": "献词",
+      "status": "not_started",
+      "epubResources": [
+        "text/part0001.html"
+      ],
+      "estimatedEnglishWords": 21,
+      "workUnits": [
+        "献词"
+      ],
+      "risk": "保留称谓与致意对象",
+      "sourcePath": "sources/dedication.json",
+      "draftPath": "drafts/dedication.json",
+      "translationPath": "translations/dedication.json",
+      "proofreadingPath": "proofreading/dedication.md",
+      "todoPath": "todo/dedication.md",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started"
+    },
+    {
+      "id": "table-of-contents",
+      "kind": "table_of_contents",
+      "title": "Contents and Guide",
+      "titleZhWorking": "目录与电子书导航",
+      "status": "not_started",
+      "epubResources": [
+        "text/part0002_split_000.html",
+        "text/part0002_split_001.html"
+      ],
+      "estimatedEnglishWords": 438,
+      "workUnits": [
+        "原目录",
+        "电子书Guide"
+      ],
+      "risk": "区分原书目录与电子阅读器导航；不得伪造页码",
+      "sourcePath": "sources/table-of-contents.json",
+      "draftPath": "drafts/table-of-contents.json",
+      "translationPath": "translations/table-of-contents.json",
+      "proofreadingPath": "proofreading/table-of-contents.md",
+      "todoPath": "todo/table-of-contents.md",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started"
+    },
+    {
+      "id": "chapter-1",
+      "kind": "chapter",
+      "title": "THE NEW RULES",
+      "titleZhWorking": "谈判的新规则",
+      "status": "not_started",
+      "epubResources": [
+        "text/part0003.html"
+      ],
+      "estimatedEnglishWords": 6487,
+      "workUnits": [
+        "开篇故事",
+        "最聪明的笨人",
+        "旧式谈判",
+        "情感与理智",
+        "FBI的情绪研究",
+        "生活即谈判",
+        "本书说明"
+      ],
+      "risk": "谈判新旧方法的区别；认知与情绪；FBI方法转变；日常谈判；全书说明",
+      "chapterNumber": 1,
+      "headingAnchor": "_idParaDest-4",
+      "supElementCount": 4,
+      "notesGroupPresent": false,
+      "notesResource": null,
+      "bodyImageCount": 0,
+      "publicationTarget": "chapter-1.html",
+      "sourcePath": "sources/chapter-1.json",
+      "draftPath": "drafts/chapter-1.json",
+      "translationPath": "translations/chapter-1.json",
+      "proofreadingPath": "proofreading/chapter-1.md",
+      "todoPath": "todo/chapter-1.md",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started"
+    },
+    {
+      "id": "chapter-2",
+      "kind": "chapter",
+      "title": "BE A MIRROR",
+      "titleZhWorking": "镜像回应",
+      "status": "not_started",
+      "epubResources": [
+        "text/part0004.html"
+      ],
+      "estimatedEnglishWords": 8352,
+      "workUnits": [
+        "开篇",
+        "假设与假说",
+        "平复情绪",
+        "放慢节奏",
+        "声音",
+        "镜像回应",
+        "不对抗的交涉",
+        "要点总结"
+      ],
+      "risk": "区分假设与待验证假说；语速、声音与复述；避免对抗",
+      "chapterNumber": 2,
+      "headingAnchor": "_idParaDest-6",
+      "supElementCount": 1,
+      "notesGroupPresent": true,
+      "notesResource": "text/part0015.html",
+      "bodyImageCount": 0,
+      "publicationTarget": "chapter-2.html",
+      "sourcePath": "sources/chapter-2.json",
+      "draftPath": "drafts/chapter-2.json",
+      "translationPath": "translations/chapter-2.json",
+      "proofreadingPath": "proofreading/chapter-2.md",
+      "todoPath": "todo/chapter-2.md",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started"
+    },
+    {
+      "id": "chapter-3",
+      "kind": "chapter",
+      "title": "DON’T FEEL THEIR PAIN, LABEL IT",
+      "titleZhWorking": "不必感同身受，识别并说出情绪",
+      "status": "not_started",
+      "epubResources": [
+        "text/part0005.html"
+      ],
+      "estimatedEnglishWords": 7656,
+      "workUnits": [
+        "开篇",
+        "战术性共情",
+        "情绪标记",
+        "化解负面、强化正面",
+        "先清除障碍",
+        "指责预演",
+        "航班案例",
+        "要点总结"
+      ],
+      "risk": "战术性共情、情绪标记、指责预演；避免把推测变成事实",
+      "chapterNumber": 3,
+      "headingAnchor": "_idParaDest-8",
+      "supElementCount": 2,
+      "notesGroupPresent": true,
+      "notesResource": "text/part0015.html",
+      "bodyImageCount": 0,
+      "publicationTarget": "chapter-3.html",
+      "sourcePath": "sources/chapter-3.json",
+      "draftPath": "drafts/chapter-3.json",
+      "translationPath": "translations/chapter-3.json",
+      "proofreadingPath": "proofreading/chapter-3.md",
+      "todoPath": "todo/chapter-3.md",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started"
+    },
+    {
+      "id": "chapter-4",
+      "kind": "chapter",
+      "title": "BEWARE “YES”—MASTER “NO”",
+      "titleZhWorking": "警惕“是”，掌握“不”",
+      "status": "not_started",
+      "epubResources": [
+        "text/part0006.html"
+      ],
+      "estimatedEnglishWords": 6484,
+      "workUnits": [
+        "开篇",
+        "从不开始谈判",
+        "在对方的世界里说服",
+        "不的保护作用",
+        "邮件技巧",
+        "要点总结"
+      ],
+      "risk": "区分同意、敷衍和承诺；邮件示例、对话语气与否定范围",
+      "chapterNumber": 4,
+      "headingAnchor": "_idParaDest-10",
+      "supElementCount": 1,
+      "notesGroupPresent": true,
+      "notesResource": "text/part0015.html",
+      "bodyImageCount": 0,
+      "publicationTarget": "chapter-4.html",
+      "sourcePath": "sources/chapter-4.json",
+      "draftPath": "drafts/chapter-4.json",
+      "translationPath": "translations/chapter-4.json",
+      "proofreadingPath": "proofreading/chapter-4.md",
+      "todoPath": "todo/chapter-4.md",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started"
+    },
+    {
+      "id": "chapter-5",
+      "kind": "chapter",
+      "title": "TRIGGER THE TWO WORDS THAT IMMEDIATELY TRANSFORM ANY NEGOTIATION",
+      "titleZhWorking": "说出改变谈判的两个词",
+      "status": "not_started",
+      "epubResources": [
+        "text/part0007.html"
+      ],
+      "estimatedEnglishWords": 4879,
+      "workUnits": [
+        "开篇",
+        "促成领悟",
+        "用总结引出没错",
+        "区别没错与你说得对",
+        "销售案例",
+        "职业案例",
+        "要点总结"
+      ],
+      "risk": "严分 That's right 与 You're right；总结复述与情绪识别",
+      "chapterNumber": 5,
+      "headingAnchor": "_idParaDest-12",
+      "supElementCount": 0,
+      "notesGroupPresent": false,
+      "notesResource": null,
+      "bodyImageCount": 0,
+      "publicationTarget": "chapter-5.html",
+      "sourcePath": "sources/chapter-5.json",
+      "draftPath": "drafts/chapter-5.json",
+      "translationPath": "translations/chapter-5.json",
+      "proofreadingPath": "proofreading/chapter-5.md",
+      "todoPath": "todo/chapter-5.md",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started"
+    },
+    {
+      "id": "chapter-6",
+      "kind": "chapter",
+      "title": "BEND THEIR REALITY",
+      "titleZhWorking": "改变对方对现实的认知",
+      "status": "not_started",
+      "epubResources": [
+        "text/part0008.html"
+      ],
+      "estimatedEnglishWords": 8465,
+      "workUnits": [
+        "开篇",
+        "不盲目妥协",
+        "期限",
+        "公平的相对性",
+        "公平一词的使用",
+        "价值背后的情绪动机",
+        "改变认知",
+        "薪资谈判",
+        "要点总结"
+      ],
+      "risk": "公平感、期限、损失厌恶、薪资谈判；保留比较条件与数字",
+      "chapterNumber": 6,
+      "headingAnchor": "_idParaDest-14",
+      "supElementCount": 4,
+      "notesGroupPresent": true,
+      "notesResource": "text/part0015.html",
+      "bodyImageCount": 0,
+      "publicationTarget": "chapter-6.html",
+      "sourcePath": "sources/chapter-6.json",
+      "draftPath": "drafts/chapter-6.json",
+      "translationPath": "translations/chapter-6.json",
+      "proofreadingPath": "proofreading/chapter-6.md",
+      "todoPath": "todo/chapter-6.md",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started"
+    },
+    {
+      "id": "chapter-7",
+      "kind": "chapter",
+      "title": "CREATE THE ILLUSION OF CONTROL",
+      "titleZhWorking": "营造掌控感",
+      "status": "not_started",
+      "epubResources": [
+        "text/part0009.html"
+      ],
+      "estimatedEnglishWords": 6552,
+      "workUnits": [
+        "开篇",
+        "避免在冲突中交涉",
+        "对方团队",
+        "避免摊牌",
+        "暂缓质疑",
+        "校准式提问",
+        "收款反例",
+        "要点总结"
+      ],
+      "risk": "校准式提问、利益相关者、开放式问题；保留问句语用",
+      "chapterNumber": 7,
+      "headingAnchor": "_idParaDest-16",
+      "supElementCount": 2,
+      "notesGroupPresent": true,
+      "notesResource": "text/part0015.html",
+      "bodyImageCount": 0,
+      "publicationTarget": "chapter-7.html",
+      "sourcePath": "sources/chapter-7.json",
+      "draftPath": "drafts/chapter-7.json",
+      "translationPath": "translations/chapter-7.json",
+      "proofreadingPath": "proofreading/chapter-7.md",
+      "todoPath": "todo/chapter-7.md",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started"
+    },
+    {
+      "id": "chapter-8",
+      "kind": "chapter",
+      "title": "GUARANTEE EXECUTION",
+      "titleZhWorking": "确保协议得到执行",
+      "status": "not_started",
+      "epubResources": [
+        "text/part0010.html"
+      ],
+      "estimatedEnglishWords": 7868,
+      "workUnits": [
+        "开篇",
+        "是与如何",
+        "桌后利益相关者",
+        "识别谎言等情境",
+        "7-38-55规则",
+        "三次确认",
+        "匹诺曹效应",
+        "代词",
+        "克里斯折扣",
+        "让对方自行竞价",
+        "要点总结"
+      ],
+      "risk": "承诺与执行、7-38-55规则的语境和适用边界、代词及承诺核验",
+      "chapterNumber": 8,
+      "headingAnchor": "_idParaDest-18",
+      "supElementCount": 2,
+      "notesGroupPresent": true,
+      "notesResource": "text/part0015.html",
+      "bodyImageCount": 0,
+      "publicationTarget": "chapter-8.html",
+      "sourcePath": "sources/chapter-8.json",
+      "draftPath": "drafts/chapter-8.json",
+      "translationPath": "translations/chapter-8.json",
+      "proofreadingPath": "proofreading/chapter-8.md",
+      "todoPath": "todo/chapter-8.md",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started"
+    },
+    {
+      "id": "chapter-9",
+      "kind": "chapter",
+      "title": "BARGAIN HARD",
+      "titleZhWorking": "有力地讨价还价",
+      "status": "not_started",
+      "epubResources": [
+        "text/part0011.html"
+      ],
+      "estimatedEnglishWords": 7529,
+      "workUnits": [
+        "开篇",
+        "谈判者类型",
+        "应对压力",
+        "反击与坚定表达",
+        "阿克曼报价",
+        "租金案例",
+        "要点总结"
+      ],
+      "risk": "谈判风格、阿克曼报价模型、金额比例和租金案例",
+      "chapterNumber": 9,
+      "headingAnchor": "_idParaDest-20",
+      "supElementCount": 3,
+      "notesGroupPresent": true,
+      "notesResource": "text/part0015.html",
+      "bodyImageCount": 0,
+      "publicationTarget": "chapter-9.html",
+      "sourcePath": "sources/chapter-9.json",
+      "draftPath": "drafts/chapter-9.json",
+      "translationPath": "translations/chapter-9.json",
+      "proofreadingPath": "proofreading/chapter-9.md",
+      "todoPath": "todo/chapter-9.md",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started"
+    },
+    {
+      "id": "chapter-10",
+      "kind": "chapter",
+      "title": "FIND THE BLACK SWAN",
+      "titleZhWorking": "寻找黑天鹅",
+      "status": "not_started",
+      "epubResources": [
+        "text/part0012.html"
+      ],
+      "estimatedEnglishWords": 9848,
+      "workUnits": [
+        "开篇",
+        "不可预测性中的筹码",
+        "未知的未知",
+        "三类筹码",
+        "理解对方世界观",
+        "相似性原则",
+        "希望与梦想",
+        "世界观作为理由",
+        "异常是线索",
+        "信息不足",
+        "受到约束",
+        "其他利益",
+        "反常中的机会",
+        "克服恐惧",
+        "要点总结"
+      ],
+      "risk": "未知的未知、三类谈判筹码、世界观、信息约束与误判",
+      "chapterNumber": 10,
+      "headingAnchor": "_idParaDest-22",
+      "supElementCount": 4,
+      "notesGroupPresent": true,
+      "notesResource": "text/part0015.html",
+      "bodyImageCount": 0,
+      "publicationTarget": "chapter-10.html",
+      "sourcePath": "sources/chapter-10.json",
+      "draftPath": "drafts/chapter-10.json",
+      "translationPath": "translations/chapter-10.json",
+      "proofreadingPath": "proofreading/chapter-10.md",
+      "todoPath": "todo/chapter-10.md",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started"
+    },
+    {
+      "id": "acknowledgments",
+      "kind": "back_matter",
+      "title": "Acknowledgments",
+      "titleZhWorking": "致谢",
+      "status": "not_started",
+      "epubResources": [
+        "text/part0013.html"
+      ],
+      "estimatedEnglishWords": 892,
+      "workUnits": [
+        "致谢"
+      ],
+      "risk": "人物姓名与关系准确",
+      "sourcePath": "sources/acknowledgments.json",
+      "draftPath": "drafts/acknowledgments.json",
+      "translationPath": "translations/acknowledgments.json",
+      "proofreadingPath": "proofreading/acknowledgments.md",
+      "todoPath": "todo/acknowledgments.md",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started"
+    },
+    {
+      "id": "appendix",
+      "kind": "appendix",
+      "title": "Prepare a Negotiation One Sheet",
+      "titleZhWorking": "制作一页纸谈判准备表",
+      "status": "not_started",
+      "epubResources": [
+        "text/part0014.html"
+      ],
+      "estimatedEnglishWords": 2089,
+      "workUnits": [
+        "目标",
+        "总结",
+        "情绪标记／指责预演",
+        "校准式提问",
+        "非现金条件"
+      ],
+      "risk": "五部分实际结构、可操作问题与空白模板不得改写",
+      "publicationTarget": "appendix.html",
+      "sourcePath": "sources/appendix.json",
+      "draftPath": "drafts/appendix.json",
+      "translationPath": "translations/appendix.json",
+      "proofreadingPath": "proofreading/appendix.md",
+      "todoPath": "todo/appendix.md",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started"
+    },
+    {
+      "id": "notes",
+      "kind": "notes",
+      "title": "Notes",
+      "titleZhWorking": "原书尾注",
+      "status": "not_started",
+      "epubResources": [
+        "text/part0015.html"
+      ],
+      "estimatedEnglishWords": 620,
+      "workUnits": [
+        "电子版页码说明",
+        "第2章尾注",
+        "第3章尾注",
+        "第4章尾注",
+        "第6章尾注",
+        "第7章尾注",
+        "第8章尾注",
+        "第9章尾注",
+        "第10章尾注"
+      ],
+      "risk": "24个 notes 类段落、8个分组标题；逐条确认正文定位；不把上标数量直接当尾注条数",
+      "sourcePath": "sources/notes.json",
+      "draftPath": "drafts/notes.json",
+      "translationPath": "translations/notes.json",
+      "proofreadingPath": "proofreading/notes.md",
+      "todoPath": "todo/notes.md",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started"
+    },
+    {
+      "id": "index",
+      "kind": "index",
+      "title": "Index",
+      "titleZhWorking": "索引",
+      "status": "not_started",
+      "epubResources": [
+        "text/part0016.html"
+      ],
+      "estimatedEnglishWords": 3786,
+      "workUnits": [
+        "逐字母条目及子条目",
+        "核验原页码映射"
+      ],
+      "risk": "电子版页码说明；不能把印刷页码伪造为中文页码",
+      "sourcePath": "sources/index.json",
+      "draftPath": "drafts/index.json",
+      "translationPath": "translations/index.json",
+      "proofreadingPath": "proofreading/index.md",
+      "todoPath": "todo/index.md",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started"
+    },
+    {
+      "id": "about-the-authors",
+      "kind": "back_matter",
+      "title": "About the Authors",
+      "titleZhWorking": "关于作者",
+      "status": "not_started",
+      "epubResources": [
+        "text/part0017.html"
+      ],
+      "estimatedEnglishWords": 157,
+      "workUnits": [
+        "作者介绍",
+        "作者链接"
+      ],
+      "risk": "作者身份按2016版原文保留，不补写近况",
+      "sourcePath": "sources/about-the-authors.json",
+      "draftPath": "drafts/about-the-authors.json",
+      "translationPath": "translations/about-the-authors.json",
+      "proofreadingPath": "proofreading/about-the-authors.md",
+      "todoPath": "todo/about-the-authors.md",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started"
+    },
+    {
+      "id": "publisher-ad",
+      "kind": "back_matter",
+      "title": "Bookperk advertisement",
+      "titleZhWorking": "出版方推广页",
+      "status": "not_started",
+      "epubResources": [
+        "text/part0018.html"
+      ],
+      "estimatedEnglishWords": 0,
+      "workUnits": [
+        "推广图片"
+      ],
+      "risk": "属于出版附属材料，不作为正文；原件图中文字待核验",
+      "imageRefs": [
+        "images/00003.jpeg"
+      ],
+      "sourcePath": "sources/publisher-ad.json",
+      "draftPath": "drafts/publisher-ad.json",
+      "translationPath": "translations/publisher-ad.json",
+      "proofreadingPath": "proofreading/publisher-ad.md",
+      "todoPath": "todo/publisher-ad.md",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started"
+    },
+    {
+      "id": "credits",
+      "kind": "back_matter",
+      "title": "Credits",
+      "titleZhWorking": "制作人员",
+      "status": "not_started",
+      "epubResources": [
+        "text/part0019.html"
+      ],
+      "estimatedEnglishWords": 6,
+      "workUnits": [
+        "制作人员"
+      ],
+      "risk": "保留署名",
+      "sourcePath": "sources/credits.json",
+      "draftPath": "drafts/credits.json",
+      "translationPath": "translations/credits.json",
+      "proofreadingPath": "proofreading/credits.md",
+      "todoPath": "todo/credits.md",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started"
+    },
+    {
+      "id": "copyright",
+      "kind": "back_matter",
+      "title": "Copyright",
+      "titleZhWorking": "版权信息",
+      "status": "not_started",
+      "epubResources": [
+        "text/part0020.html"
+      ],
+      "estimatedEnglishWords": 137,
+      "workUnits": [
+        "版权声明"
+      ],
+      "risk": "核对原始版权许可，不将翻译计划当作公开传播许可",
+      "sourcePath": "sources/copyright.json",
+      "draftPath": "drafts/copyright.json",
+      "translationPath": "translations/copyright.json",
+      "proofreadingPath": "proofreading/copyright.md",
+      "todoPath": "todo/copyright.md",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started"
+    },
+    {
+      "id": "about-the-publisher",
+      "kind": "back_matter",
+      "title": "About the Publisher",
+      "titleZhWorking": "关于出版社",
+      "status": "not_started",
+      "epubResources": [
+        "text/part0021.html"
+      ],
+      "estimatedEnglishWords": 78,
+      "workUnits": [
+        "出版方信息"
+      ],
+      "risk": "保留出版机构与链接",
+      "sourcePath": "sources/about-the-publisher.json",
+      "draftPath": "drafts/about-the-publisher.json",
+      "translationPath": "translations/about-the-publisher.json",
+      "proofreadingPath": "proofreading/about-the-publisher.md",
+      "todoPath": "todo/about-the-publisher.md",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started"
+    }
+  ],
+  "coverage": {
+    "mainChapters": 10,
+    "estimatedMainChapterWords": 74120,
+    "sourceSpineItems": 24,
+    "plannedEntries": 22,
+    "draftCount": 0,
+    "independentReviewedCount": 0,
+    "publishedCount": 0
+  },
+  "publicRights": "not_verified"
+}
