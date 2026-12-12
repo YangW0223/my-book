@@ -1,0 +1,1113 @@
+{
+  "id": "chapter-11-review-coverage",
+  "baselineCommit": "5f2750fbb904cd91ba63f535348b185de64c8369",
+  "sourceSha256": "681c6c339cc09fccf110eb25b26b9c9a2d214ea747220d033ed387d9a27950f0",
+  "draftSha256": "486f89ebeffb9643dec057927a8343b2042ff4b634e6e3f18c70985cb592a5ce",
+  "originalPdfSha256": "0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544",
+  "method": "原件逐段阅读及标题/条目/图表文字/例题辅助锚点，原12个来源ID保留。偏移基于空白规范化字符串，非PDF坐标；并非逐句自动完整性证明。运行页眉/页码及最终图形布局不作为正文段落。",
+  "totalUnits": 147,
+  "reviewIndependence": "not_verified",
+  "pages": [
+    {
+      "pdfPage": 158,
+      "sourceId": "p158-001",
+      "units": [
+        {
+          "id": "p158-001-u01",
+          "sourceAnchor": "What Significant Information Is Omitted?",
+          "draftAnchor": "第 11 章",
+          "normalizedSourceStart": 17,
+          "normalizedDraftStart": 0
+        },
+        {
+          "id": "p158-001-u02",
+          "sourceAnchor": "Learning Objectives",
+          "draftAnchor": "学习目标",
+          "normalizedSourceStart": 58,
+          "normalizedDraftStart": 18
+        },
+        {
+          "id": "p158-001-u03",
+          "sourceAnchor": "1. Recognize",
+          "draftAnchor": "1. 认识到",
+          "normalizedSourceStart": 78,
+          "normalizedDraftStart": 23
+        },
+        {
+          "id": "p158-001-u04",
+          "sourceAnchor": "2. Develop",
+          "draftAnchor": "2. 养成",
+          "normalizedSourceStart": 148,
+          "normalizedDraftStart": 44
+        },
+        {
+          "id": "p158-001-u05",
+          "sourceAnchor": "H ow compelling",
+          "draftAnchor": "下面这则广告",
+          "normalizedSourceStart": 224,
+          "normalizedDraftStart": 64
+        },
+        {
+          "id": "p158-001-u06",
+          "sourceAnchor": "Try HappyTyme",
+          "draftAnchor": "“试试 HappyTyme",
+          "normalizedSourceStart": 272,
+          "normalizedDraftStart": 79
+        },
+        {
+          "id": "p158-001-u07",
+          "sourceAnchor": "The purpose of the advertisement",
+          "draftAnchor": "这则广告当然",
+          "normalizedSourceStart": 344,
+          "normalizedDraftStart": 111
+        },
+        {
+          "id": "p158-001-u08",
+          "sourceAnchor": "While critical thinkers",
+          "draftAnchor": "批判性思考者追求",
+          "normalizedSourceStart": 1000,
+          "normalizedDraftStart": 278
+        }
+      ]
+    },
+    {
+      "pdfPage": 159,
+      "sourceId": "p159-001",
+      "units": [
+        {
+          "id": "p159-001-u01",
+          "sourceAnchor": "Those who have an interest",
+          "draftAnchor": "而那些只想告诉",
+          "normalizedSourceStart": 58,
+          "normalizedDraftStart": 0
+        },
+        {
+          "id": "p159-001-u02",
+          "sourceAnchor": "By asking questions learned",
+          "draftAnchor": "通过前几章",
+          "normalizedSourceStart": 583,
+          "normalizedDraftStart": 142
+        },
+        {
+          "id": "p159-001-u03",
+          "sourceAnchor": "Critical Question:",
+          "draftAnchor": "批判性问题：",
+          "normalizedSourceStart": 1142,
+          "normalizedDraftStart": 270
+        },
+        {
+          "id": "p159-001-u04",
+          "sourceAnchor": "The Benefits of Detecting",
+          "draftAnchor": "发现遗漏信息的好处",
+          "normalizedSourceStart": 1202,
+          "normalizedDraftStart": 287
+        },
+        {
+          "id": "p159-001-u05",
+          "sourceAnchor": "You should remember",
+          "draftAnchor": "请记住，几乎所有",
+          "normalizedSourceStart": 1248,
+          "normalizedDraftStart": 297
+        },
+        {
+          "id": "p159-001-u06",
+          "sourceAnchor": "Advertisers, teachers",
+          "draftAnchor": "广告主、教师",
+          "normalizedSourceStart": 1740,
+          "normalizedDraftStart": 437
+        },
+        {
+          "id": "p159-001-u07",
+          "sourceAnchor": "By significant omitted information",
+          "draftAnchor": "所谓“遗漏的重要信息”",
+          "normalizedSourceStart": 2249,
+          "normalizedDraftStart": 593
+        },
+        {
+          "id": "p159-001-u08",
+          "sourceAnchor": "Attention: Significant omitted",
+          "draftAnchor": "注意：遗漏的重要信息",
+          "normalizedSourceStart": 2774,
+          "normalizedDraftStart": 717
+        }
+      ]
+    },
+    {
+      "pdfPage": 160,
+      "sourceId": "p160-001",
+      "units": [
+        {
+          "id": "p160-001-u01",
+          "sourceAnchor": "The Certainty of Incomplete Reasoning",
+          "draftAnchor": "论证必然不完整",
+          "normalizedSourceStart": 58,
+          "normalizedDraftStart": 0
+        },
+        {
+          "id": "p160-001-u02",
+          "sourceAnchor": "Incomplete reasoning is inevitable",
+          "draftAnchor": "论证不可避免地",
+          "normalizedSourceStart": 96,
+          "normalizedDraftStart": 8
+        },
+        {
+          "id": "p160-001-u03",
+          "sourceAnchor": "Second, most of us",
+          "draftAnchor": "其次，大多数人",
+          "normalizedSourceStart": 371,
+          "normalizedDraftStart": 72
+        },
+        {
+          "id": "p160-001-u04",
+          "sourceAnchor": "A third reason",
+          "draftAnchor": "第三个原因",
+          "normalizedSourceStart": 1032,
+          "normalizedDraftStart": 252
+        },
+        {
+          "id": "p160-001-u05",
+          "sourceAnchor": "A fourth reason",
+          "draftAnchor": "第四个原因",
+          "normalizedSourceStart": 1185,
+          "normalizedDraftStart": 274
+        },
+        {
+          "id": "p160-001-u06",
+          "sourceAnchor": "A final important reason",
+          "draftAnchor": "最后一个重要原因",
+          "normalizedSourceStart": 1441,
+          "normalizedDraftStart": 339
+        },
+        {
+          "id": "p160-001-u07",
+          "sourceAnchor": "A particular perspective",
+          "draftAnchor": "一种特定视角",
+          "normalizedSourceStart": 1984,
+          "normalizedDraftStart": 461
+        },
+        {
+          "id": "p160-001-u08",
+          "sourceAnchor": "Exhibit 11-1",
+          "draftAnchor": "图表 11-1",
+          "normalizedSourceStart": 2503,
+          "normalizedDraftStart": 596
+        },
+        {
+          "id": "p160-001-u09",
+          "sourceAnchor": "Time and space imposes",
+          "draftAnchor": "时间与篇幅限制",
+          "normalizedSourceStart": 2551,
+          "normalizedDraftStart": 615
+        },
+        {
+          "id": "p160-001-u10",
+          "sourceAnchor": "Arguments must be given",
+          "draftAnchor": "由于人的注意力有限",
+          "normalizedSourceStart": 2602,
+          "normalizedDraftStart": 636
+        },
+        {
+          "id": "p160-001-u11",
+          "sourceAnchor": "The arguer will always",
+          "draftAnchor": "论证者的知识永远",
+          "normalizedSourceStart": 2668,
+          "normalizedDraftStart": 658
+        },
+        {
+          "id": "p160-001-u12",
+          "sourceAnchor": "Arguments often attempt",
+          "draftAnchor": "论证常常包含",
+          "normalizedSourceStart": 2720,
+          "normalizedDraftStart": 675
+        },
+        {
+          "id": "p160-001-u13",
+          "sourceAnchor": "The arguer often will",
+          "draftAnchor": "论证者的价值观",
+          "normalizedSourceStart": 2758,
+          "normalizedDraftStart": 689
+        }
+      ]
+    },
+    {
+      "pdfPage": 161,
+      "sourceId": "p161-001",
+      "units": [
+        {
+          "id": "p161-001-u01",
+          "sourceAnchor": "Questions That Identify Omitted Information",
+          "draftAnchor": "帮助发现遗漏信息的提问",
+          "normalizedSourceStart": 58,
+          "normalizedDraftStart": 0
+        },
+        {
+          "id": "p161-001-u02",
+          "sourceAnchor": "How do you identify",
+          "draftAnchor": "怎样找到遗漏信息",
+          "normalizedSourceStart": 102,
+          "normalizedDraftStart": 12
+        },
+        {
+          "id": "p161-001-u03",
+          "sourceAnchor": "How do you search",
+          "draftAnchor": "怎样寻找",
+          "normalizedSourceStart": 351,
+          "normalizedDraftStart": 71
+        },
+        {
+          "id": "p161-001-u04",
+          "sourceAnchor": "You can use many kinds",
+          "draftAnchor": "有许多不同类型",
+          "normalizedSourceStart": 534,
+          "normalizedDraftStart": 122
+        },
+        {
+          "id": "p161-001-u05",
+          "sourceAnchor": "Do you see how advertising",
+          "draftAnchor": "你是否意识到",
+          "normalizedSourceStart": 928,
+          "normalizedDraftStart": 222
+        },
+        {
+          "id": "p161-001-u06",
+          "sourceAnchor": "But We Need to Know the Numbers",
+          "draftAnchor": "但是，我们需要具体数字",
+          "normalizedSourceStart": 1208,
+          "normalizedDraftStart": 339
+        },
+        {
+          "id": "p161-001-u07",
+          "sourceAnchor": "You may remember",
+          "draftAnchor": "你可能记得",
+          "normalizedSourceStart": 1240,
+          "normalizedDraftStart": 351
+        },
+        {
+          "id": "p161-001-u08",
+          "sourceAnchor": "What is the range of scores",
+          "draftAnchor": "幸福量表的分数范围",
+          "normalizedSourceStart": 1834,
+          "normalizedDraftStart": 502
+        },
+        {
+          "id": "p161-001-u09",
+          "sourceAnchor": "This Happiness Scale example",
+          "draftAnchor": "这个幸福量表的例子",
+          "normalizedSourceStart": 2345,
+          "normalizedDraftStart": 621
+        }
+      ]
+    },
+    {
+      "pdfPage": 162,
+      "sourceId": "p162-001",
+      "units": [
+        {
+          "id": "p162-001-u01",
+          "sourceAnchor": "Clues for Finding Common Kinds",
+          "draftAnchor": "寻找常见重要遗漏信息的线索",
+          "normalizedSourceStart": 58,
+          "normalizedDraftStart": 0
+        },
+        {
+          "id": "p162-001-u02",
+          "sourceAnchor": "1. Common counterarguments",
+          "draftAnchor": "1. **常见的反对论证",
+          "normalizedSourceStart": 116,
+          "normalizedDraftStart": 14
+        },
+        {
+          "id": "p162-001-u03",
+          "sourceAnchor": "a. What reasons",
+          "draftAnchor": "a. 持不同意见",
+          "normalizedSourceStart": 143,
+          "normalizedDraftStart": 29
+        },
+        {
+          "id": "p162-001-u04",
+          "sourceAnchor": "b. Are there research",
+          "draftAnchor": "b. 有没有研究",
+          "normalizedSourceStart": 194,
+          "normalizedDraftStart": 48
+        },
+        {
+          "id": "p162-001-u05",
+          "sourceAnchor": "c. Are there missing",
+          "draftAnchor": "c. 是否遗漏",
+          "normalizedSourceStart": 263,
+          "normalizedDraftStart": 71
+        },
+        {
+          "id": "p162-001-u06",
+          "sourceAnchor": "2. Missing definitions",
+          "draftAnchor": "2. **缺少定义",
+          "normalizedSourceStart": 412,
+          "normalizedDraftStart": 110
+        },
+        {
+          "id": "p162-001-u07",
+          "sourceAnchor": "a. How would the arguments",
+          "draftAnchor": "a. 如果用其他方式定义",
+          "normalizedSourceStart": 435,
+          "normalizedDraftStart": 122
+        },
+        {
+          "id": "p162-001-u08",
+          "sourceAnchor": "3. Missing value",
+          "draftAnchor": "3. **缺少价值偏好",
+          "normalizedSourceStart": 510,
+          "normalizedDraftStart": 148
+        },
+        {
+          "id": "p162-001-u09",
+          "sourceAnchor": "a. Would different values",
+          "draftAnchor": "a. 采用不同价值观",
+          "normalizedSourceStart": 555,
+          "normalizedDraftStart": 167
+        },
+        {
+          "id": "p162-001-u10",
+          "sourceAnchor": "b. What arguments",
+          "draftAnchor": "b. 如果出发点",
+          "normalizedSourceStart": 624,
+          "normalizedDraftStart": 194
+        },
+        {
+          "id": "p162-001-u11",
+          "sourceAnchor": "4. Origins",
+          "draftAnchor": "4. **论证中所谓",
+          "normalizedSourceStart": 712,
+          "normalizedDraftStart": 226
+        },
+        {
+          "id": "p162-001-u12",
+          "sourceAnchor": "a. What is the source",
+          "draftAnchor": "a. 这些",
+          "normalizedSourceStart": 762,
+          "normalizedDraftStart": 246
+        },
+        {
+          "id": "p162-001-u13",
+          "sourceAnchor": "b. Are the factual claims",
+          "draftAnchor": "b. 事实性主张",
+          "normalizedSourceStart": 801,
+          "normalizedDraftStart": 261
+        },
+        {
+          "id": "p162-001-u14",
+          "sourceAnchor": "5. Details of procedures",
+          "draftAnchor": "5. **收集事实",
+          "normalizedSourceStart": 883,
+          "normalizedDraftStart": 286
+        },
+        {
+          "id": "p162-001-u15",
+          "sourceAnchor": "a. How many people",
+          "draftAnchor": "a. 有多少人",
+          "normalizedSourceStart": 933,
+          "normalizedDraftStart": 305
+        },
+        {
+          "id": "p162-001-u16",
+          "sourceAnchor": "b. How are the survey",
+          "draftAnchor": "b. 调查问题",
+          "normalizedSourceStart": 981,
+          "normalizedDraftStart": 318
+        },
+        {
+          "id": "p162-001-u17",
+          "sourceAnchor": "c. Did respondents",
+          "draftAnchor": "c. 受访者",
+          "normalizedSourceStart": 1021,
+          "normalizedDraftStart": 333
+        },
+        {
+          "id": "p162-001-u18",
+          "sourceAnchor": "6. Alternative techniques",
+          "draftAnchor": "6. **收集或组织",
+          "normalizedSourceStart": 1147,
+          "normalizedDraftStart": 363
+        },
+        {
+          "id": "p162-001-u19",
+          "sourceAnchor": "a. How might the results",
+          "draftAnchor": "a. 用访谈法",
+          "normalizedSourceStart": 1214,
+          "normalizedDraftStart": 383
+        },
+        {
+          "id": "p162-001-u20",
+          "sourceAnchor": "b. Would a laboratory",
+          "draftAnchor": "b. 实验室实验",
+          "normalizedSourceStart": 1306,
+          "normalizedDraftStart": 410
+        },
+        {
+          "id": "p162-001-u21",
+          "sourceAnchor": "7. Missing or incomplete",
+          "draftAnchor": "7. **缺失或不完整",
+          "normalizedSourceStart": 1391,
+          "normalizedDraftStart": 438
+        },
+        {
+          "id": "p162-001-u22",
+          "sourceAnchor": "a. Would the data",
+          "draftAnchor": "a. 如果加入",
+          "normalizedSourceStart": 1449,
+          "normalizedDraftStart": 464
+        },
+        {
+          "id": "p162-001-u23",
+          "sourceAnchor": "b. Has the author",
+          "draftAnchor": "b. 作者有没有",
+          "normalizedSourceStart": 1537,
+          "normalizedDraftStart": 491
+        },
+        {
+          "id": "p162-001-u24",
+          "sourceAnchor": "8. Omitted effects",
+          "draftAnchor": "8. **所倡导或反对",
+          "normalizedSourceStart": 1615,
+          "normalizedDraftStart": 516
+        },
+        {
+          "id": "p162-001-u25",
+          "sourceAnchor": "a. Has the argument",
+          "draftAnchor": "a. 论证有没有",
+          "normalizedSourceStart": 1733,
+          "normalizedDraftStart": 547
+        },
+        {
+          "id": "p162-001-u26",
+          "sourceAnchor": "b. Do we need",
+          "draftAnchor": "b. 我们是否需要",
+          "normalizedSourceStart": 1871,
+          "normalizedDraftStart": 585
+        },
+        {
+          "id": "p162-001-u27",
+          "sourceAnchor": "9. Omission of prediction",
+          "draftAnchor": "9. **宣称具备",
+          "normalizedSourceStart": 2027,
+          "normalizedDraftStart": 625
+        },
+        {
+          "id": "p162-001-u28",
+          "sourceAnchor": "a. When “psychics”",
+          "draftAnchor": "a. 当“通灵者”",
+          "normalizedSourceStart": 2117,
+          "normalizedDraftStart": 655
+        },
+        {
+          "id": "p162-001-u29",
+          "sourceAnchor": "b. We need to know",
+          "draftAnchor": "b. 在认定经济学家",
+          "normalizedSourceStart": 2257,
+          "normalizedDraftStart": 702
+        }
+      ]
+    },
+    {
+      "pdfPage": 163,
+      "sourceId": "p163-001",
+      "units": [
+        {
+          "id": "p163-001-u01",
+          "sourceAnchor": "To make certain",
+          "draftAnchor": "为了让你充分",
+          "normalizedSourceStart": 58,
+          "normalizedDraftStart": 0
+        },
+        {
+          "id": "p163-001-u02",
+          "sourceAnchor": "1. If you go to college",
+          "draftAnchor": "1. 如果读大学",
+          "normalizedSourceStart": 256,
+          "normalizedDraftStart": 51
+        },
+        {
+          "id": "p163-001-u03",
+          "sourceAnchor": "2. Anyone who drinks",
+          "draftAnchor": "2. 任何每天",
+          "normalizedSourceStart": 336,
+          "normalizedDraftStart": 80
+        },
+        {
+          "id": "p163-001-u04",
+          "sourceAnchor": "3. Having a college roommate",
+          "draftAnchor": "3. 如果大学室友",
+          "normalizedSourceStart": 428,
+          "normalizedDraftStart": 110
+        },
+        {
+          "id": "p163-001-u05",
+          "sourceAnchor": "Try to develop the habit",
+          "draftAnchor": "阅读或看到",
+          "normalizedSourceStart": 566,
+          "normalizedDraftStart": 153
+        },
+        {
+          "id": "p163-001-u06",
+          "sourceAnchor": "The Importance of the Negative View",
+          "draftAnchor": "重视负面观点",
+          "normalizedSourceStart": 1099,
+          "normalizedDraftStart": 288
+        },
+        {
+          "id": "p163-001-u07",
+          "sourceAnchor": "There is one type",
+          "draftAnchor": "有一类遗漏信息",
+          "normalizedSourceStart": 1135,
+          "normalizedDraftStart": 295
+        },
+        {
+          "id": "p163-001-u08",
+          "sourceAnchor": "Which segments",
+          "draftAnchor": "社会中哪些群体",
+          "normalizedSourceStart": 1884,
+          "normalizedDraftStart": 479
+        },
+        {
+          "id": "p163-001-u09",
+          "sourceAnchor": "How does the proposed action",
+          "draftAnchor": "这项行动会怎样",
+          "normalizedSourceStart": 2003,
+          "normalizedDraftStart": 516
+        },
+        {
+          "id": "p163-001-u10",
+          "sourceAnchor": "What are the action’s effects",
+          "draftAnchor": "它对我们的健康",
+          "normalizedSourceStart": 2068,
+          "normalizedDraftStart": 534
+        },
+        {
+          "id": "p163-001-u11",
+          "sourceAnchor": "How does the action influence",
+          "draftAnchor": "它会怎样改变",
+          "normalizedSourceStart": 2115,
+          "normalizedDraftStart": 550
+        },
+        {
+          "id": "p163-001-u12",
+          "sourceAnchor": "For each of these questions",
+          "draftAnchor": "面对每一个问题",
+          "normalizedSourceStart": 2211,
+          "normalizedDraftStart": 577
+        },
+        {
+          "id": "p163-001-u13",
+          "sourceAnchor": "Attention: Remember to ask",
+          "draftAnchor": "注意：考虑遗漏",
+          "normalizedSourceStart": 2330,
+          "normalizedDraftStart": 611
+        }
+      ]
+    },
+    {
+      "pdfPage": 164,
+      "sourceId": "p164-001",
+      "units": [
+        {
+          "id": "p164-001-u01",
+          "sourceAnchor": "To illustrate the usefulness",
+          "draftAnchor": "为了展示这些问题",
+          "normalizedSourceStart": 58,
+          "normalizedDraftStart": 0
+        },
+        {
+          "id": "p164-001-u02",
+          "sourceAnchor": "Destruction of the environment",
+          "draftAnchor": "**破坏环境",
+          "normalizedSourceStart": 263,
+          "normalizedDraftStart": 50
+        },
+        {
+          "id": "p164-001-u03",
+          "sourceAnchor": "Shifts in quality",
+          "draftAnchor": "**改变教育质量",
+          "normalizedSourceStart": 449,
+          "normalizedDraftStart": 99
+        },
+        {
+          "id": "p164-001-u04",
+          "sourceAnchor": "Effects of property values",
+          "draftAnchor": "**影响房产价值",
+          "normalizedSourceStart": 715,
+          "normalizedDraftStart": 174
+        },
+        {
+          "id": "p164-001-u05",
+          "sourceAnchor": "Increased tax burden",
+          "draftAnchor": "**增加税收负担",
+          "normalizedSourceStart": 900,
+          "normalizedDraftStart": 221
+        },
+        {
+          "id": "p164-001-u06",
+          "sourceAnchor": "Such questions should",
+          "draftAnchor": "这些问题可以提醒",
+          "normalizedSourceStart": 1127,
+          "normalizedDraftStart": 273
+        },
+        {
+          "id": "p164-001-u07",
+          "sourceAnchor": "Omitted Information That Remains Missing",
+          "draftAnchor": "仍然无法找到",
+          "normalizedSourceStart": 1217,
+          "normalizedDraftStart": 298
+        },
+        {
+          "id": "p164-001-u08",
+          "sourceAnchor": "Just because you are able",
+          "draftAnchor": "你能够要求",
+          "normalizedSourceStart": 1258,
+          "normalizedDraftStart": 310
+        },
+        {
+          "id": "p164-001-u09",
+          "sourceAnchor": "Using this Critical Question",
+          "draftAnchor": "运用这个批判性问题",
+          "normalizedSourceStart": 1848,
+          "normalizedDraftStart": 483
+        },
+        {
+          "id": "p164-001-u10",
+          "sourceAnchor": "Once you have thought",
+          "draftAnchor": "发现一段论证",
+          "normalizedSourceStart": 1877,
+          "normalizedDraftStart": 493
+        }
+      ]
+    },
+    {
+      "pdfPage": 165,
+      "sourceId": "p165-001",
+      "units": [
+        {
+          "id": "p165-001-u01",
+          "sourceAnchor": "Writing and Speaking as Critical Thinkers",
+          "draftAnchor": "以批判性思考者",
+          "normalizedSourceStart": 58,
+          "normalizedDraftStart": 0
+        },
+        {
+          "id": "p165-001-u02",
+          "sourceAnchor": "As we noted in Chapter 10",
+          "draftAnchor": "第 10 章已经",
+          "normalizedSourceStart": 100,
+          "normalizedDraftStart": 16
+        },
+        {
+          "id": "p165-001-u03",
+          "sourceAnchor": "1. Our thesis",
+          "draftAnchor": "1. **中心论点",
+          "normalizedSourceStart": 438,
+          "normalizedDraftStart": 98
+        },
+        {
+          "id": "p165-001-u04",
+          "sourceAnchor": "2. We should have",
+          "draftAnchor": "2. **充分了解",
+          "normalizedSourceStart": 652,
+          "normalizedDraftStart": 147
+        },
+        {
+          "id": "p165-001-u05",
+          "sourceAnchor": "3. As we construct",
+          "draftAnchor": "3. **组织论证",
+          "normalizedSourceStart": 980,
+          "normalizedDraftStart": 230
+        },
+        {
+          "id": "p165-001-u06",
+          "sourceAnchor": "4. If we must leave",
+          "draftAnchor": "4. **如果必须",
+          "normalizedSourceStart": 1191,
+          "normalizedDraftStart": 284
+        },
+        {
+          "id": "p165-001-u07",
+          "sourceAnchor": "When constructing our own",
+          "draftAnchor": "构建自己的论证",
+          "normalizedSourceStart": 1310,
+          "normalizedDraftStart": 320
+        },
+        {
+          "id": "p165-001-u08",
+          "sourceAnchor": "A broad or vague thesis",
+          "draftAnchor": "过于宽泛",
+          "normalizedSourceStart": 1712,
+          "normalizedDraftStart": 437
+        },
+        {
+          "id": "p165-001-u09",
+          "sourceAnchor": "An example will help",
+          "draftAnchor": "举个例子",
+          "normalizedSourceStart": 2272,
+          "normalizedDraftStart": 574
+        },
+        {
+          "id": "p165-001-u10",
+          "sourceAnchor": "We can start our examination",
+          "draftAnchor": "可以从中心论点",
+          "normalizedSourceStart": 2729,
+          "normalizedDraftStart": 701
+        }
+      ]
+    },
+    {
+      "pdfPage": 166,
+      "sourceId": "p166-001",
+      "units": [
+        {
+          "id": "p166-001-u01",
+          "sourceAnchor": "and public college",
+          "draftAnchor": "——和公立大学",
+          "normalizedSourceStart": 58,
+          "normalizedDraftStart": 0
+        },
+        {
+          "id": "p166-001-u02",
+          "sourceAnchor": "These questions help",
+          "draftAnchor": "这些问题帮助",
+          "normalizedSourceStart": 488,
+          "normalizedDraftStart": 170
+        },
+        {
+          "id": "p166-001-u03",
+          "sourceAnchor": "It is easy as a writer",
+          "draftAnchor": "写作者或演讲者",
+          "normalizedSourceStart": 849,
+          "normalizedDraftStart": 279
+        },
+        {
+          "id": "p166-001-u04",
+          "sourceAnchor": "To increase our likelihood",
+          "draftAnchor": "为了减少遗漏",
+          "normalizedSourceStart": 1655,
+          "normalizedDraftStart": 481
+        },
+        {
+          "id": "p166-001-u05",
+          "sourceAnchor": "Using the chart on page 147",
+          "draftAnchor": "第 147 页",
+          "normalizedSourceStart": 2266,
+          "normalizedDraftStart": 622
+        },
+        {
+          "id": "p166-001-u06",
+          "sourceAnchor": "Let’s look at a rewritten",
+          "draftAnchor": "现在看看",
+          "normalizedSourceStart": 2498,
+          "normalizedDraftStart": 691
+        },
+        {
+          "id": "p166-001-u07",
+          "sourceAnchor": "Public universities should offer",
+          "draftAnchor": "**公立大学应当",
+          "normalizedSourceStart": 2568,
+          "normalizedDraftStart": 709
+        },
+        {
+          "id": "p166-001-u08",
+          "sourceAnchor": "Notice that our new conclusion",
+          "draftAnchor": "注意，新论点",
+          "normalizedSourceStart": 2640,
+          "normalizedDraftStart": 732
+        },
+        {
+          "id": "p166-001-u09",
+          "sourceAnchor": "Support:",
+          "draftAnchor": "**支持理由",
+          "normalizedSourceStart": 2915,
+          "normalizedDraftStart": 798
+        },
+        {
+          "id": "p166-001-u10",
+          "sourceAnchor": "Providing free tuition",
+          "draftAnchor": "1. 向所有本州",
+          "normalizedSourceStart": 2924,
+          "normalizedDraftStart": 808
+        },
+        {
+          "id": "p166-001-u11",
+          "sourceAnchor": "Governments function better",
+          "draftAnchor": "2. 当更多人",
+          "normalizedSourceStart": 3004,
+          "normalizedDraftStart": 833
+        }
+      ]
+    },
+    {
+      "pdfPage": 167,
+      "sourceId": "p167-001",
+      "units": [
+        {
+          "id": "p167-001-u01",
+          "sourceAnchor": "Counterarguments:",
+          "draftAnchor": "**反对理由",
+          "normalizedSourceStart": 58,
+          "normalizedDraftStart": 0
+        },
+        {
+          "id": "p167-001-u02",
+          "sourceAnchor": "Free tuition will increase",
+          "draftAnchor": "1. 免学费",
+          "normalizedSourceStart": 76,
+          "normalizedDraftStart": 10
+        },
+        {
+          "id": "p167-001-u03",
+          "sourceAnchor": "There is no guarantee",
+          "draftAnchor": "2. 即使学费",
+          "normalizedSourceStart": 165,
+          "normalizedDraftStart": 39
+        },
+        {
+          "id": "p167-001-u04",
+          "sourceAnchor": "To uncover the omitted",
+          "draftAnchor": "为了找出遗漏",
+          "normalizedSourceStart": 336,
+          "normalizedDraftStart": 93
+        },
+        {
+          "id": "p167-001-u05",
+          "sourceAnchor": "1. Is there any evidence",
+          "draftAnchor": "1. 是否有证据",
+          "normalizedSourceStart": 557,
+          "normalizedDraftStart": 153
+        },
+        {
+          "id": "p167-001-u06",
+          "sourceAnchor": "2. Is there any evidence",
+          "draftAnchor": "2. 是否有证据",
+          "normalizedSourceStart": 639,
+          "normalizedDraftStart": 176
+        },
+        {
+          "id": "p167-001-u07",
+          "sourceAnchor": "3. What is meant",
+          "draftAnchor": "3. “受过教育",
+          "normalizedSourceStart": 727,
+          "normalizedDraftStart": 201
+        },
+        {
+          "id": "p167-001-u08",
+          "sourceAnchor": "4. Even if tuition",
+          "draftAnchor": "4. 即使学费",
+          "normalizedSourceStart": 792,
+          "normalizedDraftStart": 233
+        },
+        {
+          "id": "p167-001-u09",
+          "sourceAnchor": "5. Is there evidence",
+          "draftAnchor": "5. 是否有证据",
+          "normalizedSourceStart": 874,
+          "normalizedDraftStart": 260
+        },
+        {
+          "id": "p167-001-u10",
+          "sourceAnchor": "As we can see from our list",
+          "draftAnchor": "从这张清单",
+          "normalizedSourceStart": 998,
+          "normalizedDraftStart": 294
+        },
+        {
+          "id": "p167-001-u11",
+          "sourceAnchor": "Moreover, note",
+          "draftAnchor": "另外请注意",
+          "normalizedSourceStart": 1380,
+          "normalizedDraftStart": 407
+        },
+        {
+          "id": "p167-001-u12",
+          "sourceAnchor": "While the step of identifying",
+          "draftAnchor": "识别支持和反对理由",
+          "normalizedSourceStart": 1852,
+          "normalizedDraftStart": 548
+        },
+        {
+          "id": "p167-001-u13",
+          "sourceAnchor": "Remember, we will never",
+          "draftAnchor": "请记住，我们永远",
+          "normalizedSourceStart": 2552,
+          "normalizedDraftStart": 743
+        }
+      ]
+    },
+    {
+      "pdfPage": 168,
+      "sourceId": "p168-001",
+      "units": [
+        {
+          "id": "p168-001-u01",
+          "sourceAnchor": "Practice Exercises",
+          "draftAnchor": "练习题",
+          "normalizedSourceStart": 58,
+          "normalizedDraftStart": 0
+        },
+        {
+          "id": "p168-001-u02",
+          "sourceAnchor": "Critical Question:",
+          "draftAnchor": "**批判性问题",
+          "normalizedSourceStart": 79,
+          "normalizedDraftStart": 4
+        },
+        {
+          "id": "p168-001-u03",
+          "sourceAnchor": "In each of the following",
+          "draftAnchor": "下面每段材料",
+          "normalizedSourceStart": 139,
+          "normalizedDraftStart": 25
+        },
+        {
+          "id": "p168-001-u04",
+          "sourceAnchor": "Passage 1",
+          "draftAnchor": "**材料 1",
+          "normalizedSourceStart": 414,
+          "normalizedDraftStart": 90
+        },
+        {
+          "id": "p168-001-u05",
+          "sourceAnchor": "Studies have shown",
+          "draftAnchor": "研究表明，大学生",
+          "normalizedSourceStart": 424,
+          "normalizedDraftStart": 99
+        },
+        {
+          "id": "p168-001-u06",
+          "sourceAnchor": "Passage 2",
+          "draftAnchor": "**材料 2",
+          "normalizedSourceStart": 933,
+          "normalizedDraftStart": 237
+        },
+        {
+          "id": "p168-001-u07",
+          "sourceAnchor": "Cloning technology can",
+          "draftAnchor": "克隆技术可能",
+          "normalizedSourceStart": 943,
+          "normalizedDraftStart": 246
+        },
+        {
+          "id": "p168-001-u08",
+          "sourceAnchor": "Another advantage of cloning",
+          "draftAnchor": "克隆还有一项",
+          "normalizedSourceStart": 1526,
+          "normalizedDraftStart": 397
+        },
+        {
+          "id": "p168-001-u09",
+          "sourceAnchor": "Passage 3",
+          "draftAnchor": "**材料 3",
+          "normalizedSourceStart": 1709,
+          "normalizedDraftStart": 448
+        },
+        {
+          "id": "p168-001-u10",
+          "sourceAnchor": "Standardized testing often",
+          "draftAnchor": "标准化考试经常",
+          "normalizedSourceStart": 1719,
+          "normalizedDraftStart": 457
+        }
+      ]
+    },
+    {
+      "pdfPage": 169,
+      "sourceId": "p169-001",
+      "units": [
+        {
+          "id": "p169-001-u01",
+          "sourceAnchor": "Sample Responses",
+          "draftAnchor": "示范回答",
+          "normalizedSourceStart": 58,
+          "normalizedDraftStart": 0
+        },
+        {
+          "id": "p169-001-u02",
+          "sourceAnchor": "Passage 1",
+          "draftAnchor": "**材料 1",
+          "normalizedSourceStart": 75,
+          "normalizedDraftStart": 5
+        },
+        {
+          "id": "p169-001-u03",
+          "sourceAnchor": "Conclusion:",
+          "draftAnchor": "**结论：",
+          "normalizedSourceStart": 85,
+          "normalizedDraftStart": 14
+        },
+        {
+          "id": "p169-001-u04",
+          "sourceAnchor": "Reason:",
+          "draftAnchor": "**理由：",
+          "normalizedSourceStart": 141,
+          "normalizedDraftStart": 34
+        },
+        {
+          "id": "p169-001-u05",
+          "sourceAnchor": "Is there any omitted",
+          "draftAnchor": "还有哪些信息",
+          "normalizedSourceStart": 287,
+          "normalizedDraftStart": 81
+        },
+        {
+          "id": "p169-001-u06",
+          "sourceAnchor": "Passage 2",
+          "draftAnchor": "**材料 2",
+          "normalizedSourceStart": 682,
+          "normalizedDraftStart": 212
+        },
+        {
+          "id": "p169-001-u07",
+          "sourceAnchor": "Conclusion:",
+          "draftAnchor": "**结论：",
+          "normalizedSourceStart": 692,
+          "normalizedDraftStart": 221
+        },
+        {
+          "id": "p169-001-u08",
+          "sourceAnchor": "Reasons:",
+          "draftAnchor": "**理由：",
+          "normalizedSourceStart": 751,
+          "normalizedDraftStart": 245
+        },
+        {
+          "id": "p169-001-u09",
+          "sourceAnchor": "1. Clones can",
+          "draftAnchor": "1. 克隆体",
+          "normalizedSourceStart": 760,
+          "normalizedDraftStart": 253
+        },
+        {
+          "id": "p169-001-u10",
+          "sourceAnchor": "2. Clones can",
+          "draftAnchor": "2. 克隆体",
+          "normalizedSourceStart": 805,
+          "normalizedDraftStart": 268
+        },
+        {
+          "id": "p169-001-u11",
+          "sourceAnchor": "First, this reasoning",
+          "draftAnchor": "首先，这段推理",
+          "normalizedSourceStart": 860,
+          "normalizedDraftStart": 287
+        },
+        {
+          "id": "p169-001-u12",
+          "sourceAnchor": "What serious side effects",
+          "draftAnchor": "使用克隆器官",
+          "normalizedSourceStart": 1059,
+          "normalizedDraftStart": 341
+        },
+        {
+          "id": "p169-001-u13",
+          "sourceAnchor": "Furthermore, let’s look",
+          "draftAnchor": "此外，还应检查",
+          "normalizedSourceStart": 1791,
+          "normalizedDraftStart": 530
+        }
+      ]
+    }
+  ]
+}

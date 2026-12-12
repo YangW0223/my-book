@@ -333,16 +333,16 @@
       "title": "What Significant Information Is Omitted?",
       "titleZhWorking": "遗漏了哪些重要信息？",
       "estimatedEnglishWords": 4948,
-      "chapterSectionAuditStatus": "12/12 page-level source/draft blocks completed three-pass translator text check; PDF pages 158–169 visually overviewed and key exhibits checked; independent visual/paragraph audit pending",
+      "chapterSectionAuditStatus": "Actual PDF pages 158–169 and 12 page-level source/draft blocks reviewed; 147 paragraph/list/figure anchors registered; 12 historical items rechecked; 13 local corrections (10 newly recorded defects, 3 existing issue updates; 11 changed blocks); independent confirmation pending.",
       "translatorSelfReviewStatus": "completed_pending_independent_review",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/chapter-11.json",
       "draftPath": "drafts/chapter-11.json",
       "sourceBlockCount": 12,
       "issueLogPath": "issues/chapter-11.md",
-      "openIssueCount": 12,
+      "openIssueCount": 22,
       "sourceSha256": "681c6c339cc09fccf110eb25b26b9c9a2d214ea747220d033ed387d9a27950f0",
-      "draftSha256": "6cea7a93becad037e43b2e98ba88e262c23437d59a619fb6e062fcbc6248f273",
+      "draftSha256": "486f89ebeffb9643dec057927a8343b2042ff4b634e6e3f18c70985cb592a5ce",
       "selfReviewReportPath": "proofreading/chapter-11.md"
     },
     {
@@ -470,17 +470,17 @@
   "issueTriage": {
     "path": "issues/triage.json",
     "sourceSnapshot": "b3ffe256020b1dae16462b37f053e14b681a609f",
-    "totalUnclosed": 288,
+    "totalUnclosed": 298,
     "counts": {
-      "recorded_defect": 178,
-      "translation_risk": 26,
+      "recorded_defect": 191,
+      "translation_risk": 23,
       "source_question": 18,
       "visual_task": 19,
       "acceptance_check": 47
     },
     "statusCounts": {
-      "fixed_pending_review": 178,
-      "needs_verification": 44,
+      "fixed_pending_review": 191,
+      "needs_verification": 41,
       "layout_pending": 19,
       "pending_check": 47
     },

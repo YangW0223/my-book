@@ -4,17 +4,17 @@
   "sourceSnapshot": "b3ffe256020b1dae16462b37f053e14b681a609f",
   "date": "2026-12-12",
   "scope": "历史编号保留，新增原件复核发现；分类及复核不构成独立G2放行",
-  "count": 288,
+  "count": 298,
   "counts": {
-    "recorded_defect": 178,
-    "translation_risk": 26,
+    "recorded_defect": 191,
+    "translation_risk": 23,
     "source_question": 18,
     "visual_task": 19,
     "acceptance_check": 47
   },
   "statusCounts": {
-    "fixed_pending_review": 178,
-    "needs_verification": 44,
+    "fixed_pending_review": 191,
+    "needs_verification": 41,
     "layout_pending": 19,
     "pending_check": 47
   },
@@ -1700,7 +1700,16 @@
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-11.md"
+      "recordPath": "issues/chapter-11.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "5f2750fbb904cd91ba63f535348b185de64c8369",
+        "scope": "p158-001",
+        "result": "HappyTyme广告与原书措辞核对，作为教学材料，不作药物建议。",
+        "independence": "not_verified",
+        "sourceSha256": "681c6c339cc09fccf110eb25b26b9c9a2d214ea747220d033ed387d9a27950f0",
+        "draftSha256": "486f89ebeffb9643dec057927a8343b2042ff4b634e6e3f18c70985cb592a5ce"
+      }
     },
     {
       "id": "C11-02",
@@ -1710,7 +1719,16 @@
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-11.md"
+      "recordPath": "issues/chapter-11.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "5f2750fbb904cd91ba63f535348b185de64c8369",
+        "scope": "p159-001",
+        "result": "问题框和小节标题独立，问号为图标。",
+        "independence": "not_verified",
+        "sourceSha256": "681c6c339cc09fccf110eb25b26b9c9a2d214ea747220d033ed387d9a27950f0",
+        "draftSha256": "486f89ebeffb9643dec057927a8343b2042ff4b634e6e3f18c70985cb592a5ce"
+      }
     },
     {
       "id": "C11-03",
@@ -1720,7 +1738,16 @@
       "gate": "G2/G3",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-11.md"
+      "recordPath": "issues/chapter-11.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "5f2750fbb904cd91ba63f535348b185de64c8369",
+        "scope": "p160-001",
+        "result": "Exhibit 11-1五条文字、顺序及灰底标题核对，正式图表仍待G3。",
+        "independence": "not_verified",
+        "sourceSha256": "681c6c339cc09fccf110eb25b26b9c9a2d214ea747220d033ed387d9a27950f0",
+        "draftSha256": "486f89ebeffb9643dec057927a8343b2042ff4b634e6e3f18c70985cb592a5ce"
+      }
     },
     {
       "id": "C11-04",
@@ -1730,7 +1757,16 @@
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-11.md"
+      "recordPath": "issues/chapter-11.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "5f2750fbb904cd91ba63f535348b185de64c8369",
+        "scope": "p161-001/p162-001",
+        "result": "量表1–2/1–100、相差50分及九类线索所有子项核对，频率和数据概念修正。",
+        "independence": "not_verified",
+        "sourceSha256": "681c6c339cc09fccf110eb25b26b9c9a2d214ea747220d033ed387d9a27950f0",
+        "draftSha256": "486f89ebeffb9643dec057927a8343b2042ff4b634e6e3f18c70985cb592a5ce"
+      }
     },
     {
       "id": "C11-05",
@@ -1740,27 +1776,56 @@
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-11.md"
+      "recordPath": "issues/chapter-11.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "5f2750fbb904cd91ba63f535348b185de64c8369",
+        "scope": "p163-001/p164-001",
+        "result": "三个示例、两盎司原单位、四类负面后果及四项学校例证核对；不作现实建议。",
+        "independence": "not_verified",
+        "sourceSha256": "681c6c339cc09fccf110eb25b26b9c9a2d214ea747220d033ed387d9a27950f0",
+        "draftSha256": "486f89ebeffb9643dec057927a8343b2042ff4b634e6e3f18c70985cb592a5ce"
+      }
     },
     {
       "id": "C11-06",
       "unit": "chapter-11",
-      "category": "translation_risk",
-      "status": "needs_verification",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
       "gate": "G2",
-      "revisionReported": false,
+      "revisionReported": true,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-11.md"
+      "recordPath": "issues/chapter-11.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "5f2750fbb904cd91ba63f535348b185de64c8369",
+        "scope": "p165-001/p166-001",
+        "result": "保留私立与公立两者皆包含的设问、跨页归属及校舍/场地的全部费用范围。 待独立确认。",
+        "independence": "not_verified",
+        "sourceSha256": "681c6c339cc09fccf110eb25b26b9c9a2d214ea747220d033ed387d9a27950f0",
+        "draftSha256": "486f89ebeffb9643dec057927a8343b2042ff4b634e6e3f18c70985cb592a5ce"
+      },
+      "severity": "P1"
     },
     {
       "id": "C11-07",
       "unit": "chapter-11",
-      "category": "translation_risk",
-      "status": "needs_verification",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
       "gate": "G2",
-      "revisionReported": false,
+      "revisionReported": true,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-11.md"
+      "recordPath": "issues/chapter-11.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "5f2750fbb904cd91ba63f535348b185de64c8369",
+        "scope": "p166-001",
+        "result": "示例的支持理由以确定语气提出，译者不替作者预先弱化为有助于。 待独立确认。",
+        "independence": "not_verified",
+        "sourceSha256": "681c6c339cc09fccf110eb25b26b9c9a2d214ea747220d033ed387d9a27950f0",
+        "draftSha256": "486f89ebeffb9643dec057927a8343b2042ff4b634e6e3f18c70985cb592a5ce"
+      },
+      "severity": "P1"
     },
     {
       "id": "C11-08",
@@ -1770,7 +1835,16 @@
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-11.md"
+      "recordPath": "issues/chapter-11.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "5f2750fbb904cd91ba63f535348b185de64c8369",
+        "scope": "p168-001",
+        "result": "十年、25.4%/30.2%、500所、20%/30%及研究提出的解释，保持原书语气。",
+        "independence": "not_verified",
+        "sourceSha256": "681c6c339cc09fccf110eb25b26b9c9a2d214ea747220d033ed387d9a27950f0",
+        "draftSha256": "486f89ebeffb9643dec057927a8343b2042ff4b634e6e3f18c70985cb592a5ce"
+      }
     },
     {
       "id": "C11-09",
@@ -1780,7 +1854,16 @@
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-11.md"
+      "recordPath": "issues/chapter-11.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "5f2750fbb904cd91ba63f535348b185de64c8369",
+        "scope": "p168-001/p169-001",
+        "result": "克隆相关论证作为历史假设和待评价材料，术语及原书称未进行试验的表述保留，不作当代医学/科研事实确认。",
+        "independence": "not_verified",
+        "sourceSha256": "681c6c339cc09fccf110eb25b26b9c9a2d214ea747220d033ed387d9a27950f0",
+        "draftSha256": "486f89ebeffb9643dec057927a8343b2042ff4b634e6e3f18c70985cb592a5ce"
+      }
     },
     {
       "id": "C11-10",
@@ -1790,7 +1873,16 @@
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-11.md"
+      "recordPath": "issues/chapter-11.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "5f2750fbb904cd91ba63f535348b185de64c8369",
+        "scope": "p168-001/p169-001",
+        "result": "原书三题、两篇示范回答，未补第三篇。",
+        "independence": "not_verified",
+        "sourceSha256": "681c6c339cc09fccf110eb25b26b9c9a2d214ea747220d033ed387d9a27950f0",
+        "draftSha256": "486f89ebeffb9643dec057927a8343b2042ff4b634e6e3f18c70985cb592a5ce"
+      }
     },
     {
       "id": "C11-11",
@@ -1800,17 +1892,36 @@
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-11.md"
+      "recordPath": "issues/chapter-11.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "5f2750fbb904cd91ba63f535348b185de64c8369",
+        "scope": "158–169",
+        "result": "逐页查看并通读12个页级块，新增147个自然段/标题/列表/图表/例题辅助对应锚点；保留原ID，正式独立与图形验收待完成。",
+        "independence": "not_verified",
+        "sourceSha256": "681c6c339cc09fccf110eb25b26b9c9a2d214ea747220d033ed387d9a27950f0",
+        "draftSha256": "486f89ebeffb9643dec057927a8343b2042ff4b634e6e3f18c70985cb592a5ce"
+      }
     },
     {
       "id": "C11-12",
       "unit": "chapter-11",
-      "category": "translation_risk",
-      "status": "needs_verification",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
       "gate": "G2",
       "revisionReported": true,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-11.md"
+      "recordPath": "issues/chapter-11.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "5f2750fbb904cd91ba63f535348b185de64c8369",
+        "scope": "p158-001",
+        "result": "原书讨论背痛治疗产品，并非限定为口服药；保持广告对象与提问范围一致。 待独立确认。",
+        "independence": "not_verified",
+        "sourceSha256": "681c6c339cc09fccf110eb25b26b9c9a2d214ea747220d033ed387d9a27950f0",
+        "draftSha256": "486f89ebeffb9643dec057927a8343b2042ff4b634e6e3f18c70985cb592a5ce"
+      },
+      "severity": "P2"
     },
     {
       "id": "C12-01",
@@ -5258,6 +5369,206 @@
         "independence": "not_verified",
         "sourceSha256": "6c9681a26f82fce83eafb5a407aace5e8f7dba3e9820d2cce82a2d730a5cf792",
         "draftSha256": "57c5b60f1789ee0ddd564ca37cf7ff3f1686306f856433da68d1e88db5b697ba"
+      }
+    },
+    {
+      "id": "C11-IND-01",
+      "unit": "chapter-11",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-11.md",
+      "severity": "P2",
+      "summary": "恢复more所表达的购买数量。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "5f2750fbb904cd91ba63f535348b185de64c8369",
+        "scope": "p158-001",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "681c6c339cc09fccf110eb25b26b9c9a2d214ea747220d033ed387d9a27950f0",
+        "draftSha256": "486f89ebeffb9643dec057927a8343b2042ff4b634e6e3f18c70985cb592a5ce"
+      }
+    },
+    {
+      "id": "C11-IND-02",
+      "unit": "chapter-11",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-11.md",
+      "severity": "P1",
+      "summary": "遗漏信息影响的是论证推理本身及是否接受其影响，而非是否被情绪打动或仅评价过程。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "5f2750fbb904cd91ba63f535348b185de64c8369",
+        "scope": "p159-001",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "681c6c339cc09fccf110eb25b26b9c9a2d214ea747220d033ed387d9a27950f0",
+        "draftSha256": "486f89ebeffb9643dec057927a8343b2042ff4b634e6e3f18c70985cb592a5ce"
+      }
+    },
+    {
+      "id": "C11-IND-03",
+      "unit": "chapter-11",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-11.md",
+      "severity": "P2",
+      "summary": "令人烦恼的是省略这一行为，不是被省略的细节；恢复作者对过度简化的负面评价。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "5f2750fbb904cd91ba63f535348b185de64c8369",
+        "scope": "p160-001",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "681c6c339cc09fccf110eb25b26b9c9a2d214ea747220d033ed387d9a27950f0",
+        "draftSha256": "486f89ebeffb9643dec057927a8343b2042ff4b634e6e3f18c70985cb592a5ce"
+      }
+    },
+    {
+      "id": "C11-IND-04",
+      "unit": "chapter-11",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-11.md",
+      "severity": "P2",
+      "summary": "原书使用频率而非仅表示可能。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "5f2750fbb904cd91ba63f535348b185de64c8369",
+        "scope": "p160-001",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "681c6c339cc09fccf110eb25b26b9c9a2d214ea747220d033ed387d9a27950f0",
+        "draftSha256": "486f89ebeffb9643dec057927a8343b2042ff4b634e6e3f18c70985cb592a5ce"
+      }
+    },
+    {
+      "id": "C11-IND-05",
+      "unit": "chapter-11",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-11.md",
+      "severity": "P2",
+      "summary": "原例用假设性的量表分数及范围说明信息缺失，不必然是综合指数；统一为幸福量表。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "5f2750fbb904cd91ba63f535348b185de64c8369",
+        "scope": "p161-001",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "681c6c339cc09fccf110eb25b26b9c9a2d214ea747220d033ed387d9a27950f0",
+        "draftSha256": "486f89ebeffb9643dec057927a8343b2042ff4b634e6e3f18c70985cb592a5ce"
+      }
+    },
+    {
+      "id": "C11-IND-06",
+      "unit": "chapter-11",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-11.md",
+      "severity": "P1",
+      "summary": "第七类需要比较数据而非仅图形；第九类考察成功/失败的频率而非孤立绝对次数。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "5f2750fbb904cd91ba63f535348b185de64c8369",
+        "scope": "p162-001",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "681c6c339cc09fccf110eb25b26b9c9a2d214ea747220d033ed387d9a27950f0",
+        "draftSha256": "486f89ebeffb9643dec057927a8343b2042ff4b634e6e3f18c70985cb592a5ce"
+      }
+    },
+    {
+      "id": "C11-IND-07",
+      "unit": "chapter-11",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-11.md",
+      "severity": "P1",
+      "summary": "23岁时有工作的概率与在该年龄找到工作的概率不是同一统计对象。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "5f2750fbb904cd91ba63f535348b185de64c8369",
+        "scope": "p163-001",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "681c6c339cc09fccf110eb25b26b9c9a2d214ea747220d033ed387d9a27950f0",
+        "draftSha256": "486f89ebeffb9643dec057927a8343b2042ff4b634e6e3f18c70985cb592a5ce"
+      }
+    },
+    {
+      "id": "C11-IND-08",
+      "unit": "chapter-11",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-11.md",
+      "severity": "P2",
+      "summary": "恢复大多数批判性读者提出的问题，不额外限定为最可能的重要问题。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "5f2750fbb904cd91ba63f535348b185de64c8369",
+        "scope": "p167-001",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "681c6c339cc09fccf110eb25b26b9c9a2d214ea747220d033ed387d9a27950f0",
+        "draftSha256": "486f89ebeffb9643dec057927a8343b2042ff4b634e6e3f18c70985cb592a5ce"
+      }
+    },
+    {
+      "id": "C11-IND-09",
+      "unit": "chapter-11",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-11.md",
+      "severity": "P2",
+      "summary": "原书例证仅说对抗疾病，不应增加明确治疗效果。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "5f2750fbb904cd91ba63f535348b185de64c8369",
+        "scope": "p168-001",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "681c6c339cc09fccf110eb25b26b9c9a2d214ea747220d033ed387d9a27950f0",
+        "draftSha256": "486f89ebeffb9643dec057927a8343b2042ff4b634e6e3f18c70985cb592a5ce"
+      }
+    },
+    {
+      "id": "C11-IND-10",
+      "unit": "chapter-11",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-11.md",
+      "severity": "P1",
+      "summary": "示范回答主语为克隆体，原译分别缩窄为器官、扩大为技术；恢复原论证指代。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "5f2750fbb904cd91ba63f535348b185de64c8369",
+        "scope": "p169-001",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "681c6c339cc09fccf110eb25b26b9c9a2d214ea747220d033ed387d9a27950f0",
+        "draftSha256": "486f89ebeffb9643dec057927a8343b2042ff4b634e6e3f18c70985cb592a5ce"
       }
     }
   ]

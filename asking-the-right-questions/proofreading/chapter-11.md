@@ -41,3 +41,27 @@
 - **P2**：`p166-001` 作者引用 `page 147`，保留“第147页”，移出“PDF第162页”等非作者来源说明。
 - **P1**：`p168-001` `Researchers have suggested` 是研究者提出的解释，不应译成断言既成事实；现改为“主要原因可能是”，保留推测程度。
 - 修订后草稿SHA-256：`6cea7a93becad037e43b2e98ba88e262c23437d59a619fb6e062fcbc6248f273`；独立审校和G2均未通过。
+
+
+## 2026-12-12 · 第11章全单元原件复核与段落覆盖
+
+- 固定基准 `5f2750fbb904cd91ba63f535348b185de64c8369`，实际PDF SHA-256 `0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544`，191页。查看158–169页全部12页渲染，通读12/12页级英中块。源/旧稿SHA-256 `681c6c339cc09fccf110eb25b26b9c9a2d214ea747220d033ed387d9a27950f0` / `6cea7a93becad037e43b2e98ba88e262c23437d59a619fb6e062fcbc6248f273` 与manifest一致。规范化英数字符SHA一致11/12页，计数一致12/12页；哈希不匹配页158，不以字符统计替代语义与图文核验。
+- 增加147个对应锚点（[覆盖记录](./chapter-11-coverage.json)），验证实际源/译文锚点存在及顺序，保留原有12个稳定ID，非机械逐句验收。第160页五项、162页九类及所有子项、163页四个问题和164页四类负面后果、三篇练习和两篇示范回答已核对。历史12项补证，修订13项（P1 6、P2 7；新编号10、沿用3），实际修改11个中文块。
+
+| ID／来源块 | 等级 | 英文依据 | 修订原因 |
+|---|---|---|---|
+| C11-IND-01 · p158-001 | P2 | persuade you to buy more | 恢复more所表达的购买数量。 |
+| C11-12 · p158-001 | P2 | what to take for your sore back | 原书讨论背痛治疗产品，并非限定为口服药；保持广告对象与提问范围一致。 |
+| C11-IND-02 · p159-001 | P1 | whether you should be influenced ... information that shapes the reasoning | 遗漏信息影响的是论证推理本身及是否接受其影响，而非是否被情绪打动或仅评价过程。 |
+| C11-IND-03 · p160-001 | P2 | annoying omissions / notorious | 令人烦恼的是省略这一行为，不是被省略的细节；恢复作者对过度简化的负面评价。 |
+| C11-IND-04 · p160-001 | P2 | often want to extinguish your curiosity | 原书使用频率而非仅表示可能。 |
+| C11-IND-05 · p161-001 | P2 | Happiness Scale | 原例用假设性的量表分数及范围说明信息缺失，不必然是综合指数；统一为幸福量表。 |
+| C11-IND-06 · p162-001 | P1 | Would the data look different / frequency of prediction failures ... frequency of successes | 第七类需要比较数据而非仅图形；第九类考察成功/失败的频率而非孤立绝对次数。 |
+| C11-IND-07 · p163-001 | P1 | more likely to have a job when you are 23 | 23岁时有工作的概率与在该年龄找到工作的概率不是同一统计对象。 |
+| C11-06 · p165-001/p166-001 | P1 | private / and public college? / pay for buildings and grounds | 保留私立与公立两者皆包含的设问、跨页归属及校舍/场地的全部费用范围。 |
+| C11-07 · p166-001 | P1 | will narrow the inequality gap | 示例的支持理由以确定语气提出，译者不替作者预先弱化为有助于。 |
+| C11-IND-08 · p167-001 | P2 | questions that most critical readers ask | 恢复大多数批判性读者提出的问题，不额外限定为最可能的重要问题。 |
+| C11-IND-09 · p168-001 | P2 | proteins ... used to fight diseases | 原书例证仅说对抗疾病，不应增加明确治疗效果。 |
+| C11-IND-10 · p169-001 | P1 | Clones can be used ... Clones can be used to help combat | 示范回答主语为克隆体，原译分别缩窄为器官、扩大为技术；恢复原论证指代。 |
+
+- 新稿SHA-256 `486f89ebeffb9643dec057927a8343b2042ff4b634e6e3f18c70985cb592a5ce`；原英文及ID不变。原作者历史例证未作现代科学事实核实。独立审校者身份/隔离方式待确认，G2–G5未放行。
