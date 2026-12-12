@@ -480,5 +480,6 @@
   ],
   "lastPlanningAudit": "2026-12-12: PDF metadata, TOC, bookmarks and section boundary audit completed; full visual QA not yet performed",
   "lastContentProgressAudit": "2026-12-12: Full 17/17 units source-to-draft ID structural audit passed; 1010/1010 non-empty translations, 34/34 JSON SHA-256 matched manifest, source PDFs consistent; 0 independently reviewed, 0 published",
-  "lastPreflightTextBoundaryAudit": "2026-12-12: translator/editor/source boundaries corrected in chapters1,3,6,9; awaiting independent review"
+  "lastPreflightTextBoundaryAudit": "2026-12-12: translator/editor/source boundaries corrected in chapters1,3,6,9; awaiting independent review",
+  "lastPreflightAudit": "2026-12-12: 17/17 translator preflight reports, all 1010/1010 source-draft IDs, 34/34 hashes verified against manifest; independent review 0/17, published 0/17; handoff proofreading/preflight-handoff-2026-12-12.md"
 }

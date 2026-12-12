@@ -41,3 +41,5 @@
 - [full-draft-coverage-2026-12-12.md](./full-draft-coverage-2026-12-12.md)：第12版全书17个单元、1010个源译块的ID完整性、源/译JSON哈希及PDF版次逐文件结构校验；不是独立语义审校。
 
 - [cross-page-artifact-audit.md](./cross-page-artifact-audit.md)：专项检查第8章7组双破折号跨页拼接及第1/3/6/9章编辑文字/原文边界；待自然段重建、独审及正式版面验收。
+
+- [preflight-handoff-2026-12-12.md](./preflight-handoff-2026-12-12.md)：第12版17项审前定向复核的全书交接说明、1010块/34份哈希结构核验、历史与图形疑点及严格独审门禁；**不是独立审校通过报告**。
