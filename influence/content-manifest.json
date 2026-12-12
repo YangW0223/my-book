@@ -301,8 +301,8 @@
       "noteReferences": 2,
       "plannedUnits": "序言开头；Comment on This Edition of Influence",
       "status": "draft",
-      "sourceAuditStatus": "source_blocks_registered_and_coverage_checked",
-      "translatorSelfReviewStatus": "not_started",
+      "sourceAuditStatus": "source_rechecked_g1_complete",
+      "translatorSelfReviewStatus": "completed_pending_independent_review",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/preface.json",
       "draftPath": "drafts/preface.json",
@@ -314,7 +314,7 @@
       "draftArchive": {
         "status": "uploaded_private_library",
         "location": "/my-book/influence/drafts/preface.json",
-        "sha256": "37a96c12d1ff72cc9a9ca0320a0060089732683d8c0a32f6d4d7a9d3b24fa025"
+        "sha256": "dc83e6e4e4a436fc8e9d91f9a344f390d4719d438c9d206ec1883910fdf6dcf9"
       },
       "sourceArchive": {
         "location": "/my-book/influence/sources/preface.json",
@@ -322,7 +322,8 @@
       },
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/preface.md",
-        "status": "coverage_record_only"
+        "status": "translator_self_review_completed",
+        "sha256": "c47d5631e892f0c5332434cb9c907e4f0edc76b0008439553b25fa9a1e3eacc2"
       },
       "coverage": {
         "expected": 10,
@@ -330,7 +331,26 @@
         "missing": 0,
         "duplicate": 0,
         "unmapped": 0
-      }
+      },
+      "initialReview": {
+        "date": "2026-12-12",
+        "reviewedBlocks": 10,
+        "passes": [
+          "source_comparison",
+          "chinese_readthrough",
+          "final_source_recheck"
+        ],
+        "correctedBlocks": 4,
+        "previousDraftSha256": "37a96c12d1ff72cc9a9ca0320a0060089732683d8c0a32f6d4d7a9d3b24fa025",
+        "previousDraftArchive": "/my-book/influence/review-history/2026-12-12-initial/preface.json",
+        "readbackSha256": "dc83e6e4e4a436fc8e9d91f9a344f390d4719d438c9d206ec1883910fdf6dcf9",
+        "independentReviewStatus": "not_started",
+        "g1": "complete",
+        "publicRelease": "blocked_permission_unverified"
+      },
+      "pendingCrossUnitChecks": [
+        "集中尾注按最终核验的章内稿复用，未勾选集中尾注同步完成。"
+      ]
     },
     {
       "id": "introduction",
@@ -1169,7 +1189,8 @@
       },
       "pendingItems": [
         "notes-0087、0128、0156、0170、0171继承各章原注草稿概括表达，未作完整逐句验收。",
-        "三遍自检及独立审校未执行。"
+        "三遍自检及独立审校未执行。",
+        "集中尾注复用待同步：preface-note-1、preface-note-2 已在序言自检修订，notes最终验收须按源路径/XPath/原文哈希复用最终核验稿；此项不计新增未译块。"
       ]
     },
     {
@@ -1538,7 +1559,7 @@
     "publishedChapterCount": 0,
     "status": "preparing",
     "partialDraftCount": 8,
-    "translatorSelfReviewCompletedCount": 4,
-    "currentTask": "preface"
+    "translatorSelfReviewCompletedCount": 5,
+    "currentTask": "introduction"
   }
 }
