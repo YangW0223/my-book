@@ -1,8 +1,8 @@
 # 本书翻译 TODO
 
 - [详细翻译计划](../translation-plan.md)；[原文归档](../original/README.md)；[统一术语](../glossary.md)。
-- 正文完整初稿 3/10（第3、4、9章）；第1、2、5、6、7、8、10章部分草稿；10/10章均有对应稿件。已形成1905个普通正文初稿块、58个概述块、23条尾注。书前资料草稿3/3，独审0，正式发布0。
-- 当前项：acknowledgments 草稿；继续书后资料，保留第1–10章自检及独审待办，不跳过后续验收。
+- 正文完整初稿 3/10（第3、4、9章）；第1、2、5、6、7、8、10章部分草稿；10/10章均有对应稿件。已形成1905个普通正文初稿块、58个概述块、23条尾注。书前资料草稿3/3，书后资料完整初稿8/9，独审0，正式发布0。
+- 当前项：index 索引草稿；其余21项均有对应稿件。保留全书自检、独审及部分概述块待办。
 - 原件已保存私人 Library；公开传播许可未核验，阻塞公开全文及未经许可图像/译文发布，不阻塞私人翻译准备。
 
 | 顺序 | 篇章 | TODO | 状态 | 已核验提交 |
@@ -19,16 +19,16 @@
 | 10 | 让对方以为自己掌控着局面 | [chapter-7](chapter-7.md) | 部分草稿（私人，G1未通过） | d28451f8 |
 | 11 | 确保协议得到执行 | [chapter-8](chapter-8.md) | 部分草稿（私人，G1未通过） | 137810fc |
 | 12 | 有力地讨价还价 | [chapter-9](chapter-9.md) | 完整初稿（私人，待三遍自检） | 7f59b72e |
-| 13 | 寻找黑天鹅 | [chapter-10](chapter-10.md) | 部分草稿（私人，G1未通过） | 本次提交，远端核验后补记 |
-| 14 | 致谢 | [acknowledgments](acknowledgments.md) | 未开始 | — |
-| 15 | 制作一页纸谈判准备表 | [appendix](appendix.md) | 未开始 | — |
-| 16 | 原书尾注 | [notes](notes.md) | 未开始 | — |
+| 13 | 寻找黑天鹅 | [chapter-10](chapter-10.md) | 部分草稿（私人，G1未通过） | 44e8b733 |
+| 14 | 致谢 | [acknowledgments](acknowledgments.md) | 完整初稿（私人，待三遍自检） | 本次提交，远端核验后补记 |
+| 15 | 制作一页纸谈判准备表 | [appendix](appendix.md) | 完整初稿（私人，待三遍自检） | 本次提交，远端核验后补记 |
+| 16 | 原书尾注 | [notes](notes.md) | 完整初稿（私人，待三遍自检） | 本次提交，远端核验后补记 |
 | 17 | 索引 | [index](index.md) | 未开始 | — |
-| 18 | 关于作者 | [about-the-authors](about-the-authors.md) | 未开始 | — |
-| 19 | 出版方推广页 | [publisher-ad](publisher-ad.md) | 未开始 | — |
-| 20 | 制作人员 | [credits](credits.md) | 未开始 | — |
-| 21 | 版权信息 | [copyright](copyright.md) | 未开始 | — |
-| 22 | 关于出版社 | [about-the-publisher](about-the-publisher.md) | 未开始 | — |
+| 18 | 关于作者 | [about-the-authors](about-the-authors.md) | 完整初稿（私人，待三遍自检） | 本次提交，远端核验后补记 |
+| 19 | 出版方推广页 | [publisher-ad](publisher-ad.md) | 完整初稿（私人，待三遍自检） | 本次提交，远端核验后补记 |
+| 20 | 制作人员 | [credits](credits.md) | 完整初稿（私人，待三遍自检） | 本次提交，远端核验后补记 |
+| 21 | 版权信息 | [copyright](copyright.md) | 完整初稿（私人，待三遍自检） | 本次提交，远端核验后补记 |
+| 22 | 关于出版社 | [about-the-publisher](about-the-publisher.md) | 完整初稿（私人，待三遍自检） | 本次提交，远端核验后补记 |
 
 ## 初始化
 

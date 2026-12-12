@@ -619,7 +619,7 @@
       "kind": "back_matter",
       "title": "Acknowledgments",
       "titleZhWorking": "致谢",
-      "status": "not_started",
+      "status": "draft",
       "epubResources": [
         "text/part0013.html"
       ],
@@ -633,15 +633,25 @@
       "translationPath": "translations/acknowledgments.json",
       "proofreadingPath": "proofreading/acknowledgments.md",
       "todoPath": "todo/acknowledgments.md",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started"
+      "translatorSelfReviewStatus": "in_progress",
+      "independentReviewStatus": "not_started",
+      "draftStatus": "complete_initial_draft",
+      "sourceBlockCount": 15,
+      "translatedBlockCount": 15,
+      "partialBlockCount": 0,
+      "sourceFileSha256": "3a9a2eaee9eccf649a134310c10025d41f3845d45263908f8c6b48c1d04b0532",
+      "draftFileSha256": "77a0bf542bd5986e183cbb95af897cf855549d6f04f6cc431e6bdaabbcc92e03",
+      "storage": "private_library",
+      "sourceArchivePath": "/my-book/never-split-the-difference/sources/acknowledgments.json",
+      "draftArchivePath": "/my-book/never-split-the-difference/drafts/acknowledgments.json",
+      "reviewArchivePath": "/my-book/never-split-the-difference/proofreading/acknowledgments.md"
     },
     {
       "id": "appendix",
       "kind": "appendix",
       "title": "Prepare a Negotiation One Sheet",
       "titleZhWorking": "制作一页纸谈判准备表",
-      "status": "not_started",
+      "status": "draft",
       "epubResources": [
         "text/part0014.html"
       ],
@@ -660,15 +670,25 @@
       "translationPath": "translations/appendix.json",
       "proofreadingPath": "proofreading/appendix.md",
       "todoPath": "todo/appendix.md",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started"
+      "translatorSelfReviewStatus": "in_progress",
+      "independentReviewStatus": "not_started",
+      "draftStatus": "complete_initial_draft",
+      "sourceBlockCount": 84,
+      "translatedBlockCount": 84,
+      "partialBlockCount": 0,
+      "sourceFileSha256": "55e35974dc8c4c5b106b36024214a98e3b8f85dee25eaf145d0ddae33114d143",
+      "draftFileSha256": "890f2b5fa38cad4664836c0c51657fe2bf9ce5da384f5981e35bac655729bbe6",
+      "storage": "private_library",
+      "sourceArchivePath": "/my-book/never-split-the-difference/sources/appendix.json",
+      "draftArchivePath": "/my-book/never-split-the-difference/drafts/appendix.json",
+      "reviewArchivePath": "/my-book/never-split-the-difference/proofreading/appendix.md"
     },
     {
       "id": "notes",
       "kind": "notes",
       "title": "Notes",
       "titleZhWorking": "原书尾注",
-      "status": "not_started",
+      "status": "draft",
       "epubResources": [
         "text/part0015.html"
       ],
@@ -691,7 +711,7 @@
       "translationPath": "translations/notes.json",
       "proofreadingPath": "proofreading/notes.md",
       "todoPath": "todo/notes.md",
-      "translatorSelfReviewStatus": "not_started",
+      "translatorSelfReviewStatus": "in_progress",
       "independentReviewStatus": "not_started",
       "noteGroups": [
         {
@@ -730,7 +750,18 @@
           "chapter": 10,
           "noteCount": 4
         }
-      ]
+      ],
+      "draftStatus": "complete_initial_draft",
+      "sourceBlockCount": 34,
+      "translatedBlockCount": 34,
+      "partialBlockCount": 0,
+      "sourceFileSha256": "ea75c125fe4913a25c102dbaf450dd3a1efcc4010beedca0865e87a6a03b15af",
+      "draftFileSha256": "9aeff19b426a12deed2e3687cb2c6e78b2cd368b29b2ca44af8a2bf2a6014f37",
+      "storage": "private_library",
+      "sourceArchivePath": "/my-book/never-split-the-difference/sources/notes.json",
+      "draftArchivePath": "/my-book/never-split-the-difference/drafts/notes.json",
+      "reviewArchivePath": "/my-book/never-split-the-difference/proofreading/notes.md",
+      "noteLinkCount": 23
     },
     {
       "id": "index",
@@ -760,7 +791,7 @@
       "kind": "back_matter",
       "title": "About the Authors",
       "titleZhWorking": "关于作者",
-      "status": "not_started",
+      "status": "draft",
       "epubResources": [
         "text/part0017.html"
       ],
@@ -775,15 +806,25 @@
       "translationPath": "translations/about-the-authors.json",
       "proofreadingPath": "proofreading/about-the-authors.md",
       "todoPath": "todo/about-the-authors.md",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started"
+      "translatorSelfReviewStatus": "in_progress",
+      "independentReviewStatus": "not_started",
+      "draftStatus": "complete_initial_draft",
+      "sourceBlockCount": 4,
+      "translatedBlockCount": 4,
+      "partialBlockCount": 0,
+      "sourceFileSha256": "1d2c3bd42e0f2fd7bb58ff357bba7b3956ca075ee9fd17ff8a0d41567c99d057",
+      "draftFileSha256": "2101ceee06cef5c63c8ea5bfd4e49a946d2f2c8d218f5a36a644272eac5cc01f",
+      "storage": "private_library",
+      "sourceArchivePath": "/my-book/never-split-the-difference/sources/about-the-authors.json",
+      "draftArchivePath": "/my-book/never-split-the-difference/drafts/about-the-authors.json",
+      "reviewArchivePath": "/my-book/never-split-the-difference/proofreading/about-the-authors.md"
     },
     {
       "id": "publisher-ad",
       "kind": "back_matter",
       "title": "Bookperk advertisement",
       "titleZhWorking": "出版方推广页",
-      "status": "not_started",
+      "status": "draft",
       "epubResources": [
         "text/part0018.html"
       ],
@@ -800,15 +841,25 @@
       "translationPath": "translations/publisher-ad.json",
       "proofreadingPath": "proofreading/publisher-ad.md",
       "todoPath": "todo/publisher-ad.md",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started"
+      "translatorSelfReviewStatus": "in_progress",
+      "independentReviewStatus": "not_started",
+      "draftStatus": "complete_initial_draft",
+      "sourceBlockCount": 3,
+      "translatedBlockCount": 3,
+      "partialBlockCount": 0,
+      "sourceFileSha256": "4f58127eaa96d951c0f01d7014751ccfe3bad48476dbd971f13bf750f818a9d5",
+      "draftFileSha256": "69f3d7c63610b99fc6eaa3fef11a2f798b426fa081ddf126208d5f4786526854",
+      "storage": "private_library",
+      "sourceArchivePath": "/my-book/never-split-the-difference/sources/publisher-ad.json",
+      "draftArchivePath": "/my-book/never-split-the-difference/drafts/publisher-ad.json",
+      "reviewArchivePath": "/my-book/never-split-the-difference/proofreading/publisher-ad.md"
     },
     {
       "id": "credits",
       "kind": "back_matter",
       "title": "Credits",
       "titleZhWorking": "制作人员",
-      "status": "not_started",
+      "status": "draft",
       "epubResources": [
         "text/part0019.html"
       ],
@@ -822,15 +873,25 @@
       "translationPath": "translations/credits.json",
       "proofreadingPath": "proofreading/credits.md",
       "todoPath": "todo/credits.md",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started"
+      "translatorSelfReviewStatus": "in_progress",
+      "independentReviewStatus": "not_started",
+      "draftStatus": "complete_initial_draft",
+      "sourceBlockCount": 2,
+      "translatedBlockCount": 2,
+      "partialBlockCount": 0,
+      "sourceFileSha256": "92e91d58f0bf1a1d282e0eaf199df1ccd76e8cf5a3d7f3a7be1de20251072b00",
+      "draftFileSha256": "fe95cd28634c07b5ea1db176780dc5002e0befe8a36cd8880511d179c414081e",
+      "storage": "private_library",
+      "sourceArchivePath": "/my-book/never-split-the-difference/sources/credits.json",
+      "draftArchivePath": "/my-book/never-split-the-difference/drafts/credits.json",
+      "reviewArchivePath": "/my-book/never-split-the-difference/proofreading/credits.md"
     },
     {
       "id": "copyright",
       "kind": "back_matter",
       "title": "Copyright",
       "titleZhWorking": "版权信息",
-      "status": "not_started",
+      "status": "draft",
       "epubResources": [
         "text/part0020.html"
       ],
@@ -844,15 +905,25 @@
       "translationPath": "translations/copyright.json",
       "proofreadingPath": "proofreading/copyright.md",
       "todoPath": "todo/copyright.md",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started"
+      "translatorSelfReviewStatus": "in_progress",
+      "independentReviewStatus": "not_started",
+      "draftStatus": "complete_initial_draft",
+      "sourceBlockCount": 7,
+      "translatedBlockCount": 7,
+      "partialBlockCount": 0,
+      "sourceFileSha256": "0b19a02676b8fdab61b007de7561bfa757652cc0eb75b7e06d8ed20e12eec88e",
+      "draftFileSha256": "4282d12713f5ff891bec69b44e4a40a710039a047b992c2523557ddbdc8c7de0",
+      "storage": "private_library",
+      "sourceArchivePath": "/my-book/never-split-the-difference/sources/copyright.json",
+      "draftArchivePath": "/my-book/never-split-the-difference/drafts/copyright.json",
+      "reviewArchivePath": "/my-book/never-split-the-difference/proofreading/copyright.md"
     },
     {
       "id": "about-the-publisher",
       "kind": "back_matter",
       "title": "About the Publisher",
       "titleZhWorking": "关于出版社",
-      "status": "not_started",
+      "status": "draft",
       "epubResources": [
         "text/part0021.html"
       ],
@@ -866,8 +937,18 @@
       "translationPath": "translations/about-the-publisher.json",
       "proofreadingPath": "proofreading/about-the-publisher.md",
       "todoPath": "todo/about-the-publisher.md",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started"
+      "translatorSelfReviewStatus": "in_progress",
+      "independentReviewStatus": "not_started",
+      "draftStatus": "complete_initial_draft",
+      "sourceBlockCount": 27,
+      "translatedBlockCount": 27,
+      "partialBlockCount": 0,
+      "sourceFileSha256": "1cdf779d8d22acfdf70a1ad3b2948ae2f046fa782f7fc957cd6d1e67e885fd95",
+      "draftFileSha256": "4da81c1c467c59c4985db600a7b3a78e82758cd82f4c2c4aab99e055bee8c029",
+      "storage": "private_library",
+      "sourceArchivePath": "/my-book/never-split-the-difference/sources/about-the-publisher.json",
+      "draftArchivePath": "/my-book/never-split-the-difference/drafts/about-the-publisher.json",
+      "reviewArchivePath": "/my-book/never-split-the-difference/proofreading/about-the-publisher.md"
     }
   ],
   "coverage": {
@@ -875,7 +956,7 @@
     "estimatedMainChapterWords": 74120,
     "sourceSpineItems": 24,
     "plannedEntries": 22,
-    "draftCount": 6,
+    "draftCount": 14,
     "independentReviewedCount": 0,
     "publishedCount": 0,
     "partialDraftCount": 7
