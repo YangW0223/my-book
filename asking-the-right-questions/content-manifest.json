@@ -98,12 +98,17 @@
       "title": "The Benefit and Manner of Asking the Right Questions",
       "titleZhWorking": "正确提问的益处与方法",
       "estimatedEnglishWords": 6159,
-      "chapterSectionAuditStatus": "PDF text blocks 16–30 mapped; charts pages 20/22 and photo page 27 inspected; final content QA pending",
-      "translatorSelfReviewStatus": "not_started",
+      "chapterSectionAuditStatus": "15 PDF pages, 76 text/layout blocks translator 3-pass self-reviewed; 20/22 diagrams and 27 photo checked for text, graphic reproduction pending; independent review required.",
+      "translatorSelfReviewStatus": "completed_pending_independent_review",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/chapter-1.json",
       "draftPath": "drafts/chapter-1.json",
-      "sourceBlockCount": 76
+      "sourceBlockCount": 76,
+      "selfReviewReportPath": "proofreading/chapter-1.md",
+      "sourceSha256": "6305b7f06f1f6faa7cff7d9352dcf773a991d67c4a839b6c33c2b3c3fc11615f",
+      "draftSha256": "6280d6a2f2616b8c17f2b751b8389c68daea6ea4b15cdb9d6cbffc3fe54ecfc0",
+      "issueLogPath": "issues/chapter-1.md",
+      "openIssueCount": 7
     },
     {
       "id": "chapter-2",
@@ -405,5 +410,5 @@
     }
   ],
   "lastPlanningAudit": "2026-12-12: PDF metadata, TOC, bookmarks and section boundary audit completed; full visual QA not yet performed",
-  "lastContentProgressAudit": "2026-12-12: preface 32/32 translator three-pass self-review complete; independent review pending"
+  "lastContentProgressAudit": "2026-12-12: chapter 1 three-pass translator self-review done (76/76); independent review pending"
 }
