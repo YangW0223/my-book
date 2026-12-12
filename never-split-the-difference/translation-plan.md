@@ -21,7 +21,7 @@
 | 11 | `chapter-8` | 确保协议得到执行 | `text/part0010.html` | 7868 | 普通块已自检，1处带提示概述 |
 | 12 | `chapter-9` | 有力地讨价还价 | `text/part0011.html` | 7529 | 已完成独立审校（私人正式译稿） |
 | 13 | `chapter-10` | 寻找黑天鹅 | `text/part0012.html` | 9848 | 普通块已自检，7处带提示概述 |
-| 14 | `acknowledgments` | 致谢 | `text/part0013.html` | 892 | 未开始 |
+| 14 | `acknowledgments` | 致谢 | `text/part0013.html` | 892 | 独审通过，私人审定稿 |
 | 15 | `appendix` | 制作一页纸谈判准备表 | `text/part0014.html` | 2089 | 独审通过，私人审定稿 |
 | 16 | `notes` | 原书尾注 | `text/part0015.html` | 620 | 独审通过，私人审定稿 |
 | 17 | `index` | 索引 | `text/part0016.html` | 3786 | 三遍自检完成，待独审 |
@@ -300,3 +300,5 @@ G0：核对实际源件、结构、每章源块与尾注归属；先完成书前
 - 2026-12-12 index，三遍自检完成，待独审。定向复核记录见 [`index`](proofreading/index.md)。
 
 - 2026-12-12 table-of-contents，独审通过，私人审定稿。定向复核记录见 [`table-of-contents`](proofreading/table-of-contents.md)。
+
+- 2026-12-12 acknowledgments，独审通过，私人审定稿。定向复核记录见 [`acknowledgments`](proofreading/acknowledgments.md)。

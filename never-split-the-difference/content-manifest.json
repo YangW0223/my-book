@@ -949,7 +949,7 @@
       "kind": "back_matter",
       "title": "Acknowledgments",
       "titleZhWorking": "致谢",
-      "status": "draft",
+      "status": "reviewed",
       "epubResources": [
         "text/part0013.html"
       ],
@@ -963,18 +963,31 @@
       "translationPath": "translations/acknowledgments.json",
       "proofreadingPath": "proofreading/acknowledgments.md",
       "todoPath": "todo/acknowledgments.md",
-      "translatorSelfReviewStatus": "in_progress",
-      "independentReviewStatus": "not_started",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "passed",
       "draftStatus": "complete_initial_draft",
       "sourceBlockCount": 15,
       "translatedBlockCount": 15,
       "partialBlockCount": 0,
       "sourceFileSha256": "3a9a2eaee9eccf649a134310c10025d41f3845d45263908f8c6b48c1d04b0532",
-      "draftFileSha256": "77a0bf542bd5986e183cbb95af897cf855549d6f04f6cc431e6bdaabbcc92e03",
+      "draftFileSha256": "a9fcb960dd0cf805c5fb13b3ea25d1ac33e25e86cebdb361b1b09d0e3cf95fff",
       "storage": "private_library",
       "sourceArchivePath": "/my-book/never-split-the-difference/sources/acknowledgments.json",
       "draftArchivePath": "/my-book/never-split-the-difference/drafts/acknowledgments.json",
-      "reviewArchivePath": "/my-book/never-split-the-difference/proofreading/acknowledgments.md"
+      "reviewArchivePath": "/my-book/never-split-the-difference/proofreading/acknowledgments.md",
+      "translationArchivePath": "/my-book/never-split-the-difference/translations/acknowledgments.json",
+      "translationFileSha256": "889dfa91939cb446ed857f1abc1680234488925a4793be7546f3fc0d1b61093c",
+      "readingReview": {
+        "date": "2026-12-12",
+        "scope": "reading_material_review",
+        "restoredBlocks": [],
+        "remainingPartialBlocks": [],
+        "correctedBlocks": 14,
+        "independentPassed": true,
+        "proofSha256": "27dcff42926ee7695e5bd4df6ba1782a7dc820c85689560bdb3189ff3b8094dd",
+        "evidencePath": "/my-book/never-split-the-difference/proofreading/acknowledgments-reading-check.json",
+        "evidenceSha256": "0da85218967da20ca018b3c75ec0fd8048f66f40bc545eed537348014180acff"
+      }
     },
     {
       "id": "appendix",
@@ -1341,7 +1354,7 @@
     "sourceSpineItems": 24,
     "plannedEntries": 22,
     "draftCount": 16,
-    "independentReviewedCount": 4,
+    "independentReviewedCount": 5,
     "publishedCount": 0,
     "partialDraftCount": 6,
     "independentReviewedChapters": 1
