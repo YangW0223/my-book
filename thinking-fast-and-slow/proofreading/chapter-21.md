@@ -1,3 +1,34 @@
+# 第 21 章 · 直觉与公式 · 修订与独立复核
+
+2026-12-12　|　G2 通过　|　私人审定稿，未发布
+
+修订与自检由 AI 代理 prospects 完成，独立复核由 AI 代理 prediction 完成。覆盖 59 组，从 `chapter-21-001` 到 `chapter-21-059`。修订 17 处译文，另列 0 条译注。
+
+## 核验版本
+
+- 原版 EPUB SHA-256　`42b95962005cffe54197bc782d75ab5c75e58df8a2edbfc26ccbaad86c927bd3`
+- 英文块 `sources/chapter-21.json`　`da9291f7f317b68f2ed084f494c88495ad51f79b8d71eff35bfa5223576caaba`
+- 初稿 `drafts/chapter-21.json`　`0001198351b84f5ca23013839496fbcb8385db73eefeac8a3a910c426f30c6c9`
+- 修订单 `revisions/chapter-21.json`　`bd108b9830d063ced329dfacccb9c815779c511c04d0579437e631576d54a1a2`
+- 审定稿 `translations/chapter-21.json`　`3fea2dbfdf4284085db63e8db59a05dfabebe4965abbffed89f32edbaf6dee12`
+
+## 复核范围
+
+全篇逐块对照，中文通读，复核修订及相邻内容。分篇保留校注和版本差异，审校包中可按编号查阅英文依据、原译、处理结果、定稿和独立结论。
+
+[首轮审读记录](./independent-01/chapter-21.md) · [篇章进度](../todo/chapter-21.md)
+
+- chapter-21-008.1 · P2 · 已修订 · 已复核
+- chapter-21-012.1 · P1 · 已修订 · 已复核
+- chapter-21-013.1 · P1 · 已修订 · 已复核
+- chapter-21-020.1 · P2 · 已修订 · 已复核
+- chapter-21-023.1 · P2 · 已修订 · 已复核
+- chapter-21-027.1 · P2 · 已修订 · 已复核
+
+---
+
+## 归档的初稿记录（仅反映当时进度）
+
 # 第21章：直觉与公式审校状态记录（初稿阶段）
 
 - 原件 SHA-256：`42b95962005cffe54197bc782d75ab5c75e58df8a2edbfc26ccbaad86c927bd3`。
