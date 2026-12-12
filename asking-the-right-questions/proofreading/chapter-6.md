@@ -30,3 +30,33 @@
 - `p97-007`（P1）：`Why did you lie to me about where you were going with your boyfriend?` 是质问去向信息为什么撒谎，旧译“说要和男朋友去别的地方”加入了原文没有的“别的地方”，现改为“你为什么要在和男朋友去哪里的事情上骗我？”。
 - `p99-007/p100-002`（P1位置）：英文第99页仅到 `passing laws`，第100页续为 `that allow gay marriage`，旧中文把“允许同性婚姻”提前译入第99页；现按源文跨页归属调整，无删改该反面练习论证。
 - 修改后草稿SHA-256：`e4fc7d7ff0b8afcf9b6fa5dc8cdecd59a67d86767a11edd1a3e745841b02ac16`。相关观点属于供谬误分析的练习，不代表确认其真实性或赞同；后续需独立审校检验。
+
+
+## 2026-12-12 · 第6章全单元原件复核
+
+- 固定受审提交 `90e9a0fd2fd0c71fd7bbf9246bb56f6953939aa3`，实际原件SHA-256 `0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544`，191页。本轮查看实际PDF86–102页17页渲染及提取文字。受审源/旧稿SHA-256 `93583c993736c22103cf6b7bb7f659326b4153dcd2f38792df27c32c4ea4589a` / `e4fc7d7ff0b8afcf9b6fa5dc8cdecd59a67d86767a11edd1a3e745841b02ac16` 与manifest一致。
+- 逐块阅读116/116英中块，核对各类谬误定义、例题、直接引语、三篇练习、两篇示范回答。按实际PDF默认提取顺序规范化英数字符，SHA一致15/17页，计数一致16/17页；不匹配页86、99，计数/哈希不替代语义及实际版面核验。
+- 历史8项补证，新增18项缺陷（P1 9、P2 9），修改17个译文块，其余99块保持。原书反面论证非译者立场，不擅自改写。第99页总结框标题及14条文字已回核；补登视觉元数据及C6-VIS-01，图形/灰底布局待G3。
+
+| ID／来源块 | 等级 | 英文依据 | 修订原因 |
+|---|---|---|---|
+| C6-IND-01 · p87-004 | P2 | so that you will not fall for such tricks | 补回本章训练的明确目的。 |
+| C6-IND-02 · p89-003 | P1 | whether the driver was fleeing an armed robbery | 反面案例有意留下事实空白；避免自行断言司机实施过抢劫，保留逃离事件的开放表述。 |
+| C6-IND-03 · p89-003 | P1 | a narrative offering a possible explanation ... that narrative is the explanation | 恢复叙事谬误将一种可能解释误当成真实解释的核心区别。 |
+| C6-IND-04 · p89-006 | P2 | prevent it from deciding next year that candy is detrimental to public health | 保留原句明确说出的推理步骤；不得在例证中补写原句未直接断言的禁令。 |
+| C6-IND-05 · p91-006 | P2 | California Association for the Treatment of AIDS Victims | 保留原书明确列出的机构名称及英文，便于核查历史材料，不将名称泛化。 |
+| C6-IND-06 · p91-008 | P1 | a recent survey shows a consensus approving marijuana as a medical treatment | 恢复民调被用来推断共识这一关键论证，不能只说公众赞同。 |
+| C6-IND-07 · p91-010 | P1 | An attempt to justify a claim by appealing to sentiments | 原定义是试图诉诸共同情感或态度为主张辩护，不是这种手法真的能证明主张。 |
+| C6-IND-08 · p92-006 | P1 | whether the state with all its power should be given the tools and techniques | 原例问是否应赋予拥有国家权力的一方相关工具，译稿错写成国家主动运用权力取得工具。 |
+| C6-IND-09 · p94-002 | P2 | the error is referred to as an either-or or false dilemma fallacy | 恢复在过度简化条件满足时的分类，不额外加入可能。 |
+| C6-IND-10 · p95-006 | P1 | our past behavior is not a very good predictor | 不太好的预测依据不等于完全没有预测价值。 |
+| C6-IND-11 · p95-006 | P2 | The planning fallacy is a special case / of wishful thinking | 删除跨页衔接中重复的特殊形式，保留原定义。 |
+| C6-IND-12 · p97-011/p98-002 | P1 | to argue that dropping out of school is / undesirable because it is bad | 将仍提前进入97页的谓语和理由归还98页，并修复跨页引号，确保对应英文块。 |
+| C6-IND-13 · p99-003 | P2 | Appeals to emotions | 与本章已定义的诉诸情感名称保持一致。 |
+| C6-IND-14 · p99-007/p100-002 | P2 | passing laws / that allow gay marriage | 一段反面练习材料的跨页引号不应在未完句中关闭再开启，保留单一引用边界。 |
+| C6-IND-15 · p100-002 | P1 | it’s only a matter of time ... such as polygamy | 原反例声称只是时间问题而非很快；polygamy为多配偶婚姻，不限于一夫多妻。保留例题立场而不赞同其推断。 |
+| C6-IND-16 · p100-006 | P2 | relatives who have worked for the CIA / exactly | 恢复曾任职及说话者确信的语气，作为待辨认的人身攻击例句。 |
+| C6-IND-17 · p101-003 | P1 | Legalization of gay marriage does not automatically carry with it | 原文分析实际合法化的逻辑后果，不是个人同意该政策的行为。 |
+| C6-IND-18 · p102-002 | P2 | there would still be assaults and safety issues | 恢复练习中明确提出的假设后果，不能改成只有可能发生。 |
+
+- 新源SHA-256 `f568ff153c3a3ab5c999355174c517d0a83dcbd8851f4e9c2d7e9e2feec02047`（仅新增实际视觉元数据，英文块不变）；新草稿SHA-256 `09579444e71e3aeb4e5d1967d55d0bdc9dfbd80e3d3b5095d52c019533ef8d31`，manifest已同步。修订须独立确认，G2–G5未放行。
