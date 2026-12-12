@@ -63,7 +63,7 @@
     {
       "id": "preface",
       "kind": "preface",
-      "status": "not_started",
+      "status": "draft",
       "pdfPages": [
         12,
         15
@@ -71,9 +71,12 @@
       "title": "Preface",
       "titleZhWorking": "序言",
       "estimatedEnglishWords": 1635,
-      "chapterSectionAuditStatus": "toc_checked_full_visual_audit_pending",
+      "chapterSectionAuditStatus": "PDF pages 12–15 textual and visual check, 7 list items, no detached illustrations",
       "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started"
+      "independentReviewStatus": "not_started",
+      "sourcePath": "sources/preface.json",
+      "draftPath": "drafts/preface.json",
+      "sourceBlockCount": 32
     },
     {
       "id": "chapter-1",
@@ -337,5 +340,5 @@
     }
   ],
   "lastPlanningAudit": "2026-12-12: PDF metadata, TOC, bookmarks and section boundary audit completed; full visual QA not yet performed",
-  "lastContentProgressAudit": "2026-12-12: twelfth-edition TOC first draft complete; chapters 0/13"
+  "lastContentProgressAudit": "2026-12-12: full twelfth-edition preface draft created; no reviews, 0/13 chapters"
 }

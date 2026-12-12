@@ -5,7 +5,7 @@
 - 原文：Pearson 2018，**Twelfth Edition**，191 PDF 物理页，SHA-256 `0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544`。
 - 原文私人归档：`/my-book/asking-the-right-questions/original/Asking-the-Right-Questions-12th-Edition-English.pdf`；**GitHub 仅记录来源元数据，未上传完整 PDF**。
 - [本书详细计划](../translation-plan.md) · [版本迁移说明](../VERSION_MIGRATION.md) · [全仓翻译标准](../../TRANSLATION_STANDARDS.md)
-- **下一篇**：[序言](./preface.md) → [序言](./preface.md) → [第 1 章](./chapter-1.md)；可根据翻译工作优先处理序言，但不能跳过版本校验与来源完整性检查。
+- **下一篇**：[第 1 章](./chapter-1.md) → [序言](./preface.md) → [第 1 章](./chapter-1.md)；可根据翻译工作优先处理序言，但不能跳过版本校验与来源完整性检查。
 - 所有初译写入 `drafts/`；不同审校者完成独立校对之后才可进入 `translations/`。清单不预勾选内容任务。
 
 ## 新版完整篇章任务表
@@ -14,7 +14,7 @@
 | ---: | --- | ---: | ---: | --- | --- |
 | 1 | 封面、扉页与版权页 | 1–5 | ≈397 | 草稿完成，未审校 | [front-matter](./front-matter.md) |
 | 2 | 原书目录 | 6–10 | ≈675 | 草稿完成，未审校 | [table-of-contents](./table-of-contents.md) |
-| 3 | 序言 | 12–15 | ≈1,635 | 未开始 | [preface](./preface.md) |
+| 3 | 序言 | 12–15 | ≈1,635 | 草稿完成，未审校 | [preface](./preface.md) |
 | 4 | 第 1 章 · 正确提问的益处与方法 | 16–30 | ≈6,159 | 未开始 | [chapter-1](./chapter-1.md) |
 | 5 | 第 2 章 · 争议问题与结论是什么？ | 31–39 | ≈3,411 | 未开始 | [chapter-2](./chapter-2.md) |
 | 6 | 第 3 章 · 理由是什么？ | 40–51 | ≈4,281 | 未开始 | [chapter-3](./chapter-3.md) |
@@ -48,6 +48,8 @@
 ## 最近进度
 
 - **2026-12-12**：原书前置目录 PDF 第 6–10 页已建立 143 个双语目录条目，保留印刷页码和13章小节，未经独立审校。
+
+- **2026-12-12**：第 12 版序言 PDF 12–15 页建立 32 份英文来源／中文草稿块；第十二版新增特点七项、作者致谢和在线资源均已收录。尚未独立审校。
 
 ## 历史废止与注意事项
 

@@ -1,6 +1,6 @@
 # 第 12 版 · 待独立审校草稿
 
-**书前信息已有未经审校的初译草稿；正文章节 0/13。**
+**书前信息、原书目录与序言已有未经审校的初译草稿；正文章节 0/13。**
 
 用户已要求第 8 版的序言与第 1–13 章所有旧草稿作废，这些旧文件已从当前工作树撤下，可通过历史提交追溯，但不能作为新版译文。新稿只允许针对第 12 版 PDF 生成，须使用相同 SHA-256 的原文并逐块标记来源页。
 
@@ -10,3 +10,5 @@
 - [front-matter.json](./front-matter.json)：第 12 版 PDF 1–5 页，33 个中文草稿块，未经三遍自检或独立审校；[对应英文来源](../sources/front-matter.json)。
 
 - [table-of-contents.json](./table-of-contents.json)：目录初译 143 条，**尚未审校**；[英文来源](../sources/table-of-contents.json)。
+
+- [preface.json](./preface.json)：第 12 版序言，32 个中文草稿块；**未进行三遍自检和独立审校**。[英文来源](../sources/preface.json)。

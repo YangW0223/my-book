@@ -10,3 +10,5 @@
 - [front-matter.json](./front-matter.json)：第 12 版 PDF 1–5 页，33 块，封面图、商标页及版权资料定位已登记，待独立校验。
 
 - [table-of-contents.json](./table-of-contents.json)：第 12 版 PDF 第 6–10 页，143 条目录与章节小节条目，包含原书印刷页码与目标物理页。
+
+- [preface.json](./preface.json)：第 12 版序言 PDF 第 12–15 页，32 块；包含七项新版特点、致谢、两个博客和 MyWritingLab 介绍。
