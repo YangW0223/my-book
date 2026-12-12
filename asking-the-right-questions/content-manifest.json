@@ -45,7 +45,7 @@
     {
       "id": "table-of-contents",
       "kind": "table_of_contents",
-      "status": "not_started",
+      "status": "draft",
       "pdfPages": [
         6,
         10
@@ -53,9 +53,12 @@
       "title": "Contents",
       "titleZhWorking": "原书目录",
       "estimatedEnglishWords": 675,
-      "chapterSectionAuditStatus": "toc_checked_full_visual_audit_pending",
+      "chapterSectionAuditStatus": "contents pages 6-10 read and visually checked",
       "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started"
+      "independentReviewStatus": "not_started",
+      "sourcePath": "sources/table-of-contents.json",
+      "draftPath": "drafts/table-of-contents.json",
+      "sourceBlockCount": 143
     },
     {
       "id": "preface",
@@ -334,5 +337,5 @@
     }
   ],
   "lastPlanningAudit": "2026-12-12: PDF metadata, TOC, bookmarks and section boundary audit completed; full visual QA not yet performed",
-  "lastContentProgressAudit": "2026-12-12: twelfth-edition front-matter draft complete; no reviews"
+  "lastContentProgressAudit": "2026-12-12: twelfth-edition TOC first draft complete; chapters 0/13"
 }

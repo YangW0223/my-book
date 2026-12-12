@@ -8,3 +8,5 @@
 
 
 - [front-matter.json](./front-matter.json)：第 12 版 PDF 1–5 页，33 个中文草稿块，未经三遍自检或独立审校；[对应英文来源](../sources/front-matter.json)。
+
+- [table-of-contents.json](./table-of-contents.json)：目录初译 143 条，**尚未审校**；[英文来源](../sources/table-of-contents.json)。

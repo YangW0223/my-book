@@ -15,7 +15,7 @@
 | 顺序 | 任务 | PDF 物理页 | 英文词数（估计） | 状态 | TODO |
 | ---: | --- | ---: | ---: | --- | --- |
 | 1 | 封面、扉页与版权页 | 1–5 | ≈397 | 草稿完成，未审校 | [front-matter](./todo/front-matter.md) |
-| 2 | 原书目录 | 6–10 | ≈675 | 未开始 | [table-of-contents](./todo/table-of-contents.md) |
+| 2 | 原书目录 | 6–10 | ≈675 | 草稿完成，未审校 | [table-of-contents](./todo/table-of-contents.md) |
 | 3 | 序言 | 12–15 | ≈1,635 | 未开始 | [preface](./todo/preface.md) |
 | 4 | 第 1 章 · 正确提问的益处与方法 | 16–30 | ≈6,159 | 未开始 | [chapter-1](./todo/chapter-1.md) |
 | 5 | 第 2 章 · 争议问题与结论是什么？ | 31–39 | ≈3,411 | 未开始 | [chapter-2](./todo/chapter-2.md) |

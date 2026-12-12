@@ -1,0 +1,1327 @@
+{
+  "id": "table-of-contents",
+  "kind": "table_of_contents",
+  "titleEn": "Contents",
+  "format": "PDF",
+  "pdfPages": [
+    6,
+    10
+  ],
+  "originalSha256": "0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544",
+  "blocks": [
+    {
+      "id": "toc-001",
+      "pdfPage": 6,
+      "kind": "chapter_or_front_matter",
+      "chapter": null,
+      "sourcePrintedPage": "xi",
+      "targetPdfPage": 12,
+      "text": "Preface"
+    },
+    {
+      "id": "toc-002",
+      "pdfPage": 6,
+      "kind": "chapter_or_front_matter",
+      "chapter": "chapter-1",
+      "sourcePrintedPage": "1",
+      "targetPdfPage": 16,
+      "text": "Chapter 1 The Benefit and Manner of Asking the Right Questions"
+    },
+    {
+      "id": "toc-003",
+      "pdfPage": 6,
+      "kind": "section",
+      "chapter": "chapter-1",
+      "sourcePrintedPage": "1",
+      "targetPdfPage": 16,
+      "text": "The Noisy, Confused World We Live In"
+    },
+    {
+      "id": "toc-004",
+      "pdfPage": 6,
+      "kind": "section",
+      "chapter": "chapter-1",
+      "sourcePrintedPage": "3",
+      "targetPdfPage": 18,
+      "text": "Experts Cannot Rescue Us, Despite What They Say"
+    },
+    {
+      "id": "toc-005",
+      "pdfPage": 6,
+      "kind": "section",
+      "chapter": "chapter-1",
+      "sourcePrintedPage": "4",
+      "targetPdfPage": 19,
+      "text": "The Necessity of Relying on Our Mind"
+    },
+    {
+      "id": "toc-006",
+      "pdfPage": 6,
+      "kind": "section",
+      "chapter": "chapter-1",
+      "sourcePrintedPage": "4",
+      "targetPdfPage": 19,
+      "text": "Critical Thinking to the Rescue"
+    },
+    {
+      "id": "toc-007",
+      "pdfPage": 6,
+      "kind": "section",
+      "chapter": "chapter-1",
+      "sourcePrintedPage": "5",
+      "targetPdfPage": 20,
+      "text": "The Sponge and Panning for Gold: Alternative Thinking Styles"
+    },
+    {
+      "id": "toc-008",
+      "pdfPage": 6,
+      "kind": "section",
+      "chapter": "chapter-1",
+      "sourcePrintedPage": "7",
+      "targetPdfPage": 22,
+      "text": "Weak-Sense and Strong-Sense Critical Thinking"
+    },
+    {
+      "id": "toc-009",
+      "pdfPage": 6,
+      "kind": "section",
+      "chapter": "chapter-1",
+      "sourcePrintedPage": "8",
+      "targetPdfPage": 23,
+      "text": "The Importance of Practice"
+    },
+    {
+      "id": "toc-010",
+      "pdfPage": 6,
+      "kind": "section",
+      "chapter": "chapter-1",
+      "sourcePrintedPage": "9",
+      "targetPdfPage": 24,
+      "text": "Critical Thinking and Other People"
+    },
+    {
+      "id": "toc-011",
+      "pdfPage": 6,
+      "kind": "section",
+      "chapter": "chapter-1",
+      "sourcePrintedPage": "10",
+      "targetPdfPage": 25,
+      "text": "Primary Values of a Critical Thinker"
+    },
+    {
+      "id": "toc-012",
+      "pdfPage": 6,
+      "kind": "section",
+      "chapter": "chapter-1",
+      "sourcePrintedPage": "11",
+      "targetPdfPage": 26,
+      "text": "Keeping the Conversation Going"
+    },
+    {
+      "id": "toc-013",
+      "pdfPage": 6,
+      "kind": "section",
+      "chapter": "chapter-1",
+      "sourcePrintedPage": "13",
+      "targetPdfPage": 28,
+      "text": "Creating a Friendly Environment for Communication"
+    },
+    {
+      "id": "toc-014",
+      "pdfPage": 6,
+      "kind": "section",
+      "chapter": "chapter-1",
+      "sourcePrintedPage": "13",
+      "targetPdfPage": 28,
+      "text": "Writing and Speaking as Critical Thinkers"
+    },
+    {
+      "id": "toc-015",
+      "pdfPage": 6,
+      "kind": "chapter_or_front_matter",
+      "chapter": "chapter-2",
+      "sourcePrintedPage": "16",
+      "targetPdfPage": 31,
+      "text": "Chapter 2 What Are the Issue and the Conclusion?"
+    },
+    {
+      "id": "toc-016",
+      "pdfPage": 6,
+      "kind": "section",
+      "chapter": "chapter-2",
+      "sourcePrintedPage": "17",
+      "targetPdfPage": 32,
+      "text": "Kinds of Issues"
+    },
+    {
+      "id": "toc-017",
+      "pdfPage": 6,
+      "kind": "section",
+      "chapter": "chapter-2",
+      "sourcePrintedPage": "18",
+      "targetPdfPage": 33,
+      "text": "Searching for the Issue"
+    },
+    {
+      "id": "toc-018",
+      "pdfPage": 6,
+      "kind": "section",
+      "chapter": "chapter-2",
+      "sourcePrintedPage": "19",
+      "targetPdfPage": 34,
+      "text": "Searching for the Author’s or Speaker’s Conclusion"
+    },
+    {
+      "id": "toc-019",
+      "pdfPage": 6,
+      "kind": "section",
+      "chapter": "chapter-2",
+      "sourcePrintedPage": "20",
+      "targetPdfPage": 35,
+      "text": "Clues to Discovery: How to Find the Conclusion"
+    },
+    {
+      "id": "toc-020",
+      "pdfPage": 6,
+      "kind": "section",
+      "chapter": "chapter-2",
+      "sourcePrintedPage": "21",
+      "targetPdfPage": 36,
+      "text": "Practice Exercises"
+    },
+    {
+      "id": "toc-021",
+      "pdfPage": 6,
+      "kind": "section",
+      "chapter": "chapter-2",
+      "sourcePrintedPage": "22",
+      "targetPdfPage": 37,
+      "text": "Sample Responses"
+    },
+    {
+      "id": "toc-022",
+      "pdfPage": 6,
+      "kind": "chapter_or_front_matter",
+      "chapter": "chapter-3",
+      "sourcePrintedPage": "25",
+      "targetPdfPage": 40,
+      "text": "Chapter 3 What Are the Reasons?"
+    },
+    {
+      "id": "toc-023",
+      "pdfPage": 6,
+      "kind": "section",
+      "chapter": "chapter-3",
+      "sourcePrintedPage": "27",
+      "targetPdfPage": 42,
+      "text": "Initiating the Questioning Process"
+    },
+    {
+      "id": "toc-024",
+      "pdfPage": 6,
+      "kind": "section",
+      "chapter": "chapter-3",
+      "sourcePrintedPage": "29",
+      "targetPdfPage": 44,
+      "text": "Words That Identify Reasons"
+    },
+    {
+      "id": "toc-025",
+      "pdfPage": 6,
+      "kind": "section",
+      "chapter": "chapter-3",
+      "sourcePrintedPage": "29",
+      "targetPdfPage": 44,
+      "text": "Keeping the Reasons and Conclusions Straight"
+    },
+    {
+      "id": "toc-026",
+      "pdfPage": 6,
+      "kind": "section",
+      "chapter": "chapter-3",
+      "sourcePrintedPage": "29",
+      "targetPdfPage": 44,
+      "text": "Reasons First, Then Conclusions"
+    },
+    {
+      "id": "toc-027",
+      "pdfPage": 6,
+      "kind": "section",
+      "chapter": "chapter-3",
+      "sourcePrintedPage": "31",
+      "targetPdfPage": 46,
+      "text": "Writing and Speaking as Critical Thinkers"
+    },
+    {
+      "id": "toc-028",
+      "pdfPage": 6,
+      "kind": "section",
+      "chapter": "chapter-3",
+      "sourcePrintedPage": "33",
+      "targetPdfPage": 48,
+      "text": "Practice Exercises"
+    },
+    {
+      "id": "toc-029",
+      "pdfPage": 6,
+      "kind": "section",
+      "chapter": "chapter-3",
+      "sourcePrintedPage": "35",
+      "targetPdfPage": 50,
+      "text": "Sample Responses"
+    },
+    {
+      "id": "toc-030",
+      "pdfPage": 7,
+      "kind": "chapter_or_front_matter",
+      "chapter": "chapter-4",
+      "sourcePrintedPage": "37",
+      "targetPdfPage": 52,
+      "text": "Chapter 4 What Words or Phrases Are Ambiguous?"
+    },
+    {
+      "id": "toc-031",
+      "pdfPage": 7,
+      "kind": "section",
+      "chapter": "chapter-4",
+      "sourcePrintedPage": "38",
+      "targetPdfPage": 53,
+      "text": "The Confusing Flexibility of Words"
+    },
+    {
+      "id": "toc-032",
+      "pdfPage": 7,
+      "kind": "section",
+      "chapter": "chapter-4",
+      "sourcePrintedPage": "39",
+      "targetPdfPage": 54,
+      "text": "Locating Key Terms and Phrases"
+    },
+    {
+      "id": "toc-033",
+      "pdfPage": 7,
+      "kind": "section",
+      "chapter": "chapter-4",
+      "sourcePrintedPage": "40",
+      "targetPdfPage": 55,
+      "text": "Checking for Ambiguity"
+    },
+    {
+      "id": "toc-034",
+      "pdfPage": 7,
+      "kind": "section",
+      "chapter": "chapter-4",
+      "sourcePrintedPage": "41",
+      "targetPdfPage": 56,
+      "text": "Determining Ambiguity"
+    },
+    {
+      "id": "toc-035",
+      "pdfPage": 7,
+      "kind": "section",
+      "chapter": "chapter-4",
+      "sourcePrintedPage": "43",
+      "targetPdfPage": 58,
+      "text": "Context and Ambiguity"
+    },
+    {
+      "id": "toc-036",
+      "pdfPage": 7,
+      "kind": "section",
+      "chapter": "chapter-4",
+      "sourcePrintedPage": "43",
+      "targetPdfPage": 58,
+      "text": "Ambiguity, Definitions, and the Dictionary"
+    },
+    {
+      "id": "toc-037",
+      "pdfPage": 7,
+      "kind": "section",
+      "chapter": "chapter-4",
+      "sourcePrintedPage": "45",
+      "targetPdfPage": 60,
+      "text": "Limits of Your Responsibility to Clarify Ambiguity"
+    },
+    {
+      "id": "toc-038",
+      "pdfPage": 7,
+      "kind": "section",
+      "chapter": "chapter-4",
+      "sourcePrintedPage": "45",
+      "targetPdfPage": 60,
+      "text": "Writing and Speaking as Critical Thinkers"
+    },
+    {
+      "id": "toc-039",
+      "pdfPage": 7,
+      "kind": "section",
+      "chapter": "chapter-4",
+      "sourcePrintedPage": "48",
+      "targetPdfPage": 63,
+      "text": "Practice Exercises"
+    },
+    {
+      "id": "toc-040",
+      "pdfPage": 7,
+      "kind": "section",
+      "chapter": "chapter-4",
+      "sourcePrintedPage": "49",
+      "targetPdfPage": 64,
+      "text": "Sample Responses"
+    },
+    {
+      "id": "toc-041",
+      "pdfPage": 7,
+      "kind": "chapter_or_front_matter",
+      "chapter": "chapter-5",
+      "sourcePrintedPage": "52",
+      "targetPdfPage": 67,
+      "text": "Chapter 5 What Are the Value and Descriptive Assumptions?"
+    },
+    {
+      "id": "toc-042",
+      "pdfPage": 7,
+      "kind": "section",
+      "chapter": "chapter-5",
+      "sourcePrintedPage": "54",
+      "targetPdfPage": 69,
+      "text": "General Guide for Identifying Assumptions"
+    },
+    {
+      "id": "toc-043",
+      "pdfPage": 7,
+      "kind": "section",
+      "chapter": "chapter-5",
+      "sourcePrintedPage": "55",
+      "targetPdfPage": 70,
+      "text": "Value Conflicts and Assumptions"
+    },
+    {
+      "id": "toc-044",
+      "pdfPage": 7,
+      "kind": "section",
+      "chapter": "chapter-5",
+      "sourcePrintedPage": "56",
+      "targetPdfPage": 71,
+      "text": "From Values to Value Assumptions"
+    },
+    {
+      "id": "toc-045",
+      "pdfPage": 7,
+      "kind": "section",
+      "chapter": "chapter-5",
+      "sourcePrintedPage": "57",
+      "targetPdfPage": 72,
+      "text": "Typical Value Conflicts"
+    },
+    {
+      "id": "toc-046",
+      "pdfPage": 7,
+      "kind": "section",
+      "chapter": "chapter-5",
+      "sourcePrintedPage": "57",
+      "targetPdfPage": 72,
+      "text": "The Communicator’s Background as a Clue to Value Assumptions"
+    },
+    {
+      "id": "toc-047",
+      "pdfPage": 7,
+      "kind": "section",
+      "chapter": "chapter-5",
+      "sourcePrintedPage": "58",
+      "targetPdfPage": 73,
+      "text": "Consequences as Clues to Value Assumptions"
+    },
+    {
+      "id": "toc-048",
+      "pdfPage": 7,
+      "kind": "section",
+      "chapter": "chapter-5",
+      "sourcePrintedPage": "59",
+      "targetPdfPage": 74,
+      "text": "More Hints for Finding Value Assumptions"
+    },
+    {
+      "id": "toc-049",
+      "pdfPage": 7,
+      "kind": "section",
+      "chapter": "chapter-5",
+      "sourcePrintedPage": "59",
+      "targetPdfPage": 74,
+      "text": "The Value of Knowing the Value Priorities of Others"
+    },
+    {
+      "id": "toc-050",
+      "pdfPage": 7,
+      "kind": "section",
+      "chapter": "chapter-5",
+      "sourcePrintedPage": "60",
+      "targetPdfPage": 75,
+      "text": "Values and Relativism"
+    },
+    {
+      "id": "toc-051",
+      "pdfPage": 7,
+      "kind": "section",
+      "chapter": "chapter-5",
+      "sourcePrintedPage": "60",
+      "targetPdfPage": 75,
+      "text": "Identifying and Evaluating Descriptive Assumptions"
+    },
+    {
+      "id": "toc-052",
+      "pdfPage": 7,
+      "kind": "section",
+      "chapter": "chapter-5",
+      "sourcePrintedPage": "61",
+      "targetPdfPage": 76,
+      "text": "Illustrating Descriptive Assumptions"
+    },
+    {
+      "id": "toc-053",
+      "pdfPage": 7,
+      "kind": "section",
+      "chapter": "chapter-5",
+      "sourcePrintedPage": "62",
+      "targetPdfPage": 77,
+      "text": "Common Descriptive Assumptions"
+    },
+    {
+      "id": "toc-054",
+      "pdfPage": 7,
+      "kind": "section",
+      "chapter": "chapter-5",
+      "sourcePrintedPage": "63",
+      "targetPdfPage": 78,
+      "text": "Clues for Locating Assumptions"
+    },
+    {
+      "id": "toc-055",
+      "pdfPage": 7,
+      "kind": "section",
+      "chapter": "chapter-5",
+      "sourcePrintedPage": "64",
+      "targetPdfPage": 79,
+      "text": "Writing and Speaking as Critical Thinkers"
+    },
+    {
+      "id": "toc-056",
+      "pdfPage": 7,
+      "kind": "section",
+      "chapter": "chapter-5",
+      "sourcePrintedPage": "68",
+      "targetPdfPage": 83,
+      "text": "Practice Exercises"
+    },
+    {
+      "id": "toc-057",
+      "pdfPage": 7,
+      "kind": "section",
+      "chapter": "chapter-5",
+      "sourcePrintedPage": "69",
+      "targetPdfPage": 84,
+      "text": "Sample Responses"
+    },
+    {
+      "id": "toc-058",
+      "pdfPage": 7,
+      "kind": "chapter_or_front_matter",
+      "chapter": "chapter-6",
+      "sourcePrintedPage": "71",
+      "targetPdfPage": 86,
+      "text": "Chapter 6 Are There Any Fallacies in the Reasoning?"
+    },
+    {
+      "id": "toc-059",
+      "pdfPage": 7,
+      "kind": "section",
+      "chapter": "chapter-6",
+      "sourcePrintedPage": "73",
+      "targetPdfPage": 88,
+      "text": "A Questioning Approach to Finding Reasoning Fallacies"
+    },
+    {
+      "id": "toc-060",
+      "pdfPage": 7,
+      "kind": "section",
+      "chapter": "chapter-6",
+      "sourcePrintedPage": "73",
+      "targetPdfPage": 88,
+      "text": "Evaluating Assumptions as a Starting Point"
+    },
+    {
+      "id": "toc-061",
+      "pdfPage": 8,
+      "kind": "section",
+      "chapter": "chapter-6",
+      "sourcePrintedPage": "76",
+      "targetPdfPage": 91,
+      "text": "Discovering Other Common Reasoning Fallacies"
+    },
+    {
+      "id": "toc-062",
+      "pdfPage": 8,
+      "kind": "section",
+      "chapter": "chapter-6",
+      "sourcePrintedPage": "81",
+      "targetPdfPage": 96,
+      "text": "Looking for Diversions"
+    },
+    {
+      "id": "toc-063",
+      "pdfPage": 8,
+      "kind": "section",
+      "chapter": "chapter-6",
+      "sourcePrintedPage": "82",
+      "targetPdfPage": 97,
+      "text": "Sleight of Hand: Begging the Question"
+    },
+    {
+      "id": "toc-064",
+      "pdfPage": 8,
+      "kind": "section",
+      "chapter": "chapter-6",
+      "sourcePrintedPage": "83",
+      "targetPdfPage": 98,
+      "text": "Summary of Reasoning Errors"
+    },
+    {
+      "id": "toc-065",
+      "pdfPage": 8,
+      "kind": "section",
+      "chapter": "chapter-6",
+      "sourcePrintedPage": "84",
+      "targetPdfPage": 99,
+      "text": "Expanding Your Knowledge of Fallacies"
+    },
+    {
+      "id": "toc-066",
+      "pdfPage": 8,
+      "kind": "section",
+      "chapter": "chapter-6",
+      "sourcePrintedPage": "84",
+      "targetPdfPage": 99,
+      "text": "Practice Exercises"
+    },
+    {
+      "id": "toc-067",
+      "pdfPage": 8,
+      "kind": "section",
+      "chapter": "chapter-6",
+      "sourcePrintedPage": "86",
+      "targetPdfPage": 101,
+      "text": "Sample Responses"
+    },
+    {
+      "id": "toc-068",
+      "pdfPage": 8,
+      "kind": "chapter_or_front_matter",
+      "chapter": "chapter-7",
+      "sourcePrintedPage": "88",
+      "targetPdfPage": 103,
+      "text": "Chapter 7 The Worth of Personal Experience, Case Examples, Testimonials, and Statements of Authority as Evidence"
+    },
+    {
+      "id": "toc-069",
+      "pdfPage": 8,
+      "kind": "section",
+      "chapter": "chapter-7",
+      "sourcePrintedPage": "89",
+      "targetPdfPage": 104,
+      "text": "Fact or Opinion?"
+    },
+    {
+      "id": "toc-070",
+      "pdfPage": 8,
+      "kind": "section",
+      "chapter": "chapter-7",
+      "sourcePrintedPage": "90",
+      "targetPdfPage": 105,
+      "text": "The Need for Dependable Evidence"
+    },
+    {
+      "id": "toc-071",
+      "pdfPage": 8,
+      "kind": "section",
+      "chapter": "chapter-7",
+      "sourcePrintedPage": "91",
+      "targetPdfPage": 106,
+      "text": "Sources of Evidence"
+    },
+    {
+      "id": "toc-072",
+      "pdfPage": 8,
+      "kind": "section",
+      "chapter": "chapter-7",
+      "sourcePrintedPage": "92",
+      "targetPdfPage": 107,
+      "text": "Personal Experience as Evidence"
+    },
+    {
+      "id": "toc-073",
+      "pdfPage": 8,
+      "kind": "section",
+      "chapter": "chapter-7",
+      "sourcePrintedPage": "93",
+      "targetPdfPage": 108,
+      "text": "Case Examples as Evidence"
+    },
+    {
+      "id": "toc-074",
+      "pdfPage": 8,
+      "kind": "section",
+      "chapter": "chapter-7",
+      "sourcePrintedPage": "93",
+      "targetPdfPage": 108,
+      "text": "Testimonials as Evidence"
+    },
+    {
+      "id": "toc-075",
+      "pdfPage": 8,
+      "kind": "section",
+      "chapter": "chapter-7",
+      "sourcePrintedPage": "95",
+      "targetPdfPage": 110,
+      "text": "Appeals to Authority as Evidence"
+    },
+    {
+      "id": "toc-076",
+      "pdfPage": 8,
+      "kind": "section",
+      "chapter": "chapter-7",
+      "sourcePrintedPage": "97",
+      "targetPdfPage": 112,
+      "text": "Practice Exercises"
+    },
+    {
+      "id": "toc-077",
+      "pdfPage": 8,
+      "kind": "section",
+      "chapter": "chapter-7",
+      "sourcePrintedPage": "99",
+      "targetPdfPage": 114,
+      "text": "Sample Responses"
+    },
+    {
+      "id": "toc-078",
+      "pdfPage": 8,
+      "kind": "chapter_or_front_matter",
+      "chapter": "chapter-8",
+      "sourcePrintedPage": "100",
+      "targetPdfPage": 115,
+      "text": "Chapter 8 How Good Is the Evidence: Personal Observation and Research Studies?"
+    },
+    {
+      "id": "toc-079",
+      "pdfPage": 8,
+      "kind": "section",
+      "chapter": "chapter-8",
+      "sourcePrintedPage": "100",
+      "targetPdfPage": 115,
+      "text": "Personal Observation as Evidence"
+    },
+    {
+      "id": "toc-080",
+      "pdfPage": 8,
+      "kind": "section",
+      "chapter": "chapter-8",
+      "sourcePrintedPage": "101",
+      "targetPdfPage": 116,
+      "text": "Biased Surveys and Questionnaires"
+    },
+    {
+      "id": "toc-081",
+      "pdfPage": 8,
+      "kind": "section",
+      "chapter": "chapter-8",
+      "sourcePrintedPage": "103",
+      "targetPdfPage": 118,
+      "text": "Research Studies as Evidence"
+    },
+    {
+      "id": "toc-082",
+      "pdfPage": 8,
+      "kind": "section",
+      "chapter": "chapter-8",
+      "sourcePrintedPage": "104",
+      "targetPdfPage": 119,
+      "text": "General Problems with Research Findings"
+    },
+    {
+      "id": "toc-083",
+      "pdfPage": 8,
+      "kind": "section",
+      "chapter": "chapter-8",
+      "sourcePrintedPage": "108",
+      "targetPdfPage": 123,
+      "text": "Generalizing From the Research Sample"
+    },
+    {
+      "id": "toc-084",
+      "pdfPage": 8,
+      "kind": "section",
+      "chapter": "chapter-8",
+      "sourcePrintedPage": "109",
+      "targetPdfPage": 124,
+      "text": "Generalizing From the Research Measures"
+    },
+    {
+      "id": "toc-085",
+      "pdfPage": 8,
+      "kind": "section",
+      "chapter": "chapter-8",
+      "sourcePrintedPage": "111",
+      "targetPdfPage": 126,
+      "text": "When You Can Most Trust Expert Opinion"
+    },
+    {
+      "id": "toc-086",
+      "pdfPage": 8,
+      "kind": "section",
+      "chapter": "chapter-8",
+      "sourcePrintedPage": "112",
+      "targetPdfPage": 127,
+      "text": "Research and the Internet"
+    },
+    {
+      "id": "toc-087",
+      "pdfPage": 8,
+      "kind": "section",
+      "chapter": "chapter-8",
+      "sourcePrintedPage": "113",
+      "targetPdfPage": 128,
+      "text": "Writing and Speaking as Critical Thinkers"
+    },
+    {
+      "id": "toc-088",
+      "pdfPage": 8,
+      "kind": "section",
+      "chapter": "chapter-8",
+      "sourcePrintedPage": "116",
+      "targetPdfPage": 131,
+      "text": "Practice Exercises"
+    },
+    {
+      "id": "toc-089",
+      "pdfPage": 8,
+      "kind": "section",
+      "chapter": "chapter-8",
+      "sourcePrintedPage": "117",
+      "targetPdfPage": 132,
+      "text": "Sample Responses"
+    },
+    {
+      "id": "toc-090",
+      "pdfPage": 8,
+      "kind": "chapter_or_front_matter",
+      "chapter": "chapter-9",
+      "sourcePrintedPage": "119",
+      "targetPdfPage": 134,
+      "text": "Chapter 9 Are There Rival Causes?"
+    },
+    {
+      "id": "toc-091",
+      "pdfPage": 8,
+      "kind": "section",
+      "chapter": "chapter-9",
+      "sourcePrintedPage": "120",
+      "targetPdfPage": 135,
+      "text": "When to Look for Rival Causes"
+    },
+    {
+      "id": "toc-092",
+      "pdfPage": 8,
+      "kind": "section",
+      "chapter": "chapter-9",
+      "sourcePrintedPage": "121",
+      "targetPdfPage": 136,
+      "text": "The Pervasiveness of Rival Causes"
+    },
+    {
+      "id": "toc-093",
+      "pdfPage": 9,
+      "kind": "section",
+      "chapter": "chapter-9",
+      "sourcePrintedPage": "122",
+      "targetPdfPage": 137,
+      "text": "Detecting Rival Causes"
+    },
+    {
+      "id": "toc-094",
+      "pdfPage": 9,
+      "kind": "section",
+      "chapter": "chapter-9",
+      "sourcePrintedPage": "122",
+      "targetPdfPage": 137,
+      "text": "The Cause or a Cause"
+    },
+    {
+      "id": "toc-095",
+      "pdfPage": 9,
+      "kind": "section",
+      "chapter": "chapter-9",
+      "sourcePrintedPage": "123",
+      "targetPdfPage": 138,
+      "text": "Multiple Perspectives as a Guide to Rival Causes"
+    },
+    {
+      "id": "toc-096",
+      "pdfPage": 9,
+      "kind": "section",
+      "chapter": "chapter-9",
+      "sourcePrintedPage": "124",
+      "targetPdfPage": 139,
+      "text": "Confusing Causation with Association"
+    },
+    {
+      "id": "toc-097",
+      "pdfPage": 9,
+      "kind": "section",
+      "chapter": "chapter-9",
+      "sourcePrintedPage": "125",
+      "targetPdfPage": 140,
+      "text": "Confusing “After This” with “Because of This”"
+    },
+    {
+      "id": "toc-098",
+      "pdfPage": 9,
+      "kind": "section",
+      "chapter": "chapter-9",
+      "sourcePrintedPage": "126",
+      "targetPdfPage": 141,
+      "text": "Explaining Individual Events or Acts"
+    },
+    {
+      "id": "toc-099",
+      "pdfPage": 9,
+      "kind": "section",
+      "chapter": "chapter-9",
+      "sourcePrintedPage": "127",
+      "targetPdfPage": 142,
+      "text": "Evaluating Rival Causes"
+    },
+    {
+      "id": "toc-100",
+      "pdfPage": 9,
+      "kind": "section",
+      "chapter": "chapter-9",
+      "sourcePrintedPage": "127",
+      "targetPdfPage": 142,
+      "text": "Rival Causes and Your Own Communication"
+    },
+    {
+      "id": "toc-101",
+      "pdfPage": 9,
+      "kind": "section",
+      "chapter": "chapter-9",
+      "sourcePrintedPage": "128",
+      "targetPdfPage": 143,
+      "text": "Exploring Potential Causes"
+    },
+    {
+      "id": "toc-102",
+      "pdfPage": 9,
+      "kind": "section",
+      "chapter": "chapter-9",
+      "sourcePrintedPage": "129",
+      "targetPdfPage": 144,
+      "text": "Practice Exercises"
+    },
+    {
+      "id": "toc-103",
+      "pdfPage": 9,
+      "kind": "section",
+      "chapter": "chapter-9",
+      "sourcePrintedPage": "130",
+      "targetPdfPage": 145,
+      "text": "Sample Responses"
+    },
+    {
+      "id": "toc-104",
+      "pdfPage": 9,
+      "kind": "chapter_or_front_matter",
+      "chapter": "chapter-10",
+      "sourcePrintedPage": "133",
+      "targetPdfPage": 148,
+      "text": "Chapter 10 Are Any Statistics Deceptive?"
+    },
+    {
+      "id": "toc-105",
+      "pdfPage": 9,
+      "kind": "section",
+      "chapter": "chapter-10",
+      "sourcePrintedPage": "134",
+      "targetPdfPage": 149,
+      "text": "Unknowable and Biased Statistics"
+    },
+    {
+      "id": "toc-106",
+      "pdfPage": 9,
+      "kind": "section",
+      "chapter": "chapter-10",
+      "sourcePrintedPage": "135",
+      "targetPdfPage": 150,
+      "text": "Confusing Averages"
+    },
+    {
+      "id": "toc-107",
+      "pdfPage": 9,
+      "kind": "section",
+      "chapter": "chapter-10",
+      "sourcePrintedPage": "137",
+      "targetPdfPage": 152,
+      "text": "Measurement Errors"
+    },
+    {
+      "id": "toc-108",
+      "pdfPage": 9,
+      "kind": "section",
+      "chapter": "chapter-10",
+      "sourcePrintedPage": "137",
+      "targetPdfPage": 152,
+      "text": "Concluding One Thing, Proving Another"
+    },
+    {
+      "id": "toc-109",
+      "pdfPage": 9,
+      "kind": "section",
+      "chapter": "chapter-10",
+      "sourcePrintedPage": "138",
+      "targetPdfPage": 153,
+      "text": "Deceiving by Omitting Information"
+    },
+    {
+      "id": "toc-110",
+      "pdfPage": 9,
+      "kind": "section",
+      "chapter": "chapter-10",
+      "sourcePrintedPage": "140",
+      "targetPdfPage": 155,
+      "text": "Using Statistics in Your Writing"
+    },
+    {
+      "id": "toc-111",
+      "pdfPage": 9,
+      "kind": "section",
+      "chapter": "chapter-10",
+      "sourcePrintedPage": "140",
+      "targetPdfPage": 155,
+      "text": "Practice Exercises"
+    },
+    {
+      "id": "toc-112",
+      "pdfPage": 9,
+      "kind": "section",
+      "chapter": "chapter-10",
+      "sourcePrintedPage": "141",
+      "targetPdfPage": 156,
+      "text": "Sample Responses"
+    },
+    {
+      "id": "toc-113",
+      "pdfPage": 9,
+      "kind": "chapter_or_front_matter",
+      "chapter": "chapter-11",
+      "sourcePrintedPage": "143",
+      "targetPdfPage": 158,
+      "text": "Chapter 11 What Significant Information Is Omitted?"
+    },
+    {
+      "id": "toc-114",
+      "pdfPage": 9,
+      "kind": "section",
+      "chapter": "chapter-11",
+      "sourcePrintedPage": "144",
+      "targetPdfPage": 159,
+      "text": "The Benefits of Detecting Omitted Information"
+    },
+    {
+      "id": "toc-115",
+      "pdfPage": 9,
+      "kind": "section",
+      "chapter": "chapter-11",
+      "sourcePrintedPage": "145",
+      "targetPdfPage": 160,
+      "text": "The Certainty of Incomplete Reasoning"
+    },
+    {
+      "id": "toc-116",
+      "pdfPage": 9,
+      "kind": "section",
+      "chapter": "chapter-11",
+      "sourcePrintedPage": "146",
+      "targetPdfPage": 161,
+      "text": "Questions That Identify Omitted Information"
+    },
+    {
+      "id": "toc-117",
+      "pdfPage": 9,
+      "kind": "section",
+      "chapter": "chapter-11",
+      "sourcePrintedPage": "146",
+      "targetPdfPage": 161,
+      "text": "But We Need to Know the Numbers"
+    },
+    {
+      "id": "toc-118",
+      "pdfPage": 9,
+      "kind": "section",
+      "chapter": "chapter-11",
+      "sourcePrintedPage": "148",
+      "targetPdfPage": 163,
+      "text": "The Importance of the Negative View"
+    },
+    {
+      "id": "toc-119",
+      "pdfPage": 9,
+      "kind": "section",
+      "chapter": "chapter-11",
+      "sourcePrintedPage": "149",
+      "targetPdfPage": 164,
+      "text": "Omitted Information That Remains Missing"
+    },
+    {
+      "id": "toc-120",
+      "pdfPage": 9,
+      "kind": "section",
+      "chapter": "chapter-11",
+      "sourcePrintedPage": "150",
+      "targetPdfPage": 165,
+      "text": "Writing and Speaking as Critical Thinkers"
+    },
+    {
+      "id": "toc-121",
+      "pdfPage": 9,
+      "kind": "section",
+      "chapter": "chapter-11",
+      "sourcePrintedPage": "153",
+      "targetPdfPage": 168,
+      "text": "Practice Exercises"
+    },
+    {
+      "id": "toc-122",
+      "pdfPage": 9,
+      "kind": "section",
+      "chapter": "chapter-11",
+      "sourcePrintedPage": "154",
+      "targetPdfPage": 169,
+      "text": "Sample Responses"
+    },
+    {
+      "id": "toc-123",
+      "pdfPage": 9,
+      "kind": "chapter_or_front_matter",
+      "chapter": "chapter-12",
+      "sourcePrintedPage": "155",
+      "targetPdfPage": 170,
+      "text": "Chapter 12 What Reasonable Conclusions Are Possible?"
+    },
+    {
+      "id": "toc-124",
+      "pdfPage": 9,
+      "kind": "section",
+      "chapter": "chapter-12",
+      "sourcePrintedPage": "156",
+      "targetPdfPage": 171,
+      "text": "Dichotomous Thinking: Impediment to Considering Multiple Conclusions"
+    },
+    {
+      "id": "toc-125",
+      "pdfPage": 10,
+      "kind": "section",
+      "chapter": "chapter-12",
+      "sourcePrintedPage": "157",
+      "targetPdfPage": 172,
+      "text": "Grey Thinking: Two Sides or Many?"
+    },
+    {
+      "id": "toc-126",
+      "pdfPage": 10,
+      "kind": "section",
+      "chapter": "chapter-12",
+      "sourcePrintedPage": "158",
+      "targetPdfPage": 173,
+      "text": "Productivity of If-Clauses"
+    },
+    {
+      "id": "toc-127",
+      "pdfPage": 10,
+      "kind": "section",
+      "chapter": "chapter-12",
+      "sourcePrintedPage": "159",
+      "targetPdfPage": 174,
+      "text": "The Liberating Effect of Recognizing Alternative Conclusions"
+    },
+    {
+      "id": "toc-128",
+      "pdfPage": 10,
+      "kind": "section",
+      "chapter": "chapter-12",
+      "sourcePrintedPage": "159",
+      "targetPdfPage": 174,
+      "text": "Summary"
+    },
+    {
+      "id": "toc-129",
+      "pdfPage": 10,
+      "kind": "section",
+      "chapter": "chapter-12",
+      "sourcePrintedPage": "160",
+      "targetPdfPage": 175,
+      "text": "Practice Exercises"
+    },
+    {
+      "id": "toc-130",
+      "pdfPage": 10,
+      "kind": "section",
+      "chapter": "chapter-12",
+      "sourcePrintedPage": "161",
+      "targetPdfPage": 176,
+      "text": "Sample Responses"
+    },
+    {
+      "id": "toc-131",
+      "pdfPage": 10,
+      "kind": "chapter_or_front_matter",
+      "chapter": "chapter-13",
+      "sourcePrintedPage": "163",
+      "targetPdfPage": 178,
+      "text": "Chapter 13 Speed Bumps Interfering with Your Critical Thinking"
+    },
+    {
+      "id": "toc-132",
+      "pdfPage": 10,
+      "kind": "section",
+      "chapter": "chapter-13",
+      "sourcePrintedPage": "163",
+      "targetPdfPage": 178,
+      "text": "The Discomfort of Asking the Right Questions"
+    },
+    {
+      "id": "toc-133",
+      "pdfPage": 10,
+      "kind": "section",
+      "chapter": "chapter-13",
+      "sourcePrintedPage": "164",
+      "targetPdfPage": 179,
+      "text": "Thinking Too Quickly"
+    },
+    {
+      "id": "toc-134",
+      "pdfPage": 10,
+      "kind": "section",
+      "chapter": "chapter-13",
+      "sourcePrintedPage": "164",
+      "targetPdfPage": 179,
+      "text": "Stereotypes"
+    },
+    {
+      "id": "toc-135",
+      "pdfPage": 10,
+      "kind": "section",
+      "chapter": "chapter-13",
+      "sourcePrintedPage": "165",
+      "targetPdfPage": 180,
+      "text": "Mental Habits That Betray Us"
+    },
+    {
+      "id": "toc-136",
+      "pdfPage": 10,
+      "kind": "section",
+      "chapter": "chapter-13",
+      "sourcePrintedPage": "165",
+      "targetPdfPage": 180,
+      "text": "Halo Effect"
+    },
+    {
+      "id": "toc-137",
+      "pdfPage": 10,
+      "kind": "section",
+      "chapter": "chapter-13",
+      "sourcePrintedPage": "166",
+      "targetPdfPage": 181,
+      "text": "Belief Perseverance"
+    },
+    {
+      "id": "toc-138",
+      "pdfPage": 10,
+      "kind": "section",
+      "chapter": "chapter-13",
+      "sourcePrintedPage": "167",
+      "targetPdfPage": 182,
+      "text": "Availability Heuristic"
+    },
+    {
+      "id": "toc-139",
+      "pdfPage": 10,
+      "kind": "section",
+      "chapter": "chapter-13",
+      "sourcePrintedPage": "167",
+      "targetPdfPage": 182,
+      "text": "Answering the Wrong Question"
+    },
+    {
+      "id": "toc-140",
+      "pdfPage": 10,
+      "kind": "section",
+      "chapter": "chapter-13",
+      "sourcePrintedPage": "168",
+      "targetPdfPage": 183,
+      "text": "Egocentrism"
+    },
+    {
+      "id": "toc-141",
+      "pdfPage": 10,
+      "kind": "section",
+      "chapter": "chapter-13",
+      "sourcePrintedPage": "169",
+      "targetPdfPage": 184,
+      "text": "Wishful Thinking: Perhaps the Biggest Single Speed Bump on the Road to Critical Thinking"
+    },
+    {
+      "id": "toc-142",
+      "pdfPage": 10,
+      "kind": "section",
+      "chapter": "chapter-13",
+      "sourcePrintedPage": "170",
+      "targetPdfPage": 185,
+      "text": "Final Words"
+    },
+    {
+      "id": "toc-143",
+      "pdfPage": 10,
+      "kind": "chapter_or_front_matter",
+      "chapter": null,
+      "sourcePrintedPage": "173",
+      "targetPdfPage": 188,
+      "text": "Index"
+    }
+  ],
+  "pageHeaders": [
+    {
+      "pdfPage": 6,
+      "printedPage": "v"
+    },
+    {
+      "pdfPage": 7,
+      "printedPage": "vi"
+    },
+    {
+      "pdfPage": 8,
+      "printedPage": "vii"
+    },
+    {
+      "pdfPage": 9,
+      "printedPage": "viii"
+    },
+    {
+      "pdfPage": 10,
+      "printedPage": "ix"
+    }
+  ],
+  "notes": [
+    "完整目录保留章、子节和原书印刷页码；sourcePrintedPage 属于原书印刷页码而非目录本身的 PDF 页码。",
+    "第 6 章、9 章和 12 章目录跨 PDF 页面，块依阅读顺序连续编号。",
+    "目录页没有待翻译的独立图片；页面是两栏对齐的排版文本，列对齐以结构化 sourcePrintedPage 表达。"
+  ]
+}
