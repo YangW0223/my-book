@@ -33,7 +33,7 @@
 
 - [chapter-10.json](./chapter-10.json)：第 10 章 PDF 148–157 页 60 个英中对应初译块；均**未审校**，两张统计图形待可视核对。[英文来源](../sources/chapter-10.json) · [问题日志](../issues/chapter-10.md)。
 
-- [chapter-11.json](./chapter-11.json)：PDF 第 158–169 页共 12 个页级英文／中文初译块；未经三遍自检及独立审校。[英文来源](../sources/chapter-11.json) · [问题日志](../issues/chapter-11.md)。
+- [chapter-11.json](./chapter-11.json)：PDF 第 158–169 页12个页级英中草稿块，已完成译者三遍文本自检、尚待独立审校。[英文来源](../sources/chapter-11.json) · [问题日志](../issues/chapter-11.md)。
 
 - [chapter-12.json](./chapter-12.json)：PDF 170–177 页，44 个英中对应初译块；未经三遍自检或独立审校。[英文来源](../sources/chapter-12.json) · [待审问题](../issues/chapter-12.md)。
 

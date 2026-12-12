@@ -328,14 +328,17 @@
       "title": "What Significant Information Is Omitted?",
       "titleZhWorking": "遗漏了哪些重要信息？",
       "estimatedEnglishWords": 4948,
-      "chapterSectionAuditStatus": "English 12 full-page text blocks and Chinese initial draft paired; Exhibit 11-1 and 9-category list need visual alignment and fine grained paragraph audit",
-      "translatorSelfReviewStatus": "not_started",
+      "chapterSectionAuditStatus": "12/12 page-level source/draft blocks completed three-pass translator text check; PDF pages 158–169 visually overviewed and key exhibits checked; independent visual/paragraph audit pending",
+      "translatorSelfReviewStatus": "completed_pending_independent_review",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/chapter-11.json",
       "draftPath": "drafts/chapter-11.json",
       "sourceBlockCount": 12,
       "issueLogPath": "issues/chapter-11.md",
-      "openIssueCount": 11
+      "openIssueCount": 11,
+      "sourceSha256": "681c6c339cc09fccf110eb25b26b9c9a2d214ea747220d033ed387d9a27950f0",
+      "draftSha256": "04bb23ea9aa9c7accdfa9dc85be4085a7184ed4a8bb10fcb9411d04f0f4e2e73",
+      "selfReviewReportPath": "proofreading/chapter-11.md"
     },
     {
       "id": "chapter-12",
@@ -449,5 +452,5 @@
     }
   ],
   "lastPlanningAudit": "2026-12-12: PDF metadata, TOC, bookmarks and section boundary audit completed; full visual QA not yet performed",
-  "lastContentProgressAudit": "2026-12-12: chapter10 60-block three-pass self-review, mean qualifier repair, 12 OPEN independent review"
+  "lastContentProgressAudit": "2026-12-12: chapter11 12/12 page-level blocks translator three-pass self-check; no independent review; 11 OPEN issues"
 }
