@@ -1,34 +1,35 @@
 {
   "version": 1,
   "bookId": "asking-the-right-questions",
-  "sourceSnapshot": "b3ffe256020b1dae16462b37f053e14b681a609f",
+  "sourceSnapshot": "b2814c5fa5febf8a16a8b9ac1da61683252b1755",
   "date": "2026-12-12",
-  "scope": "历史编号保留，新增原件复核发现；分类及复核不构成独立G2放行",
-  "count": 314,
+  "scope": "独立对校。previousVerification 保存前轮记录，latestVerification 对应本轮稿件。source_documented 表示已确认原书写法及译法，不代表外部事实已证实。",
+  "count": 315,
   "counts": {
-    "recorded_defect": 211,
-    "translation_risk": 19,
+    "recorded_defect": 212,
     "source_question": 18,
     "visual_task": 19,
-    "acceptance_check": 47
+    "acceptance_check": 47,
+    "translation_risk": 19
   },
   "statusCounts": {
-    "fixed_pending_review": 211,
+    "verified_fixed": 2,
     "needs_verification": 37,
     "layout_pending": 19,
-    "pending_check": 47
+    "pending_check": 47,
+    "fixed_pending_review": 210
   },
   "items": [
     {
       "id": "FM-IND-01",
       "unit": "front-matter",
       "category": "recorded_defect",
-      "status": "fixed_pending_review",
+      "status": "verified_fixed",
       "gate": "G2",
       "revisionReported": true,
       "legacyStatus": "OPEN",
       "recordPath": "issues/front-matter.md",
-      "latestVerification": {
+      "previousVerification": {
         "date": "2026-12-12",
         "reviewedCommit": "6e82cf02c5dd05f39289ebce745313e63a424eb1",
         "scope": "实际PDF第5页、p5-019/p5-023及对应当前源译稿",
@@ -36,6 +37,12 @@
         "independence": "not_verified",
         "evidence": "proofreading/front-matter.md",
         "draftSha256": "f43a623dc4e2327e2f212b6d3ba561cd33a542fc3014434ddeeae26c8cb6ffef"
+      },
+      "latestVerification": {
+        "reviewer": "front",
+        "evidence": "proofreading/front-matter.md",
+        "result": "verified_fixed",
+        "draftSha256": "9f77544b2cc3268a5bfad31c21d8625d66332b693b1953a230b9434b02634230"
       }
     },
     {
@@ -6172,6 +6179,22 @@
         "independence": "not_verified",
         "sourceSha256": "81b64ab4cac63ed4a63cc6ec545aa4866c06251d8cd649c8bbb68de479badd67",
         "draftSha256": "5d7312e9253ab7e86eaf084f7612a9a024e597c885f7e52158ed770711a25ccf"
+      }
+    },
+    {
+      "id": "FM-R2-01",
+      "unit": "front-matter",
+      "category": "recorded_defect",
+      "severity": "P2",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "proofreading/front-matter.md",
+      "status": "verified_fixed",
+      "latestVerification": {
+        "reviewer": "front",
+        "evidence": "proofreading/front-matter.md",
+        "result": "verified_fixed",
+        "draftSha256": "9f77544b2cc3268a5bfad31c21d8625d66332b693b1953a230b9434b02634230"
       }
     }
   ]
