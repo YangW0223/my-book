@@ -61,7 +61,7 @@
 | 47 | conclusion | 结语 | 9781429969352_bm01.xhtml | 4690 | [conclusions](./todo/conclusions.md) | 未开始 |
 | 48 | appendix | 不确定性下的判断：启发式与偏差 | 9781429969352_bm02.xhtml、9781429969352_dm02.xhtml、footnote7.xhtml | 8304 | [appendix-a](./todo/appendix-a.md) | 未开始 |
 | 49 | appendix | 选择、价值与框架 | 9781429969352_bm03.xhtml、footnote8.xhtml | 8442 | [appendix-b](./todo/appendix-b.md) | 未开始 |
-| 50 | acknowledgments | 致谢 | 9781429969352_ack01.xhtml | 258 | [acknowledgments](./todo/acknowledgments.md) | 未开始 |
+| 50 | acknowledgments | 致谢 | 9781429969352_ack01.xhtml | 258 | [acknowledgments](./todo/acknowledgments.md) | 私人草稿已保存，待自检 |
 | 51 | notes | 集中尾注 | 9781429969352_notdis.xhtml、9781429969352_not01.xhtml | 16572 | [notes](./todo/notes.md) | 未开始 |
 | 52 | index | 索引 | 9781429969352_ind01.xhtml | 3229 | [index](./todo/index.md) | 未开始 |
 | 53 | author_bio | 作者简介 | abouttheauthor.xhtml | 57 | [about-the-author](./todo/about-the-author.md) | 未开始 |
@@ -173,3 +173,5 @@
 - 2026-12-12：chapter-32 初稿73块已存私人工作区（无独立审校）；源稿SHA与路径详见content-manifest.json。
 
 - 2026-12-12：chapter-33 初稿80块已存私人工作区（无独立审校）；原表格单元格保留来源映射，源稿SHA与路径详见content-manifest.json。
+
+- 2026-12-12：acknowledgments 初稿 2 块已存私人工作区（无独立审校）；源稿 SHA 与路径详见 content-manifest.json。

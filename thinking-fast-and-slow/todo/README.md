@@ -1,6 +1,6 @@
 # 《思考，快与慢》· TODO 总索引
 
-**正文草稿 33/38；草稿 40；独立审校 0；正式发布 0。** 共 55 个跟踪单元（包含 5 部标题与书前/书后资料）。[详细计划](../translation-plan.md) · [书内规则](../AGENTS.md) · [统一审校准则](../../TRANSLATION_STANDARDS.md)
+**正文草稿 33/38；草稿 41；独立审校 0；正式发布 0。** 共 55 个跟踪单元（包含 5 部标题与书前/书后资料）。[详细计划](../translation-plan.md) · [书内规则](../AGENTS.md) · [统一审校准则](../../TRANSLATION_STANDARDS.md)
 
 ## M0 准备
 - [x] 读取本次 EPUB、核对元数据、大小、SHA-256 与 ZIP 完整性。
@@ -63,7 +63,7 @@
 | 47 | conclusion | 结语 | 9781429969352_bm01.xhtml | 4690 | [conclusions](./conclusions.md) | 未开始 |
 | 48 | appendix | 不确定性下的判断：启发式与偏差 | 9781429969352_bm02.xhtml、9781429969352_dm02.xhtml、footnote7.xhtml | 8304 | [appendix-a](./appendix-a.md) | 未开始 |
 | 49 | appendix | 选择、价值与框架 | 9781429969352_bm03.xhtml、footnote8.xhtml | 8442 | [appendix-b](./appendix-b.md) | 未开始 |
-| 50 | acknowledgments | 致谢 | 9781429969352_ack01.xhtml | 258 | [acknowledgments](./acknowledgments.md) | 未开始 |
+| 50 | acknowledgments | 致谢 | 9781429969352_ack01.xhtml | 258 | [acknowledgments](./acknowledgments.md) | 私人草稿已保存，待自检 |
 | 51 | notes | 集中尾注 | 9781429969352_notdis.xhtml、9781429969352_not01.xhtml | 16572 | [notes](./notes.md) | 未开始 |
 | 52 | index | 索引 | 9781429969352_ind01.xhtml | 3229 | [index](./index.md) | 未开始 |
 | 53 | author_bio | 作者简介 | abouttheauthor.xhtml | 57 | [about-the-author](./about-the-author.md) | 未开始 |
@@ -159,3 +159,5 @@
 - 2026-12-12：chapter-32 私人初稿 73 块（正文55、尾注18），来源ID对齐检查通过，已归档；未进行三遍自检或独立审校。
 
 - 2026-12-12：chapter-33 私人初稿80块（正文70、尾注10，含一张音乐词典对照表的11个单元格文字块），来源ID对齐检查通过，已归档；未进行三遍自检或独立审校。
+
+- 2026-12-12：acknowledgments 私人初稿 2 块（含需保留资源），来源 ID 对齐检查通过，已归档；未进行三遍自检或独立审校。

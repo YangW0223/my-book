@@ -36,7 +36,7 @@
     "chapterCount": 38,
     "partCount": 5,
     "trackedUnits": 55,
-    "draftCount": 40,
+    "draftCount": 41,
     "independentReviewedCount": 0,
     "publishedCount": 0,
     "spineCoverage": 70
@@ -2329,9 +2329,31 @@
       "sections": [
         "致谢全文"
       ],
-      "status": "not_started",
+      "status": "draft",
       "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started"
+      "independentReviewStatus": "not_started",
+      "sourceBlockCount": 2,
+      "translatedBlockCount": 2,
+      "coverage": {
+        "expected": 2,
+        "translated": 2,
+        "missing": 0,
+        "duplicate": 0,
+        "withoutSource": 0
+      },
+      "sourceArchive": {
+        "location": "/my-book/thinking-fast-and-slow/sources/acknowledgments.json",
+        "sha256": "22ef4062a9a40718e2f4b76da1d4c0de00dfa1dc07c906c679d790cf6f312d65",
+        "sizeBytes": 4610
+      },
+      "draftArchive": {
+        "location": "/my-book/thinking-fast-and-slow/drafts/acknowledgments.json",
+        "sha256": "da9f302856bf43108c0011c24ec38f134cd22f75ff9bebd4f931b1336b3a62f6",
+        "sizeBytes": 2850
+      },
+      "storage": "private_library",
+      "sourceAuditNotes": "全部致谢人名、身份及作者自嘲语气保留；无尾注或图片。",
+      "proofreadingPath": "proofreading/acknowledgments.md"
     },
     {
       "id": "notes",
