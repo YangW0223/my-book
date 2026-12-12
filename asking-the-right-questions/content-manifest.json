@@ -153,7 +153,7 @@
     {
       "id": "chapter-5",
       "kind": "chapter",
-      "status": "not_started",
+      "status": "draft",
       "pdfPages": [
         67,
         85
@@ -161,9 +161,12 @@
       "title": "What Are the Value and Descriptive Assumptions?",
       "titleZhWorking": "有哪些价值观假设与描述性假设？",
       "estimatedEnglishWords": 7563,
-      "chapterSectionAuditStatus": "toc_checked_full_visual_audit_pending",
+      "chapterSectionAuditStatus": "PDF 67–85 source mapped; diagram p69, table p72, boxed list p83 visually checked, formal QA pending",
       "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started"
+      "independentReviewStatus": "not_started",
+      "sourcePath": "sources/chapter-5.json",
+      "draftPath": "drafts/chapter-5.json",
+      "sourceBlockCount": 113
     },
     {
       "id": "chapter-6",
@@ -352,5 +355,5 @@
     }
   ],
   "lastPlanningAudit": "2026-12-12: PDF metadata, TOC, bookmarks and section boundary audit completed; full visual QA not yet performed",
-  "lastContentProgressAudit": "2026-12-12: chapter 4 initial draft complete, independent review pending"
+  "lastContentProgressAudit": "2026-12-12: chapter 5 complete first draft (no G2 review)"
 }

@@ -20,3 +20,5 @@
 - [chapter-3.json](./chapter-3.json)：第 3 章 PDF 第 40–51 页，65 个英文源块；图 42、45 页与练习、示范回答已定位。
 
 - [chapter-4.json](./chapter-4.json)：第 4 章 PDF 52–66 页，81 个英文来源块，涵盖第 55 页关键词语图及实践练习。
+
+- [chapter-5.json](./chapter-5.json)：第 12 版第 5 章 PDF 67–85 页，113 个英文原文块；图 69、表 72、清单 83 定位。

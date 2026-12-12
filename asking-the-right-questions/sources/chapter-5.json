@@ -1,0 +1,883 @@
+{
+  "id": "chapter-5",
+  "kind": "chapter",
+  "number": 5,
+  "titleEn": "What Are the Value and Descriptive Assumptions?",
+  "originalSha256": "0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544",
+  "pdfPages": [
+    67,
+    85
+  ],
+  "printedPages": [
+    52,
+    70
+  ],
+  "format": "PDF",
+  "blocks": [
+    {
+      "id": "p67-001",
+      "pdfPage": 67,
+      "printedPage": 52,
+      "kind": "decorative_header",
+      "text": "C H A P T E R"
+    },
+    {
+      "id": "p67-002",
+      "pdfPage": 67,
+      "printedPage": 52,
+      "kind": "body_or_heading",
+      "text": "5 What Are the Value and Descriptive Assumptions?"
+    },
+    {
+      "id": "p67-003",
+      "pdfPage": 67,
+      "printedPage": 52,
+      "kind": "body_or_heading",
+      "text": "Learning Objectives 1. Explain the importance of locating the assumptions implicit in an argument. 2. Identify value assumptions in an argument. 3. Distinguish between value and descriptive assumptions. 4. Develop an appreciation of typical value conflict. 5. Apply the clues for locating descriptive conclusions."
+    },
+    {
+      "id": "p67-004",
+      "pdfPage": 67,
+      "printedPage": 52,
+      "kind": "body_or_heading",
+      "text": "A nyone trying to convince you to believe a particular position will make an attempt to present reasons consistent with that position. In other words, the reasons and conclusion fit to form a story. Hence, at first glance, almost every argument appears to “make sense.” The visible structure looks good. But the visible, stated reasons are not the only ideas that serve to prove or support the conclusion. Hidden or unstated beliefs provide an invisible structure that permits the visible structure to make sense. Consequently, this chapter about assumptions may well be the most powerful part of the text in terms of understanding and evaluating an argument. Let’s examine the importance of the hidden structure of assumptions by considering the following argument."
+    },
+    {
+      "id": "p67-005",
+      "pdfPage": 67,
+      "printedPage": 52,
+      "kind": "printed_page_number",
+      "text": "52"
+    },
+    {
+      "id": "p68-001",
+      "pdfPage": 68,
+      "printedPage": 53,
+      "kind": "running_header",
+      "text": "Chapter 5 • What Are the Value and Descriptive Assumptions? 53"
+    },
+    {
+      "id": "p68-002",
+      "pdfPage": 68,
+      "printedPage": 53,
+      "kind": "body_or_heading",
+      "text": "Local law enforcement needs to do more to impose consequences for pub- lic intoxication. Obviously, people are not taking enough initiative on their own to follow the laws; therefore, city police have to do something. How can we expect change without active enforcement?"
+    },
+    {
+      "id": "p68-003",
+      "pdfPage": 68,
+      "printedPage": 53,
+      "kind": "body_or_heading",
+      "text": "The reason—at first glance—supports the conclusion. If the city expects change in the behavior of its citizens, it follows that the city’s law enforcement should have to enforce that change. But it is also possible that the reason given can be true and yet not nec- essarily support the conclusion. What if you believe that it is the individual’s responsibility—not the collective responsibility of the government—to curb the extent of public intoxication? If so, from your perspective, the reason no longer supports the conclusion. This reasoning is convincing to you only if you agree with certain unstated beliefs that the writer has taken for granted. In this case, one belief taken for granted is that one value, collective responsibil- ity, is more desirable than another value, individual responsibility. In all arguments, there will be certain beliefs taken for granted by the writer. Typically, these ideas will not be stated. Just as you had to dig to find the intended meaning of words, you will have to find assumptions by reading between the lines. These beliefs are important invisible links in the reasoning structure, the glue that holds the entire argument together. Such beliefs answer the very important question of, “What idea is necessary to logically connect a reason to a conclusion?” The necessity of such links should seem obvious. With- out such links, how could one decide which of thousands of ideas qualify as reasons? Until you supply these links, you cannot truly understand the argument. This chapter can be particularly useful to you as a critical thinker because it prepares you to look at the full argument, not just its more attractive fea- tures. Your mind is taking its time, creating the components of the argument that the person offering it probably wishes to hide from you. As another illustration of the importance of assumptions, consider why you should work hard to master the skills and attitudes contained in this text. There are all kinds of reasons why you should not learn critical thinking. Care- ful thought is much more demanding of our energies than another decision- making approach like flipping a coin or asking the nearest self-confident expert what you should think and do. But this text is encouraging you to learn critical thinking. We are telling you that critical thinking is advantageous for you. Our advice is based on some invisible beliefs, and if you do not share those beliefs, our advice should not be followed. Critical thinkers believe that such values as autonomy, curiosity, and reasonableness are among the most important of human objectives. The end-product of critical thinking is some- one who is open to multiple points of view, assesses those perspectives with reasons and evidence, and then uses that assessment to make decisions about what to believe and what actions to take. We trust that you favor that portrayal of life and, consequently, that you will want to be a critical thinker."
+    },
+    {
+      "id": "p69-001",
+      "pdfPage": 69,
+      "printedPage": 54,
+      "kind": "running_header",
+      "text": "54 Chapter 5 • What Are the Value and Descriptive Assumptions?"
+    },
+    {
+      "id": "p69-002",
+      "pdfPage": 69,
+      "printedPage": 54,
+      "kind": "body_or_heading",
+      "text": "When trying to understand someone, your task is similar in many ways to having to reproduce a magic trick without having seen how the magician did the trick. You see the handkerchief go into the hat and the rabbit come out, but you are not aware of the magician’s hidden maneuvers. To under- stand the trick, you must discover these maneuvers. Likewise, in arguments, you must discover the hidden maneuvers, which, in actuality, are unstated ideas or beliefs. We shall refer to these unstated ideas as assumptions. To fully understand an argument, you must identify the assumptions. Assumptions are"
+    },
+    {
+      "id": "p69-003",
+      "pdfPage": 69,
+      "printedPage": 54,
+      "kind": "body_or_heading",
+      "text": "1. hidden or unstated (in most cases); 2. taken for granted; 3. influential in determining the conclusion; and 4. potentially deceptive."
+    },
+    {
+      "id": "p69-004",
+      "pdfPage": 69,
+      "printedPage": 54,
+      "kind": "diagram_label_or_caption",
+      "text": "? Critical Question: What are the assumptions? Implicit hidden structure"
+    },
+    {
+      "id": "p69-005",
+      "pdfPage": 69,
+      "printedPage": 54,
+      "kind": "diagram_label_or_caption",
+      "text": "Believed true by Influential in Key Attributes the person making determining the of Assumptions the argument conclusion"
+    },
+    {
+      "id": "p69-006",
+      "pdfPage": 69,
+      "printedPage": 54,
+      "kind": "diagram_label_or_caption",
+      "text": "Necessary for the Potentially reasons to lead to a deceptive particular conclusion"
+    },
+    {
+      "id": "p69-007",
+      "pdfPage": 69,
+      "printedPage": 54,
+      "kind": "diagram_label_or_caption",
+      "text": "Key Attributes of Assumptions"
+    },
+    {
+      "id": "p69-008",
+      "pdfPage": 69,
+      "printedPage": 54,
+      "kind": "body_or_heading",
+      "text": "General Guide for Identifying Assumptions When you seek assumptions, where and how should you look? Numerous assumptions exist in any book, discussion, or article, but you need to be con- cerned about relatively few. As you remember, the visible structure of an argu- ment consists of warrants and conclusions. But you are interested only in assumptions that affect the quality of this structure. You can restrict your search for assumptions, therefore, to the structure you have already learned to identify."
+    },
+    {
+      "id": "p70-001",
+      "pdfPage": 70,
+      "printedPage": 55,
+      "kind": "running_header",
+      "text": "Chapter 5 • What Are the Value and Descriptive Assumptions? 55"
+    },
+    {
+      "id": "p70-002",
+      "pdfPage": 70,
+      "printedPage": 55,
+      "kind": "body_or_heading",
+      "text": "In particular, there are two places to look for assumptions. Look for assumptions needed for the reason(s) to support the conclusions (linkage assumptions) and look for ones necessary for a reason to be true. We first introduce you to value assumptions and then to descriptive assumptions. Both are extremely influential in shaping arguments."
+    },
+    {
+      "id": "p70-003",
+      "pdfPage": 70,
+      "printedPage": 55,
+      "kind": "attention",
+      "text": "Attention: Look for both value and descriptive assumptions in the movement from reasons to the conclusion."
+    },
+    {
+      "id": "p70-004",
+      "pdfPage": 70,
+      "printedPage": 55,
+      "kind": "body_or_heading",
+      "text": "Note that reasons and the conclusion are also the places where we search for significant ambiguity. Once again, we are showing great respect for the importance of the reasons and the conclusion in a speech or an essay."
+    },
+    {
+      "id": "p70-005",
+      "pdfPage": 70,
+      "printedPage": 55,
+      "kind": "attention",
+      "text": "Attention: An assumption is a belief, usually unstated, that is taken for granted and supports the explicit reasoning."
+    },
+    {
+      "id": "p70-006",
+      "pdfPage": 70,
+      "printedPage": 55,
+      "kind": "body_or_heading",
+      "text": "Value Conflicts and Assumptions Why is it that some very reasonable people shout that abortion is murder, while other equally reasonable observers see abortion as an essential human right? Have you ever wondered why every U.S. president, regardless of his political beliefs, eventually gets involved in a dispute with the press over pub- lication of government information that he would prefer not to share? One extremely important reason for these different conclusions is the existence of value conflicts, or the differing values that stem from different frames of reference. For ethical or prescriptive arguments, an individual’s val- ues influence the reasons he provides and, consequently, his conclusion. For example, a major university recently announced the firing of 100 faculty members. Student reaction was immediately loud and negative, fueled by their concerns for the values of fairness (to fired faculty) and reliability (“We were promised particular sizes of classes”), but the university administration relied on the values of efficiency and frugality as the basis for its cost-cutting strategies. In fact, reasons will logically support the conclusion only when the value assumption is added to the reasoning. The argument that follows illustrates the role of a value assumption in a prescriptive argument."
+    },
+    {
+      "id": "p70-007",
+      "pdfPage": 70,
+      "printedPage": 55,
+      "kind": "body_or_heading",
+      "text": "We should not legalize recreational drugs. Such drugs cause too much street violence and other crimes."
+    },
+    {
+      "id": "p70-008",
+      "pdfPage": 70,
+      "printedPage": 55,
+      "kind": "body_or_heading",
+      "text": "Note that the reason logically supports the conclusion only if one takes for granted the idea that it is more important to value public safety than it is to value individual responsibility. Value assumptions are very important assumptions for"
+    },
+    {
+      "id": "p71-001",
+      "pdfPage": 71,
+      "printedPage": 56,
+      "kind": "running_header",
+      "text": "56 Chapter 5 • What Are the Value and Descriptive Assumptions?"
+    },
+    {
+      "id": "p71-002",
+      "pdfPage": 71,
+      "printedPage": 56,
+      "kind": "body_or_heading",
+      "text": "such arguments because they are directing the reasoning from behind a screen. The person trying to communicate with you may or may not be aware of these assumptions. You should make it a habit to identify the value assumptions on which the reasons are based. By value assumption, we mean a taken-for-granted belief about the rela- tive desirability of certain competing values. When authors take a position on a social controversy, they typically prefer one value over another value—they have value priorities or preferences; these preferences are their value assump- tions. To identify these priorities, you need to have a good grasp of what is meant by values. Consequently, this is a good time to review the introduction to values in Chapter 1."
+    },
+    {
+      "id": "p71-003",
+      "pdfPage": 71,
+      "printedPage": 56,
+      "kind": "body_or_heading",
+      "text": "From Values to Value Assumptions To identify value assumptions, we must go beyond a simple listing of values. Others share many of your values. For example, wouldn’t almost anyone claim that flexibility, cooperation, and honesty are desirable? Look again at the definition, and you will immediately see that, by defi- nition, most values will be on everyone’s list. Because many values are shared, values by themselves are not a powerful guide to understanding. What leads you to answer a prescriptive question differently from someone else is the relative intensity with which you hold specific values. That we attach different levels of intensity to specific values can be appreciated by thinking about responses to controversies when pairs of values collide or conflict. While it is not very enlightening to discover that most people value both competition and cooperation, we do gain a more complete understanding of prescriptive choices as we discover who prefers competition to cooperation when the two values conflict. A person’s preference for particular values is often unstated, but that value preference, nevertheless, will have a major impact on her conclusion and on how she chooses to defend it. These unstated assertions about value priorities function as value assumptions. Some refer to these assumptions as value judgments. Recognition of relative support for conflicting values or sets of values provides you with both an improved understanding of what you are reading and a basis for eventual evaluation of prescriptive arguments."
+    },
+    {
+      "id": "p71-004",
+      "pdfPage": 71,
+      "printedPage": 56,
+      "kind": "attention",
+      "text": "Attention: A value assumption is an implicit preference for one value over another in a particular context. We use value prefer- ences and value priorities as synonyms."
+    },
+    {
+      "id": "p71-005",
+      "pdfPage": 71,
+      "printedPage": 56,
+      "kind": "body_or_heading",
+      "text": "When you have found a person’s value preference in a particular argu- ment, you should not expect that same person to necessarily have the same value priority when discussing a different controversy. A person does not have the same value priorities without regard to the issue being discussed. The"
+    },
+    {
+      "id": "p72-001",
+      "pdfPage": 72,
+      "printedPage": 57,
+      "kind": "running_header",
+      "text": "Chapter 5 • What Are the Value and Descriptive Assumptions? 57"
+    },
+    {
+      "id": "p72-002",
+      "pdfPage": 72,
+      "printedPage": 57,
+      "kind": "body_or_heading",
+      "text": "context and factual issues associated with a controversy also greatly influence how far we’re willing to go with a particular value preference. We hold our value preferences only up to a point. Thus, for example, those who prefer freedom of choice over the welfare of the community in most situations (such as wearing clothing that displays an image of the flag) may shift that value preference when they see the possibility of too much damage to the welfare of the community (such as in the case of the right of a person to give a racist speech in a community with many relatives of Holocaust victims). In other words, value assumptions are very contextual; they apply in one setting, but we may make quite a different value priority when the specifics of the pre- scriptive issue change."
+    },
+    {
+      "id": "p72-003",
+      "pdfPage": 72,
+      "printedPage": 57,
+      "kind": "body_or_heading",
+      "text": "Typical Value Conflicts If you are aware of typical conflicts, you can more quickly recognize the assumptions being made by a writer when he reaches a particular conclusion. We have listed some of the more common value conflicts that occur in ethical issues and have provided you with examples of controversies in which these value conflicts are likely to be evident. You can use this list as a starting point when you are trying to identify important value assumptions. As you identify value conflicts, you will often find that there are several that seem important in shaping conclusions with respect to particular contro- versies. When evaluating a controversy, try to find several value conflicts, as a check on yourself."
+    },
+    {
+      "id": "p72-004",
+      "pdfPage": 72,
+      "printedPage": 57,
+      "kind": "table_label_or_content",
+      "text": "Typical Value Conflict and Sample Controversies"
+    },
+    {
+      "id": "p72-005",
+      "pdfPage": 72,
+      "printedPage": 57,
+      "kind": "table_label_or_content",
+      "text": "1. Loyalty–honesty Should you tell your parents about your sister’s drug habit? 2. Competition–cooperation Do you support grades as a motivator to learning? 3. \u0007Freedom of press–national Is it wise to hold weekly presidential press security conferences? 4. Order–freedom of speech Should we imprison those with radical ideas? 5. Rationality–spontaneity Should you check the odds before placing a bet?"
+    },
+    {
+      "id": "p72-006",
+      "pdfPage": 72,
+      "printedPage": 57,
+      "kind": "body_or_heading",
+      "text": "The Communicator’s Background as A Clue to Value Assumptions We suggested earlier that a good starting point in finding assumptions is to check the background of the author. Find out as much as you can about the value preferences usually held by a person like the writer or speaker. Is she a corporate executive, a union leader, a Republican Party official, a doctor, or a"
+    },
+    {
+      "id": "p73-001",
+      "pdfPage": 73,
+      "printedPage": 58,
+      "kind": "running_header",
+      "text": "58 Chapter 5 • What Are the Value and Descriptive Assumptions?"
+    },
+    {
+      "id": "p73-002",
+      "pdfPage": 73,
+      "printedPage": 58,
+      "kind": "body_or_heading",
+      "text": "tenant in an apartment? What interests does such a person naturally wish to protect? There is certainly nothing inherently wrong with pursuing self-­interest, but such pursuits often limit the value assumptions a particular writer will tol- erate. For example, it is highly unlikely that the president of a major cigarette firm would place a high value on compassion for the vulnerable when a pref- erence for compassion for the vulnerable rather than stability would lead to his losing his job. Consequently, you as a critical reader or listener can often quickly discover value preferences by thinking about the probable assump- tions made by a person like the communicator. A note of caution: It isn’t necessarily true that because a person is a member of a group, she shares the particular value assumptions of the group. It would be a mistake to presume that every individual who belongs to a given group thinks identically. We all know that business people, farmers, and firefighters sometimes disagree among themselves when discussing particular controversies. Investigating the speaker or writer’s background as a clue to her value assumptions is only a clue, and, like other clues, it can be misleading unless it is used with care."
+    },
+    {
+      "id": "p73-003",
+      "pdfPage": 73,
+      "printedPage": 58,
+      "kind": "body_or_heading",
+      "text": "Consequences as Clues to Value Assumptions In prescriptive arguments, each position with respect to an issue leads to dif- ferent consequences or outcomes. Each of the potential consequences will have a certain likelihood of occurring, and each will also have some level of desirability or undesirability. How desirable a consequence is for a particular conclusion will depend on personal value preferences. The desirability of the conclusions in such cases will be dictated by the probability of the potential consequences and the importance attached to them. Thus, an important means of determining an individual’s value assumptions is to note the reasons given in support of a conclusion and then to determine what value priorities would lead to these reasons being judged as more desirable than reasons that might have been offered on the other side of the issue. Let’s take a look at a concrete example."
+    },
+    {
+      "id": "p73-004",
+      "pdfPage": 73,
+      "printedPage": 58,
+      "kind": "body_or_heading",
+      "text": "Nuclear power plants should not be built because they will pollute our envi- ronment with dangerous waste material."
+    },
+    {
+      "id": "p73-005",
+      "pdfPage": 73,
+      "printedPage": 58,
+      "kind": "body_or_heading",
+      "text": "The reason provided here is a rather specific potential consequence of building nuclear plants. This writer clearly sees environmental pollution as very undesirable. Why does this consequence carry so much weight in this person’s thinking? What more general value does preventing pollution help achieve? We are only guessing, but probably public health or conservation is being weighted especially heavily by this person. Someone else might stress a different consequence in this argument, such as the effect on the supply of electricity to consumers. Why? Probably because he values efficiency very"
+    },
+    {
+      "id": "p74-001",
+      "pdfPage": 74,
+      "printedPage": 59,
+      "kind": "running_header",
+      "text": "Chapter 5 • What Are the Value and Descriptive Assumptions? 59"
+    },
+    {
+      "id": "p74-002",
+      "pdfPage": 74,
+      "printedPage": 59,
+      "kind": "body_or_heading",
+      "text": "highly! Thus, the given reason supports the conclusion if a value assumption is made that public health or conservation is more important than efficiency. One important means of determining value assumptions, then, is to ask the question, “Why are the particular consequences or outcomes presented as reasons so desirable to the person?”"
+    },
+    {
+      "id": "p74-003",
+      "pdfPage": 74,
+      "printedPage": 59,
+      "kind": "body_or_heading",
+      "text": "More Hints for Finding Value Assumptions Another useful technique for generating value conflicts is to reverse role-play. Ask the question, “What do those people who would take a different position from a stated argument care about?” When someone argues that we should not use monkeys in experimental research, you should ask yourself, “If I wanted to defend the use of monkeys, what would I be concerned about?” Finally, you can always check to see whether the disagreement results from a value conflict concerning the rights of an individual to behave in a particular fashion and the welfare of the group affected by the behavior in question. Many arguments rest implicitly on a stance with respect to this enduring value conflict. As with other common value conflicts, we can all recall numerous instances when our thinking required us to weigh these two important values and their effects. For example, when we wonder about the use of metal detectors in the public schools, we often begin to construct our arguments in terms of thinking about the privacy rights of the individual students and the threats to the stu- dent body if a student were to bring a weapon to school. Then, we try to bal- ance those values against other values: Does the individual’s right to privacy deserve greater protection than the welfare of the other students in the school in this instance? What other issues are involved in this value conflict?"
+    },
+    {
+      "id": "p74-004",
+      "pdfPage": 74,
+      "printedPage": 59,
+      "kind": "body_or_heading",
+      "text": "The Value of Knowing the Value Priorities of Others Most of our sources of information such as the media, our universities, and our friends rarely announce the value assumptions underlying their opinions. In many cases they may not be conscious of them. Rarely do we hear the phrase, “according to my value preferences. . . .” That is too bad! A major advantage of becoming aware of others’ value assumptions and their rationale for those pref- erences is the possibility of creating a greater appreciation of where people are coming from. For example, Jonathan Haidt’s recent book The Righteous Mind suggests in the context of American politics that Republicans and Democrats could engage in more constructive disagreements by gaining appreciation of each other’s core value preferences. He argues that the most central value of liberals is Care, in the specific sense of care for victims of oppression, while the most central value for social conservatives is Authority, in the sense of preser- vation of the institutions and traditions that sustain a moral community. Haidt’s hope is that both sides being more aware of such core values will lead to more willingness to consider the other side’s arguments."
+    },
+    {
+      "id": "p75-001",
+      "pdfPage": 75,
+      "printedPage": 60,
+      "kind": "running_header",
+      "text": "60 Chapter 5 • What Are the Value and Descriptive Assumptions?"
+    },
+    {
+      "id": "p75-002",
+      "pdfPage": 75,
+      "printedPage": 60,
+      "kind": "body_or_heading",
+      "text": "Using This Critical Question Once you have found a value assumption, what do you do with it? First, recall the purpose of every critical question—to move you toward the evaluation of reasoning! Because you know that thoughtful people have different value assumptions, you have the right to wonder why any single value assumption is being made. Thus, as a critical thinker, you would want to point out the need for anyone who is making an argument to offer some explanation for why you should accept the particular value assumption that is implicit in that argument."
+    },
+    {
+      "id": "p75-003",
+      "pdfPage": 75,
+      "printedPage": 60,
+      "kind": "body_or_heading",
+      "text": "Values and Relativism We do not want to give the impression in this chapter that value preferences are like ice cream, such that when I choose blueberry cheesecake as my fla- vor, you have no basis for trying to persuade me that the lemon chiffon is a better choice. Ice cream is just a matter of personal preference—end of story! However, the choice of value preferences requires reasoning. That rea- soning can be informed, thoughtful, and caring. But it can also be sloppy and self-absorbed. Hence, value preferences require some justification that critical thinkers can consider. A value preference requires supporting reasons and evidence just as any other conclusion does."
+    },
+    {
+      "id": "p75-004",
+      "pdfPage": 75,
+      "printedPage": 60,
+      "kind": "body_or_heading",
+      "text": "Identifying and Evaluating Descriptive Assumptions When you find value assumptions, you know pretty well what a writer or speaker wants the world to be like—what goals she thinks are most important. But you do not know what she takes for granted about the nature of the world and the people who inhabit it. For example, are people basically lazy or achievement-oriented, cooperative or competitive, controlled by their biologi- cal makeup or by their environment, self-interested or altruistic, rational or whimsical? Her visible reasoning depends on ideas like these, as well as upon her values. Such unstated ideas are descriptive assumptions, and they too are essential hidden elements of an argument. The following argument urging you to buy a car depends on hidden assumptions. Can you find them?"
+    },
+    {
+      "id": "p75-005",
+      "pdfPage": 75,
+      "printedPage": 60,
+      "kind": "body_or_heading",
+      "text": "This car will get you to your destination, whatever it may be. I have driven this model of car on multiple occasions."
+    },
+    {
+      "id": "p75-006",
+      "pdfPage": 75,
+      "printedPage": 60,
+      "kind": "body_or_heading",
+      "text": "? Critical Question: What are the descriptive assumptions? Descriptive assumptions are beliefs about the way the world was, is, or will be; prescriptive or value assumptions, you remember, are beliefs about how the world should be."
+    },
+    {
+      "id": "p76-001",
+      "pdfPage": 76,
+      "printedPage": 61,
+      "kind": "running_header",
+      "text": "Chapter 5 • What Are the Value and Descriptive Assumptions? 61"
+    },
+    {
+      "id": "p76-002",
+      "pdfPage": 76,
+      "printedPage": 61,
+      "kind": "body_or_heading",
+      "text": "Illustrating Descriptive Assumptions Let’s examine our argument about the car to illustrate more clearly what we mean by a descriptive assumption. The reasoning structure is as follows:"
+    },
+    {
+      "id": "p76-003",
+      "pdfPage": 76,
+      "printedPage": 61,
+      "kind": "body_or_heading",
+      "text": "Conclusion: This particular car will get you where you want to go. Reason: \u0007This model of car has functioned well on multiple occasions for years."
+    },
+    {
+      "id": "p76-004",
+      "pdfPage": 76,
+      "printedPage": 61,
+      "kind": "body_or_heading",
+      "text": "The reasoning thus far is incomplete. We know that, by itself, a reason just does not have a direct link to a conclusion; the reason must be connected to the conclusion by certain other (frequently unstated) ideas. These ideas, if true, justify treating the reason as support for the conclusion. Thus, whether a reason supports, or is relevant to, a conclusion depends on whether we can locate unstated ideas that logically connect the reason to the conclusion. When such unstated ideas are descriptive, we call them descriptive assumptions. Let us present two such assumptions for the above argument."
+    },
+    {
+      "id": "p76-005",
+      "pdfPage": 76,
+      "printedPage": 61,
+      "kind": "body_or_heading",
+      "text": "Assumption 1: \u0007From year to year, a particular model of car has a consis- tent quality."
+    },
+    {
+      "id": "p76-006",
+      "pdfPage": 76,
+      "printedPage": 61,
+      "kind": "body_or_heading",
+      "text": "First, no such statement was provided in the argument itself. However, if the reason is true and if this assumption is true, then the reason provides some support for the conclusion. But if not all model years have the same level of dependability (and we know they do not), then experience with a model in previous years cannot be a reliable guide to whether one should buy the car in the current model year. Note that this assumption is a statement about the way things are, not about the way things should be. Thus, it is a descriptive connecting assumption."
+    },
+    {
+      "id": "p76-007",
+      "pdfPage": 76,
+      "printedPage": 61,
+      "kind": "body_or_heading",
+      "text": "Assumption 2: T \u0007 he driving that would be done with the new car is the same kind of driving that was done by the person recom- mending the car."
+    },
+    {
+      "id": "p76-008",
+      "pdfPage": 76,
+      "printedPage": 61,
+      "kind": "body_or_heading",
+      "text": "When we speak about “driving” a car, the ambiguity of driving can get us into trouble if we do not clarify the term. If the “driving” of the person rec- ommending the car refers to regular trips to the grocery store on a quiet sub- urban street with no hills, that driving experience is not very relevant as a comparator when the new car is to be driven in Colorado, while pulling a heavy trailer. Thus, this conclusion is supported by the reason only if a certain definition of driving is assumed. We can call this kind of descriptive assumption a definitional assump- tion because we have taken for granted one meaning of a term that could have more than one meaning. Thus, one very important kind of descriptive assumption to look for is a definitional assumption—the taking for granted of one meaning for a term that has multiple possible meanings."
+    },
+    {
+      "id": "p77-001",
+      "pdfPage": 77,
+      "printedPage": 62,
+      "kind": "running_header",
+      "text": "62 Chapter 5 • What Are the Value and Descriptive Assumptions?"
+    },
+    {
+      "id": "p77-002",
+      "pdfPage": 77,
+      "printedPage": 62,
+      "kind": "body_or_heading",
+      "text": "Once you have identified the connecting assumptions, you have answered the question, “On what basis can that conclusion be drawn from that reason?” The next natural step is to ask, “Is there any basis for accepting the assumptions?” If not, then for you, the reason fails to provide support for the conclusion. If so, then the reason provides logical support for the conclu- sion. Thus, you can say reasoning is sound when you have identified connect- ing assumptions and you have good reason to believe those assumptions."
+    },
+    {
+      "id": "p77-003",
+      "pdfPage": 77,
+      "printedPage": 62,
+      "kind": "attention",
+      "text": "Attention: A descriptive assumption is an unstated belief about how the world was, is, or will become."
+    },
+    {
+      "id": "p77-004",
+      "pdfPage": 77,
+      "printedPage": 62,
+      "kind": "body_or_heading",
+      "text": "When you identify assumptions, you identify ideas the communicator needs to take for granted so that the reason is supportive of the conclusion. Because writers and speakers frequently are not aware of their own assump- tions, their conscious beliefs may be quite different from the ideas you identify as implicit assumptions."
+    },
+    {
+      "id": "p77-005",
+      "pdfPage": 77,
+      "printedPage": 62,
+      "kind": "body_or_heading",
+      "text": "Common Descriptive Assumptions Assumptions are as numerous as they are important. They are a required com- ponent of any argument. They are priors or givens, the unannounced beliefs that the person presenting the argument does not share with us. They are present and powerful, but you as the reader or listener have to dig for them. Keep in mind as well that descriptive assumptions are often wrong. An effective way to develop the skill of discovering and using assump- tions as an aid to evaluation of the arguments they are sustaining is to sensitize you to some of the more common assumptions. These assumptions are pres- ent so frequently in our thinking that once you learn to look for them, you will start to appreciate the power they have over our thinking in general. Once you become skilled at recognizing the influence they have, you will be much more eager to make identification of key assumptions a regular part of your critical thinking."
+    },
+    {
+      "id": "p77-006",
+      "pdfPage": 77,
+      "printedPage": 62,
+      "kind": "body_or_heading",
+      "text": "• The events that happen to people are primarily the result of personal choices. This assumption is the elephant behind the curtain shaping when and whom we blame and give credit to. • The speaker or writer is a typical person. When someone makes this assumption, she reasons explicitly based on her own experience or tastes. • The world is just. This assumption is in the background, holding up rea- soning of the form: That something should be true means that it will be true. We think you can understand why this type of reasoning is often called the romantic fallacy."
+    },
+    {
+      "id": "p78-001",
+      "pdfPage": 78,
+      "printedPage": 63,
+      "kind": "running_header",
+      "text": "Chapter 5 • What Are the Value and Descriptive Assumptions? 63"
+    },
+    {
+      "id": "p78-002",
+      "pdfPage": 78,
+      "printedPage": 63,
+      "kind": "body_or_heading",
+      "text": "• Because something happened in the past, it will happen in the future. This assumption represents an uncritical and overly simplified reaction to the history of a person or even a country. • My world is the center of the universe. This assumption makes it difficult for us to support laws or policies that primarily benefit others; that is, it inhibits empathy for the vulnerable. This assumption also makes it diffi- cult for us to appreciate cultural diversity."
+    },
+    {
+      "id": "p78-003",
+      "pdfPage": 78,
+      "printedPage": 63,
+      "kind": "body_or_heading",
+      "text": "Notice that each of these assumptions is debatable, meaning that reason- able people disagree about the accuracy of the assumption. The point for critical thinkers is that when people make these assumptions, we should ask them to explain why. Then we can react to the complete argument, not just the visible part."
+    },
+    {
+      "id": "p78-004",
+      "pdfPage": 78,
+      "printedPage": 63,
+      "kind": "body_or_heading",
+      "text": "Clues for Locating Assumptions Your task in finding assumptions is to reconstruct the reasoning by filling in the missing links. You want to provide ideas that help the communicator’s reasoning “make sense.” Once you have a picture of the entire argument, both the visible and the invisible elements, you will be in a much better position to determine its strengths and weaknesses. How does one go about finding these important missing links? It requires hard work, imagination, and creativity. Finding important assumptions is a dif- ficult task. Earlier in this chapter, we gave you several hints for finding value assumptions. Here are some clues that will make your search for descriptive assumptions successful."
+    },
+    {
+      "id": "p78-005",
+      "pdfPage": 78,
+      "printedPage": 63,
+      "kind": "body_or_heading",
+      "text": "Keep thinking about the gap between the conclusion and reasons. Why are you looking for assumptions in the first place? You are looking because you want to be able to judge how well the reasons support the conclusions. Thus, look for what the writer or speaker would have had to take for granted to link the reasons with the conclusion. Keep asking, “How do you get from the reason to the conclusion?” Ask, “If the reason is true, what else must be true for the conclusion to follow?” And, to help answer that question, you will find it very helpful to ask, “Supposing the reason is true, is there any way in which the conclusion nevertheless could be false?” Searching for the gap will be helpful for finding both value and descrip- tive assumptions."
+    },
+    {
+      "id": "p78-006",
+      "pdfPage": 78,
+      "printedPage": 63,
+      "kind": "body_or_heading",
+      "text": "Look for unstated ideas that support reasons. Sometimes a reason is pre- sented with no explicit support; yet the plausibility of the reason depends on the acceptability of ideas that have been taken for granted. These ideas are descriptive assumptions. The following outline of a brief argument illustrates such a case:"
+    },
+    {
+      "id": "p79-001",
+      "pdfPage": 79,
+      "printedPage": 64,
+      "kind": "running_header",
+      "text": "64 Chapter 5 • What Are the Value and Descriptive Assumptions?"
+    },
+    {
+      "id": "p79-002",
+      "pdfPage": 79,
+      "printedPage": 64,
+      "kind": "body_or_heading",
+      "text": "Conclusion: \u0007All high school English class students will go see at least one Shakespeare play. Reason: It is beneficial to experience Shakespeare’s works firsthand."
+    },
+    {
+      "id": "p79-003",
+      "pdfPage": 79,
+      "printedPage": 64,
+      "kind": "body_or_heading",
+      "text": "What ideas must be taken for granted for this reason to be acceptable? We must assume the following:"
+    },
+    {
+      "id": "p79-004",
+      "pdfPage": 79,
+      "printedPage": 64,
+      "kind": "body_or_heading",
+      "text": "a. The performance will be well done and reflective of what Shakespeare would encourage, and b. students will understand the play and be able to relate it to Shakespeare."
+    },
+    {
+      "id": "p79-005",
+      "pdfPage": 79,
+      "printedPage": 64,
+      "kind": "body_or_heading",
+      "text": "Both (a) and (b) are ideas that have to be taken for granted for the rea- son to be acceptable and, thus, potentially supportive of the conclusion."
+    },
+    {
+      "id": "p79-006",
+      "pdfPage": 79,
+      "printedPage": 64,
+      "kind": "body_or_heading",
+      "text": "Identify with the writer or speaker. Locating someone’s assumptions is often made easier by imagining that you were asked to defend the conclusion. If you can, crawl into the skin of a person who would reach such a conclu- sion. Discover his background. When an executive for a coal company argues that strip mining does not significantly harm the beauty of our natural environ- ment, he has probably begun with a belief that strip mining is beneficial to our nation. Thus, he may assume a definition of beauty that would be consistent with his arguments, while other definitions of beauty would lead to a condem- nation of strip mining."
+    },
+    {
+      "id": "p79-007",
+      "pdfPage": 79,
+      "printedPage": 64,
+      "kind": "body_or_heading",
+      "text": "Identify with the opposition. If you are unable to locate assumptions by taking the role of the speaker or writer, try to reverse roles. Ask yourself why anyone might disagree with the conclusion. What type of reasoning would prompt someone to disagree with the conclusion you are evaluating? If you can play the role of a person who would not accept the conclusion, you can more readily see assumptions imbedded in the explicit structure of the argument."
+    },
+    {
+      "id": "p79-008",
+      "pdfPage": 79,
+      "printedPage": 64,
+      "kind": "body_or_heading",
+      "text": "Writing and Speaking as Critical Thinkers We all bring our own values and assumptions to our arguments. Often, we aren’t even aware of which values and assumptions are underlying our ideas until we look closely. (And, even then, we might miss them.) As we create our own arguments, either in writing or verbally, we have to recognize how who we are, the ways in which we’ve been brought up, and our education, religious background, and even family and friends are going to influence the positions we take on issues. For most of our lives, these influ- ences have led us to make decisions and develop beliefs without necessarily using our critical-thinking skills. Thus, many of us have not given much consid- eration to the values that underlie the positions we hold, nor have we reflected about which values are more important and which ones less important."
+    },
+    {
+      "id": "p80-001",
+      "pdfPage": 80,
+      "printedPage": 65,
+      "kind": "running_header",
+      "text": "Chapter 5 • What Are the Value and Descriptive Assumptions? 65"
+    },
+    {
+      "id": "p80-002",
+      "pdfPage": 80,
+      "printedPage": 65,
+      "kind": "body_or_heading",
+      "text": "To make things even more complicated, we share the same values; the differ- ence lies not in the values we possess, but in our ranking of the values. Remember the example at the beginning of the chapter arguing that the police really need to enforce laws against public intoxication? We discussed how that conclusion assumes a value of community responsibility over indi- vidual responsibility. Many of us would be comfortable writing or speaking that argument ourselves because at first glance, who isn’t against public intox- ication and for police enforcement of laws? But does the enforcement of the law really reflect our underlying beliefs? If we gave it some thought, would we prioritize community responsibility over individual responsibility? Or, do we think that some other value, perhaps a belief in educating the individual to encourage personal responsibility, for example, is more preferable than sad- dling busy police with drunken partiers? The first step in identifying our own value preferences is to step back and contemplate the different values that underlie the possible different con- clusions to an issue. Each issue has many possible answers. We want to deter- mine the answer that is most consistent with our own beliefs. Let’s take a look at an issue raised earlier:"
+    },
+    {
+      "id": "p80-003",
+      "pdfPage": 80,
+      "printedPage": 65,
+      "kind": "body_or_heading",
+      "text": "Should we legalize drugs?"
+    },
+    {
+      "id": "p80-004",
+      "pdfPage": 80,
+      "printedPage": 65,
+      "kind": "body_or_heading",
+      "text": "If we were to write an essay or draft a speech in response to this ques- tion, we wouldn’t just have a yes or no answer but rather a yes or no answer with reasons. We want to be consistent with our values not only in our answer to the issue but also in the reasons that underlie that answer. To determine where our own conclusion lies, we have to examine the reason behind vari- ous answers. And, we have to remember that each answer, whether yes or no, has many possible reasons. Let’s take a look at the conclusion reached earlier:"
+    },
+    {
+      "id": "p80-005",
+      "pdfPage": 80,
+      "printedPage": 65,
+      "kind": "body_or_heading",
+      "text": "We should not legalize recreational drugs."
+    },
+    {
+      "id": "p80-006",
+      "pdfPage": 80,
+      "printedPage": 65,
+      "kind": "body_or_heading",
+      "text": "What values underlie this conclusion? Again, the emphasis in this claim is on the value of community responsibility over individual responsibility. If we valued individual responsibility over community responsibility, we would not want the government making the decision about our drug use; we would leave it up to the individual. The value assumption is that government respon- sibility is preferable over individual responsibility. (Note that this value prefer- ence is similar to the claim that the police should enforce laws against public intoxication. The value conflict between government and individual responsi- bility is one that will come up often.) Now, let’s look at the reason offered in the above example:"
+    },
+    {
+      "id": "p80-007",
+      "pdfPage": 80,
+      "printedPage": 65,
+      "kind": "body_or_heading",
+      "text": "Reason A: Such drugs cause too much street violence and other crimes."
+    },
+    {
+      "id": "p80-008",
+      "pdfPage": 80,
+      "printedPage": 65,
+      "kind": "body_or_heading",
+      "text": "Earlier in the chapter, we identified the main value underlying the reason as the value of public safety. But before we can decide if we want to support"
+    },
+    {
+      "id": "p81-001",
+      "pdfPage": 81,
+      "printedPage": 66,
+      "kind": "running_header",
+      "text": "66 Chapter 5 • What Are the Value and Descriptive Assumptions?"
+    },
+    {
+      "id": "p81-002",
+      "pdfPage": 81,
+      "printedPage": 66,
+      "kind": "body_or_heading",
+      "text": "this conclusion and reason in our own argument or speech, let’s look at other possible reasons and the values that might underlie them."
+    },
+    {
+      "id": "p81-003",
+      "pdfPage": 81,
+      "printedPage": 66,
+      "kind": "body_or_heading",
+      "text": "Reason B: We should not legalize recreational drugs. Without the threat of a consequence from breaking a law, people will not do what is best for them. Value: paternalism Reason C: We should not legalize recreational drugs. Drug use causes enormous psychological and physical damage to users and psychologi- cal damage to families. Value: health"
+    },
+    {
+      "id": "p81-004",
+      "pdfPage": 81,
+      "printedPage": 66,
+      "kind": "body_or_heading",
+      "text": "We could take the last example a little further by adding that the medical and psychological damage costs the country millions of dollars (thus adding another value, fiscal responsibility, to our argument). All these reasons have different values underlying them. Our job is to figure out which values we prefer or if we support all of them. Which do we value more: public safety, paternalism, health, or fiscal responsibility? Which ones are more important to us? Are there some underlying values that do reso- nate and others that don’t? Considering multiple possibilities both for the con- clusion and the reasons that support the conclusion allows us to identify our own value assumptions, and we can pick the conclusion and reasons that most reflect our beliefs. But, that’s not the full picture. Even if we feel comfortable that we have a sense of which values we prefer in a certain argument, the context of the argument might cause us to change our values. Thus, we might argue for per- sonal freedom in supporting the legalization of drugs, but we might not feel comfortable with this value in an argument for the legalization of abortion. Each argument and its context will determine how we order our values. So, it is not enough to just rank or order our values; we need to be prepared to evaluate them across a variety of different arguments. Also, and perhaps most importantly, identifying the values that underlie our conclusions gives us the opportunity to see how we view the nature of the world. If we value paternalism over individual responsibility, chances are that we see the world as a place where people left to their own devices will not do what is best for society or for themselves. Such an underlying value assump- tion leads us to prefer intervention by those in a position to keep the individ- ual from harming himself or others. As we dig deeper into our value preferences, we learn more about who we are. Once we’ve identified the values underlying a conclusion and the rea- sons that support that conclusion, and we have determined where we stand on the issue, we must also be careful that we identify descriptive assumptions that we might be making in our arguments. Remember, a descriptive assump- tion is a belief we hold about how the world was, is, or will become."
+    },
+    {
+      "id": "p82-001",
+      "pdfPage": 82,
+      "printedPage": 67,
+      "kind": "running_header",
+      "text": "Chapter 5 • What Are the Value and Descriptive Assumptions? 67"
+    },
+    {
+      "id": "p82-002",
+      "pdfPage": 82,
+      "printedPage": 67,
+      "kind": "body_or_heading",
+      "text": "To identify these assumptions in our own writing or speaking, we must ask ourselves, “What are we taking for granted when we link this reason with this conclusion?” And we must also ask, “Even if our reason is valid, how is it possible that our conclusion might not be?” Let’s look at an example to help clarify this rather tricky concept. Read the following conclusion:"
+    },
+    {
+      "id": "p82-003",
+      "pdfPage": 82,
+      "printedPage": 67,
+      "kind": "body_or_heading",
+      "text": "Convincing students that reading is fun and enjoyable is a necessary first step to developing fluency."
+    },
+    {
+      "id": "p82-004",
+      "pdfPage": 82,
+      "printedPage": 67,
+      "kind": "body_or_heading",
+      "text": "The conclusion—we should convince students that reading is fun and enjoyable—is supported by the reason—because it is necessary to increase fluency. The descriptive assumption here is that fluency is our preferred out- come. What other possible outcomes might be offered as more preferable? How about an outcome of enriching the soul? If our desire is to teach reading so it enriches the soul, would we still emphasize that we need to convince students that reading is fun and enjoyable, or would our conclusion change? Perhaps our new conclusion would be, We should convince students that reading must be difficult and challenging because that is the only way we can enrich our souls. This claim has its own assumptions as well (that only through challenging can we enrich our souls, for example), but the point is that if we don’t agree with the descriptive assumption, the argument falls apart. Thus, we have to understand just what assumptions we are making about the world before we decide just what conclusion we want to support in our own writing or speaking. Finally, in our own writing and speaking, we might find it helpful to share the underlying values and descriptive assumptions with our audience. If we feel that reminding the audience of the values underlying our conclusion might help convince them to adopt our conclusion, then it can be very useful to explicitly identify them. Because this topic can be pretty tricky and complex, it might be useful to summarize the process of identifying values and descriptive assumptions and incorporating this process into our own writing or speaking:"
+    },
+    {
+      "id": "p82-005",
+      "pdfPage": 82,
+      "printedPage": 67,
+      "kind": "body_or_heading",
+      "text": "1. Examine value assumptions underlying possible conclusions to the issue being raised. 2. Select the conclusion that is most consistent with our values. 3. Once we’ve selected a conclusion, identify the value assumptions under- lying the possible reasons that support that conclusion. 4. Select the reasons consistent with the conclusion we’ve selected and with our preferred value assumptions given the context. 5. If we are unable to find reasons that are consistent with our value assumptions for the conclusion we have selected, return to the possible conclusions and re-evaluate."
+    },
+    {
+      "id": "p83-001",
+      "pdfPage": 83,
+      "printedPage": 68,
+      "kind": "running_header",
+      "text": "68 Chapter 5 • What Are the Value and Descriptive Assumptions?"
+    },
+    {
+      "id": "p83-002",
+      "pdfPage": 83,
+      "printedPage": 68,
+      "kind": "summary_box",
+      "text": "Clues for Discovering Descriptive Assumptions"
+    },
+    {
+      "id": "p83-003",
+      "pdfPage": 83,
+      "printedPage": 68,
+      "kind": "summary_box",
+      "text": "1. Keep thinking about the gap between the conclusion and reasons. 2. Look for ideas that support reasons. 3. Identify with the opposition. 4. Learn more about the issues."
+    },
+    {
+      "id": "p83-004",
+      "pdfPage": 83,
+      "printedPage": 68,
+      "kind": "body_or_heading",
+      "text": "Practice Exercises"
+    },
+    {
+      "id": "p83-005",
+      "pdfPage": 83,
+      "printedPage": 68,
+      "kind": "body_or_heading",
+      "text": "? Critical Question: What are the value and descriptive assumptions? For each of the three passages, locate important assumptions made by the author. Remember first to determine the conclusion and the reasons."
+    },
+    {
+      "id": "p83-006",
+      "pdfPage": 83,
+      "printedPage": 68,
+      "kind": "body_or_heading",
+      "text": "Passage 1 College students need to be more focused on safe practices when going out and partying. For many students, one of the more popular reasons for enjoying college is the excitement of attending parties, meeting new people, and consuming alcohol without being under the watch of a par- ent or authority figure. Unfortunately, this focus on freedom and excite- ment often leads to dangerous situations such as overconsumption of alcohol, physical fights among peers, and sexual assaults. It is best to make sure that students focus on safety when enjoying their college years."
+    },
+    {
+      "id": "p83-007",
+      "pdfPage": 83,
+      "printedPage": 68,
+      "kind": "body_or_heading",
+      "text": "Passage 2 College sororities and fraternities get a bad rap for their hazing and party­ing, but joining such organizations has many benefits that should make you seriously consider pledging them. For example, a big benefit is the bonding with true brothers and sisters that occurs, making you friends for life. A related benefit is networking. When seeking a job after graduation, most of you will find your future prospects not from what you know, but whom you know. By joining a fraternity or sorority, you gain access to a vast network of working professionals. Another major benefit is the ability to take part in leadership roles that give you the skills to compete in the working world, since fraternities and sororities are always organizing events like dinners and parties. Lastly, joining a sorority or fraternity gives you a great opportunity to have lots of fun while socializing and becoming close friends with numerous people. Your college years should be much more than going to class and study- ing; they should be among the best years of your life."
+    },
+    {
+      "id": "p84-001",
+      "pdfPage": 84,
+      "printedPage": 69,
+      "kind": "running_header",
+      "text": "Chapter 5 • What Are the Value and Descriptive Assumptions? 69"
+    },
+    {
+      "id": "p84-002",
+      "pdfPage": 84,
+      "printedPage": 69,
+      "kind": "body_or_heading",
+      "text": "Passage 3 Online schooling is starting to become a popular alternative to the tradi- tional classroom. Online schooling certainly has some benefits, but the downsides outweigh the advantages. For example, children who use online schooling miss out on the social interactions with other children that traditional schooling brings. These interactions are just as important to a child’s development as the lessons they receive in school. Students who don’t experience this contact with their peers run the risk of becom- ing antisocial and isolated. Children enrolled in online schooling also do not experience an interpersonal connection with multiple teachers. When students have a variety of teachers, students gain from the different view- points they encounter while working with those teachers. Traditional schooling provides a variety of teachers who can inspire a love of learn- ing much better than any program on a dim computer screen ever could."
+    },
+    {
+      "id": "p84-003",
+      "pdfPage": 84,
+      "printedPage": 69,
+      "kind": "body_or_heading",
+      "text": "Sample Responses In presenting assumptions for the following arguments, we will list only some of the assumptions being made—those which we believe are among the most significant."
+    },
+    {
+      "id": "p84-004",
+      "pdfPage": 84,
+      "printedPage": 69,
+      "kind": "body_or_heading",
+      "text": "Passage 1"
+    },
+    {
+      "id": "p84-005",
+      "pdfPage": 84,
+      "printedPage": 69,
+      "kind": "body_or_heading",
+      "text": "Conclusion: C \u0007 ollege students need to be more focused on safe practices when going out and partying. Reason: \u0007Focusing only on enjoying partying and consuming alcohol, instead of safety, often leads to dangerous situations."
+    },
+    {
+      "id": "p84-006",
+      "pdfPage": 84,
+      "printedPage": 69,
+      "kind": "body_or_heading",
+      "text": "The reason stresses the negative consequences of partying and drink- ing excessively. Thus, one value conflict that relates to this argument is ­between freedom and excitement on the one hand and safety on the other. Of course, others would argue in the opposite direction, that excitement and freedom are in fact some of the best reasons to attend college. In this passage, the value preference for safety over freedom and excitement links the reason to the conclusion. As with most pre- scriptive controversies, more than one value conflict is involved in this dilemma. For example, this controversy also requires us to think about the weights we should attach to rationality over spontaneity."
+    },
+    {
+      "id": "p84-007",
+      "pdfPage": 84,
+      "printedPage": 69,
+      "kind": "body_or_heading",
+      "text": "Passage 2"
+    },
+    {
+      "id": "p84-008",
+      "pdfPage": 84,
+      "printedPage": 69,
+      "kind": "body_or_heading",
+      "text": "Conclusion: \u0007College students should consider joining a fraternity or sorority."
+    },
+    {
+      "id": "p85-001",
+      "pdfPage": 85,
+      "printedPage": 70,
+      "kind": "running_header",
+      "text": "70 Chapter 5 • What Are the Value and Descriptive Assumptions?"
+    },
+    {
+      "id": "p85-002",
+      "pdfPage": 85,
+      "printedPage": 70,
+      "kind": "body_or_heading",
+      "text": "Reasons: 1. Students develop strong bonds with others. 2. \u0007The interaction with others promotes networking helpful for getting jobs. 3. \u0007Sorority and fraternity activities facilitate leadership skills. 4. \u0007F raternities and sororities promote socializing and ­having a lot of fun."
+    },
+    {
+      "id": "p85-003",
+      "pdfPage": 85,
+      "printedPage": 70,
+      "kind": "body_or_heading",
+      "text": "What links these reasons to the conclusion? Can they be true, yet not support the conclusion? Value priorities are a needed link. An assumed value priority that a sense of belonging and fun are more important than self-discipline and academic excellence links the reasons to the conclusion. A debatable descriptive assumption also links the reasons to the conclusion: Benefits of a sorority cannot be acquired through other choices such as on-campus clubs and organizations. Are there any ideas taken for granted that are necessary for us to accept the truth of any of the reasons? The first reason will be true only if potential employers see a history of belonging to a fraternity or sorority as a plus on one’s resume. It is possible, for example, that many employers will view this background as a sign of lack of independence, seriousness, and drive."
+    }
+  ],
+  "visualAssets": [
+    {
+      "pdfPage": 69,
+      "kind": "diagram",
+      "titleEn": "Key Attributes of Assumptions",
+      "titleZh": "假设的主要特征",
+      "sourceIds": [
+        "p69-004",
+        "p69-005",
+        "p69-006",
+        "p69-007"
+      ],
+      "details": "中心节点与五个特征放射相连，文字已译，几何关系未复制"
+    },
+    {
+      "pdfPage": 72,
+      "kind": "table",
+      "titleEn": "Typical Value Conflict and Sample Controversies",
+      "titleZh": "典型价值观冲突与争议示例",
+      "sourceIds": [
+        "p72-004",
+        "p72-005"
+      ],
+      "details": "五行两栏原表；中文初译按行号保持冲突及对应问题"
+    },
+    {
+      "pdfPage": 83,
+      "kind": "boxed_summary",
+      "titleEn": "Clues for Discovering Descriptive Assumptions",
+      "titleZh": "发现描述性假设的线索",
+      "sourceIds": [
+        "p83-002",
+        "p83-003"
+      ],
+      "details": "四项线索，原书灰底框位置已登记"
+    }
+  ],
+  "warnings": [
+    {
+      "pages": [
+        67,
+        67
+      ],
+      "issue": "Learning objective 5 names descriptive conclusions although chapter itself teaches descriptive assumptions; source wording preserved, draft has caution."
+    },
+    {
+      "pages": [
+        69,
+        69
+      ],
+      "issue": "Key Attributes diagram should be checked for exact arrow directions and visual hierarchy before publication."
+    },
+    {
+      "pages": [
+        72,
+        72
+      ],
+      "issue": "Value conflicts are in a five-row table; restored in Chinese as numbered rows, must re-create two-column table when published."
+    },
+    {
+      "pages": [
+        82,
+        82
+      ],
+      "issue": "Book labels its reading-fluency desired outcome as descriptive assumption; classification possibly disputed; do not silently rewrite."
+    },
+    {
+      "pages": [
+        83,
+        85
+      ],
+      "issue": "Practice passage 3 has no author sample response; only sample responses for passages 1 and 2. Exercises are arguments to analyze, not endorsement."
+    }
+  ]
+}
