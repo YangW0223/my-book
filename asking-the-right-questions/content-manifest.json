@@ -134,17 +134,19 @@
       "title": "What Are the Issue and the Conclusion?",
       "titleZhWorking": "争议问题与结论是什么？",
       "estimatedEnglishWords": 3411,
-      "chapterSectionAuditStatus": "Actual PDF pages 31–39 and 54 source/draft blocks reviewed; 4 historical items rechecked; 8 local defects corrected (9 translation blocks); independent confirmation pending.",
-      "translatorSelfReviewStatus": "completed_pending_independent_review",
-      "independentReviewStatus": "not_started",
+      "chapterSectionAuditStatus": "Independent text comparison and post-edit verification complete. See proofreading/chapter-2.md. Draft retained, no publication or promotion.",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "text_approved",
       "sourcePath": "sources/chapter-2.json",
       "draftPath": "drafts/chapter-2.json",
       "sourceBlockCount": 54,
       "selfReviewReportPath": "proofreading/chapter-2.md",
       "sourceSha256": "49aeaf39e8d691d3d459f619e06ec012d44bd0dc098cb002baac00b46915add8",
-      "draftSha256": "fed5165ad5f8f1843b1118953edb2432fdb12095da8ebaff75de7b44dabf1726",
+      "draftSha256": "2a131ccc5f43efbc78a9a557f6de6917b7009a3000daab87340d6329845fb0bc",
       "issueLogPath": "issues/chapter-2.md",
-      "openIssueCount": 12
+      "openIssueCount": 0,
+      "reviewer": "logic",
+      "reviewBaseline": "b2814c5fa5febf8a16a8b9ac1da61683252b1755"
     },
     {
       "id": "chapter-3",
@@ -474,26 +476,26 @@
     }
   ],
   "lastPlanningAudit": "2026-12-12: PDF metadata, TOC, bookmarks and section boundary audit completed; full visual QA not yet performed",
-  "lastContentProgressAudit": "2026-12-12 · 4/17 单元文本独审通过。原件及逐篇最终哈希见各篇报告。所有稿件保留在 drafts，未发布。",
+  "lastContentProgressAudit": "2026-12-12 · 5/17 单元文本独审通过。原件及逐篇最终哈希见各篇报告。所有稿件保留在 drafts，未发布。",
   "issueTriage": {
     "path": "issues/triage.json",
     "sourceSnapshot": "b2814c5fa5febf8a16a8b9ac1da61683252b1755",
-    "totalUnclosed": 288,
+    "totalUnclosed": 276,
     "counts": {
-      "recorded_defect": 229,
+      "recorded_defect": 234,
       "source_question": 18,
       "visual_task": 19,
       "acceptance_check": 47,
       "translation_risk": 19
     },
     "statusCounts": {
-      "verified_fixed": 40,
-      "source_documented": 2,
+      "verified_fixed": 53,
+      "source_documented": 3,
       "layout_pending": 19,
-      "verified": 2,
-      "needs_verification": 35,
-      "pending_check": 45,
-      "fixed_pending_review": 189
+      "verified": 5,
+      "needs_verification": 34,
+      "pending_check": 42,
+      "fixed_pending_review": 181
     },
     "meaning": "未关闭的历史编号总数含验收任务，不等于未修复译文错误数"
   }
