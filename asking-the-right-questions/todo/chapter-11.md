@@ -1,6 +1,6 @@
 # 第 11 章 · 遗漏了哪些重要信息？ · 第 12 版逐篇 TODO
 
-- **状态**：未开始（无有效英文来源块、中文草稿、审校记录、正式译文及 HTML）。
+- **状态**：第 12 版 PDF 158–169 页已完成初译草稿（12 个页级英中对应块）；尚未进行全页图文核查、三遍自检或独立审校。翻译疑点见 [问题日志](../issues/chapter-11.md)。
 - **英语原名**：What Significant Information Is Omitted?。
 - **唯一来源**：Twelfth Edition，Pearson 2018；PDF 物理页 **158–169**；整份 PDF SHA-256 `0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544`。
 - **预计工作量**：约 4,948 英文词（仅用于规划）。
@@ -10,22 +10,22 @@
 
 ## G0｜原文与版面定位
 
-- [ ] 重新打开第 12 版 PDF 并现场比对整份文件 SHA-256；确认本篇物理页、英文首尾及印刷页标记。
+- [x] 本轮重开第 12 版 PDF 并核对整份 SHA-256 `0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544`；物理页 158–169、原书印刷页 143–154 已定位。
 - [ ] 对照可视页核查所有主标题、子标题、列表、图、表、框图、图注、引文、作者原注、练习、答案及跨页连接；记录缺失/非适用项。
-- [ ] 创建此篇 `sources/chapter-11.json` 并验证稳定块 ID、源文、物理页定位及图表顺序与可视 PDF 相符。
-- [ ] 为本篇术语、数字、语义限定、例题原作者立场和疑点建立可复查的来源记录。
+- [ ] 已建立第 12 版 `sources/chapter-11.json` 的 12 个页级英文块；**图表、自然段细分与全部可视 PDF 的核对尚未完成**，故此项不提前勾选。
+- [x] 已建立 `issues/chapter-11.md`，登记 11 项具体来源和审校动作，均保持 OPEN。
 
 ## G1｜按原文实际结构翻译
 
-- [ ] T01：翻译 **The Benefits of Detecting Omitted Information**，逐块核对原文上下文，保留论证功能与图文关系。
-- [ ] T02：翻译 **The Certainty of Incomplete Reasoning**，逐块核对原文上下文，保留论证功能与图文关系。
-- [ ] T03：翻译 **Questions That Identify Omitted Information**，逐块核对原文上下文，保留论证功能与图文关系。
-- [ ] T04：翻译 **But We Need to Know the Numbers**，逐块核对原文上下文，保留论证功能与图文关系。
-- [ ] T05：翻译 **The Importance of the Negative View**，逐块核对原文上下文，保留论证功能与图文关系。
-- [ ] T06：翻译 **Omitted Information That Remains Missing**，逐块核对原文上下文，保留论证功能与图文关系。
-- [ ] T07：翻译 **Writing and Speaking as Critical Thinkers**，逐块核对原文上下文，保留论证功能与图文关系。
-- [ ] T08：翻译 **Practice Exercises and Sample Responses**，逐块核对原文上下文，保留论证功能与图文关系。
-- [ ] 合并全部自然小节，确保每个实有英文来源块都有对应中文译文，不重不漏、顺序正确；保存 `drafts/chapter-11.json`。
+- [x] T01：翻译 **The Benefits of Detecting Omitted Information**，逐块核对原文上下文，保留论证功能与图文关系。
+- [x] T02：翻译 **The Certainty of Incomplete Reasoning**，逐块核对原文上下文，保留论证功能与图文关系。
+- [x] T03：翻译 **Questions That Identify Omitted Information**，逐块核对原文上下文，保留论证功能与图文关系。
+- [x] T04：翻译 **But We Need to Know the Numbers**，逐块核对原文上下文，保留论证功能与图文关系。
+- [x] T05：翻译 **The Importance of the Negative View**，逐块核对原文上下文，保留论证功能与图文关系。
+- [x] T06：翻译 **Omitted Information That Remains Missing**，逐块核对原文上下文，保留论证功能与图文关系。
+- [x] T07：翻译 **Writing and Speaking as Critical Thinkers**，逐块核对原文上下文，保留论证功能与图文关系。
+- [x] T08：翻译 **Practice Exercises and Sample Responses**，逐块核对原文上下文，保留论证功能与图文关系。
+- [x] 已将 PDF 12 个页级英文来源块与中文初译完整映射写入 `drafts/chapter-11.json`，保留小节、原书练习和两篇示范回答；此项仅作结构性核对。
 - [ ] 更新本篇 TODO、全书进度与 manifest 的**真实**草稿状态；确认草稿远端存在后才标记本篇已提交。
 
 ## G2｜三遍自检与不同审校者独立对校
@@ -46,8 +46,8 @@
 
 ## 待填执行证据
 
-- 当前源/稿实际 SHA：未生成。
-- 本篇 PDF 可视检查：未开展。
+- PDF SHA-256 `0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544`；来源 `sources/chapter-11.json` 和草稿 `drafts/chapter-11.json` 各 12 个页级块。JSON 内容 SHA-256 待正式审校确认。
+- 本篇 PDF 可视检查：已读取全部 12 页文字；图表、图形和版式全页可视核对尚未完成。
 - 草稿 commit：无。
 - 译者三遍自检：未开始。
 - 独立审校者及通过结论：无。

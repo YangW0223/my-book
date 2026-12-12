@@ -267,7 +267,7 @@
     {
       "id": "chapter-11",
       "kind": "chapter",
-      "status": "not_started",
+      "status": "draft",
       "pdfPages": [
         158,
         169
@@ -275,9 +275,14 @@
       "title": "What Significant Information Is Omitted?",
       "titleZhWorking": "遗漏了哪些重要信息？",
       "estimatedEnglishWords": 4948,
-      "chapterSectionAuditStatus": "toc_checked_full_visual_audit_pending",
+      "chapterSectionAuditStatus": "English 12 full-page text blocks and Chinese initial draft paired; Exhibit 11-1 and 9-category list need visual alignment and fine grained paragraph audit",
       "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started"
+      "independentReviewStatus": "not_started",
+      "sourcePath": "sources/chapter-11.json",
+      "draftPath": "drafts/chapter-11.json",
+      "sourceBlockCount": 12,
+      "issueLogPath": "issues/chapter-11.md",
+      "openIssueCount": 11
     },
     {
       "id": "chapter-12",
@@ -378,5 +383,5 @@
     }
   ],
   "lastPlanningAudit": "2026-12-12: PDF metadata, TOC, bookmarks and section boundary audit completed; full visual QA not yet performed",
-  "lastContentProgressAudit": "2026-12-12: chapter 10 initial draft complete; 10 issues OPEN"
+  "lastContentProgressAudit": "2026-12-12: chapter 11 initial Chinese draft completed; 11 issues remain OPEN"
 }
