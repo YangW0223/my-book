@@ -53,3 +53,8 @@
 - 译者三遍自检：10/10页级块完成，见[proofreading/chapter-13.md](../proofreading/chapter-13.md)；独立审校未开始。
 - 独立审校者及通过结论：无。
 - 正式发布：无。
+
+## 2026-12-12 · 审前定向图形核查
+
+- 复核186页中心向10类障碍外指的箭头及187页人物向四个能力框的箭头方向，核角色玛琦及Final Words在本章的身份，见[preflight-chapter-13.md](../proofreading/preflight-chapter-13.md)。
+- 本轮没有更新草稿译文，正式图复现及独立审校TODO仍不勾选。

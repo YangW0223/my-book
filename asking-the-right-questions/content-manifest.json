@@ -396,7 +396,8 @@
       "openIssueCount": 12,
       "sourceSha256": "2efd03da7f87dae713af5ea1c868d2020c18d9b38c2b0581c4ab0903bf2de395",
       "draftSha256": "060710a2bf33808e43c7df0c09b6ec4701493e2ff8971157d697d99148503a3c",
-      "selfReviewReportPath": "proofreading/chapter-13.md"
+      "selfReviewReportPath": "proofreading/chapter-13.md",
+      "preflightNotePath": "proofreading/preflight-chapter-13.md"
     },
     {
       "id": "index",
