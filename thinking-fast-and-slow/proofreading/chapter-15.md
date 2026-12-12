@@ -1,3 +1,33 @@
+# 第 15 章 · 琳达：少即是多 · 修订与独立复核
+
+2026-12-12　|　G2 通过　|　私人审定稿，未发布
+
+修订与自检由 AI 代理 systems 完成，独立复核由 AI 代理 judgment 完成。覆盖 81 组，从 `chapter-15-001` 到 `chapter-15-081`。修订 11 处译文，另列 1 条译注。
+
+## 核验版本
+
+- 原版 EPUB SHA-256　`42b95962005cffe54197bc782d75ab5c75e58df8a2edbfc26ccbaad86c927bd3`
+- 英文块 `sources/chapter-15.json`　`64c20b82dfd20ff1434ba94c978630d81703be7d7cfe43b787236dc77f6d2e4f`
+- 初稿 `drafts/chapter-15.json`　`06bf8c93554bd142789426b39057f55ced6845c4a9ece6c27ffc0b6d51a4f3a3`
+- 修订单 `revisions/chapter-15.json`　`787063bd1d4b2f651f78b8fb0f1de91ecd11c3e9b99d251a7383e79a5d42d4a3`
+- 审定稿 `translations/chapter-15.json`　`cb3ef3bc082e822651be6327b6fa76de09c1d7ed40359fd095644f2bbd2a7951`
+
+## 复核范围
+
+全篇逐块对照，中文通读，复核修订及相邻内容。分篇保留校注和版本差异，审校包中可按编号查阅英文依据、原译、处理结果、定稿和独立结论。
+
+[首轮审读记录](./independent-01/chapter-15.md) · [篇章进度](../todo/chapter-15.md)
+
+- chapter-15-025.1 · P2 · 已修订 · 已复核
+- chapter-15-048.1 · P2 · 已修订 · 已复核
+- chapter-15-067.1 · P2 · 已修订 · 已复核
+- chapter-15-071.1 · P2 · 已修订 · 已复核
+- chapter-15-072.1 · P2 · 已修订 · 已复核
+
+---
+
+## 归档的初稿记录（仅反映当时进度）
+
 # 第15章：琳达：少即是多审校状态记录（初稿阶段）
 
 - 原件 SHA-256：`42b95962005cffe54197bc782d75ab5c75e58df8a2edbfc26ccbaad86c927bd3`。
