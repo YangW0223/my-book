@@ -957,15 +957,43 @@
       "imageReferences": 0,
       "noteReferences": 0,
       "plannedUnits": "逐段，保留人名及贡献",
-      "status": "not_started",
-      "sourceAuditStatus": "structure_checked_content_audit_pending",
+      "status": "draft",
+      "sourceAuditStatus": "source_blocks_registered",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/acknowledgments.json",
       "draftPath": "drafts/acknowledgments.json",
       "translationPath": "translations/acknowledgments.json",
       "proofreadingPath": "proofreading/acknowledgments.md",
-      "todoPath": "todo/acknowledgments.md"
+      "todoPath": "todo/acknowledgments.md",
+      "sourceBlockCount": 6,
+      "mappedBlockCount": 6,
+      "translatedBlockCount": 6,
+      "coverage": {
+        "expected": 6,
+        "mapped": 6,
+        "translated": 6,
+        "partial": 0,
+        "missing": 0,
+        "duplicate": 0,
+        "unmapped": 0
+      },
+      "draftArchive": {
+        "status": "uploaded_private_library",
+        "location": "/my-book/influence/drafts/acknowledgments.json",
+        "sha256": "8651a1de2a91246a23bbb7f75f3d90d220533e6bd6c51c3c936528263e70c041"
+      },
+      "sourceArchive": {
+        "location": "/my-book/influence/sources/acknowledgments.json",
+        "sha256": "497bdce6185f016c910a3e8b2aecff0adc68ede9403054115231261540e13e78"
+      },
+      "proofreadingArchive": {
+        "location": "/my-book/influence/proofreading/acknowledgments.md",
+        "status": "coverage_record_only"
+      },
+      "pendingItems": [
+        "三遍自检及独立审校未执行。"
+      ]
     },
     {
       "id": "bibliography",
@@ -979,15 +1007,45 @@
       "imageReferences": 0,
       "noteReferences": 0,
       "plannedUnits": "按原作者排序和完整文献条目分批；保留原始作者、标题、年份、刊名、页码、DOI/URL，不另造文献；不强制翻译用于检索的标题",
-      "status": "not_started",
-      "sourceAuditStatus": "structure_checked_content_audit_pending",
+      "status": "draft",
+      "sourceAuditStatus": "source_blocks_registered",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/bibliography.json",
       "draftPath": "drafts/bibliography.json",
       "translationPath": "translations/bibliography.json",
       "proofreadingPath": "proofreading/bibliography.md",
-      "todoPath": "todo/bibliography.md"
+      "todoPath": "todo/bibliography.md",
+      "sourceBlockCount": 899,
+      "mappedBlockCount": 899,
+      "translatedBlockCount": 899,
+      "coverage": {
+        "expected": 899,
+        "mapped": 899,
+        "translated": 899,
+        "partial": 0,
+        "missing": 0,
+        "duplicate": 0,
+        "unmapped": 0,
+        "retainedOriginalReferences": 898,
+        "headingsTranslated": 1
+      },
+      "draftArchive": {
+        "status": "uploaded_private_library",
+        "location": "/my-book/influence/drafts/bibliography.json",
+        "sha256": "b27c06721bf9559083d25b7d15125f29f509bd9649a1b1a246c9bba28c20524f"
+      },
+      "sourceArchive": {
+        "location": "/my-book/influence/sources/bibliography.json",
+        "sha256": "e7ec672d9e6edd17d289c1ce48605520280b63f92cdd7d3a38ee1885d6dd4406"
+      },
+      "proofreadingArchive": {
+        "location": "/my-book/influence/proofreading/bibliography.md",
+        "status": "coverage_record_only"
+      },
+      "pendingItems": [
+        "三遍自检及独立审校未执行。"
+      ]
     },
     {
       "id": "notes",
@@ -1001,15 +1059,47 @@
       "imageReferences": 0,
       "noteReferences": 0,
       "plannedUnits": "按 Preface、Introduction、第 1–9 章共 11 组分批；逐一核对 118 个正文尾注链接/目标；各章回填对应作者尾注，整书保留统一尾注索引，避免漏译和重复发布",
-      "status": "not_started",
-      "sourceAuditStatus": "structure_checked_content_audit_pending",
+      "status": "partial_draft",
+      "sourceAuditStatus": "source_blocks_registered_all_118_note_targets_matched",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/notes.json",
       "draftPath": "drafts/notes.json",
       "translationPath": "translations/notes.json",
       "proofreadingPath": "proofreading/notes.md",
-      "todoPath": "todo/notes.md"
+      "todoPath": "todo/notes.md",
+      "sourceBlockCount": 188,
+      "mappedBlockCount": 188,
+      "translatedBlockCount": 183,
+      "coverage": {
+        "expected": 188,
+        "mapped": 188,
+        "translated": 183,
+        "partial": 5,
+        "missing": 0,
+        "duplicate": 0,
+        "unmapped": 0,
+        "reusedNoteParagraphs": 176,
+        "uniqueNoteTargets": 118,
+        "headingsTranslated": 12
+      },
+      "draftArchive": {
+        "status": "uploaded_private_library",
+        "location": "/my-book/influence/drafts/notes.json",
+        "sha256": "e2138dbea048df11f9165f17de2f17575ade8d2d14fb2f8690c8e83d890032e2"
+      },
+      "sourceArchive": {
+        "location": "/my-book/influence/sources/notes.json",
+        "sha256": "43196def8fddc037c3785c2955c02764788cd212d119b282e9dfc517f0ff93cf"
+      },
+      "proofreadingArchive": {
+        "location": "/my-book/influence/proofreading/notes.md",
+        "status": "coverage_record_only"
+      },
+      "pendingItems": [
+        "notes-0087、0128、0156、0170、0171继承各章原注草稿概括表达，未作完整逐句验收。",
+        "三遍自检及独立审校未执行。"
+      ]
     },
     {
       "id": "index",
@@ -1045,15 +1135,43 @@
       "imageReferences": 0,
       "noteReferences": 0,
       "plannedUnits": "保留身份、经历及链接，时代性陈述不擅自更新",
-      "status": "not_started",
-      "sourceAuditStatus": "structure_checked_content_audit_pending",
+      "status": "draft",
+      "sourceAuditStatus": "source_blocks_registered",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/about-the-author.json",
       "draftPath": "drafts/about-the-author.json",
       "translationPath": "translations/about-the-author.json",
       "proofreadingPath": "proofreading/about-the-author.md",
-      "todoPath": "todo/about-the-author.md"
+      "todoPath": "todo/about-the-author.md",
+      "sourceBlockCount": 4,
+      "mappedBlockCount": 4,
+      "translatedBlockCount": 4,
+      "coverage": {
+        "expected": 4,
+        "mapped": 4,
+        "translated": 4,
+        "partial": 0,
+        "missing": 0,
+        "duplicate": 0,
+        "unmapped": 0
+      },
+      "draftArchive": {
+        "status": "uploaded_private_library",
+        "location": "/my-book/influence/drafts/about-the-author.json",
+        "sha256": "68a3e51aba4d6ef8a513d1123679bf906d1b8c7564e79085d67befc7094a26cf"
+      },
+      "sourceArchive": {
+        "location": "/my-book/influence/sources/about-the-author.json",
+        "sha256": "4025e2ea7dabd23d492dffdc19df0147b375d2a19823eff0ccf282b1d88d6e18"
+      },
+      "proofreadingArchive": {
+        "location": "/my-book/influence/proofreading/about-the-author.md",
+        "status": "coverage_record_only"
+      },
+      "pendingItems": [
+        "三遍自检及独立审校未执行。"
+      ]
     },
     {
       "id": "praise",
@@ -1067,15 +1185,43 @@
       "imageReferences": 0,
       "noteReferences": 0,
       "plannedUnits": "完整推荐语、署名及身份；保持转述与评价边界",
-      "status": "not_started",
-      "sourceAuditStatus": "structure_checked_content_audit_pending",
+      "status": "draft",
+      "sourceAuditStatus": "source_blocks_registered",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/praise.json",
       "draftPath": "drafts/praise.json",
       "translationPath": "translations/praise.json",
       "proofreadingPath": "proofreading/praise.md",
-      "todoPath": "todo/praise.md"
+      "todoPath": "todo/praise.md",
+      "sourceBlockCount": 23,
+      "mappedBlockCount": 23,
+      "translatedBlockCount": 23,
+      "coverage": {
+        "expected": 23,
+        "mapped": 23,
+        "translated": 23,
+        "partial": 0,
+        "missing": 0,
+        "duplicate": 0,
+        "unmapped": 0
+      },
+      "draftArchive": {
+        "status": "uploaded_private_library",
+        "location": "/my-book/influence/drafts/praise.json",
+        "sha256": "32da7e2b8f687b91b23f927c83f489bf5ff30f8848c21f5d26d79d70ff6579d0"
+      },
+      "sourceArchive": {
+        "location": "/my-book/influence/sources/praise.json",
+        "sha256": "0e08d09e048982f4ba0ddabc720c0da070e389a70be4135e4357763e64e549ea"
+      },
+      "proofreadingArchive": {
+        "location": "/my-book/influence/proofreading/praise.md",
+        "status": "coverage_record_only"
+      },
+      "pendingItems": [
+        "三遍自检及独立审校未执行。"
+      ]
     },
     {
       "id": "backmatter-image",
@@ -1089,15 +1235,43 @@
       "imageReferences": 1,
       "noteReferences": 0,
       "plannedUnits": "未在 NCX 主目录列出；图像 f0570-01.jpg，须人工识别实际内容与归属，不能据文件名假定为封底",
-      "status": "not_started",
-      "sourceAuditStatus": "structure_checked_content_audit_pending",
+      "status": "draft",
+      "sourceAuditStatus": "source_blocks_registered_images_viewed",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/backmatter-image.json",
       "draftPath": "drafts/backmatter-image.json",
       "translationPath": "translations/backmatter-image.json",
       "proofreadingPath": "proofreading/backmatter-image.md",
-      "todoPath": "todo/backmatter-image.md"
+      "todoPath": "todo/backmatter-image.md",
+      "sourceBlockCount": 1,
+      "mappedBlockCount": 1,
+      "translatedBlockCount": 1,
+      "coverage": {
+        "expected": 1,
+        "mapped": 1,
+        "translated": 1,
+        "partial": 0,
+        "missing": 0,
+        "duplicate": 0,
+        "unmapped": 0
+      },
+      "draftArchive": {
+        "status": "uploaded_private_library",
+        "location": "/my-book/influence/drafts/backmatter-image.json",
+        "sha256": "65c0498d95f98b86b818f20204f5f57bf587555a70ca7845a19f5b0bd1ad5ab0"
+      },
+      "sourceArchive": {
+        "location": "/my-book/influence/sources/backmatter-image.json",
+        "sha256": "0e4f5343eff5d66d4d48a728095612648ac6576066f37f67e21c88d5a05ba58d"
+      },
+      "proofreadingArchive": {
+        "location": "/my-book/influence/proofreading/backmatter-image.md",
+        "status": "coverage_record_only"
+      },
+      "pendingItems": [
+        "三遍自检及独立审校未执行。"
+      ]
     },
     {
       "id": "bookperk-ad",
@@ -1111,15 +1285,43 @@
       "imageReferences": 1,
       "noteReferences": 0,
       "plannedUnits": "未在 NCX 主目录列出；图像 bookperk-boba-V1.jpg，按实际图文和链接记录，不作为正文或自行补写",
-      "status": "not_started",
-      "sourceAuditStatus": "structure_checked_content_audit_pending",
+      "status": "draft",
+      "sourceAuditStatus": "source_blocks_registered_images_viewed",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/bookperk-ad.json",
       "draftPath": "drafts/bookperk-ad.json",
       "translationPath": "translations/bookperk-ad.json",
       "proofreadingPath": "proofreading/bookperk-ad.md",
-      "todoPath": "todo/bookperk-ad.md"
+      "todoPath": "todo/bookperk-ad.md",
+      "sourceBlockCount": 1,
+      "mappedBlockCount": 1,
+      "translatedBlockCount": 1,
+      "coverage": {
+        "expected": 1,
+        "mapped": 1,
+        "translated": 1,
+        "partial": 0,
+        "missing": 0,
+        "duplicate": 0,
+        "unmapped": 0
+      },
+      "draftArchive": {
+        "status": "uploaded_private_library",
+        "location": "/my-book/influence/drafts/bookperk-ad.json",
+        "sha256": "126a9bcdcfc87a128651612d222b4a15471e529a5bf0bc5f791d3970548cb2c5"
+      },
+      "sourceArchive": {
+        "location": "/my-book/influence/sources/bookperk-ad.json",
+        "sha256": "eebdba19109869213888647b1c01ebe7f91c7588accf31324f0a0f2c5c889696"
+      },
+      "proofreadingArchive": {
+        "location": "/my-book/influence/proofreading/bookperk-ad.md",
+        "status": "coverage_record_only"
+      },
+      "pendingItems": [
+        "三遍自检及独立审校未执行。"
+      ]
     },
     {
       "id": "copyright",
@@ -1133,15 +1335,43 @@
       "imageReferences": 0,
       "noteReferences": 0,
       "plannedUnits": "保留版权声明、出版信息及版本事实；不宣称译本获授权",
-      "status": "not_started",
-      "sourceAuditStatus": "structure_checked_content_audit_pending",
+      "status": "draft",
+      "sourceAuditStatus": "source_blocks_registered",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/copyright.json",
       "draftPath": "drafts/copyright.json",
       "translationPath": "translations/copyright.json",
       "proofreadingPath": "proofreading/copyright.md",
-      "todoPath": "todo/copyright.md"
+      "todoPath": "todo/copyright.md",
+      "sourceBlockCount": 19,
+      "mappedBlockCount": 19,
+      "translatedBlockCount": 19,
+      "coverage": {
+        "expected": 19,
+        "mapped": 19,
+        "translated": 19,
+        "partial": 0,
+        "missing": 0,
+        "duplicate": 0,
+        "unmapped": 0
+      },
+      "draftArchive": {
+        "status": "uploaded_private_library",
+        "location": "/my-book/influence/drafts/copyright.json",
+        "sha256": "17f6cb35d73d06f91bf6787ed1c51781d1c4fd1c05a39601f3e405d7a0191e86"
+      },
+      "sourceArchive": {
+        "location": "/my-book/influence/sources/copyright.json",
+        "sha256": "8cbf7a1109c278cfe641fd8cbc9076cc1055991eba3b9dc2ff79080b279dfb71"
+      },
+      "proofreadingArchive": {
+        "location": "/my-book/influence/proofreading/copyright.md",
+        "status": "coverage_record_only"
+      },
+      "pendingItems": [
+        "三遍自检及独立审校未执行。"
+      ]
     },
     {
       "id": "about-the-publisher",
@@ -1155,24 +1385,52 @@
       "imageReferences": 0,
       "noteReferences": 0,
       "plannedUnits": "保留出版机构、地址和原有链接，不把历史地址擅自替换成当前地址",
-      "status": "not_started",
-      "sourceAuditStatus": "structure_checked_content_audit_pending",
+      "status": "draft",
+      "sourceAuditStatus": "source_blocks_registered",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/about-the-publisher.json",
       "draftPath": "drafts/about-the-publisher.json",
       "translationPath": "translations/about-the-publisher.json",
       "proofreadingPath": "proofreading/about-the-publisher.md",
-      "todoPath": "todo/about-the-publisher.md"
+      "todoPath": "todo/about-the-publisher.md",
+      "sourceBlockCount": 34,
+      "mappedBlockCount": 34,
+      "translatedBlockCount": 34,
+      "coverage": {
+        "expected": 34,
+        "mapped": 34,
+        "translated": 34,
+        "partial": 0,
+        "missing": 0,
+        "duplicate": 0,
+        "unmapped": 0
+      },
+      "draftArchive": {
+        "status": "uploaded_private_library",
+        "location": "/my-book/influence/drafts/about-the-publisher.json",
+        "sha256": "f388635cf1b55928fec063fc9b14a2690a321c5a580e86fabe2538eaf6bda04e"
+      },
+      "sourceArchive": {
+        "location": "/my-book/influence/sources/about-the-publisher.json",
+        "sha256": "a6e8b9478fee11c074d446035aa9f12a0489c3b1939979943f6f2abd725dd088"
+      },
+      "proofreadingArchive": {
+        "location": "/my-book/influence/proofreading/about-the-publisher.md",
+        "status": "coverage_record_only"
+      },
+      "pendingItems": [
+        "三遍自检及独立审校未执行。"
+      ]
     }
   ],
   "progress": {
     "totalSpineEntries": 25,
     "bodyChapters": 9,
-    "draftCount": 8,
+    "draftCount": 16,
     "independentReviewPassedCount": 0,
     "publishedChapterCount": 0,
     "status": "preparing",
-    "partialDraftCount": 7
+    "partialDraftCount": 8
   }
 }

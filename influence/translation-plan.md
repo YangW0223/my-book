@@ -27,16 +27,16 @@
 | 13 | [chapter-7](./todo/chapter-7.md) | 承诺与一致：思维的执念 | `9780062937674_Chapter_7.xhtml#ch7` | 23,829 | 6 | 12 | 325/325映射，306完整，19处待核或概括 |
 | 14 | [chapter-8](./todo/chapter-8.md) | 共同身份认同：“我们”与“我” | `9780062937674_Chapter_8.xhtml#ch8` | 23,726 | 12 | 33 | 321/321映射，307完整，14处待核或概括 |
 | 15 | [chapter-9](./todo/chapter-9.md) | 即时影响力：自动化时代的本能应允 | `9780062937674_Chapter_9.xhtml#ch9` | 3,050 | 1 | 1 | 45/45初稿，待审校 |
-| 16 | [acknowledgments](./todo/acknowledgments.md) | 致谢 | `9780062937674_Acknowledgments.xhtml#ack` | 568 | 0 | 0 | 未开始 |
-| 17 | [bibliography](./todo/bibliography.md) | 参考文献 | `9780062937674_Bibliography.xhtml#bib` | 24,397 | 0 | 0 | 未开始 |
-| 18 | [notes](./todo/notes.md) | 尾注 | `9780062937674_Notes.xhtml#notes` | 22,208 | 0 | 0 | 未开始 |
+| 16 | [acknowledgments](./todo/acknowledgments.md) | 致谢 | `9780062937674_Acknowledgments.xhtml#ack` | 568 | 0 | 0 | 6/6映射，6完整初译或按计划处理，待审校 |
+| 17 | [bibliography](./todo/bibliography.md) | 参考文献 | `9780062937674_Bibliography.xhtml#bib` | 24,397 | 0 | 0 | 899/899映射，899完整初译或按计划处理，待审校 |
+| 18 | [notes](./todo/notes.md) | 尾注 | `9780062937674_Notes.xhtml#notes` | 22,208 | 0 | 0 | 188/188映射，183完整初译或按计划处理，5待核 |
 | 19 | [index](./todo/index.md) | 索引 | `9780062937674_Index.xhtml#ind` | 9,024 | 0 | 0 | 未开始 |
-| 20 | [about-the-author](./todo/about-the-author.md) | 作者简介 | `About_the_Author.xhtml#ata` | 174 | 0 | 0 | 未开始 |
-| 21 | [praise](./todo/praise.md) | 新版推荐语 | `9780062937674_Praise.xhtml#praise` | 574 | 0 | 0 | 未开始 |
-| 22 | [backmatter-image](./todo/backmatter-image.md) | 书后图像资料 | `9780062937674_Backmatter.xhtml` | 0 | 1 | 0 | 未开始 |
-| 23 | [bookperk-ad](./todo/bookperk-ad.md) | 出版社推广页 | `9780062937674_BA.xhtml` | 0 | 1 | 0 | 未开始 |
-| 24 | [copyright](./todo/copyright.md) | 版权页 | `9780062937674_Copyright.xhtml#copy` | 271 | 0 | 0 | 未开始 |
-| 25 | [about-the-publisher](./todo/about-the-publisher.md) | 出版社信息 | `About_the_Publisher.xhtml#atp` | 111 | 0 | 0 | 未开始 |
+| 20 | [about-the-author](./todo/about-the-author.md) | 作者简介 | `About_the_Author.xhtml#ata` | 174 | 0 | 0 | 4/4映射，4完整初译或按计划处理，待审校 |
+| 21 | [praise](./todo/praise.md) | 新版推荐语 | `9780062937674_Praise.xhtml#praise` | 574 | 0 | 0 | 23/23映射，23完整初译或按计划处理，待审校 |
+| 22 | [backmatter-image](./todo/backmatter-image.md) | 书后图像资料 | `9780062937674_Backmatter.xhtml` | 0 | 1 | 0 | 1/1映射，1完整初译或按计划处理，待审校 |
+| 23 | [bookperk-ad](./todo/bookperk-ad.md) | 出版社推广页 | `9780062937674_BA.xhtml` | 0 | 1 | 0 | 1/1映射，1完整初译或按计划处理，待审校 |
+| 24 | [copyright](./todo/copyright.md) | 版权页 | `9780062937674_Copyright.xhtml#copy` | 271 | 0 | 0 | 19/19映射，19完整初译或按计划处理，待审校 |
+| 25 | [about-the-publisher](./todo/about-the-publisher.md) | 出版社信息 | `About_the_Publisher.xhtml#atp` | 111 | 0 | 0 | 34/34映射，34完整初译或按计划处理，待审校 |
 
 每篇路径固定为 sources/<id>.json、drafts/<id>.json、translations/<id>.json、proofreading/<id>.md、todo/<id>.md；整章阅读 HTML 若未来取得公开传播许可再按 ID 生成，目录不得展示无正文的假链接。完整源译仅在私人工作区，公开 repo 不放原书/未经许可的译文。具体机器可读映射见 [content-manifest.json](./content-manifest.json)。
 
@@ -85,11 +85,11 @@
 
 ## 6. 当前进度与阻塞
 
-- 书前6/6项私人初稿；正文9/9章均有整章覆盖草稿，共1950/1950映射、1872完整初译或图文处理、78处待核或概括；完整G1通过2/9，独立审校0/9，发布0/9。
+- 书前6/6项私人初稿；正文9/9章均有整章覆盖草稿，共1950/1950映射、1872完整初译或图文处理、78处待核或概括；完整G1通过2/9，独立审校0/9，发布0/9。书后除索引外9/10项已有私人初稿或按计划处理，118个集中尾注引用目标核验匹配，898条文献保留原检索信息。
 - 图像（含扉页、书后图像）、实验、文献与索引条目仍待逐项语义和视觉核查；逐篇补齐并保留未核项目。
 - 公开传播许可未核验；如私人归档无法读取或 SHA 不一致，阻塞相关翻译，不能依据摘要补写。
 - 书架保持 preparing；没有正式 HTML，不构建或发布阅读正文。
-- 下一步：继续书后致谢、参考文献、集中尾注索引等；保留正文待核事项，待三遍自检及独审。
+- 下一步：索引按字母序翻译，保留原文检索键、层级及印刷页码；全书待核项与三遍自检、独审仍未完成。
 
 ## 覆盖核验与收尾
 
