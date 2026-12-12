@@ -1,5 +1,18 @@
-# 第2章｜分段初审状态摘要（非独立审校）
+# 互惠：给予与回报｜审校记录
 
+## 2026-12-12 独立审校
+
+- 独立审校者 `reciprocity_g2`，与初译和初审分开执行，依据 2021 年增订版 EPUB 和私人来源逐块对读。逐块对照 205/205，完整处理 205，待核 0。缺失映射、重复及无来源译文均为 0。
+- EPUB SHA-256 `05e73e71490f4fa8d2297f81f8326f4938a14661bcd98683c935e51d614bbc45`
+- `sources/chapter-2.json` SHA-256 `536ec5305f0d2b786906077db9ae64d086cdad30456f13d6bfaea8e53e0db930`
+- `drafts/chapter-2.json` 送审 SHA-256 `b07ad2384810e5ae5a1209e54fc99d6e44ef1f56af5254f3552b1da1b68721d1`，复核 SHA-256 `0913f8dcdb032d0ee3778416ef977c3d9add131d9a2a4413d351125662164f83`
+- 修订 18 块（P1 6 处、P2 14 处），关闭初审遗留 2 块。独立审校通过。已将第2章179块正文、6幅原图、12条原注20段共205块逐一英中对照，并复核20处修订及上下文。067恢复当事人的意愿、原书的历史叙述及经文用词，图01明确标注分享计数末位模糊，保留原图且未猜测数值。复核币种、居家办公时长、酒店分组和履约比例等条件，补正原注2显示编号后，再核所有注号与章节覆盖数。两处初审遗留均已处理，未见待解决的P0、P1或P2问题，同意本哈希版本晋级私人译稿。
+- `translations/chapter-2.json` SHA-256 `d20dacb3835e305712bcc26aa3b53a5f72faa808120fc9fac6970cc65bcc290f`。独审通过后仅更新外层状态和版本依据，逐块内容与复核稿完全相同。
+- 完整英文依据、原译、修订与核对说明见私人 `proofreading/chapter-2.md`，SHA-256 `f5723ebcb4147107fc338d2db0b7e721785004273bca5915b2381d4f66a42a0d`。
+- P1 已复核位置　`chapter-2-067`、`chapter-2-100`、`chapter-2-119`、`chapter-2-120`、`chapter-2-note-block-05`、`chapter-2-note-block-08`
+- P2 已复核位置　`chapter-2-038`、`chapter-2-060`、`chapter-2-note-block-05`、`chapter-2-011`、`chapter-2-image-01`、`chapter-2-044`、`chapter-2-063`、`chapter-2-072`、`chapter-2-074`、`chapter-2-134`、`chapter-2-143`、`chapter-2-146`、`chapter-2-note-block-13`
+
+## 初审历史
 
 ## 2026-12-12 · 第2章 G0 与初审分段续作
 

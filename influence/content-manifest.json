@@ -729,48 +729,49 @@
       "imageReferences": 6,
       "noteReferences": 12,
       "plannedUnits": "章首引入；How the Rule Works（按 h3 拆分）；Reciprocal Concessions（按拒绝后退让、对比、案例和副作用拆分）；Defense；SUMMARY",
-      "status": "partial_draft",
-      "sourceAuditStatus": "source_rechecked_all_xhtml_and_image_hashes_two_image_labels_pending",
-      "translatorSelfReviewStatus": "reviewed_accessible_blocks_pending_g1_resolution",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "sourceAuditStatus": "source_rechecked_g1_complete",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "passed",
       "sourcePath": "sources/chapter-2.json",
       "draftPath": "drafts/chapter-2.json",
       "translationPath": "translations/chapter-2.json",
       "proofreadingPath": "proofreading/chapter-2.md",
       "todoPath": "todo/chapter-2.md",
       "sourceBlockCount": 205,
-      "translatedBlockCount": 203,
+      "translatedBlockCount": 205,
       "mappedBlockCount": 205,
       "coverage": {
         "expected": 205,
         "mapped": 205,
-        "translated": 203,
-        "partial": 2,
+        "translated": 205,
+        "partial": 0,
         "missing": 0,
         "duplicate": 0,
         "unmapped": 0,
         "bodyText": {
           "expected": 179,
           "mapped": 179,
-          "translated": 178,
-          "partial": 1
+          "translated": 179,
+          "partial": 0
         },
         "authorNotes": {
           "expected": 20,
           "translated": 20,
-          "uniqueNoteTargets": 12
+          "uniqueNoteTargets": 12,
+          "partial": 0
         },
         "images": {
           "expected": 6,
           "mapped": 6,
-          "translated": 5,
-          "partial": 1
+          "translated": 6,
+          "partial": 0
         }
       },
       "draftArchive": {
         "status": "uploaded_private_library",
         "location": "/my-book/influence/drafts/chapter-2.json",
-        "sha256": "b07ad2384810e5ae5a1209e54fc99d6e44ef1f56af5254f3552b1da1b68721d1"
+        "sha256": "0913f8dcdb032d0ee3778416ef977c3d9add131d9a2a4413d351125662164f83"
       },
       "sourceArchive": {
         "location": "/my-book/influence/sources/chapter-2.json",
@@ -778,14 +779,11 @@
       },
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/chapter-2.md",
-        "status": "translator_self_review_accessible_scope_complete_g1_blocked",
-        "sha256": "d11fe5248a1740f3fd86880d1c6f8796ac8c2307734afcd5a05b3db5f9b6ce3f"
+        "status": "passed",
+        "sha256": "f5723ebcb4147107fc338d2db0b7e721785004273bca5915b2381d4f66a42a0d"
       },
       "pendingItems": [
-        "chapter-2-image-01：原图分享计数末位仍不能可靠确认，保留原图及已有转写。",
-        "chapter-2-067：保持既有概括表达，不能计为完整逐句译文。",
-        "chapter-2-046：原书倍数比较的基准未明示，不自行补分母。",
-        "可核202/205块已完成三遍自检；整章G1及独审仍受阻。"
+        "公开传播许可待核验。"
       ],
       "initialReviewPartial": {
         "date": "2026-12-12",
@@ -874,7 +872,32 @@
       "pendingCrossUnitChecks": [
         "chapter-2-note-block-08、18、19修订待集中尾注复用最终核验稿。",
         "全书术语及目录最终一致性待验收。"
-      ]
+      ],
+      "independentReview": {
+        "date": "2026-12-12",
+        "reviewer": "reciprocity_g2",
+        "reviewedBlocks": 205,
+        "receivedDraftSha256": "b07ad2384810e5ae5a1209e54fc99d6e44ef1f56af5254f3552b1da1b68721d1",
+        "recheckedDraftSha256": "0913f8dcdb032d0ee3778416ef977c3d9add131d9a2a4413d351125662164f83",
+        "sourceSha256": "536ec5305f0d2b786906077db9ae64d086cdad30456f13d6bfaea8e53e0db930",
+        "changedBlocks": 18,
+        "editsByLevel": {
+          "P2": 14,
+          "P1": 6
+        },
+        "resolvedIds": [
+          "chapter-2-image-01",
+          "chapter-2-067"
+        ],
+        "openIds": [],
+        "proofreadingSha256": "f5723ebcb4147107fc338d2db0b7e721785004273bca5915b2381d4f66a42a0d",
+        "decision": "passed"
+      },
+      "translationArchive": {
+        "status": "verified_private",
+        "location": "/my-book/influence/translations/chapter-2.json",
+        "sha256": "d20dacb3835e305712bcc26aa3b53a5f72faa808120fc9fac6970cc65bcc290f"
+      }
     },
     {
       "id": "chapter-3",
@@ -2516,13 +2539,13 @@
     "totalSpineEntries": 25,
     "bodyChapters": 9,
     "draftCount": 11,
-    "independentReviewPassedCount": 7,
+    "independentReviewPassedCount": 8,
     "publishedChapterCount": 0,
     "status": "preparing",
-    "partialDraftCount": 7,
-    "translatorSelfReviewCompletedCount": 18,
-    "currentTask": "independent-review:chapter-2",
-    "accessibleScopeReviewCompletedButG1BlockedCount": 7,
+    "partialDraftCount": 6,
+    "translatorSelfReviewCompletedCount": 19,
+    "currentTask": "independent-review:chapter-3",
+    "accessibleScopeReviewCompletedButG1BlockedCount": 6,
     "translatorSelfReviewCoverageCount": 25,
     "initialReviewCoverageStatus": "complete_with_open_items",
     "initialReviewCheckpoint": {
@@ -2536,9 +2559,9 @@
       "reconciledAuthorNoteParagraphs": 176,
       "reviewedChapterImageOccurrences": 58
     },
-    "independentReviewCoverageCount": 7,
+    "independentReviewCoverageCount": 8,
     "independentReviewOpenCount": 0,
-    "privateTranslationCount": 7,
-    "pendingMappings": 54
+    "privateTranslationCount": 8,
+    "pendingMappings": 52
   }
 }
