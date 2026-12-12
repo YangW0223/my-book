@@ -2,7 +2,7 @@
 
 - [详细翻译计划](../translation-plan.md)；[原文归档](../original/README.md)；[统一术语](../glossary.md)。
 - 正文完整稿 4/10，整章独审通过 4/10，有删节的译文范围已审 6/10，正式发布 0/10。
-- 当前进度：全书独审已有 14/22 项结论，8 项完整通过。正文仍有 14 处带提示的概述。
+- 当前进度：全书独审已有 15/22 项结论，9 项完整通过。正文仍有 14 处带提示的概述。
 - 原件已保存私人 Library；公开传播许可未核验，阻塞公开全文及未经许可图像/译文发布，不阻塞私人翻译准备。
 
 | 顺序 | 篇章 | TODO | 状态 | 已核验提交 |
@@ -23,7 +23,7 @@
 | 14 | 致谢 | [acknowledgments](acknowledgments.md) | 独审通过，私人审定稿 | 见 Git 历史 |
 | 15 | 制作一页纸谈判准备表 | [appendix](appendix.md) | 独审通过，私人审定稿 | 见 Git 历史 |
 | 16 | 原书尾注 | [notes](notes.md) | 独审通过，私人审定稿 | 见 Git 历史 |
-| 17 | 索引 | [index](index.md) | 三遍自检完成，待独审 | 见 Git 历史 |
+| 17 | 索引 | [index](index.md) | 独审通过，私人审定稿 | 见 Git 历史 |
 | 18 | 关于作者 | [about-the-authors](about-the-authors.md) | 三遍自检完成，待独审 | 见 Git 历史 |
 | 19 | 出版方推广页 | [publisher-ad](publisher-ad.md) | 三遍自检完成，待独审 | 见 Git 历史 |
 | 20 | 制作人员 | [credits](credits.md) | 三遍自检完成，待独审 | 见 Git 历史 |

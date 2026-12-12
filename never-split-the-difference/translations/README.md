@@ -17,3 +17,5 @@
 - 《警惕“是”，掌握“不”》整篇独审通过，见[版本证据](../proofreading/chapter-4.md)。
 
 - 《让对方说出立即改变任何谈判的两个词》整篇独审通过，见[版本证据](../proofreading/chapter-5.md)。
+
+- 《索引》整篇独审通过，见[版本证据](../proofreading/index.md)。

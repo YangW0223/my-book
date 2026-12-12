@@ -24,7 +24,7 @@
 | 14 | `acknowledgments` | 致谢 | `text/part0013.html` | 892 | 独审通过，私人审定稿 |
 | 15 | `appendix` | 制作一页纸谈判准备表 | `text/part0014.html` | 2089 | 独审通过，私人审定稿 |
 | 16 | `notes` | 原书尾注 | `text/part0015.html` | 620 | 独审通过，私人审定稿 |
-| 17 | `index` | 索引 | `text/part0016.html` | 3786 | 三遍自检完成，待独审 |
+| 17 | `index` | 索引 | `text/part0016.html` | 3786 | 独审通过，私人审定稿 |
 | 18 | `about-the-authors` | 关于作者 | `text/part0017.html` | 157 | 三遍自检完成，待独审 |
 | 19 | `publisher-ad` | 出版方推广页 | `text/part0018.html` | 0 | 三遍自检完成，待独审 |
 | 20 | `credits` | 制作人员 | `text/part0019.html` | 6 | 三遍自检完成，待独审 |

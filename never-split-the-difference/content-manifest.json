@@ -1283,7 +1283,7 @@
       "kind": "index",
       "title": "Index",
       "titleZhWorking": "索引",
-      "status": "draft",
+      "status": "reviewed",
       "epubResources": [
         "text/part0016.html"
       ],
@@ -1299,13 +1299,13 @@
       "proofreadingPath": "proofreading/index.md",
       "todoPath": "todo/index.md",
       "translatorSelfReviewStatus": "completed",
-      "independentReviewStatus": "not_started",
+      "independentReviewStatus": "passed",
       "draftStatus": "complete_initial_draft",
       "sourceBlockCount": 758,
       "translatedBlockCount": 758,
       "partialBlockCount": 0,
       "sourceFileSha256": "55acd826a777c43cb88cc761f720afd1d49c30317646badd2a3713cf16347d79",
-      "draftFileSha256": "17b69a2cb859227cc6f9f2dcacd7184ae6b493a926f1a75b53f8e33c767dd3d8",
+      "draftFileSha256": "aba87ee8c9963b5e5770ad2078605e2dec412458bb1e280c81537f6819200857",
       "storage": "private_library",
       "sourceArchivePath": "/my-book/never-split-the-difference/sources/index.json",
       "draftArchivePath": "/my-book/never-split-the-difference/drafts/index.json",
@@ -1327,6 +1327,20 @@
         "proofSha256": "6c055ce20afdd6ea4e653f5d416f320a9c25326a44796ebf99d93917ded6a25a",
         "evidencePath": "/my-book/never-split-the-difference/proofreading/index-reading-check.json",
         "evidenceSha256": "8b963f2fc97cdd376433bd6d58a4031ab72e876849a45d126e14b588743a115e"
+      },
+      "translationArchivePath": "/my-book/never-split-the-difference/translations/index.json",
+      "translationFileSha256": "918c017dd5206abcf90e582da8f04732915280f1d725506f3d08195e08603329",
+      "independentReview": {
+        "date": "2026-12-12",
+        "scope": "every_mapped_block_against_epub",
+        "outcome": "passed",
+        "reviewedBlocks": 758,
+        "reviewedNotes": 0,
+        "issuesClosed": 17,
+        "remainingPartialBlocks": [],
+        "acceptedDraftSha256": "aba87ee8c9963b5e5770ad2078605e2dec412458bb1e280c81537f6819200857",
+        "evidenceArchivePath": "/my-book/never-split-the-difference/proofreading/index-independent-check.json",
+        "evidenceSha256": "6293c2dcc3e1733d11273db023ee865dc1b44d26ecf97613da5037906c69c524"
       }
     },
     {
@@ -1555,12 +1569,12 @@
     "sourceSpineItems": 24,
     "plannedEntries": 22,
     "draftCount": 16,
-    "independentReviewedCount": 8,
+    "independentReviewedCount": 9,
     "publishedCount": 0,
     "partialDraftCount": 6,
     "independentReviewedChapters": 4,
     "annotatedScopeReviewedCount": 6,
-    "independentReviewDecisionsCount": 14
+    "independentReviewDecisionsCount": 15
   },
   "publicRights": "not_verified",
   "structureAudit": {
