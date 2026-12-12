@@ -1,3 +1,33 @@
+# 第 6 章 · 常态、意外与原因 · 修订与独立复核
+
+2026-12-12　|　G2 通过　|　私人审定稿，未发布
+
+修订与自检由 AI 代理 judgment 完成，独立复核由 AI 代理 systems 完成。覆盖 37 组，从 `chapter-6-001` 到 `chapter-6-037`。修订 7 处译文，另列 2 条译注。
+
+## 核验版本
+
+- 原版 EPUB SHA-256　`42b95962005cffe54197bc782d75ab5c75e58df8a2edbfc26ccbaad86c927bd3`
+- 英文块 `sources/chapter-6.json`　`28894064df05e5c4478d0e6c389787a13b56754628e274a19c34663e00f3b941`
+- 初稿 `drafts/chapter-6.json`　`e993ee7ad24edbb07dcc7135d95fa6dad60dd4cf05b752950d2e1f5cca32e90e`
+- 修订单 `revisions/chapter-6.json`　`6ce5b7d865ab10bb60e42a0e07d2ad350396a105c5d7f57b1cddcdcd2b1677f6`
+- 审定稿 `translations/chapter-6.json`　`c0cd4fb3f463876fddfdabf7998367f6762c04e540d36e6c303e61ceb492b3a9`
+
+## 复核范围
+
+全篇逐块对照，中文通读，复核修订及相邻内容。分篇保留校注和版本差异，审校包中可按编号查阅英文依据、原译、处理结果、定稿和独立结论。
+
+[首轮审读记录](./independent-01/chapter-6.md) · [篇章进度](../todo/chapter-6.md)
+
+- chapter-6-010.1 · P2 · 已修订 · 已复核
+- chapter-6-013.1 · P2 · 修订译文并另附译注 · 已复核
+- chapter-6-018.1 · P2 · 已修订 · 已复核
+- chapter-6-023.1 · P2 · 修订译文并另附译注 · 已复核
+- chapter-6-024.1 · P2 · 已修订 · 已复核
+
+---
+
+## 归档的初稿记录（仅反映当时进度）
+
 # 第6章审校状态记录（初稿阶段）
 
 - 原件 SHA-256：`42b95962005cffe54197bc782d75ab5c75e58df8a2edbfc26ccbaad86c927bd3`。
