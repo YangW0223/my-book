@@ -2,7 +2,7 @@
 
 - [详细翻译计划](../translation-plan.md)；[原文归档](../original/README.md)；[统一术语](../glossary.md)。
 - 正文章节已有 1950 个完整译文块和 13 个概述块，23 条原注。正文完整稿 4/10（第3、4、5、9章），独立审校 1/10，正式发布 0/10。
-- 当前进度：第1、2、6、7、8、10章仍有 13 个带删节提示的或待回对的概述块。已复核阅读资料：目录与电子书导航、致谢、制作一页纸谈判准备表、原书尾注、索引。
+- 当前进度：第1、2、6、7、8、10章仍有 13 个带删节提示的或待回对的概述块。已复核阅读资料：目录与电子书导航、致谢、制作一页纸谈判准备表、原书尾注、索引、关于作者、出版方推广页、制作人员、版权信息、关于出版社。
 - 原件已保存私人 Library；公开传播许可未核验，阻塞公开全文及未经许可图像/译文发布，不阻塞私人翻译准备。
 
 | 顺序 | 篇章 | TODO | 状态 | 已核验提交 |
@@ -24,11 +24,11 @@
 | 15 | 制作一页纸谈判准备表 | [appendix](appendix.md) | 独审通过，私人审定稿 | 见 Git 历史 |
 | 16 | 原书尾注 | [notes](notes.md) | 独审通过，私人审定稿 | 见 Git 历史 |
 | 17 | 索引 | [index](index.md) | 三遍自检完成，待独审 | 见 Git 历史 |
-| 18 | 关于作者 | [about-the-authors](about-the-authors.md) | 完整初稿（私人，待三遍自检） | 479e37fc |
-| 19 | 出版方推广页 | [publisher-ad](publisher-ad.md) | 完整初稿（私人，待三遍自检） | 479e37fc |
-| 20 | 制作人员 | [credits](credits.md) | 完整初稿（私人，待三遍自检） | 479e37fc |
-| 21 | 版权信息 | [copyright](copyright.md) | 完整初稿（私人，待三遍自检） | 479e37fc |
-| 22 | 关于出版社 | [about-the-publisher](about-the-publisher.md) | 完整初稿（私人，待三遍自检） | 479e37fc |
+| 18 | 关于作者 | [about-the-authors](about-the-authors.md) | 三遍自检完成，待独审 | 见 Git 历史 |
+| 19 | 出版方推广页 | [publisher-ad](publisher-ad.md) | 三遍自检完成，待独审 | 见 Git 历史 |
+| 20 | 制作人员 | [credits](credits.md) | 三遍自检完成，待独审 | 见 Git 历史 |
+| 21 | 版权信息 | [copyright](copyright.md) | 三遍自检完成，待独审 | 见 Git 历史 |
+| 22 | 关于出版社 | [about-the-publisher](about-the-publisher.md) | 三遍自检完成，待独审 | 见 Git 历史 |
 
 ## 初始化
 

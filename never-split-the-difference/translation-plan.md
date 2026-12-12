@@ -25,11 +25,11 @@
 | 15 | `appendix` | 制作一页纸谈判准备表 | `text/part0014.html` | 2089 | 独审通过，私人审定稿 |
 | 16 | `notes` | 原书尾注 | `text/part0015.html` | 620 | 独审通过，私人审定稿 |
 | 17 | `index` | 索引 | `text/part0016.html` | 3786 | 三遍自检完成，待独审 |
-| 18 | `about-the-authors` | 关于作者 | `text/part0017.html` | 157 | 未开始 |
-| 19 | `publisher-ad` | 出版方推广页 | `text/part0018.html` | 0 | 未开始 |
-| 20 | `credits` | 制作人员 | `text/part0019.html` | 6 | 未开始 |
-| 21 | `copyright` | 版权信息 | `text/part0020.html` | 137 | 未开始 |
-| 22 | `about-the-publisher` | 关于出版社 | `text/part0021.html` | 78 | 未开始 |
+| 18 | `about-the-authors` | 关于作者 | `text/part0017.html` | 157 | 三遍自检完成，待独审 |
+| 19 | `publisher-ad` | 出版方推广页 | `text/part0018.html` | 0 | 三遍自检完成，待独审 |
+| 20 | `credits` | 制作人员 | `text/part0019.html` | 6 | 三遍自检完成，待独审 |
+| 21 | `copyright` | 版权信息 | `text/part0020.html` | 137 | 三遍自检完成，待独审 |
+| 22 | `about-the-publisher` | 关于出版社 | `text/part0021.html` | 78 | 三遍自检完成，待独审 |
 
 不存在单独序言或结语，不创建虚假占位。24个spine资源归为22项任务，封面和扉页合并，Contents和Guide合并。正文无内嵌图像；封面、扉页与推广图3处图像引用待视觉与许可复核。尾注集中于 text/part0015.html，9 组章标题、23 条编号尾注，须逐条对照定位。原索引依电子版页码说明处理。
 
@@ -302,3 +302,13 @@ G0：核对实际源件、结构、每章源块与尾注归属；先完成书前
 - 2026-12-12 table-of-contents，独审通过，私人审定稿。定向复核记录见 [`table-of-contents`](proofreading/table-of-contents.md)。
 
 - 2026-12-12 acknowledgments，独审通过，私人审定稿。定向复核记录见 [`acknowledgments`](proofreading/acknowledgments.md)。
+
+- 2026-12-12 about-the-authors，三遍自检完成，待独审。定向复核记录见 [`about-the-authors`](proofreading/about-the-authors.md)。
+
+- 2026-12-12 publisher-ad，三遍自检完成，待独审。定向复核记录见 [`publisher-ad`](proofreading/publisher-ad.md)。
+
+- 2026-12-12 credits，三遍自检完成，待独审。定向复核记录见 [`credits`](proofreading/credits.md)。
+
+- 2026-12-12 copyright，三遍自检完成，待独审。定向复核记录见 [`copyright`](proofreading/copyright.md)。
+
+- 2026-12-12 about-the-publisher，三遍自检完成，待独审。定向复核记录见 [`about-the-publisher`](proofreading/about-the-publisher.md)。

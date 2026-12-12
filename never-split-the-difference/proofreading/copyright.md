@@ -9,3 +9,8 @@
 - 全篇三遍译者自检未完成；独立审校未执行。
 - 私人来源：`/my-book/never-split-the-difference/sources/copyright.json`；私人草稿：`/my-book/never-split-the-difference/drafts/copyright.json`；私人审校记录：`/my-book/never-split-the-difference/proofreading/copyright.md`。
 - 未生成正式HTML或公开发布。
+
+## 2026-12-12 阅读资料审校
+
+- 7 个来源块与原件对应。补齐 0 个，保留概述 0 个。三遍自检完成，待独审。
+- 草稿 SHA-256 `539908ead853617984275c8757540eee9ea989efe9ba015f710cda9b50a6dd93`。私人记录 SHA-256 `5d6576164410a6acaf1bb51e0b09decea28ac4d1c77d2c13402dae6336b6e2b6`，定向核验证据 SHA-256 `88639c99659e35c1424cbdbe4218c2a84028e03f05ddb0f9536bc5950a788bf8`。
