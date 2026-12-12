@@ -41,3 +41,5 @@
 - [full-draft-coverage-2026-12-12.md](./full-draft-coverage-2026-12-12.md)：第12版全书17个单元、1010个源译块的ID完整性、源/译JSON哈希及PDF版次逐文件结构校验；不是独立语义审校。
 
 - [resumed-targeted-audit-2026-12-12.md](./resumed-targeted-audit-2026-12-12.md)：在第12版17个草稿单元完成本轮定向译文精修后，重新按当前main逐个核验34份中英JSON、1010个块ID、PDF版次、全部SHA及未放行状态；仅为结构完整性核验，不是语义独立审校。
+
+- [reconciled-preflight-2026-12-12.md](./reconciled-preflight-2026-12-12.md)：保留main上其它代理最新精修的前提下，复核迁移6章11处有原文依据的精确更正；旧审前分支的报告只保留为历史审查依据。仍待独立审校。
