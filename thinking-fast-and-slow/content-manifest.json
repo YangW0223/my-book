@@ -36,7 +36,7 @@
     "chapterCount": 38,
     "partCount": 5,
     "trackedUnits": 55,
-    "draftCount": 45,
+    "draftCount": 46,
     "independentReviewedCount": 0,
     "publishedCount": 0,
     "spineCoverage": 70
@@ -2127,14 +2127,36 @@
       "sections": [
         "部标题与下属章节顺序"
       ],
-      "status": "not_started",
+      "status": "draft",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "part": 5,
       "chapterRange": [
         35,
         38
-      ]
+      ],
+      "sourceBlockCount": 2,
+      "translatedBlockCount": 2,
+      "coverage": {
+        "expected": 2,
+        "translated": 2,
+        "missing": 0,
+        "duplicate": 0,
+        "withoutSource": 0
+      },
+      "sourceArchive": {
+        "location": "/my-book/thinking-fast-and-slow/sources/part-5.json",
+        "sha256": "3745892949692df3ecc7095f73f660085746ada4b17b94a833a80b9a67b6f0d4",
+        "sizeBytes": 1428
+      },
+      "draftArchive": {
+        "location": "/my-book/thinking-fast-and-slow/drafts/part-5.json",
+        "sha256": "f498e007cc72e40cec07d23361753a82040cba28bae7f3013538556a6ada476a",
+        "sizeBytes": 822
+      },
+      "storage": "private_library",
+      "sourceAuditNotes": "实际EPUB仅含两个h2：Part 5 / Two Selves。二者已分别翻译为“第五部分”“两个自我”，partBody为空，不应自行编写正文。",
+      "proofreadingPath": "proofreading/part-5.md"
     },
     {
       "id": "chapter-35",
