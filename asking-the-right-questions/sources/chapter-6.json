@@ -698,7 +698,7 @@
       "pdfPage": 99,
       "printedPage": 84,
       "kind": "body_or_heading",
-      "text": "You should reject reasoning when the communicator:"
+      "text": "Reasoning\nYou should reject reasoning when the communicator:"
     },
     {
       "id": "p99-003",
@@ -832,7 +832,9 @@
       "pdfPage": 99,
       "kind": "boxed_summary",
       "titleEn": "You should reject reasoning when the communicator:",
-      "titleZh": "当表达者采用以下推理方式时，应该拒绝相应理由",
+      "titleZh": "当表达者有以下表现时，你就应当拒绝接受其推理",
+      "illustrationLabelEn": "Reasoning",
+      "illustrationLabelZh": "推理",
       "sourceIds": [
         "p99-002",
         "p99-003"

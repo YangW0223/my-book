@@ -4,22 +4,22 @@
   "sourceSnapshot": "b2814c5fa5febf8a16a8b9ac1da61683252b1755",
   "date": "2026-12-12",
   "scope": "独立对校。previousVerification 保存前轮记录，latestVerification 对应本轮稿件。source_documented 表示已确认原书写法及译法，不代表外部事实已证实。",
-  "count": 365,
+  "count": 379,
   "counts": {
-    "recorded_defect": 262,
+    "recorded_defect": 276,
     "source_question": 18,
     "visual_task": 19,
     "acceptance_check": 47,
     "translation_risk": 19
   },
   "statusCounts": {
-    "verified_fixed": 127,
+    "verified_fixed": 162,
     "source_documented": 8,
     "layout_pending": 19,
-    "verified": 10,
-    "pending_check": 39,
-    "needs_verification": 27,
-    "fixed_pending_review": 135
+    "verified": 15,
+    "pending_check": 35,
+    "needs_verification": 26,
+    "fixed_pending_review": 114
   },
   "items": [
     {
@@ -851,12 +851,12 @@
       "id": "C6-01",
       "unit": "chapter-6",
       "category": "acceptance_check",
-      "status": "pending_check",
+      "status": "verified",
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
       "recordPath": "issues/chapter-6.md",
-      "latestVerification": {
+      "previousVerification": {
         "date": "2026-12-12",
         "reviewedCommit": "90e9a0fd2fd0c71fd7bbf9246bb56f6953939aa3",
         "scope": "p88-006/p89-002/p89-003/p89-004",
@@ -864,18 +864,24 @@
         "independence": "not_verified",
         "sourceSha256": "f568ff153c3a3ab5c999355174c517d0a83dcbd8851f4e9c2d7e9e2feec02047",
         "draftSha256": "09579444e71e3aeb4e5d1967d55d0bdc9dfbd80e3d3b5095d52c019533ef8d31"
+      },
+      "latestVerification": {
+        "reviewer": "assumptions",
+        "evidence": "proofreading/chapter-6.md",
+        "result": "verified",
+        "draftSha256": "304becf95aa363133770467344e037d65c816dd1be9c4c8514519a8edb8c944b"
       }
     },
     {
       "id": "C6-02",
       "unit": "chapter-6",
       "category": "acceptance_check",
-      "status": "pending_check",
+      "status": "verified",
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
       "recordPath": "issues/chapter-6.md",
-      "latestVerification": {
+      "previousVerification": {
         "date": "2026-12-12",
         "reviewedCommit": "90e9a0fd2fd0c71fd7bbf9246bb56f6953939aa3",
         "scope": "p91-006…p92-003",
@@ -883,18 +889,24 @@
         "independence": "not_verified",
         "sourceSha256": "f568ff153c3a3ab5c999355174c517d0a83dcbd8851f4e9c2d7e9e2feec02047",
         "draftSha256": "09579444e71e3aeb4e5d1967d55d0bdc9dfbd80e3d3b5095d52c019533ef8d31"
+      },
+      "latestVerification": {
+        "reviewer": "assumptions",
+        "evidence": "proofreading/chapter-6.md",
+        "result": "verified",
+        "draftSha256": "304becf95aa363133770467344e037d65c816dd1be9c4c8514519a8edb8c944b"
       }
     },
     {
       "id": "C6-03",
       "unit": "chapter-6",
       "category": "acceptance_check",
-      "status": "pending_check",
+      "status": "verified",
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
       "recordPath": "issues/chapter-6.md",
-      "latestVerification": {
+      "previousVerification": {
         "date": "2026-12-12",
         "reviewedCommit": "90e9a0fd2fd0c71fd7bbf9246bb56f6953939aa3",
         "scope": "p93-006/p94-002…p94-006",
@@ -902,18 +914,24 @@
         "independence": "not_verified",
         "sourceSha256": "f568ff153c3a3ab5c999355174c517d0a83dcbd8851f4e9c2d7e9e2feec02047",
         "draftSha256": "09579444e71e3aeb4e5d1967d55d0bdc9dfbd80e3d3b5095d52c019533ef8d31"
+      },
+      "latestVerification": {
+        "reviewer": "assumptions",
+        "evidence": "proofreading/chapter-6.md",
+        "result": "verified",
+        "draftSha256": "304becf95aa363133770467344e037d65c816dd1be9c4c8514519a8edb8c944b"
       }
     },
     {
       "id": "C6-04",
       "unit": "chapter-6",
       "category": "translation_risk",
-      "status": "needs_verification",
+      "status": "verified",
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
       "recordPath": "issues/chapter-6.md",
-      "latestVerification": {
+      "previousVerification": {
         "date": "2026-12-12",
         "reviewedCommit": "90e9a0fd2fd0c71fd7bbf9246bb56f6953939aa3",
         "scope": "p95-006/p96-002",
@@ -921,18 +939,24 @@
         "independence": "not_verified",
         "sourceSha256": "f568ff153c3a3ab5c999355174c517d0a83dcbd8851f4e9c2d7e9e2feec02047",
         "draftSha256": "09579444e71e3aeb4e5d1967d55d0bdc9dfbd80e3d3b5095d52c019533ef8d31"
+      },
+      "latestVerification": {
+        "reviewer": "assumptions",
+        "evidence": "proofreading/chapter-6.md",
+        "result": "verified",
+        "draftSha256": "304becf95aa363133770467344e037d65c816dd1be9c4c8514519a8edb8c944b"
       }
     },
     {
       "id": "C6-05",
       "unit": "chapter-6",
       "category": "recorded_defect",
-      "status": "fixed_pending_review",
+      "status": "verified_fixed",
       "gate": "G2",
       "revisionReported": true,
       "legacyStatus": "OPEN",
       "recordPath": "issues/chapter-6.md",
-      "latestVerification": {
+      "previousVerification": {
         "date": "2026-12-12",
         "reviewedCommit": "90e9a0fd2fd0c71fd7bbf9246bb56f6953939aa3",
         "scope": "p97-011/p98-002",
@@ -940,18 +964,24 @@
         "independence": "not_verified",
         "sourceSha256": "f568ff153c3a3ab5c999355174c517d0a83dcbd8851f4e9c2d7e9e2feec02047",
         "draftSha256": "09579444e71e3aeb4e5d1967d55d0bdc9dfbd80e3d3b5095d52c019533ef8d31"
+      },
+      "latestVerification": {
+        "reviewer": "assumptions",
+        "evidence": "proofreading/chapter-6.md",
+        "result": "verified_fixed",
+        "draftSha256": "304becf95aa363133770467344e037d65c816dd1be9c4c8514519a8edb8c944b"
       }
     },
     {
       "id": "C6-06",
       "unit": "chapter-6",
       "category": "acceptance_check",
-      "status": "pending_check",
+      "status": "verified",
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
       "recordPath": "issues/chapter-6.md",
-      "latestVerification": {
+      "previousVerification": {
         "date": "2026-12-12",
         "reviewedCommit": "90e9a0fd2fd0c71fd7bbf9246bb56f6953939aa3",
         "scope": "p99-007…p102-002",
@@ -959,18 +989,24 @@
         "independence": "not_verified",
         "sourceSha256": "f568ff153c3a3ab5c999355174c517d0a83dcbd8851f4e9c2d7e9e2feec02047",
         "draftSha256": "09579444e71e3aeb4e5d1967d55d0bdc9dfbd80e3d3b5095d52c019533ef8d31"
+      },
+      "latestVerification": {
+        "reviewer": "assumptions",
+        "evidence": "proofreading/chapter-6.md",
+        "result": "verified",
+        "draftSha256": "304becf95aa363133770467344e037d65c816dd1be9c4c8514519a8edb8c944b"
       }
     },
     {
       "id": "C6-07",
       "unit": "chapter-6",
       "category": "recorded_defect",
-      "status": "fixed_pending_review",
+      "status": "verified_fixed",
       "gate": "G2",
       "revisionReported": true,
       "legacyStatus": "OPEN",
       "recordPath": "issues/chapter-6.md",
-      "latestVerification": {
+      "previousVerification": {
         "date": "2026-12-12",
         "reviewedCommit": "90e9a0fd2fd0c71fd7bbf9246bb56f6953939aa3",
         "scope": "p100-002",
@@ -978,18 +1014,24 @@
         "independence": "not_verified",
         "sourceSha256": "f568ff153c3a3ab5c999355174c517d0a83dcbd8851f4e9c2d7e9e2feec02047",
         "draftSha256": "09579444e71e3aeb4e5d1967d55d0bdc9dfbd80e3d3b5095d52c019533ef8d31"
+      },
+      "latestVerification": {
+        "reviewer": "assumptions",
+        "evidence": "proofreading/chapter-6.md",
+        "result": "verified_fixed",
+        "draftSha256": "304becf95aa363133770467344e037d65c816dd1be9c4c8514519a8edb8c944b"
       }
     },
     {
       "id": "C6-08",
       "unit": "chapter-6",
       "category": "recorded_defect",
-      "status": "fixed_pending_review",
+      "status": "verified_fixed",
       "gate": "G2",
       "revisionReported": true,
       "legacyStatus": "OPEN",
       "recordPath": "issues/chapter-6.md",
-      "latestVerification": {
+      "previousVerification": {
         "date": "2026-12-12",
         "reviewedCommit": "90e9a0fd2fd0c71fd7bbf9246bb56f6953939aa3",
         "scope": "p97-007；p99-007/p100-002",
@@ -997,6 +1039,12 @@
         "independence": "not_verified",
         "sourceSha256": "f568ff153c3a3ab5c999355174c517d0a83dcbd8851f4e9c2d7e9e2feec02047",
         "draftSha256": "09579444e71e3aeb4e5d1967d55d0bdc9dfbd80e3d3b5095d52c019533ef8d31"
+      },
+      "latestVerification": {
+        "reviewer": "assumptions",
+        "evidence": "proofreading/chapter-6.md",
+        "result": "verified_fixed",
+        "draftSha256": "304becf95aa363133770467344e037d65c816dd1be9c4c8514519a8edb8c944b"
       }
     },
     {
@@ -4541,13 +4589,13 @@
       "id": "C6-IND-01",
       "unit": "chapter-6",
       "category": "recorded_defect",
-      "status": "fixed_pending_review",
+      "status": "verified_fixed",
       "gate": "G2",
       "revisionReported": true,
       "recordPath": "issues/chapter-6.md",
       "severity": "P2",
       "summary": "补回本章训练的明确目的。",
-      "latestVerification": {
+      "previousVerification": {
         "date": "2026-12-12",
         "reviewedCommit": "90e9a0fd2fd0c71fd7bbf9246bb56f6953939aa3",
         "scope": "p87-004",
@@ -4555,19 +4603,25 @@
         "independence": "not_verified",
         "sourceSha256": "f568ff153c3a3ab5c999355174c517d0a83dcbd8851f4e9c2d7e9e2feec02047",
         "draftSha256": "09579444e71e3aeb4e5d1967d55d0bdc9dfbd80e3d3b5095d52c019533ef8d31"
+      },
+      "latestVerification": {
+        "reviewer": "assumptions",
+        "evidence": "proofreading/chapter-6.md",
+        "result": "verified_fixed",
+        "draftSha256": "304becf95aa363133770467344e037d65c816dd1be9c4c8514519a8edb8c944b"
       }
     },
     {
       "id": "C6-IND-02",
       "unit": "chapter-6",
       "category": "recorded_defect",
-      "status": "fixed_pending_review",
+      "status": "verified_fixed",
       "gate": "G2",
       "revisionReported": true,
       "recordPath": "issues/chapter-6.md",
       "severity": "P1",
       "summary": "反面案例有意留下事实空白；避免自行断言司机实施过抢劫，保留逃离事件的开放表述。",
-      "latestVerification": {
+      "previousVerification": {
         "date": "2026-12-12",
         "reviewedCommit": "90e9a0fd2fd0c71fd7bbf9246bb56f6953939aa3",
         "scope": "p89-003",
@@ -4575,19 +4629,25 @@
         "independence": "not_verified",
         "sourceSha256": "f568ff153c3a3ab5c999355174c517d0a83dcbd8851f4e9c2d7e9e2feec02047",
         "draftSha256": "09579444e71e3aeb4e5d1967d55d0bdc9dfbd80e3d3b5095d52c019533ef8d31"
+      },
+      "latestVerification": {
+        "reviewer": "assumptions",
+        "evidence": "proofreading/chapter-6.md",
+        "result": "verified_fixed",
+        "draftSha256": "304becf95aa363133770467344e037d65c816dd1be9c4c8514519a8edb8c944b"
       }
     },
     {
       "id": "C6-IND-03",
       "unit": "chapter-6",
       "category": "recorded_defect",
-      "status": "fixed_pending_review",
+      "status": "verified_fixed",
       "gate": "G2",
       "revisionReported": true,
       "recordPath": "issues/chapter-6.md",
       "severity": "P1",
       "summary": "恢复叙事谬误将一种可能解释误当成真实解释的核心区别。",
-      "latestVerification": {
+      "previousVerification": {
         "date": "2026-12-12",
         "reviewedCommit": "90e9a0fd2fd0c71fd7bbf9246bb56f6953939aa3",
         "scope": "p89-003",
@@ -4595,19 +4655,25 @@
         "independence": "not_verified",
         "sourceSha256": "f568ff153c3a3ab5c999355174c517d0a83dcbd8851f4e9c2d7e9e2feec02047",
         "draftSha256": "09579444e71e3aeb4e5d1967d55d0bdc9dfbd80e3d3b5095d52c019533ef8d31"
+      },
+      "latestVerification": {
+        "reviewer": "assumptions",
+        "evidence": "proofreading/chapter-6.md",
+        "result": "verified_fixed",
+        "draftSha256": "304becf95aa363133770467344e037d65c816dd1be9c4c8514519a8edb8c944b"
       }
     },
     {
       "id": "C6-IND-04",
       "unit": "chapter-6",
       "category": "recorded_defect",
-      "status": "fixed_pending_review",
+      "status": "verified_fixed",
       "gate": "G2",
       "revisionReported": true,
       "recordPath": "issues/chapter-6.md",
       "severity": "P2",
       "summary": "保留原句明确说出的推理步骤；不得在例证中补写原句未直接断言的禁令。",
-      "latestVerification": {
+      "previousVerification": {
         "date": "2026-12-12",
         "reviewedCommit": "90e9a0fd2fd0c71fd7bbf9246bb56f6953939aa3",
         "scope": "p89-006",
@@ -4615,19 +4681,25 @@
         "independence": "not_verified",
         "sourceSha256": "f568ff153c3a3ab5c999355174c517d0a83dcbd8851f4e9c2d7e9e2feec02047",
         "draftSha256": "09579444e71e3aeb4e5d1967d55d0bdc9dfbd80e3d3b5095d52c019533ef8d31"
+      },
+      "latestVerification": {
+        "reviewer": "assumptions",
+        "evidence": "proofreading/chapter-6.md",
+        "result": "verified_fixed",
+        "draftSha256": "304becf95aa363133770467344e037d65c816dd1be9c4c8514519a8edb8c944b"
       }
     },
     {
       "id": "C6-IND-05",
       "unit": "chapter-6",
       "category": "recorded_defect",
-      "status": "fixed_pending_review",
+      "status": "verified_fixed",
       "gate": "G2",
       "revisionReported": true,
       "recordPath": "issues/chapter-6.md",
       "severity": "P2",
       "summary": "保留原书明确列出的机构名称及英文，便于核查历史材料，不将名称泛化。",
-      "latestVerification": {
+      "previousVerification": {
         "date": "2026-12-12",
         "reviewedCommit": "90e9a0fd2fd0c71fd7bbf9246bb56f6953939aa3",
         "scope": "p91-006",
@@ -4635,19 +4707,25 @@
         "independence": "not_verified",
         "sourceSha256": "f568ff153c3a3ab5c999355174c517d0a83dcbd8851f4e9c2d7e9e2feec02047",
         "draftSha256": "09579444e71e3aeb4e5d1967d55d0bdc9dfbd80e3d3b5095d52c019533ef8d31"
+      },
+      "latestVerification": {
+        "reviewer": "assumptions",
+        "evidence": "proofreading/chapter-6.md",
+        "result": "verified_fixed",
+        "draftSha256": "304becf95aa363133770467344e037d65c816dd1be9c4c8514519a8edb8c944b"
       }
     },
     {
       "id": "C6-IND-06",
       "unit": "chapter-6",
       "category": "recorded_defect",
-      "status": "fixed_pending_review",
+      "status": "verified_fixed",
       "gate": "G2",
       "revisionReported": true,
       "recordPath": "issues/chapter-6.md",
       "severity": "P1",
       "summary": "恢复民调被用来推断共识这一关键论证，不能只说公众赞同。",
-      "latestVerification": {
+      "previousVerification": {
         "date": "2026-12-12",
         "reviewedCommit": "90e9a0fd2fd0c71fd7bbf9246bb56f6953939aa3",
         "scope": "p91-008",
@@ -4655,19 +4733,25 @@
         "independence": "not_verified",
         "sourceSha256": "f568ff153c3a3ab5c999355174c517d0a83dcbd8851f4e9c2d7e9e2feec02047",
         "draftSha256": "09579444e71e3aeb4e5d1967d55d0bdc9dfbd80e3d3b5095d52c019533ef8d31"
+      },
+      "latestVerification": {
+        "reviewer": "assumptions",
+        "evidence": "proofreading/chapter-6.md",
+        "result": "verified_fixed",
+        "draftSha256": "304becf95aa363133770467344e037d65c816dd1be9c4c8514519a8edb8c944b"
       }
     },
     {
       "id": "C6-IND-07",
       "unit": "chapter-6",
       "category": "recorded_defect",
-      "status": "fixed_pending_review",
+      "status": "verified_fixed",
       "gate": "G2",
       "revisionReported": true,
       "recordPath": "issues/chapter-6.md",
       "severity": "P1",
       "summary": "原定义是试图诉诸共同情感或态度为主张辩护，不是这种手法真的能证明主张。",
-      "latestVerification": {
+      "previousVerification": {
         "date": "2026-12-12",
         "reviewedCommit": "90e9a0fd2fd0c71fd7bbf9246bb56f6953939aa3",
         "scope": "p91-010",
@@ -4675,19 +4759,25 @@
         "independence": "not_verified",
         "sourceSha256": "f568ff153c3a3ab5c999355174c517d0a83dcbd8851f4e9c2d7e9e2feec02047",
         "draftSha256": "09579444e71e3aeb4e5d1967d55d0bdc9dfbd80e3d3b5095d52c019533ef8d31"
+      },
+      "latestVerification": {
+        "reviewer": "assumptions",
+        "evidence": "proofreading/chapter-6.md",
+        "result": "verified_fixed",
+        "draftSha256": "304becf95aa363133770467344e037d65c816dd1be9c4c8514519a8edb8c944b"
       }
     },
     {
       "id": "C6-IND-08",
       "unit": "chapter-6",
       "category": "recorded_defect",
-      "status": "fixed_pending_review",
+      "status": "verified_fixed",
       "gate": "G2",
       "revisionReported": true,
       "recordPath": "issues/chapter-6.md",
       "severity": "P1",
       "summary": "原例问是否应赋予拥有国家权力的一方相关工具，译稿错写成国家主动运用权力取得工具。",
-      "latestVerification": {
+      "previousVerification": {
         "date": "2026-12-12",
         "reviewedCommit": "90e9a0fd2fd0c71fd7bbf9246bb56f6953939aa3",
         "scope": "p92-006",
@@ -4695,19 +4785,25 @@
         "independence": "not_verified",
         "sourceSha256": "f568ff153c3a3ab5c999355174c517d0a83dcbd8851f4e9c2d7e9e2feec02047",
         "draftSha256": "09579444e71e3aeb4e5d1967d55d0bdc9dfbd80e3d3b5095d52c019533ef8d31"
+      },
+      "latestVerification": {
+        "reviewer": "assumptions",
+        "evidence": "proofreading/chapter-6.md",
+        "result": "verified_fixed",
+        "draftSha256": "304becf95aa363133770467344e037d65c816dd1be9c4c8514519a8edb8c944b"
       }
     },
     {
       "id": "C6-IND-09",
       "unit": "chapter-6",
       "category": "recorded_defect",
-      "status": "fixed_pending_review",
+      "status": "verified_fixed",
       "gate": "G2",
       "revisionReported": true,
       "recordPath": "issues/chapter-6.md",
       "severity": "P2",
       "summary": "恢复在过度简化条件满足时的分类，不额外加入可能。",
-      "latestVerification": {
+      "previousVerification": {
         "date": "2026-12-12",
         "reviewedCommit": "90e9a0fd2fd0c71fd7bbf9246bb56f6953939aa3",
         "scope": "p94-002",
@@ -4715,19 +4811,25 @@
         "independence": "not_verified",
         "sourceSha256": "f568ff153c3a3ab5c999355174c517d0a83dcbd8851f4e9c2d7e9e2feec02047",
         "draftSha256": "09579444e71e3aeb4e5d1967d55d0bdc9dfbd80e3d3b5095d52c019533ef8d31"
+      },
+      "latestVerification": {
+        "reviewer": "assumptions",
+        "evidence": "proofreading/chapter-6.md",
+        "result": "verified_fixed",
+        "draftSha256": "304becf95aa363133770467344e037d65c816dd1be9c4c8514519a8edb8c944b"
       }
     },
     {
       "id": "C6-IND-10",
       "unit": "chapter-6",
       "category": "recorded_defect",
-      "status": "fixed_pending_review",
+      "status": "verified_fixed",
       "gate": "G2",
       "revisionReported": true,
       "recordPath": "issues/chapter-6.md",
       "severity": "P1",
       "summary": "不太好的预测依据不等于完全没有预测价值。",
-      "latestVerification": {
+      "previousVerification": {
         "date": "2026-12-12",
         "reviewedCommit": "90e9a0fd2fd0c71fd7bbf9246bb56f6953939aa3",
         "scope": "p95-006",
@@ -4735,19 +4837,25 @@
         "independence": "not_verified",
         "sourceSha256": "f568ff153c3a3ab5c999355174c517d0a83dcbd8851f4e9c2d7e9e2feec02047",
         "draftSha256": "09579444e71e3aeb4e5d1967d55d0bdc9dfbd80e3d3b5095d52c019533ef8d31"
+      },
+      "latestVerification": {
+        "reviewer": "assumptions",
+        "evidence": "proofreading/chapter-6.md",
+        "result": "verified_fixed",
+        "draftSha256": "304becf95aa363133770467344e037d65c816dd1be9c4c8514519a8edb8c944b"
       }
     },
     {
       "id": "C6-IND-11",
       "unit": "chapter-6",
       "category": "recorded_defect",
-      "status": "fixed_pending_review",
+      "status": "verified_fixed",
       "gate": "G2",
       "revisionReported": true,
       "recordPath": "issues/chapter-6.md",
       "severity": "P2",
       "summary": "删除跨页衔接中重复的特殊形式，保留原定义。",
-      "latestVerification": {
+      "previousVerification": {
         "date": "2026-12-12",
         "reviewedCommit": "90e9a0fd2fd0c71fd7bbf9246bb56f6953939aa3",
         "scope": "p95-006",
@@ -4755,19 +4863,25 @@
         "independence": "not_verified",
         "sourceSha256": "f568ff153c3a3ab5c999355174c517d0a83dcbd8851f4e9c2d7e9e2feec02047",
         "draftSha256": "09579444e71e3aeb4e5d1967d55d0bdc9dfbd80e3d3b5095d52c019533ef8d31"
+      },
+      "latestVerification": {
+        "reviewer": "assumptions",
+        "evidence": "proofreading/chapter-6.md",
+        "result": "verified_fixed",
+        "draftSha256": "304becf95aa363133770467344e037d65c816dd1be9c4c8514519a8edb8c944b"
       }
     },
     {
       "id": "C6-IND-12",
       "unit": "chapter-6",
       "category": "recorded_defect",
-      "status": "fixed_pending_review",
+      "status": "verified_fixed",
       "gate": "G2",
       "revisionReported": true,
       "recordPath": "issues/chapter-6.md",
       "severity": "P1",
       "summary": "将仍提前进入97页的谓语和理由归还98页，并修复跨页引号，确保对应英文块。",
-      "latestVerification": {
+      "previousVerification": {
         "date": "2026-12-12",
         "reviewedCommit": "90e9a0fd2fd0c71fd7bbf9246bb56f6953939aa3",
         "scope": "p97-011/p98-002",
@@ -4775,19 +4889,25 @@
         "independence": "not_verified",
         "sourceSha256": "f568ff153c3a3ab5c999355174c517d0a83dcbd8851f4e9c2d7e9e2feec02047",
         "draftSha256": "09579444e71e3aeb4e5d1967d55d0bdc9dfbd80e3d3b5095d52c019533ef8d31"
+      },
+      "latestVerification": {
+        "reviewer": "assumptions",
+        "evidence": "proofreading/chapter-6.md",
+        "result": "verified_fixed",
+        "draftSha256": "304becf95aa363133770467344e037d65c816dd1be9c4c8514519a8edb8c944b"
       }
     },
     {
       "id": "C6-IND-13",
       "unit": "chapter-6",
       "category": "recorded_defect",
-      "status": "fixed_pending_review",
+      "status": "verified_fixed",
       "gate": "G2",
       "revisionReported": true,
       "recordPath": "issues/chapter-6.md",
       "severity": "P2",
       "summary": "与本章已定义的诉诸情感名称保持一致。",
-      "latestVerification": {
+      "previousVerification": {
         "date": "2026-12-12",
         "reviewedCommit": "90e9a0fd2fd0c71fd7bbf9246bb56f6953939aa3",
         "scope": "p99-003",
@@ -4795,19 +4915,25 @@
         "independence": "not_verified",
         "sourceSha256": "f568ff153c3a3ab5c999355174c517d0a83dcbd8851f4e9c2d7e9e2feec02047",
         "draftSha256": "09579444e71e3aeb4e5d1967d55d0bdc9dfbd80e3d3b5095d52c019533ef8d31"
+      },
+      "latestVerification": {
+        "reviewer": "assumptions",
+        "evidence": "proofreading/chapter-6.md",
+        "result": "verified_fixed",
+        "draftSha256": "304becf95aa363133770467344e037d65c816dd1be9c4c8514519a8edb8c944b"
       }
     },
     {
       "id": "C6-IND-14",
       "unit": "chapter-6",
       "category": "recorded_defect",
-      "status": "fixed_pending_review",
+      "status": "verified_fixed",
       "gate": "G2",
       "revisionReported": true,
       "recordPath": "issues/chapter-6.md",
       "severity": "P2",
       "summary": "一段反面练习材料的跨页引号不应在未完句中关闭再开启，保留单一引用边界。",
-      "latestVerification": {
+      "previousVerification": {
         "date": "2026-12-12",
         "reviewedCommit": "90e9a0fd2fd0c71fd7bbf9246bb56f6953939aa3",
         "scope": "p99-007/p100-002",
@@ -4815,19 +4941,25 @@
         "independence": "not_verified",
         "sourceSha256": "f568ff153c3a3ab5c999355174c517d0a83dcbd8851f4e9c2d7e9e2feec02047",
         "draftSha256": "09579444e71e3aeb4e5d1967d55d0bdc9dfbd80e3d3b5095d52c019533ef8d31"
+      },
+      "latestVerification": {
+        "reviewer": "assumptions",
+        "evidence": "proofreading/chapter-6.md",
+        "result": "verified_fixed",
+        "draftSha256": "304becf95aa363133770467344e037d65c816dd1be9c4c8514519a8edb8c944b"
       }
     },
     {
       "id": "C6-IND-15",
       "unit": "chapter-6",
       "category": "recorded_defect",
-      "status": "fixed_pending_review",
+      "status": "verified_fixed",
       "gate": "G2",
       "revisionReported": true,
       "recordPath": "issues/chapter-6.md",
       "severity": "P1",
       "summary": "原反例声称只是时间问题而非很快；polygamy为多配偶婚姻，不限于一夫多妻。保留例题立场而不赞同其推断。",
-      "latestVerification": {
+      "previousVerification": {
         "date": "2026-12-12",
         "reviewedCommit": "90e9a0fd2fd0c71fd7bbf9246bb56f6953939aa3",
         "scope": "p100-002",
@@ -4835,19 +4967,25 @@
         "independence": "not_verified",
         "sourceSha256": "f568ff153c3a3ab5c999355174c517d0a83dcbd8851f4e9c2d7e9e2feec02047",
         "draftSha256": "09579444e71e3aeb4e5d1967d55d0bdc9dfbd80e3d3b5095d52c019533ef8d31"
+      },
+      "latestVerification": {
+        "reviewer": "assumptions",
+        "evidence": "proofreading/chapter-6.md",
+        "result": "verified_fixed",
+        "draftSha256": "304becf95aa363133770467344e037d65c816dd1be9c4c8514519a8edb8c944b"
       }
     },
     {
       "id": "C6-IND-16",
       "unit": "chapter-6",
       "category": "recorded_defect",
-      "status": "fixed_pending_review",
+      "status": "verified_fixed",
       "gate": "G2",
       "revisionReported": true,
       "recordPath": "issues/chapter-6.md",
       "severity": "P2",
       "summary": "恢复曾任职及说话者确信的语气，作为待辨认的人身攻击例句。",
-      "latestVerification": {
+      "previousVerification": {
         "date": "2026-12-12",
         "reviewedCommit": "90e9a0fd2fd0c71fd7bbf9246bb56f6953939aa3",
         "scope": "p100-006",
@@ -4855,19 +4993,25 @@
         "independence": "not_verified",
         "sourceSha256": "f568ff153c3a3ab5c999355174c517d0a83dcbd8851f4e9c2d7e9e2feec02047",
         "draftSha256": "09579444e71e3aeb4e5d1967d55d0bdc9dfbd80e3d3b5095d52c019533ef8d31"
+      },
+      "latestVerification": {
+        "reviewer": "assumptions",
+        "evidence": "proofreading/chapter-6.md",
+        "result": "verified_fixed",
+        "draftSha256": "304becf95aa363133770467344e037d65c816dd1be9c4c8514519a8edb8c944b"
       }
     },
     {
       "id": "C6-IND-17",
       "unit": "chapter-6",
       "category": "recorded_defect",
-      "status": "fixed_pending_review",
+      "status": "verified_fixed",
       "gate": "G2",
       "revisionReported": true,
       "recordPath": "issues/chapter-6.md",
       "severity": "P1",
       "summary": "原文分析实际合法化的逻辑后果，不是个人同意该政策的行为。",
-      "latestVerification": {
+      "previousVerification": {
         "date": "2026-12-12",
         "reviewedCommit": "90e9a0fd2fd0c71fd7bbf9246bb56f6953939aa3",
         "scope": "p101-003",
@@ -4875,19 +5019,25 @@
         "independence": "not_verified",
         "sourceSha256": "f568ff153c3a3ab5c999355174c517d0a83dcbd8851f4e9c2d7e9e2feec02047",
         "draftSha256": "09579444e71e3aeb4e5d1967d55d0bdc9dfbd80e3d3b5095d52c019533ef8d31"
+      },
+      "latestVerification": {
+        "reviewer": "assumptions",
+        "evidence": "proofreading/chapter-6.md",
+        "result": "verified_fixed",
+        "draftSha256": "304becf95aa363133770467344e037d65c816dd1be9c4c8514519a8edb8c944b"
       }
     },
     {
       "id": "C6-IND-18",
       "unit": "chapter-6",
       "category": "recorded_defect",
-      "status": "fixed_pending_review",
+      "status": "verified_fixed",
       "gate": "G2",
       "revisionReported": true,
       "recordPath": "issues/chapter-6.md",
       "severity": "P2",
       "summary": "恢复练习中明确提出的假设后果，不能改成只有可能发生。",
-      "latestVerification": {
+      "previousVerification": {
         "date": "2026-12-12",
         "reviewedCommit": "90e9a0fd2fd0c71fd7bbf9246bb56f6953939aa3",
         "scope": "p102-002",
@@ -4895,6 +5045,12 @@
         "independence": "not_verified",
         "sourceSha256": "f568ff153c3a3ab5c999355174c517d0a83dcbd8851f4e9c2d7e9e2feec02047",
         "draftSha256": "09579444e71e3aeb4e5d1967d55d0bdc9dfbd80e3d3b5095d52c019533ef8d31"
+      },
+      "latestVerification": {
+        "reviewer": "assumptions",
+        "evidence": "proofreading/chapter-6.md",
+        "result": "verified_fixed",
+        "draftSha256": "304becf95aa363133770467344e037d65c816dd1be9c4c8514519a8edb8c944b"
       }
     },
     {
@@ -4902,11 +5058,11 @@
       "unit": "chapter-6",
       "category": "visual_task",
       "status": "layout_pending",
-      "gate": "G2/G3",
+      "gate": "G3",
       "revisionReported": false,
       "recordPath": "issues/chapter-6.md",
       "summary": "PDF99总结框文字与14项次序已核实，原插图及灰底版面待复现。",
-      "latestVerification": {
+      "previousVerification": {
         "date": "2026-12-12",
         "reviewedCommit": "90e9a0fd2fd0c71fd7bbf9246bb56f6953939aa3",
         "scope": "p99-002/p99-003",
@@ -4914,6 +5070,12 @@
         "independence": "not_verified",
         "sourceSha256": "f568ff153c3a3ab5c999355174c517d0a83dcbd8851f4e9c2d7e9e2feec02047",
         "draftSha256": "09579444e71e3aeb4e5d1967d55d0bdc9dfbd80e3d3b5095d52c019533ef8d31"
+      },
+      "latestVerification": {
+        "reviewer": "assumptions",
+        "evidence": "proofreading/chapter-6.md",
+        "result": "layout_pending",
+        "draftSha256": "304becf95aa363133770467344e037d65c816dd1be9c4c8514519a8edb8c944b"
       }
     },
     {
@@ -7609,6 +7771,230 @@
         "evidence": "proofreading/chapter-5.md",
         "result": "verified_fixed",
         "draftSha256": "13fe4a973afbec327f00636cbcdff3fb52a6f48e366fde8b85304460c8de1ec0"
+      }
+    },
+    {
+      "id": "C6-R2-01",
+      "unit": "chapter-6",
+      "category": "recorded_defect",
+      "severity": "P2",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "proofreading/chapter-6.md",
+      "status": "verified_fixed",
+      "latestVerification": {
+        "reviewer": "assumptions",
+        "evidence": "proofreading/chapter-6.md",
+        "result": "verified_fixed",
+        "draftSha256": "304becf95aa363133770467344e037d65c816dd1be9c4c8514519a8edb8c944b"
+      }
+    },
+    {
+      "id": "C6-R2-02",
+      "unit": "chapter-6",
+      "category": "recorded_defect",
+      "severity": "P2",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "proofreading/chapter-6.md",
+      "status": "verified_fixed",
+      "latestVerification": {
+        "reviewer": "assumptions",
+        "evidence": "proofreading/chapter-6.md",
+        "result": "verified_fixed",
+        "draftSha256": "304becf95aa363133770467344e037d65c816dd1be9c4c8514519a8edb8c944b"
+      }
+    },
+    {
+      "id": "C6-R2-03",
+      "unit": "chapter-6",
+      "category": "recorded_defect",
+      "severity": "P1",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "proofreading/chapter-6.md",
+      "status": "verified_fixed",
+      "latestVerification": {
+        "reviewer": "assumptions",
+        "evidence": "proofreading/chapter-6.md",
+        "result": "verified_fixed",
+        "draftSha256": "304becf95aa363133770467344e037d65c816dd1be9c4c8514519a8edb8c944b"
+      }
+    },
+    {
+      "id": "C6-R2-04",
+      "unit": "chapter-6",
+      "category": "recorded_defect",
+      "severity": "P2",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "proofreading/chapter-6.md",
+      "status": "verified_fixed",
+      "latestVerification": {
+        "reviewer": "assumptions",
+        "evidence": "proofreading/chapter-6.md",
+        "result": "verified_fixed",
+        "draftSha256": "304becf95aa363133770467344e037d65c816dd1be9c4c8514519a8edb8c944b"
+      }
+    },
+    {
+      "id": "C6-R2-05",
+      "unit": "chapter-6",
+      "category": "recorded_defect",
+      "severity": "P2",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "proofreading/chapter-6.md",
+      "status": "verified_fixed",
+      "latestVerification": {
+        "reviewer": "assumptions",
+        "evidence": "proofreading/chapter-6.md",
+        "result": "verified_fixed",
+        "draftSha256": "304becf95aa363133770467344e037d65c816dd1be9c4c8514519a8edb8c944b"
+      }
+    },
+    {
+      "id": "C6-R2-06",
+      "unit": "chapter-6",
+      "category": "recorded_defect",
+      "severity": "P2",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "proofreading/chapter-6.md",
+      "status": "verified_fixed",
+      "latestVerification": {
+        "reviewer": "assumptions",
+        "evidence": "proofreading/chapter-6.md",
+        "result": "verified_fixed",
+        "draftSha256": "304becf95aa363133770467344e037d65c816dd1be9c4c8514519a8edb8c944b"
+      }
+    },
+    {
+      "id": "C6-R2-07",
+      "unit": "chapter-6",
+      "category": "recorded_defect",
+      "severity": "P2",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "proofreading/chapter-6.md",
+      "status": "verified_fixed",
+      "latestVerification": {
+        "reviewer": "assumptions",
+        "evidence": "proofreading/chapter-6.md",
+        "result": "verified_fixed",
+        "draftSha256": "304becf95aa363133770467344e037d65c816dd1be9c4c8514519a8edb8c944b"
+      }
+    },
+    {
+      "id": "C6-R2-08",
+      "unit": "chapter-6",
+      "category": "recorded_defect",
+      "severity": "P2",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "proofreading/chapter-6.md",
+      "status": "verified_fixed",
+      "latestVerification": {
+        "reviewer": "assumptions",
+        "evidence": "proofreading/chapter-6.md",
+        "result": "verified_fixed",
+        "draftSha256": "304becf95aa363133770467344e037d65c816dd1be9c4c8514519a8edb8c944b"
+      }
+    },
+    {
+      "id": "C6-R2-09",
+      "unit": "chapter-6",
+      "category": "recorded_defect",
+      "severity": "P1",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "proofreading/chapter-6.md",
+      "status": "verified_fixed",
+      "latestVerification": {
+        "reviewer": "assumptions",
+        "evidence": "proofreading/chapter-6.md",
+        "result": "verified_fixed",
+        "draftSha256": "304becf95aa363133770467344e037d65c816dd1be9c4c8514519a8edb8c944b"
+      }
+    },
+    {
+      "id": "C6-R2-10",
+      "unit": "chapter-6",
+      "category": "recorded_defect",
+      "severity": "P2",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "proofreading/chapter-6.md",
+      "status": "verified_fixed",
+      "latestVerification": {
+        "reviewer": "assumptions",
+        "evidence": "proofreading/chapter-6.md",
+        "result": "verified_fixed",
+        "draftSha256": "304becf95aa363133770467344e037d65c816dd1be9c4c8514519a8edb8c944b"
+      }
+    },
+    {
+      "id": "C6-R2-11",
+      "unit": "chapter-6",
+      "category": "recorded_defect",
+      "severity": "P1",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "proofreading/chapter-6.md",
+      "status": "verified_fixed",
+      "latestVerification": {
+        "reviewer": "assumptions",
+        "evidence": "proofreading/chapter-6.md",
+        "result": "verified_fixed",
+        "draftSha256": "304becf95aa363133770467344e037d65c816dd1be9c4c8514519a8edb8c944b"
+      }
+    },
+    {
+      "id": "C6-R2-12",
+      "unit": "chapter-6",
+      "category": "recorded_defect",
+      "severity": "P1",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "proofreading/chapter-6.md",
+      "status": "verified_fixed",
+      "latestVerification": {
+        "reviewer": "assumptions",
+        "evidence": "proofreading/chapter-6.md",
+        "result": "verified_fixed",
+        "draftSha256": "304becf95aa363133770467344e037d65c816dd1be9c4c8514519a8edb8c944b"
+      }
+    },
+    {
+      "id": "C6-R2-13",
+      "unit": "chapter-6",
+      "category": "recorded_defect",
+      "severity": "P2",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "proofreading/chapter-6.md",
+      "status": "verified_fixed",
+      "latestVerification": {
+        "reviewer": "assumptions",
+        "evidence": "proofreading/chapter-6.md",
+        "result": "verified_fixed",
+        "draftSha256": "304becf95aa363133770467344e037d65c816dd1be9c4c8514519a8edb8c944b"
+      }
+    },
+    {
+      "id": "C6-R2-14",
+      "unit": "chapter-6",
+      "category": "recorded_defect",
+      "severity": "P1",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "proofreading/chapter-6.md",
+      "status": "verified_fixed",
+      "latestVerification": {
+        "reviewer": "assumptions",
+        "evidence": "proofreading/chapter-6.md",
+        "result": "verified_fixed",
+        "draftSha256": "304becf95aa363133770467344e037d65c816dd1be9c4c8514519a8edb8c944b"
       }
     }
   ]
