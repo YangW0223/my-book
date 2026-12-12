@@ -36,7 +36,7 @@
     "chapterCount": 38,
     "partCount": 5,
     "trackedUnits": 55,
-    "draftCount": 47,
+    "draftCount": 48,
     "independentReviewedCount": 0,
     "publishedCount": 0,
     "spineCoverage": 70
@@ -2225,7 +2225,7 @@
         "Amnesic Vacations",
         "Speaking of Life as a Story"
       ],
-      "status": "not_started",
+      "status": "draft",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "number": 36,
@@ -2235,7 +2235,29 @@
         "file": "OEBPS/9781429969352_not01.xhtml",
         "group": "36: Life as a Story"
       },
-      "footnotes": []
+      "footnotes": [],
+      "sourceBlockCount": 28,
+      "translatedBlockCount": 28,
+      "coverage": {
+        "expected": 28,
+        "translated": 28,
+        "missing": 0,
+        "duplicate": 0,
+        "withoutSource": 0
+      },
+      "sourceArchive": {
+        "location": "/my-book/thinking-fast-and-slow/sources/chapter-36.json",
+        "sha256": "3494912f2700821475d7c87d4199ca4bf30866300d424e795b055ba0f356cb13",
+        "sizeBytes": 35887
+      },
+      "draftArchive": {
+        "location": "/my-book/thinking-fast-and-slow/drafts/chapter-36.json",
+        "sha256": "56194ac3d9662baee6957f990ede9c959341b53309075fc69e41c7ab1bf1e201",
+        "sizeBytes": 14950
+      },
+      "storage": "private_library",
+      "sourceAuditNotes": "正文26块、集中尾注2块，无图像或表格；来源与草稿ID集合顺序一致。核对《茶花女》结尾、珍的寿命30/60年与增加5年（被试间与被试内）的实验条件、无记忆假期思想实验。研究结论与作者私人观察须分开；尚未经过三遍自检及独立审校。",
+      "proofreadingPath": "proofreading/chapter-36.md"
     },
     {
       "id": "chapter-37",
