@@ -4,22 +4,22 @@
   "sourceSnapshot": "b2814c5fa5febf8a16a8b9ac1da61683252b1755",
   "date": "2026-12-12",
   "scope": "独立对校。previousVerification 保存前轮记录，latestVerification 对应本轮稿件。source_documented 表示已确认原书写法及译法，不代表外部事实已证实。",
-  "count": 423,
+  "count": 435,
   "counts": {
-    "recorded_defect": 320,
+    "recorded_defect": 332,
     "source_question": 18,
     "visual_task": 19,
     "acceptance_check": 47,
     "translation_risk": 19
   },
   "statusCounts": {
-    "verified_fixed": 282,
+    "verified_fixed": 307,
     "source_documented": 13,
     "layout_pending": 19,
-    "verified": 42,
-    "pending_check": 19,
-    "fixed_pending_review": 38,
-    "needs_verification": 10
+    "verified": 50,
+    "fixed_pending_review": 25,
+    "needs_verification": 9,
+    "pending_check": 12
   },
   "items": [
     {
@@ -2227,12 +2227,12 @@
       "id": "C11-01",
       "unit": "chapter-11",
       "category": "acceptance_check",
-      "status": "pending_check",
+      "status": "verified",
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
       "recordPath": "issues/chapter-11.md",
-      "latestVerification": {
+      "previousVerification": {
         "date": "2026-12-12",
         "reviewedCommit": "5f2750fbb904cd91ba63f535348b185de64c8369",
         "scope": "p158-001",
@@ -2240,18 +2240,24 @@
         "independence": "not_verified",
         "sourceSha256": "681c6c339cc09fccf110eb25b26b9c9a2d214ea747220d033ed387d9a27950f0",
         "draftSha256": "486f89ebeffb9643dec057927a8343b2042ff4b634e6e3f18c70985cb592a5ce"
+      },
+      "latestVerification": {
+        "reviewer": "statistics",
+        "evidence": "proofreading/chapter-11.md",
+        "result": "verified",
+        "draftSha256": "0f16df7a57c9effabc8c01b96f3b6cea3e442b5213a33bb1da6a93d67c27d506"
       }
     },
     {
       "id": "C11-02",
       "unit": "chapter-11",
       "category": "acceptance_check",
-      "status": "pending_check",
+      "status": "verified",
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
       "recordPath": "issues/chapter-11.md",
-      "latestVerification": {
+      "previousVerification": {
         "date": "2026-12-12",
         "reviewedCommit": "5f2750fbb904cd91ba63f535348b185de64c8369",
         "scope": "p159-001",
@@ -2259,6 +2265,12 @@
         "independence": "not_verified",
         "sourceSha256": "681c6c339cc09fccf110eb25b26b9c9a2d214ea747220d033ed387d9a27950f0",
         "draftSha256": "486f89ebeffb9643dec057927a8343b2042ff4b634e6e3f18c70985cb592a5ce"
+      },
+      "latestVerification": {
+        "reviewer": "statistics",
+        "evidence": "proofreading/chapter-11.md",
+        "result": "verified",
+        "draftSha256": "0f16df7a57c9effabc8c01b96f3b6cea3e442b5213a33bb1da6a93d67c27d506"
       }
     },
     {
@@ -2266,11 +2278,11 @@
       "unit": "chapter-11",
       "category": "visual_task",
       "status": "layout_pending",
-      "gate": "G2/G3",
+      "gate": "G3",
       "revisionReported": false,
       "legacyStatus": "OPEN",
       "recordPath": "issues/chapter-11.md",
-      "latestVerification": {
+      "previousVerification": {
         "date": "2026-12-12",
         "reviewedCommit": "5f2750fbb904cd91ba63f535348b185de64c8369",
         "scope": "p160-001",
@@ -2278,18 +2290,24 @@
         "independence": "not_verified",
         "sourceSha256": "681c6c339cc09fccf110eb25b26b9c9a2d214ea747220d033ed387d9a27950f0",
         "draftSha256": "486f89ebeffb9643dec057927a8343b2042ff4b634e6e3f18c70985cb592a5ce"
+      },
+      "latestVerification": {
+        "reviewer": "statistics",
+        "evidence": "proofreading/chapter-11.md",
+        "result": "layout_pending",
+        "draftSha256": "0f16df7a57c9effabc8c01b96f3b6cea3e442b5213a33bb1da6a93d67c27d506"
       }
     },
     {
       "id": "C11-04",
       "unit": "chapter-11",
       "category": "acceptance_check",
-      "status": "pending_check",
+      "status": "verified",
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
       "recordPath": "issues/chapter-11.md",
-      "latestVerification": {
+      "previousVerification": {
         "date": "2026-12-12",
         "reviewedCommit": "5f2750fbb904cd91ba63f535348b185de64c8369",
         "scope": "p161-001/p162-001",
@@ -2297,18 +2315,24 @@
         "independence": "not_verified",
         "sourceSha256": "681c6c339cc09fccf110eb25b26b9c9a2d214ea747220d033ed387d9a27950f0",
         "draftSha256": "486f89ebeffb9643dec057927a8343b2042ff4b634e6e3f18c70985cb592a5ce"
+      },
+      "latestVerification": {
+        "reviewer": "statistics",
+        "evidence": "proofreading/chapter-11.md",
+        "result": "verified",
+        "draftSha256": "0f16df7a57c9effabc8c01b96f3b6cea3e442b5213a33bb1da6a93d67c27d506"
       }
     },
     {
       "id": "C11-05",
       "unit": "chapter-11",
       "category": "acceptance_check",
-      "status": "pending_check",
+      "status": "verified",
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
       "recordPath": "issues/chapter-11.md",
-      "latestVerification": {
+      "previousVerification": {
         "date": "2026-12-12",
         "reviewedCommit": "5f2750fbb904cd91ba63f535348b185de64c8369",
         "scope": "p163-001/p164-001",
@@ -2316,18 +2340,25 @@
         "independence": "not_verified",
         "sourceSha256": "681c6c339cc09fccf110eb25b26b9c9a2d214ea747220d033ed387d9a27950f0",
         "draftSha256": "486f89ebeffb9643dec057927a8343b2042ff4b634e6e3f18c70985cb592a5ce"
+      },
+      "latestVerification": {
+        "reviewer": "statistics",
+        "evidence": "proofreading/chapter-11.md",
+        "result": "verified",
+        "draftSha256": "0f16df7a57c9effabc8c01b96f3b6cea3e442b5213a33bb1da6a93d67c27d506"
       }
     },
     {
       "id": "C11-06",
       "unit": "chapter-11",
       "category": "recorded_defect",
-      "status": "fixed_pending_review",
+      "status": "verified_fixed",
       "gate": "G2",
       "revisionReported": true,
       "legacyStatus": "OPEN",
       "recordPath": "issues/chapter-11.md",
-      "latestVerification": {
+      "severity": "P1",
+      "previousVerification": {
         "date": "2026-12-12",
         "reviewedCommit": "5f2750fbb904cd91ba63f535348b185de64c8369",
         "scope": "p165-001/p166-001",
@@ -2336,18 +2367,24 @@
         "sourceSha256": "681c6c339cc09fccf110eb25b26b9c9a2d214ea747220d033ed387d9a27950f0",
         "draftSha256": "486f89ebeffb9643dec057927a8343b2042ff4b634e6e3f18c70985cb592a5ce"
       },
-      "severity": "P1"
+      "latestVerification": {
+        "reviewer": "statistics",
+        "evidence": "proofreading/chapter-11.md",
+        "result": "verified_fixed",
+        "draftSha256": "0f16df7a57c9effabc8c01b96f3b6cea3e442b5213a33bb1da6a93d67c27d506"
+      }
     },
     {
       "id": "C11-07",
       "unit": "chapter-11",
       "category": "recorded_defect",
-      "status": "fixed_pending_review",
+      "status": "verified_fixed",
       "gate": "G2",
       "revisionReported": true,
       "legacyStatus": "OPEN",
       "recordPath": "issues/chapter-11.md",
-      "latestVerification": {
+      "severity": "P1",
+      "previousVerification": {
         "date": "2026-12-12",
         "reviewedCommit": "5f2750fbb904cd91ba63f535348b185de64c8369",
         "scope": "p166-001",
@@ -2356,18 +2393,23 @@
         "sourceSha256": "681c6c339cc09fccf110eb25b26b9c9a2d214ea747220d033ed387d9a27950f0",
         "draftSha256": "486f89ebeffb9643dec057927a8343b2042ff4b634e6e3f18c70985cb592a5ce"
       },
-      "severity": "P1"
+      "latestVerification": {
+        "reviewer": "statistics",
+        "evidence": "proofreading/chapter-11.md",
+        "result": "verified_fixed",
+        "draftSha256": "0f16df7a57c9effabc8c01b96f3b6cea3e442b5213a33bb1da6a93d67c27d506"
+      }
     },
     {
       "id": "C11-08",
       "unit": "chapter-11",
       "category": "translation_risk",
-      "status": "needs_verification",
+      "status": "verified",
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
       "recordPath": "issues/chapter-11.md",
-      "latestVerification": {
+      "previousVerification": {
         "date": "2026-12-12",
         "reviewedCommit": "5f2750fbb904cd91ba63f535348b185de64c8369",
         "scope": "p168-001",
@@ -2375,18 +2417,24 @@
         "independence": "not_verified",
         "sourceSha256": "681c6c339cc09fccf110eb25b26b9c9a2d214ea747220d033ed387d9a27950f0",
         "draftSha256": "486f89ebeffb9643dec057927a8343b2042ff4b634e6e3f18c70985cb592a5ce"
+      },
+      "latestVerification": {
+        "reviewer": "statistics",
+        "evidence": "proofreading/chapter-11.md",
+        "result": "verified",
+        "draftSha256": "0f16df7a57c9effabc8c01b96f3b6cea3e442b5213a33bb1da6a93d67c27d506"
       }
     },
     {
       "id": "C11-09",
       "unit": "chapter-11",
       "category": "acceptance_check",
-      "status": "pending_check",
+      "status": "verified",
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
       "recordPath": "issues/chapter-11.md",
-      "latestVerification": {
+      "previousVerification": {
         "date": "2026-12-12",
         "reviewedCommit": "5f2750fbb904cd91ba63f535348b185de64c8369",
         "scope": "p168-001/p169-001",
@@ -2394,18 +2442,24 @@
         "independence": "not_verified",
         "sourceSha256": "681c6c339cc09fccf110eb25b26b9c9a2d214ea747220d033ed387d9a27950f0",
         "draftSha256": "486f89ebeffb9643dec057927a8343b2042ff4b634e6e3f18c70985cb592a5ce"
+      },
+      "latestVerification": {
+        "reviewer": "statistics",
+        "evidence": "proofreading/chapter-11.md",
+        "result": "verified",
+        "draftSha256": "0f16df7a57c9effabc8c01b96f3b6cea3e442b5213a33bb1da6a93d67c27d506"
       }
     },
     {
       "id": "C11-10",
       "unit": "chapter-11",
       "category": "acceptance_check",
-      "status": "pending_check",
+      "status": "verified",
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
       "recordPath": "issues/chapter-11.md",
-      "latestVerification": {
+      "previousVerification": {
         "date": "2026-12-12",
         "reviewedCommit": "5f2750fbb904cd91ba63f535348b185de64c8369",
         "scope": "p168-001/p169-001",
@@ -2413,18 +2467,24 @@
         "independence": "not_verified",
         "sourceSha256": "681c6c339cc09fccf110eb25b26b9c9a2d214ea747220d033ed387d9a27950f0",
         "draftSha256": "486f89ebeffb9643dec057927a8343b2042ff4b634e6e3f18c70985cb592a5ce"
+      },
+      "latestVerification": {
+        "reviewer": "statistics",
+        "evidence": "proofreading/chapter-11.md",
+        "result": "verified",
+        "draftSha256": "0f16df7a57c9effabc8c01b96f3b6cea3e442b5213a33bb1da6a93d67c27d506"
       }
     },
     {
       "id": "C11-11",
       "unit": "chapter-11",
       "category": "acceptance_check",
-      "status": "pending_check",
+      "status": "verified",
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
       "recordPath": "issues/chapter-11.md",
-      "latestVerification": {
+      "previousVerification": {
         "date": "2026-12-12",
         "reviewedCommit": "5f2750fbb904cd91ba63f535348b185de64c8369",
         "scope": "158–169",
@@ -2432,18 +2492,25 @@
         "independence": "not_verified",
         "sourceSha256": "681c6c339cc09fccf110eb25b26b9c9a2d214ea747220d033ed387d9a27950f0",
         "draftSha256": "486f89ebeffb9643dec057927a8343b2042ff4b634e6e3f18c70985cb592a5ce"
+      },
+      "latestVerification": {
+        "reviewer": "statistics",
+        "evidence": "proofreading/chapter-11.md",
+        "result": "verified",
+        "draftSha256": "0f16df7a57c9effabc8c01b96f3b6cea3e442b5213a33bb1da6a93d67c27d506"
       }
     },
     {
       "id": "C11-12",
       "unit": "chapter-11",
       "category": "recorded_defect",
-      "status": "fixed_pending_review",
+      "status": "verified_fixed",
       "gate": "G2",
       "revisionReported": true,
       "legacyStatus": "OPEN",
       "recordPath": "issues/chapter-11.md",
-      "latestVerification": {
+      "severity": "P2",
+      "previousVerification": {
         "date": "2026-12-12",
         "reviewedCommit": "5f2750fbb904cd91ba63f535348b185de64c8369",
         "scope": "p158-001",
@@ -2452,7 +2519,12 @@
         "sourceSha256": "681c6c339cc09fccf110eb25b26b9c9a2d214ea747220d033ed387d9a27950f0",
         "draftSha256": "486f89ebeffb9643dec057927a8343b2042ff4b634e6e3f18c70985cb592a5ce"
       },
-      "severity": "P2"
+      "latestVerification": {
+        "reviewer": "statistics",
+        "evidence": "proofreading/chapter-11.md",
+        "result": "verified_fixed",
+        "draftSha256": "0f16df7a57c9effabc8c01b96f3b6cea3e442b5213a33bb1da6a93d67c27d506"
+      }
     },
     {
       "id": "C12-01",
@@ -7131,13 +7203,13 @@
       "id": "C11-IND-01",
       "unit": "chapter-11",
       "category": "recorded_defect",
-      "status": "fixed_pending_review",
+      "status": "verified_fixed",
       "gate": "G2",
       "revisionReported": true,
       "recordPath": "issues/chapter-11.md",
       "severity": "P2",
       "summary": "恢复more所表达的购买数量。",
-      "latestVerification": {
+      "previousVerification": {
         "date": "2026-12-12",
         "reviewedCommit": "5f2750fbb904cd91ba63f535348b185de64c8369",
         "scope": "p158-001",
@@ -7145,19 +7217,25 @@
         "independence": "not_verified",
         "sourceSha256": "681c6c339cc09fccf110eb25b26b9c9a2d214ea747220d033ed387d9a27950f0",
         "draftSha256": "486f89ebeffb9643dec057927a8343b2042ff4b634e6e3f18c70985cb592a5ce"
+      },
+      "latestVerification": {
+        "reviewer": "statistics",
+        "evidence": "proofreading/chapter-11.md",
+        "result": "verified_fixed",
+        "draftSha256": "0f16df7a57c9effabc8c01b96f3b6cea3e442b5213a33bb1da6a93d67c27d506"
       }
     },
     {
       "id": "C11-IND-02",
       "unit": "chapter-11",
       "category": "recorded_defect",
-      "status": "fixed_pending_review",
+      "status": "verified_fixed",
       "gate": "G2",
       "revisionReported": true,
       "recordPath": "issues/chapter-11.md",
       "severity": "P1",
       "summary": "遗漏信息影响的是论证推理本身及是否接受其影响，而非是否被情绪打动或仅评价过程。",
-      "latestVerification": {
+      "previousVerification": {
         "date": "2026-12-12",
         "reviewedCommit": "5f2750fbb904cd91ba63f535348b185de64c8369",
         "scope": "p159-001",
@@ -7165,19 +7243,25 @@
         "independence": "not_verified",
         "sourceSha256": "681c6c339cc09fccf110eb25b26b9c9a2d214ea747220d033ed387d9a27950f0",
         "draftSha256": "486f89ebeffb9643dec057927a8343b2042ff4b634e6e3f18c70985cb592a5ce"
+      },
+      "latestVerification": {
+        "reviewer": "statistics",
+        "evidence": "proofreading/chapter-11.md",
+        "result": "verified_fixed",
+        "draftSha256": "0f16df7a57c9effabc8c01b96f3b6cea3e442b5213a33bb1da6a93d67c27d506"
       }
     },
     {
       "id": "C11-IND-03",
       "unit": "chapter-11",
       "category": "recorded_defect",
-      "status": "fixed_pending_review",
+      "status": "verified_fixed",
       "gate": "G2",
       "revisionReported": true,
       "recordPath": "issues/chapter-11.md",
       "severity": "P2",
       "summary": "令人烦恼的是省略这一行为，不是被省略的细节；恢复作者对过度简化的负面评价。",
-      "latestVerification": {
+      "previousVerification": {
         "date": "2026-12-12",
         "reviewedCommit": "5f2750fbb904cd91ba63f535348b185de64c8369",
         "scope": "p160-001",
@@ -7185,19 +7269,25 @@
         "independence": "not_verified",
         "sourceSha256": "681c6c339cc09fccf110eb25b26b9c9a2d214ea747220d033ed387d9a27950f0",
         "draftSha256": "486f89ebeffb9643dec057927a8343b2042ff4b634e6e3f18c70985cb592a5ce"
+      },
+      "latestVerification": {
+        "reviewer": "statistics",
+        "evidence": "proofreading/chapter-11.md",
+        "result": "verified_fixed",
+        "draftSha256": "0f16df7a57c9effabc8c01b96f3b6cea3e442b5213a33bb1da6a93d67c27d506"
       }
     },
     {
       "id": "C11-IND-04",
       "unit": "chapter-11",
       "category": "recorded_defect",
-      "status": "fixed_pending_review",
+      "status": "verified_fixed",
       "gate": "G2",
       "revisionReported": true,
       "recordPath": "issues/chapter-11.md",
       "severity": "P2",
       "summary": "原书使用频率而非仅表示可能。",
-      "latestVerification": {
+      "previousVerification": {
         "date": "2026-12-12",
         "reviewedCommit": "5f2750fbb904cd91ba63f535348b185de64c8369",
         "scope": "p160-001",
@@ -7205,19 +7295,25 @@
         "independence": "not_verified",
         "sourceSha256": "681c6c339cc09fccf110eb25b26b9c9a2d214ea747220d033ed387d9a27950f0",
         "draftSha256": "486f89ebeffb9643dec057927a8343b2042ff4b634e6e3f18c70985cb592a5ce"
+      },
+      "latestVerification": {
+        "reviewer": "statistics",
+        "evidence": "proofreading/chapter-11.md",
+        "result": "verified_fixed",
+        "draftSha256": "0f16df7a57c9effabc8c01b96f3b6cea3e442b5213a33bb1da6a93d67c27d506"
       }
     },
     {
       "id": "C11-IND-05",
       "unit": "chapter-11",
       "category": "recorded_defect",
-      "status": "fixed_pending_review",
+      "status": "verified_fixed",
       "gate": "G2",
       "revisionReported": true,
       "recordPath": "issues/chapter-11.md",
       "severity": "P2",
       "summary": "原例用假设性的量表分数及范围说明信息缺失，不必然是综合指数；统一为幸福量表。",
-      "latestVerification": {
+      "previousVerification": {
         "date": "2026-12-12",
         "reviewedCommit": "5f2750fbb904cd91ba63f535348b185de64c8369",
         "scope": "p161-001",
@@ -7225,19 +7321,25 @@
         "independence": "not_verified",
         "sourceSha256": "681c6c339cc09fccf110eb25b26b9c9a2d214ea747220d033ed387d9a27950f0",
         "draftSha256": "486f89ebeffb9643dec057927a8343b2042ff4b634e6e3f18c70985cb592a5ce"
+      },
+      "latestVerification": {
+        "reviewer": "statistics",
+        "evidence": "proofreading/chapter-11.md",
+        "result": "verified_fixed",
+        "draftSha256": "0f16df7a57c9effabc8c01b96f3b6cea3e442b5213a33bb1da6a93d67c27d506"
       }
     },
     {
       "id": "C11-IND-06",
       "unit": "chapter-11",
       "category": "recorded_defect",
-      "status": "fixed_pending_review",
+      "status": "verified_fixed",
       "gate": "G2",
       "revisionReported": true,
       "recordPath": "issues/chapter-11.md",
       "severity": "P1",
       "summary": "第七类需要比较数据而非仅图形；第九类考察成功/失败的频率而非孤立绝对次数。",
-      "latestVerification": {
+      "previousVerification": {
         "date": "2026-12-12",
         "reviewedCommit": "5f2750fbb904cd91ba63f535348b185de64c8369",
         "scope": "p162-001",
@@ -7245,19 +7347,25 @@
         "independence": "not_verified",
         "sourceSha256": "681c6c339cc09fccf110eb25b26b9c9a2d214ea747220d033ed387d9a27950f0",
         "draftSha256": "486f89ebeffb9643dec057927a8343b2042ff4b634e6e3f18c70985cb592a5ce"
+      },
+      "latestVerification": {
+        "reviewer": "statistics",
+        "evidence": "proofreading/chapter-11.md",
+        "result": "verified_fixed",
+        "draftSha256": "0f16df7a57c9effabc8c01b96f3b6cea3e442b5213a33bb1da6a93d67c27d506"
       }
     },
     {
       "id": "C11-IND-07",
       "unit": "chapter-11",
       "category": "recorded_defect",
-      "status": "fixed_pending_review",
+      "status": "verified_fixed",
       "gate": "G2",
       "revisionReported": true,
       "recordPath": "issues/chapter-11.md",
       "severity": "P1",
       "summary": "23岁时有工作的概率与在该年龄找到工作的概率不是同一统计对象。",
-      "latestVerification": {
+      "previousVerification": {
         "date": "2026-12-12",
         "reviewedCommit": "5f2750fbb904cd91ba63f535348b185de64c8369",
         "scope": "p163-001",
@@ -7265,19 +7373,25 @@
         "independence": "not_verified",
         "sourceSha256": "681c6c339cc09fccf110eb25b26b9c9a2d214ea747220d033ed387d9a27950f0",
         "draftSha256": "486f89ebeffb9643dec057927a8343b2042ff4b634e6e3f18c70985cb592a5ce"
+      },
+      "latestVerification": {
+        "reviewer": "statistics",
+        "evidence": "proofreading/chapter-11.md",
+        "result": "verified_fixed",
+        "draftSha256": "0f16df7a57c9effabc8c01b96f3b6cea3e442b5213a33bb1da6a93d67c27d506"
       }
     },
     {
       "id": "C11-IND-08",
       "unit": "chapter-11",
       "category": "recorded_defect",
-      "status": "fixed_pending_review",
+      "status": "verified_fixed",
       "gate": "G2",
       "revisionReported": true,
       "recordPath": "issues/chapter-11.md",
       "severity": "P2",
       "summary": "恢复大多数批判性读者提出的问题，不额外限定为最可能的重要问题。",
-      "latestVerification": {
+      "previousVerification": {
         "date": "2026-12-12",
         "reviewedCommit": "5f2750fbb904cd91ba63f535348b185de64c8369",
         "scope": "p167-001",
@@ -7285,19 +7399,25 @@
         "independence": "not_verified",
         "sourceSha256": "681c6c339cc09fccf110eb25b26b9c9a2d214ea747220d033ed387d9a27950f0",
         "draftSha256": "486f89ebeffb9643dec057927a8343b2042ff4b634e6e3f18c70985cb592a5ce"
+      },
+      "latestVerification": {
+        "reviewer": "statistics",
+        "evidence": "proofreading/chapter-11.md",
+        "result": "verified_fixed",
+        "draftSha256": "0f16df7a57c9effabc8c01b96f3b6cea3e442b5213a33bb1da6a93d67c27d506"
       }
     },
     {
       "id": "C11-IND-09",
       "unit": "chapter-11",
       "category": "recorded_defect",
-      "status": "fixed_pending_review",
+      "status": "verified_fixed",
       "gate": "G2",
       "revisionReported": true,
       "recordPath": "issues/chapter-11.md",
       "severity": "P2",
       "summary": "原书例证仅说对抗疾病，不应增加明确治疗效果。",
-      "latestVerification": {
+      "previousVerification": {
         "date": "2026-12-12",
         "reviewedCommit": "5f2750fbb904cd91ba63f535348b185de64c8369",
         "scope": "p168-001",
@@ -7305,19 +7425,25 @@
         "independence": "not_verified",
         "sourceSha256": "681c6c339cc09fccf110eb25b26b9c9a2d214ea747220d033ed387d9a27950f0",
         "draftSha256": "486f89ebeffb9643dec057927a8343b2042ff4b634e6e3f18c70985cb592a5ce"
+      },
+      "latestVerification": {
+        "reviewer": "statistics",
+        "evidence": "proofreading/chapter-11.md",
+        "result": "verified_fixed",
+        "draftSha256": "0f16df7a57c9effabc8c01b96f3b6cea3e442b5213a33bb1da6a93d67c27d506"
       }
     },
     {
       "id": "C11-IND-10",
       "unit": "chapter-11",
       "category": "recorded_defect",
-      "status": "fixed_pending_review",
+      "status": "verified_fixed",
       "gate": "G2",
       "revisionReported": true,
       "recordPath": "issues/chapter-11.md",
       "severity": "P1",
       "summary": "示范回答主语为克隆体，原译分别缩窄为器官、扩大为技术；恢复原论证指代。",
-      "latestVerification": {
+      "previousVerification": {
         "date": "2026-12-12",
         "reviewedCommit": "5f2750fbb904cd91ba63f535348b185de64c8369",
         "scope": "p169-001",
@@ -7325,6 +7451,12 @@
         "independence": "not_verified",
         "sourceSha256": "681c6c339cc09fccf110eb25b26b9c9a2d214ea747220d033ed387d9a27950f0",
         "draftSha256": "486f89ebeffb9643dec057927a8343b2042ff4b634e6e3f18c70985cb592a5ce"
+      },
+      "latestVerification": {
+        "reviewer": "statistics",
+        "evidence": "proofreading/chapter-11.md",
+        "result": "verified_fixed",
+        "draftSha256": "0f16df7a57c9effabc8c01b96f3b6cea3e442b5213a33bb1da6a93d67c27d506"
       }
     },
     {
@@ -9389,6 +9521,198 @@
         "evidence": "proofreading/chapter-10.md",
         "result": "verified_fixed",
         "draftSha256": "85d048a92a1220c145f3589666c8e44ddd7a4ca4280c6f22dc003a6f8a304b44"
+      }
+    },
+    {
+      "id": "C11-R2-01",
+      "unit": "chapter-11",
+      "category": "recorded_defect",
+      "severity": "P1",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "proofreading/chapter-11.md",
+      "status": "verified_fixed",
+      "latestVerification": {
+        "reviewer": "statistics",
+        "evidence": "proofreading/chapter-11.md",
+        "result": "verified_fixed",
+        "draftSha256": "0f16df7a57c9effabc8c01b96f3b6cea3e442b5213a33bb1da6a93d67c27d506"
+      }
+    },
+    {
+      "id": "C11-R2-02",
+      "unit": "chapter-11",
+      "category": "recorded_defect",
+      "severity": "P1",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "proofreading/chapter-11.md",
+      "status": "verified_fixed",
+      "latestVerification": {
+        "reviewer": "statistics",
+        "evidence": "proofreading/chapter-11.md",
+        "result": "verified_fixed",
+        "draftSha256": "0f16df7a57c9effabc8c01b96f3b6cea3e442b5213a33bb1da6a93d67c27d506"
+      }
+    },
+    {
+      "id": "C11-R2-03",
+      "unit": "chapter-11",
+      "category": "recorded_defect",
+      "severity": "P1",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "proofreading/chapter-11.md",
+      "status": "verified_fixed",
+      "latestVerification": {
+        "reviewer": "statistics",
+        "evidence": "proofreading/chapter-11.md",
+        "result": "verified_fixed",
+        "draftSha256": "0f16df7a57c9effabc8c01b96f3b6cea3e442b5213a33bb1da6a93d67c27d506"
+      }
+    },
+    {
+      "id": "C11-R2-04",
+      "unit": "chapter-11",
+      "category": "recorded_defect",
+      "severity": "P2",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "proofreading/chapter-11.md",
+      "status": "verified_fixed",
+      "latestVerification": {
+        "reviewer": "statistics",
+        "evidence": "proofreading/chapter-11.md",
+        "result": "verified_fixed",
+        "draftSha256": "0f16df7a57c9effabc8c01b96f3b6cea3e442b5213a33bb1da6a93d67c27d506"
+      }
+    },
+    {
+      "id": "C11-R2-05",
+      "unit": "chapter-11",
+      "category": "recorded_defect",
+      "severity": "P2",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "proofreading/chapter-11.md",
+      "status": "verified_fixed",
+      "latestVerification": {
+        "reviewer": "statistics",
+        "evidence": "proofreading/chapter-11.md",
+        "result": "verified_fixed",
+        "draftSha256": "0f16df7a57c9effabc8c01b96f3b6cea3e442b5213a33bb1da6a93d67c27d506"
+      }
+    },
+    {
+      "id": "C11-R2-06",
+      "unit": "chapter-11",
+      "category": "recorded_defect",
+      "severity": "P2",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "proofreading/chapter-11.md",
+      "status": "verified_fixed",
+      "latestVerification": {
+        "reviewer": "statistics",
+        "evidence": "proofreading/chapter-11.md",
+        "result": "verified_fixed",
+        "draftSha256": "0f16df7a57c9effabc8c01b96f3b6cea3e442b5213a33bb1da6a93d67c27d506"
+      }
+    },
+    {
+      "id": "C11-R2-07",
+      "unit": "chapter-11",
+      "category": "recorded_defect",
+      "severity": "P2",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "proofreading/chapter-11.md",
+      "status": "verified_fixed",
+      "latestVerification": {
+        "reviewer": "statistics",
+        "evidence": "proofreading/chapter-11.md",
+        "result": "verified_fixed",
+        "draftSha256": "0f16df7a57c9effabc8c01b96f3b6cea3e442b5213a33bb1da6a93d67c27d506"
+      }
+    },
+    {
+      "id": "C11-R2-08",
+      "unit": "chapter-11",
+      "category": "recorded_defect",
+      "severity": "P2",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "proofreading/chapter-11.md",
+      "status": "verified_fixed",
+      "latestVerification": {
+        "reviewer": "statistics",
+        "evidence": "proofreading/chapter-11.md",
+        "result": "verified_fixed",
+        "draftSha256": "0f16df7a57c9effabc8c01b96f3b6cea3e442b5213a33bb1da6a93d67c27d506"
+      }
+    },
+    {
+      "id": "C11-R2-09",
+      "unit": "chapter-11",
+      "category": "recorded_defect",
+      "severity": "P2",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "proofreading/chapter-11.md",
+      "status": "verified_fixed",
+      "latestVerification": {
+        "reviewer": "statistics",
+        "evidence": "proofreading/chapter-11.md",
+        "result": "verified_fixed",
+        "draftSha256": "0f16df7a57c9effabc8c01b96f3b6cea3e442b5213a33bb1da6a93d67c27d506"
+      }
+    },
+    {
+      "id": "C11-R2-10",
+      "unit": "chapter-11",
+      "category": "recorded_defect",
+      "severity": "P2",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "proofreading/chapter-11.md",
+      "status": "verified_fixed",
+      "latestVerification": {
+        "reviewer": "statistics",
+        "evidence": "proofreading/chapter-11.md",
+        "result": "verified_fixed",
+        "draftSha256": "0f16df7a57c9effabc8c01b96f3b6cea3e442b5213a33bb1da6a93d67c27d506"
+      }
+    },
+    {
+      "id": "C11-R2-11",
+      "unit": "chapter-11",
+      "category": "recorded_defect",
+      "severity": "P2",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "proofreading/chapter-11.md",
+      "status": "verified_fixed",
+      "latestVerification": {
+        "reviewer": "statistics",
+        "evidence": "proofreading/chapter-11.md",
+        "result": "verified_fixed",
+        "draftSha256": "0f16df7a57c9effabc8c01b96f3b6cea3e442b5213a33bb1da6a93d67c27d506"
+      }
+    },
+    {
+      "id": "C11-R2-12",
+      "unit": "chapter-11",
+      "category": "recorded_defect",
+      "severity": "P2",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "proofreading/chapter-11.md",
+      "status": "verified_fixed",
+      "latestVerification": {
+        "reviewer": "statistics",
+        "evidence": "proofreading/chapter-11.md",
+        "result": "verified_fixed",
+        "draftSha256": "0f16df7a57c9effabc8c01b96f3b6cea3e442b5213a33bb1da6a93d67c27d506"
       }
     }
   ]

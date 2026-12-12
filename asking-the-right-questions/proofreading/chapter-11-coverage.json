@@ -2,11 +2,11 @@
   "id": "chapter-11-review-coverage",
   "baselineCommit": "5f2750fbb904cd91ba63f535348b185de64c8369",
   "sourceSha256": "681c6c339cc09fccf110eb25b26b9c9a2d214ea747220d033ed387d9a27950f0",
-  "draftSha256": "486f89ebeffb9643dec057927a8343b2042ff4b634e6e3f18c70985cb592a5ce",
+  "draftSha256": "0f16df7a57c9effabc8c01b96f3b6cea3e442b5213a33bb1da6a93d67c27d506",
   "originalPdfSha256": "0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544",
-  "method": "原件逐段阅读及标题/条目/图表文字/例题辅助锚点，原12个来源ID保留。偏移基于空白规范化字符串，非PDF坐标；并非逐句自动完整性证明。运行页眉/页码及最终图形布局不作为正文段落。",
+  "method": "原件逐段阅读及标题/条目/图表文字/例题辅助锚点，原12个来源ID保留。偏移基于空白规范化字符串，非PDF坐标；并非逐句自动完整性证明。运行页眉/页码及最终图形布局不作为正文段落。 本次独审沿用前轮 baselineCommit 和 147 个辅助编号，保留独审前稿摘要，更新 draftSha256 及译文偏移。英文先去除软连字符与行末连字符断行，再将英中各页连续空白归一为单个空格，去除首尾空白。偏移自 0 计，按 Unicode 字符定位。",
   "totalUnits": 147,
-  "reviewIndependence": "not_verified",
+  "reviewIndependence": "verified",
   "pages": [
     {
       "pdfPage": 158,
@@ -128,7 +128,7 @@
           "sourceAnchor": "Attention: Significant omitted",
           "draftAnchor": "注意：遗漏的重要信息",
           "normalizedSourceStart": 2774,
-          "normalizedDraftStart": 717
+          "normalizedDraftStart": 733
         }
       ]
     },
@@ -273,28 +273,28 @@
           "sourceAnchor": "But We Need to Know the Numbers",
           "draftAnchor": "但是，我们需要具体数字",
           "normalizedSourceStart": 1208,
-          "normalizedDraftStart": 339
+          "normalizedDraftStart": 338
         },
         {
           "id": "p161-001-u07",
           "sourceAnchor": "You may remember",
           "draftAnchor": "你可能记得",
           "normalizedSourceStart": 1240,
-          "normalizedDraftStart": 351
+          "normalizedDraftStart": 350
         },
         {
           "id": "p161-001-u08",
           "sourceAnchor": "What is the range of scores",
           "draftAnchor": "幸福量表的分数范围",
           "normalizedSourceStart": 1834,
-          "normalizedDraftStart": 502
+          "normalizedDraftStart": 501
         },
         {
           "id": "p161-001-u09",
           "sourceAnchor": "This Happiness Scale example",
           "draftAnchor": "这个幸福量表的例子",
           "normalizedSourceStart": 2345,
-          "normalizedDraftStart": 621
+          "normalizedDraftStart": 631
         }
       ]
     },
@@ -627,56 +627,56 @@
           "sourceAnchor": "Shifts in quality",
           "draftAnchor": "**改变教育质量",
           "normalizedSourceStart": 449,
-          "normalizedDraftStart": 99
+          "normalizedDraftStart": 101
         },
         {
           "id": "p164-001-u04",
           "sourceAnchor": "Effects of property values",
           "draftAnchor": "**影响房产价值",
           "normalizedSourceStart": 715,
-          "normalizedDraftStart": 174
+          "normalizedDraftStart": 176
         },
         {
           "id": "p164-001-u05",
           "sourceAnchor": "Increased tax burden",
           "draftAnchor": "**增加税收负担",
           "normalizedSourceStart": 900,
-          "normalizedDraftStart": 221
+          "normalizedDraftStart": 223
         },
         {
           "id": "p164-001-u06",
           "sourceAnchor": "Such questions should",
           "draftAnchor": "这些问题可以提醒",
           "normalizedSourceStart": 1127,
-          "normalizedDraftStart": 273
+          "normalizedDraftStart": 275
         },
         {
           "id": "p164-001-u07",
           "sourceAnchor": "Omitted Information That Remains Missing",
           "draftAnchor": "仍然无法找到",
           "normalizedSourceStart": 1217,
-          "normalizedDraftStart": 298
+          "normalizedDraftStart": 300
         },
         {
           "id": "p164-001-u08",
           "sourceAnchor": "Just because you are able",
           "draftAnchor": "你能够要求",
           "normalizedSourceStart": 1258,
-          "normalizedDraftStart": 310
+          "normalizedDraftStart": 312
         },
         {
           "id": "p164-001-u09",
           "sourceAnchor": "Using this Critical Question",
           "draftAnchor": "运用这个批判性问题",
           "normalizedSourceStart": 1848,
-          "normalizedDraftStart": 483
+          "normalizedDraftStart": 485
         },
         {
           "id": "p164-001-u10",
           "sourceAnchor": "Once you have thought",
           "draftAnchor": "发现一段论证",
           "normalizedSourceStart": 1877,
-          "normalizedDraftStart": 493
+          "normalizedDraftStart": 495
         }
       ]
     },
@@ -738,21 +738,21 @@
           "sourceAnchor": "A broad or vague thesis",
           "draftAnchor": "过于宽泛",
           "normalizedSourceStart": 1712,
-          "normalizedDraftStart": 437
+          "normalizedDraftStart": 439
         },
         {
           "id": "p165-001-u09",
           "sourceAnchor": "An example will help",
           "draftAnchor": "举个例子",
           "normalizedSourceStart": 2272,
-          "normalizedDraftStart": 574
+          "normalizedDraftStart": 579
         },
         {
           "id": "p165-001-u10",
           "sourceAnchor": "We can start our examination",
           "draftAnchor": "可以从中心论点",
           "normalizedSourceStart": 2729,
-          "normalizedDraftStart": 701
+          "normalizedDraftStart": 706
         }
       ]
     },
@@ -786,56 +786,56 @@
           "sourceAnchor": "To increase our likelihood",
           "draftAnchor": "为了减少遗漏",
           "normalizedSourceStart": 1655,
-          "normalizedDraftStart": 481
+          "normalizedDraftStart": 484
         },
         {
           "id": "p166-001-u05",
           "sourceAnchor": "Using the chart on page 147",
           "draftAnchor": "第 147 页",
           "normalizedSourceStart": 2266,
-          "normalizedDraftStart": 622
+          "normalizedDraftStart": 625
         },
         {
           "id": "p166-001-u06",
           "sourceAnchor": "Let’s look at a rewritten",
           "draftAnchor": "现在看看",
           "normalizedSourceStart": 2498,
-          "normalizedDraftStart": 691
+          "normalizedDraftStart": 694
         },
         {
           "id": "p166-001-u07",
           "sourceAnchor": "Public universities should offer",
           "draftAnchor": "**公立大学应当",
           "normalizedSourceStart": 2568,
-          "normalizedDraftStart": 709
+          "normalizedDraftStart": 712
         },
         {
           "id": "p166-001-u08",
           "sourceAnchor": "Notice that our new conclusion",
           "draftAnchor": "注意，新论点",
           "normalizedSourceStart": 2640,
-          "normalizedDraftStart": 732
+          "normalizedDraftStart": 735
         },
         {
           "id": "p166-001-u09",
           "sourceAnchor": "Support:",
           "draftAnchor": "**支持理由",
           "normalizedSourceStart": 2915,
-          "normalizedDraftStart": 798
+          "normalizedDraftStart": 801
         },
         {
           "id": "p166-001-u10",
           "sourceAnchor": "Providing free tuition",
           "draftAnchor": "1. 向所有本州",
           "normalizedSourceStart": 2924,
-          "normalizedDraftStart": 808
+          "normalizedDraftStart": 811
         },
         {
           "id": "p166-001-u11",
           "sourceAnchor": "Governments function better",
           "draftAnchor": "2. 当更多人",
           "normalizedSourceStart": 3004,
-          "normalizedDraftStart": 833
+          "normalizedDraftStart": 836
         }
       ]
     },
@@ -860,7 +860,7 @@
         {
           "id": "p167-001-u03",
           "sourceAnchor": "There is no guarantee",
-          "draftAnchor": "2. 即使学费",
+          "draftAnchor": "2. 即使免收学费",
           "normalizedSourceStart": 165,
           "normalizedDraftStart": 39
         },
@@ -869,63 +869,63 @@
           "sourceAnchor": "To uncover the omitted",
           "draftAnchor": "为了找出遗漏",
           "normalizedSourceStart": 336,
-          "normalizedDraftStart": 93
+          "normalizedDraftStart": 87
         },
         {
           "id": "p167-001-u05",
           "sourceAnchor": "1. Is there any evidence",
           "draftAnchor": "1. 是否有证据",
           "normalizedSourceStart": 557,
-          "normalizedDraftStart": 153
+          "normalizedDraftStart": 147
         },
         {
           "id": "p167-001-u06",
           "sourceAnchor": "2. Is there any evidence",
           "draftAnchor": "2. 是否有证据",
           "normalizedSourceStart": 639,
-          "normalizedDraftStart": 176
+          "normalizedDraftStart": 170
         },
         {
           "id": "p167-001-u07",
           "sourceAnchor": "3. What is meant",
           "draftAnchor": "3. “受过教育",
           "normalizedSourceStart": 727,
-          "normalizedDraftStart": 201
+          "normalizedDraftStart": 195
         },
         {
           "id": "p167-001-u08",
           "sourceAnchor": "4. Even if tuition",
-          "draftAnchor": "4. 即使学费",
+          "draftAnchor": "4. 即使免收学费",
           "normalizedSourceStart": 792,
-          "normalizedDraftStart": 233
+          "normalizedDraftStart": 227
         },
         {
           "id": "p167-001-u09",
           "sourceAnchor": "5. Is there evidence",
           "draftAnchor": "5. 是否有证据",
           "normalizedSourceStart": 874,
-          "normalizedDraftStart": 260
+          "normalizedDraftStart": 254
         },
         {
           "id": "p167-001-u10",
           "sourceAnchor": "As we can see from our list",
           "draftAnchor": "从这张清单",
           "normalizedSourceStart": 998,
-          "normalizedDraftStart": 294
+          "normalizedDraftStart": 288
         },
         {
           "id": "p167-001-u11",
           "sourceAnchor": "Moreover, note",
           "draftAnchor": "另外请注意",
           "normalizedSourceStart": 1380,
-          "normalizedDraftStart": 407
+          "normalizedDraftStart": 401
         },
         {
           "id": "p167-001-u12",
           "sourceAnchor": "While the step of identifying",
           "draftAnchor": "识别支持和反对理由",
           "normalizedSourceStart": 1852,
-          "normalizedDraftStart": 548
+          "normalizedDraftStart": 542
         },
         {
           "id": "p167-001-u13",
@@ -1056,58 +1056,62 @@
           "sourceAnchor": "Passage 2",
           "draftAnchor": "**材料 2",
           "normalizedSourceStart": 682,
-          "normalizedDraftStart": 212
+          "normalizedDraftStart": 216
         },
         {
           "id": "p169-001-u07",
           "sourceAnchor": "Conclusion:",
           "draftAnchor": "**结论：",
           "normalizedSourceStart": 692,
-          "normalizedDraftStart": 221
+          "normalizedDraftStart": 225
         },
         {
           "id": "p169-001-u08",
           "sourceAnchor": "Reasons:",
           "draftAnchor": "**理由：",
           "normalizedSourceStart": 751,
-          "normalizedDraftStart": 245
+          "normalizedDraftStart": 249
         },
         {
           "id": "p169-001-u09",
           "sourceAnchor": "1. Clones can",
           "draftAnchor": "1. 克隆体",
           "normalizedSourceStart": 760,
-          "normalizedDraftStart": 253
+          "normalizedDraftStart": 257
         },
         {
           "id": "p169-001-u10",
           "sourceAnchor": "2. Clones can",
           "draftAnchor": "2. 克隆体",
           "normalizedSourceStart": 805,
-          "normalizedDraftStart": 268
+          "normalizedDraftStart": 272
         },
         {
           "id": "p169-001-u11",
           "sourceAnchor": "First, this reasoning",
           "draftAnchor": "首先，这段推理",
           "normalizedSourceStart": 860,
-          "normalizedDraftStart": 287
+          "normalizedDraftStart": 291
         },
         {
           "id": "p169-001-u12",
           "sourceAnchor": "What serious side effects",
           "draftAnchor": "使用克隆器官",
           "normalizedSourceStart": 1059,
-          "normalizedDraftStart": 341
+          "normalizedDraftStart": 345
         },
         {
           "id": "p169-001-u13",
           "sourceAnchor": "Furthermore, let’s look",
           "draftAnchor": "此外，还应检查",
           "normalizedSourceStart": 1791,
-          "normalizedDraftStart": 530
+          "normalizedDraftStart": 534
         }
       ]
     }
-  ]
+  ],
+  "previousDraftSha256": "486f89ebeffb9643dec057927a8343b2042ff4b634e6e3f18c70985cb592a5ce",
+  "independentReviewBaselineCommit": "b2814c5fa5febf8a16a8b9ac1da61683252b1755",
+  "independentReviewer": "statistics",
+  "reviewer": "statistics"
 }
