@@ -2546,10 +2546,10 @@
       "imageReferences": 1,
       "noteReferences": 0,
       "plannedUnits": "未在 NCX 主目录列出；图像 f0570-01.jpg，须人工识别实际内容与归属，不能据文件名假定为封底",
-      "status": "draft",
-      "sourceAuditStatus": "source_blocks_registered_images_viewed",
-      "translatorSelfReviewStatus": "completed_pending_independent_review",
-      "independentReviewStatus": "not_started",
+      "status": "reviewed",
+      "sourceAuditStatus": "source_rechecked_g1_complete",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "passed",
       "sourcePath": "sources/backmatter-image.json",
       "draftPath": "drafts/backmatter-image.json",
       "translationPath": "translations/backmatter-image.json",
@@ -2578,11 +2578,10 @@
       },
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/backmatter-image.md",
-        "status": "translator_self_review_completed",
-        "sha256": "79ee51c0974edc1c38bfe56bebc4603a024a3f02a76e110a5e7f8040556d005a"
+        "status": "passed",
+        "sha256": "43337d40836c36a4c2cdd4932ec0bc7dc08abf5b2c647b39355c966ca523d076"
       },
       "pendingItems": [
-        "独立审校待执行。",
         "公开传播许可待核验。"
       ],
       "initialReview": {
@@ -2598,6 +2597,25 @@
         "noteTargets": 0,
         "independentReviewStatus": "not_started",
         "nextUnit": "bookperk-ad"
+      },
+      "independentReview": {
+        "date": "2026-12-12",
+        "reviewer": "unity_g2",
+        "reviewedBlocks": 1,
+        "receivedDraftSha256": "f6ea989976fd801f45bab701f6a795de56e56a8a0c7808223dd2cd68874dc772",
+        "recheckedDraftSha256": "f6ea989976fd801f45bab701f6a795de56e56a8a0c7808223dd2cd68874dc772",
+        "sourceSha256": "0e4f5343eff5d66d4d48a728095612648ac6576066f37f67e21c88d5a05ba58d",
+        "changedBlocks": 0,
+        "editsByLevel": {},
+        "resolvedIds": [],
+        "openIds": [],
+        "proofreadingSha256": "43337d40836c36a4c2cdd4932ec0bc7dc08abf5b2c647b39355c966ca523d076",
+        "decision": "passed"
+      },
+      "translationArchive": {
+        "status": "verified_private",
+        "location": "/my-book/influence/translations/backmatter-image.json",
+        "sha256": "87a6378f9a8c91e81a91fa0ee0cabfb887405025e2094ed6d23769191a6baed3"
       }
     },
     {
@@ -2802,13 +2820,13 @@
   "progress": {
     "totalSpineEntries": 25,
     "bodyChapters": 9,
-    "draftCount": 4,
-    "independentReviewPassedCount": 20,
+    "draftCount": 3,
+    "independentReviewPassedCount": 21,
     "publishedChapterCount": 0,
     "status": "preparing",
     "partialDraftCount": 1,
     "translatorSelfReviewCompletedCount": 24,
-    "currentTask": "independent-review:backmatter-image",
+    "currentTask": "independent-review:bookperk-ad",
     "accessibleScopeReviewCompletedButG1BlockedCount": 1,
     "translatorSelfReviewCoverageCount": 25,
     "initialReviewCoverageStatus": "complete_with_open_items",
@@ -2823,9 +2841,9 @@
       "reconciledAuthorNoteParagraphs": 176,
       "reviewedChapterImageOccurrences": 58
     },
-    "independentReviewCoverageCount": 21,
+    "independentReviewCoverageCount": 22,
     "independentReviewOpenCount": 1,
-    "privateTranslationCount": 20,
+    "privateTranslationCount": 21,
     "pendingMappings": 2
   }
 }

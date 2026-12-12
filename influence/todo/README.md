@@ -1,7 +1,7 @@
 # 《影响力》翻译任务索引
 
 - 详细计划：[translation-plan.md](../translation-plan.md)
-- 当前：全书 25 项，独审覆盖 21/25，通过 20/25（正文 8/9），共 5235 块映射，2 块仍待核。公开发布 0/9 章。
+- 当前：全书 25 项，独审覆盖 22/25，通过 21/25（正文 8/9），共 5235 块映射，2 块仍待核。公开发布 0/9 章。
 - 原文可用：私人原件已重新取回；SHA-256、ZIP CRC、OPF 25项spine均已核实。
 - 初审基线见[全书初审记录](../proofreading/99-final-review.md)，当前状态以本表为准。
 - 公开仓库仅存计划及许可范围的元数据，未经许可不上传完整英文原文、源抽取或译文，不发布阅读正文。
@@ -39,7 +39,7 @@
 | 19 | 索引 | [index](./index.md) | 独审通过，已存私人审定稿 | 见审校分支历史 |
 | 20 | 作者简介 | [about-the-author](./about-the-author.md) | 独审通过，已存私人审定稿 | 见审校分支历史 |
 | 21 | 新版推荐语 | [praise](./praise.md) | 独审通过，已存私人审定稿 | 见审校分支历史 |
-| 22 | 书后图像资料 | [backmatter-image](./backmatter-image.md) | 1/1 初审完成，待独审 | 见审校分支历史 |
+| 22 | 书后图像资料 | [backmatter-image](./backmatter-image.md) | 独审通过，已存私人审定稿 | 见审校分支历史 |
 | 23 | 出版社推广页 | [bookperk-ad](./bookperk-ad.md) | 1/1 初审完成，待独审 | 见审校分支历史 |
 | 24 | 版权页 | [copyright](./copyright.md) | 19/19 初审完成，待独审 | 见审校分支历史 |
 | 25 | 出版社信息 | [about-the-publisher](./about-the-publisher.md) | 34/34 初审完成，待独审 | 见审校分支历史 |
