@@ -36,7 +36,7 @@
     "chapterCount": 38,
     "partCount": 5,
     "trackedUnits": 55,
-    "draftCount": 11,
+    "draftCount": 12,
     "independentReviewedCount": 0,
     "publishedCount": 0,
     "spineCoverage": 70
@@ -601,7 +601,7 @@
         "The Mental Shotgun",
         "Speaking of Judgment"
       ],
-      "status": "not_started",
+      "status": "draft",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "number": 8,
@@ -611,7 +611,29 @@
         "file": "OEBPS/9781429969352_not01.xhtml",
         "group": "8: How Judgments Happen"
       },
-      "footnotes": []
+      "footnotes": [],
+      "sourceBlockCount": 61,
+      "translatedBlockCount": 61,
+      "coverage": {
+        "expected": 61,
+        "translated": 61,
+        "missing": 0,
+        "duplicate": 0,
+        "withoutSource": 0
+      },
+      "sourceArchive": {
+        "location": "/my-book/thinking-fast-and-slow/sources/chapter-8.json",
+        "sha256": "79c1646c15171fa57bb6a92645b597d39dd7ae06d8467a7db7edb6379a7bdc34",
+        "sizeBytes": 63275
+      },
+      "draftArchive": {
+        "location": "/my-book/thinking-fast-and-slow/drafts/chapter-8.json",
+        "sha256": "ed74b35a973359bd50b5c27330a4ede86f2f08eb008184b81ecc712d1650e968",
+        "sizeBytes": 23279
+      },
+      "storage": "private_library",
+      "sourceAuditNotes": "正文51块（含图7、图8）、集中尾注10块。已目视核对原图，保留塔高、积木原分块及排列、线段原相对长度及方向；不增注实验答案。保留鸟类数量和支付意愿、强度匹配、朱莉阅读/GPA、英文押韵及隐喻判断的实验材料。区分从面孔产生的能力印象与实际能力，历史研究不作为当代政治预测。内部链接、资源及来源ID对齐检查通过；三遍自检与独审未开始。",
+      "proofreadingPath": "proofreading/chapter-8.md"
     },
     {
       "id": "chapter-9",
