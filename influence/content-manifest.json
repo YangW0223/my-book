@@ -683,8 +683,8 @@
       "noteReferences": 18,
       "plannedUnits": "章首引入；Liking for Profit；Why Do I Like You? Let Me List the Reasons（按外貌、相似性、赞美、接触合作、条件作用与联想、新闻体育小节拆分）；Defense；SUMMARY",
       "status": "draft",
-      "sourceAuditStatus": "source_rechecked_all_xhtml_and_image_hashes",
-      "translatorSelfReviewStatus": "in_progress",
+      "sourceAuditStatus": "source_rechecked_g1_complete",
+      "translatorSelfReviewStatus": "completed_pending_independent_review",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/chapter-3.json",
       "draftPath": "drafts/chapter-3.json",
@@ -723,7 +723,7 @@
       "draftArchive": {
         "status": "uploaded_private_library",
         "location": "/my-book/influence/drafts/chapter-3.json",
-        "sha256": "816a2bafa289c96fdcbd91114db9ffc6467457c7e8b4d908c1a9d8ac399892a9"
+        "sha256": "a74ae78f23478a34ed86663bebc857a3c62ba5b5fa4b98b5ce50e401703dc220"
       },
       "sourceArchive": {
         "location": "/my-book/influence/sources/chapter-3.json",
@@ -731,16 +731,44 @@
       },
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/chapter-3.md",
-        "status": "translator_self_review_in_progress",
-        "sha256": "d3cac7b77e84b2202bffe497b4979f46b4b2b0643c04f3575d9634d879c0e2df"
+        "status": "translator_self_review_completed",
+        "sha256": "e625c3c039c53bfa5af0b731c25d356126ebf64fbae8df79755122f562dd1753"
       },
       "pendingItems": [
-        "chapter-3-106：原文自拍与镜像的序号看似相反，译文保留原文，审校时确认是否需要译注。",
-        "chapter-3-image-06：原剪辑两栏错接，按句子连续性恢复阅读顺序，待对图复核。背景包装、表盘刻度及远处显示牌保留原图。",
-        "T00–T06、图1–4、原注1–10的12段已完成120/247块分段三遍自检；剩余127块未完成语义验收，独审未执行。"
+        "chapter-3-106：原书自拍实验顺序和括注序号可能存在歧义；忠实保留，是否加译注待独审。",
+        "chapter-3-note-block-22：原书机构全称与缩写关系待独审确认；原注23倍数表达保留原书比较口径。",
+        "图6原图两栏错接已目视复核，保留按完整句子恢复的顺序；图7等背景非论证性模糊小字不猜读。",
+        "集中尾注复用、术语与目录最终一致性待跨篇验收。",
+        "独立审校未执行，公开传播许可未核验。"
       ],
-      "initialReviewPartial": {
+      "pendingCrossUnitChecks": [
+        "chapter-3-note-block-08、10、13、19、20修订，待集中尾注复用最终核验稿。",
+        "目录与本章工作译名待跨篇统一。"
+      ],
+      "initialReview": {
         "date": "2026-12-12",
+        "reviewedBlocks": 247,
+        "passes": [
+          "source_comparison",
+          "chinese_readthrough",
+          "final_source_recheck"
+        ],
+        "correctedBlocks": 52,
+        "localReplacements": 60,
+        "severityByCorrectedBlock": {
+          "P1": 10,
+          "P2": 42
+        },
+        "previousDraftSha256": "c4b872f97684897dd21ad13aad95dd6bf05d84d7a895206a2fb682560ab16226",
+        "previousDraftArchive": "/my-book/influence/review-history/2026-12-12-initial/chapter-3-stage0.json",
+        "previousStageDraftSha256": "816a2bafa289c96fdcbd91114db9ffc6467457c7e8b4d908c1a9d8ac399892a9",
+        "previousStageDraftArchive": "/my-book/influence/review-history/2026-12-12-initial/chapter-3-stage1.json",
+        "readbackSha256": "a74ae78f23478a34ed86663bebc857a3c62ba5b5fa4b98b5ce50e401703dc220",
+        "sourceSha256": "6d70068f92b2bbea8f8ad744af9040cfe95c52b4659af135d338f3420464aaa8",
+        "proofreadingReadbackSha256": "e625c3c039c53bfa5af0b731c25d356126ebf64fbae8df79755122f562dd1753",
+        "g1": "complete",
+        "independentReviewStatus": "not_started",
+        "publicRelease": "blocked_permission_unverified",
         "completedUnits": [
           "T00",
           "T01",
@@ -748,34 +776,28 @@
           "T03",
           "T04",
           "T05",
-          "T06"
+          "T06",
+          "T07",
+          "T08",
+          "T09",
+          "T10",
+          "T11"
         ],
-        "reviewedBlockCount": 120,
-        "fullySelfReviewedBlockCount": 120,
-        "bodyRange": "chapter-3-001 through chapter-3-104",
-        "imageRange": "chapter-3-image-01 through 04",
-        "noteRange": "chapter-3-note-block-01 through 12 (targets 1–10)",
-        "correctedBlocks": 24,
-        "localReplacements": 28,
-        "severityByCorrectedBlock": {
-          "P1": 5,
-          "P2": 19
-        },
-        "sourceSha256": "6d70068f92b2bbea8f8ad744af9040cfe95c52b4659af135d338f3420464aaa8",
-        "previousDraftSha256": "c4b872f97684897dd21ad13aad95dd6bf05d84d7a895206a2fb682560ab16226",
-        "previousDraftArchive": "/my-book/influence/review-history/2026-12-12-initial/chapter-3-stage0.json",
-        "readbackSha256": "816a2bafa289c96fdcbd91114db9ffc6467457c7e8b4d908c1a9d8ac399892a9",
-        "proofreadingReadbackSha256": "d3cac7b77e84b2202bffe497b4979f46b4b2b0643c04f3575d9634d879c0e2df",
-        "verifiedXhtmlBlocks": 238,
-        "verifiedOriginalMarkupHashes": 247,
-        "verifiedImageHashes": 9,
-        "visuallyReviewedImageCount": 4,
-        "nextUnit": "T07",
-        "independentReviewStatus": "not_started"
-      },
-      "pendingCrossUnitChecks": [
-        "chapter-3-note-block-08、10修订，待集中尾注复用最终核验稿。"
-      ]
+        "evidence": {
+          "originalXhtmlBlocks": 238,
+          "imageBlocks": 9,
+          "originalMarkupHashesMatched": 247,
+          "visuallyReviewedImages": 9,
+          "authorNoteTargets": 18,
+          "authorNoteBlocks": 24,
+          "stage1ReviewedBlocks": 120,
+          "stage2ReviewedBlocks": 127,
+          "stage1CorrectedBlocks": 24,
+          "stage2CorrectedBlocks": 28,
+          "stage1LocalReplacements": 28,
+          "stage2LocalReplacements": 32
+        }
+      }
     },
     {
       "id": "chapter-4",
@@ -1371,7 +1393,8 @@
         "集中尾注复用待同步：introduction-note-1 已在导言自检修订，notes最终验收须按源路径/XPath/原文哈希复用最终核验稿；此项不计新增未译块。",
         "集中尾注复用待同步：chapter-1-note-block-08、chapter-1-note-block-15 已于第1章初审修订；按原路径/XPath/原始标记哈希复用最终核验稿，不重复计为新增漏译。",
         "集中尾注待同步：chapter-2-note-block-08、18、19已初审修订，最终按源路径、XPath及原文标记SHA复用。",
-        "集中尾注待同步：chapter-3-note-block-08、10已分段初审修订，按源路径、XPath及原文标记SHA复用最终稿。"
+        "集中尾注待同步：chapter-3-note-block-08、10已分段初审修订，按源路径、XPath及原文标记SHA复用最终稿。",
+        "第3章原注段块13、19、20于后半章初审修订；与此前08、10一并按源路径、XPath及SHA复用最终稿，不计为新增缺译。"
       ]
     },
     {
@@ -1740,9 +1763,8 @@
     "publishedChapterCount": 0,
     "status": "preparing",
     "partialDraftCount": 7,
-    "translatorSelfReviewCompletedCount": 7,
-    "currentTask": "chapter-3",
-    "accessibleScopeReviewCompletedButG1BlockedCount": 1,
-    "currentSubtask": "T07"
+    "translatorSelfReviewCompletedCount": 8,
+    "currentTask": "chapter-4",
+    "accessibleScopeReviewCompletedButG1BlockedCount": 1
   }
 }
