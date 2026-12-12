@@ -117,7 +117,7 @@
     {
       "id": "chapter-3",
       "kind": "chapter",
-      "status": "not_started",
+      "status": "draft",
       "pdfPages": [
         40,
         51
@@ -125,9 +125,12 @@
       "title": "What Are the Reasons?",
       "titleZhWorking": "理由是什么？",
       "estimatedEnglishWords": 4281,
-      "chapterSectionAuditStatus": "toc_checked_full_visual_audit_pending",
+      "chapterSectionAuditStatus": "PDF 40–51 source mapped; diagrams on pages 42 and 45 visually checked, final semantic/figure QA pending",
       "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started"
+      "independentReviewStatus": "not_started",
+      "sourcePath": "sources/chapter-3.json",
+      "draftPath": "drafts/chapter-3.json",
+      "sourceBlockCount": 65
     },
     {
       "id": "chapter-4",
@@ -346,5 +349,5 @@
     }
   ],
   "lastPlanningAudit": "2026-12-12: PDF metadata, TOC, bookmarks and section boundary audit completed; full visual QA not yet performed",
-  "lastContentProgressAudit": "2026-12-12 (chapter 2 full initial draft, not reviewed)"
+  "lastContentProgressAudit": "2026-12-12 (chapter3 draft completed, no review)"
 }

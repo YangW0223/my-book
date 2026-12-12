@@ -1,0 +1,551 @@
+{
+  "id": "chapter-3",
+  "kind": "chapter",
+  "number": 3,
+  "titleEn": "What Are the Reasons?",
+  "originalSha256": "0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544",
+  "pdfPages": [
+    40,
+    51
+  ],
+  "printedPages": [
+    25,
+    36
+  ],
+  "format": "PDF",
+  "language": "en",
+  "blocks": [
+    {
+      "id": "p40-001",
+      "pdfPage": 40,
+      "printedPage": 25,
+      "kind": "decorative_chapter_heading",
+      "text": "C H A P T E R"
+    },
+    {
+      "id": "p40-002",
+      "pdfPage": 40,
+      "printedPage": 25,
+      "kind": "body_or_heading",
+      "text": "3 What Are the Reasons?"
+    },
+    {
+      "id": "p40-003",
+      "pdfPage": 40,
+      "printedPage": 25,
+      "kind": "body_or_heading",
+      "text": "Learning Objectives 1. Recognize the role of reasons and evidence in an argument. 2. Comprehend the attributes of an argument. 3. Distinguish between reasons and conclusions."
+    },
+    {
+      "id": "p40-004",
+      "pdfPage": 40,
+      "printedPage": 25,
+      "kind": "body_or_heading",
+      "text": "R easons and evidence provide answers for our human curiosity about why someone makes a particular decision or holds a particular opinion. Consider the following statements:"
+    },
+    {
+      "id": "p40-005",
+      "pdfPage": 40,
+      "printedPage": 25,
+      "kind": "body_or_heading",
+      "text": "1. The debt imposed on college students translates into huge profits for the banks that lend the money to them. 2. A centipede sting is more dangerous than the bite of most snakes. 3. Music has more power to change the world than is possessed by the combined effect of all political leaders."
+    },
+    {
+      "id": "p40-006",
+      "pdfPage": 40,
+      "printedPage": 25,
+      "kind": "body_or_heading",
+      "text": "Those three claims are each missing something. We may or may not agree with them, but in their current form, they are neither weak nor strong. None of the claims contains an explanation or rationale for why we should agree. Thus, if we heard someone make one of those three assertions, we would be left hungry for more. We would have no basis for deciding whether to agree with the statements. What is missing is the reason or evidence responsible for the claims. Reasons are beliefs, metaphors, and other statements offered to support or"
+    },
+    {
+      "id": "p40-007",
+      "pdfPage": 40,
+      "printedPage": 25,
+      "kind": "page_number",
+      "text": "25"
+    },
+    {
+      "id": "p41-001",
+      "pdfPage": 41,
+      "printedPage": 26,
+      "kind": "running_header",
+      "text": "26 Chapter 3 • What Are the Reasons?"
+    },
+    {
+      "id": "p41-002",
+      "pdfPage": 41,
+      "printedPage": 26,
+      "kind": "body_or_heading",
+      "text": "justify conclusions. They are the statements that form the basis for creating the credibility of a conclusion. They are the logic for why the conclusion makes sense. Evidence, an additional basis for support, consists of the facts that assist in convincing the listener or reader that your reasons are true. Chapter 2 gave you some guidelines for locating two very important parts of the structure of an argument—the issue and the conclusion. This chapter focuses on techniques for identifying a third essential element of an argument—the reasons. Chapters 7 and 8 will focus on alternative forms of evidence that assist reasons in supporting a strong conclusion. The support structure for a strong argument is called the warrants for the argument, mean­ ing both the reasons and the evidence. When a writer has a conclusion she wants you to accept, she must pre­ sent warrants for that conclusion to persuade you that she is right and to show you why. It is the mark of a rational person to support her beliefs with adequate proof, especially when the beliefs are of a controversial nature. For example, when someone asserts that China will soon overtake the United States as the dominant country in the world, this assertion should be met with the chal­ lenge, “What makes you think so?” The person’s warrants may be either strong or weak, but you will not know until you have asked the question and identi­ fied the reasons. If the answer is “because I believe it is true,” you should be dissatisfied with the argument because the “reason” is a mere restatement of the conclusion. However, if the answer is evidence concerning the projected military and educational expenditures of the two countries, you will want to consider such evidence when you evaluate the conclusion. Remember: You cannot determine the worth of a conclusion until you identify the reasons and evidence."
+    },
+    {
+      "id": "p41-003",
+      "pdfPage": 41,
+      "printedPage": 26,
+      "kind": "body_or_heading",
+      "text": "? Critical Question: What are the reasons? The combination of the reasons and the conclusion results in what we defined in Chapter 2 as the “argument.” Sometimes, an argument will consist of a sin­ gle reason and a conclusion; often, however, several reasons will be offered to support the conclusion. So when we refer to someone’s argument, we might be referring to a single reason and its related conclusion or to the entire group of reasons and the conclusion it is intended to substantiate."
+    },
+    {
+      "id": "p41-004",
+      "pdfPage": 41,
+      "printedPage": 26,
+      "kind": "body_or_heading",
+      "text": "Attention: Reasons are explanations or rationales for why we should believe a particular conclusion."
+    },
+    {
+      "id": "p41-005",
+      "pdfPage": 41,
+      "printedPage": 26,
+      "kind": "body_or_heading",
+      "text": "Attention: Evidence refers to the facts that demonstrate the truth of the reasons."
+    },
+    {
+      "id": "p42-001",
+      "pdfPage": 42,
+      "printedPage": 27,
+      "kind": "running_header",
+      "text": "Chapter 3 • What Are the Reasons? 27"
+    },
+    {
+      "id": "p42-002",
+      "pdfPage": 42,
+      "printedPage": 27,
+      "kind": "diagram_label",
+      "text": "Reasons and evidence A clear and concise to fuel the conclusion conclusion"
+    },
+    {
+      "id": "p42-003",
+      "pdfPage": 42,
+      "printedPage": 27,
+      "kind": "diagram_caption",
+      "text": "The Components of a Strong Argument"
+    },
+    {
+      "id": "p42-004",
+      "pdfPage": 42,
+      "printedPage": 27,
+      "kind": "body_or_heading",
+      "text": "Several characteristics of arguments grab our attention:"
+    },
+    {
+      "id": "p42-005",
+      "pdfPage": 42,
+      "printedPage": 27,
+      "kind": "body_or_heading",
+      "text": "• They have intent. Those who provide arguments hope to convince us to believe certain things or to act in certain ways. Consequently, they call for a reaction. We can imitate the sponge or the gold prospector, but we ordinarily must respond somehow. • Their quality varies. Critical thinking is required to determine the extent of quality in an argument. • They have two essential visible components—a conclusion and reasons. Failure to identify either component destroys the opportunity to evaluate the argument. We cannot evaluate what we cannot identify."
+    },
+    {
+      "id": "p42-006",
+      "pdfPage": 42,
+      "printedPage": 27,
+      "kind": "body_or_heading",
+      "text": "That last point deserves some repetition and explanation. There is little pur­ pose in rushing critical thinking. In fact, the philosopher Wittgenstein suggests that when one bright person addresses another, each should first say, “Wait!” Taking the time to locate arguments before we assess what we think might have been said is only fair to the person providing the argument."
+    },
+    {
+      "id": "p42-007",
+      "pdfPage": 42,
+      "printedPage": 27,
+      "kind": "body_or_heading",
+      "text": "Initiating the Questioning Process The first step in identifying reasons is to approach the argument with a ques­ tioning attitude, and the first question you should ask is why. You have identi­ fied the conclusion; now you wish to know why the conclusion makes sense. If a statement does not answer the question, “Why does the writer or speaker believe that?” then it is not a reason. To function as a reason, a statement (or a group of statements) must be used by a communicator as support or grounds for a conclusion."
+    },
+    {
+      "id": "p43-001",
+      "pdfPage": 43,
+      "printedPage": 28,
+      "kind": "running_header",
+      "text": "28 Chapter 3 • What Are the Reasons?"
+    },
+    {
+      "id": "p43-002",
+      "pdfPage": 43,
+      "printedPage": 28,
+      "kind": "body_or_heading",
+      "text": "Let us apply the questioning attitude to the following paragraph. First we will find the conclusion; then we will ask the appropriate why question. Remember your guidelines for finding the conclusion. (The indicator word for the conclusion has been italicized.)"
+    },
+    {
+      "id": "p43-003",
+      "pdfPage": 43,
+      "printedPage": 28,
+      "kind": "body_or_heading",
+      "text": "(1) Should student evaluation scores help determine the salaries of profes- sors? (2) Professors were surveyed about their opinions. (3) Many indicated that they believed that students are not familiar with alternative views about how young people learn. (4) Eighty percent of faculty members said they fear that student evaluations used in this manner would harm the quality of higher education. (5) Therefore, student evaluations should not be a contributing factor in determining faculty salaries."
+    },
+    {
+      "id": "p43-004",
+      "pdfPage": 43,
+      "printedPage": 28,
+      "kind": "body_or_heading",
+      "text": "What follows “Therefore” answers the question raised in statement (1). Thus, the conclusion is statement (5): “… student evaluations should not be a contributing factor in determining faculty salaries.” Highlight the conclusion!"
+    },
+    {
+      "id": "p43-005",
+      "pdfPage": 43,
+      "printedPage": 28,
+      "kind": "attention",
+      "text": "Attention: An argument consists of a conclusion and the reasons meant to support it."
+    },
+    {
+      "id": "p43-006",
+      "pdfPage": 43,
+      "printedPage": 28,
+      "kind": "body_or_heading",
+      "text": "We then ask the question, “Why does the writer or speaker believe the conclusion?” The statements that answer that question are the reasons. In this particular case, the writer provides us with survey evidence as reasons. State­ ments (3) and (4) jointly provide the evidence; that is, together they provide support for the conclusion, thus serving as the reason for it. Thus, we can paraphrase the reason as follows: Most faculty believe that student evaluations used to help determine faculty salaries would damage higher education. Now, try to find the reasons in the following paragraph. Again, first find the conclusion, highlight it, and then ask the why question."
+    },
+    {
+      "id": "p43-007",
+      "pdfPage": 43,
+      "printedPage": 28,
+      "kind": "body_or_heading",
+      "text": "(1) Genetic screening of embryos should not be allowed. (2) People do not have the right to play God and terminate a potential life just because it might not be the right sex or may have a defect of some kind. (3) I’ve had two autistic children and they are both happy. (4) It cannot be said that a person’s quality of life is severely changed by a birth defect."
+    },
+    {
+      "id": "p43-008",
+      "pdfPage": 43,
+      "printedPage": 28,
+      "kind": "body_or_heading",
+      "text": "The indicator word should in the first sentence signals the conclusion: The author is against genetic screening of embryos. Why does the author believe this? The main reason given is “People don’t have the right to play God and decide to terminate a potential life based on a set of their pre­ ferred criteria.” Sentences (3) and (4) together provide an additional reason for the author’s belief: Personal positive experience with autistic children demonstrates that a person’s quality of life is not severely changed by a birth defect. As you determine a communicator’s reasoning structure, you should treat any idea that seems to be used to support her conclusion as a reason, even if"
+    },
+    {
+      "id": "p44-001",
+      "pdfPage": 44,
+      "printedPage": 29,
+      "kind": "running_header",
+      "text": "Chapter 3 • What Are the Reasons? 29"
+    },
+    {
+      "id": "p44-002",
+      "pdfPage": 44,
+      "printedPage": 29,
+      "kind": "body_or_heading",
+      "text": "you do not believe that it actually provides such support. At this stage of criti­ cal thinking, you are trying to identify the argument. Because you want to be fair to the person who made the argument, you want to use the principle of charity. If the writer or speaker believes she is providing support for the con­ clusion with some evidence or logic, then we should at least consider the argument. There will be plenty of time later to evaluate the argument carefully."
+    },
+    {
+      "id": "p44-003",
+      "pdfPage": 44,
+      "printedPage": 29,
+      "kind": "body_or_heading",
+      "text": "Remember! Wait before evaluating."
+    },
+    {
+      "id": "p44-004",
+      "pdfPage": 44,
+      "printedPage": 29,
+      "kind": "body_or_heading",
+      "text": "Words That Identify Reasons As was the case with conclusions, certain words will typically indicate that a reason will follow. Remember: The structure of reasoning is this, because of that. Thus, the word because, as well as words synonymous with and similar in function to it, will frequently signal the presence of reasons. A list of indica­ tor words for reasons follows:"
+    },
+    {
+      "id": "p44-005",
+      "pdfPage": 44,
+      "printedPage": 29,
+      "kind": "body_or_heading",
+      "text": "as a result of studies show that because of the fact that for the reason that is supported by because the evidence is"
+    },
+    {
+      "id": "p44-006",
+      "pdfPage": 44,
+      "printedPage": 29,
+      "kind": "body_or_heading",
+      "text": "Keeping the Reasons and Conclusions Straight Much reasoning is long and not very well organized. Sometimes, a set of rea­ sons will support one conclusion, and that conclusion will function as the main reason for another conclusion. Reasons may be supported by other rea­ sons. In complicated arguments, it is frequently difficult to keep the structure straight in your mind as you attempt to critically evaluate what you have read. To overcome this problem, try to develop your own organizing procedure for keeping the reasons and conclusions separate and in a logical pattern. We have mentioned a number of techniques for you to use in develop­ ing a clear picture of the reasoning structure. If some other technique works better for you, by all means use it. The important point is to keep the reasons and conclusions straight as you prepare to evaluate."
+    },
+    {
+      "id": "p44-007",
+      "pdfPage": 44,
+      "printedPage": 29,
+      "kind": "body_or_heading",
+      "text": "Using This Critical Question Once you have found the reasons, you need to come back to them again and again as you read or listen further. The conclusion depends on the merit of the reasons. Weak reasons create weak reasoning!"
+    },
+    {
+      "id": "p44-008",
+      "pdfPage": 44,
+      "printedPage": 29,
+      "kind": "body_or_heading",
+      "text": "Reasons First, Then Conclusions Chapter 1 warned you about the danger of weak-sense critical thinking. A warning signal that can alert you to weak-sense critical thinking should go off"
+    },
+    {
+      "id": "p45-001",
+      "pdfPage": 45,
+      "printedPage": 30,
+      "kind": "running_header",
+      "text": "30 Chapter 3 • What Are the Reasons?"
+    },
+    {
+      "id": "p45-002",
+      "pdfPage": 45,
+      "printedPage": 30,
+      "kind": "body_or_heading",
+      "text": "when you notice that reasons seem to be created (on the spot, even) only because they defend a previously held opinion. When someone is eager to share an opinion as if it were a conclusion but looks puzzled or angry when asked for reasons, weak-sense critical thinking is the probable culprit. Managed reasoning refers to an argument that has begun with a con­ clusion. Then the reasons and evidence are chosen because they perform a particular function. That function is not because the warrants are strong in the sense of being true, but rather because they help create a story in the mind of the listener or reader that moves toward the predetermined conclusion. When you think of managed reasoning, you can imagine some­ one with a firmly entrenched conclusion going shopping for whatever rea­ sons and evidence will enlarge the number of people sharing the desired conclusion. A good illustration of managed reasoning is the behavior of an attorney in an adversarial system of justice. When the client walks in the door, the attorney is receiving a delivery of the conclusion that he is being asked to embrace. If an attorney–client relationship is created, the attorney’s ethical task is to vigorously present an argument that will assist that client. Contrast that situation with the actions of a scientist who may have a hunch about how an experiment will play out. But her eventual conclusion is shaped by the rule: Reasons and evidence first—conclusions next."
+    },
+    {
+      "id": "p45-003",
+      "pdfPage": 45,
+      "printedPage": 30,
+      "kind": "illustration_bubble",
+      "text": "I have my conclusion. Now I need to ﬁnd some reasons!"
+    },
+    {
+      "id": "p45-004",
+      "pdfPage": 45,
+      "printedPage": 30,
+      "kind": "illustration_caption",
+      "text": "Managed Reasoning"
+    },
+    {
+      "id": "p46-001",
+      "pdfPage": 46,
+      "printedPage": 31,
+      "kind": "running_header",
+      "text": "Chapter 3 • What Are the Reasons? 31"
+    },
+    {
+      "id": "p46-002",
+      "pdfPage": 46,
+      "printedPage": 31,
+      "kind": "body_or_heading",
+      "text": "Be your own monitor in this regard. We all know we have a tendency to form conclusions too quickly. Try to avoid “reverse logic” or “backward rea­ soning,” whereby reasons are an afterthought, following the selection of your conclusion. Ideally, reasons and evidence are the tool by which conclusions are shaped and modified."
+    },
+    {
+      "id": "p46-003",
+      "pdfPage": 46,
+      "printedPage": 31,
+      "kind": "body_or_heading",
+      "text": "Writing and Speaking as Critical Thinkers As a writer or speaker, we will be addressing issues with conclusions of our own making. We would like others to share or at least consider the wisdom of our conclusions. Before we get started, we want to define our issue: Just what is the spe­ cific question that we are going to explore? And, in response to that question, we want to put forward a conclusion, however tentative. Sounds pretty easy: Find a question and answer it! At this point in the text, you probably are not surprised that it is not that simple. What makes for a good issue and conclusion in our own writing and speaking?"
+    },
+    {
+      "id": "p46-004",
+      "pdfPage": 46,
+      "printedPage": 31,
+      "kind": "body_or_heading",
+      "text": "• a clearly articulated and interesting question; • a focused and explicit conclusion; • a conclusion propped up by reasons and evidence that most people would find compelling; • a conclusion that addresses the issue; and • a conclusion that is easy for a reader or listener to locate."
+    },
+    {
+      "id": "p46-005",
+      "pdfPage": 46,
+      "printedPage": 31,
+      "kind": "body_or_heading",
+      "text": "Many, many students and other writers and speakers do not spend enough time clarifying their issue, but they do so at their peril. Fuzzy, unclear, and rambling conclusions are often the result of not clearly identifying the question we hope to answer. When we get a writing or speaking assignment that is not stated as a question, it’s a good idea to reframe it as one. By thinking about the issue as a question, you focus your effort and make it clear to your reader or listener that you are agitated by a certain question and not others. For example, if we are given the prompt, “Write an argument about your favorite video game,” our tendency might be to describe, analyze, summarize, and evaluate a video game, leading our reader or speaker on a meandering and elusive search for our point. Instead, we can specifically articulate the prompt into a question such as, “What makes my favorite video game, World of Warcraft, a great game?” Such a specific question will lead us to a specific conclusion and a much tighter and more focused argument. Often, our fuzzi­ ness in our own writing is because we don’t really know what the issue is that we are addressing. Starting with a clearly stated issue will help us to create a clearly stated conclusion."
+    },
+    {
+      "id": "p47-001",
+      "pdfPage": 47,
+      "printedPage": 32,
+      "kind": "running_header",
+      "text": "32 Chapter 3 • What Are the Reasons?"
+    },
+    {
+      "id": "p47-002",
+      "pdfPage": 47,
+      "printedPage": 32,
+      "kind": "body_or_heading",
+      "text": "Second, the issue has to be one that activates the mind of our audience. You might be really passionate about the question of which levels players should be allowed to be resurrected in while playing World of Warcraft, but your audience might find that question immensely boring (not to mention incomprehensible, if they don’t play the game!). As writers, we have to find an issue that interests our audience, or make our topic so interesting that any audience would find it interesting (much harder). Third, once we’ve determined the conclusion we hope to argue, we want to make sure it’s focused, clearly stated, and easily identifiable. Our reader or listener should be able to identify our thesis (another word for “con­ clusion”) without any trouble. Many of the essays we read in college have implied conclusions; but as beginning writers and speakers, in most cases, we will want to make our conclusions explicit. Indicator words (see the brief list in Chapter 2) can be very helpful in making a conclusion explicit but also in identifying for our readers our reasons and support. Many students have a clear idea in their head of what conclusion they want to convey, but for a reader or listener, what’s in the writer’s or speaker’s head doesn’t always trans­ fer clearly to paper or ear. It’s a good idea to do a double-check. Get someone to read your work to make sure she can easily identify just what it is you are arguing and where in the essay or speech that conclusion is located. Fourth, the response to our issue, our conclusion, must not only answer the question we raised but also have strong reasons and evidence that we can use as support for our conclusion. Our conclusion to the above question might be that players in World of Warcraft should be allowed to be resur­ rected only in levels 5 to 10. But now, we have to go beyond just our opinion and add the reasons and evidence for why we feel this way. And, it can’t be just because we like it or it makes sense to us. We want to offer the strongest reasons possible if we want to be believed. Remember, the only basis a reader has for evaluating the quality of our conclusion is what we’ve written on paper or included in our speech. Readers and listeners have no access to our thought processes or the explanation we might provide if someone were to ask us just what the heck it was we were trying to say. We have to make our support clear in the speech or in the writing from the get-go. It’s the only time we know we have our audience’s attention. Clarity comes through several processes:"
+    },
+    {
+      "id": "p47-003",
+      "pdfPage": 47,
+      "printedPage": 32,
+      "kind": "body_or_heading",
+      "text": "1. indicator words; 2. researched and focused topic; 3. reasons that explicitly support our conclusion; and 4. an organized structure to our essay."
+    },
+    {
+      "id": "p47-004",
+      "pdfPage": 47,
+      "printedPage": 32,
+      "kind": "body_or_heading",
+      "text": "So, how do we go about putting this argument structure together as a writer or speaker? First, we want to make sure we actually have something to say about the topic and enough to say that it will fulfill the requirements of our assignment. We can evaluate our knowledge by doing some brainstorming or freewriting"
+    },
+    {
+      "id": "p48-001",
+      "pdfPage": 48,
+      "printedPage": 33,
+      "kind": "running_header",
+      "text": "Chapter 3 • What Are the Reasons? 33"
+    },
+    {
+      "id": "p48-002",
+      "pdfPage": 48,
+      "printedPage": 33,
+      "kind": "body_or_heading",
+      "text": "on a topic before we get started. This process can also help us think through an issue instead of simply jumping on board with the first thought that pops into our heads. Just because we have a strong opinion on a topic does not mean we have a good argument. Keep in mind that an argument, a good argument, needs strong reasons and evidence. Second, we can do research; in fact, we hesitate to use such strong lan­ guage, but in this case it seems appropriate: we must do research. Once we think we’ve found a good issue and determined what our conclusion is, we should check to see the evidence and support for that conclusion. It is tempting to think we already know enough and skip the research step. But very few of us are experts on the topics we will be writing about. And, in fact, in many cases if we have an opinion about the topic, it may not have come through reasoning. If we can’t find strong reasons, or the reasons we can find are weak or in obscure blogs, we need to go back to our issue and develop a different conclusion. Once we’ve got an issue and what seem to be strong reasons that sup­ port our conclusion, we have to create an organizational structure that makes our conclusion clear to our readers and fully develops our reasons. Remem­ ber, an essay is primarily composed of the reasons and evidence that support the conclusion. If we don’t have several good, strong reasons for our argu­ ment and if they are not organized in a logical way, it will be very difficult to develop our essay or speech or for a reader or listener to follow our argument. While there are many different ways to organize an essay or a speech, some general rules can be helpful."
+    },
+    {
+      "id": "p48-003",
+      "pdfPage": 48,
+      "printedPage": 33,
+      "kind": "body_or_heading",
+      "text": "1. Put our thesis in the introduction highlighted by an indicator phrase and repeat that thesis, perhaps reworded slightly, in the conclusion of our essay. 2. Make sure each of our reasons responds to the “why” question. Remem­ ber, earlier we indicated that as readers we should be asking, “Why does the writer or speaker believe that?” As writers or speakers, we can ask that question of our own work: Why do we believe our thesis? If our reason doesn’t answer that question, we need to get rid of it or we need to develop it more fully so it does answer that question. 3. Use indicator words to introduce our reasons and evidence (we pro­ vided a list earlier in the chapter)."
+    },
+    {
+      "id": "p48-004",
+      "pdfPage": 48,
+      "printedPage": 33,
+      "kind": "body_or_heading",
+      "text": "Think of the issue, conclusion, and reasons as the skeleton of your argu­ ment. The stronger the skeleton, the stronger the argument."
+    },
+    {
+      "id": "p48-005",
+      "pdfPage": 48,
+      "printedPage": 33,
+      "kind": "body_or_heading",
+      "text": "Practice Exercises"
+    },
+    {
+      "id": "p48-006",
+      "pdfPage": 48,
+      "printedPage": 33,
+      "kind": "body_or_heading",
+      "text": "? Critical Question: What are the reasons? First survey the passage and highlight its conclusion. Then ask the question, “Why?” and locate the reasons. Use indicator words to help. Keep the conclusions"
+    },
+    {
+      "id": "p49-001",
+      "pdfPage": 49,
+      "printedPage": 34,
+      "kind": "running_header",
+      "text": "34 Chapter 3 • What Are the Reasons?"
+    },
+    {
+      "id": "p49-002",
+      "pdfPage": 49,
+      "printedPage": 34,
+      "kind": "body_or_heading",
+      "text": "and the reasons separate. Try to paraphrase the reasons; putting them in your own words helps clarify their meaning and function."
+    },
+    {
+      "id": "p49-003",
+      "pdfPage": 49,
+      "printedPage": 34,
+      "kind": "body_or_heading",
+      "text": "Passage 1 Popular women’s magazines create unfair expectations of beauty for women. Almost all the photos of women featured on the covers of maga­ zines have been digitally enhanced by manipulating the lighting and mea­ surements of the bodies of the women in the photo to look more attractive. Studies have shown that it is impossible for women to mimic some of the physical features represented on magazine covers because these features are literally manufactured by computers. The “beauty” that we see on the cover of a magazine is not realistic, but instead, computerized."
+    },
+    {
+      "id": "p49-004",
+      "pdfPage": 49,
+      "printedPage": 34,
+      "kind": "body_or_heading",
+      "text": "Passage 2 With the growing costs of obtaining a college degree, a debate rages about whether students should attend a university. Is it still worth going to college? Obtaining a college degree still holds several benefits. First, more and more jobs are requiring a college degree. This fact not only means that lacking a college degree will hinder someone’s occupational options, but also means that having a college degree will put a person into a separate and higher category when employers are looking for new hires. Second, the types of jobs that require a college degree are often ones with above-average wages. Not only will these higher wages lead to a higher standard of living than what would be achieved with only a high school diploma, but they will also help mitigate the costs of attend­ ing college. It’s obvious that attending college is a great choice for secur­ ing one’s future."
+    },
+    {
+      "id": "p49-005",
+      "pdfPage": 49,
+      "printedPage": 34,
+      "kind": "body_or_heading",
+      "text": "Passage 3 In high school, men’s basketball and men’s football usually dominate the Friday-night schedule. Should it be that way? These games are significant to the high school experience, but not at the cost of the other sports in the school. Just because it has been a tradition does not mean that the format has to remain that way. It is easier for most parents and other fans to make it out to the game on Friday nights. Therefore, it is easier for them to come see the men’s basketball or men’s football games. What about the girl’s basketball team or the swim team? Their games should not always be stuck on weekday afternoons and evenings. Their families often are not able to make it out to see them because most parents are working during the afternoons. The students who play these “secondary” sports are not getting a fair share of the spotlight; the sched­ ule should change to accommodate these other sports."
+    },
+    {
+      "id": "p50-001",
+      "pdfPage": 50,
+      "printedPage": 35,
+      "kind": "running_header",
+      "text": "Chapter 3 • What Are the Reasons? 35"
+    },
+    {
+      "id": "p50-002",
+      "pdfPage": 50,
+      "printedPage": 35,
+      "kind": "body_or_heading",
+      "text": "Sample Responses Passage 1 Issue: Do women’s magazines create unfair expectations of female beauty? Conclusion: Yes, they do. Reasons: 1. The beauty that we see on the cover of a magazine is not real- istic, but instead, computerized."
+    },
+    {
+      "id": "p50-003",
+      "pdfPage": 50,
+      "printedPage": 35,
+      "kind": "body_or_heading",
+      "text": "(Supporting Reasons) a. The photos of women featured on the covers of maga- zines have been digitally enhanced by manipulating the lighting and measurements of the bodies of the women in the photo to look more attractive. b. It is impossible for women to mimic some of the physical features represented on magazine covers because they are literally manufactured by computers. Recall that we are looking for the support system for the conclusion. We ask ourselves, Why does this person claim that women’s maga­ zines create unfair expectations of female beauty? The descriptive con­ clusion is justified by two reasons: an assertion that the photos of women are digitally enhanced on magazine covers by changing the women’s body measurements, and an assertion that it is impossible for women to mimic these digitally enhanced features manufactured by computers. Indicator words for the supporting reason are “studies have shown.”"
+    },
+    {
+      "id": "p50-004",
+      "pdfPage": 50,
+      "printedPage": 35,
+      "kind": "body_or_heading",
+      "text": "Passage 2 Issue: Should people continue to attend college? Conclusion: Yes, people should continue to attend college. Reasons: 1. A college degree can help in securing a job. (Supporting Reasons) a. Many jobs now require a college degree, and having a degree sets a person apart when applying for a job. b. Jobs that require a college degree tend to pay more. 1. The higher pay will lead to a better life and higher standard of living. 2. The higher pay will also help to mitigate the cost of attending college. Why are we told that people should continue to attend college? The answer to that question will be the author’s reasons. The first reason is"
+    },
+    {
+      "id": "p51-001",
+      "pdfPage": 51,
+      "printedPage": 36,
+      "kind": "running_header",
+      "text": "36 Chapter 3 • What Are the Reasons?"
+    },
+    {
+      "id": "p51-002",
+      "pdfPage": 51,
+      "printedPage": 36,
+      "kind": "body_or_heading",
+      "text": "supported by claims that more and more jobs are requiring a college degree, and these claims help to illustrate that a college degree will help a person to find a job. Second is the indicator word calling our attention to the second supporting reason. Note that we paraphrased (or put into our own words) the major reasons to some extent. You will find that the longer and more complex a reason, the more useful paraphrasing will be to your accurately identifying the reasons."
+    }
+  ],
+  "visualAssets": [
+    {
+      "pdfPage": 42,
+      "kind": "vector_diagram",
+      "titleEn": "The Components of a Strong Argument",
+      "titleZh": "有力论证的组成部分",
+      "sourceIds": [
+        "p42-002",
+        "p42-003"
+      ],
+      "description": "加油站→汽车，Reason and evidence fuel a clear and concise conclusion",
+      "state": "图中文字翻译完成，原图需待正式排版时处理"
+    },
+    {
+      "pdfPage": 45,
+      "kind": "vector_illustration",
+      "titleEn": "Managed Reasoning",
+      "titleZh": "受控推理",
+      "sourceIds": [
+        "p45-003",
+        "p45-004"
+      ],
+      "description": "推购物车的人说自己已经有结论，现在需要找理由",
+      "state": "气泡文字和图题初译，原图未复制"
+    }
+  ],
+  "warnings": [
+    {
+      "pages": [
+        40,
+        41
+      ],
+      "issue": "Definition of reasons, evidence and warrants spans PDF page break."
+    },
+    {
+      "pages": [
+        41,
+        41
+      ],
+      "issue": "Example about future global dominance of China versus US is a historical hypothetical claim from the book, not current verified prediction."
+    },
+    {
+      "pages": [
+        42,
+        42
+      ],
+      "issue": "Diagram shows a gas pump of reasons/evidence supplying a car labeled conclusion, preserve arrows and relation when publishing."
+    },
+    {
+      "pages": [
+        43,
+        43
+      ],
+      "issue": "Embryo screening and autism-related claims are examples of an author's controversial argument, not verified scientific findings or this translation's endorsement."
+    },
+    {
+      "pages": [
+        44,
+        45
+      ],
+      "issue": "Reasons First Then Conclusions section spans physical pages."
+    },
+    {
+      "pages": [
+        45,
+        45
+      ],
+      "issue": "Managed reasoning diagram contains text in speech bubble; copied to draft translation block."
+    },
+    {
+      "pages": [
+        50,
+        51
+      ],
+      "issue": "Sample Response Passage 2 spans PDF pages 50–51 and only sample answers for passages 1 and 2 are present."
+    }
+  ]
+}
