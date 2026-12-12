@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "version": "66b80c3ddc6855c06635",
+  "version": "dd46c58164d169f1286b",
   "shell": [
     {
       "path": "index.html",
-      "bytes": 3299509,
-      "sha256": "f9fdabe9023c9406257bd6ca3fbfa6c9d85d04ebf3f9bcb963b58d2d8c4557e3",
+      "bytes": 3525776,
+      "sha256": "f5cc60d9a11b9d877dee4bf529c91214c3bd162b26b44a7892c7e39a18beaae3",
       "type": "html"
     },
     {
@@ -23,7 +23,7 @@
     {
       "path": "offline.html",
       "bytes": 2626084,
-      "sha256": "73d787ecb42b2405e8bf1fa9cfaf9b17280b327c1155e2c6cd556a119d7a361c",
+      "sha256": "734dc4ce6fd729e09357e625b5011342102deb849c805a87971433eaeef5b4d2",
       "type": "html"
     },
     {
@@ -52,8 +52,8 @@
     },
     {
       "path": "shared/shelf/bookshelf.css",
-      "bytes": 20084,
-      "sha256": "7b4ec4e23a501de2cd003f513a00d36ba22fbc79be0e374e13ae2443c876d26c",
+      "bytes": 20412,
+      "sha256": "16a33db9ec29e153124c84ca21e4b8f5928bdde3c52609ccdf9fbc43118310d3",
       "type": "css"
     },
     {

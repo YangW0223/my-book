@@ -107,16 +107,18 @@ def summary_for(book: dict) -> str:
 def book_cover(book: dict, class_name: str = 'shelf-cover-image') -> str:
     cover = cover_data(book)
     if cover:
-        return f'<img class="{e(class_name)}" data-book-cover src="{cover}" alt="{e(book["title"])}原版封面">'
-    return f'<span class="shelf-cover-type">{icon("library",30)}<span>{e(book.get("originalTitle", "READING NOTES"))}</span><strong>{e(book["title"])}</strong></span>'
+        label = '专题封面' if book['kind'] == 'topic' else '原版封面'
+        return f'<img class="{e(class_name)}" data-book-cover src="{cover}" alt="{e(book["title"])}{label}">'
+    fallback = f'<span class="shelf-cover-type">{icon("library",30)}<span>{e(book.get("originalTitle", "READING NOTES"))}</span><strong>{e(book["title"])}</strong></span>'
+    if book['status'] != 'ready':
+        fallback += f'<span class="shelf-cover-state">{e(book.get("statusLabel", "整理中"))}</span>'
+    return fallback
 
 
 def book_card(book: dict) -> str:
     ready = book['status'] == 'ready'
     book_url = './' + quote(book['directory']) + '/'
     cover = book_cover(book)
-    if not ready:
-        cover += f'<span class="shelf-cover-state">{e(book.get("statusLabel", "整理中"))}</span>'
     title = e(book['title'])
     stage_class = 'shelf-cover-stage' + (' shelf-topic-stage' if book['kind'] == 'topic' else '')
     stage = f'<a class="{stage_class}" href="{book_url}index.html" aria-label="查看《{title}》目录">{cover}</a>' if ready else f'<div class="{stage_class}">{cover}</div>'
