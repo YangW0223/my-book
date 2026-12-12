@@ -411,10 +411,10 @@
       "imageReferences": 0,
       "noteReferences": 2,
       "plannedUnits": "序言开头；Comment on This Edition of Influence",
-      "status": "draft",
+      "status": "reviewed",
       "sourceAuditStatus": "source_rechecked_g1_complete",
-      "translatorSelfReviewStatus": "completed_pending_independent_review",
-      "independentReviewStatus": "not_started",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "passed",
       "sourcePath": "sources/preface.json",
       "draftPath": "drafts/preface.json",
       "translationPath": "translations/preface.json",
@@ -425,7 +425,7 @@
       "draftArchive": {
         "status": "uploaded_private_library",
         "location": "/my-book/influence/drafts/preface.json",
-        "sha256": "dc83e6e4e4a436fc8e9d91f9a344f390d4719d438c9d206ec1883910fdf6dcf9"
+        "sha256": "09faeca49a49a5686b2ecc4c44d8ead9588d6bd53b57a41a18fe415a1ccf30af"
       },
       "sourceArchive": {
         "location": "/my-book/influence/sources/preface.json",
@@ -433,15 +433,16 @@
       },
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/preface.md",
-        "status": "translator_self_review_completed",
-        "sha256": "c47d5631e892f0c5332434cb9c907e4f0edc76b0008439553b25fa9a1e3eacc2"
+        "status": "passed",
+        "sha256": "de8cd70291eaa1bd474f307181384bd8a888f3e0d8f37840377b8263387c3cc8"
       },
       "coverage": {
         "expected": 10,
         "translated": 10,
         "missing": 0,
         "duplicate": 0,
-        "unmapped": 0
+        "unmapped": 0,
+        "partial": 0
       },
       "initialReview": {
         "date": "2026-12-12",
@@ -461,7 +462,32 @@
       },
       "pendingCrossUnitChecks": [
         "集中尾注按最终核验的章内稿复用，未勾选集中尾注同步完成。"
-      ]
+      ],
+      "independentReview": {
+        "date": "2026-12-12",
+        "reviewer": "front_g2",
+        "reviewedBlocks": 10,
+        "receivedDraftSha256": "dc83e6e4e4a436fc8e9d91f9a344f390d4719d438c9d206ec1883910fdf6dcf9",
+        "recheckedDraftSha256": "09faeca49a49a5686b2ecc4c44d8ead9588d6bd53b57a41a18fe415a1ccf30af",
+        "sourceSha256": "9a7ef05fd4dcdf26198d9387f43d71306f65d0cd244124d4e5fed4b086adef14",
+        "changedBlocks": 3,
+        "editsByLevel": {
+          "P2": 2,
+          "P1": 1
+        },
+        "resolvedIds": [],
+        "openIds": [],
+        "proofreadingSha256": "de8cd70291eaa1bd474f307181384bd8a888f3e0d8f37840377b8263387c3cc8",
+        "decision": "passed"
+      },
+      "pendingItems": [
+        "公开传播许可待核验。"
+      ],
+      "translationArchive": {
+        "status": "verified_private",
+        "location": "/my-book/influence/translations/preface.json",
+        "sha256": "3a1dda2c3161e9861494dd28a97d26ad1f37960fbae1f4979e1227e9d02bca60"
+      }
     },
     {
       "id": "introduction",
@@ -2441,13 +2467,13 @@
   "progress": {
     "totalSpineEntries": 25,
     "bodyChapters": 9,
-    "draftCount": 14,
-    "independentReviewPassedCount": 4,
+    "draftCount": 13,
+    "independentReviewPassedCount": 5,
     "publishedChapterCount": 0,
     "status": "preparing",
     "partialDraftCount": 7,
     "translatorSelfReviewCompletedCount": 18,
-    "currentTask": "independent-review:preface",
+    "currentTask": "independent-review:introduction",
     "accessibleScopeReviewCompletedButG1BlockedCount": 7,
     "translatorSelfReviewCoverageCount": 25,
     "initialReviewCoverageStatus": "complete_with_open_items",
@@ -2462,9 +2488,9 @@
       "reconciledAuthorNoteParagraphs": 176,
       "reviewedChapterImageOccurrences": 58
     },
-    "independentReviewCoverageCount": 4,
+    "independentReviewCoverageCount": 5,
     "independentReviewOpenCount": 0,
-    "privateTranslationCount": 4,
+    "privateTranslationCount": 5,
     "pendingMappings": 54
   }
 }
