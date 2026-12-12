@@ -10,3 +10,9 @@
 - b0009仅保留概述及原件位置/哈希，未达到完整性验收。原书疾病比喻、研究和历史陈述、步骤数及结尾受伤叙述差异均保留原意、分列疑点。
 - 私人来源：`/my-book/never-split-the-difference/sources/chapter-2.json`；私人草稿：`/my-book/never-split-the-difference/drafts/chapter-2.json`；私人审校记录：`/my-book/never-split-the-difference/proofreading/chapter-2.md`。
 - G1及整章G2未通过，未执行独审、正式构建或公开发布。
+
+## 2026-12-12 概述段定向复核
+
+- 173 个来源块与原件对应。补齐 0 个，保留概述 1 个。普通块已自检，1处带提示概述。
+- 草稿 SHA-256 `b4af919f9a1cb4bd16abef0b3bb7fac51b5a81ca45fca82873f8fd63406ae639`。私人记录 SHA-256 `ae31bb9f85a56f0e89220f13cf6125d5c388d99ba7f193955b91a2ac7902bb2d`，定向核验证据 SHA-256 `ade0ce8e86ecc692f9a45838231b333ba1c314c73ee919ed05077d5742a3a819`。
+- 已标注的概述块：`chapter-2-b0009`。

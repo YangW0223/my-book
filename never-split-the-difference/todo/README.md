@@ -11,7 +11,7 @@
 | 2 | 献词 | [dedication](dedication.md) | 待独立审校（私人草稿） | da3edcde |
 | 3 | 目录与电子书导航 | [table-of-contents](table-of-contents.md) | 待独立审校（私人草稿） | 212958b8 |
 | 4 | 谈判的新规则 | [chapter-1](chapter-1.md) | 普通块已自检，1处带提示概述 | 见 Git 历史 |
-| 5 | 镜像回应 | [chapter-2](chapter-2.md) | 部分草稿（普通块已自检；G1未通过） | 自检 8dd3cdde |
+| 5 | 镜像回应 | [chapter-2](chapter-2.md) | 普通块已自检，1处带提示概述 | 见 Git 历史 |
 | 6 | 不必感同身受，识别并说出情绪 | [chapter-3](chapter-3.md) | 完整初稿（三遍译者自检完成，待独审） | 初稿 d551a759；自检提交待回读 |
 | 7 | 警惕“是”，掌握“不” | [chapter-4](chapter-4.md) | 完整初稿（三遍译者自检完成，待独审） | 初稿 3cebf2ee；自检见 Git 历史 |
 | 8 | 让对方说出改变谈判的两个词 | [chapter-5](chapter-5.md) | 部分草稿（普通块已自检；G1未通过） | 初稿 4724a8eb；自检见 Git 历史 |

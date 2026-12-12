@@ -12,7 +12,7 @@
 | 2 | `dedication` | 献词 | `text/part0001.html` | 21 | 待独立审校 |
 | 3 | `table-of-contents` | 目录与电子书导航 | `text/part0002_split_000.html`、`text/part0002_split_001.html` | 438 | 未开始 |
 | 4 | `chapter-1` | 谈判的新规则 | `text/part0003.html` | 6487 | 普通块已自检，1处带提示概述 |
-| 5 | `chapter-2` | 镜像回应 | `text/part0004.html` | 8352 | 未开始 |
+| 5 | `chapter-2` | 镜像回应 | `text/part0004.html` | 8352 | 普通块已自检，1处带提示概述 |
 | 6 | `chapter-3` | 不必感同身受，识别并说出情绪 | `text/part0005.html` | 7656 | 未开始 |
 | 7 | `chapter-4` | 警惕“是”，掌握“不” | `text/part0006.html` | 6484 | 未开始 |
 | 8 | `chapter-5` | 让对方说出改变谈判的两个词 | `text/part0007.html` | 4879 | 未开始 |
@@ -280,3 +280,5 @@ G0：核对实际源件、结构、每章源块与尾注归属；先完成书前
 - 2026-12-12 第10章逐块回对来源，257/266个正文块、4条尾注完成三遍译者自检，补齐28个原概述块，修订119个正文块。9个来源块保留概述，整章G1及G2未放行。第6–10章已逐章复核。书后资料仍待译者自检。
 
 - 2026-12-12 chapter-1，普通块已自检，1处带提示概述。定向复核记录见 [`chapter-1`](proofreading/chapter-1.md)。
+
+- 2026-12-12 chapter-2，普通块已自检，1处带提示概述。定向复核记录见 [`chapter-2`](proofreading/chapter-2.md)。
