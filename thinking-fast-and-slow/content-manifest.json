@@ -38,14 +38,14 @@
     "trackedUnits": 55,
     "draftCount": 55,
     "independentReviewedCount": 55,
-    "publishedCount": 0,
+    "publishedCount": 55,
     "spineCoverage": 70,
     "reviewedTranslationCount": 55,
     "translatedBlocks": 4144,
     "reusedNotes": 402,
     "uniqueBlocks": 3742,
     "builtCount": 55,
-    "publishedChapterCount": 0
+    "publishedChapterCount": 38
   },
   "entries": [
     {
@@ -68,7 +68,7 @@
         "版权声明与献词",
         "后置版权页"
       ],
-      "status": "built",
+      "status": "published",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "approved",
       "sourceBlockCount": 11,
@@ -128,7 +128,7 @@
         "短目录与跳转关系",
         "完整目录与 NCX、nav.xhtml、spine 交叉核对"
       ],
-      "status": "built",
+      "status": "published",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "approved",
       "nonSpineResources": [
@@ -190,7 +190,7 @@
         "Where We Are Now",
         "What Comes Next"
       ],
-      "status": "built",
+      "status": "published",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "approved",
       "endnotes": {
@@ -250,7 +250,7 @@
       "sections": [
         "部标题与下属章节顺序"
       ],
-      "status": "built",
+      "status": "published",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "approved",
       "part": 1,
@@ -316,7 +316,7 @@
         "Useful Fictions",
         "Speaking of System 1 and System 2"
       ],
-      "status": "built",
+      "status": "published",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "approved",
       "number": 1,
@@ -381,7 +381,7 @@
         "Mental Effort",
         "Speaking of Attention and Effort"
       ],
-      "status": "built",
+      "status": "published",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "approved",
       "number": 2,
@@ -448,7 +448,7 @@
         "Intelligence, Control, Rationality",
         "Speaking of Control"
       ],
-      "status": "built",
+      "status": "published",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "approved",
       "number": 3,
@@ -514,7 +514,7 @@
         "Primes That Guide Us",
         "Speaking of Priming"
       ],
-      "status": "built",
+      "status": "published",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "approved",
       "number": 4,
@@ -585,7 +585,7 @@
         "Ease, Mood, and Intuition",
         "Speaking of Cognitive Ease"
       ],
-      "status": "built",
+      "status": "published",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "approved",
       "number": 5,
@@ -653,7 +653,7 @@
         "Seeing Causes and Intentions",
         "Speaking of Norms and Causes"
       ],
-      "status": "built",
+      "status": "published",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "approved",
       "number": 6,
@@ -721,7 +721,7 @@
         "What You See Is All There Is (WYSIATI)",
         "Speaking of Jumping to Conclusions"
       ],
-      "status": "built",
+      "status": "published",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "approved",
       "number": 7,
@@ -789,7 +789,7 @@
         "The Mental Shotgun",
         "Speaking of Judgment"
       ],
-      "status": "built",
+      "status": "published",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "approved",
       "number": 8,
@@ -862,7 +862,7 @@
         "The Affect Heuristic",
         "Speaking of Substitution and Heuristics"
       ],
-      "status": "built",
+      "status": "published",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "approved",
       "number": 9,
@@ -932,7 +932,7 @@
       "sections": [
         "部标题与下属章节顺序"
       ],
-      "status": "built",
+      "status": "published",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "approved",
       "part": 2,
@@ -996,7 +996,7 @@
         "Cause and Chance",
         "Speaking of the Law of Small Numbers"
       ],
-      "status": "built",
+      "status": "published",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "approved",
       "number": 10,
@@ -1065,7 +1065,7 @@
         "Anchoring and the Two Systems",
         "Speaking of Anchors"
       ],
-      "status": "built",
+      "status": "published",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "approved",
       "number": 11,
@@ -1130,7 +1130,7 @@
         "The Psychology of Availability",
         "Speaking of Availability"
       ],
-      "status": "built",
+      "status": "published",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "approved",
       "number": 12,
@@ -1196,7 +1196,7 @@
         "The Public and the Experts",
         "Speaking of Availability Cascades"
       ],
-      "status": "built",
+      "status": "published",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "approved",
       "number": 13,
@@ -1263,7 +1263,7 @@
         "How to Discipline Intuition",
         "Speaking of Representativeness"
       ],
-      "status": "built",
+      "status": "published",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "approved",
       "number": 14,
@@ -1328,7 +1328,7 @@
         "Less Is More, Sometimes Even In Joint Evaluation",
         "Speaking of Less is More"
       ],
-      "status": "built",
+      "status": "published",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "approved",
       "number": 15,
@@ -1395,7 +1395,7 @@
         "Can Psychology be Taught?",
         "Speaking of Causes and Statistics"
       ],
-      "status": "built",
+      "status": "published",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "approved",
       "number": 16,
@@ -1461,7 +1461,7 @@
         "Understanding Regression",
         "Speaking of Regression to Mediocrity"
       ],
-      "status": "built",
+      "status": "published",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "approved",
       "number": 17,
@@ -1529,7 +1529,7 @@
         "A Two-Systems View of Regression",
         "Speaking of Intuitive Predictions"
       ],
-      "status": "built",
+      "status": "published",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "approved",
       "number": 18,
@@ -1593,7 +1593,7 @@
       "sections": [
         "部标题与下属章节顺序"
       ],
-      "status": "built",
+      "status": "published",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "approved",
       "part": 3,
@@ -1656,7 +1656,7 @@
         "Recipes for Success",
         "Speaking of Hindsight"
       ],
-      "status": "built",
+      "status": "published",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "approved",
       "number": 19,
@@ -1725,7 +1725,7 @@
         "It is Not the Experts’ Fault—The World is Difficult",
         "Speaking of Illusory Skill"
       ],
-      "status": "built",
+      "status": "published",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "approved",
       "number": 20,
@@ -1792,7 +1792,7 @@
         "Do It Yourself",
         "Speaking of Judges vs. Formulas"
       ],
-      "status": "built",
+      "status": "published",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "approved",
       "number": 21,
@@ -1862,7 +1862,7 @@
         "Evaluating Validity",
         "Speaking of Expert Intuition"
       ],
-      "status": "built",
+      "status": "published",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "approved",
       "number": 22,
@@ -1931,7 +1931,7 @@
         "Failing a Test",
         "Speaking of the Outside View"
       ],
-      "status": "built",
+      "status": "published",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "approved",
       "number": 23,
@@ -2000,7 +2000,7 @@
         "The Premortem: A Partial Remedy",
         "Speaking of Optimism"
       ],
-      "status": "built",
+      "status": "published",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "approved",
       "number": 24,
@@ -2064,7 +2064,7 @@
       "sections": [
         "部标题与下属章节顺序"
       ],
-      "status": "built",
+      "status": "published",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "approved",
       "part": 4,
@@ -2126,7 +2126,7 @@
         "Bernoulli’s Error",
         "Speaking of Bernoulli’s Errors"
       ],
-      "status": "built",
+      "status": "published",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "approved",
       "number": 25,
@@ -2192,7 +2192,7 @@
         "Blind Spots of Prospect Theory",
         "Speaking of Prospect Theory"
       ],
-      "status": "built",
+      "status": "published",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "approved",
       "number": 26,
@@ -2258,7 +2258,7 @@
         "Thinking Like a Trader",
         "Speaking of the Endowment Effect"
       ],
-      "status": "built",
+      "status": "published",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "approved",
       "number": 27,
@@ -2326,7 +2326,7 @@
         "Loss Aversion in the Law",
         "Speaking of Losses"
       ],
-      "status": "built",
+      "status": "published",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "approved",
       "number": 28,
@@ -2395,7 +2395,7 @@
         "Gambling in the Shadow of the Law",
         "Speaking of the Fourfold Pattern"
       ],
-      "status": "built",
+      "status": "published",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "approved",
       "number": 29,
@@ -2463,7 +2463,7 @@
         "Decisions from Global Impressions",
         "Speaking of Rare Events"
       ],
-      "status": "built",
+      "status": "published",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "approved",
       "number": 30,
@@ -2530,7 +2530,7 @@
         "Risk Policies",
         "Speaking of Risk Policies"
       ],
-      "status": "built",
+      "status": "published",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "approved",
       "number": 31,
@@ -2597,7 +2597,7 @@
         "Responsibility",
         "Speaking of Keeping Score"
       ],
-      "status": "built",
+      "status": "published",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "approved",
       "number": 32,
@@ -2664,7 +2664,7 @@
         "Unjust Reversals",
         "Speaking of Reversals"
       ],
-      "status": "built",
+      "status": "published",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "approved",
       "number": 33,
@@ -2731,7 +2731,7 @@
         "Good Frames",
         "Speaking of Frames and Reality"
       ],
-      "status": "built",
+      "status": "published",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "approved",
       "number": 34,
@@ -2795,7 +2795,7 @@
       "sections": [
         "部标题与下属章节顺序"
       ],
-      "status": "built",
+      "status": "published",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "approved",
       "part": 5,
@@ -2860,7 +2860,7 @@
         "Biology vs. Rationality",
         "Speaking of Two Selves"
       ],
-      "status": "built",
+      "status": "published",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "approved",
       "number": 35,
@@ -2925,7 +2925,7 @@
         "Amnesic Vacations",
         "Speaking of Life as a Story"
       ],
-      "status": "built",
+      "status": "published",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "approved",
       "number": 36,
@@ -2990,7 +2990,7 @@
         "Experienced Well-Being",
         "Speaking of Experienced Well-Being"
       ],
-      "status": "built",
+      "status": "published",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "approved",
       "number": 37,
@@ -3056,7 +3056,7 @@
         "Time and Time Again",
         "Speaking of Thinking About Life"
       ],
-      "status": "built",
+      "status": "published",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "approved",
       "number": 38,
@@ -3122,7 +3122,7 @@
         "Econs and Humans",
         "Two Systems"
       ],
-      "status": "built",
+      "status": "published",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "approved",
       "endnotes": {
@@ -3189,7 +3189,7 @@
         "Summary",
         "Notes"
       ],
-      "status": "built",
+      "status": "published",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "approved",
       "authors": [
@@ -3260,7 +3260,7 @@
         "Concluding Remarks",
         "References"
       ],
-      "status": "built",
+      "status": "published",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "approved",
       "authors": [
@@ -3323,7 +3323,7 @@
       "sections": [
         "致谢全文"
       ],
-      "status": "built",
+      "status": "published",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "approved",
       "sourceBlockCount": 2,
@@ -3420,7 +3420,7 @@
         "38: Thinking About Life",
         "Conclusions"
       ],
-      "status": "built",
+      "status": "published",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "approved",
       "handling": "按实际引文短语或链接定位到导言、38 章与结语；全书核对仅一次，不重复译作新注；保存作者、文献、年份和链接；未确认归属另列",
@@ -3477,7 +3477,7 @@
       "sections": [
         "索引条目、层级、原书页码与交叉引用"
       ],
-      "status": "built",
+      "status": "published",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "approved",
       "sourceBlockCount": 779,
@@ -3533,7 +3533,7 @@
       "sections": [
         "作者简介及图片来源"
       ],
-      "status": "built",
+      "status": "published",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "approved",
       "sourceBlockCount": 3,
@@ -3589,7 +3589,7 @@
       "sections": [
         "书目与介绍、链接"
       ],
-      "status": "built",
+      "status": "published",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "approved",
       "sourceBlockCount": 7,
@@ -3645,7 +3645,7 @@
       "sections": [
         "实际收录文案与原链接；不补写外部内容"
       ],
-      "status": "built",
+      "status": "published",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "approved",
       "sourceBlockCount": 9,
@@ -3695,10 +3695,11 @@
     "images": "28 distinct original images in 29 locations, including cover. Inline mathematical symbols and arrows are typeset.",
     "url": "https://yangw0223.github.io/my-book/thinking-fast-and-slow/",
     "offlineVersion": "bcd97003707f84ad4a46",
-    "status": "built",
+    "status": "published",
     "reviewCommit": "53c333f2e137ee9c297241e324af01f27655c2a7",
     "readingDataSha256": "84d3a2f3dead177c80faf2bd96df9d46dce7d160a4ebc29954bc67ef096bb1b6",
     "mergeCommit": "355018cfcc1b375e1b6ffe136eec503358b33b93",
-    "imageMap": "assets/image-map.json"
+    "imageMap": "assets/image-map.json",
+    "commit": "d0cd988257db8e02ef9d005b6aa86d626ee422e3"
   }
 }

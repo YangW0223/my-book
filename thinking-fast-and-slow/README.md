@@ -2,7 +2,7 @@
 
 作者 Daniel Kahneman（丹尼尔·卡尼曼）。英文原件采用本次上传的 EPUB，详见 [原文归档](./original/README.md)。
  
-**正文 38 章、全书 55 项均通过独立审校，中文阅读版已构建，待部署验证。** [修订与复核总表](./proofreading/99-final-review.md)记录了各篇结论。
+**正文 38 章、全书 55 项均通过独立审校，中文阅读版已发布。** [修订与复核总表](./proofreading/99-final-review.md)记录了各篇结论。
 
 - [本书规则](./AGENTS.md)
 - [详细翻译计划](./translation-plan.md)
