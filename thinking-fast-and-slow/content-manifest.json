@@ -36,7 +36,7 @@
     "chapterCount": 38,
     "partCount": 5,
     "trackedUnits": 55,
-    "draftCount": 21,
+    "draftCount": 22,
     "independentReviewedCount": 0,
     "publishedCount": 0,
     "spineCoverage": 70
@@ -1113,7 +1113,7 @@
         "Understanding Regression",
         "Speaking of Regression to Mediocrity"
       ],
-      "status": "not_started",
+      "status": "draft",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "number": 17,
@@ -1123,7 +1123,29 @@
         "file": "OEBPS/9781429969352_not01.xhtml",
         "group": "17: Regression to the Mean"
       },
-      "footnotes": []
+      "footnotes": [],
+      "sourceBlockCount": 70,
+      "translatedBlockCount": 70,
+      "coverage": {
+        "expected": 70,
+        "translated": 70,
+        "missing": 0,
+        "duplicate": 0,
+        "withoutSource": 0
+      },
+      "sourceArchive": {
+        "location": "/my-book/thinking-fast-and-slow/sources/chapter-17.json",
+        "sha256": "0f3afdc93c2253f378bdacd22698c0c55c55acd99ad0918d8a6dc9729b67b8a7",
+        "sizeBytes": 78645
+      },
+      "draftArchive": {
+        "location": "/my-book/thinking-fast-and-slow/drafts/chapter-17.json",
+        "sha256": "0ed2404bffe4776723cdbb81b7b561b8dc4924a73ef546513a0abbebcbbc7782",
+        "sizeBytes": 28646
+      },
+      "storage": "private_library",
+      "sourceAuditNotes": "正文63块（含销售预测表和装饰分隔线）、集中尾注7块。已目视核对分隔线，无文字；原书表内各店销售额合计81百万美元与原合计61百万美元不符，原样保留并登记待核；原文体重与身高措辞、尾注v (1–r²)等疑点保留。区分均值回归与因果解释，保留高尔夫杆数、相关系数、标准分数及对照组，不将原作者构造的能量饮料例子当作医学建议。内部链接及来源ID检查通过；三遍自检与独立审校未开始。",
+      "proofreadingPath": "proofreading/chapter-17.md"
     },
     {
       "id": "chapter-18",
