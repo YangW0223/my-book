@@ -17,7 +17,7 @@
 | 3 | introduction | 导言 | 9781429969352_dm01.xhtml | 5286 | [introduction](./todo/introduction.md) | 私人草稿已保存，待自检 |
 | 4 | part_divider | 第1部分 · 两个系统 | 9781429969352_pt01.xhtml | 4 | [part-1](./todo/part-1.md) | 私人草稿已保存，待自检 |
 | 5 | chapter | 第 1 章 · 故事的主角 | 9781429969352_ch01.xhtml | 4201 | [chapter-1](./todo/chapter-1.md) | 私人草稿已保存，待自检 |
-| 6 | chapter | 第 2 章 · 注意力与努力 | 9781429969352_ch02.xhtml | 3271 | [chapter-2](./todo/chapter-2.md) | 未开始 |
+| 6 | chapter | 第 2 章 · 注意力与努力 | 9781429969352_ch02.xhtml | 3271 | [chapter-2](./todo/chapter-2.md) | 私人草稿已保存，待自检 |
 | 7 | chapter | 第 3 章 · 懒惰的控制者 | 9781429969352_ch03.xhtml | 4409 | [chapter-3](./todo/chapter-3.md) | 未开始 |
 | 8 | chapter | 第 4 章 · 联想机器 | 9781429969352_ch04.xhtml | 3636 | [chapter-4](./todo/chapter-4.md) | 未开始 |
 | 9 | chapter | 第 5 章 · 认知轻松感 | 9781429969352_ch05.xhtml、footnote1.xhtml | 4468 | [chapter-5](./todo/chapter-5.md) | 未开始 |
@@ -86,7 +86,7 @@
 
 ## 5. 开工与恢复
 
-按根 AGENTS.md → 根 TRANSLATION_PLAN.md → 根 TRANSLATION_STANDARDS.md → 本书 AGENTS.md → 本计划 → todo/README.md → 当前任务 → 实际 EPUB 与远端分支。先从 front-matter、table-of-contents、introduction 开始，按原书次序推进；每次实际完成并核验后才勾选。当前正文 **0/38**，私人原件归档已完成；已开始逐篇翻译，实际状态见下表和 TODO。
+按根 AGENTS.md → 根 TRANSLATION_PLAN.md → 根 TRANSLATION_STANDARDS.md → 本书 AGENTS.md → 本计划 → todo/README.md → 当前任务 → 实际 EPUB 与远端分支。先从 front-matter、table-of-contents、introduction 开始，按原书次序推进；每次实际完成并核验后才勾选。当前正式发布正文 **0/38**，私人原件归档已完成；已开始逐篇翻译，实际状态见下表和 TODO。
 
 ## 覆盖核验与收尾
 
@@ -103,3 +103,5 @@
 - 2026-12-12：part-1 初稿 2 块已存私人工作区（无独立审校）；源稿 SHA 与路径详见 content-manifest.json。
 
 - 2026-12-12：chapter-1 初稿 85 块已存私人工作区（无独立审校）；源稿 SHA 与路径详见 content-manifest.json。
+
+- 2026-12-12：chapter-2 初稿 48 块已存私人工作区（无独立审校）；源稿 SHA 与路径详见 content-manifest.json。

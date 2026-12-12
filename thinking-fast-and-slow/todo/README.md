@@ -1,6 +1,6 @@
 # 《思考，快与慢》· TODO 总索引
 
-**正文草稿 1/38；草稿 5；独立审校 0；正式发布 0。** 共 55 个跟踪单元（包含 5 部标题与书前/书后资料）。[详细计划](../translation-plan.md) · [书内规则](../AGENTS.md) · [统一审校准则](../../TRANSLATION_STANDARDS.md)
+**正文草稿 2/38；草稿 6；独立审校 0；正式发布 0。** 共 55 个跟踪单元（包含 5 部标题与书前/书后资料）。[详细计划](../translation-plan.md) · [书内规则](../AGENTS.md) · [统一审校准则](../../TRANSLATION_STANDARDS.md)
 
 ## M0 准备
 - [x] 读取本次 EPUB、核对元数据、大小、SHA-256 与 ZIP 完整性。
@@ -19,7 +19,7 @@
 | 3 | introduction | 导言 | 9781429969352_dm01.xhtml | 5286 | [introduction](./introduction.md) | 私人草稿已保存，待自检 |
 | 4 | part_divider | 第1部分 · 两个系统 | 9781429969352_pt01.xhtml | 4 | [part-1](./part-1.md) | 私人草稿已保存，待自检 |
 | 5 | chapter | 第 1 章 · 故事的主角 | 9781429969352_ch01.xhtml | 4201 | [chapter-1](./chapter-1.md) | 私人草稿已保存，待自检 |
-| 6 | chapter | 第 2 章 · 注意力与努力 | 9781429969352_ch02.xhtml | 3271 | [chapter-2](./chapter-2.md) | 未开始 |
+| 6 | chapter | 第 2 章 · 注意力与努力 | 9781429969352_ch02.xhtml | 3271 | [chapter-2](./chapter-2.md) | 私人草稿已保存，待自检 |
 | 7 | chapter | 第 3 章 · 懒惰的控制者 | 9781429969352_ch03.xhtml | 4409 | [chapter-3](./chapter-3.md) | 未开始 |
 | 8 | chapter | 第 4 章 · 联想机器 | 9781429969352_ch04.xhtml | 3636 | [chapter-4](./chapter-4.md) | 未开始 |
 | 9 | chapter | 第 5 章 · 认知轻松感 | 9781429969352_ch05.xhtml、footnote1.xhtml | 4468 | [chapter-5](./chapter-5.md) | 未开始 |
@@ -71,7 +71,7 @@
 | 55 | publisher_material | 出版方通讯订阅信息 | newsletter.xhtml | 47 | [newsletter](./newsletter.md) | 未开始 |
 
 ## 下一任务
-[chapter-2](./chapter-2.md)。恢复时重新打开实际 EPUB 核对 SHA；私人草稿尚未经过三遍自检或独立审校。
+[chapter-3](./chapter-3.md)。恢复时重新打开实际 EPUB 核对 SHA；私人草稿尚未经过三遍自检或独立审校。
 
 ## 实际完成记录
 - 2026-12-12：原件归档成功，建立来源元数据、结构映射与初始化 TODO；初始化时无译文或审校证据。
@@ -89,3 +89,5 @@
 - 2026-12-12：part-1 私人初稿 2 块，已与来源 ID 对齐并保存；未进行三遍自检或独立审校。
 
 - 2026-12-12：chapter-1 私人初稿 85 块，已与来源 ID 对齐并保存；未进行三遍自检或独立审校。
+
+- 2026-12-12：第2章私人初稿 48 块（正文32、尾注16），已与来源 ID 对齐并保存；未进行三遍自检或独立审校。
