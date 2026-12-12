@@ -1,29 +1,29 @@
 {
   "schema": 1,
-  "version": "f03b5008744bd7df1396",
+  "version": "66b80c3ddc6855c06635",
   "shell": [
     {
       "path": "index.html",
-      "bytes": 2333649,
-      "sha256": "355d40df5d049728479de225d1d686c9dc7e09540d55fcccf6c0b6c203e95038",
+      "bytes": 3299509,
+      "sha256": "f9fdabe9023c9406257bd6ca3fbfa6c9d85d04ebf3f9bcb963b58d2d8c4557e3",
       "type": "html"
     },
     {
       "path": "learn.html",
-      "bytes": 1748344,
-      "sha256": "e9bac98fd3ec2bb0d79f0e5688aa570c627303d94379a3b4b8b1e30e138a09d1",
+      "bytes": 2714204,
+      "sha256": "409b11d03f8fa1c32d555a35b587495b1840a41627c3c14f0b55e4e9673a6727",
       "type": "html"
     },
     {
       "path": "notes.html",
-      "bytes": 1748325,
-      "sha256": "fa55844ef122a6143a403319216c33a5b23c6d5b072811e035620fa07e8bfa70",
+      "bytes": 2714185,
+      "sha256": "282c088fce351832c36676907caff0217d61f744006dd5192e46a772f0674487",
       "type": "html"
     },
     {
       "path": "offline.html",
-      "bytes": 1659223,
-      "sha256": "01c91050c711c4cca7a3cf496ef63d21560aeb4d69d3c980af1eaf168a8c86c0",
+      "bytes": 2626084,
+      "sha256": "73d787ecb42b2405e8bf1fa9cfaf9b17280b327c1155e2c6cd556a119d7a361c",
       "type": "html"
     },
     {
@@ -700,9 +700,9 @@
       "id": "asking-the-right-questions",
       "title": "学会提问（第 12 版）",
       "directory": "asking-the-right-questions",
-      "version": "0adaa05b34d86e99a690",
+      "version": "bc2ca40670e91eab3a25",
       "pageCount": 24,
-      "bytes": 6272385,
+      "bytes": 7077343,
       "files": [
         {
           "path": "asking-the-right-questions/assets/reading.css",
@@ -808,8 +808,8 @@
         },
         {
           "path": "asking-the-right-questions/index.html",
-          "bytes": 80288,
-          "sha256": "18defa083bde61d5869e6d9a45fe713db0d0ed1e8d08d71ebc1c7bfde1bb7b8a",
+          "bytes": 885246,
+          "sha256": "30d962d61593deae036d792fc81ec57b81b7e5ffacba39b0beb03009aa60f7ba",
           "type": "html"
         },
         {
@@ -1744,9 +1744,9 @@
       "id": "never-split-the-difference",
       "title": "掌控谈话",
       "directory": "never-split-the-difference",
-      "version": "43c2afc2221137f1ea49",
+      "version": "5e4db8a41e4b535b14f9",
       "pageCount": 29,
-      "bytes": 3977921,
+      "bytes": 4139512,
       "files": [
         {
           "path": "never-split-the-difference/about-the-authors.html",
@@ -1882,8 +1882,8 @@
         },
         {
           "path": "never-split-the-difference/index.html",
-          "bytes": 85792,
-          "sha256": "7175ff2dcc0c411cc708fc43b124d4fafc3e9fc2347f868b7b6cb00906b1843a",
+          "bytes": 247383,
+          "sha256": "95d86768dcfb23cbe0937e0ec5d84a1de89429e80301de7cabe2e51c54d99e80",
           "type": "html"
         },
         {
