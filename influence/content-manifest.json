@@ -237,8 +237,8 @@
       "noteReferences": 0,
       "plannedUnits": "逐条核对 NCX、nav、spine 及正文标题；保留原书顺序",
       "status": "draft",
-      "sourceAuditStatus": "source_blocks_registered_and_coverage_checked",
-      "translatorSelfReviewStatus": "not_started",
+      "sourceAuditStatus": "source_rechecked_g1_complete",
+      "translatorSelfReviewStatus": "completed_pending_independent_review",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/table-of-contents.json",
       "draftPath": "drafts/table-of-contents.json",
@@ -250,7 +250,7 @@
       "draftArchive": {
         "status": "uploaded_private_library",
         "location": "/my-book/influence/drafts/table-of-contents.json",
-        "sha256": "ed6c523ac0d3a3ebb43b904e4edc9445db565e5e5b294fe97b8ff135b9e48ae7"
+        "sha256": "8a4f06bd6ed6b3be6057aa93f755347a2baa9a8c2b9860f104b2ea89e5a7cb6e"
       },
       "sourceArchive": {
         "location": "/my-book/influence/sources/table-of-contents.json",
@@ -258,7 +258,8 @@
       },
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/table-of-contents.md",
-        "status": "coverage_record_only"
+        "status": "translator_self_review_completed",
+        "sha256": "965a4045357f5afce9eea2961d8f89fad6ddf8dfc2da8753d4c491c5a017709e"
       },
       "coverage": {
         "expected": 23,
@@ -266,7 +267,26 @@
         "missing": 0,
         "duplicate": 0,
         "unmapped": 0
-      }
+      },
+      "initialReview": {
+        "date": "2026-12-12",
+        "reviewedBlocks": 23,
+        "passes": [
+          "source_comparison",
+          "chinese_readthrough",
+          "final_source_recheck"
+        ],
+        "correctedBlocks": 1,
+        "previousDraftSha256": "ed6c523ac0d3a3ebb43b904e4edc9445db565e5e5b294fe97b8ff135b9e48ae7",
+        "previousDraftArchive": "/my-book/influence/review-history/2026-12-12-initial/table-of-contents.json",
+        "readbackSha256": "8a4f06bd6ed6b3be6057aa93f755347a2baa9a8c2b9860f104b2ea89e5a7cb6e",
+        "independentReviewStatus": "not_started",
+        "g1": "complete",
+        "publicRelease": "blocked_permission_unverified"
+      },
+      "pendingCrossUnitChecks": [
+        "各章副标题工作译法在对应章审校和正式目录验收时统一，不提前标记正式一致性验收通过。"
+      ]
     },
     {
       "id": "preface",
@@ -1518,7 +1538,7 @@
     "publishedChapterCount": 0,
     "status": "preparing",
     "partialDraftCount": 8,
-    "translatorSelfReviewCompletedCount": 3,
-    "currentTask": "table-of-contents"
+    "translatorSelfReviewCompletedCount": 4,
+    "currentTask": "preface"
   }
 }
