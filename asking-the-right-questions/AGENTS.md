@@ -1,34 +1,30 @@
-# 《学会提问》（第 8 版）翻译与审校规则
+# 《学会提问》（第 12 版）翻译与审校规则
 
-本书通用翻译质量、三遍审校与验收遵循 [翻译与审校准则](../TRANSLATION_STANDARDS.md)；内容映射、网页生成和提交同时遵循 [仓库根 AGENTS.md](../AGENTS.md)；本文件仅补充本书约束。
+本书遵循根 [AGENTS.md](../AGENTS.md)、[TRANSLATION_PLAN.md](../TRANSLATION_PLAN.md)、[TRANSLATION_STANDARDS.md](../TRANSLATION_STANDARDS.md)；开始工作前必须阅读本书 [详细计划](./translation-plan.md)、[逐篇 TODO](./todo/README.md) 和相应篇章任务，不得假设旧版任务已完成。
 
-正式翻译前先读 [全书翻译计划](./translation-plan.md)、[TODO 总索引](./todo/README.md) 及当篇 TODO；完成并核验一项后立即勾选。**初稿及译者自检稿一律存 `drafts/`；必须经其他审校者／独立代理全篇对照原文、整改复核并明确通过，才能晋级 `translations/` 或制作正式章节 HTML。**
+## 唯一有效版本
 
-## 版本与边界
+- **Twelfth Edition，Pearson 2018**；作者 M. Neil Browne、Stuart M. Keeley；书籍固定 ID：`asking-the-right-questions`。
+- PDF 191 物理页，8,218,457 字节；SHA-256：`0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544`。
+- 原件私人归档：`/my-book/asking-the-right-questions/original/Asking-the-Right-Questions-12th-Edition-English.pdf`。**GitHub 没有这份 PDF 的二进制**；不得用仓库 README 替代打开实际源 PDF 的操作。
+- 第 8 版原文、序言译文和第 1–13 章旧草稿及审校记录，**全部作废**；不得以旧版源块或旧版 TODO 完成状态完成新任务。
+- 新版从 Preface、13 章正文、前置 Contents 与后置 Index 组成；不存在旧版第 14 章。**Final Words 在第 13 章内部**；不要建独立结语。
+- 任何涉及目录、段落、练习或图片的内容以 PDF 可视页面为准；英文抽取可能存在断词、排序或漏掉图中文字的问题。遇到确有缺损时说明具体页码，不作推测性补写。
 
-- 唯一 `bookId`：`asking-the-right-questions`；英文书名 *Asking the Right Questions: A Guide to Critical Thinking*；作者 M. Neil Browne、Stuart M. Keeley；来源为用户上传的第 **8** 版 PDF。
-- `content-manifest.json` 登记原件 SHA-256、PDF 物理页码及 14 章边界。检查源文件摘要一致后才能使用既有映射；不能混入新版或其他版的章题、案例、练习。
-- 当前英文 PDF 存在排版／提取瑕疵，可能将单词拆开、把图像上的文字漏掉，或打断跨页段落。遇到疑点以 PDF 可视页面为准；若页面自身有错字或缺损，明确记录，不能根据常识默默改写。
-- 目录实际包含：序言（PDF 1–3 页）、第 1–14 章（4–118 页）、独立结语 Final Word（119 页）、后置的文件目录（120–124 页）；125 页为空白。PDF 页号与原书页码是不同定位体系。
+## 必保留的学术结构
 
-## 内容完整性
+- 严格区分争议问题（issue）、结论（conclusion）、理由（reasons）、证据（evidence）、隐含假设（assumptions）、谬误（fallacies）；不得把作者用于举反例的错误推理当成事实主张。
+- 将 **Learning Objectives、Critical Question、Attention、论证框图、统计图、表格、Practice Exercises、Sample Responses、Final Words** 等按原书实际位置保留；每篇可能具有不同数量，不能由模板伪造。
+- 保留否定/范围/概率/程度限定，特别注意 some、most、all、may、might、must、should、not necessarily；相关性不可译成因果关系。
+- 统计数字、样本数、原书引用、历史事件与署名严格按源文逐字核查；若需要当代核验，标为译者额外注释，不能替换原作者的历史陈述。
+- 第 12 版第 5 章将价值观假设与描述性假设合并；第 6 章出现叙事谬误与计划谬误，第 8 章包括研究测量，第 10 章包括测量误差，第 12 章有 Grey Thinking，第 13 章讨论多种思维障碍。首次出现的术语写入 [术语表](./glossary.md)。
 
-- 正文原则上一原章对应一篇完整 HTML，文件名为 `chapter-1.html` 至 `chapter-14.html`；序言 `preface.html` 单列。译名以逐章对照审校后的结果为准。
-- 保留每节的 **Critical Question**、**Attention** 提示、论证结构、例题与 **Practice Exercises**、**Sample Responses**、章末 **Critical Question Summary**；这些是内容而不是可删的排版装饰。
-- 对框图、逻辑箭头、表格和嵌图逐页检查，保留其前提／理由／结论之间的方向及数值关系；遇到图中的英文，译出图中文字并保留准确结构，必要时制作可核对的中文图。
-- 引文、举例和作者评析严格分开，不能将原书虚构论证、假设例题或反方观点写成作者实际认定的事实。原书中的历史统计和时事示例按原文表述，不自动更新为当代数据。
-- `sources/` 记录英文来源块；`drafts/` 保存未独立审校通过的初稿与自检稿；`translations/` 只保存**独立审校通过的正式结构化译文**。晋级检查块 ID、审校记录与真实 SHA-256。
+## 提交与发布
 
-## 用词与论证审校
+1. 对照当前 PDF SHA、页码、图文和目录创建 `sources/<id>.json`；章节按自然小节分组翻译到 `drafts/<id>.json`，逐项更新本篇 TODO。
+2. 译者三遍自检与**另一审校者独立逐块对照**两者都要完成，记录实际源文/译文 SHA-256 与修订闭环；未通过，`translations/` 和正式章节 HTML 必须为空。
+3. 完成 G2 后再生成整章正式 HTML；译文与图表不得拆开，所有章节锚点和目录来源需一致。
+4. 一篇一提交，远端验证前不得把 G5 勾选为完成。没有正式已发布章节前，书架状态保持 `preparing`。
+5. 完整 PDF 只存私人归档；公开仓库里只放许可范围内的内容，不得未经权限核验公开传播整本英文原书。
 
-- 以 `glossary.md` 为术语初稿，优先统一 issue／conclusion／reason、value assumption／descriptive assumption、evidence／fallacy、correlation／causation 等核心概念。辨析术语定义，不为了表面一致把不同概念合并。
-- 保留 **some／most／all**、**may／can／must／should**、否定、例外条件与概率判断；区分“论据支持结论”和“论据证明结论”、描述事实与规范性主张。
-- 反问、引导性提问、论证故意设下的陷阱、作者给出的示例答案须分别把握其功能。尤其不要把“批判性思维”误写成专门与人争辩或否定他人的技巧。
-- 处理术语如 `rival causes`、`false dilemma`、`begging the question`、`post hoc` 时先确认语境，再选择中文说法。英文首次出现可附原词，术语不确定时如实记入审校记录。
-
-## 每章提交流程
-
-- 先创建来源块 → 在 `drafts/` 翻译 → 译者三遍自检 → 独立审校者逐块对照英文 → 译者修订并由独审者复核 → 通过后晋级 `translations/`。在 `proofreading/<篇章ID>.md` 记录双方范围、审校者身份、问题闭环和真实 SHA-256。
-- 只有整章正文、练习、图表和末尾材料均完成检查才标为发布；未开始的篇章保留 `not_started`，不得以空 HTML、虚假目录链接或其他版本章节占位。
-- 逐章提交；确认可用内容后按仓库的 `tools/build_site.py`、`tools/check_site.py` 和相关测试流程发布。不要单独手改构建产物。
-- **现状**：序言已有三遍译者自检草稿（独立审校未进行）；第 1 章已有未审校草稿，其他章节未译。两篇均不符合发布条件；原 PDF 二进制仍未上传公开仓库。
+**当前状态：第 12 版翻译尚未开始（0/13）；旧第 8 版草稿已作废。**

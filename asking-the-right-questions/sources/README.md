@@ -1,8 +1,7 @@
-# 来源块（待建立）
+# 英文来源块 · 第 12 版
 
-本目录用于存储根据用户提供的第 8 版 PDF 逐页核对后形成的英文来源块。
+**本目录已清理第 8 版所有 `sources/*.json` 旧块，当前没有第 12 版逐章来源块。** 它们不能混入新版翻译。
 
-- 章节及 PDF 物理页码见 `../content-manifest.json`。
-- 建议采用稳定的 `chapter-N.json`、`preface.json`，每块记录 `id`、`pdfPage`、`kind`、`sourceText` 和图表引用；最终格式应与既有书籍实现及内容构建器兼容。
-- 从 PDF 直接提取的文本可能遗漏图中文字、换行或出现断词。正式翻译前必须回看对应页面。
-- 目前尚未完成任何来源块的正式验证，不把尚未生成的 JSON 登记为存在。
+新 PDF：191 页，SHA-256 `0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544`。原件保存在私人文件库 `/my-book/asking-the-right-questions/original/Asking-the-Right-Questions-12th-Edition-English.pdf`；GitHub 的 `original/` 只有版本元数据。
+
+开始翻译时，对照本版 PDF 实际可视页面创建 `sources/<篇章ID>.json`，每个块记录稳定 ID、PDF 物理页、英文原文、标题/表格/图像定位。按 `content-manifest.json` 中的第 12 版页码边界执行，严禁沿用第 8 版源块。PDF 提取的文本未必包含图中文字，必须人工核实。

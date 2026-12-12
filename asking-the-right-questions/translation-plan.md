@@ -1,104 +1,134 @@
-# 《学会提问》（第 8 版）· 全书详细翻译执行计划
+# 《学会提问》（第 12 版）· 重新制定的翻译执行计划
 
-> **项目状态：** 计划已建立，**正文第 1–13 章初稿已完成（13/14），未审校；序言已有三遍自检草稿，正待独立审校**；本书尚无已发布篇章。状态以 [todo/README.md](./todo/README.md) 与真实源文件、审校记录及提交为准，不以本段文字自动推断最新进度。
->
-> **适用规则：** 通用流程 [TRANSLATION_PLAN.md](../TRANSLATION_PLAN.md)；译文及三遍审校 [TRANSLATION_STANDARDS.md](../TRANSLATION_STANDARDS.md)；项目规则 [AGENTS.md](../AGENTS.md)；本书补充 [AGENTS.md](./AGENTS.md)。
+> 本计划于 **2026-12-12** 根据用户新上传的 **Pearson 2018 年第 12 版** PDF 重新建立，完全替代第 8 版的书内翻译计划和章节进度。此前中文草稿、英文来源块、序言审校结论均已宣告作废，**不得复制或沿用为本版译文**。被撤销的旧稿只保留在 Git 历史中供审计，详见 [版本迁移说明](./VERSION_MIGRATION.md)。
 
-## 1. 项目目标与范围
+## 1. 唯一翻译来源与版本锁定
 
-- **书籍标识（bookId）**：`asking-the-right-questions`，此 ID 一旦使用不得随中文标题调整而改变。
-- **英文书名**：*Asking the Right Questions: A Guide to Critical Thinking*，**8th Edition**；作者 M. Neil Browne / Stuart M. Keeley。
-- **中文工作名称**：《学会提问》（第 8 版）；标题和各章中文题名为本项目工作译法，须在逐章审校后定稿，不作为出版社授权译名。
-- **输入**：`Asking the Right Questions A Guide to Critical Thinking 8th Edition (M. Neil Browne, Stuart M. Keeley) (z-library.sk, 1lib.sk, z-lib.sk).pdf`；PDF，共 **125** 物理页，**1,307,990** 字节。SHA-256：`9e46a5e5ac8a493aab16c5ae1915fe058e5ce54c292f1da76712b6e178726ee4`。
-- **原文存储**：来源为用户在对话中上传的 PDF；当前公开 GitHub 仓库**只有来源信息和计划，并无 PDF 二进制**。下次进入翻译会话时，先确认文件可访问且 SHA 一致；如果不可访问，保持阻塞，不凭旧摘要翻译。
-- **原书结构**：序言第 1–3 页；14 章第 4–118 页；独立 **Final Word** 第 119 页；书后原文件目录第 120–124 页；第 125 页空白。这里的页码全部是 **PDF 物理页码**，不是原书印刷页码。
-- **产出目标**：序言 1 篇 + 正文 **14** 章 + 结语 1 篇 + 原书目录整理 1 篇，共 **17** 个有独立完成状态的内容单元。对目录的网页表达方式可在正式发布前按原书/阅读器规则合理组织，但不得丢失目录层级及信息。
-- **工作量**：下表英文单词数是 PDF 提取文本的粗略估计，可能因断词、公式、图片及排版转换偏差而失真，**只用于决定内部翻译批次，不作为完成度或质量指标**。
+- 英文书名：*Asking the Right Questions: A Guide to Critical Thinking*；作者 M. Neil Browne、Stuart M. Keeley；**Twelfth Edition，2018，Pearson**。
+- 用户提供的 PDF：**191 物理页、8,218,457 字节、SHA-256 `0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544`**。PDF 第 16 页为正文印刷第 1 页；第 12–15 页为 Preface；第 188–191 页为 Index。
+- **原件已存私人 ChatGPT Library**：`/my-book/asking-the-right-questions/original/Asking-the-Right-Questions-12th-Edition-English.pdf`。公开 GitHub 的 `original/` 仅保存书目元数据和校验说明，**完整 PDF 并未进入 Git**；没有公开传播许可前不得推送该二进制。
+- 开始任何新的 source/或 draft/ 文件前，先取得可实际打开的完整 PDF，并现场比对 SHA-256；不能凭旧版提取块、文件名或对话记忆确认来源。
+- 状态：**新版本翻译 0/13 章，序言/目录/索引均未翻译**。书架 `books.json` 为 `preparing`，不得生成占位正式章节。
 
-## 2. 章节映射、工作量与任务入口
+## 2. 第 12 版的篇章结构与顺序
 
-| 原书篇章 | 稳定 ID | 中文工作标题 | PDF 页码 | 提取词数（约） | 任务链接 | 状态 |
-| --- | --- | --- | --- | ---: | --- | --- |
-| 序言 | `preface` | 序言（工作译名） | 1–3 | ≈2,077 | [TODO](./todo/preface.md) | 草稿待独立审校 |
-| 第 1 章 | `chapter-1` | 正确提问的益处（工作译名） | 4–10 | ≈4,748 | [TODO](./todo/chapter-1.md) | 草稿完成，未审校 |
-| 第 2 章 | `chapter-2` | 争议问题与结论是什么？（工作译名） | 11–17 | ≈3,056 | [TODO](./todo/chapter-2.md) | 草稿完成，未审校 |
-| 第 3 章 | `chapter-3` | 理由是什么？（工作译名） | 18–24 | ≈3,706 | [TODO](./todo/chapter-3.md) | 草稿完成，未审校 |
-| 第 4 章 | `chapter-4` | 哪些词语或短语含义不清？（工作译名） | 25–33 | ≈5,538 | [TODO](./todo/chapter-4.md) | 草稿完成，未审校 |
-| 第 5 章 | `chapter-5` | 有哪些价值观冲突与假设？（工作译名） | 34–43 | ≈5,513 | [TODO](./todo/chapter-5.md) | 草稿完成，未审校 |
-| 第 6 章 | `chapter-6` | 有哪些描述性假设？（工作译名） | 44–50 | ≈3,805 | [TODO](./todo/chapter-6.md) | 草稿完成，未审校 |
-| 第 7 章 | `chapter-7` | 推理中是否存在谬误？（工作译名） | 51–64 | ≈6,998 | [TODO](./todo/chapter-7.md) | 草稿完成，未审校 |
-| 第 8 章 | `chapter-8` | 证据可靠吗：直觉、个人经历、个人证言与诉诸权威？（工作译名） | 65–72 | ≈4,769 | [TODO](./todo/chapter-8.md) | 草稿完成，未审校 |
-| 第 9 章 | `chapter-9` | 证据可靠吗：个人观察、研究、个案与类比？（工作译名） | 73–83 | ≈7,637 | [TODO](./todo/chapter-9.md) | 草稿完成，未审校 |
-| 第 10 章 | `chapter-10` | 是否存在其他可能的原因？（工作译名） | 84–93 | ≈5,873 | [TODO](./todo/chapter-10.md) | 草稿完成，未审校 |
-| 第 11 章 | `chapter-11` | 统计数据是否具有误导性？（工作译名） | 94–99 | ≈3,766 | [TODO](./todo/chapter-11.md) | 草稿完成，未审校 |
-| 第 12 章 | `chapter-12` | 遗漏了哪些重要信息？（工作译名） | 100–106 | ≈4,477 | [TODO](./todo/chapter-12.md) | 草稿完成，未审校 |
-| 第 13 章 | `chapter-13` | 可以得出哪些合理结论？（工作译名） | 107–112 | ≈3,717 | [TODO](./todo/chapter-13.md) | 草稿完成，未审校 |
-| 第 14 章 | `chapter-14` | 练习与回顾（工作译名） | 113–118 | ≈4,242 | [TODO](./todo/chapter-14.md) | 未开始 |
-| 结语 | `final-word` | 结语（工作译名） | 119 | ≈779 | [TODO](./todo/final-word.md) | 未开始 |
-| 原书后置目录 | `table-of-contents` | 原书目录（工作译名） | 120–124 | ≈772 | [TODO](./todo/table-of-contents.md) | 未开始 |
+| 顺序 | 任务 | PDF 物理页 | 英文词数（估计） | 状态 | TODO |
+| ---: | --- | ---: | ---: | --- | --- |
+| 1 | 封面、扉页与版权页 | 1–5 | ≈397 | 未开始 | [front-matter](./todo/front-matter.md) |
+| 2 | 原书目录 | 6–10 | ≈675 | 未开始 | [table-of-contents](./todo/table-of-contents.md) |
+| 3 | 序言 | 12–15 | ≈1,635 | 未开始 | [preface](./todo/preface.md) |
+| 4 | 第 1 章 · 正确提问的益处与方法 | 16–30 | ≈6,159 | 未开始 | [chapter-1](./todo/chapter-1.md) |
+| 5 | 第 2 章 · 争议问题与结论是什么？ | 31–39 | ≈3,411 | 未开始 | [chapter-2](./todo/chapter-2.md) |
+| 6 | 第 3 章 · 理由是什么？ | 40–51 | ≈4,281 | 未开始 | [chapter-3](./todo/chapter-3.md) |
+| 7 | 第 4 章 · 哪些词语或短语存在歧义？ | 52–66 | ≈6,157 | 未开始 | [chapter-4](./todo/chapter-4.md) |
+| 8 | 第 5 章 · 有哪些价值观假设与描述性假设？ | 67–85 | ≈7,563 | 未开始 | [chapter-5](./todo/chapter-5.md) |
+| 9 | 第 6 章 · 推理中是否存在谬误？ | 86–102 | ≈6,204 | 未开始 | [chapter-6](./todo/chapter-6.md) |
+| 10 | 第 7 章 · 个人经验、个案、证言与权威陈述作为证据的价值 | 103–114 | ≈4,618 | 未开始 | [chapter-7](./todo/chapter-7.md) |
+| 11 | 第 8 章 · 证据质量如何：个人观察与研究？ | 115–133 | ≈8,028 | 未开始 | [chapter-8](./todo/chapter-8.md) |
+| 12 | 第 9 章 · 是否存在其他可能的原因？ | 134–147 | ≈4,941 | 未开始 | [chapter-9](./todo/chapter-9.md) |
+| 13 | 第 10 章 · 统计数据是否具有误导性？ | 148–157 | ≈3,782 | 未开始 | [chapter-10](./todo/chapter-10.md) |
+| 14 | 第 11 章 · 遗漏了哪些重要信息？ | 158–169 | ≈4,948 | 未开始 | [chapter-11](./todo/chapter-11.md) |
+| 15 | 第 12 章 · 可以得出哪些合理结论？ | 170–177 | ≈2,689 | 未开始 | [chapter-12](./todo/chapter-12.md) |
+| 16 | 第 13 章 · 妨碍批判性思维的障碍 | 178–187 | ≈3,952 | 未开始 | [chapter-13](./todo/chapter-13.md) |
+| 17 | 索引 | 188–191 | ≈764 | 未开始 | [index](./todo/index.md) |
 
-**内容边界更正：** 原来的 [content-manifest.json](./content-manifest.json) 把第 119 页的 **Final Word** 并入第 14 章；根据原 PDF 第 119 页的独立标题及书末目录，本计划将其单列为 `final-word`，第 14 章终止于第 118 页。不得把第 119 页漏掉或在两篇中重复翻译。目录本身位于正文之后，而不是第 15 章。
+**统计口径：** 13 章正文，另有书前信息、位于书前的 Contents、Preface、Index 四项，共 **17 个跟踪单元**。第 3 页与第 11 页为空白说明页，不算章节；原书 **Final Words 位于第 13 章中（约 PDF 185 页起）**，不能另立独立结语。英文词数仅用于排任务，不是版面/完整性验收凭据。
 
-## 3. 翻译方式：分组任务、整章发布
+## 3. 为什么必须从零制定
 
-每篇 [todo/<篇章ID>.md](./todo/README.md) 已列出**依据原书目录划分的自然语义组**及每组独立的“来源核对”和“翻译初稿”任务。章节内部可以分多个 commit 保存草稿，但正式发布保持一原章一完整 HTML。下列阶段为通用顺序：
+1. **第 8 版14章，第 12 版13章**；第 12 版将价值观假设与描述性假设合并在第 5 章，而旧版曾分为两章。
+2. 新版第 7/8 章分配证据类型的方式不同；第 9/10/11/12 章分别对应其他可能原因、统计、遗漏信息和合理结论，不能沿用旧章号。
+3. **第 13 章是「妨碍批判性思维的障碍」**，包含灰度思维以后进一步延伸的心理因素与末尾 Final Words；旧版「练习与回顾」和独立 Final Word 在新版的结构中不存在。
+4. 第 12 版增改实例、练习和图示，旧版原文、译文、题目/答案、页码和译者自检记录无法直接证明新版质量。即使个别句子相同，也必须重新按新版 PDF 核验。
 
-| 阶段 | 工作 | 可核验的结果 | 放行条件 |
-| --- | --- | --- | --- |
-| G0 来源核实 | 核对版本、原章边界、逐页可视内容、标题、图表、练习与注释；为来源块编号 | `sources/<篇章ID>.json` 或与现有机制兼容的可追溯来源记录 | 来源与该章所有内容对应，损坏处已标记而非猜补 |
-| G1 翻译初稿 | 按语义组翻译并核对内容 | `drafts/<篇章ID>.json` 的完整草稿 | 仅自检的初稿不能进入正式译文目录 |
-| G2 自检＋强制独立审校 | 译者三遍自检后，其他审校者／独立代理全篇逐块英中对校、整改并复核 | `proofreading/<篇章ID>.md` 中的独审身份、覆盖范围、哈希、问题闭环与放行结论 | **无独立审校则 G2 不通过、保留 `drafts/`，不得进入 G3** |
-| G3 内容发布 | 将全文、练习、图表与注释做成完整 HTML，并维护标题、编号及稳定锚点 | `<篇章ID>.html`、书内目录、必要资源 | 内容真实齐全，不能用空页面或摘要占位 |
-| G4 技术检验 | 运行该书实际适用的内容生成、全站构建与校验，以及要求的存储测试 | 命令记录、检查输出、构建差异核对 | 通过相应检查，不误覆盖其他书及并行修改 |
-| G5 远端提交 | 先确认远端状态，推送本章和审校记录，核对远端 SHA、分支及文件 | 对应 GitHub commit URL 和 TODO 更新 | 只有正式分支已验证完整产物，才计入书架已发布状态 |
+## 4. 分篇任务和检查门禁
 
-- **提交节奏**：每篇 G0/G1 及译者三遍自检完成后先提交 `drafts/`；独立审校、整改复核通过才晋级 `translations/` 完成 G2；之后才可做 G3/G4/G5。序言、结语、原书目录独立追踪与提交。
-- **程序校验 ≠ 语义验收**：来源块个数和 SHA、HTML 构建及搜索索引验证的是文件结构和技术一致性，不证明“无误译”。
-- **TODO 原则**：每项 `- [ ]` 仅在该项实际完成且有来源定位/产物/审校或 GitHub 凭证后改为 `- [x]`；失败/回退必须重开；不得给未开始的翻译任务预勾选。
+- **G0｜来源完整性**：核实当前 PDF 哈希及实际可见页；清点本篇 Learning Objectives、主小节、图表、Attention、Critical Question、Exercises、Sample Responses、作者注释与版式；明确不适用项目和任何文本缺失。提取 `sources/<id>.json` 时每块带稳定 ID、物理页、原文和图片定位；**只有本版来源可以写入**。
+- **G1｜逐小节翻译初稿**：按照每篇 TODO 中列出的真实小节分组翻译，保留观点/结论/理由/证据的区分、条件、否定、概率、示例的立场；图表与文字共同译出。合稿到 `drafts/<id>.json`，不进入正式译文目录。
+- **G2｜译者三遍自检 + 强制独立审校**：先逐句英中语义对校，再脱离原文通读中文，再对照终稿复核；由不同审校者独立逐块审校、问题闭环及记录真实 SHA-256 后才可放行。未通过不能生成 `translations/`。
+- **G3｜正式结构化章节**：经 G2 放行后，生成一原章一 HTML，保留章题、插图、练习、示范回答、小节锚点及相邻章节；未发布篇章不建假 HTML。
+- **G4｜验证**：依据 `TRANSLATION_STANDARDS.md` 内容与图像验证，并在需要发布时执行全站构建与技术检查；程序验证不代表语义审校。
+- **G5｜逐篇提交和核实**：每章的来源、译文、审校报告和本篇 TODO 一起提交；远端成功后才能标记该项提交完成，回读 commit SHA、相关文件、manifest 与书籍展示状态。
 
-## 4. 本书专属的内容完整性验收
+**每完成一项才将其 Markdown `- [ ]` 勾成 `- [x]`。** G0、G1、G2、G3、G4、G5 相互独立；旧版任务上的已勾选记录一律不继承。
 
-### 4.1 核对内容类型
+## 5. 逐章重点与图文完整性
 
-- 逐章检查真实存在的主标题、小节标题、**Critical Question**、**Attention**、作者示例论证、图形框图和关系箭头。
-- 逐章检查真实存在的 **Practice Exercises**、**Sample Responses**、**Summary**、**Critical Question Summary**；按原书实际有无填写，不能因为模板列出了就虚构内容。
-- 保留论证的**争议问题—结论—理由—隐含假设—证据—评价**关系；在本书中，原作者用于说明谬误的错误推理和反方观点必须明确标识为示例或转述。
-- 数字、统计口径、时间、研究样本、证据范围和限定语（may / must / should / often / most / not necessarily）逐处核对；严格区分“相关”与“因果”、“事实描述”与“规范性建议”。
-- PDF 的图示、表格及正文不可拆开孤立核验：图中文字、箭头方向、节点、逻辑链、上下文图注须连同相邻解释一起审核。
-- 长引文、人名、译注与原书注释分开；作者所列的历史研究与案例保持其当时原意，另查现代资料若需要须清楚标为译者外部核查，**不能偷偷用当代资料覆盖原书**。
+### 第 1 章：正确提问的益处与方法
+- 原文：*The Benefit and Manner of Asking the Right Questions*；物理页 16–30；预计 6159 个英文词。
+- 工作分组：1. The Noisy, Confused World We Live In；2. Experts Cannot Rescue Us, Despite What They Say；3. The Necessity of Relying on Our Mind；4. Critical Thinking to the Rescue；5. The Sponge and Panning for Gold: Alternative Thinking Styles；6. Weak-Sense and Strong-Sense Critical Thinking；7. Critical Thinking and Other People；8. Keeping the Conversation Going；9. Writing and Speaking as Critical Thinkers。
+- 完整性要求：按本章 PDF 可视内容核对图表、章节目标、例子、Practice Exercises 与 Sample Responses；未核对项不得勾选。
 
-### 4.2 术语统一与审校风险
+### 第 2 章：争议问题与结论是什么？
+- 原文：*What Are the Issue and the Conclusion?*；物理页 31–39；预计 3411 个英文词。
+- 工作分组：1. Kinds of Issues；2. Searching for the Issue；3. Searching for the Author’s or Speaker’s Conclusion；4. Clues to Discovery: How to Find the Conclusion；5. Practice Exercises and Sample Responses。
+- 完整性要求：按本章 PDF 可视内容核对图表、章节目标、例子、Practice Exercises 与 Sample Responses；未核对项不得勾选。
 
-- 术语初稿位于 [glossary.md](./glossary.md)；首章审校时先敲定 `critical thinking / critical question / issue / conclusion / reason` 的用法；后续一致使用。
-- 第 5–6 章重点区分 `value assumption` 和 `descriptive assumption`；第 7 章对常见谬误逐项统一；第 8–9 章严格区分证言、权威、研究、个案与类比；第 10–11 章重点核对因果和统计；第 13 章保持条件性结论语气。
-- 第 14 章对前 13 章的 **11 个 Critical Questions** 做贯通核验，不能出现前后章节中文术语或提问句式自相矛盾。
-- 有明确原文错误、PDF 缺损或不确定的翻译决定时，在对应篇 `todo/` 与 `proofreading/` 留下页码、原文上下文和处理状态；未解决的关键事实不允许伪装为已通过语义验收。
+### 第 3 章：理由是什么？
+- 原文：*What Are the Reasons?*；物理页 40–51；预计 4281 个英文词。
+- 工作分组：1. Initiating the Questioning Process；2. Words That Identify Reasons；3. Keeping the Reasons and Conclusions Straight；4. Reasons First, Then Conclusions；5. Writing and Speaking as Critical Thinkers；6. Practice Exercises and Sample Responses。
+- 完整性要求：按本章 PDF 可视内容核对图表、章节目标、例子、Practice Exercises 与 Sample Responses；未核对项不得勾选。
 
-**已识别但尚未修复的来源风险（实物核对）：**
+### 第 4 章：哪些词语或短语存在歧义？
+- 原文：*What Words or Phrases Are Ambiguous?*；物理页 52–66；预计 6157 个英文词。
+- 工作分组：1. The Confusing Flexibility of Words；2. Locating Key Terms and Phrases；3. Checking for Ambiguity and Determining Ambiguity；4. Context and Ambiguity；5. Ambiguity, Definitions, and the Dictionary；6. Limits of Your Responsibility to Clarify Ambiguity；7. Writing and Speaking as Critical Thinkers；8. Practice Exercises and Sample Responses。
+- 完整性要求：按本章 PDF 可视内容核对图表、章节目标、例子、Practice Exercises 与 Sample Responses；未核对项不得勾选。
 
-1. **PDF 113–114 页**：第 14 章综合案例的英文文本在原 PDF 可视页面上有句子截断，涉及饮食、运动与疾病风险等叙述；不能根据上下文臆造缺失内容。执行本章 G0/G2 时逐一列出缺损原句、来源页码、是否存在可核实的替代材料及译文处理。
-2. **PDF 120–124 页**：后置目录中出现部分长标题截断、疑似排版转换残留（如列表编号混入），必须与正文标题对照修复结构，修订原目录错漏须有审校记录。
-3. **图表和练习**：已确认本书多章存在论证图和练习／示范回答；PDF 的文本抽取结果不等于页面全部信息。每章依图文实际内容逐页核对，不能仅凭文本扫描宣告完整。
-4. **原件保存**：GitHub 仓库为公开仓库，原始 PDF 二进制仍未上传仓库；未来翻译时必须能再次取得该份文件并核对 SHA-256。公开上传原版需确认传播权限。
+### 第 5 章：有哪些价值观假设与描述性假设？
+- 原文：*What Are the Value and Descriptive Assumptions?*；物理页 67–85；预计 7563 个英文词。
+- 工作分组：1. General Guide for Identifying Assumptions；2. Value Conflicts and Assumptions；3. From Values to Value Assumptions and Typical Value Conflicts；4. The Communicator’s Background and Consequences as Clues；5. The Value of Knowing the Value Priorities of Others; Values and Relativism；6. Identifying and Evaluating Descriptive Assumptions；7. Illustrating Descriptive Assumptions and Common Descriptive Assumptions；8. Clues for Locating Assumptions；9. Writing and Speaking as Critical Thinkers；10. Practice Exercises and Sample Responses。
+- 完整性要求：按本章 PDF 可视内容核对图表、章节目标、例子、Practice Exercises 与 Sample Responses；未核对项不得勾选。
 
+### 第 6 章：推理中是否存在谬误？
+- 原文：*Are There Any Fallacies in the Reasoning?*；物理页 86–102；预计 6204 个英文词。
+- 工作分组：1. A Questioning Approach to Finding Reasoning Fallacies；2. Evaluating Assumptions as a Starting Point；3. Discovering Other Common Reasoning Fallacies；4. Looking for Diversions；5. Sleight of Hand: Begging the Question；6. Summary of Reasoning Errors and Expanding Your Knowledge；7. Practice Exercises and Sample Responses。
+- 完整性要求：按本章 PDF 可视内容核对图表、章节目标、例子、Practice Exercises 与 Sample Responses；未核对项不得勾选。
 
-## 5. 实际实施次序与里程碑
+### 第 7 章：个人经验、个案、证言与权威陈述作为证据的价值
+- 原文：*The Worth of Personal Experience, Case Examples, Testimonials, and Statements of Authority as Evidence*；物理页 103–114；预计 4618 个英文词。
+- 工作分组：1. Fact or Opinion?；2. The Need for Dependable Evidence；3. Sources of Evidence；4. Personal Experience as Evidence；5. Case Examples as Evidence；6. Testimonials as Evidence；7. Appeals to Authority as Evidence；8. Practice Exercises and Sample Responses。
+- 完整性要求：按本章 PDF 可视内容核对图表、章节目标、例子、Practice Exercises 与 Sample Responses；未核对项不得勾选。
 
-1. **M0｜准备（本次）**：核对 PDF、修订篇章边界，创建本文件、[TODO 总索引](./todo/README.md) 与各篇章 TODO；书架保持 `preparing`，不创建空 HTML。
-2. **M1｜首篇规范验证**：序言来源映射、草稿与译者三遍自检已完成；下一步由另一审校者／独立代理全篇对校并复核整改，**独审通过后**再生成正式 HTML。
-3. **M2｜第 1–3 章**：建立基本术语（issue、conclusion、reason、critical thinking），检查十一问与示例逻辑。
-4. **M3｜第 4–7 章**：精修歧义、价值/描述性假设及谬误术语，重点核对解释、反例和论证图。
-5. **M4｜第 8–11 章**：证据、研究设计、因果与统计，为长章节准备分组草稿与跨组衔接验收。
-6. **M5｜第 12–14 章**：遗漏信息、替代结论与综合回顾；重点解决第 113–114 页源文截断，不得自动补全。
-7. **M6｜结语与原书目录**：分别按实际材料完成翻译/整理、逐篇审校与提交。
-8. **M7｜全书一致性复查**：核对目录覆盖、11 问术语、引文与图表、交叉引用、总进度、全站构建和阅读器功能；未全部通过不得宣称全书已完成。
+### 第 8 章：证据质量如何：个人观察与研究？
+- 原文：*How Good Is the Evidence: Personal Observation and Research Studies?*；物理页 115–133；预计 8028 个英文词。
+- 工作分组：1. Personal Observation as Evidence；2. Biased Surveys and Questionnaires；3. Research Studies as Evidence；4. General Problems with Research Findings；5. Generalizing from the Research Sample；6. Generalizing from the Research Measures；7. When You Can Most Trust Expert Opinion；8. Research and the Internet；9. Writing and Speaking as Critical Thinkers；10. Practice Exercises and Sample Responses。
+- 完整性要求：按本章 PDF 可视内容核对图表、章节目标、例子、Practice Exercises 与 Sample Responses；未核对项不得勾选。
 
-**具体执行状态以 TODO 和已核实提交为准**；里程碑只是组织方式，不代表已经完成相应章节。不要把 M0 的“目录结构已盘点”误认为所有图表已逐页人工复核。
+### 第 9 章：是否存在其他可能的原因？
+- 原文：*Are There Rival Causes?*；物理页 134–147；预计 4941 个英文词。
+- 工作分组：1. When to Look for Rival Causes；2. The Pervasiveness of Rival Causes；3. Detecting Rival Causes；4. The Cause or a Cause；5. Multiple Perspectives as a Guide to Rival Causes；6. Confusing Causation with Association；7. Confusing “After This” with “Because of This”；8. Explaining Individual Events or Acts；9. Evaluating Rival Causes；10. Rival Causes and Your Own Communication；11. Practice Exercises and Sample Responses。
+- 完整性要求：按本章 PDF 可视内容核对图表、章节目标、例子、Practice Exercises 与 Sample Responses；未核对项不得勾选。
 
-## 6. 中断恢复、分支与质量记录
+### 第 10 章：统计数据是否具有误导性？
+- 原文：*Are Any Statistics Deceptive?*；物理页 148–157；预计 3782 个英文词。
+- 工作分组：1. Unknowable and Biased Statistics；2. Confusing Averages；3. Measurement Errors；4. Concluding One Thing, Proving Another；5. Deceiving by Omitting Information；6. Using Statistics in Your Writing；7. Practice Exercises and Sample Responses。
+- 完整性要求：按本章 PDF 可视内容核对图表、章节目标、例子、Practice Exercises 与 Sample Responses；未核对项不得勾选。
 
-- 恢复时按 **根 AGENTS.md → 根 TRANSLATION_PLAN.md → 根 TRANSLATION_STANDARDS.md → 本书 AGENTS.md → 本计划 → 本书 todo/README.md → 当前篇 TODO → 原件／源文／译文／GitHub 提交** 的顺序确认。
-- 读当前文件和远端分支后再修改；如被其他代理更新，先合并差异，不以旧草稿覆盖 `sources/`、`translations/` 或公共生成文件。
-- 各篇审校报告必须记录源文及哈希、译者自检范围、**独立审校者身份、逐块覆盖、具体问题、整改复核与明确放行结论**、草稿及最终稿 SHA-256 和实际技术检查；不得虚构未执行的独审。
-- 只有获得明确的 GitHub 远端提交和发布证据才更新对应篇的 `已发布` 状态；草稿在独立分支并不代表 `main` 已部署。
-- **现状**：序言自检草稿在 `drafts/preface.json`，待独立审校；**第 1–13 章均有 `drafts/chapter-N.json` 初译草稿，暂不审校**；其余章节尚未开始。书架 `books.json` 继续为 `preparing`，本书暂无已发布篇章。
+### 第 11 章：遗漏了哪些重要信息？
+- 原文：*What Significant Information Is Omitted?*；物理页 158–169；预计 4948 个英文词。
+- 工作分组：1. The Benefits of Detecting Omitted Information；2. The Certainty of Incomplete Reasoning；3. Questions That Identify Omitted Information；4. But We Need to Know the Numbers；5. The Importance of the Negative View；6. Omitted Information That Remains Missing；7. Writing and Speaking as Critical Thinkers；8. Practice Exercises and Sample Responses。
+- 完整性要求：按本章 PDF 可视内容核对图表、章节目标、例子、Practice Exercises 与 Sample Responses；未核对项不得勾选。
+
+### 第 12 章：可以得出哪些合理结论？
+- 原文：*What Reasonable Conclusions Are Possible?*；物理页 170–177；预计 2689 个英文词。
+- 工作分组：1. Dichotomous Thinking: Impediment to Considering Multiple Conclusions；2. Grey Thinking: Two Sides or Many?；3. Productivity of If-Clauses；4. The Liberating Effect of Recognizing Alternative Conclusions；5. Summary, Practice Exercises and Sample Responses。
+- 完整性要求：按本章 PDF 可视内容核对图表、章节目标、例子、Practice Exercises 与 Sample Responses；未核对项不得勾选。
+
+### 第 13 章：妨碍批判性思维的障碍
+- 原文：*Speed Bumps Interfering with Your Critical Thinking*；物理页 178–187；预计 3952 个英文词。
+- 工作分组：1. The Discomfort of Asking the Right Questions；2. Thinking Too Quickly；3. Stereotypes；4. Mental Habits That Betray Us；5. Halo Effect and Belief Perseverance；6. Availability Heuristic and Answering the Wrong Question；7. Egocentrism；8. Wishful Thinking；9. Final Words (本章内部小节，不能拆成独立结语)。
+- 完整性要求：按本章 PDF 可视内容核对图表、章节目标、例子、Practice Exercises 与 Sample Responses；未核对项不得勾选。
+
+### 非正文章节
+
+- 书前信息：准确保存版本、作者、出版与版权信息；不将版权页内容误当正式译文授权。
+- Contents：书前目录，按第 12 版真实层级/印刷页码建立映射，不沿用旧版后置目录。
+- Preface：翻译第 12 版序言四个 PDF 页，包含作者对本次修订的说明与致谢。
+- Index：只在全书目录/正文/术语确定后处理；逐一保留索引对应的**印刷页码**和主题层次，避免把 PDF 物理页当成原书印刷页。
+
+## 6. 当前准备阶段、风险与恢复顺序
+
+- 已核实 PDF 的版次、作者、页数、哈希、书前目录、13 章边界和内部 Final Words；并已把 PDF **私人归档**。
+- 待做：逐页图表/图片/页眉页脚与文字提取对照；对这次完整 PDF 建立每章英文来源块；翻译、三遍自检、独立审校和发布。
+- 恢复顺序：根 `AGENTS.md` → `TRANSLATION_PLAN.md` → `TRANSLATION_STANDARDS.md` → 本书 `AGENTS.md` → 本计划 → [TODO 总索引](./todo/README.md) → 当前篇 TODO → 本版 PDF 真实文件和哈希 → GitHub 当前分支。
+- 旧版无效提交定位见 [VERSION_MIGRATION.md](./VERSION_MIGRATION.md)。若后续要将原版 PDF 公开推送，必须先独立确认传播权限；私人文件库已保存不等于 GitHub 文件可访问。

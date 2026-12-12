@@ -1,0 +1,22 @@
+{
+  "format": "PDF",
+  "edition": 12,
+  "publisher": "Pearson",
+  "publicationYear": 2018,
+  "title": "Asking the Right Questions: A Guide to Critical Thinking",
+  "authors": [
+    "M. Neil Browne",
+    "Stuart M. Keeley"
+  ],
+  "filename": "Asking-the-Right-Questions-12th-Edition-English.pdf",
+  "sha256": "0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544",
+  "sizeBytes": 8218457,
+  "pageCount": 191,
+  "pageNumbering": "PDF物理页从1计；正文印刷页为PDF页码减15",
+  "archive": {
+    "status": "uploaded_private_library",
+    "location": "/my-book/asking-the-right-questions/original/Asking-the-Right-Questions-12th-Edition-English.pdf"
+  },
+  "repositoryBinaryStatus": "not_uploaded_public_repository",
+  "publicDistributionPermission": "not_verified"
+}

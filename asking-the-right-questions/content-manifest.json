@@ -3,367 +3,333 @@
   "bookId": "asking-the-right-questions",
   "source": {
     "format": "PDF",
-    "filename": "Asking the Right Questions A Guide to Critical Thinking 8th Edition (M. Neil Browne, Stuart M. Keeley) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
-    "sha256": "9e46a5e5ac8a493aab16c5ae1915fe058e5ce54c292f1da76712b6e178726ee4",
-    "sizeBytes": 1307990,
-    "pageCount": 125,
-    "pageNumbering": "以下均指 PDF 阅读器从 1 开始的物理页码，而非原书印刷页码",
-    "repositoryBinaryStatus": "not_uploaded",
-    "note": "本清单仅登记当前会话用户提供的 PDF；原文二进制文件不在此次 GitHub 初始化提交中。"
+    "edition": 12,
+    "publisher": "Pearson",
+    "publicationYear": 2018,
+    "title": "Asking the Right Questions: A Guide to Critical Thinking",
+    "authors": [
+      "M. Neil Browne",
+      "Stuart M. Keeley"
+    ],
+    "filename": "Asking-the-Right-Questions-12th-Edition-English.pdf",
+    "sha256": "0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544",
+    "sizeBytes": 8218457,
+    "pageCount": 191,
+    "pageNumbering": "PDF物理页从1计；正文印刷页为PDF页码减15",
+    "archive": {
+      "status": "uploaded_private_library",
+      "location": "/my-book/asking-the-right-questions/original/Asking-the-Right-Questions-12th-Edition-English.pdf"
+    },
+    "repositoryBinaryStatus": "not_uploaded_public_repository",
+    "publicDistributionPermission": "not_verified"
   },
   "entries": [
     {
-      "id": "preface",
-      "kind": "preface",
-      "label": "序言",
-      "titleEn": "Preface",
-      "titleZhDraft": "序言",
+      "id": "front-matter",
+      "kind": "front_matter",
+      "status": "not_started",
       "pdfPages": [
         1,
-        3
+        5
       ],
-      "status": "draft",
-      "filename": "preface.html",
-      "reviewedSourcePath": "sources/preface.json",
-      "proofreadingReportPath": "proofreading/preface.md",
-      "sourceBlockCount": 29,
-      "note": "29 blocks, translator three-pass self-review complete, independent review pending; G2 not approved, no formal HTML.",
-      "draftPath": "drafts/preface.json",
-      "selfReviewStatus": "completed",
-      "independentReviewStatus": "pending"
+      "title": "Cover, Title Page and Copyright Page",
+      "titleZhWorking": "封面、扉页与版权页",
+      "estimatedEnglishWords": 397,
+      "chapterSectionAuditStatus": "toc_checked_full_visual_audit_pending",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started"
+    },
+    {
+      "id": "table-of-contents",
+      "kind": "table_of_contents",
+      "status": "not_started",
+      "pdfPages": [
+        6,
+        10
+      ],
+      "title": "Contents",
+      "titleZhWorking": "原书目录",
+      "estimatedEnglishWords": 675,
+      "chapterSectionAuditStatus": "toc_checked_full_visual_audit_pending",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started"
+    },
+    {
+      "id": "preface",
+      "kind": "preface",
+      "status": "not_started",
+      "pdfPages": [
+        12,
+        15
+      ],
+      "title": "Preface",
+      "titleZhWorking": "序言",
+      "estimatedEnglishWords": 1635,
+      "chapterSectionAuditStatus": "toc_checked_full_visual_audit_pending",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started"
     },
     {
       "id": "chapter-1",
       "kind": "chapter",
-      "number": 1,
-      "label": "第 1 章",
-      "titleEn": "THE BENEFIT OF ASKING THE RIGHT QUESTIONS",
-      "titleZhDraft": "正确提问的益处",
+      "status": "not_started",
       "pdfPages": [
-        4,
-        10
+        16,
+        30
       ],
-      "status": "draft",
-      "filename": "chapter-1.html",
-      "sourcePath": "sources/chapter-1.json",
-      "draftPath": "drafts/chapter-1.json",
-      "sourceBlockCount": 91,
+      "title": "The Benefit and Manner of Asking the Right Questions",
+      "titleZhWorking": "正确提问的益处与方法",
+      "estimatedEnglishWords": 6159,
+      "chapterSectionAuditStatus": "toc_checked_full_visual_audit_pending",
       "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
-      "note": "First full translation draft from PDF pages 4–10; no three-pass self-review, independent review, HTML build or publication."
+      "independentReviewStatus": "not_started"
     },
     {
       "id": "chapter-2",
       "kind": "chapter",
-      "number": 2,
-      "label": "第 2 章",
-      "titleEn": "WHAT ARE THE ISSUE AND THE CONCLUSION?",
-      "titleZhDraft": "争议问题与结论是什么？",
+      "status": "not_started",
       "pdfPages": [
-        11,
-        17
+        31,
+        39
       ],
-      "status": "draft",
-      "filename": "chapter-2.html",
-      "sourcePath": "sources/chapter-2.json",
-      "draftPath": "drafts/chapter-2.json",
-      "sourceBlockCount": 80,
+      "title": "What Are the Issue and the Conclusion?",
+      "titleZhWorking": "争议问题与结论是什么？",
+      "estimatedEnglishWords": 3411,
+      "chapterSectionAuditStatus": "toc_checked_full_visual_audit_pending",
       "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
-      "note": "Complete initial translation draft, PDF pages 11–17; original indicator-word list seems missing at pages 13–14; no review or publication."
+      "independentReviewStatus": "not_started"
     },
     {
       "id": "chapter-3",
       "kind": "chapter",
-      "number": 3,
-      "label": "第 3 章",
-      "titleEn": "WHAT ARE THE REASONS?",
-      "titleZhDraft": "理由是什么？",
+      "status": "not_started",
       "pdfPages": [
-        18,
-        24
+        40,
+        51
       ],
-      "status": "draft",
-      "filename": "chapter-3.html",
-      "sourcePath": "sources/chapter-3.json",
-      "draftPath": "drafts/chapter-3.json",
-      "sourceBlockCount": 88,
+      "title": "What Are the Reasons?",
+      "titleZhWorking": "理由是什么？",
+      "estimatedEnglishWords": 4281,
+      "chapterSectionAuditStatus": "toc_checked_full_visual_audit_pending",
       "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
-      "note": "Full chapter initial draft from PDF pages 18–24; no self-review, independent review, HTML or publication."
+      "independentReviewStatus": "not_started"
     },
     {
       "id": "chapter-4",
       "kind": "chapter",
-      "number": 4,
-      "label": "第 4 章",
-      "titleEn": "WHAT WORDS OR PHRASES ARE AMBIGUOUS?",
-      "titleZhDraft": "哪些词语或短语含义不清？",
+      "status": "not_started",
       "pdfPages": [
-        25,
-        33
+        52,
+        66
       ],
-      "status": "draft",
-      "filename": "chapter-4.html",
-      "sourcePath": "sources/chapter-4.json",
-      "draftPath": "drafts/chapter-4.json",
-      "sourceBlockCount": 112,
+      "title": "What Words or Phrases Are Ambiguous?",
+      "titleZhWorking": "哪些词语或短语存在歧义？",
+      "estimatedEnglishWords": 6157,
+      "chapterSectionAuditStatus": "toc_checked_full_visual_audit_pending",
       "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
-      "note": "Initial full Chinese draft, PDF pages 25–33; unreviewed. Source page 30 image/table discrepancy recorded."
+      "independentReviewStatus": "not_started"
     },
     {
       "id": "chapter-5",
       "kind": "chapter",
-      "number": 5,
-      "label": "第 5 章",
-      "titleEn": "WHAT ARE THE VALUE CONFLICTS AND ASSUMPTIONS?",
-      "titleZhDraft": "有哪些价值观冲突与假设？",
+      "status": "not_started",
       "pdfPages": [
-        34,
-        43
+        67,
+        85
       ],
-      "status": "draft",
-      "filename": "chapter-5.html",
-      "sourcePath": "sources/chapter-5.json",
-      "draftPath": "drafts/chapter-5.json",
-      "sourceBlockCount": 107,
+      "title": "What Are the Value and Descriptive Assumptions?",
+      "titleZhWorking": "有哪些价值观假设与描述性假设？",
+      "estimatedEnglishWords": 7563,
+      "chapterSectionAuditStatus": "toc_checked_full_visual_audit_pending",
       "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
-      "note": "Initial full Chinese draft from PDF pages 34–43, unreviewed; possible value list omission needs validation."
+      "independentReviewStatus": "not_started"
     },
     {
       "id": "chapter-6",
       "kind": "chapter",
-      "number": 6,
-      "label": "第 6 章",
-      "titleEn": "WHAT ARE THE DESCRIPTIVE ASSUMPTIONS?",
-      "titleZhDraft": "有哪些描述性假设？",
+      "status": "not_started",
       "pdfPages": [
-        44,
-        50
+        86,
+        102
       ],
-      "status": "draft",
-      "filename": "chapter-6.html",
-      "sourcePath": "sources/chapter-6.json",
-      "draftPath": "drafts/chapter-6.json",
-      "sourceBlockCount": 89,
+      "title": "Are There Any Fallacies in the Reasoning?",
+      "titleZhWorking": "推理中是否存在谬误？",
+      "estimatedEnglishWords": 6204,
+      "chapterSectionAuditStatus": "toc_checked_full_visual_audit_pending",
       "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
-      "note": "Complete initial draft PDF 44–50; no translation self-review/independent review or publication."
+      "independentReviewStatus": "not_started"
     },
     {
       "id": "chapter-7",
       "kind": "chapter",
-      "number": 7,
-      "label": "第 7 章",
-      "titleEn": "ARE THERE ANY FALLACIES IN THE REASONING?",
-      "titleZhDraft": "推理中是否存在谬误？",
+      "status": "not_started",
       "pdfPages": [
-        51,
-        64
+        103,
+        114
       ],
-      "status": "draft",
-      "filename": "chapter-7.html",
-      "sourcePath": "sources/chapter-7.json",
-      "draftPath": "drafts/chapter-7.json",
-      "sourceBlockCount": 164,
+      "title": "The Worth of Personal Experience, Case Examples, Testimonials, and Statements of Authority as Evidence",
+      "titleZhWorking": "个人经验、个案、证言与权威陈述作为证据的价值",
+      "estimatedEnglishWords": 4618,
+      "chapterSectionAuditStatus": "toc_checked_full_visual_audit_pending",
       "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
-      "note": "Full initial translation draft of PDF 51–64, 164 source blocks; no reviews or publication."
+      "independentReviewStatus": "not_started"
     },
     {
       "id": "chapter-8",
       "kind": "chapter",
-      "number": 8,
-      "label": "第 8 章",
-      "titleEn": "HOW GOOD IS THE EVIDENCE: INTUITION, PERSONAL EXPERIENCE, TESTIMONIALS, AND APPEALS TO AUTHORITY?",
-      "titleZhDraft": "证据可靠吗：直觉、个人经历、个人证言与诉诸权威？",
+      "status": "not_started",
       "pdfPages": [
-        65,
-        72
+        115,
+        133
       ],
-      "status": "draft",
-      "filename": "chapter-8.html",
-      "sourcePath": "sources/chapter-8.json",
-      "draftPath": "drafts/chapter-8.json",
-      "sourceBlockCount": 123,
+      "title": "How Good Is the Evidence: Personal Observation and Research Studies?",
+      "titleZhWorking": "证据质量如何：个人观察与研究？",
+      "estimatedEnglishWords": 8028,
+      "chapterSectionAuditStatus": "toc_checked_full_visual_audit_pending",
       "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
-      "note": "Initial draft PDF pages 65–72; medical/examples require later source review; unreviewed and unpublished."
+      "independentReviewStatus": "not_started"
     },
     {
       "id": "chapter-9",
       "kind": "chapter",
-      "number": 9,
-      "label": "第 9 章",
-      "titleEn": "HOW GOOD IS THE EVIDENCE: PERSONAL OBSERVATION, RESEARCH STUDIES, CASE EXAMPLES, AND ANALOGIES?",
-      "titleZhDraft": "证据可靠吗：个人观察、研究、个案与类比？",
+      "status": "not_started",
       "pdfPages": [
-        73,
-        83
+        134,
+        147
       ],
-      "status": "draft",
-      "filename": "chapter-9.html",
-      "sourcePath": "sources/chapter-9.json",
-      "draftPath": "drafts/chapter-9.json",
-      "sourceBlockCount": 138,
+      "title": "Are There Rival Causes?",
+      "titleZhWorking": "是否存在其他可能的原因？",
+      "estimatedEnglishWords": 4941,
+      "chapterSectionAuditStatus": "toc_checked_full_visual_audit_pending",
       "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
-      "note": "Full initial draft PDF 73–83, no review or publication; exercise 3 lacks sample answer in source."
+      "independentReviewStatus": "not_started"
     },
     {
       "id": "chapter-10",
       "kind": "chapter",
-      "number": 10,
-      "label": "第 10 章",
-      "titleEn": "ARE THERE RIVAL CAUSES?",
-      "titleZhDraft": "是否存在其他可能的原因？",
+      "status": "not_started",
       "pdfPages": [
-        84,
-        93
+        148,
+        157
       ],
-      "status": "draft",
-      "filename": "chapter-10.html",
-      "sourcePath": "sources/chapter-10.json",
-      "draftPath": "drafts/chapter-10.json",
-      "sourceBlockCount": 137,
+      "title": "Are Any Statistics Deceptive?",
+      "titleZhWorking": "统计数据是否具有误导性？",
+      "estimatedEnglishWords": 3782,
+      "chapterSectionAuditStatus": "toc_checked_full_visual_audit_pending",
       "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
-      "note": "Initial full draft PDF 84–93; causal examples unverified; no reviews or publication."
+      "independentReviewStatus": "not_started"
     },
     {
       "id": "chapter-11",
       "kind": "chapter",
-      "number": 11,
-      "label": "第 11 章",
-      "titleEn": "ARE THE STATISTICS DECEPTIVE?",
-      "titleZhDraft": "统计数据是否具有误导性？",
+      "status": "not_started",
       "pdfPages": [
-        94,
-        99
+        158,
+        169
       ],
-      "status": "draft",
-      "filename": "chapter-11.html",
-      "sourcePath": "sources/chapter-11.json",
-      "draftPath": "drafts/chapter-11.json",
-      "sourceBlockCount": 84,
+      "title": "What Significant Information Is Omitted?",
+      "titleZhWorking": "遗漏了哪些重要信息？",
+      "estimatedEnglishWords": 4948,
+      "chapterSectionAuditStatus": "toc_checked_full_visual_audit_pending",
       "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
-      "note": "Initial full draft PDF 94–99, unreviewed; numerical and risk statistics require later checking."
+      "independentReviewStatus": "not_started"
     },
     {
       "id": "chapter-12",
       "kind": "chapter",
-      "number": 12,
-      "label": "第 12 章",
-      "titleEn": "WHAT SIGNIFICANT INFORMATION IS OMITTED?",
-      "titleZhDraft": "遗漏了哪些重要信息？",
+      "status": "not_started",
       "pdfPages": [
-        100,
-        106
+        170,
+        177
       ],
-      "status": "draft",
-      "filename": "chapter-12.html",
-      "sourcePath": "sources/chapter-12.json",
-      "draftPath": "drafts/chapter-12.json",
-      "sourceBlockCount": 98,
+      "title": "What Reasonable Conclusions Are Possible?",
+      "titleZhWorking": "可以得出哪些合理结论？",
+      "estimatedEnglishWords": 2689,
+      "chapterSectionAuditStatus": "toc_checked_full_visual_audit_pending",
       "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
-      "note": "Complete initial draft, PDF pages 100–106, no reviews or publication."
+      "independentReviewStatus": "not_started"
     },
     {
       "id": "chapter-13",
       "kind": "chapter",
-      "number": 13,
-      "label": "第 13 章",
-      "titleEn": "WHAT REASONABLE CONCLUSIONS ARE POSSIBLE?",
-      "titleZhDraft": "可以得出哪些合理结论？",
+      "status": "not_started",
       "pdfPages": [
-        107,
-        112
+        178,
+        187
       ],
-      "status": "draft",
-      "filename": "chapter-13.html",
-      "sourcePath": "sources/chapter-13.json",
-      "draftPath": "drafts/chapter-13.json",
-      "sourceBlockCount": 91,
+      "title": "Speed Bumps Interfering with Your Critical Thinking",
+      "titleZhWorking": "妨碍批判性思维的障碍",
+      "estimatedEnglishWords": 3952,
+      "chapterSectionAuditStatus": "toc_checked_full_visual_audit_pending",
       "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started",
-      "note": "Full initial draft PDF 107–112, no reviews/publication; conditional arguments require checking."
+      "independentReviewStatus": "not_started"
     },
     {
-      "id": "chapter-14",
-      "kind": "chapter",
-      "number": 14,
-      "label": "第 14 章",
-      "titleEn": "PRACTICE AND REVIEW",
-      "titleZhDraft": "练习与回顾",
-      "pdfPages": [
-        113,
-        118
-      ],
+      "id": "index",
+      "kind": "index",
       "status": "not_started",
-      "filename": "chapter-14.html",
-      "sourceNote": "本章正文止于 PDF 118 页；PDF 119 页为单独的 Final Word。"
-    },
-    {
-      "id": "final-word",
-      "kind": "conclusion",
-      "label": "结语",
-      "titleEn": "Final Word",
-      "titleZhDraft": "结语",
       "pdfPages": [
-        119,
-        119
+        188,
+        191
       ],
-      "status": "not_started",
-      "filename": "final-word.html",
-      "sourceNote": "PDF 第 119 页独立标题；书末目录也将 Final Word 单列。"
-    },
-    {
-      "id": "table-of-contents",
-      "kind": "back_matter",
-      "label": "原文件目录",
-      "titleEn": "Table of Contents",
-      "titleZhDraft": "原文件目录",
-      "pdfPages": [
-        120,
-        124
-      ],
-      "status": "not_started",
-      "filename": "table-of-contents.html"
+      "title": "Index",
+      "titleZhWorking": "索引",
+      "estimatedEnglishWords": 764,
+      "chapterSectionAuditStatus": "toc_checked_full_visual_audit_pending",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started"
     }
   ],
   "ignoredPages": [
     {
       "pdfPages": [
-        125,
-        125
+        3,
+        3
       ],
-      "reason": "当前文件最后一页空白，构建内容时再复核"
+      "reason": "This page intentionally left blank"
+    },
+    {
+      "pdfPages": [
+        11,
+        11
+      ],
+      "reason": "This page intentionally left blank"
     }
   ],
   "sourceWarnings": [
     {
       "pdfPages": [
-        113,
-        114
+        1,
+        5
       ],
-      "category": "visible_text_truncation",
-      "description": "可视页面存在句子截断与不完整示例，涉及第 14 章综合案例；翻译时须定位并记录，无法核实则不猜补。",
-      "status": "unresolved"
+      "category": "copyright",
+      "description": "新 PDF 受版权保护，私人文件库归档已完成，未获公开传播许可之前不得把完整 PDF 上传至公开 GitHub。"
     },
     {
       "pdfPages": [
-        120,
-        124
+        6,
+        10
       ],
-      "category": "toc_extraction_or_layout",
-      "description": "后置目录部分长标题截断及疑似正文编号混入，须与章节及小节原文逐项交叉核对。",
-      "status": "unresolved"
+      "category": "toc_layout",
+      "description": "目录是多层级带罗马数字的前置目录；需逐项核对印刷页与 PDF 物理页。"
+    },
+    {
+      "pdfPages": [
+        16,
+        187
+      ],
+      "category": "figures_tables",
+      "description": "正文含图表和关系图；必须逐页与可视 PDF 比较，不能仅凭文字提取。"
+    },
+    {
+      "pdfPages": [
+        185,
+        187
+      ],
+      "category": "final_words",
+      "description": "Final Words 是第 13 章末的小节而非独立 Final Word 或第 14 章。"
     }
   ],
-  "lastPlanningAudit": "2026-12-11 (source PDF metadata and table of contents reviewed; full page-level proofing not completed)",
-  "lastContentProgressAudit": "2026-12-11 (chapter 13 draft)"
+  "lastPlanningAudit": "2026-12-12: PDF metadata, TOC, bookmarks and section boundary audit completed; full visual QA not yet performed",
+  "lastContentProgressAudit": "2026-12-12: eighth-edition translations withdrawn; twelfth-edition translation not started"
 }

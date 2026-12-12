@@ -22,7 +22,7 @@
 | --- | --- | --- | --- |
 | 《谈话的力量》 | [conversationally-speaking/](./conversationally-speaking/) | 书架标为“全书已译”；已存在序言和 13 章译文 | 保留已发布成果；之后重审或补充任务时，按实际证据建立书内 TODO，不虚构以前的审校过程 |
 | 《原子习惯》 | [atomic-habits/](./atomic-habits/) | 书架标为“全书已译”；书内 README 列出 20 章及其他篇章 | 保留已发布成果；有实际复审、原文归档或构建问题时再新增可核验任务 |
-| 《学会提问》（第 8 版） | [asking-the-right-questions/](./asking-the-right-questions/) | `preparing`，尚未开始翻译；已建立 PDF 页码与 14 章映射 | **下一本待开工书籍**：首次正式翻译前必须创建详细计划和 `todo/`，逐篇推进 |
+| 《学会提问》（第 12 版） | [asking-the-right-questions/](./asking-the-right-questions/) | `preparing`，新版本 13 章，所有旧第 8 版草稿作废、译稿进度重置为 0/13 | 按本书全新 [translation-plan.md](./asking-the-right-questions/translation-plan.md) 及 [TODO](./asking-the-right-questions/todo/README.md) 重新从新版 PDF 核对原文、逐章翻译；原版完整 PDF 私人存储，公开仓库仅有哈希元数据 |
 
 表格是**初始化时的仓库状态快照**，不是自动统计结果；日后判断实际完成进度，应查看书内计划、TODO、来源清单、审校记录及远端已发布文件。知识专题（如马克思主义哲学）不应冒充英译中书籍任务。
 
