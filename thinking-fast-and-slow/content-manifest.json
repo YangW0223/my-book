@@ -36,7 +36,7 @@
     "chapterCount": 38,
     "partCount": 5,
     "trackedUnits": 55,
-    "draftCount": 51,
+    "draftCount": 52,
     "independentReviewedCount": 0,
     "publishedCount": 0,
     "spineCoverage": 70
@@ -2425,7 +2425,7 @@
         "Summary",
         "Notes"
       ],
-      "status": "not_started",
+      "status": "draft",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "authors": [
@@ -2434,7 +2434,29 @@
       ],
       "footnotes": [
         "OEBPS/footnote7.xhtml"
-      ]
+      ],
+      "sourceBlockCount": 99,
+      "translatedBlockCount": 99,
+      "coverage": {
+        "expected": 99,
+        "translated": 99,
+        "missing": 0,
+        "duplicate": 0,
+        "withoutSource": 0
+      },
+      "sourceArchive": {
+        "location": "/my-book/thinking-fast-and-slow/sources/appendix-a.json",
+        "sha256": "07240a0fe200922bfc447bcda762a4a5b15c8354b3d9c982de5c46ae47965a6b",
+        "sizeBytes": 153504
+      },
+      "draftArchive": {
+        "location": "/my-book/thinking-fast-and-slow/drafts/appendix-a.json",
+        "sha256": "20f88936fcd1759011e867491d7f990b5f1439992c7b26080260e629efbff391",
+        "sizeBytes": 50530
+      },
+      "storage": "private_library",
+      "sourceAuditNotes": "1974年原论文正文72块、附录A注释标题及25条来源参考共26块、原刊脚注1块，99个来源ID和译文块同序全覆盖。原EPUB‘2 = k= 8’中的比较符疑似被排版丢失，译文按2≤k≤8理解，需复核；pi.jpg含数学百分位符号（兼容显示4次），草稿以p百分位说明，待图文自检；参考文献20有‘Inertial-?’疑似排印错误，留待独审。G2未开始。",
+      "proofreadingPath": "proofreading/appendix-a.md"
     },
     {
       "id": "appendix-b",

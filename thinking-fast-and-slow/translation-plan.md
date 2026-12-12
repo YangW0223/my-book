@@ -59,7 +59,7 @@
 | 45 | chapter | 第 37 章 · 体验幸福感 | 9781429969352_ch37.xhtml | 2703 | [chapter-37](./todo/chapter-37.md) | 私人草稿已保存，待自检 |
 | 46 | chapter | 第 38 章 · 思考人生 | 9781429969352_ch38.xhtml | 4127 | [chapter-38](./todo/chapter-38.md) | 私人草稿已保存，待自检 |
 | 47 | conclusion | 结语 | 9781429969352_bm01.xhtml | 4690 | [conclusions](./todo/conclusions.md) | 私人草稿已保存，待自检 |
-| 48 | appendix | 不确定性下的判断：启发式与偏差 | 9781429969352_bm02.xhtml、9781429969352_dm02.xhtml、footnote7.xhtml | 8304 | [appendix-a](./todo/appendix-a.md) | 未开始 |
+| 48 | appendix | 不确定性下的判断：启发式与偏差 | 9781429969352_bm02.xhtml、9781429969352_dm02.xhtml、footnote7.xhtml | 8304 | [appendix-a](./todo/appendix-a.md) | 私人草稿已保存，待自检 |
 | 49 | appendix | 选择、价值与框架 | 9781429969352_bm03.xhtml、footnote8.xhtml | 8442 | [appendix-b](./todo/appendix-b.md) | 未开始 |
 | 50 | acknowledgments | 致谢 | 9781429969352_ack01.xhtml | 258 | [acknowledgments](./todo/acknowledgments.md) | 私人草稿已保存，待自检 |
 | 51 | notes | 集中尾注 | 9781429969352_notdis.xhtml、9781429969352_not01.xhtml | 16572 | [notes](./todo/notes.md) | 未开始 |
@@ -195,3 +195,5 @@
 - 2026-12-12：chapter-38 初稿61块已存私人工作区（无独立审校）；图16已目视核对并译入对应源块。正文38/38章均已有私人初稿；源稿与草稿SHA详见content-manifest.json。
 
 - 2026-12-12：conclusions 初稿39块已保存私人工作区；三遍自检及独立审校尚未开始。
+
+- 2026-12-12：appendix-a 原论文初稿99块已存私人工作区；涉及印刷公式的符号、参考文献疑点记录至对应TODO，尚未独立审校。
