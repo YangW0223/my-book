@@ -48,6 +48,18 @@
       "status": "preparing",
       "statusLabel": "待译 · 第 12 版",
       "accent": "blue"
+    },
+    {
+      "id": "thinking-fast-and-slow",
+      "title": "思考，快与慢",
+      "originalTitle": "Thinking, Fast and Slow",
+      "author": "Daniel Kahneman · 丹尼尔·卡尼曼",
+      "description": "理解快思考与慢思考，辨析启发式、认知偏差、不确定性下的选择与两个自我。",
+      "directory": "thinking-fast-and-slow",
+      "kind": "book",
+      "status": "preparing",
+      "statusLabel": "待译 · 38 章",
+      "accent": "sage"
     }
   ]
 }

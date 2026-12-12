@@ -1,0 +1,1592 @@
+{
+  "version": 1,
+  "bookId": "thinking-fast-and-slow",
+  "source": {
+    "format": "EPUB",
+    "title": "Thinking, Fast and Slow",
+    "authors": [
+      "Daniel Kahneman"
+    ],
+    "publisher": "Farrar, Straus and Giroux",
+    "copyrightYear": 2011,
+    "metadataDate": "2017-02-02T00:00:00+00:00",
+    "edition": "未标明版次；以本次实际上传 EPUB 为唯一来源",
+    "identifier": "9781429969352",
+    "filename": "Thinking-Fast-and-Slow-English.epub",
+    "uploadedFilename": "Thinking, Fast and Slow (Daniel Kahneman) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+    "sha256": "42b95962005cffe54197bc782d75ab5c75e58df8a2edbfc26ccbaad86c927bd3",
+    "sizeBytes": 4038963,
+    "opf": "OEBPS/9781429969352.opf",
+    "ncx": "OEBPS/toc.ncx",
+    "manifestItems": 103,
+    "spineItems": 70,
+    "zipEntries": 107,
+    "zipIntegrity": "passed",
+    "manifestPathCheck": "all present",
+    "archive": {
+      "status": "uploaded_private_library",
+      "location": "/my-book/thinking-fast-and-slow/original/Thinking-Fast-and-Slow-English.epub",
+      "verifiedSizeBytes": 4038963
+    },
+    "repositoryBinaryStatus": "not_uploaded_public_repository",
+    "publicDistributionPermission": "not_verified"
+  },
+  "statistics": {
+    "chapterCount": 38,
+    "partCount": 5,
+    "trackedUnits": 55,
+    "draftCount": 0,
+    "independentReviewedCount": 0,
+    "publishedCount": 0,
+    "spineCoverage": 70
+  },
+  "entries": [
+    {
+      "id": "front-matter",
+      "kind": "front_matter",
+      "title": "Cover, title page, copyright notice, dedication and copyright",
+      "titleZhWorking": "封面、扉页、版权信息与献词",
+      "sourceFiles": [
+        "OEBPS/9781429969352_cov.xhtml",
+        "OEBPS/9781429969352_tp01.xhtml",
+        "OEBPS/notice.xhtml",
+        "OEBPS/9781429969352_ded01.xhtml",
+        "OEBPS/9781429969352_cop01.xhtml"
+      ],
+      "estimatedEnglishWords": 278,
+      "imageElements": 2,
+      "tableElements": 0,
+      "sections": [
+        "封面与扉页（含图内文字）",
+        "版权声明与献词",
+        "后置版权页"
+      ],
+      "status": "not_started",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started"
+    },
+    {
+      "id": "table-of-contents",
+      "kind": "table_of_contents",
+      "title": "Contents and mini navigation",
+      "titleZhWorking": "原书目录与简要导航",
+      "sourceFiles": [
+        "OEBPS/mini_toc.xhtml",
+        "OEBPS/9781429969352_con01.xhtml",
+        "OEBPS/toc.ncx"
+      ],
+      "estimatedEnglishWords": 264,
+      "imageElements": 2,
+      "tableElements": 0,
+      "sections": [
+        "短目录与跳转关系",
+        "完整目录与 NCX/spine 交叉核对"
+      ],
+      "status": "not_started",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started",
+      "nonSpineResources": [
+        "OEBPS/toc.ncx"
+      ]
+    },
+    {
+      "id": "introduction",
+      "kind": "introduction",
+      "title": "Introduction",
+      "titleZhWorking": "导言",
+      "sourceFiles": [
+        "OEBPS/9781429969352_dm01.xhtml"
+      ],
+      "estimatedEnglishWords": 5286,
+      "imageElements": 0,
+      "tableElements": 0,
+      "sections": [
+        "Origins",
+        "Where We Are Now",
+        "What Comes Next"
+      ],
+      "status": "not_started",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started",
+      "endnotes": {
+        "file": "OEBPS/9781429969352_not01.xhtml",
+        "group": "Introduction"
+      }
+    },
+    {
+      "id": "part-1",
+      "kind": "part_divider",
+      "title": "Part I. Two Systems",
+      "titleZhWorking": "第1部分 · 两个系统",
+      "sourceFiles": [
+        "OEBPS/9781429969352_pt01.xhtml"
+      ],
+      "estimatedEnglishWords": 4,
+      "imageElements": 0,
+      "tableElements": 0,
+      "sections": [
+        "部标题与下属章节顺序"
+      ],
+      "status": "not_started",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started",
+      "part": 1,
+      "chapterRange": [
+        1,
+        9
+      ]
+    },
+    {
+      "id": "chapter-1",
+      "kind": "chapter",
+      "title": "The Characters of the Story",
+      "titleZhWorking": "故事的主角",
+      "sourceFiles": [
+        "OEBPS/9781429969352_ch01.xhtml"
+      ],
+      "estimatedEnglishWords": 4201,
+      "imageElements": 3,
+      "tableElements": 0,
+      "sections": [
+        "Two Systems",
+        "Plot Synopsis",
+        "Conflict",
+        "Illusions",
+        "Useful Fictions",
+        "Speaking of System 1 and System 2"
+      ],
+      "status": "not_started",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started",
+      "number": 1,
+      "part": 1,
+      "anchor": "#ch01",
+      "endnotes": {
+        "file": "OEBPS/9781429969352_not01.xhtml",
+        "group": "1: The Characters of the Story"
+      },
+      "footnotes": []
+    },
+    {
+      "id": "chapter-2",
+      "kind": "chapter",
+      "title": "Attention and Effort",
+      "titleZhWorking": "注意力与努力",
+      "sourceFiles": [
+        "OEBPS/9781429969352_ch02.xhtml"
+      ],
+      "estimatedEnglishWords": 3271,
+      "imageElements": 0,
+      "tableElements": 0,
+      "sections": [
+        "Mental Effort",
+        "Speaking of Attention and Effort"
+      ],
+      "status": "not_started",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started",
+      "number": 2,
+      "part": 1,
+      "anchor": "#ch02",
+      "endnotes": {
+        "file": "OEBPS/9781429969352_not01.xhtml",
+        "group": "2: Attention and Effort"
+      },
+      "footnotes": []
+    },
+    {
+      "id": "chapter-3",
+      "kind": "chapter",
+      "title": "The Lazy Controller",
+      "titleZhWorking": "懒惰的控制者",
+      "sourceFiles": [
+        "OEBPS/9781429969352_ch03.xhtml"
+      ],
+      "estimatedEnglishWords": 4409,
+      "imageElements": 0,
+      "tableElements": 0,
+      "sections": [
+        "The Busy and Depleted System 2",
+        "The Lazy System 2",
+        "Intelligence, Control, Rationality",
+        "Speaking of Control"
+      ],
+      "status": "not_started",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started",
+      "number": 3,
+      "part": 1,
+      "anchor": "#ch03",
+      "endnotes": {
+        "file": "OEBPS/9781429969352_not01.xhtml",
+        "group": "3: The Lazy Controller"
+      },
+      "footnotes": []
+    },
+    {
+      "id": "chapter-4",
+      "kind": "chapter",
+      "title": "The Associative Machine",
+      "titleZhWorking": "联想机器",
+      "sourceFiles": [
+        "OEBPS/9781429969352_ch04.xhtml"
+      ],
+      "estimatedEnglishWords": 3636,
+      "imageElements": 7,
+      "tableElements": 0,
+      "sections": [
+        "The Marvels of Priming",
+        "Primes That Guide Us",
+        "Speaking of Priming"
+      ],
+      "status": "not_started",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started",
+      "number": 4,
+      "part": 1,
+      "anchor": "#ch04",
+      "endnotes": {
+        "file": "OEBPS/9781429969352_not01.xhtml",
+        "group": "4: The Associative Machine"
+      },
+      "footnotes": []
+    },
+    {
+      "id": "chapter-5",
+      "kind": "chapter",
+      "title": "Cognitive Ease",
+      "titleZhWorking": "认知轻松感",
+      "sourceFiles": [
+        "OEBPS/9781429969352_ch05.xhtml",
+        "OEBPS/footnote1.xhtml"
+      ],
+      "estimatedEnglishWords": 4468,
+      "imageElements": 1,
+      "tableElements": 0,
+      "sections": [
+        "Illusions of Remembering",
+        "Illusions of Truth",
+        "How to Write a Persuasive Message",
+        "Strain and Effort",
+        "The Pleasure of Cognitive Ease",
+        "Ease, Mood, and Intuition",
+        "Speaking of Cognitive Ease"
+      ],
+      "status": "not_started",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started",
+      "number": 5,
+      "part": 1,
+      "anchor": "#ch05",
+      "endnotes": {
+        "file": "OEBPS/9781429969352_not01.xhtml",
+        "group": "5: Cognitive Ease"
+      },
+      "footnotes": [
+        "OEBPS/footnote1.xhtml"
+      ]
+    },
+    {
+      "id": "chapter-6",
+      "kind": "chapter",
+      "title": "Norms, Surprises, and Causes",
+      "titleZhWorking": "常态、意外与原因",
+      "sourceFiles": [
+        "OEBPS/9781429969352_ch06.xhtml"
+      ],
+      "estimatedEnglishWords": 3087,
+      "imageElements": 0,
+      "tableElements": 0,
+      "sections": [
+        "Assessing Normality",
+        "Seeing Causes and Intentions",
+        "Speaking of Norms and Causes"
+      ],
+      "status": "not_started",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started",
+      "number": 6,
+      "part": 1,
+      "anchor": "#ch06",
+      "endnotes": {
+        "file": "OEBPS/9781429969352_not01.xhtml",
+        "group": "6: Norms, Surprises, and Causes"
+      },
+      "footnotes": []
+    },
+    {
+      "id": "chapter-7",
+      "kind": "chapter",
+      "title": "A Machine for Jumping to Conclusions",
+      "titleZhWorking": "仓促下结论的机器",
+      "sourceFiles": [
+        "OEBPS/9781429969352_ch07.xhtml"
+      ],
+      "estimatedEnglishWords": 4024,
+      "imageElements": 1,
+      "tableElements": 0,
+      "sections": [
+        "Neglect of Ambiguity and Suppression of Doubt",
+        "A Bias to Believe and Confirm",
+        "Exaggerated Emotional Coherence (Halo Effect)",
+        "What You See Is All There Is (WYSIATI)",
+        "Speaking of Jumping to Conclusions"
+      ],
+      "status": "not_started",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started",
+      "number": 7,
+      "part": 1,
+      "anchor": "#ch07",
+      "endnotes": {
+        "file": "OEBPS/9781429969352_not01.xhtml",
+        "group": "7: A Machine for Jumping to Conclusions"
+      },
+      "footnotes": []
+    },
+    {
+      "id": "chapter-8",
+      "kind": "chapter",
+      "title": "How Judgments Happen",
+      "titleZhWorking": "判断如何发生",
+      "sourceFiles": [
+        "OEBPS/9781429969352_ch08.xhtml"
+      ],
+      "estimatedEnglishWords": 2761,
+      "imageElements": 2,
+      "tableElements": 0,
+      "sections": [
+        "Basic Assessments",
+        "Sets and Prototypes",
+        "Intensity Matching",
+        "The Mental Shotgun",
+        "Speaking of Judgment"
+      ],
+      "status": "not_started",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started",
+      "number": 8,
+      "part": 1,
+      "anchor": "#ch08",
+      "endnotes": {
+        "file": "OEBPS/9781429969352_not01.xhtml",
+        "group": "8: How Judgments Happen"
+      },
+      "footnotes": []
+    },
+    {
+      "id": "chapter-9",
+      "kind": "chapter",
+      "title": "Answering an Easier Question",
+      "titleZhWorking": "回答一个更容易的问题",
+      "sourceFiles": [
+        "OEBPS/9781429969352_ch09.xhtml",
+        "OEBPS/footnote2.xhtml",
+        "OEBPS/footnote3.xhtml",
+        "OEBPS/footnote4.xhtml",
+        "OEBPS/footnote5.xhtml",
+        "OEBPS/footnote6.xhtml"
+      ],
+      "estimatedEnglishWords": 2750,
+      "imageElements": 1,
+      "tableElements": 1,
+      "sections": [
+        "Substituting Questions",
+        "The 3-D Heuristic",
+        "The Mood Heuristic for Happiness",
+        "The Affect Heuristic",
+        "Speaking of Substitution and Heuristics"
+      ],
+      "status": "not_started",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started",
+      "number": 9,
+      "part": 1,
+      "anchor": "#ch09",
+      "endnotes": {
+        "file": "OEBPS/9781429969352_not01.xhtml",
+        "group": "9: Answering an Easier Question"
+      },
+      "footnotes": [
+        "OEBPS/footnote2.xhtml",
+        "OEBPS/footnote3.xhtml",
+        "OEBPS/footnote4.xhtml",
+        "OEBPS/footnote5.xhtml",
+        "OEBPS/footnote6.xhtml"
+      ]
+    },
+    {
+      "id": "part-2",
+      "kind": "part_divider",
+      "title": "Part II. Heuristics and Biases",
+      "titleZhWorking": "第2部分 · 启发式与偏差",
+      "sourceFiles": [
+        "OEBPS/9781429969352_pt02.xhtml"
+      ],
+      "estimatedEnglishWords": 5,
+      "imageElements": 0,
+      "tableElements": 0,
+      "sections": [
+        "部标题与下属章节顺序"
+      ],
+      "status": "not_started",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started",
+      "part": 2,
+      "chapterRange": [
+        10,
+        18
+      ]
+    },
+    {
+      "id": "chapter-10",
+      "kind": "chapter",
+      "title": "The Law of Small Numbers",
+      "titleZhWorking": "小数定律",
+      "sourceFiles": [
+        "OEBPS/9781429969352_ch10.xhtml"
+      ],
+      "estimatedEnglishWords": 4212,
+      "imageElements": 0,
+      "tableElements": 0,
+      "sections": [
+        "The Law of Small Numbers",
+        "A Bias of Confidence Over Doubt",
+        "Cause and Chance",
+        "Speaking of the Law of Small Numbers"
+      ],
+      "status": "not_started",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started",
+      "number": 10,
+      "part": 2,
+      "anchor": "#ch10",
+      "endnotes": {
+        "file": "OEBPS/9781429969352_not01.xhtml",
+        "group": "10: The Law of Small Numbers"
+      },
+      "footnotes": []
+    },
+    {
+      "id": "chapter-11",
+      "kind": "chapter",
+      "title": "Anchors",
+      "titleZhWorking": "锚定效应",
+      "sourceFiles": [
+        "OEBPS/9781429969352_ch11.xhtml"
+      ],
+      "estimatedEnglishWords": 4100,
+      "imageElements": 0,
+      "tableElements": 0,
+      "sections": [
+        "Anchoring as Adjustment",
+        "Anchoring as Priming Effect",
+        "The Anchoring Index",
+        "Uses and Abuses of Anchors",
+        "Anchoring and the Two Systems",
+        "Speaking of Anchors"
+      ],
+      "status": "not_started",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started",
+      "number": 11,
+      "part": 2,
+      "anchor": "#ch11",
+      "endnotes": {
+        "file": "OEBPS/9781429969352_not01.xhtml",
+        "group": "11: Anchors"
+      },
+      "footnotes": []
+    },
+    {
+      "id": "chapter-12",
+      "kind": "chapter",
+      "title": "The Science of Availability",
+      "titleZhWorking": "可得性的科学",
+      "sourceFiles": [
+        "OEBPS/9781429969352_ch12.xhtml"
+      ],
+      "estimatedEnglishWords": 2818,
+      "imageElements": 0,
+      "tableElements": 0,
+      "sections": [
+        "The Psychology of Availability",
+        "Speaking of Availability"
+      ],
+      "status": "not_started",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started",
+      "number": 12,
+      "part": 2,
+      "anchor": "#ch12",
+      "endnotes": {
+        "file": "OEBPS/9781429969352_not01.xhtml",
+        "group": "12: The Science of Availability"
+      },
+      "footnotes": []
+    },
+    {
+      "id": "chapter-13",
+      "kind": "chapter",
+      "title": "Availability, Emotion, and Risk",
+      "titleZhWorking": "可得性、情绪与风险",
+      "sourceFiles": [
+        "OEBPS/9781429969352_ch13.xhtml"
+      ],
+      "estimatedEnglishWords": 3391,
+      "imageElements": 0,
+      "tableElements": 0,
+      "sections": [
+        "Availability and Affect",
+        "The Public and the Experts",
+        "Speaking of Availability Cascades"
+      ],
+      "status": "not_started",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started",
+      "number": 13,
+      "part": 2,
+      "anchor": "#ch13",
+      "endnotes": {
+        "file": "OEBPS/9781429969352_not01.xhtml",
+        "group": "13: Availability, Emotion, and Risk"
+      },
+      "footnotes": []
+    },
+    {
+      "id": "chapter-14",
+      "kind": "chapter",
+      "title": "Tom W’s Specialty",
+      "titleZhWorking": "汤姆 W 的专业",
+      "sourceFiles": [
+        "OEBPS/9781429969352_ch14.xhtml"
+      ],
+      "estimatedEnglishWords": 3525,
+      "imageElements": 0,
+      "tableElements": 0,
+      "sections": [
+        "Predicting by Representativeness",
+        "The Sins of Representativeness",
+        "How to Discipline Intuition",
+        "Speaking of Representativeness"
+      ],
+      "status": "not_started",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started",
+      "number": 14,
+      "part": 2,
+      "anchor": "#ch14",
+      "endnotes": {
+        "file": "OEBPS/9781429969352_not01.xhtml",
+        "group": "14: Tom W’s Specialty"
+      },
+      "footnotes": []
+    },
+    {
+      "id": "chapter-15",
+      "kind": "chapter",
+      "title": "Linda: Less is More",
+      "titleZhWorking": "琳达：少即是多",
+      "sourceFiles": [
+        "OEBPS/9781429969352_ch15.xhtml"
+      ],
+      "estimatedEnglishWords": 3734,
+      "imageElements": 1,
+      "tableElements": 1,
+      "sections": [
+        "Less Is More, Sometimes Even In Joint Evaluation",
+        "Speaking of Less is More"
+      ],
+      "status": "not_started",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started",
+      "number": 15,
+      "part": 2,
+      "anchor": "#ch15",
+      "endnotes": {
+        "file": "OEBPS/9781429969352_not01.xhtml",
+        "group": "15: Linda: Less is More"
+      },
+      "footnotes": []
+    },
+    {
+      "id": "chapter-16",
+      "kind": "chapter",
+      "title": "Causes Trump Statistics",
+      "titleZhWorking": "原因胜过统计",
+      "sourceFiles": [
+        "OEBPS/9781429969352_ch16.xhtml"
+      ],
+      "estimatedEnglishWords": 3414,
+      "imageElements": 0,
+      "tableElements": 0,
+      "sections": [
+        "Causal Stereotypes",
+        "Causal Situations",
+        "Can Psychology be Taught?",
+        "Speaking of Causes and Statistics"
+      ],
+      "status": "not_started",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started",
+      "number": 16,
+      "part": 2,
+      "anchor": "#ch16",
+      "endnotes": {
+        "file": "OEBPS/9781429969352_not01.xhtml",
+        "group": "16: Causes Trump Statistics"
+      },
+      "footnotes": []
+    },
+    {
+      "id": "chapter-17",
+      "kind": "chapter",
+      "title": "Regression to the Mean",
+      "titleZhWorking": "均值回归",
+      "sourceFiles": [
+        "OEBPS/9781429969352_ch17.xhtml"
+      ],
+      "estimatedEnglishWords": 3750,
+      "imageElements": 1,
+      "tableElements": 1,
+      "sections": [
+        "Talent and Luck",
+        "Understanding Regression",
+        "Speaking of Regression to Mediocrity"
+      ],
+      "status": "not_started",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started",
+      "number": 17,
+      "part": 2,
+      "anchor": "#ch17",
+      "endnotes": {
+        "file": "OEBPS/9781429969352_not01.xhtml",
+        "group": "17: Regression to the Mean"
+      },
+      "footnotes": []
+    },
+    {
+      "id": "chapter-18",
+      "kind": "chapter",
+      "title": "Taming Intuitive Predictions",
+      "titleZhWorking": "约束直觉预测",
+      "sourceFiles": [
+        "OEBPS/9781429969352_ch18.xhtml"
+      ],
+      "estimatedEnglishWords": 3921,
+      "imageElements": 0,
+      "tableElements": 0,
+      "sections": [
+        "Nonregressive Intuitions",
+        "A Correction for Intuitive Predictions",
+        "A Defense of Extreme Predictions?",
+        "A Two-Systems View of Regression",
+        "Speaking of Intuitive Predictions"
+      ],
+      "status": "not_started",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started",
+      "number": 18,
+      "part": 2,
+      "anchor": "#ch18",
+      "endnotes": {
+        "file": "OEBPS/9781429969352_not01.xhtml",
+        "group": "18: Taming Intuitive Predictions"
+      },
+      "footnotes": []
+    },
+    {
+      "id": "part-3",
+      "kind": "part_divider",
+      "title": "Part III. Overconfidence",
+      "titleZhWorking": "第3部分 · 过度自信",
+      "sourceFiles": [
+        "OEBPS/9781429969352_pt03.xhtml"
+      ],
+      "estimatedEnglishWords": 3,
+      "imageElements": 0,
+      "tableElements": 0,
+      "sections": [
+        "部标题与下属章节顺序"
+      ],
+      "status": "not_started",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started",
+      "part": 3,
+      "chapterRange": [
+        19,
+        24
+      ]
+    },
+    {
+      "id": "chapter-19",
+      "kind": "chapter",
+      "title": "The Illusion of Understanding",
+      "titleZhWorking": "理解的错觉",
+      "sourceFiles": [
+        "OEBPS/9781429969352_ch19.xhtml"
+      ],
+      "estimatedEnglishWords": 3986,
+      "imageElements": 0,
+      "tableElements": 0,
+      "sections": [
+        "The Social Costs of Hindsight",
+        "Recipes for Success",
+        "Speaking of Hindsight"
+      ],
+      "status": "not_started",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started",
+      "number": 19,
+      "part": 3,
+      "anchor": "#ch19",
+      "endnotes": {
+        "file": "OEBPS/9781429969352_not01.xhtml",
+        "group": "19: The Illusion of Understanding"
+      },
+      "footnotes": []
+    },
+    {
+      "id": "chapter-20",
+      "kind": "chapter",
+      "title": "The Illusion of Validity",
+      "titleZhWorking": "有效性错觉",
+      "sourceFiles": [
+        "OEBPS/9781429969352_ch20.xhtml"
+      ],
+      "estimatedEnglishWords": 5346,
+      "imageElements": 0,
+      "tableElements": 0,
+      "sections": [
+        "The Illusion of Validity",
+        "The Illusion of Stock-Picking Skill",
+        "What Supports the Illusions of Skill and Validity?",
+        "The Illusions of Pundits",
+        "It is Not the Experts’ Fault—The World is Difficult",
+        "Speaking of Illusory Skill"
+      ],
+      "status": "not_started",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started",
+      "number": 20,
+      "part": 3,
+      "anchor": "#ch20",
+      "endnotes": {
+        "file": "OEBPS/9781429969352_not01.xhtml",
+        "group": "20: The Illusion of Validity"
+      },
+      "footnotes": []
+    },
+    {
+      "id": "chapter-21",
+      "kind": "chapter",
+      "title": "Intuitions Vs. Formulas",
+      "titleZhWorking": "直觉与公式",
+      "sourceFiles": [
+        "OEBPS/9781429969352_ch21.xhtml"
+      ],
+      "estimatedEnglishWords": 4644,
+      "imageElements": 0,
+      "tableElements": 0,
+      "sections": [
+        "The Hostility to Algorithms",
+        "Learning from Meehl",
+        "Do It Yourself",
+        "Speaking of Judges vs. Formulas"
+      ],
+      "status": "not_started",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started",
+      "number": 21,
+      "part": 3,
+      "anchor": "#ch21",
+      "endnotes": {
+        "file": "OEBPS/9781429969352_not01.xhtml",
+        "group": "21: Intuitions Vs. Formulas"
+      },
+      "footnotes": []
+    },
+    {
+      "id": "chapter-22",
+      "kind": "chapter",
+      "title": "Expert Intuition: When Can We Trust It?",
+      "titleZhWorking": "专家直觉：何时可以信任？",
+      "sourceFiles": [
+        "OEBPS/9781429969352_ch22.xhtml"
+      ],
+      "estimatedEnglishWords": 4407,
+      "imageElements": 0,
+      "tableElements": 0,
+      "sections": [
+        "Marvels and Flaws",
+        "Intuition as Recognition",
+        "Acquiring Skill",
+        "The Environment of Skill",
+        "Feedback and Practice",
+        "Evaluating Validity",
+        "Speaking of Expert Intuition"
+      ],
+      "status": "not_started",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started",
+      "number": 22,
+      "part": 3,
+      "anchor": "#ch22",
+      "endnotes": {
+        "file": "OEBPS/9781429969352_not01.xhtml",
+        "group": "22: Expert Intuition: When Can We Trust It?"
+      },
+      "footnotes": []
+    },
+    {
+      "id": "chapter-23",
+      "kind": "chapter",
+      "title": "The Outside View",
+      "titleZhWorking": "外部视角",
+      "sourceFiles": [
+        "OEBPS/9781429969352_ch23.xhtml"
+      ],
+      "estimatedEnglishWords": 3851,
+      "imageElements": 0,
+      "tableElements": 0,
+      "sections": [
+        "Drawn to the Inside View",
+        "The Planning Fallacy",
+        "Mitigating the Planning Fallacy",
+        "Decisions and Errors",
+        "Failing a Test",
+        "Speaking of the Outside View"
+      ],
+      "status": "not_started",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started",
+      "number": 23,
+      "part": 3,
+      "anchor": "#ch23",
+      "endnotes": {
+        "file": "OEBPS/9781429969352_not01.xhtml",
+        "group": "23: The Outside View"
+      },
+      "footnotes": []
+    },
+    {
+      "id": "chapter-24",
+      "kind": "chapter",
+      "title": "The Engine of Capitalism",
+      "titleZhWorking": "资本主义的引擎",
+      "sourceFiles": [
+        "OEBPS/9781429969352_ch24.xhtml"
+      ],
+      "estimatedEnglishWords": 4228,
+      "imageElements": 0,
+      "tableElements": 0,
+      "sections": [
+        "Optimists",
+        "Entrepreneurial Delusions",
+        "Competition Neglect",
+        "Overconfidence",
+        "The Premortem: A Partial Remedy",
+        "Speaking of Optimism"
+      ],
+      "status": "not_started",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started",
+      "number": 24,
+      "part": 3,
+      "anchor": "#ch24",
+      "endnotes": {
+        "file": "OEBPS/9781429969352_not01.xhtml",
+        "group": "24: The Engine of Capitalism"
+      },
+      "footnotes": []
+    },
+    {
+      "id": "part-4",
+      "kind": "part_divider",
+      "title": "Part IV. Choices",
+      "titleZhWorking": "第4部分 · 选择",
+      "sourceFiles": [
+        "OEBPS/9781429969352_pt04.xhtml"
+      ],
+      "estimatedEnglishWords": 3,
+      "imageElements": 0,
+      "tableElements": 0,
+      "sections": [
+        "部标题与下属章节顺序"
+      ],
+      "status": "not_started",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started",
+      "part": 4,
+      "chapterRange": [
+        25,
+        34
+      ]
+    },
+    {
+      "id": "chapter-25",
+      "kind": "chapter",
+      "title": "Bernoulli’s Errors",
+      "titleZhWorking": "伯努利的错误",
+      "sourceFiles": [
+        "OEBPS/9781429969352_ch25.xhtml"
+      ],
+      "estimatedEnglishWords": 3447,
+      "imageElements": 2,
+      "tableElements": 0,
+      "sections": [
+        "Bernoulli’s Error",
+        "Speaking of Bernoulli’s Errors"
+      ],
+      "status": "not_started",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started",
+      "number": 25,
+      "part": 4,
+      "anchor": "#ch25",
+      "endnotes": {
+        "file": "OEBPS/9781429969352_not01.xhtml",
+        "group": "25: Bernoulli’s Errors"
+      },
+      "footnotes": []
+    },
+    {
+      "id": "chapter-26",
+      "kind": "chapter",
+      "title": "Prospect Theory",
+      "titleZhWorking": "前景理论",
+      "sourceFiles": [
+        "OEBPS/9781429969352_ch26.xhtml"
+      ],
+      "estimatedEnglishWords": 4102,
+      "imageElements": 1,
+      "tableElements": 0,
+      "sections": [
+        "Loss Aversion",
+        "Blind Spots of Prospect Theory",
+        "Speaking of Prospect Theory"
+      ],
+      "status": "not_started",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started",
+      "number": 26,
+      "part": 4,
+      "anchor": "#ch26",
+      "endnotes": {
+        "file": "OEBPS/9781429969352_not01.xhtml",
+        "group": "26: Prospect Theory"
+      },
+      "footnotes": []
+    },
+    {
+      "id": "chapter-27",
+      "kind": "chapter",
+      "title": "The Endowment Effect",
+      "titleZhWorking": "禀赋效应",
+      "sourceFiles": [
+        "OEBPS/9781429969352_ch27.xhtml"
+      ],
+      "estimatedEnglishWords": 4263,
+      "imageElements": 1,
+      "tableElements": 1,
+      "sections": [
+        "The Endowment Effect",
+        "Thinking Like a Trader",
+        "Speaking of the Endowment Effect"
+      ],
+      "status": "not_started",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started",
+      "number": 27,
+      "part": 4,
+      "anchor": "#ch27",
+      "endnotes": {
+        "file": "OEBPS/9781429969352_not01.xhtml",
+        "group": "27: The Endowment Effect"
+      },
+      "footnotes": []
+    },
+    {
+      "id": "chapter-28",
+      "kind": "chapter",
+      "title": "Bad Events",
+      "titleZhWorking": "坏事",
+      "sourceFiles": [
+        "OEBPS/9781429969352_ch28.xhtml"
+      ],
+      "estimatedEnglishWords": 3793,
+      "imageElements": 1,
+      "tableElements": 0,
+      "sections": [
+        "Negativity Dominance",
+        "Goals are Reference Points",
+        "Defending the Status Quo",
+        "Loss Aversion in the Law",
+        "Speaking of Losses"
+      ],
+      "status": "not_started",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started",
+      "number": 28,
+      "part": 4,
+      "anchor": "#ch28",
+      "endnotes": {
+        "file": "OEBPS/9781429969352_not01.xhtml",
+        "group": "28: Bad Events"
+      },
+      "footnotes": []
+    },
+    {
+      "id": "chapter-29",
+      "kind": "chapter",
+      "title": "The Fourfold Pattern",
+      "titleZhWorking": "四重模式",
+      "sourceFiles": [
+        "OEBPS/9781429969352_ch29.xhtml"
+      ],
+      "estimatedEnglishWords": 4545,
+      "imageElements": 14,
+      "tableElements": 0,
+      "sections": [
+        "Changing Chances",
+        "Allais’s Paradox",
+        "Decision Weights",
+        "The Fourfold Pattern",
+        "Gambling in the Shadow of the Law",
+        "Speaking of the Fourfold Pattern"
+      ],
+      "status": "not_started",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started",
+      "number": 29,
+      "part": 4,
+      "anchor": "#ch29",
+      "endnotes": {
+        "file": "OEBPS/9781429969352_not01.xhtml",
+        "group": "29: The Fourfold Pattern"
+      },
+      "footnotes": []
+    },
+    {
+      "id": "chapter-30",
+      "kind": "chapter",
+      "title": "Rare Events",
+      "titleZhWorking": "罕见事件",
+      "sourceFiles": [
+        "OEBPS/9781429969352_ch30.xhtml"
+      ],
+      "estimatedEnglishWords": 4720,
+      "imageElements": 0,
+      "tableElements": 0,
+      "sections": [
+        "Overestimation and Overweighting",
+        "Vivid Outcomes",
+        "Vivid Probabilities",
+        "Decisions from Global Impressions",
+        "Speaking of Rare Events"
+      ],
+      "status": "not_started",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started",
+      "number": 30,
+      "part": 4,
+      "anchor": "#ch30",
+      "endnotes": {
+        "file": "OEBPS/9781429969352_not01.xhtml",
+        "group": "30: Rare Events"
+      },
+      "footnotes": []
+    },
+    {
+      "id": "chapter-31",
+      "kind": "chapter",
+      "title": "Risk Policies",
+      "titleZhWorking": "风险策略",
+      "sourceFiles": [
+        "OEBPS/9781429969352_ch31.xhtml"
+      ],
+      "estimatedEnglishWords": 2798,
+      "imageElements": 1,
+      "tableElements": 0,
+      "sections": [
+        "Broad or Narrow?",
+        "Samuelson’s Problem",
+        "Risk Policies",
+        "Speaking of Risk Policies"
+      ],
+      "status": "not_started",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started",
+      "number": 31,
+      "part": 4,
+      "anchor": "#ch31",
+      "endnotes": {
+        "file": "OEBPS/9781429969352_not01.xhtml",
+        "group": "31: Risk Policies"
+      },
+      "footnotes": []
+    },
+    {
+      "id": "chapter-32",
+      "kind": "chapter",
+      "title": "Keeping Score",
+      "titleZhWorking": "心理记账",
+      "sourceFiles": [
+        "OEBPS/9781429969352_ch32.xhtml"
+      ],
+      "estimatedEnglishWords": 4458,
+      "imageElements": 0,
+      "tableElements": 0,
+      "sections": [
+        "Mental Accounts",
+        "Regret",
+        "Responsibility",
+        "Speaking of Keeping Score"
+      ],
+      "status": "not_started",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started",
+      "number": 32,
+      "part": 4,
+      "anchor": "#ch32",
+      "endnotes": {
+        "file": "OEBPS/9781429969352_not01.xhtml",
+        "group": "32: Keeping Score"
+      },
+      "footnotes": []
+    },
+    {
+      "id": "chapter-33",
+      "kind": "chapter",
+      "title": "Reversals",
+      "titleZhWorking": "偏好反转",
+      "sourceFiles": [
+        "OEBPS/9781429969352_ch33.xhtml"
+      ],
+      "estimatedEnglishWords": 3579,
+      "imageElements": 0,
+      "tableElements": 1,
+      "sections": [
+        "Challenging Economics",
+        "Categories",
+        "Unjust Reversals",
+        "Speaking of Reversals"
+      ],
+      "status": "not_started",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started",
+      "number": 33,
+      "part": 4,
+      "anchor": "#ch33",
+      "endnotes": {
+        "file": "OEBPS/9781429969352_not01.xhtml",
+        "group": "33: Reversals"
+      },
+      "footnotes": []
+    },
+    {
+      "id": "chapter-34",
+      "kind": "chapter",
+      "title": "Frames and Reality",
+      "titleZhWorking": "框架与现实",
+      "sourceFiles": [
+        "OEBPS/9781429969352_ch34.xhtml"
+      ],
+      "estimatedEnglishWords": 4569,
+      "imageElements": 1,
+      "tableElements": 0,
+      "sections": [
+        "Emotional Framing",
+        "Empty Intuitions",
+        "Good Frames",
+        "Speaking of Frames and Reality"
+      ],
+      "status": "not_started",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started",
+      "number": 34,
+      "part": 4,
+      "anchor": "#ch34",
+      "endnotes": {
+        "file": "OEBPS/9781429969352_not01.xhtml",
+        "group": "34: Frames and Reality"
+      },
+      "footnotes": []
+    },
+    {
+      "id": "part-5",
+      "kind": "part_divider",
+      "title": "Part V. Two Selves",
+      "titleZhWorking": "第5部分 · 两个自我",
+      "sourceFiles": [
+        "OEBPS/9781429969352_pt05.xhtml"
+      ],
+      "estimatedEnglishWords": 4,
+      "imageElements": 0,
+      "tableElements": 0,
+      "sections": [
+        "部标题与下属章节顺序"
+      ],
+      "status": "not_started",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started",
+      "part": 5,
+      "chapterRange": [
+        35,
+        38
+      ]
+    },
+    {
+      "id": "chapter-35",
+      "kind": "chapter",
+      "title": "Two Selves",
+      "titleZhWorking": "两个自我",
+      "sourceFiles": [
+        "OEBPS/9781429969352_ch35.xhtml"
+      ],
+      "estimatedEnglishWords": 3382,
+      "imageElements": 1,
+      "tableElements": 0,
+      "sections": [
+        "Experienced Utility",
+        "Experience and Memory",
+        "Which Self Should Count?",
+        "Biology vs. Rationality",
+        "Speaking of Two Selves"
+      ],
+      "status": "not_started",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started",
+      "number": 35,
+      "part": 5,
+      "anchor": "#ch35",
+      "endnotes": {
+        "file": "OEBPS/9781429969352_not01.xhtml",
+        "group": "35: Two Selves"
+      },
+      "footnotes": []
+    },
+    {
+      "id": "chapter-36",
+      "kind": "chapter",
+      "title": "Life as a Story",
+      "titleZhWorking": "作为故事的人生",
+      "sourceFiles": [
+        "OEBPS/9781429969352_ch36.xhtml"
+      ],
+      "estimatedEnglishWords": 1990,
+      "imageElements": 0,
+      "tableElements": 0,
+      "sections": [
+        "Amnesic Vacations",
+        "Speaking of Life as a Story"
+      ],
+      "status": "not_started",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started",
+      "number": 36,
+      "part": 5,
+      "anchor": "#ch36",
+      "endnotes": {
+        "file": "OEBPS/9781429969352_not01.xhtml",
+        "group": "36: Life as a Story"
+      },
+      "footnotes": []
+    },
+    {
+      "id": "chapter-37",
+      "kind": "chapter",
+      "title": "Experienced Well-Being",
+      "titleZhWorking": "体验幸福感",
+      "sourceFiles": [
+        "OEBPS/9781429969352_ch37.xhtml"
+      ],
+      "estimatedEnglishWords": 2703,
+      "imageElements": 0,
+      "tableElements": 0,
+      "sections": [
+        "Experienced Well-Being",
+        "Speaking of Experienced Well-Being"
+      ],
+      "status": "not_started",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started",
+      "number": 37,
+      "part": 5,
+      "anchor": "#ch37",
+      "endnotes": {
+        "file": "OEBPS/9781429969352_not01.xhtml",
+        "group": "37: Experienced Well-Being"
+      },
+      "footnotes": []
+    },
+    {
+      "id": "chapter-38",
+      "kind": "chapter",
+      "title": "Thinking About Life",
+      "titleZhWorking": "思考人生",
+      "sourceFiles": [
+        "OEBPS/9781429969352_ch38.xhtml"
+      ],
+      "estimatedEnglishWords": 4127,
+      "imageElements": 1,
+      "tableElements": 0,
+      "sections": [
+        "The Focusing Illusion",
+        "Time and Time Again",
+        "Speaking of Thinking About Life"
+      ],
+      "status": "not_started",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started",
+      "number": 38,
+      "part": 5,
+      "anchor": "#ch38",
+      "endnotes": {
+        "file": "OEBPS/9781429969352_not01.xhtml",
+        "group": "38: Thinking About Life"
+      },
+      "footnotes": []
+    },
+    {
+      "id": "conclusions",
+      "kind": "conclusion",
+      "title": "Conclusions",
+      "titleZhWorking": "结语",
+      "sourceFiles": [
+        "OEBPS/9781429969352_bm01.xhtml"
+      ],
+      "estimatedEnglishWords": 4690,
+      "imageElements": 0,
+      "tableElements": 0,
+      "sections": [
+        "Two Selves",
+        "Econs and Humans",
+        "Two Systems"
+      ],
+      "status": "not_started",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started",
+      "endnotes": {
+        "file": "OEBPS/9781429969352_not01.xhtml",
+        "group": "Conclusions"
+      }
+    },
+    {
+      "id": "appendix-a",
+      "kind": "appendix",
+      "title": "Judgment Under Uncertainty: Heuristics and Biases",
+      "titleZhWorking": "不确定性下的判断：启发式与偏差",
+      "sourceFiles": [
+        "OEBPS/9781429969352_bm02.xhtml",
+        "OEBPS/9781429969352_dm02.xhtml",
+        "OEBPS/footnote7.xhtml"
+      ],
+      "estimatedEnglishWords": 8304,
+      "imageElements": 4,
+      "tableElements": 0,
+      "sections": [
+        "Representativeness",
+        "Availability",
+        "Adjustment and Anchoring",
+        "Discussion",
+        "Summary",
+        "Notes"
+      ],
+      "status": "not_started",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started",
+      "authors": [
+        "Amos Tversky",
+        "Daniel Kahneman"
+      ],
+      "footnotes": [
+        "OEBPS/footnote7.xhtml"
+      ]
+    },
+    {
+      "id": "appendix-b",
+      "kind": "appendix",
+      "title": "Choices, Values, and Frames",
+      "titleZhWorking": "选择、价值与框架",
+      "sourceFiles": [
+        "OEBPS/9781429969352_bm03.xhtml",
+        "OEBPS/footnote8.xhtml"
+      ],
+      "estimatedEnglishWords": 8442,
+      "imageElements": 2,
+      "tableElements": 0,
+      "sections": [
+        "Risky Choice",
+        "Framing of Outcomes",
+        "The Psychophysics of Chances",
+        "Formulation Effects",
+        "Transactions and Trades",
+        "Losses and Costs",
+        "Concluding Remarks",
+        "References"
+      ],
+      "status": "not_started",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started",
+      "authors": [
+        "Daniel Kahneman",
+        "Amos Tversky"
+      ],
+      "footnotes": [
+        "OEBPS/footnote8.xhtml"
+      ]
+    },
+    {
+      "id": "acknowledgments",
+      "kind": "acknowledgments",
+      "title": "Acknowledgments",
+      "titleZhWorking": "致谢",
+      "sourceFiles": [
+        "OEBPS/9781429969352_ack01.xhtml"
+      ],
+      "estimatedEnglishWords": 258,
+      "imageElements": 0,
+      "tableElements": 0,
+      "sections": [
+        "致谢全文"
+      ],
+      "status": "not_started",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started"
+    },
+    {
+      "id": "notes",
+      "kind": "notes",
+      "title": "Notes",
+      "titleZhWorking": "集中尾注",
+      "sourceFiles": [
+        "OEBPS/9781429969352_notdis.xhtml",
+        "OEBPS/9781429969352_not01.xhtml"
+      ],
+      "estimatedEnglishWords": 16572,
+      "imageElements": 0,
+      "tableElements": 0,
+      "sections": [
+        "尾注说明",
+        "Introduction",
+        "1: The Characters of the Story",
+        "2: Attention and Effort",
+        "3: The Lazy Controller",
+        "4: The Associative Machine",
+        "5: Cognitive Ease",
+        "6: Norms, Surprises, and Causes",
+        "7: A Machine for Jumping to Conclusions",
+        "8: How Judgments Happen",
+        "9: Answering an Easier Question",
+        "10: The Law of Small Numbers",
+        "11: Anchors",
+        "12: The Science of Availability",
+        "13: Availability, Emotion, and Risk",
+        "14: Tom W’s Specialty",
+        "15: Linda: Less is More",
+        "16: Causes Trump Statistics",
+        "17: Regression to the Mean",
+        "18: Taming Intuitive Predictions",
+        "19: The Illusion of Understanding",
+        "20: The Illusion of Validity",
+        "21: Intuitions Vs. Formulas",
+        "22: Expert Intuition: When Can We Trust It?",
+        "23: The Outside View",
+        "24: The Engine of Capitalism",
+        "25: Bernoulli’s Errors",
+        "26: Prospect Theory",
+        "27: The Endowment Effect",
+        "28: Bad Events",
+        "29: The Fourfold Pattern",
+        "30: Rare Events",
+        "31: Risk Policies",
+        "32: Keeping Score",
+        "33: Reversals",
+        "34: Frames and Reality",
+        "35: Two Selves",
+        "36: Life as a Story",
+        "37: Experienced Well-Being",
+        "38: Thinking About Life",
+        "Conclusions"
+      ],
+      "status": "not_started",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started",
+      "handling": "按实际引文短语或链接定位到导言、38 章与结语；全书核对仅一次，不重复译作新注；保存作者、文献、年份和链接；未确认归属另列"
+    },
+    {
+      "id": "index",
+      "kind": "index",
+      "title": "Index",
+      "titleZhWorking": "索引",
+      "sourceFiles": [
+        "OEBPS/9781429969352_ind01.xhtml"
+      ],
+      "estimatedEnglishWords": 3229,
+      "imageElements": 0,
+      "tableElements": 0,
+      "sections": [
+        "索引条目、层级、原书页码与交叉引用"
+      ],
+      "status": "not_started",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started"
+    },
+    {
+      "id": "about-the-author",
+      "kind": "author_bio",
+      "title": "About the Author",
+      "titleZhWorking": "作者简介",
+      "sourceFiles": [
+        "OEBPS/abouttheauthor.xhtml"
+      ],
+      "estimatedEnglishWords": 57,
+      "imageElements": 1,
+      "tableElements": 0,
+      "sections": [
+        "作者简介及图片来源"
+      ],
+      "status": "not_started",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started"
+    },
+    {
+      "id": "also-by",
+      "kind": "bibliography",
+      "title": "Also by Daniel Kahneman",
+      "titleZhWorking": "作者其他作品",
+      "sourceFiles": [
+        "OEBPS/9781429969352_adc01.xhtml"
+      ],
+      "estimatedEnglishWords": 68,
+      "imageElements": 0,
+      "tableElements": 0,
+      "sections": [
+        "书目与介绍、链接"
+      ],
+      "status": "not_started",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started"
+    },
+    {
+      "id": "newsletter",
+      "kind": "publisher_material",
+      "title": "Newsletter Sign-up",
+      "titleZhWorking": "出版方通讯订阅信息",
+      "sourceFiles": [
+        "OEBPS/newsletter.xhtml"
+      ],
+      "estimatedEnglishWords": 47,
+      "imageElements": 2,
+      "tableElements": 0,
+      "sections": [
+        "实际收录文案与原链接；不补写外部内容"
+      ],
+      "status": "not_started",
+      "translatorSelfReviewStatus": "not_started",
+      "independentReviewStatus": "not_started"
+    }
+  ]
+}

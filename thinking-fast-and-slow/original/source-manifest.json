@@ -1,0 +1,30 @@
+{
+  "format": "EPUB",
+  "title": "Thinking, Fast and Slow",
+  "authors": [
+    "Daniel Kahneman"
+  ],
+  "publisher": "Farrar, Straus and Giroux",
+  "copyrightYear": 2011,
+  "metadataDate": "2017-02-02T00:00:00+00:00",
+  "edition": "未标明版次；以本次实际上传 EPUB 为唯一来源",
+  "identifier": "9781429969352",
+  "filename": "Thinking-Fast-and-Slow-English.epub",
+  "uploadedFilename": "Thinking, Fast and Slow (Daniel Kahneman) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+  "sha256": "42b95962005cffe54197bc782d75ab5c75e58df8a2edbfc26ccbaad86c927bd3",
+  "sizeBytes": 4038963,
+  "opf": "OEBPS/9781429969352.opf",
+  "ncx": "OEBPS/toc.ncx",
+  "manifestItems": 103,
+  "spineItems": 70,
+  "zipEntries": 107,
+  "zipIntegrity": "passed",
+  "manifestPathCheck": "all present",
+  "archive": {
+    "status": "uploaded_private_library",
+    "location": "/my-book/thinking-fast-and-slow/original/Thinking-Fast-and-Slow-English.epub",
+    "verifiedSizeBytes": 4038963
+  },
+  "repositoryBinaryStatus": "not_uploaded_public_repository",
+  "publicDistributionPermission": "not_verified"
+}
