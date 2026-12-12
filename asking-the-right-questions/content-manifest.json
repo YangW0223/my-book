@@ -310,16 +310,16 @@
       "title": "Are Any Statistics Deceptive?",
       "titleZhWorking": "统计数据是否具有误导性？",
       "estimatedEnglishWords": 3782,
-      "chapterSectionAuditStatus": "60/60 source-draft blocks three-pass translator self-reviewed; graph PDF149 and exhibit151 visibly inspected; exact graph reproduction independent pending.",
+      "chapterSectionAuditStatus": "Actual PDF pages 148–157 and 60 source/draft blocks reviewed; 13 historical items rechecked; 12 local corrections (9 newly recorded defects, 3 existing issue updates; 16 changed blocks), one source-figure question, vector chart evidence registered; independent confirmation pending.",
       "translatorSelfReviewStatus": "completed_pending_independent_review",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/chapter-10.json",
       "sourceBlockCount": 60,
       "draftPath": "drafts/chapter-10.json",
       "issueLogPath": "issues/chapter-10.md",
-      "openIssueCount": 13,
+      "openIssueCount": 23,
       "sourceSha256": "6c9681a26f82fce83eafb5a407aace5e8f7dba3e9820d2cce82a2d730a5cf792",
-      "draftSha256": "3b97b3f2ef043406b3d6de58fd156bc1fa9b19a827c00366624a3ca955e39755",
+      "draftSha256": "57c5b60f1789ee0ddd564ca37cf7ff3f1686306f856433da68d1e88db5b697ba",
       "selfReviewReportPath": "proofreading/chapter-10.md"
     },
     {
@@ -470,16 +470,16 @@
   "issueTriage": {
     "path": "issues/triage.json",
     "sourceSnapshot": "b3ffe256020b1dae16462b37f053e14b681a609f",
-    "totalUnclosed": 278,
+    "totalUnclosed": 288,
     "counts": {
-      "recorded_defect": 168,
-      "translation_risk": 27,
-      "source_question": 17,
+      "recorded_defect": 178,
+      "translation_risk": 26,
+      "source_question": 18,
       "visual_task": 19,
       "acceptance_check": 47
     },
     "statusCounts": {
-      "fixed_pending_review": 168,
+      "fixed_pending_review": 178,
       "needs_verification": 44,
       "layout_pending": 19,
       "pending_check": 47

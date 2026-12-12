@@ -30,3 +30,27 @@
 - **P1**：`p155-006/p156-002` 英文 `televisions and television / stands`，中文跨页错配引入“电视机和电视机或电视柜”的重复，现拼接后为“电视机和电视柜”。
 - **P2**：`p152-002` 补足 `Some, or even many` 里的“甚至许多人”；`p148-007` 去印刷页码括注、`p152-003` 移除无原文的“原书称”，保持作者历史叙述。
 - 修改后草稿 SHA-256：`3b97b3f2ef043406b3d6de58fd156bc1fa9b19a827c00366624a3ca955e39755`。译者局部修订不算独立审校或正式发布。
+
+
+## 2026-12-12 · 第10章全单元原件复核与柱高证据
+
+- 基准提交 `3a31fd05205662bde93e7636865746d04133bd71`；原件重新计算SHA-256 `0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544`，191页。对照PDF148–157页、全部60个英中块，查看原版页面与图149/151。受审源/旧稿SHA-256 `6c9681a26f82fce83eafb5a407aace5e8f7dba3e9820d2cce82a2d730a5cf792` / `3b97b3f2ef043406b3d6de58fd156bc1fa9b19a827c00366624a3ca955e39755` 与manifest一致。规范化英数字符SHA一致7/10页，计数一致10/10页；哈希不匹配页148、149、151。不以计数代替语义或图文核验。
+- 对图149读取PDF矢量矩形，核对Graph1轴950–1000、Graph2轴0–1000及各柱实际坐标；[坐标证据](./chapter-10-chart-evidence.json)。按线性轴反推的数值约972.0/987.5/955.0和973.0/990.7/950.7；不是原始票数，实际视觉差异不能用自行假设的统一数据替代。图形正式复现仍待G3。
+- 历史13项补证，本轮修订12项（P1 7、P2 5；9项新增、3项沿用原编号），实际修改16个译文块。新增1项原图疑点，不计译文错误。所有统计数字与历史例证按原书范围处理，不作现时医疗或历史事实核验。
+
+| ID／来源块 | 等级 | 英文依据 | 修订原因 |
+|---|---|---|---|
+| C10-IND-01 · p148-006 | P2 | often inappropriately | 恢复原文的频率。 |
+| C10-12 · p149-003/p149-004 | P1 | Graph 1 / Graph 2 | 原书两图未标柱顶精确数值；实际矢量坐标换算略有不同。删除译者添加的同一统计信息断言，保留图中文字；实际柱高见单独证据。 |
+| C10-IND-02 · p150-002 | P2 | people actually feel about their neighborhoods | 原书没有all的全称量词。 |
+| C10-IND-03 · p152-002 | P2 | outcomes quite distant from the average are to be expected | 不是仅可能，而是应当预期会出现远离均值的结果。 |
+| C10-IND-04 · p152-003 | P1 | validity only to the extent that ... accurate and consistent | 原文强调指控有效性与仪器准确性、一致性之间的程度关系。 |
+| C10-07 · p153-004/p153-005/p153-006 | P1 | most of the thefts ... of electronic gadgets / Of the 75 people responding | 两个案例均须严格区分统计单位与分母；盗窃事件不等于全部物品数量，75人为回答调查的人，不一定是全部受访对象。 |
+| C10-IND-05 · p154-003 | P1 | people were afflicted with AIDS | 恢复患病人数这一统计对象；不把患病改成笼统的受到影响，不用历史数字推出现时结论。 |
+| C10-IND-06 · p155-006/p157-003/p157-004 | P1 | number of home-related injuries / total number of household injuries | 统计对象是伤害次数而非受伤人数，避免改变分母和事件单位。 |
+| C10-13 · p155-006/p156-002 | P2 | television / stands each year | 修复跨页引号，保持同一引用边界。 |
+| C10-IND-07 · p156-003 | P1 | binge drinkers | binge drinking是一次性过量饮酒行为，不等同于一般大量饮酒或长期酗酒。 |
+| C10-IND-08 · p156-007 | P2 | particularly close senate races | 竞选竞争激烈的对象为选举，不是候选人所在选区；参议院按州竞选，原文未增加地理概念。 |
+| C10-IND-09 · p157-004 | P1 | it is only logical that ... would also rise / children’s deaths in the home in the past | 恢复原示范回答的推理力度及同口径比较对象，不能遗漏在家中死亡这一地点条件。 |
+
+- 新草稿SHA-256 `57c5b60f1789ee0ddd564ca37cf7ff3f1686306f856433da68d1e88db5b697ba`；英文源及稳定ID不变。独立审校身份/隔离证据尚无，G2–G5未放行。

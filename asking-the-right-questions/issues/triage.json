@@ -4,16 +4,16 @@
   "sourceSnapshot": "b3ffe256020b1dae16462b37f053e14b681a609f",
   "date": "2026-12-12",
   "scope": "历史编号保留，新增原件复核发现；分类及复核不构成独立G2放行",
-  "count": 278,
+  "count": 288,
   "counts": {
-    "recorded_defect": 168,
-    "translation_risk": 27,
-    "source_question": 17,
+    "recorded_defect": 178,
+    "translation_risk": 26,
+    "source_question": 18,
     "visual_task": 19,
     "acceptance_check": 47
   },
   "statusCounts": {
-    "fixed_pending_review": 168,
+    "fixed_pending_review": 178,
     "needs_verification": 44,
     "layout_pending": 19,
     "pending_check": 47
@@ -1452,7 +1452,16 @@
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-10.md"
+      "recordPath": "issues/chapter-10.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "3a31fd05205662bde93e7636865746d04133bd71",
+        "scope": "p148-005/p148-006",
+        "result": "1%故意保留歧义，不改成百分点。",
+        "independence": "not_verified",
+        "sourceSha256": "6c9681a26f82fce83eafb5a407aace5e8f7dba3e9820d2cce82a2d730a5cf792",
+        "draftSha256": "57c5b60f1789ee0ddd564ca37cf7ff3f1686306f856433da68d1e88db5b697ba"
+      }
     },
     {
       "id": "C10-02",
@@ -1462,7 +1471,16 @@
       "gate": "G2/G3",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-10.md"
+      "recordPath": "issues/chapter-10.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "3a31fd05205662bde93e7636865746d04133bd71",
+        "scope": "p149-003/p149-004",
+        "result": "双图轴域、刻度、类别和实际矢量柱高已核对；近似数值不完全一致，证据另存，不强行重绘成同一数据。",
+        "independence": "not_verified",
+        "sourceSha256": "6c9681a26f82fce83eafb5a407aace5e8f7dba3e9820d2cce82a2d730a5cf792",
+        "draftSha256": "57c5b60f1789ee0ddd564ca37cf7ff3f1686306f856433da68d1e88db5b697ba"
+      }
     },
     {
       "id": "C10-03",
@@ -1472,7 +1490,16 @@
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-10.md"
+      "recordPath": "issues/chapter-10.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "3a31fd05205662bde93e7636865746d04133bd71",
+        "scope": "p149-007",
+        "result": "问号为装饰图标，标题与问题框分别保留。",
+        "independence": "not_verified",
+        "sourceSha256": "6c9681a26f82fce83eafb5a407aace5e8f7dba3e9820d2cce82a2d730a5cf792",
+        "draftSha256": "57c5b60f1789ee0ddd564ca37cf7ff3f1686306f856433da68d1e88db5b697ba"
+      }
     },
     {
       "id": "C10-04",
@@ -1482,7 +1509,16 @@
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-10.md"
+      "recordPath": "issues/chapter-10.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "3a31fd05205662bde93e7636865746d04133bd71",
+        "scope": "p150-004/p150-005/p151-003/p151-004",
+        "result": "220万、83万、3500万以上、12.8小时和20年核对。原书中位数描述为教学简化，重复值和偶数样本未明确说明；学习时长段众数/中位数与均值比较有疑点，原文保留，待独立审校决定译注。",
+        "independence": "not_verified",
+        "sourceSha256": "6c9681a26f82fce83eafb5a407aace5e8f7dba3e9820d2cce82a2d730a5cf792",
+        "draftSha256": "57c5b60f1789ee0ddd564ca37cf7ff3f1686306f856433da68d1e88db5b697ba"
+      }
     },
     {
       "id": "C10-05",
@@ -1492,7 +1528,16 @@
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-10.md"
+      "recordPath": "issues/chapter-10.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "3a31fd05205662bde93e7636865746d04133bd71",
+        "scope": "p151-005/p152-002",
+        "result": "中位数十个月与八十岁以上的数量措辞按原书保留，不作当代医疗建议。",
+        "independence": "not_verified",
+        "sourceSha256": "6c9681a26f82fce83eafb5a407aace5e8f7dba3e9820d2cce82a2d730a5cf792",
+        "draftSha256": "57c5b60f1789ee0ddd564ca37cf7ff3f1686306f856433da68d1e88db5b697ba"
+      }
     },
     {
       "id": "C10-06",
@@ -1502,17 +1547,36 @@
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-10.md"
+      "recordPath": "issues/chapter-10.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "3a31fd05205662bde93e7636865746d04133bd71",
+        "scope": "p152-003",
+        "result": "气压测量先后、温度及法院说法按原书保留，未外部核验历史裁判。",
+        "independence": "not_verified",
+        "sourceSha256": "6c9681a26f82fce83eafb5a407aace5e8f7dba3e9820d2cce82a2d730a5cf792",
+        "draftSha256": "57c5b60f1789ee0ddd564ca37cf7ff3f1686306f856433da68d1e88db5b697ba"
+      }
     },
     {
       "id": "C10-07",
       "unit": "chapter-10",
-      "category": "translation_risk",
-      "status": "needs_verification",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
       "gate": "G2",
-      "revisionReported": false,
+      "revisionReported": true,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-10.md"
+      "recordPath": "issues/chapter-10.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "3a31fd05205662bde93e7636865746d04133bd71",
+        "scope": "p153-004/p153-005/p153-006",
+        "result": "两个案例均须严格区分统计单位与分母；盗窃事件不等于全部物品数量，75人为回答调查的人，不一定是全部受访对象。 待独立确认。",
+        "independence": "not_verified",
+        "sourceSha256": "6c9681a26f82fce83eafb5a407aace5e8f7dba3e9820d2cce82a2d730a5cf792",
+        "draftSha256": "57c5b60f1789ee0ddd564ca37cf7ff3f1686306f856433da68d1e88db5b697ba"
+      },
+      "severity": "P1"
     },
     {
       "id": "C10-08",
@@ -1522,7 +1586,16 @@
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-10.md"
+      "recordPath": "issues/chapter-10.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "3a31fd05205662bde93e7636865746d04133bd71",
+        "scope": "p154-003/p154-004",
+        "result": "54,000÷300,000,000=0.018%，约0.02%，恢复患病对象，保留历史教学示例。",
+        "independence": "not_verified",
+        "sourceSha256": "6c9681a26f82fce83eafb5a407aace5e8f7dba3e9820d2cce82a2d730a5cf792",
+        "draftSha256": "57c5b60f1789ee0ddd564ca37cf7ff3f1686306f856433da68d1e88db5b697ba"
+      }
     },
     {
       "id": "C10-09",
@@ -1532,7 +1605,16 @@
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-10.md"
+      "recordPath": "issues/chapter-10.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "3a31fd05205662bde93e7636865746d04133bd71",
+        "scope": "p155-005…p157-004",
+        "result": "三篇练习、两篇示范回答；各数值及家庭事故次数、暴饮术语、跨页引号已核查，不补答案。",
+        "independence": "not_verified",
+        "sourceSha256": "6c9681a26f82fce83eafb5a407aace5e8f7dba3e9820d2cce82a2d730a5cf792",
+        "draftSha256": "57c5b60f1789ee0ddd564ca37cf7ff3f1686306f856433da68d1e88db5b697ba"
+      }
     },
     {
       "id": "C10-10",
@@ -1542,7 +1624,16 @@
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-10.md"
+      "recordPath": "issues/chapter-10.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "3a31fd05205662bde93e7636865746d04133bd71",
+        "scope": "148–157",
+        "result": "原件10页、60个ID及所有正文、图文对应阅读；图形复现待G3。",
+        "independence": "not_verified",
+        "sourceSha256": "6c9681a26f82fce83eafb5a407aace5e8f7dba3e9820d2cce82a2d730a5cf792",
+        "draftSha256": "57c5b60f1789ee0ddd564ca37cf7ff3f1686306f856433da68d1e88db5b697ba"
+      }
     },
     {
       "id": "C10-11",
@@ -1552,7 +1643,16 @@
       "gate": "G2",
       "revisionReported": true,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-10.md"
+      "recordPath": "issues/chapter-10.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "3a31fd05205662bde93e7636865746d04133bd71",
+        "scope": "p150-005",
+        "result": "原书三类平均数，未新增至少；定义按原书保留。",
+        "independence": "not_verified",
+        "sourceSha256": "6c9681a26f82fce83eafb5a407aace5e8f7dba3e9820d2cce82a2d730a5cf792",
+        "draftSha256": "57c5b60f1789ee0ddd564ca37cf7ff3f1686306f856433da68d1e88db5b697ba"
+      }
     },
     {
       "id": "C10-12",
@@ -1562,7 +1662,16 @@
       "gate": "G2",
       "revisionReported": true,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-10.md"
+      "recordPath": "issues/chapter-10.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "3a31fd05205662bde93e7636865746d04133bd71",
+        "scope": "p149-003/p149-004",
+        "result": "原书两图未标柱顶精确数值；实际矢量坐标换算略有不同。删除译者添加的同一统计信息断言，保留图中文字；实际柱高见单独证据。 待独立确认。",
+        "independence": "not_verified",
+        "sourceSha256": "6c9681a26f82fce83eafb5a407aace5e8f7dba3e9820d2cce82a2d730a5cf792",
+        "draftSha256": "57c5b60f1789ee0ddd564ca37cf7ff3f1686306f856433da68d1e88db5b697ba"
+      }
     },
     {
       "id": "C10-13",
@@ -1572,7 +1681,16 @@
       "gate": "G2",
       "revisionReported": true,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-10.md"
+      "recordPath": "issues/chapter-10.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "3a31fd05205662bde93e7636865746d04133bd71",
+        "scope": "p155-006/p156-002",
+        "result": "修复跨页引号，保持同一引用边界。 待独立确认。",
+        "independence": "not_verified",
+        "sourceSha256": "6c9681a26f82fce83eafb5a407aace5e8f7dba3e9820d2cce82a2d730a5cf792",
+        "draftSha256": "57c5b60f1789ee0ddd564ca37cf7ff3f1686306f856433da68d1e88db5b697ba"
+      }
     },
     {
       "id": "C11-01",
@@ -4941,6 +5059,205 @@
         "independence": "not_verified",
         "sourceSha256": "a23d30f8f9ede166954e68ea036e885ba172b7eac6f3e2ed0a4f045fcd33e910",
         "draftSha256": "a6c883e604c09b345143b5b76500dfe53e03175c45c5d116ba931b143122db20"
+      }
+    },
+    {
+      "id": "C10-IND-01",
+      "unit": "chapter-10",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-10.md",
+      "severity": "P2",
+      "summary": "恢复原文的频率。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "3a31fd05205662bde93e7636865746d04133bd71",
+        "scope": "p148-006",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "6c9681a26f82fce83eafb5a407aace5e8f7dba3e9820d2cce82a2d730a5cf792",
+        "draftSha256": "57c5b60f1789ee0ddd564ca37cf7ff3f1686306f856433da68d1e88db5b697ba"
+      }
+    },
+    {
+      "id": "C10-IND-02",
+      "unit": "chapter-10",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-10.md",
+      "severity": "P2",
+      "summary": "原书没有all的全称量词。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "3a31fd05205662bde93e7636865746d04133bd71",
+        "scope": "p150-002",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "6c9681a26f82fce83eafb5a407aace5e8f7dba3e9820d2cce82a2d730a5cf792",
+        "draftSha256": "57c5b60f1789ee0ddd564ca37cf7ff3f1686306f856433da68d1e88db5b697ba"
+      }
+    },
+    {
+      "id": "C10-IND-03",
+      "unit": "chapter-10",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-10.md",
+      "severity": "P2",
+      "summary": "不是仅可能，而是应当预期会出现远离均值的结果。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "3a31fd05205662bde93e7636865746d04133bd71",
+        "scope": "p152-002",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "6c9681a26f82fce83eafb5a407aace5e8f7dba3e9820d2cce82a2d730a5cf792",
+        "draftSha256": "57c5b60f1789ee0ddd564ca37cf7ff3f1686306f856433da68d1e88db5b697ba"
+      }
+    },
+    {
+      "id": "C10-IND-04",
+      "unit": "chapter-10",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-10.md",
+      "severity": "P1",
+      "summary": "原文强调指控有效性与仪器准确性、一致性之间的程度关系。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "3a31fd05205662bde93e7636865746d04133bd71",
+        "scope": "p152-003",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "6c9681a26f82fce83eafb5a407aace5e8f7dba3e9820d2cce82a2d730a5cf792",
+        "draftSha256": "57c5b60f1789ee0ddd564ca37cf7ff3f1686306f856433da68d1e88db5b697ba"
+      }
+    },
+    {
+      "id": "C10-IND-05",
+      "unit": "chapter-10",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-10.md",
+      "severity": "P1",
+      "summary": "恢复患病人数这一统计对象；不把患病改成笼统的受到影响，不用历史数字推出现时结论。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "3a31fd05205662bde93e7636865746d04133bd71",
+        "scope": "p154-003",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "6c9681a26f82fce83eafb5a407aace5e8f7dba3e9820d2cce82a2d730a5cf792",
+        "draftSha256": "57c5b60f1789ee0ddd564ca37cf7ff3f1686306f856433da68d1e88db5b697ba"
+      }
+    },
+    {
+      "id": "C10-IND-06",
+      "unit": "chapter-10",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-10.md",
+      "severity": "P1",
+      "summary": "统计对象是伤害次数而非受伤人数，避免改变分母和事件单位。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "3a31fd05205662bde93e7636865746d04133bd71",
+        "scope": "p155-006/p157-003/p157-004",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "6c9681a26f82fce83eafb5a407aace5e8f7dba3e9820d2cce82a2d730a5cf792",
+        "draftSha256": "57c5b60f1789ee0ddd564ca37cf7ff3f1686306f856433da68d1e88db5b697ba"
+      }
+    },
+    {
+      "id": "C10-IND-07",
+      "unit": "chapter-10",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-10.md",
+      "severity": "P1",
+      "summary": "binge drinking是一次性过量饮酒行为，不等同于一般大量饮酒或长期酗酒。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "3a31fd05205662bde93e7636865746d04133bd71",
+        "scope": "p156-003",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "6c9681a26f82fce83eafb5a407aace5e8f7dba3e9820d2cce82a2d730a5cf792",
+        "draftSha256": "57c5b60f1789ee0ddd564ca37cf7ff3f1686306f856433da68d1e88db5b697ba"
+      }
+    },
+    {
+      "id": "C10-IND-08",
+      "unit": "chapter-10",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-10.md",
+      "severity": "P2",
+      "summary": "竞选竞争激烈的对象为选举，不是候选人所在选区；参议院按州竞选，原文未增加地理概念。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "3a31fd05205662bde93e7636865746d04133bd71",
+        "scope": "p156-007",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "6c9681a26f82fce83eafb5a407aace5e8f7dba3e9820d2cce82a2d730a5cf792",
+        "draftSha256": "57c5b60f1789ee0ddd564ca37cf7ff3f1686306f856433da68d1e88db5b697ba"
+      }
+    },
+    {
+      "id": "C10-IND-09",
+      "unit": "chapter-10",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-10.md",
+      "severity": "P1",
+      "summary": "恢复原示范回答的推理力度及同口径比较对象，不能遗漏在家中死亡这一地点条件。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "3a31fd05205662bde93e7636865746d04133bd71",
+        "scope": "p157-004",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "6c9681a26f82fce83eafb5a407aace5e8f7dba3e9820d2cce82a2d730a5cf792",
+        "draftSha256": "57c5b60f1789ee0ddd564ca37cf7ff3f1686306f856433da68d1e88db5b697ba"
+      }
+    },
+    {
+      "id": "C10-SRC-01",
+      "unit": "chapter-10",
+      "category": "source_question",
+      "status": "needs_verification",
+      "gate": "G2/G3",
+      "revisionReported": false,
+      "recordPath": "issues/chapter-10.md",
+      "summary": "双图矢量坐标反推数值略有差别，原图未标精确数值，不应认定相同原始票数或强行统一。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "3a31fd05205662bde93e7636865746d04133bd71",
+        "scope": "p149-003/p149-004",
+        "result": "实际PDF矢量坐标记录见proofreading/chapter-10-chart-evidence.json",
+        "independence": "not_verified",
+        "sourceSha256": "6c9681a26f82fce83eafb5a407aace5e8f7dba3e9820d2cce82a2d730a5cf792",
+        "draftSha256": "57c5b60f1789ee0ddd564ca37cf7ff3f1686306f856433da68d1e88db5b697ba"
       }
     }
   ]
