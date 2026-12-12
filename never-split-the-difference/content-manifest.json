@@ -490,15 +490,34 @@
       "noteCount": 4,
       "draftStatus": "partial_draft",
       "sourceBlockCount": 208,
-      "translatedBlockCount": 206,
-      "partialBlockCount": 2,
+      "translatedBlockCount": 207,
+      "partialBlockCount": 1,
       "notesTranslatedCount": 4,
       "sourceFileSha256": "8f266dbc2d98059be5df253f66c021eed8884be9a560cb9574a7301c9fef9a44",
-      "draftFileSha256": "613937d6c4bcd0cb4507a403ecccc3ad477efc73e7ba3da28dd5c722ed74f50c",
+      "draftFileSha256": "93ffac0bab818a9cd5ba87c8818c4eb6d7c79ea98e81711b8bb2b9cad98f11ca",
       "storage": "private_library",
       "sourceArchivePath": "/my-book/never-split-the-difference/sources/chapter-6.json",
       "draftArchivePath": "/my-book/never-split-the-difference/drafts/chapter-6.json",
-      "reviewArchivePath": "/my-book/never-split-the-difference/proofreading/chapter-6.md"
+      "reviewArchivePath": "/my-book/never-split-the-difference/proofreading/chapter-6.md",
+      "selfReview": {
+        "date": "2026-12-12",
+        "stage": "ordinary_blocks_three_pass_review",
+        "ordinaryBlockCoverage": 207,
+        "partialContextBlocks": 1,
+        "noteCoverage": 4,
+        "revisedTextBlocks": 92,
+        "restoredBlocks": [
+          "chapter-6-b0006"
+        ],
+        "issueCounts": {
+          "P0": 1,
+          "P1": 11,
+          "P2": 80
+        },
+        "priorDraftSha256": "613937d6c4bcd0cb4507a403ecccc3ad477efc73e7ba3da28dd5c722ed74f50c",
+        "independentReview": false,
+        "fullChapterPass": false
+      }
     },
     {
       "id": "chapter-7",
@@ -1060,7 +1079,7 @@
     "estimatedMainChapterWords": 74120,
     "sourceSpineItems": 24,
     "plannedEntries": 22,
-    "draftCount": 15,
+    "draftCount": 12,
     "independentReviewedCount": 0,
     "publishedCount": 0,
     "partialDraftCount": 7
@@ -1083,10 +1102,10 @@
     "independentReviewPassed": false,
     "publicationVerified": false,
     "latestTargetedCheck": {
-      "entryId": "chapter-5",
-      "scope": "chapter_5_only; prior whole-book snapshot retained",
-      "privateEvidencePath": "/my-book/never-split-the-difference/proofreading/chapter-5-check.json",
-      "sha256": "3deba4b370643c8aca176870b02de76ced6e1303553a89d63ad77b3458776b78",
+      "entryId": "chapter-6",
+      "scope": "chapter_6_only; prior whole-book snapshot retained",
+      "privateEvidencePath": "/my-book/never-split-the-difference/proofreading/chapter-6-check.json",
+      "sha256": "62310c968e7caa1f3e02659e224ec841a3565cce944d4cc3c2f39648bb0b2a23",
       "sourceDraftHashPairMatched": true
     }
   }

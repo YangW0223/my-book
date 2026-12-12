@@ -8,3 +8,10 @@
 - 局部复核：前景理论、确定性效应、损失厌恶、锚定与调整效应、互惠、不凑整的数字、薪资报价及附加条件；原文称谓不一致单独登记，保留作者原述。
 - 私人来源：`/my-book/never-split-the-difference/sources/chapter-6.json`；私人草稿：`/my-book/never-split-the-difference/drafts/chapter-6.json`；私人审校记录：`/my-book/never-split-the-difference/proofreading/chapter-6.md`。
 - 无正式HTML、无网站构建或公开正文发布。
+
+## 2026-12-12 三遍译者自检
+
+- 第6章逐块回对来源，207/208个正文块、4条尾注完成三遍译者自检，补齐1个原概述块，修订92个正文块。1个来源块保留概述，整章G1及G2未放行。
+- 保留概述的来源块为 `chapter-6-b0007`。
+- 修订前草稿 SHA-256 `613937d6c4bcd0cb4507a403ecccc3ad477efc73e7ba3da28dd5c722ed74f50c`。修订后草稿 SHA-256 `93ffac0bab818a9cd5ba87c8818c4eb6d7c79ea98e81711b8bb2b9cad98f11ca`。
+- 私人审校记录 SHA-256 `69db09a52a1211664a2c2c80ff6bfedd5060444c0e2bc5e9d31e701257bc76e3`，定向检查 SHA-256 `62310c968e7caa1f3e02659e224ec841a3565cce944d4cc3c2f39648bb0b2a23`。 本章ID、顺序、非空、原注和稿件回读校验通过。
