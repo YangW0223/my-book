@@ -1419,13 +1419,13 @@
     "date": "2026-12-12",
     "status": "passed",
     "privateEvidencePath": "/my-book/never-split-the-difference/proofreading/99-structure-audit.json",
-    "sha256": "a2517bb30282263e14a1176219017ce64071ef5b6a44a5b137b8198a2a7d9be5",
+    "sha256": "33acd3d130d643f3433475e299f0e93e0e4c21ecee0adc90aff1a3cdc3df964c",
     "items": 22,
     "spineResources": 24,
     "imageResources": 3,
     "totalBlocks": 3206,
-    "ordinaryDraftBlocks": 3148,
-    "partialBlocks": 58,
+    "ordinaryDraftBlocks": 3193,
+    "partialBlocks": 13,
     "notes": 23,
     "sourceDraftHashPairsMatched": 22,
     "fullSemanticReviewPassed": false,
@@ -1437,6 +1437,50 @@
       "privateEvidencePath": "/my-book/never-split-the-difference/proofreading/chapter-10-check.json",
       "sha256": "261763c23e059454408fd94c3f324874443317a4247f390d8f87d8693ae43275",
       "sourceDraftHashPairMatched": true
+    },
+    "latestWholeBookCheck": {
+      "date": "2026-12-12",
+      "scope": "reading_structure_and_focal_terminology",
+      "tableOfContents": {
+        "localLinks": 291,
+        "originalKindleOnlyLinks": 1,
+        "ncxEntries": 29,
+        "chapterHeadingsAligned": 10,
+        "exactPagebreakLabels": 260,
+        "linksWithMoreThanOneMatchingSourceElement": []
+      },
+      "index": {
+        "indexBlocks": 758,
+        "sourcePageAnchors": 273,
+        "distinctReferencedPages": 252,
+        "pageBearingBlocks": 732,
+        "locatorTokens": 1254,
+        "expandedPageOccurrences": 2282,
+        "missingSourcePages": 0,
+        "crossReferenceBlocks": 16,
+        "restoredLevels": 21,
+        "effectiveLevels": {
+          "0": 256,
+          "1": 500
+        },
+        "independentReviewPassed": false
+      },
+      "appendixSections": 5,
+      "partialBlockIds": [
+        "chapter-1-b0085",
+        "chapter-2-b0009",
+        "chapter-6-b0007",
+        "chapter-7-b0020",
+        "chapter-7-b0036",
+        "chapter-8-b0096",
+        "chapter-10-b0004",
+        "chapter-10-b0009",
+        "chapter-10-b0017",
+        "chapter-10-b0018",
+        "chapter-10-b0020",
+        "chapter-10-b0021",
+        "chapter-10-b0095"
+      ]
     }
   }
 }
