@@ -52,3 +52,5 @@
 - 译者三遍自检：已完成12/12块，详见[proofreading/chapter-11.md](../proofreading/chapter-11.md)；独审未开展。
 - 独立审校者及通过结论：无。
 - 正式发布：无。
+
+- 2026-12-12：PDF158/166/168页局部校正 `treatment`、书内页码、`suggested`，草稿SHA-256 `6cea7a93becad037e43b2e98ba88e262c23437d59a619fb6e062fcbc6248f273`；继续待独审。
