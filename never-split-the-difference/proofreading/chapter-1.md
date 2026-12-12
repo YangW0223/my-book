@@ -11,3 +11,9 @@
 - 原书疑点：b0097–b0098、b0102及b0161–b0162；保留原述，不作未经证实的外部事实修正。
 - 私人来源：`/my-book/never-split-the-difference/sources/chapter-1.json`；私人草稿：`/my-book/never-split-the-difference/drafts/chapter-1.json`；私人审校记录：`/my-book/never-split-the-difference/proofreading/chapter-1.md`。
 - 未生成正式HTML、未发布。
+
+## 2026-12-12 概述段定向复核
+
+- 174 个来源块与原件对应。补齐 5 个，保留概述 1 个。普通块已自检，1处带提示概述。
+- 草稿 SHA-256 `9beba067a328e19cc6b032f1182ec605fc8d4f8be8ccd2a3525bd83408a5daac`。私人记录 SHA-256 `0378f934f1bbbb947645edfa7ff4f95061df1de82905c1bf96ae3016ec2c0187`，定向核验证据 SHA-256 `2496d6f5365fef4b9ee9303078ff71de37a226caa64c4152e02a3f26a62aa1d8`。
+- 已标注的概述块：`chapter-1-b0085`。
