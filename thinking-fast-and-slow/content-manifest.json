@@ -36,7 +36,7 @@
     "chapterCount": 38,
     "partCount": 5,
     "trackedUnits": 55,
-    "draftCount": 30,
+    "draftCount": 31,
     "independentReviewedCount": 0,
     "publishedCount": 0,
     "spineCoverage": 70
@@ -1572,14 +1572,36 @@
       "sections": [
         "部标题与下属章节顺序"
       ],
-      "status": "not_started",
+      "status": "draft",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "part": 4,
       "chapterRange": [
         25,
         34
-      ]
+      ],
+      "sourceBlockCount": 2,
+      "translatedBlockCount": 2,
+      "coverage": {
+        "expected": 2,
+        "translated": 2,
+        "missing": 0,
+        "duplicate": 0,
+        "withoutSource": 0
+      },
+      "sourceArchive": {
+        "location": "/my-book/thinking-fast-and-slow/sources/part-4.json",
+        "sha256": "1b4565503fd3d217bd32dacdb46fdf4fc9bed3d44866efae94a367c8743fc433",
+        "sizeBytes": 1740
+      },
+      "draftArchive": {
+        "location": "/my-book/thinking-fast-and-slow/drafts/part-4.json",
+        "sha256": "b0d584eae555cb62f33474df32714b8876f1d3d1e3735553330586c8bf719e4a",
+        "sizeBytes": 1103
+      },
+      "storage": "private_library",
+      "sourceAuditNotes": "两处部标题及回目录链接保留；无图表或尾注。",
+      "proofreadingPath": "proofreading/part-4.md"
     },
     {
       "id": "chapter-25",
