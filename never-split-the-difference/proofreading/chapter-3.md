@@ -10,3 +10,9 @@
 - 无概述块；两条原注保留，来源与尾注映射通过。原书研究概括、历史名称及作者陈述未擅自改变，未外部事实核验。
 - 私人来源：`/my-book/never-split-the-difference/sources/chapter-3.json`；私人草稿：`/my-book/never-split-the-difference/drafts/chapter-3.json`；私人审校记录：`/my-book/never-split-the-difference/proofreading/chapter-3.md`。
 - 三遍译者自检完成，独审未执行，G2未放行；无正式构建或公开发布。
+
+## 2026-12-12 独立审校与修订回对
+
+- 独审通过，私人审定稿。205 个来源块、2 条随章原注已核对。处理并回对 12 项问题。
+- 最终草稿 SHA-256 `98c9ad8b03455d2a77b2878feb152a5683be4e507f8b4dc08be41ab8cc66400f`。私人证据 SHA-256 `904fd0cc02a626f702744ffa0667a93d78773de958797aa8c6538c803a0806f5`。
+- 私人审定稿 SHA-256 `7f5c6a9cc769ece74c0e9e89d6fcdada3c28d1c1b1acecfcb3a5d304dc29b85a`。

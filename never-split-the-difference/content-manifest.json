@@ -339,7 +339,7 @@
       "kind": "chapter",
       "title": "DON’T FEEL THEIR PAIN, LABEL IT",
       "titleZhWorking": "不必感同身受，识别并说出情绪",
-      "status": "draft",
+      "status": "reviewed",
       "epubResources": [
         "text/part0005.html"
       ],
@@ -368,7 +368,7 @@
       "proofreadingPath": "proofreading/chapter-3.md",
       "todoPath": "todo/chapter-3.md",
       "translatorSelfReviewStatus": "completed",
-      "independentReviewStatus": "not_started",
+      "independentReviewStatus": "passed",
       "noteCount": 2,
       "draftStatus": "complete_initial_draft",
       "sourceBlockCount": 205,
@@ -376,7 +376,7 @@
       "partialBlockCount": 0,
       "notesTranslatedCount": 2,
       "sourceFileSha256": "6c6dbd780cafcf5d7c39089ba1f49ba74f8ac3d1a31903740368e89dd1b5727b",
-      "draftFileSha256": "ab339167ff115d03836b0d307ddf6a3562288f802f9df951cc91cc1a5d637d5b",
+      "draftFileSha256": "98c9ad8b03455d2a77b2878feb152a5683be4e507f8b4dc08be41ab8cc66400f",
       "storage": "private_library",
       "sourceArchivePath": "/my-book/never-split-the-difference/sources/chapter-3.json",
       "draftArchivePath": "/my-book/never-split-the-difference/drafts/chapter-3.json",
@@ -398,6 +398,20 @@
         "independentReview": false,
         "fullChapterPass": false,
         "priorDraftSha256": "7eaf0b9bf7542beb65f00c8f1c4552caf1cd92d4bdac12a454534683d289c207"
+      },
+      "translationArchivePath": "/my-book/never-split-the-difference/translations/chapter-3.json",
+      "translationFileSha256": "7f5c6a9cc769ece74c0e9e89d6fcdada3c28d1c1b1acecfcb3a5d304dc29b85a",
+      "independentReview": {
+        "date": "2026-12-12",
+        "scope": "every_mapped_block_against_epub",
+        "outcome": "passed",
+        "reviewedBlocks": 205,
+        "reviewedNotes": 2,
+        "issuesClosed": 12,
+        "remainingPartialBlocks": [],
+        "acceptedDraftSha256": "98c9ad8b03455d2a77b2878feb152a5683be4e507f8b4dc08be41ab8cc66400f",
+        "evidenceArchivePath": "/my-book/never-split-the-difference/proofreading/chapter-3-independent-check.json",
+        "evidenceSha256": "904fd0cc02a626f702744ffa0667a93d78773de958797aa8c6538c803a0806f5"
       }
     },
     {
@@ -1439,12 +1453,12 @@
     "sourceSpineItems": 24,
     "plannedEntries": 22,
     "draftCount": 16,
-    "independentReviewedCount": 5,
+    "independentReviewedCount": 6,
     "publishedCount": 0,
     "partialDraftCount": 6,
-    "independentReviewedChapters": 1,
+    "independentReviewedChapters": 2,
     "annotatedScopeReviewedCount": 2,
-    "independentReviewDecisionsCount": 7
+    "independentReviewDecisionsCount": 8
   },
   "publicRights": "not_verified",
   "structureAudit": {

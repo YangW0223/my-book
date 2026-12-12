@@ -13,7 +13,7 @@
 | 3 | `table-of-contents` | 目录与电子书导航 | `text/part0002_split_000.html`、`text/part0002_split_001.html` | 438 | 独审通过，私人审定稿 |
 | 4 | `chapter-1` | 谈判的新规则 | `text/part0003.html` | 6487 | 带删节范围独审通过（1处概述） |
 | 5 | `chapter-2` | 镜像回应 | `text/part0004.html` | 8352 | 带删节范围独审通过（3处概述） |
-| 6 | `chapter-3` | 不必感同身受，识别并说出情绪 | `text/part0005.html` | 7656 | 未开始 |
+| 6 | `chapter-3` | 不必感同身受，识别并说出情绪 | `text/part0005.html` | 7656 | 独审通过，私人审定稿 |
 | 7 | `chapter-4` | 警惕“是”，掌握“不” | `text/part0006.html` | 6484 | 未开始 |
 | 8 | `chapter-5` | 让对方说出立即改变任何谈判的两个词 | `text/part0007.html` | 4879 | 三遍自检完成，待独审 |
 | 9 | `chapter-6` | 改变对方对现实的认知 | `text/part0008.html` | 8465 | 普通块已自检，1处带提示概述 |
