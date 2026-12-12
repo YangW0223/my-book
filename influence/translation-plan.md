@@ -36,7 +36,7 @@
 | 22 | [backmatter-image](./todo/backmatter-image.md) | 书后图像资料 | `9780062937674_Backmatter.xhtml` | 0 | 1 | 0 | 独审通过，已存私人审定稿 |
 | 23 | [bookperk-ad](./todo/bookperk-ad.md) | 出版社推广页 | `9780062937674_BA.xhtml` | 0 | 1 | 0 | 独审通过，已存私人审定稿 |
 | 24 | [copyright](./todo/copyright.md) | 版权页 | `9780062937674_Copyright.xhtml#copy` | 271 | 0 | 0 | 独审通过，已存私人审定稿 |
-| 25 | [about-the-publisher](./todo/about-the-publisher.md) | 出版社信息 | `About_the_Publisher.xhtml#atp` | 111 | 0 | 0 | 34/34 初审完成，待独审 |
+| 25 | [about-the-publisher](./todo/about-the-publisher.md) | 出版社信息 | `About_the_Publisher.xhtml#atp` | 111 | 0 | 0 | 独审通过，已存私人审定稿 |
 
 每篇路径固定为 sources/<id>.json、drafts/<id>.json、translations/<id>.json、proofreading/<id>.md、todo/<id>.md；整章阅读 HTML 若未来取得公开传播许可再按 ID 生成，目录不得展示无正文的假链接。完整源译仅在私人工作区，公开 repo 不放原书/未经许可的译文。具体机器可读映射见 [content-manifest.json](./content-manifest.json)。
 
@@ -85,7 +85,7 @@
 
 ## 6. 当前进度与阻塞
 
-- 全书 25 项，独审覆盖 24/25，通过 23/25（正文 8/9），共 5235 块映射，2 块仍待核。公开发布 0/9 章。
+- 全书 25 项，独审覆盖 25/25，通过 24/25（正文 8/9），共 5235 块映射，2 块仍待核。公开发布 0/9 章。
 - 图像、实验、文献和索引随篇独立复核，遗留按块登记。
 - 公开传播许可未核验；如私人归档无法读取或 SHA 不一致，阻塞相关翻译，不能依据摘要补写。
 - 书架保持 preparing；没有正式 HTML，不构建或发布阅读正文。

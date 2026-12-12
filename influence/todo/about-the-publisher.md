@@ -1,11 +1,11 @@
 # about-the-publisher｜出版社信息（About the Publisher）
 
-- 状态：34/34 初审完成，待独审。
+- 状态：独审通过，已存私人审定稿。
 - 来源：`OEBPS/text/About_the_Publisher.xhtml#atp`（spine 第 25 项），SHA-256 `05e73e71490f4fa8d2297f81f8326f4938a14661bcd98683c935e51d614bbc45`。
 - 约词数：111（不含图中字符）；图像引用：0；正文集中尾注引用：0。
 - 上一项：[copyright](./copyright.md)；下一项：无。
 - 目标：私人 `sources/about-the-publisher.json`、`drafts/about-the-publisher.json`、独审通过后 `translations/about-the-publisher.json`；审校记录 `proofreading/about-the-publisher.md`；获授权后才可生成正式阅读页面。
-- 阻塞：独立审校待执行，公开传播许可待核验。
+- 阻塞：公开传播许可待核验。
 
 ## G0 来源与拆分
 
@@ -31,9 +31,9 @@
 
 ### 独立审校
 
-- [ ] 另一审校者/独立代理全篇逐块英中核对，记录身份、覆盖范围、真实哈希及问题依据。
-- [ ] 译者完成重要问题修订，独审者复核受影响内容，记录最终哈希及明确通过结论。
-- [ ] 独审通过才晋级私人 translations/about-the-publisher.json，同步 TODO、清单与审校证据。无独审不得晋级。
+- [x] 另一审校者/独立代理全篇逐块英中核对，记录身份、覆盖范围、真实哈希及问题依据。
+- [x] 译者完成重要问题修订，独审者复核受影响内容，记录最终哈希及明确通过结论。
+- [x] 独审通过才晋级私人 translations/about-the-publisher.json，同步 TODO、清单与审校证据。无独审不得晋级。
 
 ## G3–G5 发布与验证
 
@@ -54,3 +54,7 @@
 ## 本轮初审
 
 - [x] 完成可审核范围并回读自检稿。详见[审校记录](../proofreading/about-the-publisher.md)。
+
+## 2026-12-12 独审结果
+
+逐块对照 34/34，完整处理 34，待核 0。缺失映射、重复及无来源译文均为 0。独审通过，已存私人审定稿。参见[审校人与版本证据](../proofreading/about-the-publisher.md)。
