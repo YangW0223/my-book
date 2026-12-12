@@ -351,14 +351,17 @@
       "title": "What Reasonable Conclusions Are Possible?",
       "titleZhWorking": "可以得出哪些合理结论？",
       "estimatedEnglishWords": 2689,
-      "chapterSectionAuditStatus": "Existing English 44 blocks mapped to Chinese initial draft; full-page visual and semantic review pending",
-      "translatorSelfReviewStatus": "not_started",
+      "chapterSectionAuditStatus": "PDF170–177, 44/44 blocks three-pass translator text check; 8 PDF pages visually reviewed, five peacekeeping conditions and three advertising alternatives checked; independent review pending",
+      "translatorSelfReviewStatus": "completed_pending_independent_review",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/chapter-12.json",
       "sourceBlockCount": 44,
       "draftPath": "drafts/chapter-12.json",
       "issueLogPath": "issues/chapter-12.md",
-      "openIssueCount": 9
+      "openIssueCount": 9,
+      "sourceSha256": "91e1680f36f667e976074be781d224b56aad1aada307b4ba9d6dcbc6578b3957",
+      "draftSha256": "5276b878dda21e72acaad0f10408b9cb3429f60c9067bf9c3f25cf70596802f4",
+      "selfReviewReportPath": "proofreading/chapter-12.md"
     },
     {
       "id": "chapter-13",
@@ -452,5 +455,5 @@
     }
   ],
   "lastPlanningAudit": "2026-12-12: PDF metadata, TOC, bookmarks and section boundary audit completed; full visual QA not yet performed",
-  "lastContentProgressAudit": "2026-12-12: chapter11 12/12 page-level blocks translator three-pass self-check; no independent review; 11 OPEN issues"
+  "lastContentProgressAudit": "2026-12-12: chapter12 44/44 source/draft blocks translator three-pass self-check; cross-page duplicate repaired, 9 issues OPEN, no independent review"
 }

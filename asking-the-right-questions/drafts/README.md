@@ -35,7 +35,7 @@
 
 - [chapter-11.json](./chapter-11.json)：PDF 第 158–169 页12个页级英中草稿块，已完成译者三遍文本自检、尚待独立审校。[英文来源](../sources/chapter-11.json) · [问题日志](../issues/chapter-11.md)。
 
-- [chapter-12.json](./chapter-12.json)：PDF 170–177 页，44 个英中对应初译块；未经三遍自检或独立审校。[英文来源](../sources/chapter-12.json) · [待审问题](../issues/chapter-12.md)。
+- [chapter-12.json](./chapter-12.json)：PDF170–177页44个英中对应块；完成译者三遍文本自检，独立审校仍未执行。[英文来源](../sources/chapter-12.json) · [待审问题](../issues/chapter-12.md)。
 
 - [chapter-13.json](./chapter-13.json)：PDF 178–187 页，10 个英中页级初译块，包含 Final Words；两张总结图等待正式可视核对，**没有三遍自检或独立审校**。[原文](../sources/chapter-13.json) · [问题](../issues/chapter-13.md)。
 
