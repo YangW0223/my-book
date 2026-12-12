@@ -1246,14 +1246,14 @@
       "translatedBlockCount": 34,
       "partialBlockCount": 0,
       "sourceFileSha256": "ea75c125fe4913a25c102dbaf450dd3a1efcc4010beedca0865e87a6a03b15af",
-      "draftFileSha256": "6d484c3202d8be9110d934ef8f934a04d876b77efbe4fd15aea47eb8d70842b4",
+      "draftFileSha256": "e24023c5018cd2963586c1d4e6aa82c516abcb0064920b9328317f1a23d531ac",
       "storage": "private_library",
       "sourceArchivePath": "/my-book/never-split-the-difference/sources/notes.json",
       "draftArchivePath": "/my-book/never-split-the-difference/drafts/notes.json",
       "reviewArchivePath": "/my-book/never-split-the-difference/proofreading/notes.md",
       "noteLinkCount": 23,
       "translationArchivePath": "/my-book/never-split-the-difference/translations/notes.json",
-      "translationFileSha256": "1e6cf956718c0c7c9cc2f12f9e4008ad322c83d0d64839770732c4373b297416",
+      "translationFileSha256": "2427eb4f403051feb79ef8fbc5fc84f174ae002788fd0259fe328164db508533",
       "readingReview": {
         "date": "2026-12-12",
         "scope": "reading_material_review",
@@ -1264,6 +1264,18 @@
         "proofSha256": "3dc2f7190d283eecab489fa0ef99ad244c987c6bf52b0dcd121101f0c3f63f08",
         "evidencePath": "/my-book/never-split-the-difference/proofreading/notes-reading-check.json",
         "evidenceSha256": "8afa28f21d5845c020a9f3668c8797d45ed2e56d87c32b9e93deb74095152923"
+      },
+      "independentReview": {
+        "date": "2026-12-12",
+        "scope": "prior_pass_plus_verified_delta",
+        "outcome": "passed",
+        "reviewedBlocks": 34,
+        "reviewedNotes": 0,
+        "issuesClosed": 1,
+        "remainingPartialBlocks": [],
+        "acceptedDraftSha256": "e24023c5018cd2963586c1d4e6aa82c516abcb0064920b9328317f1a23d531ac",
+        "evidenceArchivePath": "/my-book/never-split-the-difference/proofreading/notes-independent-check.json",
+        "evidenceSha256": "da24e82d9cfa08b03a2a7b6cd29ef646bfc429eb850e562835f44d0b8aba7fd6"
       }
     },
     {
