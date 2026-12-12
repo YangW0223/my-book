@@ -271,7 +271,7 @@
     {
       "id": "chapter-12",
       "kind": "chapter",
-      "status": "not_started",
+      "status": "in_progress",
       "pdfPages": [
         170,
         177
@@ -279,9 +279,11 @@
       "title": "What Reasonable Conclusions Are Possible?",
       "titleZhWorking": "可以得出哪些合理结论？",
       "estimatedEnglishWords": 2689,
-      "chapterSectionAuditStatus": "toc_checked_full_visual_audit_pending",
+      "chapterSectionAuditStatus": "PDF English source text extracted; visual audit and full Chinese initial draft pending",
       "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started"
+      "independentReviewStatus": "not_started",
+      "sourcePath": "sources/chapter-12.json",
+      "sourceBlockCount": 44
     },
     {
       "id": "chapter-13",
@@ -365,5 +367,5 @@
     }
   ],
   "lastPlanningAudit": "2026-12-12: PDF metadata, TOC, bookmarks and section boundary audit completed; full visual QA not yet performed",
-  "lastContentProgressAudit": "2026-12-12: chapter-10 source mapped, translation not yet started"
+  "lastContentProgressAudit": "2026-12-12: chapter-12 PDF source prepared; Chinese not yet drafted"
 }
