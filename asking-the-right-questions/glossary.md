@@ -19,7 +19,7 @@
 | ambiguity | 歧义／含义不清 | 需要与结论相关才是重要歧义 |
 | weak-sense / strong-sense critical thinking | 弱式／强式批判性思维 | 第 1 章 |
 | sponge / panning for gold | 海绵式／淘金式思维 | 第 1 章 |
-| managed reasoning | 为既定结论挑选论据的推理 | 第 3 章候选译名 |
+| managed reasoning | 预设结论式推理 | 第 3 章，先定结论、再选择理由与证据支撑该结论；不同于充分审查依据后形成结论 |
 | fallacy | 推理谬误 | 第 6 章按实际例子核实 |
 | narrative fallacy | 叙事谬误 | 第 6 章，似合理故事不等于事实解释 |
 | planning fallacy | 计划谬误 | 第 6 章，不合理乐观地低估耗时 |
