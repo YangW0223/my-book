@@ -53,3 +53,5 @@
 - 译者三遍自检：10/10页级块完成，见[proofreading/chapter-13.md](../proofreading/chapter-13.md)；独立审校未开始。
 - 独立审校者及通过结论：无。
 - 正式发布：无。
+
+- 2026-12-12：PDF179/186–187页修正社交提问方式的中文、两张总结图的编辑标签分离及good reasoning术语，草稿SHA-256 `55e7d6cf9b89911d987acf88fa02a4175fbceae3cc852a4b1b844b2468a2ab04`；独审未开展。
