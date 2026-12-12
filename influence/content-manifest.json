@@ -1812,7 +1812,7 @@
       "plannedUnits": "按 Preface、Introduction、第 1–9 章共 11 组分批；逐一核对 118 个正文尾注链接/目标；各章回填对应作者尾注，整书保留统一尾注索引，避免漏译和重复发布",
       "status": "partial_draft",
       "sourceAuditStatus": "source_blocks_registered_all_118_note_targets_matched",
-      "translatorSelfReviewStatus": "not_started",
+      "translatorSelfReviewStatus": "reviewed_accessible_blocks_pending_g1_resolution",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/notes.json",
       "draftPath": "drafts/notes.json",
@@ -1821,12 +1821,12 @@
       "todoPath": "todo/notes.md",
       "sourceBlockCount": 188,
       "mappedBlockCount": 188,
-      "translatedBlockCount": 183,
+      "translatedBlockCount": 187,
       "coverage": {
         "expected": 188,
         "mapped": 188,
-        "translated": 183,
-        "partial": 5,
+        "translated": 187,
+        "partial": 1,
         "missing": 0,
         "duplicate": 0,
         "unmapped": 0,
@@ -1837,7 +1837,7 @@
       "draftArchive": {
         "status": "uploaded_private_library",
         "location": "/my-book/influence/drafts/notes.json",
-        "sha256": "e2138dbea048df11f9165f17de2f17575ade8d2d14fb2f8690c8e83d890032e2"
+        "sha256": "2163b0d90d6757edf13cf4c01f474093bdb3b52af7fa7e3bd74a6717459d5f7f"
       },
       "sourceArchive": {
         "location": "/my-book/influence/sources/notes.json",
@@ -1845,18 +1845,30 @@
       },
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/notes.md",
-        "status": "coverage_record_only"
+        "status": "translator_self_review_accessible_scope_complete_g1_blocked",
+        "sha256": "47d5fe674720465b2f5b364682e3f2658ddc169141d930d355911cebe7d0d02d"
       },
       "pendingItems": [
-        "notes-0087、0128、0156、0170、0171继承各章原注草稿概括表达，未作完整逐句验收。",
-        "三遍自检及独立审校未执行。",
-        "集中尾注复用待同步：preface-note-1、preface-note-2 已在序言自检修订，notes最终验收须按源路径/XPath/原文哈希复用最终核验稿；此项不计新增未译块。",
-        "集中尾注复用待同步：introduction-note-1 已在导言自检修订，notes最终验收须按源路径/XPath/原文哈希复用最终核验稿；此项不计新增未译块。",
-        "集中尾注复用待同步：chapter-1-note-block-08、chapter-1-note-block-15 已于第1章初审修订；按原路径/XPath/原始标记哈希复用最终核验稿，不重复计为新增漏译。",
-        "集中尾注待同步：chapter-2-note-block-08、18、19已初审修订，最终按源路径、XPath及原文标记SHA复用。",
-        "集中尾注待同步：chapter-3-note-block-08、10已分段初审修订，按源路径、XPath及原文标记SHA复用最终稿。",
-        "第3章原注段块13、19、20于后半章初审修订；与此前08、10一并按源路径、XPath及SHA复用最终稿，不计为新增缺译。"
-      ]
+        "notes-0087：关于具体自伤方式的引文题材概括表达；保留研究出处与年度汇总统计。",
+        "独立审校待执行。",
+        "公开传播许可待核验。"
+      ],
+      "initialReviewPartial": {
+        "date": "2026-12-12",
+        "reviewedBlockCount": 188,
+        "fullySelfReviewedBlockCount": 187,
+        "correctedBlocks": 176,
+        "sourceSha256": "43196def8fddc037c3785c2955c02764788cd212d119b282e9dfc517f0ff93cf",
+        "previousDraftSha256": "e2138dbea048df11f9165f17de2f17575ade8d2d14fb2f8690c8e83d890032e2",
+        "readbackSha256": "2163b0d90d6757edf13cf4c01f474093bdb3b52af7fa7e3bd74a6717459d5f7f",
+        "proofreadingReadbackSha256": "47d5fe674720465b2f5b364682e3f2658ddc169141d930d355911cebe7d0d02d",
+        "remainingG1": [
+          "notes-0087"
+        ],
+        "noteTargets": 118,
+        "independentReviewStatus": "not_started",
+        "nextUnit": "index"
+      }
     },
     {
       "id": "index",
@@ -2225,7 +2237,7 @@
     "status": "preparing",
     "partialDraftCount": 7,
     "translatorSelfReviewCompletedCount": 11,
-    "currentTask": "notes",
-    "accessibleScopeReviewCompletedButG1BlockedCount": 6
+    "currentTask": "index",
+    "accessibleScopeReviewCompletedButG1BlockedCount": 7
   }
 }
