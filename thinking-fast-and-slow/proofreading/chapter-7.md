@@ -1,3 +1,35 @@
+# 第 7 章 · 仓促下结论的机器 · 修订与独立复核
+
+2026-12-12　|　G2 通过　|　私人审定稿，未发布
+
+修订与自检由 AI 代理 judgment 完成，独立复核由 AI 代理 systems 完成。覆盖 52 组，从 `chapter-7-001` 到 `chapter-7-052`。修订 11 处译文，另列 1 条译注。
+
+## 核验版本
+
+- 原版 EPUB SHA-256　`42b95962005cffe54197bc782d75ab5c75e58df8a2edbfc26ccbaad86c927bd3`
+- 英文块 `sources/chapter-7.json`　`1da2c7466b490991b522bec60ab8877f855a1304bc55f420e3a590818f20bc4f`
+- 初稿 `drafts/chapter-7.json`　`8190c274b909ce792af20a415db3887ad03aad53f19c0a82162f821ff8715f6d`
+- 修订单 `revisions/chapter-7.json`　`4f049228e35e213e5c5f2b51bb7068b2ffacd026ec3d5baef1dd0c9aaba6ab96`
+- 审定稿 `translations/chapter-7.json`　`2f0bd87a7f81f5cee83cea940de6345e3aad76482cc495ba11523ae8b2e290fb`
+
+## 复核范围
+
+全篇逐块对照，中文通读，复核修订及相邻内容。分篇保留校注和版本差异，审校包中可按编号查阅英文依据、原译、处理结果、定稿和独立结论。
+
+[首轮审读记录](./independent-01/chapter-7.md) · [篇章进度](../todo/chapter-7.md)
+
+- chapter-7-003.1 · P2 · 修订译文并另附译注 · 已复核
+- chapter-7-005.1 · P2 · 已修订 · 已复核
+- chapter-7-011.1 · P2 · 已修订 · 已复核
+- chapter-7-020.1 · P2 · 已修订 · 已复核
+- chapter-7-030.1 · P2 · 已修订 · 已复核
+- chapter-7-031.1 · P1 · 已修订 · 已复核
+- chapter-7-037.1 · P2 · 已修订 · 已复核
+
+---
+
+## 归档的初稿记录（仅反映当时进度）
+
 # 第7章审校状态记录（初稿阶段）
 
 - 原件 SHA-256：`42b95962005cffe54197bc782d75ab5c75e58df8a2edbfc26ccbaad86c927bd3`。
