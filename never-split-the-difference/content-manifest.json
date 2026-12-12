@@ -418,7 +418,7 @@
       "kind": "chapter",
       "title": "CREATE THE ILLUSION OF CONTROL",
       "titleZhWorking": "让对方以为自己掌控着局面",
-      "status": "not_started",
+      "status": "in_progress",
       "epubResources": [
         "text/part0009.html"
       ],
@@ -446,9 +446,20 @@
       "translationPath": "translations/chapter-7.json",
       "proofreadingPath": "proofreading/chapter-7.md",
       "todoPath": "todo/chapter-7.md",
-      "translatorSelfReviewStatus": "not_started",
+      "translatorSelfReviewStatus": "in_progress",
       "independentReviewStatus": "not_started",
-      "noteCount": 2
+      "noteCount": 2,
+      "draftStatus": "partial_draft",
+      "sourceBlockCount": 163,
+      "translatedBlockCount": 153,
+      "partialBlockCount": 10,
+      "notesTranslatedCount": 2,
+      "sourceFileSha256": "383f8242df34a0dd193d6eac904ab982b7e05f52860c2bce46bd07492ae47b1b",
+      "draftFileSha256": "eb0861a6be775720dfaf9def66e882919ca7cb497664b5d256c9b43f26b7d03f",
+      "storage": "private_library",
+      "sourceArchivePath": "/my-book/never-split-the-difference/sources/chapter-7.json",
+      "draftArchivePath": "/my-book/never-split-the-difference/drafts/chapter-7.json",
+      "reviewArchivePath": "/my-book/never-split-the-difference/proofreading/chapter-7.md"
     },
     {
       "id": "chapter-8",
@@ -834,7 +845,7 @@
     "draftCount": 5,
     "independentReviewedCount": 0,
     "publishedCount": 0,
-    "partialDraftCount": 4
+    "partialDraftCount": 5
   },
   "publicRights": "not_verified"
 }
