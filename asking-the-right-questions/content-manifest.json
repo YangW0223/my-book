@@ -247,7 +247,7 @@
     {
       "id": "chapter-10",
       "kind": "chapter",
-      "status": "in_progress",
+      "status": "draft",
       "pdfPages": [
         148,
         157
@@ -255,11 +255,14 @@
       "title": "Are Any Statistics Deceptive?",
       "titleZhWorking": "统计数据是否具有误导性？",
       "estimatedEnglishWords": 3782,
-      "chapterSectionAuditStatus": "English text extracted, still requires full visible PDF source audit and Chinese translation",
+      "chapterSectionAuditStatus": "60 source blocks mapped to initial draft; Graph 1/2 page 149, Exhibit 10-1 page 151 require visual comparison; no G2 review",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/chapter-10.json",
-      "sourceBlockCount": 60
+      "sourceBlockCount": 60,
+      "draftPath": "drafts/chapter-10.json",
+      "issueLogPath": "issues/chapter-10.md",
+      "openIssueCount": 10
     },
     {
       "id": "chapter-11",
@@ -375,5 +378,5 @@
     }
   ],
   "lastPlanningAudit": "2026-12-12: PDF metadata, TOC, bookmarks and section boundary audit completed; full visual QA not yet performed",
-  "lastContentProgressAudit": "2026-12-12: chapters 1–9 have Chinese initial drafts; chapter 9 review OPEN"
+  "lastContentProgressAudit": "2026-12-12: chapter 10 initial draft complete; 10 issues OPEN"
 }

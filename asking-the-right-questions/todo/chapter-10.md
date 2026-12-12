@@ -1,6 +1,6 @@
 # 第 10 章 · 统计数据是否具有误导性？ · 第 12 版逐篇 TODO
 
-- **状态**：本篇 PDF 148–157 页英文已按页分块；**中文初译尚未完成**。正式 G0 可视核查、G1 翻译与 G2–G5 均未验收。
+- **状态**：PDF 148–157 页中文初译已完成（60 个对应源译块），全页图表核查、三遍自检与独立审校待完成；正式发布未开始。翻译问题记录见 [issues/chapter-10.md](../issues/chapter-10.md)。
 - **英语原名**：Are Any Statistics Deceptive?。
 - **唯一来源**：Twelfth Edition，Pearson 2018；PDF 物理页 **148–157**；整份 PDF SHA-256 `0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544`。
 - **预计工作量**：约 3,782 英文词（仅用于规划）。
@@ -10,21 +10,21 @@
 
 ## G0｜原文与版面定位
 
-- [ ] 重新打开第 12 版 PDF 并现场比对整份文件 SHA-256；确认本篇物理页、英文首尾及印刷页标记。
+- [x] 本轮重开第 12 版 PDF，确认 SHA-256 `0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544`、物理页 148–157／印刷页 133–142 与章首尾。
 - [ ] 对照可视页核查所有主标题、子标题、列表、图、表、框图、图注、引文、作者原注、练习、答案及跨页连接；记录缺失/非适用项。
 - [ ] 创建此篇 `sources/chapter-10.json` 并验证稳定块 ID、源文、物理页定位及图表顺序与可视 PDF 相符。
-- [ ] 为本篇术语、数字、语义限定、例题原作者立场和疑点建立可复查的来源记录。
+- [x] 在 `issues/chapter-10.md` 记录 10 项含页码和原文块 ID 的待审问题；全部 OPEN，暂不解决。
 
 ## G1｜按原文实际结构翻译
 
-- [ ] T01：翻译 **Unknowable and Biased Statistics**，逐块核对原文上下文，保留论证功能与图文关系。
-- [ ] T02：翻译 **Confusing Averages**，逐块核对原文上下文，保留论证功能与图文关系。
-- [ ] T03：翻译 **Measurement Errors**，逐块核对原文上下文，保留论证功能与图文关系。
-- [ ] T04：翻译 **Concluding One Thing, Proving Another**，逐块核对原文上下文，保留论证功能与图文关系。
-- [ ] T05：翻译 **Deceiving by Omitting Information**，逐块核对原文上下文，保留论证功能与图文关系。
-- [ ] T06：翻译 **Using Statistics in Your Writing**，逐块核对原文上下文，保留论证功能与图文关系。
-- [ ] T07：翻译 **Practice Exercises and Sample Responses**，逐块核对原文上下文，保留论证功能与图文关系。
-- [ ] 合并全部自然小节，确保每个实有英文来源块都有对应中文译文，不重不漏、顺序正确；保存 `drafts/chapter-10.json`。
+- [x] T01：翻译 **Unknowable and Biased Statistics**，逐块核对原文上下文，保留论证功能与图文关系。
+- [x] T02：翻译 **Confusing Averages**，逐块核对原文上下文，保留论证功能与图文关系。
+- [x] T03：翻译 **Measurement Errors**，逐块核对原文上下文，保留论证功能与图文关系。
+- [x] T04：翻译 **Concluding One Thing, Proving Another**，逐块核对原文上下文，保留论证功能与图文关系。
+- [x] T05：翻译 **Deceiving by Omitting Information**，逐块核对原文上下文，保留论证功能与图文关系。
+- [x] T06：翻译 **Using Statistics in Your Writing**，逐块核对原文上下文，保留论证功能与图文关系。
+- [x] T07：翻译 **Practice Exercises and Sample Responses**，逐块核对原文上下文，保留论证功能与图文关系。
+- [x] 已将 60 个英文来源块对应中文初译整合至 `drafts/chapter-10.json`；仅核验 ID 和结构，语义审校尚未实施。
 - [ ] 更新本篇 TODO、全书进度与 manifest 的**真实**草稿状态；确认草稿远端存在后才标记本篇已提交。
 
 ## G2｜三遍自检与不同审校者独立对校
@@ -45,7 +45,7 @@
 
 ## 待填执行证据
 
-- 英文来源 `sources/chapter-10.json` 已建立，共 60 块。原 PDF SHA-256 `0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544`；尚无中文草稿。
+- 第 12 版 PDF SHA-256 `0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544`；英文来源 `sources/chapter-10.json` 为 60 块，对应中文草稿 `drafts/chapter-10.json` 为 60 块；内容 SHA-256 待审校阶段记录。
 - 本篇 PDF 可视检查：未开展。
 - 草稿 commit：无。
 - 译者三遍自检：未开始。
