@@ -1,6 +1,6 @@
 # 《思考，快与慢》· TODO 总索引
 
-**正文草稿 38/38；草稿 50；独立审校 0；正式发布 0。** 共 55 个跟踪单元（包含 5 部标题与书前/书后资料）。[详细计划](../translation-plan.md) · [书内规则](../AGENTS.md) · [统一审校准则](../../TRANSLATION_STANDARDS.md)
+**正文草稿 38/38；草稿 51；独立审校 0；正式发布 0。** 共 55 个跟踪单元（包含 5 部标题与书前/书后资料）。[详细计划](../translation-plan.md) · [书内规则](../AGENTS.md) · [统一审校准则](../../TRANSLATION_STANDARDS.md)
 
 ## M0 准备
 - [x] 读取本次 EPUB、核对元数据、大小、SHA-256 与 ZIP 完整性。
@@ -60,7 +60,7 @@
 | 44 | chapter | 第 36 章 · 作为故事的人生 | 9781429969352_ch36.xhtml | 1990 | [chapter-36](./chapter-36.md) | 私人草稿已保存，待自检 |
 | 45 | chapter | 第 37 章 · 体验幸福感 | 9781429969352_ch37.xhtml | 2703 | [chapter-37](./chapter-37.md) | 私人草稿已保存，待自检 |
 | 46 | chapter | 第 38 章 · 思考人生 | 9781429969352_ch38.xhtml | 4127 | [chapter-38](./chapter-38.md) | 私人草稿已保存，待自检 |
-| 47 | conclusion | 结语 | 9781429969352_bm01.xhtml | 4690 | [conclusions](./conclusions.md) | 未开始 |
+| 47 | conclusion | 结语 | 9781429969352_bm01.xhtml | 4690 | [conclusions](./conclusions.md) | 私人草稿已保存，待自检 |
 | 48 | appendix | 不确定性下的判断：启发式与偏差 | 9781429969352_bm02.xhtml、9781429969352_dm02.xhtml、footnote7.xhtml | 8304 | [appendix-a](./appendix-a.md) | 未开始 |
 | 49 | appendix | 选择、价值与框架 | 9781429969352_bm03.xhtml、footnote8.xhtml | 8442 | [appendix-b](./appendix-b.md) | 未开始 |
 | 50 | acknowledgments | 致谢 | 9781429969352_ack01.xhtml | 258 | [acknowledgments](./acknowledgments.md) | 私人草稿已保存，待自检 |
@@ -71,7 +71,7 @@
 | 55 | publisher_material | 出版方通讯订阅信息 | newsletter.xhtml | 47 | [newsletter](./newsletter.md) | 私人草稿已保存，待自检 |
 
 ## 下一任务
-[conclusions](./conclusions.md)。恢复时重新打开实际 EPUB 核对 SHA；私人草稿尚未经过三遍自检或独立审校。
+[appendix-a](./appendix-a.md)。恢复时重新打开实际 EPUB 核对 SHA；私人草稿尚未经过三遍自检或独立审校。
 
 ## 实际完成记录
 - 2026-12-12：原件归档成功，建立来源元数据、结构映射与初始化 TODO；初始化时无译文或审校证据。
@@ -179,3 +179,5 @@
 - 2026-12-12：chapter-37 私人初稿45块（正文33、尾注12），来源ID对齐检查通过，已归档；未进行三遍自检或独立审校。
 
 - 2026-12-12：chapter-38 私人初稿61块（正文45、尾注16，含婚姻满意度曲线图16），来源ID对齐检查通过，已归档；未进行三遍自检或独立审校。正文38/38章均已有私人初稿，但全书的书后内容以及审校仍需完成。
+
+- 2026-12-12：conclusions 私人初稿39块（正文33、尾注6），来源ID对齐检查通过，已归档；尚未三遍自检或独立审校。

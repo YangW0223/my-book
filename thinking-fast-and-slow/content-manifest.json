@@ -36,7 +36,7 @@
     "chapterCount": 38,
     "partCount": 5,
     "trackedUnits": 55,
-    "draftCount": 50,
+    "draftCount": 51,
     "independentReviewedCount": 0,
     "publishedCount": 0,
     "spineCoverage": 70
@@ -2374,13 +2374,35 @@
         "Econs and Humans",
         "Two Systems"
       ],
-      "status": "not_started",
+      "status": "draft",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "endnotes": {
         "file": "OEBPS/9781429969352_not01.xhtml",
         "group": "Conclusions"
-      }
+      },
+      "sourceBlockCount": 39,
+      "translatedBlockCount": 39,
+      "coverage": {
+        "expected": 39,
+        "translated": 39,
+        "missing": 0,
+        "duplicate": 0,
+        "withoutSource": 0
+      },
+      "sourceArchive": {
+        "location": "/my-book/thinking-fast-and-slow/sources/conclusions.json",
+        "sha256": "07ec436ffdf2aaad2cbb292ab50ed2ad8907298b92da63b19ff609d61bd085ad",
+        "sizeBytes": 78338
+      },
+      "draftArchive": {
+        "location": "/my-book/thinking-fast-and-slow/drafts/conclusions.json",
+        "sha256": "590616c990b09d25196bca6d7103586030657710d6fba45d921e5ec8a4805258",
+        "sizeBytes": 31878
+      },
+      "storage": "private_library",
+      "sourceAuditNotes": "结语正文33块、集中尾注6块，来源及译文ID集合顺序一致，无图表。关注两自我、经济人与现实人、系统1和系统2的区分；保留自由家长主义、政策历史背景、默认选项与机构决策改进论证；所有现实政策属于书中历史语境，待三遍自检与独立审校。",
+      "proofreadingPath": "proofreading/conclusions.md"
     },
     {
       "id": "appendix-a",
