@@ -35,12 +35,15 @@
       "title": "Cover, Title Page and Copyright Page",
       "titleZhWorking": "封面、扉页与版权页",
       "estimatedEnglishWords": 397,
-      "chapterSectionAuditStatus": "PDF pages 1-5 visually/text inspected; cover illustration referenced, not copied",
-      "translatorSelfReviewStatus": "not_started",
+      "chapterSectionAuditStatus": "Page 1–5 English/Chinese blocks 33/33 self-reviewed in three passes; visual art attribution checked, artwork not reproduced; independent review pending.",
+      "translatorSelfReviewStatus": "completed_pending_independent_review",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/front-matter.json",
       "draftPath": "drafts/front-matter.json",
-      "sourceBlockCount": 33
+      "sourceBlockCount": 33,
+      "selfReviewReportPath": "proofreading/front-matter.md",
+      "sourceSha256": "b10fb6a0aa8e30f71cdb56647979c1f2c2ffb6d1659ebd5b48691400e03ffd27",
+      "draftSha256": "6277b83a50c498aa8d89987c6d4a9a9b63f2b545e18433da6cab57162c5c8b08"
     },
     {
       "id": "table-of-contents",
@@ -396,5 +399,5 @@
     }
   ],
   "lastPlanningAudit": "2026-12-12: PDF metadata, TOC, bookmarks and section boundary audit completed; full visual QA not yet performed",
-  "lastContentProgressAudit": "2026-12-12: all 17 units have initial Chinese draft, all G2/independent review and publication pending"
+  "lastContentProgressAudit": "2026-12-12: front matter three-pass self-review 33/33 finished; all drafts remain unapproved pending independent review"
 }

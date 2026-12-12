@@ -8,13 +8,13 @@
 - 用户提供的 PDF：**191 物理页、8,218,457 字节、SHA-256 `0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544`**。PDF 第 16 页为正文印刷第 1 页；第 12–15 页为 Preface；第 188–191 页为 Index。
 - **原件已存私人 ChatGPT Library**：`/my-book/asking-the-right-questions/original/Asking-the-Right-Questions-12th-Edition-English.pdf`。公开 GitHub 的 `original/` 仅保存书目元数据和校验说明，**完整 PDF 并未进入 Git**；没有公开传播许可前不得推送该二进制。
 - 开始任何新的 source/或 draft/ 文件前，先取得可实际打开的完整 PDF，并现场比对 SHA-256；不能凭旧版提取块、文件名或对话记忆确认来源。
-- 当前实际状态：**第 12 版正文第 1–13 章已有初译草稿（13/13）；书前信息、目录和序言也有草稿，索引已有未经审校的初译草稿**。所有草稿均未完成 G2 独立审校；书架 `books.json` 仍为 `preparing`。
+- 当前实际状态：**第 12 版正文第 1–13 章已有初译草稿（13/13）；书前信息、目录和序言也有草稿，索引已有未经审校的初译草稿**。所有草稿均未通过 G2 独立审校；书前信息已经完成译者三遍自检；书架 `books.json` 仍为 `preparing`。
 
 ## 2. 第 12 版的篇章结构与顺序
 
 | 顺序 | 任务 | PDF 物理页 | 英文词数（估计） | 状态 | TODO |
 | ---: | --- | ---: | ---: | --- | --- |
-| 1 | 封面、扉页与版权页 | 1–5 | ≈397 | 草稿完成，未审校 | [front-matter](./todo/front-matter.md) |
+| 1 | 封面、扉页与版权页 | 1–5 | ≈397 | 三遍自检完成，待独立审校 | [front-matter](./todo/front-matter.md) |
 | 2 | 原书目录 | 6–10 | ≈675 | 草稿完成，未审校 | [table-of-contents](./todo/table-of-contents.md) |
 | 3 | 序言 | 12–15 | ≈1,635 | 草稿完成，未审校 | [preface](./todo/preface.md) |
 | 4 | 第 1 章 · 正确提问的益处与方法 | 16–30 | ≈6,159 | 草稿完成，未审校 | [chapter-1](./todo/chapter-1.md) |

@@ -5,14 +5,14 @@
 - 原文：Pearson 2018，**Twelfth Edition**，191 PDF 物理页，SHA-256 `0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544`。
 - 原文私人归档：`/my-book/asking-the-right-questions/original/Asking-the-Right-Questions-12th-Edition-English.pdf`；**GitHub 仅记录来源元数据，未上传完整 PDF**。
 - [本书详细计划](../translation-plan.md) · [版本迁移说明](../VERSION_MIGRATION.md) · [全仓翻译标准](../../TRANSLATION_STANDARDS.md)
-- **初译阶段下一步**：所有 **17 个跟踪单元**（书前信息、目录、序言、13 章正文、索引）均有草稿；用户要求暂不审校，因此 G2–G5 维持未完成。待另行启动审校时，从书前信息开始按原书顺序逐篇复核。
+- **初译阶段下一步**：所有 **17 个跟踪单元**（书前信息、目录、序言、13 章正文、索引）均有草稿；已按照新指令启动 G2：书前信息已完成译者三遍自检，但未通过独立审校；正式 G2 放行与 G3–G5 保持未完成。后续单元从原书目录开始按顺序审校。
 - 所有初译写入 `drafts/`；不同审校者完成独立校对之后才可进入 `translations/`。清单不预勾选内容任务。
 
 ## 新版完整篇章任务表
 
 | 顺序 | 任务 | PDF 物理页 | 英文词数（估计） | 状态 | TODO |
 | ---: | --- | ---: | ---: | --- | --- |
-| 1 | 封面、扉页与版权页 | 1–5 | ≈397 | 草稿完成，未审校 | [front-matter](./front-matter.md) |
+| 1 | 封面、扉页与版权页 | 1–5 | ≈397 | 三遍自检完成，待独立审校 | [front-matter](./front-matter.md) |
 | 2 | 原书目录 | 6–10 | ≈675 | 草稿完成，未审校 | [table-of-contents](./table-of-contents.md) |
 | 3 | 序言 | 12–15 | ≈1,635 | 草稿完成，未审校 | [preface](./preface.md) |
 | 4 | 第 1 章 · 正确提问的益处与方法 | 16–30 | ≈6,159 | 草稿完成，未审校 | [chapter-1](./chapter-1.md) |
@@ -114,3 +114,7 @@
 ## 索引初译记录
 
 - **2026-12-12**：Index 的 188–191 页（原书印刷 173–176）已建立四个英中对应页级块；双栏、See 交叉引用、Final Word/Final Words 和 194 页码等 7 项疑点见 [issues/index.md](../issues/index.md)。
+
+## 审校阶段进度
+
+- **2026-12-12**：书前信息 PDF 第 1–5 页、33 个源译块已完成三遍译者自检，修订 1 处英文来源符号和 3 处中文表述/无依据增译；具体原文依据、实际 SHA-256 及独审未开始状态见 [审校记录](../proofreading/front-matter.md)。
