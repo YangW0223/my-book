@@ -1,6 +1,6 @@
 # 第 12 章 · 可以得出哪些合理结论？ · 第 12 版逐篇 TODO
 
-- **状态**：PDF 第 170–177 页的英文来源块已建立，但未完成视觉检查和中文初译；G1、G2、G3、G4、G5 均未完成。
+- **状态**：第 12 版 PDF 170–177 页的 44 个中英来源块完成初译；全页可视审查、译者三遍自检、独立审校及正式发布均未执行。问题见 [issues/chapter-12.md](../issues/chapter-12.md)。
 - **英语原名**：What Reasonable Conclusions Are Possible?。
 - **唯一来源**：Twelfth Edition，Pearson 2018；PDF 物理页 **170–177**；整份 PDF SHA-256 `0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544`。
 - **预计工作量**：约 2,689 英文词（仅用于规划）。
@@ -10,19 +10,19 @@
 
 ## G0｜原文与版面定位
 
-- [ ] 重新打开第 12 版 PDF 并现场比对整份文件 SHA-256；确认本篇物理页、英文首尾及印刷页标记。
+- [x] 本轮已核对第 12 版 PDF SHA-256 `0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544`，物理页 170–177／印刷页 155–162 的版次与边界。
 - [ ] 对照可视页核查所有主标题、子标题、列表、图、表、框图、图注、引文、作者原注、练习、答案及跨页连接；记录缺失/非适用项。
 - [ ] 创建此篇 `sources/chapter-12.json` 并验证稳定块 ID、源文、物理页定位及图表顺序与可视 PDF 相符。
-- [ ] 为本篇术语、数字、语义限定、例题原作者立场和疑点建立可复查的来源记录。
+- [x] 记录翻译疑点 `issues/chapter-12.md` 共 9 项，均为待审校（OPEN），未解决。
 
 ## G1｜按原文实际结构翻译
 
-- [ ] T01：翻译 **Dichotomous Thinking: Impediment to Considering Multiple Conclusions**，逐块核对原文上下文，保留论证功能与图文关系。
-- [ ] T02：翻译 **Grey Thinking: Two Sides or Many?**，逐块核对原文上下文，保留论证功能与图文关系。
-- [ ] T03：翻译 **Productivity of If-Clauses**，逐块核对原文上下文，保留论证功能与图文关系。
-- [ ] T04：翻译 **The Liberating Effect of Recognizing Alternative Conclusions**，逐块核对原文上下文，保留论证功能与图文关系。
-- [ ] T05：翻译 **Summary, Practice Exercises and Sample Responses**，逐块核对原文上下文，保留论证功能与图文关系。
-- [ ] 合并全部自然小节，确保每个实有英文来源块都有对应中文译文，不重不漏、顺序正确；保存 `drafts/chapter-12.json`。
+- [x] T01：翻译 **Dichotomous Thinking: Impediment to Considering Multiple Conclusions**，逐块核对原文上下文，保留论证功能与图文关系。
+- [x] T02：翻译 **Grey Thinking: Two Sides or Many?**，逐块核对原文上下文，保留论证功能与图文关系。
+- [x] T03：翻译 **Productivity of If-Clauses**，逐块核对原文上下文，保留论证功能与图文关系。
+- [x] T04：翻译 **The Liberating Effect of Recognizing Alternative Conclusions**，逐块核对原文上下文，保留论证功能与图文关系。
+- [x] T05：翻译 **Summary, Practice Exercises and Sample Responses**，逐块核对原文上下文，保留论证功能与图文关系。
+- [x] 根据现存的 44 个英文原文块建立 44 个中文初译块，保存 `drafts/chapter-12.json`；结构校验不等于语义审核。
 - [ ] 更新本篇 TODO、全书进度与 manifest 的**真实**草稿状态；确认草稿远端存在后才标记本篇已提交。
 
 ## G2｜三遍自检与不同审校者独立对校
