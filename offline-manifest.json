@@ -1,29 +1,29 @@
 {
   "schema": 1,
-  "version": "3d39793f01724acfa6b4",
+  "version": "96f75937670f2e2cf506",
   "shell": [
     {
       "path": "index.html",
-      "bytes": 1359414,
-      "sha256": "41f0d9c75671f85f14b969d3bbf681ae8667c77c6b288b3b0c886daf70b786e8",
+      "bytes": 1418196,
+      "sha256": "e96ddbc8e25a441fb560f970a4255d9e1bce464db11ff74e0a90d2548fc4914d",
       "type": "html"
     },
     {
       "path": "learn.html",
-      "bytes": 773067,
-      "sha256": "af40dc6dc635a3bb96fc8eca3cc688f87d4e3c3e3d1a9b2fd03f78b55284e6cd",
+      "bytes": 832238,
+      "sha256": "6d21262846c79d785aacb9ad23872ffe68d134f7890cd8cdc7cf4e7c7790e874",
       "type": "html"
     },
     {
       "path": "notes.html",
-      "bytes": 773069,
-      "sha256": "4ecddaa8812523b18754f78e7bd462c57be828bfd39706b5aaa0b96cdb7be224",
+      "bytes": 832233,
+      "sha256": "4ef7a89764e74afe88ff87a7e1206e9bb35a52a46eb9248116e2d1d6524cd302",
       "type": "html"
     },
     {
       "path": "offline.html",
-      "bytes": 733742,
-      "sha256": "90ea8ee222fcf27149a07c5918d72f8907b6b86fea05a64dbb5abcc402e95180",
+      "bytes": 779925,
+      "sha256": "64facc258e11aa3e50536cf3cd356ebd6125a9579afd7d4f1d6b6f60e7461ca1",
       "type": "html"
     },
     {
@@ -852,6 +852,310 @@
           "path": "asking-the-right-questions/table-of-contents.html",
           "bytes": 85182,
           "sha256": "0ea2a8f0d30deebdcbe5af2651247eaacc2bcaf8f6110d2e449463ec334ffaaa",
+          "type": "html"
+        },
+        {
+          "path": "shared/offline/offline-client.js",
+          "bytes": 18377,
+          "sha256": "b5b224d8ea90d54f85b3149ec048f30e7515a38fc66196dfe8a0069c3ad29b53",
+          "type": "script"
+        },
+        {
+          "path": "shared/reader/reader-navigation.css",
+          "bytes": 105897,
+          "sha256": "ce3e9a381e22f6984738b3ce1783b763a6839f4b0e21a222253b66410e764b1a",
+          "type": "css"
+        },
+        {
+          "path": "shared/reader/reader-navigation.js",
+          "bytes": 65500,
+          "sha256": "97817cf08461484a841fefc846f9d873078875e40a205255834dcb954060fe36",
+          "type": "script"
+        },
+        {
+          "path": "shared/reader/reader-notes.css",
+          "bytes": 9017,
+          "sha256": "b4f520ee5c54186f75561c3cb0ead6fecd3a353db039b9d29d8bd562cade12db",
+          "type": "css"
+        },
+        {
+          "path": "shared/reader/reader-notes.js",
+          "bytes": 28944,
+          "sha256": "86c0a0b887eab8a73b8a46da1f467cf7969831f9be877f4b79df521a66de654d",
+          "type": "script"
+        },
+        {
+          "path": "shared/reader/reader-practice.css",
+          "bytes": 7520,
+          "sha256": "b69857c1f6307ee37b148cad868fac217269c5764ec34640c486065b0b520581",
+          "type": "css"
+        },
+        {
+          "path": "shared/reader/reader-practice.js",
+          "bytes": 25914,
+          "sha256": "c3a9469f180111d2bab59031395ae1ed84fe3e011c1f370c95d50eb633c4532c",
+          "type": "script"
+        },
+        {
+          "path": "shared/reader/reader-review.css",
+          "bytes": 9973,
+          "sha256": "2a793780d17f3c4abd3700da4832009f799aa948f6c1638ec3d22fba31a8eac2",
+          "type": "css"
+        },
+        {
+          "path": "shared/reader/reader-review.js",
+          "bytes": 30778,
+          "sha256": "dbc8eddd319b46ad5384ad48a26ce0260372a3cb1ab837f6c055c86093b095ff",
+          "type": "script"
+        },
+        {
+          "path": "shared/reader/reader-search.css",
+          "bytes": 4439,
+          "sha256": "72b096256082e882758423c085657aee191622846dea2885c6c5227e817fa4b1",
+          "type": "css"
+        },
+        {
+          "path": "shared/reader/reader-search.js",
+          "bytes": 18531,
+          "sha256": "44de17ab4b80f4b41f0d41506348dea8620ccbaf51c173f8b2c7103d9c11fa93",
+          "type": "script"
+        },
+        {
+          "path": "shared/reader/reader-store.js",
+          "bytes": 28842,
+          "sha256": "ecbf9470979a002012d55fe0297f4eb929e3b93679f2d2a4655e80a2c9ffdf88",
+          "type": "script"
+        },
+        {
+          "path": "shared/reader/reader-study-store.js",
+          "bytes": 21520,
+          "sha256": "ea75693ed61bb97ae01073b9106a6dc18377839d06b7b36ecbb0f6f6dd8042b0",
+          "type": "script"
+        },
+        {
+          "path": "shared/reader/reader-theme.js",
+          "bytes": 783,
+          "sha256": "f7652e7cb5fab1c7f0e079a461d30310b63b0dfbb957ab64a9385946319467b2",
+          "type": "script"
+        },
+        {
+          "path": "shared/ui/site.css",
+          "bytes": 9585,
+          "sha256": "1090b5fb2ac39a0d40a1e5fa343afee72bdfe63fac84a36cffe258c958eba0a9",
+          "type": "css"
+        },
+        {
+          "path": "shared/ui/site.js",
+          "bytes": 721,
+          "sha256": "f643d90f4e59365d5d10a6679ad9d56f72692b0dd10923f85a333fea76a15ab6",
+          "type": "script"
+        }
+      ]
+    },
+    {
+      "id": "influence",
+      "title": "影响力（2021 年增订版）",
+      "directory": "influence",
+      "version": "fa5780779539fab99c0c",
+      "pageCount": 32,
+      "bytes": 42300648,
+      "files": [
+        {
+          "path": "influence/about-the-author.html",
+          "bytes": 82431,
+          "sha256": "734df709deb4d3a2e1e50025912e1caaecbaffcafaaab31dbc423aac63780fb4",
+          "type": "html"
+        },
+        {
+          "path": "influence/about-the-publisher.html",
+          "bytes": 86313,
+          "sha256": "5a25f43b00f47e0b4fb42ff986bcb4249ba12a724d5e19ef34ef6e1a24168018",
+          "type": "html"
+        },
+        {
+          "path": "influence/acknowledgments.html",
+          "bytes": 85064,
+          "sha256": "bedba0fcdf72f4199d8fa1b6a43a33628a37960de4264a5fa72091decef56d51",
+          "type": "html"
+        },
+        {
+          "path": "influence/assets/reading.css",
+          "bytes": 3013,
+          "sha256": "53cb9792e593decdbf5ea863aae4bf55cd6143a581a277f9150fa9cd19d319e2",
+          "type": "css"
+        },
+        {
+          "path": "influence/author-notes.html",
+          "bytes": 244120,
+          "sha256": "94808136f7bfa12dd001ee31250b0b00cfb14ecb309b29b229b72265e4014be7",
+          "type": "html"
+        },
+        {
+          "path": "influence/backmatter-image.html",
+          "bytes": 860791,
+          "sha256": "1027f9f52006462d9a68ef5f1c977f25ceeea63a487996cf260a13a5f5e37d11",
+          "type": "html"
+        },
+        {
+          "path": "influence/bibliography.html",
+          "bytes": 317044,
+          "sha256": "632cf58a76968e15948f067ee9b1ebab5f1a1f76441218f74952808a84edb81c",
+          "type": "html"
+        },
+        {
+          "path": "influence/bookmarks.html",
+          "bytes": 88218,
+          "sha256": "3c4a734fbea17de15eaf9de7b981bab60940433181a9bae149107737e1f3ee6b",
+          "type": "html"
+        },
+        {
+          "path": "influence/bookperk-ad.html",
+          "bytes": 535252,
+          "sha256": "c8f2a2d2cd1c099add1df16167d9a19ed1c7ec3ed8345396f152abf2ba476fd9",
+          "type": "html"
+        },
+        {
+          "path": "influence/chapter-1.html",
+          "bytes": 2227824,
+          "sha256": "b96fd1c916ce7785c484279a93ac31930a1aac0f8f17e3e7d4b7513d0443120e",
+          "type": "html"
+        },
+        {
+          "path": "influence/chapter-2.html",
+          "bytes": 2994175,
+          "sha256": "b0254e94b40373cf52443e75c1dc0c0f0eda5557deab30822e6a5551c4ede749",
+          "type": "html"
+        },
+        {
+          "path": "influence/chapter-3.html",
+          "bytes": 6123144,
+          "sha256": "70680b0fbb9c339ff7da70a9486dc1093f4eb277a13b456601520554a3acf424",
+          "type": "html"
+        },
+        {
+          "path": "influence/chapter-4.html",
+          "bytes": 6505295,
+          "sha256": "0b5339581c21d9b78d9ad957bc41ebeb5ba038cac272f53a5da5617242c41733",
+          "type": "html"
+        },
+        {
+          "path": "influence/chapter-5.html",
+          "bytes": 2777052,
+          "sha256": "18742dbac4c6e0c6c56cce6e39d1aaf32e379ec06c74e985a8ecb540ff975273",
+          "type": "html"
+        },
+        {
+          "path": "influence/chapter-6.html",
+          "bytes": 3831077,
+          "sha256": "223701c9c1551723d3d059e3b558cd39abb47e082fc16a28aeff36a02f9e24ac",
+          "type": "html"
+        },
+        {
+          "path": "influence/chapter-7.html",
+          "bytes": 2991883,
+          "sha256": "636c2485a0ad6a89286bb8b2e13462d51e5af89c30c6cfe7a5eb7f54ba02ece9",
+          "type": "html"
+        },
+        {
+          "path": "influence/chapter-8.html",
+          "bytes": 6563687,
+          "sha256": "8617a35c1e6fd50e846e3c25f161635350e5214a03f12e56f0984fbf4b6442fc",
+          "type": "html"
+        },
+        {
+          "path": "influence/chapter-9.html",
+          "bytes": 648794,
+          "sha256": "ed6bf7d725c47a8d0e1128a833470c530d5843d6c18e786caaa78513b2abfbd7",
+          "type": "html"
+        },
+        {
+          "path": "influence/copyright.html",
+          "bytes": 84454,
+          "sha256": "34b8fda765a4b09c056294e842e9f4a498eaa093606d35370725f074accd0365",
+          "type": "html"
+        },
+        {
+          "path": "influence/cover.html",
+          "bytes": 1387236,
+          "sha256": "99813e6a04c0cfc39cff36fa93ca897d88515bcaa8d5a2bbb94f909b65d861b9",
+          "type": "html"
+        },
+        {
+          "path": "influence/dedication.html",
+          "bytes": 81481,
+          "sha256": "b280d07b81259a42650285f7f28a7864616e80aa5229c35f5b827c390fe06e07",
+          "type": "html"
+        },
+        {
+          "path": "influence/index.html",
+          "bytes": 139571,
+          "sha256": "da1acf4598cd649e2c87015b9be3225508066ba08baa5ab339001a117b571404",
+          "type": "html"
+        },
+        {
+          "path": "influence/introduction.html",
+          "bytes": 89953,
+          "sha256": "a771e868630fbea4b06edaef11ad626b19b1dacdc2a8683d53f822fa647e07af",
+          "type": "html"
+        },
+        {
+          "path": "influence/notes.html",
+          "bytes": 85973,
+          "sha256": "c23242e3e2f62eb5639efc06766663ed0e6e7fba9d4d3b922effb1db7d1565a3",
+          "type": "html"
+        },
+        {
+          "path": "influence/practice.html",
+          "bytes": 86003,
+          "sha256": "bb0706f674f40eef36e2e161934fb3797b19cf892e922abc7c6a44f1d3ddc66e",
+          "type": "html"
+        },
+        {
+          "path": "influence/praise.html",
+          "bytes": 86133,
+          "sha256": "f73bccc2d3bbda2cad6eebcccde86c2a5645fd7e76d96341a69ebb307feded83",
+          "type": "html"
+        },
+        {
+          "path": "influence/preface.html",
+          "bytes": 87026,
+          "sha256": "333e74d69deba95231fba0f0a7c6a2fb3fc27656fa3a5570aa2486fbb26f05aa",
+          "type": "html"
+        },
+        {
+          "path": "influence/reading-data.html",
+          "bytes": 88944,
+          "sha256": "35cdb85b3c991d51928450a5e38db2ef1fbd30ea9b3b288730ac71ee31ba5a8f",
+          "type": "html"
+        },
+        {
+          "path": "influence/review.html",
+          "bytes": 86012,
+          "sha256": "2e4c58a32d84ca557b0985bc753bcc371e694ac2a0d142aefd5dd96607670863",
+          "type": "html"
+        },
+        {
+          "path": "influence/search.html",
+          "bytes": 1707308,
+          "sha256": "a3a1b59c4d877c0f463f67f87d0597e98b303d2b19a6e11338c042971a395212",
+          "type": "html"
+        },
+        {
+          "path": "influence/subject-index.html",
+          "bytes": 392660,
+          "sha256": "c635e73533bf6c24532e219ab692cf1249189da71b7c64cba978226bc9766ffc",
+          "type": "html"
+        },
+        {
+          "path": "influence/table-of-contents.html",
+          "bytes": 84192,
+          "sha256": "9e2d49a08630b5ae91c91ad14b8171dcc8c16be7c04e8e5de0ba25b60748ba01",
+          "type": "html"
+        },
+        {
+          "path": "influence/title-page.html",
+          "bytes": 462184,
+          "sha256": "458789ecf3a27e26ba23149142ea80c7eb6b217e1223095b24b5b87562b476cc",
           "type": "html"
         },
         {

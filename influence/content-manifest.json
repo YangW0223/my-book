@@ -22,7 +22,7 @@
       "readbackSizeBytes": 25463647
     },
     "repositoryBinaryStatus": "not_uploaded_public_repository",
-    "publicDistributionPermission": "not_verified",
+    "publicDistributionPermission": "user_confirmed_for_reading_edition",
     "opf": "OEBPS/9780062937674_content.opf",
     "ncx": "OEBPS/9780062937674_toc.ncx",
     "nav": "OEBPS/text/nav.xhtml",
@@ -38,7 +38,13 @@
       "localXhtmlAnchorAndResourceReferences": "checked; no unresolved targets among img/src and a/href",
       "chapterImageReferences": 58,
       "fullVisualAndSemanticAudit": "independently_reviewed_with_declared_abridgments"
-    }
+    },
+    "publicDistributionScope": [
+      "reviewed_chinese_reading_pages",
+      "cover_and_illustrations",
+      "front_and_back_matter"
+    ],
+    "publicDistributionConfirmedOn": "2026-12-12"
   },
   "entries": [
     {
@@ -127,7 +133,10 @@
         "status": "verified_private",
         "location": "/my-book/influence/translations/cover.json",
         "sha256": "826c5ec254c91060069cc9e09d6fed3c904e6ea6bb415de5bb5276f514512899"
-      }
+      },
+      "htmlPath": "cover.html",
+      "htmlSha256": "99813e6a04c0cfc39cff36fa93ca897d88515bcaa8d5a2bbb94f909b65d861b9",
+      "publicRelease": "prepared"
     },
     {
       "id": "title-page",
@@ -215,7 +224,10 @@
         "status": "verified_private",
         "location": "/my-book/influence/translations/title-page.json",
         "sha256": "2a8054cf6dd4cb7c2f1a8c96aef3d876fd953a5dd6f222410ed7f6dbf57cf543"
-      }
+      },
+      "htmlPath": "title-page.html",
+      "htmlSha256": "458789ecf3a27e26ba23149142ea80c7eb6b217e1223095b24b5b87562b476cc",
+      "publicRelease": "prepared"
     },
     {
       "id": "dedication",
@@ -301,7 +313,10 @@
         "status": "verified_private",
         "location": "/my-book/influence/translations/dedication.json",
         "sha256": "1fdad82b808fe8ab361244baaff6dba3477bf4b8ac8efc5d392e0f30e47dfcf4"
-      }
+      },
+      "htmlPath": "dedication.html",
+      "htmlSha256": "b280d07b81259a42650285f7f28a7864616e80aa5229c35f5b827c390fe06e07",
+      "publicRelease": "prepared"
     },
     {
       "id": "table-of-contents",
@@ -402,7 +417,10 @@
         "status": "verified_private",
         "location": "/my-book/influence/translations/table-of-contents.json",
         "sha256": "0735d4721bd00063230f17aed867078e2d24424845834b289f375e040f3e9574"
-      }
+      },
+      "htmlPath": "table-of-contents.html",
+      "htmlSha256": "9e2d49a08630b5ae91c91ad14b8171dcc8c16be7c04e8e5de0ba25b60748ba01",
+      "publicRelease": "prepared"
     },
     {
       "id": "preface",
@@ -491,7 +509,10 @@
         "status": "verified_private",
         "location": "/my-book/influence/translations/preface.json",
         "sha256": "3a1dda2c3161e9861494dd28a97d26ad1f37960fbae1f4979e1227e9d02bca60"
-      }
+      },
+      "htmlPath": "preface.html",
+      "htmlSha256": "333e74d69deba95231fba0f0a7c6a2fb3fc27656fa3a5570aa2486fbb26f05aa",
+      "publicRelease": "prepared"
     },
     {
       "id": "introduction",
@@ -580,7 +601,10 @@
         "status": "verified_private",
         "location": "/my-book/influence/translations/introduction.json",
         "sha256": "532843fc751128cc97d08c754dd9e35768a839e3601e4d67f5b8d91fed5e597a"
-      }
+      },
+      "htmlPath": "introduction.html",
+      "htmlSha256": "a771e868630fbea4b06edaef11ad626b19b1dacdc2a8683d53f822fa647e07af",
+      "publicRelease": "prepared"
     },
     {
       "id": "chapter-1",
@@ -716,7 +740,10 @@
         "status": "verified_private",
         "location": "/my-book/influence/translations/chapter-1.json",
         "sha256": "8f5603bd496e9954d7052200cf919dea08a45079ccfdee812ba49d5a05c1cae8"
-      }
+      },
+      "htmlPath": "chapter-1.html",
+      "htmlSha256": "b96fd1c916ce7785c484279a93ac31930a1aac0f8f17e3e7d4b7513d0443120e",
+      "publicRelease": "prepared"
     },
     {
       "id": "chapter-2",
@@ -896,7 +923,10 @@
         "status": "verified_private",
         "location": "/my-book/influence/translations/chapter-2.json",
         "sha256": "d20dacb3835e305712bcc26aa3b53a5f72faa808120fc9fac6970cc65bcc290f"
-      }
+      },
+      "htmlPath": "chapter-2.html",
+      "htmlSha256": "b0254e94b40373cf52443e75c1dc0c0f0eda5557deab30822e6a5551c4ede749",
+      "publicRelease": "prepared"
     },
     {
       "id": "chapter-3",
@@ -1052,7 +1082,10 @@
         "status": "verified_private",
         "location": "/my-book/influence/translations/chapter-3.json",
         "sha256": "5ef51e9c4177328f6c0a9d24035736ea105837be35d1c31babe5c7a94868fc04"
-      }
+      },
+      "htmlPath": "chapter-3.html",
+      "htmlSha256": "70680b0fbb9c339ff7da70a9486dc1093f4eb277a13b456601520554a3acf424",
+      "publicRelease": "prepared"
     },
     {
       "id": "chapter-4",
@@ -1269,7 +1302,10 @@
         "proofreadingSha256": "61d33873bc67c611f82729d76cc4984469e0641f1082388b737c94aa7bd3f48f",
         "translationSha256": "c1ee618a7d2449f5114db1a510d90f0acb21d524aca75e618af89e23a4610b47",
         "baselineCommit": "9870c2b47285c0d49a7d768cfde452bbe3c547b9"
-      }
+      },
+      "htmlPath": "chapter-4.html",
+      "htmlSha256": "0b5339581c21d9b78d9ad957bc41ebeb5ba038cac272f53a5da5617242c41733",
+      "publicRelease": "prepared"
     },
     {
       "id": "chapter-5",
@@ -1425,7 +1461,10 @@
         "status": "verified_private",
         "location": "/my-book/influence/translations/chapter-5.json",
         "sha256": "f6c1b7bc5ed1c498862333bff858139da72ea0cbedcb929cafab4f35b5705ca3"
-      }
+      },
+      "htmlPath": "chapter-5.html",
+      "htmlSha256": "18742dbac4c6e0c6c56cce6e39d1aaf32e379ec06c74e985a8ecb540ff975273",
+      "publicRelease": "prepared"
     },
     {
       "id": "chapter-6",
@@ -1564,7 +1603,10 @@
         "status": "verified_private",
         "location": "/my-book/influence/translations/chapter-6.json",
         "sha256": "68e5e918b9f56bc57bd4319c9c9065681952f8109060168fb0e8b93e56286bd6"
-      }
+      },
+      "htmlPath": "chapter-6.html",
+      "htmlSha256": "223701c9c1551723d3d059e3b558cd39abb47e082fc16a28aeff36a02f9e24ac",
+      "publicRelease": "prepared"
     },
     {
       "id": "chapter-7",
@@ -1742,7 +1784,10 @@
         "status": "verified_private",
         "location": "/my-book/influence/translations/chapter-7.json",
         "sha256": "2a4a30abcb88b58fbfecfc8179244b876556c49c9837c8c35acbcae83c72ae39"
-      }
+      },
+      "htmlPath": "chapter-7.html",
+      "htmlSha256": "636c2485a0ad6a89286bb8b2e13462d51e5af89c30c6cfe7a5eb7f54ba02ece9",
+      "publicRelease": "prepared"
     },
     {
       "id": "chapter-8",
@@ -1918,7 +1963,10 @@
         "status": "verified_private",
         "location": "/my-book/influence/translations/chapter-8.json",
         "sha256": "b931e71002145fb5a95cbc9c4b9c41a94e79e2b68f74eb7fbee8c0d7683b8f36"
-      }
+      },
+      "htmlPath": "chapter-8.html",
+      "htmlSha256": "8617a35c1e6fd50e846e3c25f161635350e5214a03f12e56f0984fbf4b6442fc",
+      "publicRelease": "prepared"
     },
     {
       "id": "chapter-9",
@@ -2044,7 +2092,10 @@
         "status": "verified_private",
         "location": "/my-book/influence/translations/chapter-9.json",
         "sha256": "6f2a1a180419c197988fbccae0bc27262f6eadda7f8e78e3a3e36fb03f9251f5"
-      }
+      },
+      "htmlPath": "chapter-9.html",
+      "htmlSha256": "ed6bf7d725c47a8d0e1128a833470c530d5843d6c18e786caaa78513b2abfbd7",
+      "publicRelease": "prepared"
     },
     {
       "id": "acknowledgments",
@@ -2130,7 +2181,10 @@
         "status": "verified_private",
         "location": "/my-book/influence/translations/acknowledgments.json",
         "sha256": "5faecb9bbf6c5fa9f523a1a60737d547b34e7b0f7f1a4e3537f363bbc88b7e07"
-      }
+      },
+      "htmlPath": "acknowledgments.html",
+      "htmlSha256": "bedba0fcdf72f4199d8fa1b6a43a33628a37960de4264a5fa72091decef56d51",
+      "publicRelease": "prepared"
     },
     {
       "id": "bibliography",
@@ -2219,7 +2273,10 @@
         "status": "verified_private",
         "location": "/my-book/influence/translations/bibliography.json",
         "sha256": "fee3c3eafbe966637dc695ec8dfdaed476435c6ae286a4fd7fa587292ad6c122"
-      }
+      },
+      "htmlPath": "bibliography.html",
+      "htmlSha256": "632cf58a76968e15948f067ee9b1ebab5f1a1f76441218f74952808a84edb81c",
+      "publicRelease": "prepared"
     },
     {
       "id": "notes",
@@ -2314,7 +2371,10 @@
         "status": "verified_private",
         "location": "/my-book/influence/translations/notes.json",
         "sha256": "3b71c2877fdd20c494cb2296baf4fa153282469099c0ffacfca0a12bc8ae7e1f"
-      }
+      },
+      "htmlPath": "author-notes.html",
+      "htmlSha256": "94808136f7bfa12dd001ee31250b0b00cfb14ecb309b29b229b72265e4014be7",
+      "publicRelease": "prepared"
     },
     {
       "id": "index",
@@ -2410,7 +2470,10 @@
         "status": "verified_private",
         "location": "/my-book/influence/translations/index.json",
         "sha256": "91c24b24a2510642202f1f9bbb29d199478686940aeb1ca637a4f632acbd0370"
-      }
+      },
+      "htmlPath": "subject-index.html",
+      "htmlSha256": "c635e73533bf6c24532e219ab692cf1249189da71b7c64cba978226bc9766ffc",
+      "publicRelease": "prepared"
     },
     {
       "id": "about-the-author",
@@ -2496,7 +2559,10 @@
         "status": "verified_private",
         "location": "/my-book/influence/translations/about-the-author.json",
         "sha256": "eb3bb1b6326da0df9941776c18cd37021106797695d48f3163005e9c2997ea6e"
-      }
+      },
+      "htmlPath": "about-the-author.html",
+      "htmlSha256": "734df709deb4d3a2e1e50025912e1caaecbaffcafaaab31dbc423aac63780fb4",
+      "publicRelease": "prepared"
     },
     {
       "id": "praise",
@@ -2584,7 +2650,10 @@
         "status": "verified_private",
         "location": "/my-book/influence/translations/praise.json",
         "sha256": "bbb4e6fbb1db616207c4a94391c263e355fb31f71efbb967661efd36b036f104"
-      }
+      },
+      "htmlPath": "praise.html",
+      "htmlSha256": "f73bccc2d3bbda2cad6eebcccde86c2a5645fd7e76d96341a69ebb307feded83",
+      "publicRelease": "prepared"
     },
     {
       "id": "backmatter-image",
@@ -2670,7 +2739,10 @@
         "status": "verified_private",
         "location": "/my-book/influence/translations/backmatter-image.json",
         "sha256": "87a6378f9a8c91e81a91fa0ee0cabfb887405025e2094ed6d23769191a6baed3"
-      }
+      },
+      "htmlPath": "backmatter-image.html",
+      "htmlSha256": "1027f9f52006462d9a68ef5f1c977f25ceeea63a487996cf260a13a5f5e37d11",
+      "publicRelease": "prepared"
     },
     {
       "id": "bookperk-ad",
@@ -2756,7 +2828,10 @@
         "status": "verified_private",
         "location": "/my-book/influence/translations/bookperk-ad.json",
         "sha256": "c3d2ef3ba051dd91f33af0f3986b99c16e3d2b373a79c2a53dfc15ce4fddf5d8"
-      }
+      },
+      "htmlPath": "bookperk-ad.html",
+      "htmlSha256": "c8f2a2d2cd1c099add1df16167d9a19ed1c7ec3ed8345396f152abf2ba476fd9",
+      "publicRelease": "prepared"
     },
     {
       "id": "copyright",
@@ -2842,7 +2917,10 @@
         "status": "verified_private",
         "location": "/my-book/influence/translations/copyright.json",
         "sha256": "c80ff776900c7aa2fcf80512b0ec20855b837828a0353d9bb24468db3b930b7a"
-      }
+      },
+      "htmlPath": "copyright.html",
+      "htmlSha256": "34b8fda765a4b09c056294e842e9f4a498eaa093606d35370725f074accd0365",
+      "publicRelease": "prepared"
     },
     {
       "id": "about-the-publisher",
@@ -2928,7 +3006,10 @@
         "status": "verified_private",
         "location": "/my-book/influence/translations/about-the-publisher.json",
         "sha256": "2db84e9db6437f604e139b6d878010d68cade157650c8a58d8e25f145c788221"
-      }
+      },
+      "htmlPath": "about-the-publisher.html",
+      "htmlSha256": "5a25f43b00f47e0b4fb42ff986bcb4249ba12a724d5e19ef34ef6e1a24168018",
+      "publicRelease": "prepared"
     }
   ],
   "progress": {
@@ -2937,10 +3018,10 @@
     "draftCount": 0,
     "independentReviewPassedCount": 25,
     "publishedChapterCount": 0,
-    "status": "preparing",
+    "status": "release_prepared",
     "partialDraftCount": 0,
     "translatorSelfReviewCompletedCount": 25,
-    "currentTask": "private-review-complete",
+    "currentTask": "verify-deployment",
     "accessibleScopeReviewCompletedButG1BlockedCount": 0,
     "translatorSelfReviewCoverageCount": 25,
     "initialReviewCoverageStatus": "complete_with_open_items",

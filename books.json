@@ -69,8 +69,8 @@
       "description": "理解影响力的七项原理、自动化决策与相应防御方法。",
       "directory": "influence",
       "kind": "book",
-      "status": "preparing",
-      "statusLabel": "审校完成 · 待发布",
+      "status": "ready",
+      "statusLabel": "全书 9 章 · 第 4 章有节略",
       "accent": "sage"
     },
     {

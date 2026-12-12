@@ -19,7 +19,7 @@
     "readbackSizeBytes": 25463647
   },
   "repositoryBinaryStatus": "not_uploaded_public_repository",
-  "publicDistributionPermission": "not_verified",
+  "publicDistributionPermission": "user_confirmed_for_reading_edition",
   "opf": "OEBPS/9780062937674_content.opf",
   "ncx": "OEBPS/9780062937674_toc.ncx",
   "nav": "OEBPS/text/nav.xhtml",
@@ -35,5 +35,11 @@
     "localXhtmlAnchorAndResourceReferences": "checked; no unresolved targets among img/src and a/href",
     "chapterImageReferences": 58,
     "fullVisualAndSemanticAudit": "independently_reviewed_with_declared_abridgments"
-  }
+  },
+  "publicDistributionScope": [
+    "reviewed_chinese_reading_pages",
+    "cover_and_illustrations",
+    "front_and_back_matter"
+  ],
+  "publicDistributionConfirmedOn": "2026-12-12"
 }
