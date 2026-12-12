@@ -4,16 +4,16 @@
   "sourceSnapshot": "b3ffe256020b1dae16462b37f053e14b681a609f",
   "date": "2026-12-12",
   "scope": "历史编号保留，新增原件复核发现；分类及复核不构成独立G2放行",
-  "count": 265,
+  "count": 278,
   "counts": {
-    "recorded_defect": 155,
+    "recorded_defect": 168,
     "translation_risk": 27,
     "source_question": 17,
     "visual_task": 19,
     "acceptance_check": 47
   },
   "statusCounts": {
-    "fixed_pending_review": 155,
+    "fixed_pending_review": 168,
     "needs_verification": 44,
     "layout_pending": 19,
     "pending_check": 47
@@ -1186,7 +1186,16 @@
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-9.md"
+      "recordPath": "issues/chapter-9.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "0faf3f2d96f0cae6c065e729d62ac6add259b0f4",
+        "scope": "p135-003",
+        "result": "问号为问题框图标，正文保留单一问句。",
+        "independence": "not_verified",
+        "sourceSha256": "a23d30f8f9ede166954e68ea036e885ba172b7eac6f3e2ed0a4f045fcd33e910",
+        "draftSha256": "a6c883e604c09b345143b5b76500dfe53e03175c45c5d116ba931b143122db20"
+      }
     },
     {
       "id": "C9-02",
@@ -1196,7 +1205,16 @@
       "gate": "G2/G3",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-9.md"
+      "recordPath": "issues/chapter-9.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "0faf3f2d96f0cae6c065e729d62ac6add259b0f4",
+        "scope": "p135-005",
+        "result": "8项短语和次序核对，图形X及排版留待G3。",
+        "independence": "not_verified",
+        "sourceSha256": "a23d30f8f9ede166954e68ea036e885ba172b7eac6f3e2ed0a4f045fcd33e910",
+        "draftSha256": "a6c883e604c09b345143b5b76500dfe53e03175c45c5d116ba931b143122db20"
+      }
     },
     {
       "id": "C9-03",
@@ -1206,7 +1224,16 @@
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-9.md"
+      "recordPath": "issues/chapter-9.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "0faf3f2d96f0cae6c065e729d62ac6add259b0f4",
+        "scope": "p136-005/p136-006/p137-002",
+        "result": "历史例证及研究的原作者归属保留，健康研究数字及替代假设的语气回核；不作事实核实，不转述攻击细节。",
+        "independence": "not_verified",
+        "sourceSha256": "a23d30f8f9ede166954e68ea036e885ba172b7eac6f3e2ed0a4f045fcd33e910",
+        "draftSha256": "a6c883e604c09b345143b5b76500dfe53e03175c45c5d116ba931b143122db20"
+      }
     },
     {
       "id": "C9-04",
@@ -1216,7 +1243,16 @@
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-9.md"
+      "recordPath": "issues/chapter-9.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "0faf3f2d96f0cae6c065e729d62ac6add259b0f4",
+        "scope": "p138-002/p139-002",
+        "result": "多因素、原因之一及确认偏误对应原文，未擅改作者因果观点。",
+        "independence": "not_verified",
+        "sourceSha256": "a23d30f8f9ede166954e68ea036e885ba172b7eac6f3e2ed0a4f045fcd33e910",
+        "draftSha256": "a6c883e604c09b345143b5b76500dfe53e03175c45c5d116ba931b143122db20"
+      }
     },
     {
       "id": "C9-05",
@@ -1226,7 +1262,16 @@
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-9.md"
+      "recordPath": "issues/chapter-9.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "0faf3f2d96f0cae6c065e729d62ac6add259b0f4",
+        "scope": "p139-004…p140-007",
+        "result": "四类解释与相关/因果区分回核，恢复第三因素因果模型及most量词；吸烟例证不是健康建议。",
+        "independence": "not_verified",
+        "sourceSha256": "a23d30f8f9ede166954e68ea036e885ba172b7eac6f3e2ed0a4f045fcd33e910",
+        "draftSha256": "a6c883e604c09b345143b5b76500dfe53e03175c45c5d116ba931b143122db20"
+      }
     },
     {
       "id": "C9-06",
@@ -1236,7 +1281,16 @@
       "gate": "G2/G3",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-9.md"
+      "recordPath": "issues/chapter-9.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "0faf3f2d96f0cae6c065e729d62ac6add259b0f4",
+        "scope": "p142-002…p142-008",
+        "result": "核对实际图10组箭头及中心人物、独立气泡；修正出生国家/战争标签；空间说明归入notes，图形复现待G3。",
+        "independence": "not_verified",
+        "sourceSha256": "a23d30f8f9ede166954e68ea036e885ba172b7eac6f3e2ed0a4f045fcd33e910",
+        "draftSha256": "a6c883e604c09b345143b5b76500dfe53e03175c45c5d116ba931b143122db20"
+      }
     },
     {
       "id": "C9-07",
@@ -1246,7 +1300,16 @@
       "gate": "G2/G3",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-9.md"
+      "recordPath": "issues/chapter-9.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "0faf3f2d96f0cae6c065e729d62ac6add259b0f4",
+        "scope": "p143-003/p143-004",
+        "result": "六条标准逐项核对，修正推导及否定关系，版面待G3。",
+        "independence": "not_verified",
+        "sourceSha256": "a23d30f8f9ede166954e68ea036e885ba172b7eac6f3e2ed0a4f045fcd33e910",
+        "draftSha256": "a6c883e604c09b345143b5b76500dfe53e03175c45c5d116ba931b143122db20"
+      }
     },
     {
       "id": "C9-08",
@@ -1256,7 +1319,16 @@
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-9.md"
+      "recordPath": "issues/chapter-9.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "0faf3f2d96f0cae6c065e729d62ac6add259b0f4",
+        "scope": "p143-006/p144-002/p144-003/p144-004",
+        "result": "正文跨页接续与五点Lessons Learned方框独立；保留原阅读顺序。",
+        "independence": "not_verified",
+        "sourceSha256": "a23d30f8f9ede166954e68ea036e885ba172b7eac6f3e2ed0a4f045fcd33e910",
+        "draftSha256": "a6c883e604c09b345143b5b76500dfe53e03175c45c5d116ba931b143122db20"
+      }
     },
     {
       "id": "C9-09",
@@ -1266,7 +1338,16 @@
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-9.md"
+      "recordPath": "issues/chapter-9.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "0faf3f2d96f0cae6c065e729d62ac6add259b0f4",
+        "scope": "p144-007…p147-002",
+        "result": "三篇练习、两篇示范回答，552/552与85%/40%、假设性80%差异已核对；不补第三篇。",
+        "independence": "not_verified",
+        "sourceSha256": "a23d30f8f9ede166954e68ea036e885ba172b7eac6f3e2ed0a4f045fcd33e910",
+        "draftSha256": "a6c883e604c09b345143b5b76500dfe53e03175c45c5d116ba931b143122db20"
+      }
     },
     {
       "id": "C9-10",
@@ -1276,7 +1357,16 @@
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-9.md"
+      "recordPath": "issues/chapter-9.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "0faf3f2d96f0cae6c065e729d62ac6add259b0f4",
+        "scope": "p146-004",
+        "result": "原文确实有突兀的恐怖主义行为类比，保留来源疑点。",
+        "independence": "not_verified",
+        "sourceSha256": "a23d30f8f9ede166954e68ea036e885ba172b7eac6f3e2ed0a4f045fcd33e910",
+        "draftSha256": "a6c883e604c09b345143b5b76500dfe53e03175c45c5d116ba931b143122db20"
+      }
     },
     {
       "id": "C9-11",
@@ -1286,7 +1376,16 @@
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-9.md"
+      "recordPath": "issues/chapter-9.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "0faf3f2d96f0cae6c065e729d62ac6add259b0f4",
+        "scope": "134–147",
+        "result": "82个来源ID及译文对应，原件逐页核对与哈希检查；图形正式复现、独立签署待完成。",
+        "independence": "not_verified",
+        "sourceSha256": "a23d30f8f9ede166954e68ea036e885ba172b7eac6f3e2ed0a4f045fcd33e910",
+        "draftSha256": "a6c883e604c09b345143b5b76500dfe53e03175c45c5d116ba931b143122db20"
+      }
     },
     {
       "id": "C9-12",
@@ -1296,7 +1395,16 @@
       "gate": "G2",
       "revisionReported": true,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-9.md"
+      "recordPath": "issues/chapter-9.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "0faf3f2d96f0cae6c065e729d62ac6add259b0f4",
+        "scope": "p142-003",
+        "result": "实际图中Birth Nation/War为同一组标签；不拆为出生和国家两个因素。 本轮再次修订，待独立确认。",
+        "independence": "not_verified",
+        "sourceSha256": "a23d30f8f9ede166954e68ea036e885ba172b7eac6f3e2ed0a4f045fcd33e910",
+        "draftSha256": "a6c883e604c09b345143b5b76500dfe53e03175c45c5d116ba931b143122db20"
+      }
     },
     {
       "id": "C9-13",
@@ -1306,7 +1414,16 @@
       "gate": "G2",
       "revisionReported": true,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-9.md"
+      "recordPath": "issues/chapter-9.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "0faf3f2d96f0cae6c065e729d62ac6add259b0f4",
+        "scope": "p143-002",
+        "result": "原文只评价这个具体推理，不是断言主人公提出普遍且必然的规律。 本轮再次修订，待独立确认。",
+        "independence": "not_verified",
+        "sourceSha256": "a23d30f8f9ede166954e68ea036e885ba172b7eac6f3e2ed0a4f045fcd33e910",
+        "draftSha256": "a6c883e604c09b345143b5b76500dfe53e03175c45c5d116ba931b143122db20"
+      }
     },
     {
       "id": "C9-14",
@@ -1316,7 +1433,16 @@
       "gate": "G2",
       "revisionReported": true,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-9.md"
+      "recordPath": "issues/chapter-9.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "0faf3f2d96f0cae6c065e729d62ac6add259b0f4",
+        "scope": "p142-005/p142-006",
+        "result": "图形位置说明不作为作者图中文字，移动至notes，保留全部标签。 本轮再次修订，待独立确认。",
+        "independence": "not_verified",
+        "sourceSha256": "a23d30f8f9ede166954e68ea036e885ba172b7eac6f3e2ed0a4f045fcd33e910",
+        "draftSha256": "a6c883e604c09b345143b5b76500dfe53e03175c45c5d116ba931b143122db20"
+      }
     },
     {
       "id": "C10-01",
@@ -4555,6 +4681,266 @@
         "independence": "not_verified",
         "sourceSha256": "ee5f1a517ad1fa148cdf27d6d7744c97ab18d281be1cd5198d07489e8c4e8f54",
         "draftSha256": "6227c6cd7e999e16919bfbc70241dc78dccb13acdfe951582a8faee74faa4124"
+      }
+    },
+    {
+      "id": "C9-IND-01",
+      "unit": "chapter-9",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-9.md",
+      "severity": "P2",
+      "summary": "原文只说另一种很合理的解释，不预设相对可信度。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "0faf3f2d96f0cae6c065e729d62ac6add259b0f4",
+        "scope": "p135-002",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "a23d30f8f9ede166954e68ea036e885ba172b7eac6f3e2ed0a4f045fcd33e910",
+        "draftSha256": "a6c883e604c09b345143b5b76500dfe53e03175c45c5d116ba931b143122db20"
+      }
+    },
+    {
+      "id": "C9-IND-02",
+      "unit": "chapter-9",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-9.md",
+      "severity": "P2",
+      "summary": "恢复超出24小时的量值，misplaced不必然表示永久丢失。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "0faf3f2d96f0cae6c065e729d62ac6add259b0f4",
+        "scope": "p136-004",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "a23d30f8f9ede166954e68ea036e885ba172b7eac6f3e2ed0a4f045fcd33e910",
+        "draftSha256": "a6c883e604c09b345143b5b76500dfe53e03175c45c5d116ba931b143122db20"
+      }
+    },
+    {
+      "id": "C9-IND-03",
+      "unit": "chapter-9",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-9.md",
+      "severity": "P1",
+      "summary": "保留替代因果假设的不确定性。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "0faf3f2d96f0cae6c065e729d62ac6add259b0f4",
+        "scope": "p137-002",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "a23d30f8f9ede166954e68ea036e885ba172b7eac6f3e2ed0a4f045fcd33e910",
+        "draftSha256": "a6c883e604c09b345143b5b76500dfe53e03175c45c5d116ba931b143122db20"
+      }
+    },
+    {
+      "id": "C9-IND-04",
+      "unit": "chapter-9",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-9.md",
+      "severity": "P1",
+      "summary": "第三因素模型中的因果关系不能弱化为一般相关；本段为待检验的假设例证。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "0faf3f2d96f0cae6c065e729d62ac6add259b0f4",
+        "scope": "p139-006",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "a23d30f8f9ede166954e68ea036e885ba172b7eac6f3e2ed0a4f045fcd33e910",
+        "draftSha256": "a6c883e604c09b345143b5b76500dfe53e03175c45c5d116ba931b143122db20"
+      }
+    },
+    {
+      "id": "C9-IND-05",
+      "unit": "chapter-9",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-9.md",
+      "severity": "P1",
+      "summary": "most不等于many，恢复原作者量词。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "0faf3f2d96f0cae6c065e729d62ac6add259b0f4",
+        "scope": "p139-007",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "a23d30f8f9ede166954e68ea036e885ba172b7eac6f3e2ed0a4f045fcd33e910",
+        "draftSha256": "a6c883e604c09b345143b5b76500dfe53e03175c45c5d116ba931b143122db20"
+      }
+    },
+    {
+      "id": "C9-IND-06",
+      "unit": "chapter-9",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-9.md",
+      "severity": "P2",
+      "summary": "原书论及时间先后而非仅紧接发生。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "0faf3f2d96f0cae6c065e729d62ac6add259b0f4",
+        "scope": "p141-004",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "a23d30f8f9ede166954e68ea036e885ba172b7eac6f3e2ed0a4f045fcd33e910",
+        "draftSha256": "a6c883e604c09b345143b5b76500dfe53e03175c45c5d116ba931b143122db20"
+      }
+    },
+    {
+      "id": "C9-IND-07",
+      "unit": "chapter-9",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-9.md",
+      "severity": "P1",
+      "summary": "恢复推导关系、已接受信念与比较维度，不替换为已证实事实或一般冲突。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "0faf3f2d96f0cae6c065e729d62ac6add259b0f4",
+        "scope": "p143-004",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "a23d30f8f9ede166954e68ea036e885ba172b7eac6f3e2ed0a4f045fcd33e910",
+        "draftSha256": "a6c883e604c09b345143b5b76500dfe53e03175c45c5d116ba931b143122db20"
+      }
+    },
+    {
+      "id": "C9-IND-08",
+      "unit": "chapter-9",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-9.md",
+      "severity": "P1",
+      "summary": "这里在论证实际因果方向时对比其他可能方向，原译不能排除会改变本句逻辑要求。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "0faf3f2d96f0cae6c065e729d62ac6add259b0f4",
+        "scope": "p143-005",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "a23d30f8f9ede166954e68ea036e885ba172b7eac6f3e2ed0a4f045fcd33e910",
+        "draftSha256": "a6c883e604c09b345143b5b76500dfe53e03175c45c5d116ba931b143122db20"
+      }
+    },
+    {
+      "id": "C9-IND-09",
+      "unit": "chapter-9",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-9.md",
+      "severity": "P2",
+      "summary": "抵抗治疗不限于药物耐药性。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "0faf3f2d96f0cae6c065e729d62ac6add259b0f4",
+        "scope": "p143-006",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "a23d30f8f9ede166954e68ea036e885ba172b7eac6f3e2ed0a4f045fcd33e910",
+        "draftSha256": "a6c883e604c09b345143b5b76500dfe53e03175c45c5d116ba931b143122db20"
+      }
+    },
+    {
+      "id": "C9-IND-10",
+      "unit": "chapter-9",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-9.md",
+      "severity": "P2",
+      "summary": "材料作者声称可以提供明确答案，不能用译者的似乎弱化这一论证。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "0faf3f2d96f0cae6c065e729d62ac6add259b0f4",
+        "scope": "p145-002",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "a23d30f8f9ede166954e68ea036e885ba172b7eac6f3e2ed0a4f045fcd33e910",
+        "draftSha256": "a6c883e604c09b345143b5b76500dfe53e03175c45c5d116ba931b143122db20"
+      }
+    },
+    {
+      "id": "C9-IND-11",
+      "unit": "chapter-9",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-9.md",
+      "severity": "P2",
+      "summary": "germs语义不能扩大为所有微生物；less likely是行为概率，不必然是主观意愿。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "0faf3f2d96f0cae6c065e729d62ac6add259b0f4",
+        "scope": "p145-003",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "a23d30f8f9ede166954e68ea036e885ba172b7eac6f3e2ed0a4f045fcd33e910",
+        "draftSha256": "a6c883e604c09b345143b5b76500dfe53e03175c45c5d116ba931b143122db20"
+      }
+    },
+    {
+      "id": "C9-IND-12",
+      "unit": "chapter-9",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-9.md",
+      "severity": "P1",
+      "summary": "未主动参加不等于不愿参加；原书示例讨论资格而非实际获得医保，保留其历史语境。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "0faf3f2d96f0cae6c065e729d62ac6add259b0f4",
+        "scope": "p146-002",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "a23d30f8f9ede166954e68ea036e885ba172b7eac6f3e2ed0a4f045fcd33e910",
+        "draftSha256": "a6c883e604c09b345143b5b76500dfe53e03175c45c5d116ba931b143122db20"
+      }
+    },
+    {
+      "id": "C9-IND-13",
+      "unit": "chapter-9",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-9.md",
+      "severity": "P2",
+      "summary": "plausible不是同样合理；不强行消除原书自身突兀类比。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "0faf3f2d96f0cae6c065e729d62ac6add259b0f4",
+        "scope": "p146-004",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "a23d30f8f9ede166954e68ea036e885ba172b7eac6f3e2ed0a4f045fcd33e910",
+        "draftSha256": "a6c883e604c09b345143b5b76500dfe53e03175c45c5d116ba931b143122db20"
       }
     }
   ]

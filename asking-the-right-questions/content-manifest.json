@@ -287,17 +287,17 @@
       "title": "Are There Rival Causes?",
       "titleZhWorking": "是否存在其他可能的原因？",
       "estimatedEnglishWords": 4941,
-      "chapterSectionAuditStatus": "82/82 source-draft blocks three-pass translator reviewed; visible diagrams PDF142/143 checked; independent review and published graphics pending.",
+      "chapterSectionAuditStatus": "Actual PDF pages 134–147 and 82 source/draft blocks reviewed; 14 historical items rechecked; 16 local corrections (13 newly recorded defects, 3 existing issue updates; 17 changed translation blocks); independent confirmation pending.",
       "translatorSelfReviewStatus": "completed_pending_independent_review",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/chapter-9.json",
       "sourceBlockCount": 82,
       "draftPath": "drafts/chapter-9.json",
       "issueLogPath": "issues/chapter-9.md",
-      "openIssueCount": 14,
+      "openIssueCount": 27,
       "selfReviewReportPath": "proofreading/chapter-9.md",
       "sourceSha256": "a23d30f8f9ede166954e68ea036e885ba172b7eac6f3e2ed0a4f045fcd33e910",
-      "draftSha256": "2107c88473df953fabdb0feb06aa6ca0dedba0701f0eb2e5a3495b691da45cdd"
+      "draftSha256": "a6c883e604c09b345143b5b76500dfe53e03175c45c5d116ba931b143122db20"
     },
     {
       "id": "chapter-10",
@@ -470,16 +470,16 @@
   "issueTriage": {
     "path": "issues/triage.json",
     "sourceSnapshot": "b3ffe256020b1dae16462b37f053e14b681a609f",
-    "totalUnclosed": 265,
+    "totalUnclosed": 278,
     "counts": {
-      "recorded_defect": 155,
+      "recorded_defect": 168,
       "translation_risk": 27,
       "source_question": 17,
       "visual_task": 19,
       "acceptance_check": 47
     },
     "statusCounts": {
-      "fixed_pending_review": 155,
+      "fixed_pending_review": 168,
       "needs_verification": 44,
       "layout_pending": 19,
       "pending_check": 47

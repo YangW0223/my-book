@@ -4,12 +4,12 @@
 
 | 性质 | 数量 | 处理状态 |
 |---|---:|---|
-| 有具体修订记录的缺陷（`recorded_defect`） | 155 | `fixed_pending_review` |
+| 有具体修订记录的缺陷（`recorded_defect`） | 168 | `fixed_pending_review` |
 | 待验证的翻译风险（`translation_risk`） | 27 | `needs_verification` |
 | 原书或抽取疑点（`source_question`） | 17 | `needs_verification` |
 | 图表与排版任务（`visual_task`） | 19 | `layout_pending` |
 | 常规验收任务（`acceptance_check`） | 47 | `pending_check` |
-| 合计 | 265 | 未关闭 |
+| 合计 | 278 | 未关闭 |
 
 ## 逐篇分流
 
@@ -18,15 +18,15 @@
 | [front-matter](./front-matter.md) | FM-IND-01 | — | — | — | — |
 | [table-of-contents](./table-of-contents.md) | TOC-IND-01、TOC-IND-02 | — | — | — | — |
 | [preface](./preface.md) | PF-IND-01、PF-IND-02、PF-IND-03、PF-IND-04、PF-IND-05、PF-IND-06 | — | — | — | — |
-| [chapter-1](./chapter-1.md) | — | — | C1-01、C1-02 | C1-03、C1-04、C1-05 | C1-06、C1-07 |
-| [chapter-2](./chapter-2.md) | — | — | C2-01 | — | C2-02、C2-03、C2-04 |
-| [chapter-3](./chapter-3.md) | — | C3-01、C3-04 | — | C3-02、C3-03 | C3-05 |
-| [chapter-4](./chapter-4.md) | C4-02、C4-03、C4-07 | — | C4-04、C4-05 | C4-01 | C4-06 |
-| [chapter-5](./chapter-5.md) | C5-08、C5-09 | — | C5-01、C5-04、C5-06 | C5-02、C5-03、C5-05 | C5-07 |
-| [chapter-6](./chapter-6.md) | C6-05、C6-07、C6-08 | C6-04 | — | — | C6-01、C6-02、C6-03、C6-06 |
-| [chapter-7](./chapter-7.md) | — | C7-07 | C7-03 | C7-02 | C7-01、C7-04、C7-05、C7-06 |
-| [chapter-8](./chapter-8.md) | C8-11、C8-12 | C8-02、C8-05、C8-06、C8-08、C8-13 | C8-01 | C8-04 | C8-03、C8-07、C8-09、C8-10 |
-| [chapter-9](./chapter-9.md) | C9-12、C9-13、C9-14 | C9-04、C9-08 | C9-01、C9-10 | C9-02、C9-06、C9-07 | C9-03、C9-05、C9-09、C9-11 |
+| [chapter-1](./chapter-1.md) | C1-IND-01、C1-IND-02、C1-IND-03、C1-IND-04、C1-IND-05、C1-IND-06、C1-IND-07、C1-IND-08、C1-IND-09、C1-IND-10、C1-IND-11、C1-IND-12、C1-IND-13 | — | C1-01、C1-02 | C1-03、C1-04、C1-05 | C1-06、C1-07 |
+| [chapter-2](./chapter-2.md) | C2-IND-01、C2-IND-02、C2-IND-03、C2-IND-04、C2-IND-05、C2-IND-06、C2-IND-07、C2-IND-08 | — | C2-01 | — | C2-02、C2-03、C2-04 |
+| [chapter-3](./chapter-3.md) | C3-IND-01、C3-IND-02、C3-IND-03、C3-IND-04、C3-IND-05、C3-IND-06、C3-IND-07、C3-IND-08、C3-IND-09、C3-IND-10、C3-IND-11 | C3-01、C3-04 | — | C3-02、C3-03 | C3-05 |
+| [chapter-4](./chapter-4.md) | C4-02、C4-03、C4-07、C4-IND-01、C4-IND-02、C4-IND-03、C4-IND-04、C4-IND-05、C4-IND-06、C4-IND-07、C4-IND-08、C4-IND-09、C4-IND-10、C4-IND-11、C4-IND-12、C4-IND-13 | — | C4-04、C4-05 | C4-01 | C4-06 |
+| [chapter-5](./chapter-5.md) | C5-08、C5-09、C5-IND-01、C5-IND-02、C5-IND-03、C5-IND-04、C5-IND-05、C5-IND-06、C5-IND-07、C5-IND-08、C5-IND-09、C5-IND-10、C5-IND-11、C5-IND-12、C5-IND-13、C5-IND-14、C5-IND-15、C5-IND-16、C5-IND-17 | — | C5-01、C5-04、C5-06 | C5-02、C5-03、C5-05 | C5-07 |
+| [chapter-6](./chapter-6.md) | C6-05、C6-07、C6-08、C6-IND-01、C6-IND-02、C6-IND-03、C6-IND-04、C6-IND-05、C6-IND-06、C6-IND-07、C6-IND-08、C6-IND-09、C6-IND-10、C6-IND-11、C6-IND-12、C6-IND-13、C6-IND-14、C6-IND-15、C6-IND-16、C6-IND-17、C6-IND-18 | C6-04 | — | C6-VIS-01 | C6-01、C6-02、C6-03、C6-06 |
+| [chapter-7](./chapter-7.md) | C7-IND-01、C7-IND-02、C7-IND-03、C7-IND-04、C7-IND-05、C7-IND-06、C7-IND-07、C7-IND-08、C7-IND-09、C7-IND-10、C7-IND-11、C7-IND-12、C7-IND-13、C7-IND-14、C7-IND-15、C7-IND-16、C7-IND-17、C7-IND-18、C7-IND-19 | C7-07 | C7-03 | C7-02 | C7-01、C7-04、C7-05、C7-06 |
+| [chapter-8](./chapter-8.md) | C8-11、C8-12、C8-IND-01、C8-IND-02、C8-IND-03、C8-IND-04、C8-IND-05、C8-IND-06、C8-IND-07、C8-IND-08、C8-IND-09、C8-IND-10、C8-IND-11、C8-IND-12、C8-IND-13、C8-IND-14、C8-IND-15、C8-IND-16、C8-IND-17、C8-IND-18、C8-IND-19、C8-IND-20、C8-IND-21、C8-IND-22、C8-IND-23、C8-IND-24、C8-IND-25、C8-IND-26 | C8-02、C8-05、C8-06、C8-08、C8-13 | C8-01 | C8-04 | C8-03、C8-07、C8-09、C8-10 |
+| [chapter-9](./chapter-9.md) | C9-12、C9-13、C9-14、C9-IND-01、C9-IND-02、C9-IND-03、C9-IND-04、C9-IND-05、C9-IND-06、C9-IND-07、C9-IND-08、C9-IND-09、C9-IND-10、C9-IND-11、C9-IND-12、C9-IND-13 | C9-04、C9-08 | C9-01、C9-10 | C9-02、C9-06、C9-07 | C9-03、C9-05、C9-09、C9-11 |
 | [chapter-10](./chapter-10.md) | C10-11、C10-12、C10-13 | C10-01、C10-04、C10-07 | C10-06 | C10-02 | C10-03、C10-05、C10-08、C10-09、C10-10 |
 | [chapter-11](./chapter-11.md) | — | C11-06、C11-07、C11-08、C11-12 | — | C11-03 | C11-01、C11-02、C11-04、C11-05、C11-09、C11-10、C11-11 |
 | [chapter-12](./chapter-12.md) | C12-01、C12-02、C12-04、C12-10 | C12-03、C12-06 | C12-07 | — | C12-05、C12-08、C12-09 |
@@ -84,3 +84,7 @@ FM-IND-01 已在实际PDF与当前草稿中确认修订正确，见[书前信息
 ## 2026-12-12 · 第8章复核发现
 
 历史13项补证，新增26项已修订待独立确认（C8-IND-01、C8-IND-02、C8-IND-03、C8-IND-04、C8-IND-05、C8-IND-06、C8-IND-07、C8-IND-08、C8-IND-09、C8-IND-10、C8-IND-11、C8-IND-12、C8-IND-13、C8-IND-14、C8-IND-15、C8-IND-16、C8-IND-17、C8-IND-18、C8-IND-19、C8-IND-20、C8-IND-21、C8-IND-22、C8-IND-23、C8-IND-24、C8-IND-25、C8-IND-26）。总265项，已修订待复核155项，其余分类不变。[第8章问题日志](./chapter-8.md)。
+
+## 2026-12-12 · 第9章复核发现
+
+历史14项补证；本轮修订16项，其中3项使用原编号，新增13个编号。逐篇分流表已依据当前JSON重建，避免只显示历史ID。总台账278项，见[第9章记录](./chapter-9.md)。

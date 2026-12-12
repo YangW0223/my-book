@@ -27,3 +27,48 @@
 | C9-13 | PDF143，p143-002 | P1 | 原文用 two simultaneous events were related；旧译扩大为必然的因果关系，已改为存在关联。 | 检查语境，确认不擅自增译因果判断。 | OPEN |
 
 - **C9-14（OPEN）**：PDF134–142页 `p134-007/p135-005/p136-005/p139-004/p139-006/p142-008` 已清除作者正文中的排版/译者声明，吸烟/流感和历史事件仅为待分析案例，须独立审校者核对例证立场、图形关联与因果力度。
+
+
+## 2026-12-12 · 原件复核及局部修订
+
+固定受审提交 `0faf3f2d96f0cae6c065e729d62ac6add259b0f4`，82/82块。
+
+| 历史编号 | 本轮复核结论 |
+|---|---|
+| C9-01 | 问号为问题框图标，正文保留单一问句。 |
+| C9-02 | 8项短语和次序核对，图形X及排版留待G3。 |
+| C9-03 | 历史例证及研究的原作者归属保留，健康研究数字及替代假设的语气回核；不作事实核实，不转述攻击细节。 |
+| C9-04 | 多因素、原因之一及确认偏误对应原文，未擅改作者因果观点。 |
+| C9-05 | 四类解释与相关/因果区分回核，恢复第三因素因果模型及most量词；吸烟例证不是健康建议。 |
+| C9-06 | 核对实际图10组箭头及中心人物、独立气泡；修正出生国家/战争标签；空间说明归入notes，图形复现待G3。 |
+| C9-07 | 六条标准逐项核对，修正推导及否定关系，版面待G3。 |
+| C9-08 | 正文跨页接续与五点Lessons Learned方框独立；保留原阅读顺序。 |
+| C9-09 | 三篇练习、两篇示范回答，552/552与85%/40%、假设性80%差异已核对；不补第三篇。 |
+| C9-10 | 原文确实有突兀的恐怖主义行为类比，保留来源疑点。 |
+| C9-11 | 82个来源ID及译文对应，原件逐页核对与哈希检查；图形正式复现、独立签署待完成。 |
+| C9-12 | 原修订存在标签拆分与正文编辑说明残留，继续修订该编号。 |
+| C9-13 | 原译仍引入只要/一定的普遍断言，恢复对两件具体同时发生事件的判断。 |
+| C9-14 | 清理图中位置说明并移至notes，保留标签。 |
+
+### 本轮修订
+
+| ID／来源块 | 等级 | 英文依据 | 修订原因 |
+|---|---|---|---|
+| C9-IND-01 · p135-002 | P2 | another very plausible explanation | 原文只说另一种很合理的解释，不预设相对可信度。 |
+| C9-IND-02 · p136-004 | P2 | over 24 hours / misplaced | 恢复超出24小时的量值，misplaced不必然表示永久丢失。 |
+| C9-IND-03 · p137-002 | P1 | possibly causing more life stress | 保留替代因果假设的不确定性。 |
+| C9-IND-04 · p139-006 | P1 | both caused by related factors | 第三因素模型中的因果关系不能弱化为一般相关；本段为待检验的假设例证。 |
+| C9-IND-05 · p139-007 | P1 | most evidence | most不等于many，恢复原作者量词。 |
+| C9-IND-06 · p141-004 | P2 | follows another in time | 原书论及时间先后而非仅紧接发生。 |
+| C9-12 · p142-003 | P1 | Birth Nation/War | 实际图中Birth Nation/War为同一组标签；不拆为出生和国家两个因素。 |
+| C9-14 · p142-005/p142-006 | P2 | Race Life Emotion / I create my own destiny! | 图形位置说明不作为作者图中文字，移动至notes，保留全部标签。 |
+| C9-13 · p143-002 | P1 | two simultaneous events were related | 原文只评价这个具体推理，不是断言主人公提出普遍且必然的规律。 |
+| C9-IND-07 · p143-004 | P1 | implied by a greater variety of accepted truths / disconfirmed by fewer accepted beliefs | 恢复推导关系、已接受信念与比较维度，不替换为已证实事实或一般冲突。 |
+| C9-IND-08 · p143-005 | P1 | A caused B, not B caused A, or C caused both A and B. Or something else entirely | 这里在论证实际因果方向时对比其他可能方向，原译不能排除会改变本句逻辑要求。 |
+| C9-IND-09 · p143-006 | P2 | diseases ... resistant to treatment | 抵抗治疗不限于药物耐药性。 |
+| C9-IND-10 · p145-002 | P2 | can provide a clear and convincing answer | 材料作者声称可以提供明确答案，不能用译者的似乎弱化这一论证。 |
+| C9-IND-11 · p145-003 | P2 | germs and bacteria / less likely to sanitize | germs语义不能扩大为所有微生物；less likely是行为概率，不必然是主观意愿。 |
+| C9-IND-12 · p146-002 | P1 | those who did not volunteer / become eligible | 未主动参加不等于不愿参加；原书示例讨论资格而非实际获得医保，保留其历史语境。 |
+| C9-IND-13 · p146-004 | P2 | many alternative plausible explanations | plausible不是同样合理；不强行消除原书自身突兀类比。 |
+
+原编号续修3项，不重复新增；其余新增13项为fixed_pending_review。历史问题仍未关闭。新稿SHA-256 `a6c883e604c09b345143b5b76500dfe53e03175c45c5d116ba931b143122db20`。
