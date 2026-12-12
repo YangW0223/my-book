@@ -40,3 +40,23 @@
 - **P2**：`respect for good reasoning` 改作“尊重合理的推理”，保持客观评价的表达。
 - **P2图文边界**：两幅总结图中多余的“（图示）”“中心警示：”“围绕中心的十种障碍：”“图中四个要点：”为译者版面说明，已移出译文。仍完整保留中央警示、原书10项障碍和4项能力名称。图形空间位置、箭头、对照关系详见issues/C13-10、C13-11，必须在正式可访问页面上复核。
 - 草稿SHA-256：`55e7d6cf9b89911d987acf88fa02a4175fbceae3cc852a4b1b844b2468a2ab04`，不宣称独立审校通过或图形正式复刻。
+
+
+## 2026-12-12 · 第13章全单元原件复核与段落覆盖
+
+- 固定基准 `9dd9a024e9b27752858200725bd63ba7ed1b3663`；沿用已实际验明的第12版191页PDF（SHA-256 `0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544`），查看178–187页全部10页图像并通读10/10页级英中块。源/旧稿SHA-256 `2efd03da7f87dae713af5ea1c868d2020c18d9b38c2b0581c4ab0903bf2de395` / `55e7d6cf9b89911d987acf88fa02a4175fbceae3cc852a4b1b844b2468a2ab04` 与manifest一致。
+- 增加101个正文辅助锚点及15个图示标签记录，见[覆盖与图形关系记录](./chapter-13-coverage.json)。正文锚点验证存在且顺序匹配；图186/187按视觉位置分别核对，抽取文本只验证词汇存在，因为跨栏抽取不保证标签连续。原10个ID不变，不宣称逐句自动完整性证明。三个跨页句合并归属另记。Final Words保留在第13章。
+- 历史13项补证，修订8项（P1 6、P2 2；新增5、续修3），改动8个中文块。历史统计仅核对原书措辞，未做外部事实认证。两幅总结图的正式复现仍待执行。
+
+| ID／来源块 | 等级 | 英文依据 | 修订原因 |
+|---|---|---|---|
+| C13-IND-01 · p179-001 | P2 | He may not be accustomed ... or why | 原文并列两种不习惯的行为，没有比较程度。 |
+| C13-03 · p181-001 | P1 | probably including even her thinking | 恢复光环效应例证中的probably，不将推测绝对化。 |
+| C13-04 · p181-001 | P1 | see only that evidence that confirms what we already believe as being good evidence | 确认偏误是偏好印证既有信念的证据，不等同于证据已经证明信念为真。 |
+| C13-IND-02 · p182-001 | P1 | a factor of several thousand percent | 百分比与百分点不是同一单位；恢复原有反讽措辞，历史统计不视为当代认证。 |
+| C13-IND-03 · p183-001 | P1 | would otherwise be dismissed immediately once we recognized | 恢复反事实与条件关系，原来会因来源不属于同一圈子而排斥，新的视角使其得到倾听。 |
+| C13-IND-04 · p184-001 | P2 | cannot recall what it is like | 恢复知识的诅咒的原定义力度，不以翻译改写作者主张。 |
+| C13-08 · p185-001 | P1 | rely on magic as a causal explanation ... or to attempt to control things that science cannot | 区分借助魔法解释科学未能解释的现象与尝试控制科学无法控制的事情。 |
+| C13-IND-05 · p186-001/p187-001 | P1 | approaches beliefs with a willingness to agree, but uses a questioning attitude | 愿意赞同的开放态度与随后核实支持力度是两个步骤；正文及总结图统一。 |
+
+- 新稿SHA-256 `67ee1d6188f4d4cdfed63b207ec6588d070aca744e8568a501fdadfde2506bbe`；英文原文和来源ID不变。独立审校者身份及隔离证据待确认，G2–G5未放行。

@@ -4,17 +4,17 @@
   "sourceSnapshot": "b3ffe256020b1dae16462b37f053e14b681a609f",
   "date": "2026-12-12",
   "scope": "历史编号保留，新增原件复核发现；分类及复核不构成独立G2放行",
-  "count": 305,
+  "count": 310,
   "counts": {
-    "recorded_defect": 199,
-    "translation_risk": 22,
+    "recorded_defect": 207,
+    "translation_risk": 19,
     "source_question": 18,
     "visual_task": 19,
     "acceptance_check": 47
   },
   "statusCounts": {
-    "fixed_pending_review": 199,
-    "needs_verification": 40,
+    "fixed_pending_review": 207,
+    "needs_verification": 37,
     "layout_pending": 19,
     "pending_check": 47
   },
@@ -2122,7 +2122,16 @@
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-13.md"
+      "recordPath": "issues/chapter-13.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "9dd9a024e9b27752858200725bd63ba7ed1b3663",
+        "scope": "p178-001/p179-001",
+        "result": "跨页关系、可能的不适/愤怒/拒绝及外交式提问范围核对。",
+        "independence": "not_verified",
+        "sourceSha256": "2efd03da7f87dae713af5ea1c868d2020c18d9b38c2b0581c4ab0903bf2de395",
+        "draftSha256": "67ee1d6188f4d4cdfed63b207ec6588d070aca744e8568a501fdadfde2506bbe"
+      }
     },
     {
       "id": "C13-02",
@@ -2132,27 +2141,56 @@
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-13.md"
+      "recordPath": "issues/chapter-13.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "9dd9a024e9b27752858200725bd63ba7ed1b3663",
+        "scope": "p179-001/p180-001",
+        "result": "系统一/二、慢思考、六个作为反面案例的刻板印象、强式批判性思维对照。",
+        "independence": "not_verified",
+        "sourceSha256": "2efd03da7f87dae713af5ea1c868d2020c18d9b38c2b0581c4ab0903bf2de395",
+        "draftSha256": "67ee1d6188f4d4cdfed63b207ec6588d070aca744e8568a501fdadfde2506bbe"
+      }
     },
     {
       "id": "C13-03",
       "unit": "chapter-13",
-      "category": "translation_risk",
-      "status": "needs_verification",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
       "gate": "G2",
-      "revisionReported": false,
+      "revisionReported": true,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-13.md"
+      "recordPath": "issues/chapter-13.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "9dd9a024e9b27752858200725bd63ba7ed1b3663",
+        "scope": "p181-001",
+        "result": "恢复光环效应例证中的probably，不将推测绝对化。 待独立确认。",
+        "independence": "not_verified",
+        "sourceSha256": "2efd03da7f87dae713af5ea1c868d2020c18d9b38c2b0581c4ab0903bf2de395",
+        "draftSha256": "67ee1d6188f4d4cdfed63b207ec6588d070aca744e8568a501fdadfde2506bbe"
+      },
+      "severity": "P1"
     },
     {
       "id": "C13-04",
       "unit": "chapter-13",
-      "category": "translation_risk",
-      "status": "needs_verification",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
       "gate": "G2",
-      "revisionReported": false,
+      "revisionReported": true,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-13.md"
+      "recordPath": "issues/chapter-13.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "9dd9a024e9b27752858200725bd63ba7ed1b3663",
+        "scope": "p181-001",
+        "result": "确认偏误是偏好印证既有信念的证据，不等同于证据已经证明信念为真。 待独立确认。",
+        "independence": "not_verified",
+        "sourceSha256": "2efd03da7f87dae713af5ea1c868d2020c18d9b38c2b0581c4ab0903bf2de395",
+        "draftSha256": "67ee1d6188f4d4cdfed63b207ec6588d070aca744e8568a501fdadfde2506bbe"
+      },
+      "severity": "P1"
     },
     {
       "id": "C13-05",
@@ -2162,7 +2200,16 @@
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-13.md"
+      "recordPath": "issues/chapter-13.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "9dd9a024e9b27752858200725bd63ba7ed1b3663",
+        "scope": "p182-001/p183-001",
+        "result": "历史数值、统计限定与例证措辞核对；百分比不是百分点，不认证当代统计真实性。",
+        "independence": "not_verified",
+        "sourceSha256": "2efd03da7f87dae713af5ea1c868d2020c18d9b38c2b0581c4ab0903bf2de395",
+        "draftSha256": "67ee1d6188f4d4cdfed63b207ec6588d070aca744e8568a501fdadfde2506bbe"
+      }
     },
     {
       "id": "C13-06",
@@ -2172,7 +2219,16 @@
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-13.md"
+      "recordPath": "issues/chapter-13.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "9dd9a024e9b27752858200725bd63ba7ed1b3663",
+        "scope": "p182-001/p183-001",
+        "result": "库里引语为三百多场及理查兹和贾格尔访谈，保留原书引用及作者分析关系。",
+        "independence": "not_verified",
+        "sourceSha256": "2efd03da7f87dae713af5ea1c868d2020c18d9b38c2b0581c4ab0903bf2de395",
+        "draftSha256": "67ee1d6188f4d4cdfed63b207ec6588d070aca744e8568a501fdadfde2506bbe"
+      }
     },
     {
       "id": "C13-07",
@@ -2182,17 +2238,36 @@
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-13.md"
+      "recordPath": "issues/chapter-13.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "9dd9a024e9b27752858200725bd63ba7ed1b3663",
+        "scope": "p183-001/p184-001",
+        "result": "知识的诅咒与四句剧集对话的说话者、语义和作者分析核对。",
+        "independence": "not_verified",
+        "sourceSha256": "2efd03da7f87dae713af5ea1c868d2020c18d9b38c2b0581c4ab0903bf2de395",
+        "draftSha256": "67ee1d6188f4d4cdfed63b207ec6588d070aca744e8568a501fdadfde2506bbe"
+      }
     },
     {
       "id": "C13-08",
       "unit": "chapter-13",
-      "category": "translation_risk",
-      "status": "needs_verification",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
       "gate": "G2",
-      "revisionReported": false,
+      "revisionReported": true,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-13.md"
+      "recordPath": "issues/chapter-13.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "9dd9a024e9b27752858200725bd63ba7ed1b3663",
+        "scope": "p185-001",
+        "result": "区分借助魔法解释科学未能解释的现象与尝试控制科学无法控制的事情。 待独立确认。",
+        "independence": "not_verified",
+        "sourceSha256": "2efd03da7f87dae713af5ea1c868d2020c18d9b38c2b0581c4ab0903bf2de395",
+        "draftSha256": "67ee1d6188f4d4cdfed63b207ec6588d070aca744e8568a501fdadfde2506bbe"
+      },
+      "severity": "P1"
     },
     {
       "id": "C13-09",
@@ -2202,7 +2277,16 @@
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-13.md"
+      "recordPath": "issues/chapter-13.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "9dd9a024e9b27752858200725bd63ba7ed1b3663",
+        "scope": "p185-001…p187-001",
+        "result": "Final Words始于185页，为第13章末尾小节；未另立第14章，末句完整。",
+        "independence": "not_verified",
+        "sourceSha256": "2efd03da7f87dae713af5ea1c868d2020c18d9b38c2b0581c4ab0903bf2de395",
+        "draftSha256": "67ee1d6188f4d4cdfed63b207ec6588d070aca744e8568a501fdadfde2506bbe"
+      }
     },
     {
       "id": "C13-10",
@@ -2212,7 +2296,16 @@
       "gate": "G2/G3",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-13.md"
+      "recordPath": "issues/chapter-13.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "9dd9a024e9b27752858200725bd63ba7ed1b3663",
+        "scope": "p186-001",
+        "result": "实际中心警示及十障碍标签，十条向外箭头按顺时针核对，见辅助记录。",
+        "independence": "not_verified",
+        "sourceSha256": "2efd03da7f87dae713af5ea1c868d2020c18d9b38c2b0581c4ab0903bf2de395",
+        "draftSha256": "67ee1d6188f4d4cdfed63b207ec6588d070aca744e8568a501fdadfde2506bbe"
+      }
     },
     {
       "id": "C13-11",
@@ -2222,7 +2315,16 @@
       "gate": "G2/G3",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-13.md"
+      "recordPath": "issues/chapter-13.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "9dd9a024e9b27752858200725bd63ba7ed1b3663",
+        "scope": "p187-001",
+        "result": "实际人物中心向四方向的能力框；第三项与正文统一，保留位置证据。",
+        "independence": "not_verified",
+        "sourceSha256": "2efd03da7f87dae713af5ea1c868d2020c18d9b38c2b0581c4ab0903bf2de395",
+        "draftSha256": "67ee1d6188f4d4cdfed63b207ec6588d070aca744e8568a501fdadfde2506bbe"
+      }
     },
     {
       "id": "C13-12",
@@ -2232,7 +2334,16 @@
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-13.md"
+      "recordPath": "issues/chapter-13.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "9dd9a024e9b27752858200725bd63ba7ed1b3663",
+        "scope": "178–187",
+        "result": "10个页级块与实际10页图像对照，101个正文锚点及15个图示标签；跨页接续另记，正式独立审校待完成。",
+        "independence": "not_verified",
+        "sourceSha256": "2efd03da7f87dae713af5ea1c868d2020c18d9b38c2b0581c4ab0903bf2de395",
+        "draftSha256": "67ee1d6188f4d4cdfed63b207ec6588d070aca744e8568a501fdadfde2506bbe"
+      }
     },
     {
       "id": "C13-13",
@@ -2242,7 +2353,16 @@
       "gate": "G2",
       "revisionReported": true,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-13.md"
+      "recordPath": "issues/chapter-13.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "9dd9a024e9b27752858200725bd63ba7ed1b3663",
+        "scope": "p186-001/p187-001",
+        "result": "图题、中心警示、十障碍及四能力均保留，位置及箭头记录独立于译文；正式图形复现未执行。",
+        "independence": "not_verified",
+        "sourceSha256": "2efd03da7f87dae713af5ea1c868d2020c18d9b38c2b0581c4ab0903bf2de395",
+        "draftSha256": "67ee1d6188f4d4cdfed63b207ec6588d070aca744e8568a501fdadfde2506bbe"
+      }
     },
     {
       "id": "INDEX-01",
@@ -5800,6 +5920,106 @@
         "independence": "not_verified",
         "sourceSha256": "91e1680f36f667e976074be781d224b56aad1aada307b4ba9d6dcbc6578b3957",
         "draftSha256": "db7fefd761da3dcb90c58369e155e267a1a37214be0feb5fba6a3461d8857525"
+      }
+    },
+    {
+      "id": "C13-IND-01",
+      "unit": "chapter-13",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-13.md",
+      "severity": "P2",
+      "summary": "原文并列两种不习惯的行为，没有比较程度。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "9dd9a024e9b27752858200725bd63ba7ed1b3663",
+        "scope": "p179-001",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "2efd03da7f87dae713af5ea1c868d2020c18d9b38c2b0581c4ab0903bf2de395",
+        "draftSha256": "67ee1d6188f4d4cdfed63b207ec6588d070aca744e8568a501fdadfde2506bbe"
+      }
+    },
+    {
+      "id": "C13-IND-02",
+      "unit": "chapter-13",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-13.md",
+      "severity": "P1",
+      "summary": "百分比与百分点不是同一单位；恢复原有反讽措辞，历史统计不视为当代认证。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "9dd9a024e9b27752858200725bd63ba7ed1b3663",
+        "scope": "p182-001",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "2efd03da7f87dae713af5ea1c868d2020c18d9b38c2b0581c4ab0903bf2de395",
+        "draftSha256": "67ee1d6188f4d4cdfed63b207ec6588d070aca744e8568a501fdadfde2506bbe"
+      }
+    },
+    {
+      "id": "C13-IND-03",
+      "unit": "chapter-13",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-13.md",
+      "severity": "P1",
+      "summary": "恢复反事实与条件关系，原来会因来源不属于同一圈子而排斥，新的视角使其得到倾听。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "9dd9a024e9b27752858200725bd63ba7ed1b3663",
+        "scope": "p183-001",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "2efd03da7f87dae713af5ea1c868d2020c18d9b38c2b0581c4ab0903bf2de395",
+        "draftSha256": "67ee1d6188f4d4cdfed63b207ec6588d070aca744e8568a501fdadfde2506bbe"
+      }
+    },
+    {
+      "id": "C13-IND-04",
+      "unit": "chapter-13",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-13.md",
+      "severity": "P2",
+      "summary": "恢复知识的诅咒的原定义力度，不以翻译改写作者主张。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "9dd9a024e9b27752858200725bd63ba7ed1b3663",
+        "scope": "p184-001",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "2efd03da7f87dae713af5ea1c868d2020c18d9b38c2b0581c4ab0903bf2de395",
+        "draftSha256": "67ee1d6188f4d4cdfed63b207ec6588d070aca744e8568a501fdadfde2506bbe"
+      }
+    },
+    {
+      "id": "C13-IND-05",
+      "unit": "chapter-13",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-13.md",
+      "severity": "P1",
+      "summary": "愿意赞同的开放态度与随后核实支持力度是两个步骤；正文及总结图统一。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "9dd9a024e9b27752858200725bd63ba7ed1b3663",
+        "scope": "p186-001/p187-001",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "2efd03da7f87dae713af5ea1c868d2020c18d9b38c2b0581c4ab0903bf2de395",
+        "draftSha256": "67ee1d6188f4d4cdfed63b207ec6588d070aca744e8568a501fdadfde2506bbe"
       }
     }
   ]

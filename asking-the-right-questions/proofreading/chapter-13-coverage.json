@@ -1,0 +1,889 @@
+{
+  "id": "chapter-13-review-coverage",
+  "baselineCommit": "9dd9a024e9b27752858200725bd63ba7ed1b3663",
+  "sourceSha256": "2efd03da7f87dae713af5ea1c868d2020c18d9b38c2b0581c4ab0903bf2de395",
+  "draftSha256": "67ee1d6188f4d4cdfed63b207ec6588d070aca744e8568a501fdadfde2506bbe",
+  "originalPdfSha256": "0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544",
+  "method": "原件逐段阅读及标题、列表、对话辅助锚点；保留10个页级ID，偏移基于空白规范化字符串。图示按实际视觉位置核对，抽取文字只验证图中词汇存在；非逐句自动完整性证明。",
+  "totalUnits": 101,
+  "figureLabels": 15,
+  "reviewIndependence": "not_verified",
+  "pages": [
+    {
+      "pdfPage": 178,
+      "sourceId": "p178-001",
+      "units": [
+        {
+          "id": "p178-001-u01",
+          "sourceAnchor": "Speed Bumps Interfering with Your Critical Thinking",
+          "draftAnchor": "第 13 章",
+          "normalizedSourceStart": 17,
+          "normalizedDraftStart": 0
+        },
+        {
+          "id": "p178-001-u02",
+          "sourceAnchor": "Learning Objectives",
+          "draftAnchor": "学习目标",
+          "normalizedSourceStart": 69,
+          "normalizedDraftStart": 18
+        },
+        {
+          "id": "p178-001-u03",
+          "sourceAnchor": "1. Analyze",
+          "draftAnchor": "1. 分析",
+          "normalizedSourceStart": 89,
+          "normalizedDraftStart": 23
+        },
+        {
+          "id": "p178-001-u04",
+          "sourceAnchor": "2. Identify",
+          "draftAnchor": "2. 识别",
+          "normalizedSourceStart": 145,
+          "normalizedDraftStart": 42
+        },
+        {
+          "id": "p178-001-u05",
+          "sourceAnchor": "E ven if you learn",
+          "draftAnchor": "即使你学会了",
+          "normalizedSourceStart": 325,
+          "normalizedDraftStart": 101
+        },
+        {
+          "id": "p178-001-u06",
+          "sourceAnchor": "We call these obstacles",
+          "draftAnchor": "我们把这些障碍",
+          "normalizedSourceStart": 516,
+          "normalizedDraftStart": 159
+        },
+        {
+          "id": "p178-001-u07",
+          "sourceAnchor": "But knowledge of potential",
+          "draftAnchor": "不过，认识潜在",
+          "normalizedSourceStart": 756,
+          "normalizedDraftStart": 239
+        },
+        {
+          "id": "p178-001-u08",
+          "sourceAnchor": "The Discomfort of Asking",
+          "draftAnchor": "提出正确问题带来的不适",
+          "normalizedSourceStart": 1125,
+          "normalizedDraftStart": 330
+        },
+        {
+          "id": "p178-001-u09",
+          "sourceAnchor": "As we learned in Chapter 1",
+          "draftAnchor": "正如第 1 章",
+          "normalizedSourceStart": 1170,
+          "normalizedDraftStart": 342
+        }
+      ]
+    },
+    {
+      "pdfPage": 179,
+      "sourceId": "p179-001",
+      "units": [
+        {
+          "id": "p179-001-u01",
+          "sourceAnchor": "So speed bump number 1",
+          "draftAnchor": "因此，第一道",
+          "normalizedSourceStart": 102,
+          "normalizedDraftStart": 0
+        },
+        {
+          "id": "p179-001-u02",
+          "sourceAnchor": "Being on the receiving end",
+          "draftAnchor": "被一连串批判性",
+          "normalizedSourceStart": 218,
+          "normalizedDraftStart": 43
+        },
+        {
+          "id": "p179-001-u03",
+          "sourceAnchor": "We have to be aware",
+          "draftAnchor": "我们必须意识到",
+          "normalizedSourceStart": 760,
+          "normalizedDraftStart": 189
+        },
+        {
+          "id": "p179-001-u04",
+          "sourceAnchor": "Thinking Too Quickly",
+          "draftAnchor": "思考得太快",
+          "normalizedSourceStart": 1106,
+          "normalizedDraftStart": 290
+        },
+        {
+          "id": "p179-001-u05",
+          "sourceAnchor": "We are thinkers",
+          "draftAnchor": "我们都是思考者",
+          "normalizedSourceStart": 1127,
+          "normalizedDraftStart": 296
+        },
+        {
+          "id": "p179-001-u06",
+          "sourceAnchor": "Our brains can think rapidly",
+          "draftAnchor": "大脑可以思考得很快",
+          "normalizedSourceStart": 1312,
+          "normalizedDraftStart": 350
+        },
+        {
+          "id": "p179-001-u07",
+          "sourceAnchor": "Slow thinking is the use",
+          "draftAnchor": "慢思考，就是",
+          "normalizedSourceStart": 1520,
+          "normalizedDraftStart": 419
+        },
+        {
+          "id": "p179-001-u08",
+          "sourceAnchor": "Our System 1 thinking",
+          "draftAnchor": "相反，系统一",
+          "normalizedSourceStart": 1762,
+          "normalizedDraftStart": 487
+        },
+        {
+          "id": "p179-001-u09",
+          "sourceAnchor": "However, there is hope",
+          "draftAnchor": "不过，我们仍有希望",
+          "normalizedSourceStart": 2005,
+          "normalizedDraftStart": 554
+        },
+        {
+          "id": "p179-001-u10",
+          "sourceAnchor": "Stereotypes",
+          "draftAnchor": "刻板印象",
+          "normalizedSourceStart": 2497,
+          "normalizedDraftStart": 683
+        },
+        {
+          "id": "p179-001-u11",
+          "sourceAnchor": "You approach any topic",
+          "draftAnchor": "面对任何主题",
+          "normalizedSourceStart": 2509,
+          "normalizedDraftStart": 688
+        }
+      ]
+    },
+    {
+      "pdfPage": 180,
+      "sourceId": "p180-001",
+      "units": [
+        {
+          "id": "p180-001-u01",
+          "sourceAnchor": "Stereotypes are poor substitutes",
+          "draftAnchor": "刻板印象是慢思考",
+          "normalizedSourceStart": 69,
+          "normalizedDraftStart": 0
+        },
+        {
+          "id": "p180-001-u02",
+          "sourceAnchor": "1. Men with facial",
+          "draftAnchor": "1. 留胡子",
+          "normalizedSourceStart": 146,
+          "normalizedDraftStart": 24
+        },
+        {
+          "id": "p180-001-u03",
+          "sourceAnchor": "2. Overweight individuals",
+          "draftAnchor": "2. 体重超标",
+          "normalizedSourceStart": 180,
+          "normalizedDraftStart": 38
+        },
+        {
+          "id": "p180-001-u04",
+          "sourceAnchor": "3. Japanese",
+          "draftAnchor": "3. 日本人",
+          "normalizedSourceStart": 217,
+          "normalizedDraftStart": 53
+        },
+        {
+          "id": "p180-001-u05",
+          "sourceAnchor": "4. Young people",
+          "draftAnchor": "4. 年轻人",
+          "normalizedSourceStart": 246,
+          "normalizedDraftStart": 63
+        },
+        {
+          "id": "p180-001-u06",
+          "sourceAnchor": "5. Women",
+          "draftAnchor": "5. 女性",
+          "normalizedSourceStart": 277,
+          "normalizedDraftStart": 73
+        },
+        {
+          "id": "p180-001-u07",
+          "sourceAnchor": "6. Welfare recipients",
+          "draftAnchor": "6. 领取福利",
+          "normalizedSourceStart": 313,
+          "normalizedDraftStart": 86
+        },
+        {
+          "id": "p180-001-u08",
+          "sourceAnchor": "All six of these illustrations",
+          "draftAnchor": "这六个例子",
+          "normalizedSourceStart": 345,
+          "normalizedDraftStart": 101
+        },
+        {
+          "id": "p180-001-u09",
+          "sourceAnchor": "Each person deserves",
+          "draftAnchor": "每个人都值得",
+          "normalizedSourceStart": 805,
+          "normalizedDraftStart": 227
+        },
+        {
+          "id": "p180-001-u10",
+          "sourceAnchor": "Mental Habits That Betray us",
+          "draftAnchor": "会背叛我们的思维习惯",
+          "normalizedSourceStart": 1222,
+          "normalizedDraftStart": 344
+        },
+        {
+          "id": "p180-001-u11",
+          "sourceAnchor": "Our cognitive capabilities",
+          "draftAnchor": "人拥有许多认知",
+          "normalizedSourceStart": 1251,
+          "normalizedDraftStart": 355
+        },
+        {
+          "id": "p180-001-u12",
+          "sourceAnchor": "Halo Effect",
+          "draftAnchor": "光环效应",
+          "normalizedSourceStart": 1751,
+          "normalizedDraftStart": 480
+        },
+        {
+          "id": "p180-001-u13",
+          "sourceAnchor": "The halo effect refers",
+          "draftAnchor": "所谓光环效应",
+          "normalizedSourceStart": 1763,
+          "normalizedDraftStart": 485
+        },
+        {
+          "id": "p180-001-u14",
+          "sourceAnchor": "The perceptions we have",
+          "draftAnchor": "我们对某个人",
+          "normalizedSourceStart": 1946,
+          "normalizedDraftStart": 539
+        },
+        {
+          "id": "p180-001-u15",
+          "sourceAnchor": "For example, a famous",
+          "draftAnchor": "例如，一位著名",
+          "normalizedSourceStart": 2231,
+          "normalizedDraftStart": 630
+        }
+      ]
+    },
+    {
+      "pdfPage": 181,
+      "sourceId": "p181-001",
+      "units": [
+        {
+          "id": "p181-001-u01",
+          "sourceAnchor": "Because of the halo effect",
+          "draftAnchor": "由于光环效应",
+          "normalizedSourceStart": 96,
+          "normalizedDraftStart": 0
+        },
+        {
+          "id": "p181-001-u02",
+          "sourceAnchor": "Similarly, when someone",
+          "draftAnchor": "同样，当某个人",
+          "normalizedSourceStart": 234,
+          "normalizedDraftStart": 45
+        },
+        {
+          "id": "p181-001-u03",
+          "sourceAnchor": "Belief Perseverance",
+          "draftAnchor": "信念固着",
+          "normalizedSourceStart": 554,
+          "normalizedDraftStart": 145
+        },
+        {
+          "id": "p181-001-u04",
+          "sourceAnchor": "We enter all conversations",
+          "draftAnchor": "我们总是带着",
+          "normalizedSourceStart": 574,
+          "normalizedDraftStart": 150
+        },
+        {
+          "id": "p181-001-u05",
+          "sourceAnchor": "To return to the panning",
+          "draftAnchor": "回到淘金的比喻",
+          "normalizedSourceStart": 865,
+          "normalizedDraftStart": 250
+        },
+        {
+          "id": "p181-001-u06",
+          "sourceAnchor": "This tendency for personal beliefs",
+          "draftAnchor": "个人信念这种",
+          "normalizedSourceStart": 1167,
+          "normalizedDraftStart": 348
+        },
+        {
+          "id": "p181-001-u07",
+          "sourceAnchor": "If I prefer the Democratic",
+          "draftAnchor": "假如我更喜欢",
+          "normalizedSourceStart": 1360,
+          "normalizedDraftStart": 405
+        },
+        {
+          "id": "p181-001-u08",
+          "sourceAnchor": "Part of what is going on",
+          "draftAnchor": "信念固着还涉及",
+          "normalizedSourceStart": 1872,
+          "normalizedDraftStart": 547
+        },
+        {
+          "id": "p181-001-u09",
+          "sourceAnchor": "To counter belief perseverance",
+          "draftAnchor": "要抵御信念固着",
+          "normalizedSourceStart": 2471,
+          "normalizedDraftStart": 723
+        }
+      ]
+    },
+    {
+      "pdfPage": 182,
+      "sourceId": "p182-001",
+      "units": [
+        {
+          "id": "p182-001-u01",
+          "sourceAnchor": "Availability Heuristic",
+          "draftAnchor": "可得性启发式",
+          "normalizedSourceStart": 69,
+          "normalizedDraftStart": 0
+        },
+        {
+          "id": "p182-001-u02",
+          "sourceAnchor": "Part of the laziness",
+          "draftAnchor": "系统一思考的一种",
+          "normalizedSourceStart": 92,
+          "normalizedDraftStart": 7
+        },
+        {
+          "id": "p182-001-u03",
+          "sourceAnchor": "Suppose someone asked",
+          "draftAnchor": "假设有人问你",
+          "normalizedSourceStart": 501,
+          "normalizedDraftStart": 119
+        },
+        {
+          "id": "p182-001-u04",
+          "sourceAnchor": "Here is another example",
+          "draftAnchor": "再看一个类似",
+          "normalizedSourceStart": 1022,
+          "normalizedDraftStart": 280
+        },
+        {
+          "id": "p182-001-u05",
+          "sourceAnchor": "The availability heuristic is closely",
+          "draftAnchor": "可得性启发式与",
+          "normalizedSourceStart": 1611,
+          "normalizedDraftStart": 440
+        },
+        {
+          "id": "p182-001-u06",
+          "sourceAnchor": "Answering the Wrong Question",
+          "draftAnchor": "回答了错误的问题",
+          "normalizedSourceStart": 2117,
+          "normalizedDraftStart": 590
+        },
+        {
+          "id": "p182-001-u07",
+          "sourceAnchor": "Part of our failure",
+          "draftAnchor": "要想成为熟练",
+          "normalizedSourceStart": 2146,
+          "normalizedDraftStart": 599
+        },
+        {
+          "id": "p182-001-u08",
+          "sourceAnchor": "Consider this example",
+          "draftAnchor": "例如：斯蒂芬",
+          "normalizedSourceStart": 2586,
+          "normalizedDraftStart": 723
+        }
+      ]
+    },
+    {
+      "pdfPage": 183,
+      "sourceId": "p183-001",
+      "units": [
+        {
+          "id": "p183-001-u01",
+          "sourceAnchor": "See whether you can",
+          "draftAnchor": "再看一段",
+          "normalizedSourceStart": 69,
+          "normalizedDraftStart": 0
+        },
+        {
+          "id": "p183-001-u02",
+          "sourceAnchor": "Mick and I are professionals",
+          "draftAnchor": "米克和我都是专业人士",
+          "normalizedSourceStart": 260,
+          "normalizedDraftStart": 109
+        },
+        {
+          "id": "p183-001-u03",
+          "sourceAnchor": "Apparently, it would have",
+          "draftAnchor": "显然，直接回答",
+          "normalizedSourceStart": 333,
+          "normalizedDraftStart": 141
+        },
+        {
+          "id": "p183-001-u04",
+          "sourceAnchor": "The point for a critical",
+          "draftAnchor": "对于批判性思考者",
+          "normalizedSourceStart": 559,
+          "normalizedDraftStart": 207
+        },
+        {
+          "id": "p183-001-u05",
+          "sourceAnchor": "Egocentrism",
+          "draftAnchor": "自我中心倾向",
+          "normalizedSourceStart": 969,
+          "normalizedDraftStart": 325
+        },
+        {
+          "id": "p183-001-u06",
+          "sourceAnchor": "When you review the speed bumps",
+          "draftAnchor": "回顾这些",
+          "normalizedSourceStart": 981,
+          "normalizedDraftStart": 332
+        },
+        {
+          "id": "p183-001-u07",
+          "sourceAnchor": "Indeed, it would be",
+          "draftAnchor": "事实上，运用系统二",
+          "normalizedSourceStart": 1515,
+          "normalizedDraftStart": 501
+        },
+        {
+          "id": "p183-001-u08",
+          "sourceAnchor": "Take belief perseverance",
+          "draftAnchor": "以信念固着为例",
+          "normalizedSourceStart": 2040,
+          "normalizedDraftStart": 649
+        },
+        {
+          "id": "p183-001-u09",
+          "sourceAnchor": "When we make arguments",
+          "draftAnchor": "无论构建论证",
+          "normalizedSourceStart": 2500,
+          "normalizedDraftStart": 795
+        }
+      ]
+    },
+    {
+      "pdfPage": 184,
+      "sourceId": "p184-001",
+      "units": [
+        {
+          "id": "p184-001-u01",
+          "sourceAnchor": "Being aware of our audience",
+          "draftAnchor": "考虑听众是谁",
+          "normalizedSourceStart": 69,
+          "normalizedDraftStart": 0
+        },
+        {
+          "id": "p184-001-u02",
+          "sourceAnchor": "Critical thinkers, like everyone else",
+          "draftAnchor": "批判性思考者和其他人",
+          "normalizedSourceStart": 218,
+          "normalizedDraftStart": 39
+        },
+        {
+          "id": "p184-001-u03",
+          "sourceAnchor": "When we forget about",
+          "draftAnchor": "如果忘记这种危险",
+          "normalizedSourceStart": 398,
+          "normalizedDraftStart": 108
+        },
+        {
+          "id": "p184-001-u04",
+          "sourceAnchor": "Sheldon: I need",
+          "draftAnchor": "谢尔顿：“我需要",
+          "normalizedSourceStart": 561,
+          "normalizedDraftStart": 167
+        },
+        {
+          "id": "p184-001-u05",
+          "sourceAnchor": "Penny: What?",
+          "draftAnchor": "佩妮：“什么？”",
+          "normalizedSourceStart": 613,
+          "normalizedDraftStart": 190
+        },
+        {
+          "id": "p184-001-u06",
+          "sourceAnchor": "Sheldon:",
+          "draftAnchor": "谢尔顿：“符号学",
+          "normalizedSourceStart": 626,
+          "normalizedDraftStart": 199
+        },
+        {
+          "id": "p184-001-u07",
+          "sourceAnchor": "Penny:",
+          "draftAnchor": "佩妮：“好吧",
+          "normalizedSourceStart": 732,
+          "normalizedDraftStart": 234
+        },
+        {
+          "id": "p184-001-u08",
+          "sourceAnchor": "Sheldon’s egocentrism",
+          "draftAnchor": "谢尔顿没有充分",
+          "normalizedSourceStart": 822,
+          "normalizedDraftStart": 272
+        },
+        {
+          "id": "p184-001-u09",
+          "sourceAnchor": "Wishful Thinking: Perhaps",
+          "draftAnchor": "愿望式思考：可能",
+          "normalizedSourceStart": 966,
+          "normalizedDraftStart": 316
+        },
+        {
+          "id": "p184-001-u10",
+          "sourceAnchor": "In 2005, Stephen Colbert",
+          "draftAnchor": "2005 年，斯蒂芬",
+          "normalizedSourceStart": 1055,
+          "normalizedDraftStart": 342
+        },
+        {
+          "id": "p184-001-u11",
+          "sourceAnchor": "We wish for the world",
+          "draftAnchor": "我们都希望世界",
+          "normalizedSourceStart": 1273,
+          "normalizedDraftStart": 451
+        },
+        {
+          "id": "p184-001-u12",
+          "sourceAnchor": "That way, the facts",
+          "draftAnchor": "这样，我们就让事实",
+          "normalizedSourceStart": 1746,
+          "normalizedDraftStart": 588
+        },
+        {
+          "id": "p184-001-u13",
+          "sourceAnchor": "Once we recognize",
+          "draftAnchor": "一旦在自己身上",
+          "normalizedSourceStart": 1984,
+          "normalizedDraftStart": 664
+        },
+        {
+          "id": "p184-001-u14",
+          "sourceAnchor": "Harry: It was Malfoy",
+          "draftAnchor": "哈利：“是马尔福",
+          "normalizedSourceStart": 2301,
+          "normalizedDraftStart": 765
+        },
+        {
+          "id": "p184-001-u15",
+          "sourceAnchor": "Professor Minerva McGonagall",
+          "draftAnchor": "麦格教授",
+          "normalizedSourceStart": 2323,
+          "normalizedDraftStart": 778
+        },
+        {
+          "id": "p184-001-u16",
+          "sourceAnchor": "Professor Severus Snape",
+          "draftAnchor": "斯内普教授",
+          "normalizedSourceStart": 2397,
+          "normalizedDraftStart": 799
+        }
+      ]
+    },
+    {
+      "pdfPage": 185,
+      "sourceId": "p185-001",
+      "units": [
+        {
+          "id": "p185-001-u01",
+          "sourceAnchor": "Harry: I just know",
+          "draftAnchor": "哈利：“我就是知道",
+          "normalizedSourceStart": 69,
+          "normalizedDraftStart": 0
+        },
+        {
+          "id": "p185-001-u02",
+          "sourceAnchor": "Severus Snape:",
+          "draftAnchor": "斯内普：",
+          "normalizedSourceStart": 89,
+          "normalizedDraftStart": 12
+        },
+        {
+          "id": "p185-001-u03",
+          "sourceAnchor": "Wishful thinking has staying power",
+          "draftAnchor": "愿望式思考之所以",
+          "normalizedSourceStart": 192,
+          "normalizedDraftStart": 53
+        },
+        {
+          "id": "p185-001-u04",
+          "sourceAnchor": "Think of how frequently",
+          "draftAnchor": "想想人生中",
+          "normalizedSourceStart": 559,
+          "normalizedDraftStart": 165
+        },
+        {
+          "id": "p185-001-u05",
+          "sourceAnchor": "A form of wishful thinking",
+          "draftAnchor": "愿望式思考的一种",
+          "normalizedSourceStart": 964,
+          "normalizedDraftStart": 274
+        },
+        {
+          "id": "p185-001-u06",
+          "sourceAnchor": "Marge:",
+          "draftAnchor": "玛琦（Marge）",
+          "normalizedSourceStart": 1222,
+          "normalizedDraftStart": 384
+        },
+        {
+          "id": "p185-001-u07",
+          "sourceAnchor": "Bart: Oh, please",
+          "draftAnchor": "巴特：“拜托",
+          "normalizedSourceStart": 1323,
+          "normalizedDraftStart": 425
+        },
+        {
+          "id": "p185-001-u08",
+          "sourceAnchor": "Magical thinking tends",
+          "draftAnchor": "人越感到无力",
+          "normalizedSourceStart": 1416,
+          "normalizedDraftStart": 459
+        },
+        {
+          "id": "p185-001-u09",
+          "sourceAnchor": "The antidote to wishful thinking",
+          "draftAnchor": "抵御愿望式思考",
+          "normalizedSourceStart": 1912,
+          "normalizedDraftStart": 602
+        },
+        {
+          "id": "p185-001-u10",
+          "sourceAnchor": "Final Words",
+          "draftAnchor": "结语（Final Words）",
+          "normalizedSourceStart": 2219,
+          "normalizedDraftStart": 706
+        },
+        {
+          "id": "p185-001-u11",
+          "sourceAnchor": "Critical thinking is a tool",
+          "draftAnchor": "批判性思维是一种工具",
+          "normalizedSourceStart": 2231,
+          "normalizedDraftStart": 722
+        }
+      ]
+    },
+    {
+      "pdfPage": 186,
+      "sourceId": "p186-001",
+      "units": [
+        {
+          "id": "p186-001-u01",
+          "sourceAnchor": "This text has spent a lot",
+          "draftAnchor": "本书花了大量篇幅",
+          "normalizedSourceStart": 337,
+          "normalizedDraftStart": 125
+        },
+        {
+          "id": "p186-001-u02",
+          "sourceAnchor": "To live so as to act",
+          "draftAnchor": "要让这些价值观",
+          "normalizedSourceStart": 568,
+          "normalizedDraftStart": 200
+        },
+        {
+          "id": "p186-001-u03",
+          "sourceAnchor": "To help you do so",
+          "draftAnchor": "为了帮助你做到",
+          "normalizedSourceStart": 832,
+          "normalizedDraftStart": 298
+        },
+        {
+          "id": "p186-001-u04",
+          "sourceAnchor": "A critical thinker",
+          "draftAnchor": "一名批判性思考者",
+          "normalizedSourceStart": 950,
+          "normalizedDraftStart": 341
+        },
+        {
+          "id": "p186-001-u05",
+          "sourceAnchor": "1. reads a broad range",
+          "draftAnchor": "1. 广泛阅读",
+          "normalizedSourceStart": 969,
+          "normalizedDraftStart": 351
+        },
+        {
+          "id": "p186-001-u06",
+          "sourceAnchor": "2. depends on reasons",
+          "draftAnchor": "2. 以理由和证据",
+          "normalizedSourceStart": 1081,
+          "normalizedDraftStart": 382
+        },
+        {
+          "id": "p186-001-u07",
+          "sourceAnchor": "3. approaches beliefs",
+          "draftAnchor": "3. 以愿意赞同",
+          "normalizedSourceStart": 1144,
+          "normalizedDraftStart": 399
+        },
+        {
+          "id": "p186-001-u08",
+          "sourceAnchor": "4. forces him- or herself",
+          "draftAnchor": "4. 主动迫使自己",
+          "normalizedSourceStart": 1272,
+          "normalizedDraftStart": 435
+        },
+        {
+          "id": "p186-001-u09",
+          "sourceAnchor": "How can you give others",
+          "draftAnchor": "怎样让别人感到",
+          "normalizedSourceStart": 1370,
+          "normalizedDraftStart": 468
+        }
+      ]
+    },
+    {
+      "pdfPage": 187,
+      "sourceId": "p187-001",
+      "units": [
+        {
+          "id": "p187-001-u01",
+          "sourceAnchor": "Like other critical thinkers",
+          "draftAnchor": "和其他批判性思考者",
+          "normalizedSourceStart": 484,
+          "normalizedDraftStart": 112
+        },
+        {
+          "id": "p187-001-u02",
+          "sourceAnchor": "As a parting shot",
+          "draftAnchor": "临别时",
+          "normalizedSourceStart": 782,
+          "normalizedDraftStart": 214
+        },
+        {
+          "id": "p187-001-u03",
+          "sourceAnchor": "Beliefs are wonderful",
+          "draftAnchor": "信念当然重要",
+          "normalizedSourceStart": 1053,
+          "normalizedDraftStart": 302
+        },
+        {
+          "id": "p187-001-u04",
+          "sourceAnchor": "We look forward to benefiting",
+          "draftAnchor": "我们期待",
+          "normalizedSourceStart": 1365,
+          "normalizedDraftStart": 396
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "pdfPage": 186,
+      "sourceId": "p186-001",
+      "title": "Speed Bumps to Critical Thinking",
+      "titleZh": "妨碍批判性思维的减速带",
+      "center": [
+        "Caution Speed Bump",
+        "小心减速带"
+      ],
+      "clockwiseFromTop": [
+        [
+          "Wishful thinking",
+          "愿望式思考"
+        ],
+        [
+          "Answering the wrong question",
+          "回答了错误的问题"
+        ],
+        [
+          "Belief perseverance",
+          "信念固着"
+        ],
+        [
+          "Stereotypes",
+          "刻板印象"
+        ],
+        [
+          "Thinking too quickly",
+          "思考得太快"
+        ],
+        [
+          "Mental habits that betray us",
+          "会背叛我们的思维习惯"
+        ],
+        [
+          "Halo effect",
+          "光环效应"
+        ],
+        [
+          "Egocentrism",
+          "自我中心倾向"
+        ],
+        [
+          "Availability heuristic",
+          "可得性启发式"
+        ],
+        [
+          "Discomfort of asking the right questions",
+          "提出正确问题带来的不适"
+        ]
+      ],
+      "relationship": "中央警示标志向外的十条箭头；英文PDF文本抽取顺序与视觉顺序不同。",
+      "verification": "依据原版图像视觉位置核查完整标签，抽取文本仅核查各标签词汇存在，避免跨列串行导致假失败。"
+    },
+    {
+      "pdfPage": 187,
+      "sourceId": "p187-001",
+      "title": "A Critical Thinker",
+      "titleZh": "批判性思考者",
+      "positions": [
+        [
+          "top",
+          "Reads a broad range of materials",
+          "广泛阅读各种材料"
+        ],
+        [
+          "left",
+          "Depends on reasons and evidence",
+          "以理由和证据作为决策依据"
+        ],
+        [
+          "right",
+          "Approaches beliefs with a willingness to agree",
+          "以愿意赞同的态度面对各种信念"
+        ],
+        [
+          "bottom",
+          "Forces him or herself to seek and respect",
+          "迫使自己寻找并尊重"
+        ]
+      ],
+      "relationship": "中央人物向上、左、右、下四个方向的箭头，图文顺序单独核对。",
+      "verification": "依据原版图像视觉位置核查完整标签，抽取文本仅核查各标签词汇存在，避免跨列串行导致假失败。"
+    }
+  ],
+  "crossPageJoins": [
+    {
+      "pages": [
+        178,
+        179
+      ],
+      "note": "having his arguments questioned续句已在前页中文完整表达；后页因此起句不重复。"
+    },
+    {
+      "pages": [
+        180,
+        181
+      ],
+      "note": "goodness of the celebrity续句已在前页中文完整表达；后页保留后续因果句。"
+    },
+    {
+      "pages": [
+        186,
+        187
+      ],
+      "note": "the writer?已在前页中文完整表达；后页从Like other...继续。"
+    }
+  ]
+}

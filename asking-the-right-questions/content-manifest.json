@@ -379,16 +379,16 @@
       "title": "Speed Bumps Interfering with Your Critical Thinking",
       "titleZhWorking": "妨碍批判性思维的障碍",
       "estimatedEnglishWords": 3952,
-      "chapterSectionAuditStatus": "10/10 page-level source/draft blocks triple translator text self-check; original 186 speed bump 10-node radial and 187 critical thinker 4-node figures visually inspected; formal graphic reconstruction, paragraph mapping and independent review pending",
+      "chapterSectionAuditStatus": "Actual PDF pages 178–187 and 10 page-level source/draft blocks reviewed; 101 text anchors and 15 figure labels recorded; 13 historical items rechecked; 8 local corrections (5 newly recorded defects, 3 existing issue updates; 8 changed blocks); independent confirmation pending.",
       "translatorSelfReviewStatus": "completed_pending_independent_review",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/chapter-13.json",
       "draftPath": "drafts/chapter-13.json",
       "sourceBlockCount": 10,
       "issueLogPath": "issues/chapter-13.md",
-      "openIssueCount": 13,
+      "openIssueCount": 18,
       "sourceSha256": "2efd03da7f87dae713af5ea1c868d2020c18d9b38c2b0581c4ab0903bf2de395",
-      "draftSha256": "55e7d6cf9b89911d987acf88fa02a4175fbceae3cc852a4b1b844b2468a2ab04",
+      "draftSha256": "67ee1d6188f4d4cdfed63b207ec6588d070aca744e8568a501fdadfde2506bbe",
       "selfReviewReportPath": "proofreading/chapter-13.md"
     },
     {
@@ -470,17 +470,17 @@
   "issueTriage": {
     "path": "issues/triage.json",
     "sourceSnapshot": "b3ffe256020b1dae16462b37f053e14b681a609f",
-    "totalUnclosed": 305,
+    "totalUnclosed": 310,
     "counts": {
-      "recorded_defect": 199,
-      "translation_risk": 22,
+      "recorded_defect": 207,
+      "translation_risk": 19,
       "source_question": 18,
       "visual_task": 19,
       "acceptance_check": 47
     },
     "statusCounts": {
-      "fixed_pending_review": 199,
-      "needs_verification": 40,
+      "fixed_pending_review": 207,
+      "needs_verification": 37,
       "layout_pending": 19,
       "pending_check": 47
     },
