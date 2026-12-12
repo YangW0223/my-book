@@ -276,7 +276,7 @@
       "kind": "chapter",
       "title": "BEWARE “YES”—MASTER “NO”",
       "titleZhWorking": "警惕“是”，掌握“不”",
-      "status": "not_started",
+      "status": "draft",
       "epubResources": [
         "text/part0006.html"
       ],
@@ -302,9 +302,20 @@
       "translationPath": "translations/chapter-4.json",
       "proofreadingPath": "proofreading/chapter-4.md",
       "todoPath": "todo/chapter-4.md",
-      "translatorSelfReviewStatus": "not_started",
+      "translatorSelfReviewStatus": "in_progress",
       "independentReviewStatus": "not_started",
-      "noteCount": 1
+      "noteCount": 1,
+      "draftStatus": "complete_initial_draft",
+      "sourceBlockCount": 195,
+      "translatedBlockCount": 195,
+      "partialBlockCount": 0,
+      "notesTranslatedCount": 1,
+      "sourceFileSha256": "99f62a29513766550a7baa6fdfdd06565d84e88fc12d7c1e70e9eb8eded3fa28",
+      "draftFileSha256": "b7b182f3f34ac4b48a61e33956aee9479ab0552eaaf54f346a4b84bb3bb737ea",
+      "storage": "private_library",
+      "sourceArchivePath": "/my-book/never-split-the-difference/sources/chapter-4.json",
+      "draftArchivePath": "/my-book/never-split-the-difference/drafts/chapter-4.json",
+      "reviewArchivePath": "/my-book/never-split-the-difference/proofreading/chapter-4.md"
     },
     {
       "id": "chapter-5",
@@ -798,7 +809,7 @@
     "estimatedMainChapterWords": 74120,
     "sourceSpineItems": 24,
     "plannedEntries": 22,
-    "draftCount": 4,
+    "draftCount": 5,
     "independentReviewedCount": 0,
     "publishedCount": 0,
     "partialDraftCount": 2
