@@ -1,3 +1,33 @@
+# 第 4 章 · 联想机器 · 修订与独立复核
+
+2026-12-12　|　G2 通过　|　私人审定稿，未发布
+
+修订与自检由 AI 代理 judgment 完成，独立复核由 AI 代理 systems 完成。覆盖 56 组，从 `chapter-4-001` 到 `chapter-4-056`。修订 10 处译文，另列 0 条译注。
+
+## 核验版本
+
+- 原版 EPUB SHA-256　`42b95962005cffe54197bc782d75ab5c75e58df8a2edbfc26ccbaad86c927bd3`
+- 英文块 `sources/chapter-4.json`　`f92a607f49566b703ddd069d1288500f93441ad9198b3b78bf2bff62ece2f9ae`
+- 初稿 `drafts/chapter-4.json`　`db1a6b7ab19e66cfb92b002983d82c57d42e890182747cf34167d6817efd15a6`
+- 修订单 `revisions/chapter-4.json`　`4e092285758599e794549105ade17ef7f1ffc63ec488db4913eccd9fe85eeb3d`
+- 审定稿 `translations/chapter-4.json`　`7ac1fd379d948de5c9d4cba6962c5f32d9006efcbb60bf37eec6ce8ca4a1b25b`
+
+## 复核范围
+
+全篇逐块对照，中文通读，复核修订及相邻内容。分篇保留校注和版本差异，审校包中可按编号查阅英文依据、原译、处理结果、定稿和独立结论。
+
+[首轮审读记录](./independent-01/chapter-4.md) · [篇章进度](../todo/chapter-4.md)
+
+- chapter-4-017.1 · P2 · 已修订 · 已复核
+- chapter-4-019.1 · P2 · 已修订 · 已复核
+- chapter-4-020.1 · P2 · 已修订 · 已复核
+- chapter-4-033.1 · P2 · 已修订 · 已复核
+- chapter-4-034.1 · P2 · 已修订 · 已复核
+
+---
+
+## 归档的初稿记录（仅反映当时进度）
+
 # 第4章审校状态记录（初稿阶段）
 
 - 原件 SHA-256：`42b95962005cffe54197bc782d75ab5c75e58df8a2edbfc26ccbaad86c927bd3`。
