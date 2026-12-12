@@ -8,3 +8,10 @@
 - 局部复核：校准式提问的求助语气、抗拒相信（unbelief）、对方以为自己掌控局面、谈判者情绪控制、收款案例的步骤及数字、作者的经验性判断及其适用条件；不将作者神经科学解释框架与假设性论述当作已经外部核验的结论。
 - 私人来源：`/my-book/never-split-the-difference/sources/chapter-7.json`；私人草稿：`/my-book/never-split-the-difference/drafts/chapter-7.json`；私人审校记录：`/my-book/never-split-the-difference/proofreading/chapter-7.md`。
 - 无正式HTML、无网站构建或公开正文发布。
+
+## 2026-12-12 三遍译者自检
+
+- 第7章逐块回对来源，161/163个正文块、2条尾注完成三遍译者自检，补齐8个原概述块，修订83个正文块。2个来源块保留概述，整章G1及G2未放行。
+- 保留概述的来源块为 `chapter-7-b0020`、`chapter-7-b0036`。
+- 修订前草稿 SHA-256 `eb0861a6be775720dfaf9def66e882919ca7cb497664b5d256c9b43f26b7d03f`。修订后草稿 SHA-256 `4a8e6ef08037c7ec4fd0827a8ff8b1e21f92df62b1735398c8f6004ce8989d28`。
+- 私人审校记录 SHA-256 `cb775556f909a28bf839afb4aa34d481dfa74243de7185c69ea1fd0c5f3ccac7`，定向检查 SHA-256 `7f571daf2f4c4faf36efac14dd6e3dbcb644a02e87cdabad042b030c8fb41d01`。 本章ID、顺序、非空、原注和稿件回读校验通过。
