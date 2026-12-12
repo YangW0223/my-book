@@ -1,3 +1,35 @@
+# 第 14 章 · 汤姆 W 的专业 · 修订与独立复核
+
+2026-12-12　|　G2 通过　|　私人审定稿，未发布
+
+修订与自检由 AI 代理 systems 完成，独立复核由 AI 代理 judgment 完成。覆盖 77 组，从 `chapter-14-001` 到 `chapter-14-077`。修订 12 处译文，另列 3 条译注。
+
+## 核验版本
+
+- 原版 EPUB SHA-256　`42b95962005cffe54197bc782d75ab5c75e58df8a2edbfc26ccbaad86c927bd3`
+- 英文块 `sources/chapter-14.json`　`32eba283440f0adc53e3e489bc04f98edeee2f6d40f3ebc62c366566c85f3a87`
+- 初稿 `drafts/chapter-14.json`　`aa90b933a070294564b88e164152f6402f7243033e12a840b3aec207403320a8`
+- 修订单 `revisions/chapter-14.json`　`d3b77357e935f7ced4cea92acf075e303decf76265970e0d7fa41533eb0f3722`
+- 审定稿 `translations/chapter-14.json`　`60a0641d8c5bd2efd84313f1d13310939015f1d3d1e3c1bbeffba9e518467efa`
+
+## 复核范围
+
+全篇逐块对照，中文通读，复核修订及相邻内容。分篇保留校注和版本差异，审校包中可按编号查阅英文依据、原译、处理结果、定稿和独立结论。
+
+[首轮审读记录](./independent-01/chapter-14.md) · [篇章进度](../todo/chapter-14.md)
+
+- chapter-14-014.1 · P1 · 已修订 · 已复核
+- chapter-14-017.1 · P2 · 已修订 · 已复核
+- chapter-14-036.1 · P2 · 已修订 · 已复核
+- chapter-14-038.1 · P2 · 已修订 · 已复核
+- chapter-14-066.1 · P2 · 已修订 · 已复核
+- chapter-14-076.1 · 原书 · 修订译文并另附译注 · 已复核
+- chapter-14-077.1 · 原书 · 保留原文，另列译注 · 已复核
+
+---
+
+## 归档的初稿记录（仅反映当时进度）
+
 # 第14章：汤姆 W 的专业审校状态记录（初稿阶段）
 
 - 原件 SHA-256：`42b95962005cffe54197bc782d75ab5c75e58df8a2edbfc26ccbaad86c927bd3`。
