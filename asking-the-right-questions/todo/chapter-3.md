@@ -50,3 +50,8 @@
 - 译者三遍自检：**65/65 块完成**；4 处修订及完整证据见 `proofreading/chapter-3.md`，独审未执行。
 - 独立审校者及通过结论：无。
 - 正式发布：无。
+
+## 2026-12-12 · 审前复核
+
+- p43-003教授“他们认为”的发言主体已修订；目视核对PDF42页加油泵图、45页购物车漫画；详见[preflight-chapter-3.md](../proofreading/preflight-chapter-3.md)。
+- 译稿SHA-256 `9bae92a236fadf4773e5592eb435cfb2cd8fbe754d181c7ff93d8a126e0f34ed`；**独立审校、图像正式复现及发布项继续保持未勾选**。
