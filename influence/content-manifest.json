@@ -54,8 +54,8 @@
       "noteReferences": 0,
       "plannedUnits": "图像封面；检查图中文字、书名作者和版权，记录展示权限",
       "status": "draft",
-      "sourceAuditStatus": "source_blocks_registered_and_coverage_checked",
-      "translatorSelfReviewStatus": "not_started",
+      "sourceAuditStatus": "source_rechecked_g1_complete",
+      "translatorSelfReviewStatus": "completed_pending_independent_review",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/cover.json",
       "draftPath": "drafts/cover.json",
@@ -67,7 +67,7 @@
       "draftArchive": {
         "status": "uploaded_private_library",
         "location": "/my-book/influence/drafts/cover.json",
-        "sha256": "966e2f02a96cd4d63bc054b159dbe14e8c1357793a52214ed5fbf7a2dadf1ab2"
+        "sha256": "fc7d8e0363c7c93884beea7e22ba5c30b519fba64d92890568b5e351065e9fa4"
       },
       "sourceArchive": {
         "location": "/my-book/influence/sources/cover.json",
@@ -75,7 +75,8 @@
       },
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/cover.md",
-        "status": "coverage_record_only"
+        "status": "translator_self_review_completed",
+        "sha256": "e3835da6b44e251260ba52407afc4adebf3999a047830a6f736c8d5b4f9e5cfc"
       },
       "coverage": {
         "expected": 10,
@@ -83,6 +84,22 @@
         "missing": 0,
         "duplicate": 0,
         "unmapped": 0
+      },
+      "initialReview": {
+        "date": "2026-12-12",
+        "reviewedBlocks": 10,
+        "passes": [
+          "source_comparison",
+          "chinese_readthrough",
+          "final_source_recheck"
+        ],
+        "correctedBlocks": 0,
+        "previousDraftSha256": "966e2f02a96cd4d63bc054b159dbe14e8c1357793a52214ed5fbf7a2dadf1ab2",
+        "previousDraftArchive": "/my-book/influence/review-history/2026-12-12-initial/cover.json",
+        "readbackSha256": "fc7d8e0363c7c93884beea7e22ba5c30b519fba64d92890568b5e351065e9fa4",
+        "independentReviewStatus": "not_started",
+        "g1": "complete",
+        "publicRelease": "blocked_permission_unverified"
       }
     },
     {
@@ -1466,6 +1483,8 @@
     "independentReviewPassedCount": 0,
     "publishedChapterCount": 0,
     "status": "preparing",
-    "partialDraftCount": 8
+    "partialDraftCount": 8,
+    "translatorSelfReviewCompletedCount": 1,
+    "currentTask": "title-page"
   }
 }
