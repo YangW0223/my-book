@@ -334,17 +334,19 @@
       "title": "Are Any Statistics Deceptive?",
       "titleZhWorking": "统计数据是否具有误导性？",
       "estimatedEnglishWords": 3782,
-      "chapterSectionAuditStatus": "Actual PDF pages 148–157 and 60 source/draft blocks reviewed; 13 historical items rechecked; 12 local corrections (9 newly recorded defects, 3 existing issue updates; 16 changed blocks), one source-figure question, vector chart evidence registered; independent confirmation pending.",
-      "translatorSelfReviewStatus": "completed_pending_independent_review",
-      "independentReviewStatus": "not_started",
+      "chapterSectionAuditStatus": "Independent text comparison and post-edit verification complete. See proofreading/chapter-10.md. Draft retained, no publication or promotion.",
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "text_approved",
       "sourcePath": "sources/chapter-10.json",
       "sourceBlockCount": 60,
       "draftPath": "drafts/chapter-10.json",
       "issueLogPath": "issues/chapter-10.md",
-      "openIssueCount": 23,
+      "openIssueCount": 2,
       "sourceSha256": "6c9681a26f82fce83eafb5a407aace5e8f7dba3e9820d2cce82a2d730a5cf792",
-      "draftSha256": "57c5b60f1789ee0ddd564ca37cf7ff3f1686306f856433da68d1e88db5b697ba",
-      "selfReviewReportPath": "proofreading/chapter-10.md"
+      "draftSha256": "85d048a92a1220c145f3589666c8e44ddd7a4ca4280c6f22dc003a6f8a304b44",
+      "selfReviewReportPath": "proofreading/chapter-10.md",
+      "reviewer": "statistics",
+      "reviewBaseline": "b2814c5fa5febf8a16a8b9ac1da61683252b1755"
     },
     {
       "id": "chapter-11",
@@ -490,26 +492,26 @@
     }
   ],
   "lastPlanningAudit": "2026-12-12: PDF metadata, TOC, bookmarks and section boundary audit completed; full visual QA not yet performed",
-  "lastContentProgressAudit": "2026-12-12 · 12/17 单元文本独审通过。原件及逐篇最终哈希见各篇报告。所有稿件保留在 drafts，未发布。",
+  "lastContentProgressAudit": "2026-12-12 · 13/17 单元文本独审通过。原件及逐篇最终哈希见各篇报告。所有稿件保留在 drafts，未发布。",
   "issueTriage": {
     "path": "issues/triage.json",
     "sourceSnapshot": "b2814c5fa5febf8a16a8b9ac1da61683252b1755",
-    "totalUnclosed": 107,
+    "totalUnclosed": 86,
     "counts": {
-      "recorded_defect": 312,
+      "recorded_defect": 320,
       "source_question": 18,
       "visual_task": 19,
       "acceptance_check": 47,
       "translation_risk": 19
     },
     "statusCounts": {
-      "verified_fixed": 261,
-      "source_documented": 12,
+      "verified_fixed": 282,
+      "source_documented": 13,
       "layout_pending": 19,
-      "verified": 35,
-      "needs_verification": 14,
-      "pending_check": 23,
-      "fixed_pending_review": 51
+      "verified": 42,
+      "pending_check": 19,
+      "fixed_pending_review": 38,
+      "needs_verification": 10
     },
     "meaning": "未关闭的历史编号总数含验收任务，不等于未修复译文错误数"
   }

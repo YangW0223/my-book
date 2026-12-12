@@ -84,8 +84,11 @@
       ]
     }
   ],
-  "decision": "两图类别、排序与教学意图一致，但按原矢量坐标线性反推数值不完全相同。没有精确数据标签，不声称实际票数一致；复现保留各图轴域、实际柱高和相对位置。图形复现与独立审核未通过。",
+  "decision": "两图类别、排序与教学意图一致，但按原矢量坐标线性反推数值不完全相同。没有精确数据标签，不声称实际票数一致；复现保留各图轴域、实际柱高和相对位置。独审已核实图形数据，正式排版另验。",
   "sourceSha256": "6c9681a26f82fce83eafb5a407aace5e8f7dba3e9820d2cce82a2d730a5cf792",
-  "draftSha256": "57c5b60f1789ee0ddd564ca37cf7ff3f1686306f856433da68d1e88db5b697ba",
-  "originalPdfSha256": "0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544"
+  "draftSha256": "85d048a92a1220c145f3589666c8e44ddd7a4ca4280c6f22dc003a6f8a304b44",
+  "originalPdfSha256": "0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544",
+  "previousDraftSha256": "57c5b60f1789ee0ddd564ca37cf7ff3f1686306f856433da68d1e88db5b697ba",
+  "reviewIndependence": "verified",
+  "reviewer": "statistics"
 }
