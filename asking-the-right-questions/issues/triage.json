@@ -4,16 +4,16 @@
   "sourceSnapshot": "b3ffe256020b1dae16462b37f053e14b681a609f",
   "date": "2026-12-12",
   "scope": "历史编号保留，新增原件复核发现；分类及复核不构成独立G2放行",
-  "count": 152,
+  "count": 160,
   "counts": {
-    "recorded_defect": 43,
+    "recorded_defect": 51,
     "translation_risk": 27,
     "source_question": 17,
     "visual_task": 18,
     "acceptance_check": 47
   },
   "statusCounts": {
-    "fixed_pending_review": 43,
+    "fixed_pending_review": 51,
     "needs_verification": 44,
     "layout_pending": 18,
     "pending_check": 47
@@ -179,7 +179,16 @@
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-2.md"
+      "recordPath": "issues/chapter-2.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "a73a1de5ff7055f2022982bbd8bfc16d7e60cc3f",
+        "scope": "p36-006/p37-002/p38-002",
+        "result": "实际PDF练习与示范回答确认不一致：示范回答中的引用未逐字出现在练习中，保留原书，不补造或擅改。",
+        "independence": "not_verified",
+        "sourceSha256": "49aeaf39e8d691d3d459f619e06ec012d44bd0dc098cb002baac00b46915add8",
+        "draftSha256": "fed5165ad5f8f1843b1118953edb2432fdb12095da8ebaff75de7b44dabf1726"
+      }
     },
     {
       "id": "C2-02",
@@ -189,7 +198,16 @@
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-2.md"
+      "recordPath": "issues/chapter-2.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "a73a1de5ff7055f2022982bbd8bfc16d7e60cc3f",
+        "scope": "p32-003/p36-005",
+        "result": "两个问号均为原书圆形问题框的图标，非重复正文标点；中文保留一个问题句，图标形式待G3。",
+        "independence": "not_verified",
+        "sourceSha256": "49aeaf39e8d691d3d459f619e06ec012d44bd0dc098cb002baac00b46915add8",
+        "draftSha256": "fed5165ad5f8f1843b1118953edb2432fdb12095da8ebaff75de7b44dabf1726"
+      }
     },
     {
       "id": "C2-03",
@@ -199,7 +217,16 @@
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-2.md"
+      "recordPath": "issues/chapter-2.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "a73a1de5ff7055f2022982bbd8bfc16d7e60cc3f",
+        "scope": "p32-005/p32-009/p34-007/p34-008",
+        "result": "确认均属于教学示例或供分析的原论证；现稿保留品牌、原书主张及相应语境，不声称核验现行医学或法律事实。",
+        "independence": "not_verified",
+        "sourceSha256": "49aeaf39e8d691d3d459f619e06ec012d44bd0dc098cb002baac00b46915add8",
+        "draftSha256": "fed5165ad5f8f1843b1118953edb2432fdb12095da8ebaff75de7b44dabf1726"
+      }
     },
     {
       "id": "C2-04",
@@ -209,7 +236,16 @@
       "gate": "G2",
       "revisionReported": false,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/chapter-2.md"
+      "recordPath": "issues/chapter-2.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "a73a1de5ff7055f2022982bbd8bfc16d7e60cc3f",
+        "scope": "p36-006…p39-003",
+        "result": "实际3篇练习、2篇示范回答，未补造第三篇；核对could/ would的条件语气，新增修订见C2-IND-06～08。",
+        "independence": "not_verified",
+        "sourceSha256": "49aeaf39e8d691d3d459f619e06ec012d44bd0dc098cb002baac00b46915add8",
+        "draftSha256": "fed5165ad5f8f1843b1118953edb2432fdb12095da8ebaff75de7b44dabf1726"
+      }
     },
     {
       "id": "C3-01",
@@ -1819,6 +1855,166 @@
         "independence": "not_verified",
         "sourceSha256": "6305b7f06f1f6faa7cff7d9352dcf773a991d67c4a839b6c33c2b3c3fc11615f",
         "draftSha256": "f24f050a796128e6ef25ee06db5e6d099b5462a10b32ebf1892c431c8ba14ce6"
+      }
+    },
+    {
+      "id": "C2-IND-01",
+      "unit": "chapter-2",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-2.md",
+      "severity": "P1",
+      "summary": "原书将未识别结论的后果表述为确定的，不是可能；移除无根据的施事归因。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "a73a1de5ff7055f2022982bbd8bfc16d7e60cc3f",
+        "scope": "p32-002",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "49aeaf39e8d691d3d459f619e06ec012d44bd0dc098cb002baac00b46915add8",
+        "draftSha256": "fed5165ad5f8f1843b1118953edb2432fdb12095da8ebaff75de7b44dabf1726"
+      }
+    },
+    {
+      "id": "C2-IND-02",
+      "unit": "chapter-2",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-2.md",
+      "severity": "P2",
+      "summary": "描述性问题的答案是尝试描述事实，不保证已经准确揭示事实。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "a73a1de5ff7055f2022982bbd8bfc16d7e60cc3f",
+        "scope": "p32-006",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "49aeaf39e8d691d3d459f619e06ec012d44bd0dc098cb002baac00b46915add8",
+        "draftSha256": "fed5165ad5f8f1843b1118953edb2432fdb12095da8ebaff75de7b44dabf1726"
+      }
+    },
+    {
+      "id": "C2-IND-03",
+      "unit": "chapter-2",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-2.md",
+      "severity": "P2",
+      "summary": "原书用六个加粗疑问标记区分描述性与规范性问题。恢复对应中文强调，并在独立译注数据中记录英文句首词与中文语序不同，避免读者误以为可机械套用汉语句首。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "a73a1de5ff7055f2022982bbd8bfc16d7e60cc3f",
+        "scope": "p32-005/p32-006/p32-009",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "49aeaf39e8d691d3d459f619e06ec012d44bd0dc098cb002baac00b46915add8",
+        "draftSha256": "fed5165ad5f8f1843b1118953edb2432fdb12095da8ebaff75de7b44dabf1726"
+      }
+    },
+    {
+      "id": "C2-IND-04",
+      "unit": "chapter-2",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-2.md",
+      "severity": "P2",
+      "summary": "结论提示词的 suggest 表示暗示或提示，不等于 shows/proves 的更强证据语气。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "a73a1de5ff7055f2022982bbd8bfc16d7e60cc3f",
+        "scope": "p35-005",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "49aeaf39e8d691d3d459f619e06ec012d44bd0dc098cb002baac00b46915add8",
+        "draftSha256": "fed5165ad5f8f1843b1118953edb2432fdb12095da8ebaff75de7b44dabf1726"
+      }
+    },
+    {
+      "id": "C2-IND-05",
+      "unit": "chapter-2",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-2.md",
+      "severity": "P2",
+      "summary": "bias 指潜在偏见而非一般倾向；恢复作者要求警惕信息来源的含义。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "a73a1de5ff7055f2022982bbd8bfc16d7e60cc3f",
+        "scope": "p36-003",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "49aeaf39e8d691d3d459f619e06ec012d44bd0dc098cb002baac00b46915add8",
+        "draftSha256": "fed5165ad5f8f1843b1118953edb2432fdb12095da8ebaff75de7b44dabf1726"
+      }
+    },
+    {
+      "id": "C2-IND-06",
+      "unit": "chapter-2",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-2.md",
+      "severity": "P2",
+      "summary": "原书指游戏通过奖励产生的条件作用，而不是已经形成的现实暴力倾向。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "a73a1de5ff7055f2022982bbd8bfc16d7e60cc3f",
+        "scope": "p37-004",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "49aeaf39e8d691d3d459f619e06ec012d44bd0dc098cb002baac00b46915add8",
+        "draftSha256": "fed5165ad5f8f1843b1118953edb2432fdb12095da8ebaff75de7b44dabf1726"
+      }
+    },
+    {
+      "id": "C2-IND-07",
+      "unit": "chapter-2",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-2.md",
+      "severity": "P2",
+      "summary": "示范回答中的原文引用与练习一致，不能将需要了解改为必须确认。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "a73a1de5ff7055f2022982bbd8bfc16d7e60cc3f",
+        "scope": "p38-002",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "49aeaf39e8d691d3d459f619e06ec012d44bd0dc098cb002baac00b46915add8",
+        "draftSha256": "fed5165ad5f8f1843b1118953edb2432fdb12095da8ebaff75de7b44dabf1726"
+      }
+    },
+    {
+      "id": "C2-IND-08",
+      "unit": "chapter-2",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/chapter-2.md",
+      "severity": "P1",
+      "summary": "作者评价的是候选结论与证据是否匹配，并保留试探性；旧译变成确定地判断回答不通，丢失关键教学对象和语气。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "a73a1de5ff7055f2022982bbd8bfc16d7e60cc3f",
+        "scope": "p39-002",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "49aeaf39e8d691d3d459f619e06ec012d44bd0dc098cb002baac00b46915add8",
+        "draftSha256": "fed5165ad5f8f1843b1118953edb2432fdb12095da8ebaff75de7b44dabf1726"
       }
     }
   ]

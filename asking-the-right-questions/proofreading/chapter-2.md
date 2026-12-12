@@ -29,3 +29,23 @@
 - 对照实际第12版PDF第31页的手机论证示例和来源块 `p31-005`。
 - `p31-005`（P1）：`try to reduce accidents` 指尝试减少事故，旧译未体现尝试性，改为“试图减少”；`law against the use of a cell phone` 应为驾车使用手机禁令，旧译缩窄为仅禁止发短信；`growing population of cell phones` 修改为“手机日益普及”，避免无依据地只计手机使用者。
 - 修改后草稿SHA-256：`6233649c633aa58c9bcb2475d4d025965f40ccb1919bb048d1d2498d130ed4d0`。仅为已定位局部修订，不代表全章独立审校或审校问题闭环；G2未通过。
+
+
+## 2026-12-12 · 第2章全单元原件复核
+
+- 固定受审提交 `a73a1de5ff7055f2022982bbd8bfc16d7e60cc3f`；实际原件重新计算SHA-256 `0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544`，191页。本轮查看PDF31–39全部9页渲染和实际提取文本。源/旧稿SHA-256 `49aeaf39e8d691d3d459f619e06ec012d44bd0dc098cb002baac00b46915add8` / `6233649c633aa58c9bcb2475d4d025965f40ccb1919bb048d1d2498d130ed4d0` 均匹配manifest。
+- 实际阅读全部54个英文块及中文块，含标题、版式块、两类问题、定义框、5条线索、10个结论提示词、3篇练习及2篇示范回答。按PDF默认提取顺序规范化英数字符后，SHA完全一致8/9页，计数一致9/9页；不同页 31 仍需对提取顺序作进一步核验，不能将统计当语义验收。
+- 历史4项逐一补充复核证据；原书示范回答的异常引用、装饰问号及练习答案边界保持真实记录，未擅改作者观点。新增8项（P1 2、P2 6），实际修订9个中文块，其余45块保留。仅依据原文纠错，未重译。
+
+| ID／来源块 | 等级 | 原文依据 | 修订原因 |
+|---|---|---|---|
+| C2-IND-01 · p32-002 | P1 | Fail to identify ... and you will be reacting to a distorted version | 原书将未识别结论的后果表述为确定的，不是可能；移除无根据的施事归因。 |
+| C2-IND-02 · p32-006 | P2 | answers attempting to describe the way the world was, is, or is going to be | 描述性问题的答案是尝试描述事实，不保证已经准确揭示事实。 |
+| C2-IND-03 · p32-005/p32-006/p32-009 | P2 | boldfaced words ... Does / What / Is; Should / What ought / Must | 原书用六个加粗疑问标记区分描述性与规范性问题。恢复对应中文强调，并在独立译注数据中记录英文句首词与中文语序不同，避免读者误以为可机械套用汉语句首。 |
+| C2-IND-04 · p35-005 | P2 | suggests that | 结论提示词的 suggest 表示暗示或提示，不等于 shows/proves 的更强证据语气。 |
+| C2-IND-05 · p36-003 | P2 | Knowing probable biases of the source | bias 指潜在偏见而非一般倾向；恢复作者要求警惕信息来源的含义。 |
+| C2-IND-06 · p37-004 | P2 | the violent conditioning from these games | 原书指游戏通过奖励产生的条件作用，而不是已经形成的现实暴力倾向。 |
+| C2-IND-07 · p38-002 | P2 | society needs to know | 示范回答中的原文引用与练习一致，不能将需要了解改为必须确认。 |
+| C2-IND-08 · p39-002 | P1 | This conclusion doesn’t seem to fit the evidence | 作者评价的是候选结论与证据是否匹配，并保留试探性；旧译变成确定地判断回答不通，丢失关键教学对象和语气。 |
+
+- 新稿实际SHA-256 `fed5165ad5f8f1843b1118953edb2432fdb12095da8ebaff75de7b44dabf1726`。英文文件、54个ID及顺序不变。独立审校者身份／代理隔离未证实，故保留draft及所有独审门禁，未生成正式网页。
