@@ -497,7 +497,7 @@
       "kind": "chapter",
       "title": "TRIGGER THE TWO WORDS THAT IMMEDIATELY TRANSFORM ANY NEGOTIATION",
       "titleZhWorking": "让对方说出立即改变任何谈判的两个词",
-      "status": "draft",
+      "status": "reviewed",
       "epubResources": [
         "text/part0007.html"
       ],
@@ -525,7 +525,7 @@
       "proofreadingPath": "proofreading/chapter-5.md",
       "todoPath": "todo/chapter-5.md",
       "translatorSelfReviewStatus": "completed",
-      "independentReviewStatus": "not_started",
+      "independentReviewStatus": "passed",
       "noteCount": 0,
       "draftStatus": "complete_initial_draft",
       "sourceBlockCount": 144,
@@ -533,7 +533,7 @@
       "partialBlockCount": 0,
       "notesTranslatedCount": 0,
       "sourceFileSha256": "2ce14bca46dc92e2769a06d8710ca2c0b0307f4c667a19c43fadc5f541781f83",
-      "draftFileSha256": "85ac07cb8ca3d567c2fd2e6df4b4712dfc2950aaf904ba63a16a7053cdd87523",
+      "draftFileSha256": "5eb5dfb04b6bed9efe921795773e5809d9b8d39c0a95600c60a2f145051796a5",
       "storage": "private_library",
       "sourceArchivePath": "/my-book/never-split-the-difference/sources/chapter-5.json",
       "draftArchivePath": "/my-book/never-split-the-difference/drafts/chapter-5.json",
@@ -565,6 +565,20 @@
         "proofSha256": "b9c3d96698b9e75a0a19d8c0bb0965695fbc88d9102d49b95da49f27b1b1dbac",
         "evidencePath": "/my-book/never-split-the-difference/proofreading/chapter-5-reading-check.json",
         "evidenceSha256": "31030ab6bb05593854e89fc514fef9f6dcc03d11adaad49f134d6d4778661beb"
+      },
+      "translationArchivePath": "/my-book/never-split-the-difference/translations/chapter-5.json",
+      "translationFileSha256": "78c31738d00184f9d0c5e8083d725b245c7d372b0a408b47c8ea33ea89fe2dd9",
+      "independentReview": {
+        "date": "2026-12-12",
+        "scope": "every_mapped_block_against_epub",
+        "outcome": "passed",
+        "reviewedBlocks": 144,
+        "reviewedNotes": 0,
+        "issuesClosed": 9,
+        "remainingPartialBlocks": [],
+        "acceptedDraftSha256": "5eb5dfb04b6bed9efe921795773e5809d9b8d39c0a95600c60a2f145051796a5",
+        "evidenceArchivePath": "/my-book/never-split-the-difference/proofreading/chapter-5-independent-check.json",
+        "evidenceSha256": "e7f283276513947b9cfcc9a94adce9064a0eae978c3af2cd723f912c815455f0"
       }
     },
     {
@@ -1467,12 +1481,12 @@
     "sourceSpineItems": 24,
     "plannedEntries": 22,
     "draftCount": 16,
-    "independentReviewedCount": 7,
+    "independentReviewedCount": 8,
     "publishedCount": 0,
     "partialDraftCount": 6,
-    "independentReviewedChapters": 3,
+    "independentReviewedChapters": 4,
     "annotatedScopeReviewedCount": 2,
-    "independentReviewDecisionsCount": 9
+    "independentReviewDecisionsCount": 10
   },
   "publicRights": "not_verified",
   "structureAudit": {
