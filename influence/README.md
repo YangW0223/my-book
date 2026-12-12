@@ -2,6 +2,6 @@
 
 原书：*Influence: The Psychology of Persuasion, New and Expanded*，Robert B. Cialdini，Harper Business，2021。
 
-本书处于 **preparing（准备中）**，原件已归档；书前6项私人初稿已保存，第1章正文及原注初译完成（图1.1小字待核），尚无通过G1及独审的完整正文章节。先阅读根 [AGENTS.md](../AGENTS.md)、[TRANSLATION_PLAN.md](../TRANSLATION_PLAN.md)、[TRANSLATION_STANDARDS.md](../TRANSLATION_STANDARDS.md)，再阅读 [本书规则](./AGENTS.md)、[详细计划](./translation-plan.md)、[TODO 索引](./todo/README.md)、[术语表](./glossary.md)、[原件信息](./original/README.md) 与 [内容清单](./content-manifest.json)。
+本书处于 **preparing（准备中）**，原件已归档；书前6项及第1、2章私人初稿已保存（第1章1处待核，第2章3处待核）；尚无完整G1或独审通过的正文章节。先阅读根 [AGENTS.md](../AGENTS.md)、[TRANSLATION_PLAN.md](../TRANSLATION_PLAN.md)、[TRANSLATION_STANDARDS.md](../TRANSLATION_STANDARDS.md)，再阅读 [本书规则](./AGENTS.md)、[详细计划](./translation-plan.md)、[TODO 索引](./todo/README.md)、[术语表](./glossary.md)、[原件信息](./original/README.md) 与 [内容清单](./content-manifest.json)。
 
 完整原文及未经公开传播许可核验的完整衍生内容仅限私人工作区，不在公开仓库中保存全文或发布。未独立审校不得晋级；未确认许可不得公开发布。当前没有正式阅读 HTML。

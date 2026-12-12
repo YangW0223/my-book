@@ -382,15 +382,63 @@
       "imageReferences": 6,
       "noteReferences": 12,
       "plannedUnits": "章首引入；How the Rule Works（按 h3 拆分）；Reciprocal Concessions（按拒绝后退让、对比、案例和副作用拆分）；Defense；SUMMARY",
-      "status": "not_started",
-      "sourceAuditStatus": "structure_checked_content_audit_pending",
+      "status": "partial_draft",
+      "sourceAuditStatus": "source_blocks_registered_all_images_viewed_small_print_pending",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/chapter-2.json",
       "draftPath": "drafts/chapter-2.json",
       "translationPath": "translations/chapter-2.json",
       "proofreadingPath": "proofreading/chapter-2.md",
-      "todoPath": "todo/chapter-2.md"
+      "todoPath": "todo/chapter-2.md",
+      "sourceBlockCount": 205,
+      "translatedBlockCount": 202,
+      "mappedBlockCount": 205,
+      "coverage": {
+        "expected": 205,
+        "mapped": 205,
+        "translated": 202,
+        "partial": 3,
+        "missing": 0,
+        "duplicate": 0,
+        "unmapped": 0,
+        "bodyText": {
+          "expected": 179,
+          "mapped": 179,
+          "translated": 178,
+          "partial": 1
+        },
+        "authorNotes": {
+          "expected": 20,
+          "translated": 20,
+          "uniqueNoteTargets": 12
+        },
+        "images": {
+          "expected": 6,
+          "mapped": 6,
+          "translated": 4,
+          "partial": 2
+        }
+      },
+      "draftArchive": {
+        "status": "uploaded_private_library",
+        "location": "/my-book/influence/drafts/chapter-2.json",
+        "sha256": "5efad119515eec0c785009282f78d8ca52166973c380cefa70e07eab71605acc"
+      },
+      "sourceArchive": {
+        "location": "/my-book/influence/sources/chapter-2.json",
+        "sha256": "536ec5305f0d2b786906077db9ae64d086cdad30456f13d6bfaea8e53e0db930"
+      },
+      "proofreadingArchive": {
+        "location": "/my-book/influence/proofreading/chapter-2.md",
+        "status": "coverage_record_only"
+      },
+      "pendingItems": [
+        "chapter-2-image-01：网络案例图的分享计数模糊，保留原图待核。",
+        "chapter-2-image-04：书封底部微小宣传语待核。",
+        "chapter-2-067：原文涉及集体死亡的具体细节采用概括表达，未完全逐字译出。",
+        "三遍自检及独立审校未执行。"
+      ]
     },
     {
       "id": "chapter-3",
@@ -774,6 +822,6 @@
     "independentReviewPassedCount": 0,
     "publishedChapterCount": 0,
     "status": "preparing",
-    "partialDraftCount": 1
+    "partialDraftCount": 2
   }
 }
