@@ -1371,7 +1371,7 @@
       "plannedUnits": "章首引入；Unity（商业、政治、体育、人际关系按小节）；Unity I: Belonging Together（亲缘、地点及下级小节）；Unity II: Acting Together（各 h3 分块）；Getting Together（研究发现与行动启示成对保留）；Defense；SUMMARY",
       "status": "partial_draft",
       "sourceAuditStatus": "source_blocks_registered_all_12_images_viewed",
-      "translatorSelfReviewStatus": "not_started",
+      "translatorSelfReviewStatus": "reviewed_accessible_blocks_pending_g1_resolution",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/chapter-8.json",
       "draftPath": "drafts/chapter-8.json",
@@ -1380,26 +1380,26 @@
       "todoPath": "todo/chapter-8.md",
       "sourceBlockCount": 321,
       "mappedBlockCount": 321,
-      "translatedBlockCount": 307,
+      "translatedBlockCount": 313,
       "coverage": {
         "expected": 321,
         "mapped": 321,
-        "translated": 307,
-        "partial": 14,
+        "translated": 313,
+        "partial": 8,
         "missing": 0,
         "duplicate": 0,
         "unmapped": 0,
         "bodyText": {
           "expected": 258,
           "mapped": 258,
-          "translated": 248,
-          "partial": 10
+          "translated": 251,
+          "partial": 7
         },
         "authorNotes": {
           "expected": 51,
           "mapped": 51,
-          "translated": 48,
-          "partial": 3,
+          "translated": 51,
+          "partial": 0,
           "uniqueNoteTargets": 33,
           "translatedNoteTargets": 33
         },
@@ -1413,7 +1413,7 @@
       "draftArchive": {
         "status": "uploaded_private_library",
         "location": "/my-book/influence/drafts/chapter-8.json",
-        "sha256": "a6520853ee60a125f9f285edd26ffa7e12d176adadc271519ecc21f3d2394bff"
+        "sha256": "565b29805f3bffec76353c4e8c1a41fd9d2a58af10d37a519fa393077bc9afdd"
       },
       "sourceArchive": {
         "location": "/my-book/influence/sources/chapter-8.json",
@@ -1421,15 +1421,93 @@
       },
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/chapter-8.md",
-        "status": "coverage_record_only"
+        "status": "translator_self_review_accessible_scope_complete_g1_blocked",
+        "sha256": "8be25e9cf105a5d5b43e4767e85728cc75bf6a06ad4aad75e55b8252492ab6f7"
       },
       "pendingItems": [
-        "正文007、068、083、098、110、114、117、118、163、165：危险或历史暴力细节、历史政治动员安排概括，或译者说明待区分。",
-        "图像05：下方告示部分遮挡。",
-        "尾注21、35、36：历史暴力细节或实验示例概括。",
-        "正文104亲属关系及107地点表述待核；原作者事实陈述不静默改写。",
-        "三遍自检及独立审校未执行。"
-      ]
+        "chapter-8-007：集中营杀害程序采用非操作性概括。",
+        "chapter-8-068：持械冲突具体武器采用概括。",
+        "chapter-8-image-05：图像下方告示文字部分被遮挡，待核。",
+        "chapter-8-110：集中营杀害程序采用非操作性概括。",
+        "chapter-8-114：历史竞选动员的执行安排采用概括。",
+        "chapter-8-117：大规模杀害方式采用概括。",
+        "chapter-8-163：战争伤亡与负伤具体时间采用概括；保留原文供审校。",
+        "chapter-8-165：集中营处决程序采用概括。",
+        "独立审校待执行。",
+        "公开传播许可待核验。"
+      ],
+      "initialReviewPartial": {
+        "date": "2026-12-12",
+        "status": "all_accessible_blocks_self_reviewed_g1_blocked",
+        "passes": [
+          "source_comparison",
+          "chinese_readthrough",
+          "final_source_recheck"
+        ],
+        "reviewedBlockCount": 321,
+        "fullySelfReviewedBlockCount": 313,
+        "correctedBlocks": 253,
+        "closedEarlierPendingBlocks": [
+          "chapter-8-083",
+          "chapter-8-098",
+          "chapter-8-118",
+          "chapter-8-note-block-21",
+          "chapter-8-note-block-35",
+          "chapter-8-note-block-36"
+        ],
+        "remainingG1": [
+          "chapter-8-007",
+          "chapter-8-068",
+          "chapter-8-image-05",
+          "chapter-8-110",
+          "chapter-8-114",
+          "chapter-8-117",
+          "chapter-8-163",
+          "chapter-8-165"
+        ],
+        "completedUnits": [
+          "T01",
+          "T02",
+          "T03",
+          "T04",
+          "T05",
+          "T06",
+          "T07",
+          "T08",
+          "T09",
+          "T10",
+          "T11",
+          "T13",
+          "T17",
+          "T18",
+          "T19",
+          "T20",
+          "T21",
+          "T22",
+          "T24",
+          "T25",
+          "T26",
+          "T27",
+          "T28",
+          "T29",
+          "T30",
+          "T31",
+          "T32",
+          "T33",
+          "T34",
+          "T35",
+          "notes"
+        ],
+        "sourceSha256": "4ad5038ea47437856579c52e60331cb9acbe90e7889eda1016590d1cc7e07e25",
+        "previousDraftSha256": "a6520853ee60a125f9f285edd26ffa7e12d176adadc271519ecc21f3d2394bff",
+        "readbackSha256": "565b29805f3bffec76353c4e8c1a41fd9d2a58af10d37a519fa393077bc9afdd",
+        "proofreadingReadbackSha256": "8be25e9cf105a5d5b43e4767e85728cc75bf6a06ad4aad75e55b8252492ab6f7",
+        "verifiedOriginalMarkupHashes": 321,
+        "visuallyReviewedImages": 12,
+        "verifiedNoteTargets": 33,
+        "independentReviewStatus": "not_started",
+        "nextUnit": "chapter-9"
+      }
     },
     {
       "id": "chapter-9",
@@ -2031,7 +2109,7 @@
     "status": "preparing",
     "partialDraftCount": 7,
     "translatorSelfReviewCompletedCount": 8,
-    "currentTask": "chapter-8",
-    "accessibleScopeReviewCompletedButG1BlockedCount": 5
+    "currentTask": "chapter-9",
+    "accessibleScopeReviewCompletedButG1BlockedCount": 6
   }
 }
