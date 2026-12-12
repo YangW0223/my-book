@@ -1,3 +1,33 @@
+# 第 12 章 · 可得性的科学 · 修订与独立复核
+
+2026-12-12　|　G2 通过　|　私人审定稿，未发布
+
+修订与自检由 AI 代理 systems 完成，独立复核由 AI 代理 judgment 完成。覆盖 64 组，从 `chapter-12-001` 到 `chapter-12-064`。修订 16 处译文，另列 0 条译注。
+
+## 核验版本
+
+- 原版 EPUB SHA-256　`42b95962005cffe54197bc782d75ab5c75e58df8a2edbfc26ccbaad86c927bd3`
+- 英文块 `sources/chapter-12.json`　`ff5dcd8858b5bf5d273f72fc5a9583a0c45ea9d0c80af2190985c490a6c89d28`
+- 初稿 `drafts/chapter-12.json`　`fe1d53a382065b0c2c6ea786e67954b090324bc47637b0d13dfceaea6ee0b91d`
+- 修订单 `revisions/chapter-12.json`　`cdc2d7a2264409da3a8ff9b70fabe5c59fb8bf764f6fbdab37936ae63d42e372`
+- 审定稿 `translations/chapter-12.json`　`60f92560b9d734d35f5629495f5a42287d8672f8ba644e631e551bab57cc419f`
+
+## 复核范围
+
+全篇逐块对照，中文通读，复核修订及相邻内容。分篇保留校注和版本差异，审校包中可按编号查阅英文依据、原译、处理结果、定稿和独立结论。
+
+[首轮审读记录](./independent-01/chapter-12.md) · [篇章进度](../todo/chapter-12.md)
+
+- chapter-12-008.1 · P1 · 已修订 · 已复核
+- chapter-12-013.1 · P2 · 已修订 · 已复核
+- chapter-12-014.1 · P1 · 已修订 · 已复核
+- chapter-12-025.1 · P2 · 已修订 · 已复核
+- chapter-12-046.1 · P2 · 已修订 · 已复核
+
+---
+
+## 归档的初稿记录（仅反映当时进度）
+
 # 第12章：可得性的科学审校状态记录（初稿阶段）
 
 - 原件 SHA-256：`42b95962005cffe54197bc782d75ab5c75e58df8a2edbfc26ccbaad86c927bd3`。
