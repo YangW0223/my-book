@@ -36,7 +36,7 @@
     "chapterCount": 38,
     "partCount": 5,
     "trackedUnits": 55,
-    "draftCount": 18,
+    "draftCount": 19,
     "independentReviewedCount": 0,
     "publishedCount": 0,
     "spineCoverage": 70
@@ -963,7 +963,7 @@
         "How to Discipline Intuition",
         "Speaking of Representativeness"
       ],
-      "status": "not_started",
+      "status": "draft",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "number": 14,
@@ -973,7 +973,29 @@
         "file": "OEBPS/9781429969352_not01.xhtml",
         "group": "14: Tom W’s Specialty"
       },
-      "footnotes": []
+      "footnotes": [],
+      "sourceBlockCount": 77,
+      "translatedBlockCount": 77,
+      "coverage": {
+        "expected": 77,
+        "translated": 77,
+        "missing": 0,
+        "duplicate": 0,
+        "withoutSource": 0
+      },
+      "sourceArchive": {
+        "location": "/my-book/thinking-fast-and-slow/sources/chapter-14.json",
+        "sha256": "32eba283440f0adc53e3e489bc04f98edeee2f6d40f3ebc62c366566c85f3a87",
+        "sizeBytes": 76033
+      },
+      "draftArchive": {
+        "location": "/my-book/thinking-fast-and-slow/drafts/chapter-14.json",
+        "sha256": "aa90b933a070294564b88e164152f6402f7243033e12a840b3aec207403320a8",
+        "sizeBytes": 26782
+      },
+      "storage": "private_library",
+      "sourceAuditNotes": "正文71块（含专业排序及原书列表）、集中尾注6块，无图像或表格。九个专业的原顺序、114名研究生、代表性和基础概率等条件完整保留。两段贝叶斯尾注归同一正文块；原书赔率算式存在疑似小数点/百分数混用，原式保留并登记待核，未擅自纠正。区分代表性、诊断性、先验/后验胜算和似然比。内部链接和来源ID对齐检查通过；未进行三遍自检或独立审校。",
+      "proofreadingPath": "proofreading/chapter-14.md"
     },
     {
       "id": "chapter-15",
