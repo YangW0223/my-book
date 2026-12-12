@@ -4,20 +4,20 @@
   "sourceSnapshot": "b2814c5fa5febf8a16a8b9ac1da61683252b1755",
   "date": "2026-12-12",
   "scope": "独立对校。previousVerification 保存前轮记录，latestVerification 对应本轮稿件。source_documented 表示已确认原书写法及译法，不代表外部事实已证实。",
-  "count": 315,
+  "count": 316,
   "counts": {
-    "recorded_defect": 212,
+    "recorded_defect": 213,
     "source_question": 18,
     "visual_task": 19,
     "acceptance_check": 47,
     "translation_risk": 19
   },
   "statusCounts": {
-    "verified_fixed": 2,
+    "verified_fixed": 5,
     "needs_verification": 37,
     "layout_pending": 19,
     "pending_check": 47,
-    "fixed_pending_review": 210
+    "fixed_pending_review": 208
   },
   "items": [
     {
@@ -2527,13 +2527,13 @@
       "id": "TOC-IND-01",
       "unit": "table-of-contents",
       "category": "recorded_defect",
-      "status": "fixed_pending_review",
+      "status": "verified_fixed",
       "gate": "G2",
       "revisionReported": true,
       "recordPath": "issues/table-of-contents.md",
       "severity": "P1",
       "summary": "11个下级标题缺少层级和父节点，已修复来源结构",
-      "latestVerification": {
+      "previousVerification": {
         "date": "2026-12-12",
         "reviewedCommit": "e926c1b97e773a98372aa763c90784cc942f90d1",
         "scope": "实际PDF6–10页目录缩进与字号、143条结构",
@@ -2541,19 +2541,25 @@
         "independence": "not_verified",
         "sourceSha256": "4b693dc906aca86f8de07cf7675d2381d89ad445366de9d29e46f9facb6cb3fe",
         "draftSha256": "cfb59e767f0b78ea281d46e75445caec86c4e8927198bf320ea2f3e480af288d"
+      },
+      "latestVerification": {
+        "reviewer": "front",
+        "evidence": "proofreading/table-of-contents.md",
+        "result": "verified_fixed",
+        "draftSha256": "dd1155a353fbe5ba533ef67a3374fc7e50ba1a8d8ebde4dbdea0678b090e3b93"
       }
     },
     {
       "id": "TOC-IND-02",
       "unit": "table-of-contents",
       "category": "recorded_defect",
-      "status": "fixed_pending_review",
+      "status": "verified_fixed",
       "gate": "G2",
       "revisionReported": true,
       "recordPath": "issues/table-of-contents.md",
       "severity": "P1",
       "summary": "toc-084将研究测量方式译成测量结果；与第8章原文及正文译名统一",
-      "latestVerification": {
+      "previousVerification": {
         "date": "2026-12-12",
         "reviewedCommit": "e926c1b97e773a98372aa763c90784cc942f90d1",
         "scope": "目录toc-084、实际PDF124–125页、chapter-8草稿p124-001",
@@ -2561,6 +2567,12 @@
         "independence": "not_verified",
         "sourceSha256": "4b693dc906aca86f8de07cf7675d2381d89ad445366de9d29e46f9facb6cb3fe",
         "draftSha256": "cfb59e767f0b78ea281d46e75445caec86c4e8927198bf320ea2f3e480af288d"
+      },
+      "latestVerification": {
+        "reviewer": "front",
+        "evidence": "proofreading/table-of-contents.md",
+        "result": "verified_fixed",
+        "draftSha256": "dd1155a353fbe5ba533ef67a3374fc7e50ba1a8d8ebde4dbdea0678b090e3b93"
       }
     },
     {
@@ -6195,6 +6207,22 @@
         "evidence": "proofreading/front-matter.md",
         "result": "verified_fixed",
         "draftSha256": "9f77544b2cc3268a5bfad31c21d8625d66332b693b1953a230b9434b02634230"
+      }
+    },
+    {
+      "id": "TOC-R2-01",
+      "unit": "table-of-contents",
+      "category": "recorded_defect",
+      "severity": "P2",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "proofreading/table-of-contents.md",
+      "status": "verified_fixed",
+      "latestVerification": {
+        "reviewer": "front",
+        "evidence": "proofreading/table-of-contents.md",
+        "result": "verified_fixed",
+        "draftSha256": "dd1155a353fbe5ba533ef67a3374fc7e50ba1a8d8ebde4dbdea0678b090e3b93"
       }
     }
   ]
