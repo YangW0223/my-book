@@ -169,11 +169,29 @@
       "partialBlockCount": 6,
       "notesTranslatedCount": 4,
       "sourceFileSha256": "529673f7f7690281f5b03a29cb119fa5f5359709c0bbffa51d3820097d0b85b4",
-      "draftFileSha256": "c8490ac03a1f0b2b87b7a631c5d26c13f64856efa68b0e7317ea1270d21fa41a",
+      "draftFileSha256": "4e70a26ec437a25c315ff9334fa9214c1d64bbacb5330e66a4748749b5baa532",
       "storage": "private_library",
       "sourceArchivePath": "/my-book/never-split-the-difference/sources/chapter-1.json",
       "draftArchivePath": "/my-book/never-split-the-difference/drafts/chapter-1.json",
-      "reviewArchivePath": "/my-book/never-split-the-difference/proofreading/chapter-1.md"
+      "reviewArchivePath": "/my-book/never-split-the-difference/proofreading/chapter-1.md",
+      "reviewFileSha256": "86eb2d5ed87e28f51afea64deabc7b6f5dbef31503bf1ef9dfc4e0410124908e",
+      "selfReview": {
+        "date": "2026-12-12",
+        "stage": "three_passes_completed_for_ordinary_blocks",
+        "ordinaryBlockCoverage": 168,
+        "partialContextBlocks": 6,
+        "noteCoverage": 4,
+        "revisedTextBlocks": 55,
+        "issueBlockCounts": {
+          "P1": 12,
+          "P2": 43
+        },
+        "emphasisBlockCount": 32,
+        "emphasisSpanCount": 48,
+        "independentReview": false,
+        "fullChapterPass": false,
+        "priorDraftSha256": "c8490ac03a1f0b2b87b7a631c5d26c13f64856efa68b0e7317ea1270d21fa41a"
+      }
     },
     {
       "id": "chapter-2",
@@ -983,7 +1001,7 @@
     "date": "2026-12-12",
     "status": "passed",
     "privateEvidencePath": "/my-book/never-split-the-difference/proofreading/99-structure-audit.json",
-    "sha256": "d421126201815a04541d6e0c7c6fb0ae86c2ecbcd77a701b46a5df7a6db2e8a0",
+    "sha256": "65a02a732631908efa7bebafe61935e4f4f0c0eae9b65b42bade567456352c24",
     "items": 22,
     "spineResources": 24,
     "imageResources": 3,
