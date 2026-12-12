@@ -115,8 +115,8 @@
       "noteReferences": 0,
       "plannedUnits": "图像型扉页；逐项人工核对其文字、版次及出版信息",
       "status": "draft",
-      "sourceAuditStatus": "source_blocks_registered_and_coverage_checked",
-      "translatorSelfReviewStatus": "not_started",
+      "sourceAuditStatus": "source_rechecked_g1_complete",
+      "translatorSelfReviewStatus": "completed_pending_independent_review",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/title-page.json",
       "draftPath": "drafts/title-page.json",
@@ -128,7 +128,7 @@
       "draftArchive": {
         "status": "uploaded_private_library",
         "location": "/my-book/influence/drafts/title-page.json",
-        "sha256": "82be3d41aba918624ad6e84587103a71fa3b337fc80be9d966349ba1660e7043"
+        "sha256": "5294314a4dc1bc14df18fce4d0cc2ea931115f2a86c0d6ed5f8b3686aa403aac"
       },
       "sourceArchive": {
         "location": "/my-book/influence/sources/title-page.json",
@@ -136,7 +136,8 @@
       },
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/title-page.md",
-        "status": "coverage_record_only"
+        "status": "translator_self_review_completed",
+        "sha256": "e654ae84347f3abde3ae5cbba95d7f063dc952b2e3766bb68d41bd3c528d312d"
       },
       "coverage": {
         "expected": 7,
@@ -144,6 +145,22 @@
         "missing": 0,
         "duplicate": 0,
         "unmapped": 0
+      },
+      "initialReview": {
+        "date": "2026-12-12",
+        "reviewedBlocks": 7,
+        "passes": [
+          "source_comparison",
+          "chinese_readthrough",
+          "final_source_recheck"
+        ],
+        "correctedBlocks": 0,
+        "previousDraftSha256": "82be3d41aba918624ad6e84587103a71fa3b337fc80be9d966349ba1660e7043",
+        "previousDraftArchive": "/my-book/influence/review-history/2026-12-12-initial/title-page.json",
+        "readbackSha256": "5294314a4dc1bc14df18fce4d0cc2ea931115f2a86c0d6ed5f8b3686aa403aac",
+        "independentReviewStatus": "not_started",
+        "g1": "complete",
+        "publicRelease": "blocked_permission_unverified"
       }
     },
     {
@@ -1484,7 +1501,7 @@
     "publishedChapterCount": 0,
     "status": "preparing",
     "partialDraftCount": 8,
-    "translatorSelfReviewCompletedCount": 1,
-    "currentTask": "title-page"
+    "translatorSelfReviewCompletedCount": 2,
+    "currentTask": "dedication"
   }
 }
