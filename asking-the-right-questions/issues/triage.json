@@ -15,9 +15,7 @@
   "statusCounts": {
     "verified_fixed": 347,
     "source_documented": 17,
-    "layout_pending": 19,
-    "verified": 64,
-    "pending_check": 4
+    "verified": 87
   },
   "items": [
     {
@@ -99,7 +97,7 @@
       "id": "C1-03",
       "unit": "chapter-1",
       "category": "visual_task",
-      "status": "layout_pending",
+      "status": "verified",
       "gate": "G3",
       "revisionReported": false,
       "legacyStatus": "OPEN",
@@ -125,13 +123,19 @@
         "version": "1.0.0",
         "status": "verified",
         "evidence": "proofreading/private-edition-v1.0.0.md"
+      },
+      "webFormalVerification": {
+        "version": "1.0.0",
+        "status": "verified",
+        "deployedCommit": "bfe353c97bfdfb8012cd0ad76977b7142808c686",
+        "evidence": "proofreading/web-edition-v1.0.0.md"
       }
     },
     {
       "id": "C1-04",
       "unit": "chapter-1",
       "category": "visual_task",
-      "status": "layout_pending",
+      "status": "verified",
       "gate": "G3",
       "revisionReported": false,
       "legacyStatus": "OPEN",
@@ -157,13 +161,19 @@
         "version": "1.0.0",
         "status": "verified",
         "evidence": "proofreading/private-edition-v1.0.0.md"
+      },
+      "webFormalVerification": {
+        "version": "1.0.0",
+        "status": "verified",
+        "deployedCommit": "bfe353c97bfdfb8012cd0ad76977b7142808c686",
+        "evidence": "proofreading/web-edition-v1.0.0.md"
       }
     },
     {
       "id": "C1-05",
       "unit": "chapter-1",
       "category": "visual_task",
-      "status": "layout_pending",
+      "status": "verified",
       "gate": "G3",
       "revisionReported": false,
       "legacyStatus": "OPEN",
@@ -189,6 +199,12 @@
         "version": "1.0.0",
         "status": "verified",
         "evidence": "proofreading/private-edition-v1.0.0.md"
+      },
+      "webFormalVerification": {
+        "version": "1.0.0",
+        "status": "verified",
+        "deployedCommit": "bfe353c97bfdfb8012cd0ad76977b7142808c686",
+        "evidence": "proofreading/web-edition-v1.0.0.md"
       }
     },
     {
@@ -370,7 +386,7 @@
       "id": "C3-02",
       "unit": "chapter-3",
       "category": "visual_task",
-      "status": "layout_pending",
+      "status": "verified",
       "gate": "G3",
       "revisionReported": false,
       "legacyStatus": "OPEN",
@@ -396,13 +412,19 @@
         "version": "1.0.0",
         "status": "verified",
         "evidence": "proofreading/private-edition-v1.0.0.md"
+      },
+      "webFormalVerification": {
+        "version": "1.0.0",
+        "status": "verified",
+        "deployedCommit": "bfe353c97bfdfb8012cd0ad76977b7142808c686",
+        "evidence": "proofreading/web-edition-v1.0.0.md"
       }
     },
     {
       "id": "C3-03",
       "unit": "chapter-3",
       "category": "visual_task",
-      "status": "layout_pending",
+      "status": "verified",
       "gate": "G3",
       "revisionReported": false,
       "legacyStatus": "OPEN",
@@ -428,6 +450,12 @@
         "version": "1.0.0",
         "status": "verified",
         "evidence": "proofreading/private-edition-v1.0.0.md"
+      },
+      "webFormalVerification": {
+        "version": "1.0.0",
+        "status": "verified",
+        "deployedCommit": "bfe353c97bfdfb8012cd0ad76977b7142808c686",
+        "evidence": "proofreading/web-edition-v1.0.0.md"
       }
     },
     {
@@ -484,7 +512,7 @@
       "id": "C4-01",
       "unit": "chapter-4",
       "category": "visual_task",
-      "status": "layout_pending",
+      "status": "verified",
       "gate": "G3",
       "revisionReported": false,
       "legacyStatus": "OPEN",
@@ -510,6 +538,12 @@
         "version": "1.0.0",
         "status": "verified",
         "evidence": "proofreading/private-edition-v1.0.0.md"
+      },
+      "webFormalVerification": {
+        "version": "1.0.0",
+        "status": "verified",
+        "deployedCommit": "bfe353c97bfdfb8012cd0ad76977b7142808c686",
+        "evidence": "proofreading/web-edition-v1.0.0.md"
       }
     },
     {
@@ -691,7 +725,7 @@
       "id": "C5-02",
       "unit": "chapter-5",
       "category": "visual_task",
-      "status": "layout_pending",
+      "status": "verified",
       "gate": "G3",
       "revisionReported": false,
       "legacyStatus": "OPEN",
@@ -717,13 +751,19 @@
         "version": "1.0.0",
         "status": "verified",
         "evidence": "proofreading/private-edition-v1.0.0.md"
+      },
+      "webFormalVerification": {
+        "version": "1.0.0",
+        "status": "verified",
+        "deployedCommit": "bfe353c97bfdfb8012cd0ad76977b7142808c686",
+        "evidence": "proofreading/web-edition-v1.0.0.md"
       }
     },
     {
       "id": "C5-03",
       "unit": "chapter-5",
       "category": "visual_task",
-      "status": "layout_pending",
+      "status": "verified",
       "gate": "G3",
       "revisionReported": false,
       "legacyStatus": "OPEN",
@@ -749,6 +789,12 @@
         "version": "1.0.0",
         "status": "verified",
         "evidence": "proofreading/private-edition-v1.0.0.md"
+      },
+      "webFormalVerification": {
+        "version": "1.0.0",
+        "status": "verified",
+        "deployedCommit": "bfe353c97bfdfb8012cd0ad76977b7142808c686",
+        "evidence": "proofreading/web-edition-v1.0.0.md"
       }
     },
     {
@@ -780,7 +826,7 @@
       "id": "C5-05",
       "unit": "chapter-5",
       "category": "visual_task",
-      "status": "layout_pending",
+      "status": "verified",
       "gate": "G3",
       "revisionReported": false,
       "legacyStatus": "OPEN",
@@ -806,6 +852,12 @@
         "version": "1.0.0",
         "status": "verified",
         "evidence": "proofreading/private-edition-v1.0.0.md"
+      },
+      "webFormalVerification": {
+        "version": "1.0.0",
+        "status": "verified",
+        "deployedCommit": "bfe353c97bfdfb8012cd0ad76977b7142808c686",
+        "evidence": "proofreading/web-edition-v1.0.0.md"
       }
     },
     {
@@ -1137,7 +1189,7 @@
       "id": "C7-02",
       "unit": "chapter-7",
       "category": "visual_task",
-      "status": "layout_pending",
+      "status": "verified",
       "gate": "G3",
       "revisionReported": false,
       "legacyStatus": "OPEN",
@@ -1163,6 +1215,12 @@
         "version": "1.0.0",
         "status": "verified",
         "evidence": "proofreading/private-edition-v1.0.0.md"
+      },
+      "webFormalVerification": {
+        "version": "1.0.0",
+        "status": "verified",
+        "deployedCommit": "bfe353c97bfdfb8012cd0ad76977b7142808c686",
+        "evidence": "proofreading/web-edition-v1.0.0.md"
       }
     },
     {
@@ -1369,7 +1427,7 @@
       "id": "C8-04",
       "unit": "chapter-8",
       "category": "visual_task",
-      "status": "layout_pending",
+      "status": "verified",
       "gate": "G3",
       "revisionReported": false,
       "legacyStatus": "OPEN",
@@ -1395,6 +1453,12 @@
         "version": "1.0.0",
         "status": "verified",
         "evidence": "proofreading/private-edition-v1.0.0.md"
+      },
+      "webFormalVerification": {
+        "version": "1.0.0",
+        "status": "verified",
+        "deployedCommit": "bfe353c97bfdfb8012cd0ad76977b7142808c686",
+        "evidence": "proofreading/web-edition-v1.0.0.md"
       }
     },
     {
@@ -1651,7 +1715,7 @@
       "id": "C9-02",
       "unit": "chapter-9",
       "category": "visual_task",
-      "status": "layout_pending",
+      "status": "verified",
       "gate": "G3",
       "revisionReported": false,
       "legacyStatus": "OPEN",
@@ -1677,6 +1741,12 @@
         "version": "1.0.0",
         "status": "verified",
         "evidence": "proofreading/private-edition-v1.0.0.md"
+      },
+      "webFormalVerification": {
+        "version": "1.0.0",
+        "status": "verified",
+        "deployedCommit": "bfe353c97bfdfb8012cd0ad76977b7142808c686",
+        "evidence": "proofreading/web-edition-v1.0.0.md"
       }
     },
     {
@@ -1758,7 +1828,7 @@
       "id": "C9-06",
       "unit": "chapter-9",
       "category": "visual_task",
-      "status": "layout_pending",
+      "status": "verified",
       "gate": "G3",
       "revisionReported": false,
       "legacyStatus": "OPEN",
@@ -1784,13 +1854,19 @@
         "version": "1.0.0",
         "status": "verified",
         "evidence": "proofreading/private-edition-v1.0.0.md"
+      },
+      "webFormalVerification": {
+        "version": "1.0.0",
+        "status": "verified",
+        "deployedCommit": "bfe353c97bfdfb8012cd0ad76977b7142808c686",
+        "evidence": "proofreading/web-edition-v1.0.0.md"
       }
     },
     {
       "id": "C9-07",
       "unit": "chapter-9",
       "category": "visual_task",
-      "status": "layout_pending",
+      "status": "verified",
       "gate": "G3",
       "revisionReported": false,
       "legacyStatus": "OPEN",
@@ -1816,6 +1892,12 @@
         "version": "1.0.0",
         "status": "verified",
         "evidence": "proofreading/private-edition-v1.0.0.md"
+      },
+      "webFormalVerification": {
+        "version": "1.0.0",
+        "status": "verified",
+        "deployedCommit": "bfe353c97bfdfb8012cd0ad76977b7142808c686",
+        "evidence": "proofreading/web-edition-v1.0.0.md"
       }
     },
     {
@@ -2022,7 +2104,7 @@
       "id": "C10-02",
       "unit": "chapter-10",
       "category": "visual_task",
-      "status": "layout_pending",
+      "status": "verified",
       "gate": "G3",
       "revisionReported": false,
       "legacyStatus": "OPEN",
@@ -2048,6 +2130,12 @@
         "version": "1.0.0",
         "status": "verified",
         "evidence": "proofreading/private-edition-v1.0.0.md"
+      },
+      "webFormalVerification": {
+        "version": "1.0.0",
+        "status": "verified",
+        "deployedCommit": "bfe353c97bfdfb8012cd0ad76977b7142808c686",
+        "evidence": "proofreading/web-edition-v1.0.0.md"
       }
     },
     {
@@ -2380,7 +2468,7 @@
       "id": "C11-03",
       "unit": "chapter-11",
       "category": "visual_task",
-      "status": "layout_pending",
+      "status": "verified",
       "gate": "G3",
       "revisionReported": false,
       "legacyStatus": "OPEN",
@@ -2406,6 +2494,12 @@
         "version": "1.0.0",
         "status": "verified",
         "evidence": "proofreading/private-edition-v1.0.0.md"
+      },
+      "webFormalVerification": {
+        "version": "1.0.0",
+        "status": "verified",
+        "deployedCommit": "bfe353c97bfdfb8012cd0ad76977b7142808c686",
+        "evidence": "proofreading/web-edition-v1.0.0.md"
       }
     },
     {
@@ -3119,7 +3213,7 @@
       "id": "C13-10",
       "unit": "chapter-13",
       "category": "visual_task",
-      "status": "layout_pending",
+      "status": "verified",
       "gate": "G3",
       "revisionReported": false,
       "legacyStatus": "OPEN",
@@ -3145,13 +3239,19 @@
         "version": "1.0.0",
         "status": "verified",
         "evidence": "proofreading/private-edition-v1.0.0.md"
+      },
+      "webFormalVerification": {
+        "version": "1.0.0",
+        "status": "verified",
+        "deployedCommit": "bfe353c97bfdfb8012cd0ad76977b7142808c686",
+        "evidence": "proofreading/web-edition-v1.0.0.md"
       }
     },
     {
       "id": "C13-11",
       "unit": "chapter-13",
       "category": "visual_task",
-      "status": "layout_pending",
+      "status": "verified",
       "gate": "G3",
       "revisionReported": false,
       "legacyStatus": "OPEN",
@@ -3177,6 +3277,12 @@
         "version": "1.0.0",
         "status": "verified",
         "evidence": "proofreading/private-edition-v1.0.0.md"
+      },
+      "webFormalVerification": {
+        "version": "1.0.0",
+        "status": "verified",
+        "deployedCommit": "bfe353c97bfdfb8012cd0ad76977b7142808c686",
+        "evidence": "proofreading/web-edition-v1.0.0.md"
       }
     },
     {
@@ -3208,7 +3314,7 @@
       "id": "C13-13",
       "unit": "chapter-13",
       "category": "recorded_defect",
-      "status": "pending_check",
+      "status": "verified",
       "gate": "G3",
       "revisionReported": true,
       "legacyStatus": "OPEN",
@@ -3234,6 +3340,12 @@
         "version": "1.0.0",
         "status": "verified",
         "evidence": "proofreading/private-edition-v1.0.0.md"
+      },
+      "webFormalVerification": {
+        "version": "1.0.0",
+        "status": "verified",
+        "deployedCommit": "bfe353c97bfdfb8012cd0ad76977b7142808c686",
+        "evidence": "proofreading/web-edition-v1.0.0.md"
       }
     },
     {
@@ -3390,7 +3502,7 @@
       "id": "INDEX-07",
       "unit": "index",
       "category": "acceptance_check",
-      "status": "pending_check",
+      "status": "verified",
       "gate": "G3",
       "revisionReported": false,
       "legacyStatus": "OPEN",
@@ -3416,13 +3528,19 @@
         "version": "1.0.0",
         "status": "verified",
         "evidence": "proofreading/private-edition-v1.0.0.md"
+      },
+      "webFormalVerification": {
+        "version": "1.0.0",
+        "status": "verified",
+        "deployedCommit": "bfe353c97bfdfb8012cd0ad76977b7142808c686",
+        "evidence": "proofreading/web-edition-v1.0.0.md"
       }
     },
     {
       "id": "INDEX-08",
       "unit": "index",
       "category": "translation_risk",
-      "status": "pending_check",
+      "status": "verified",
       "gate": "G3",
       "revisionReported": true,
       "legacyStatus": "OPEN",
@@ -3448,6 +3566,12 @@
         "version": "1.0.0",
         "status": "verified",
         "evidence": "proofreading/private-edition-v1.0.0.md"
+      },
+      "webFormalVerification": {
+        "version": "1.0.0",
+        "status": "verified",
+        "deployedCommit": "bfe353c97bfdfb8012cd0ad76977b7142808c686",
+        "evidence": "proofreading/web-edition-v1.0.0.md"
       }
     },
     {
@@ -5742,7 +5866,7 @@
       "id": "C6-VIS-01",
       "unit": "chapter-6",
       "category": "visual_task",
-      "status": "layout_pending",
+      "status": "verified",
       "gate": "G3",
       "revisionReported": false,
       "recordPath": "issues/chapter-6.md",
@@ -5768,6 +5892,12 @@
         "version": "1.0.0",
         "status": "verified",
         "evidence": "proofreading/private-edition-v1.0.0.md"
+      },
+      "webFormalVerification": {
+        "version": "1.0.0",
+        "status": "verified",
+        "deployedCommit": "bfe353c97bfdfb8012cd0ad76977b7142808c686",
+        "evidence": "proofreading/web-edition-v1.0.0.md"
       }
     },
     {
@@ -7516,7 +7646,7 @@
       "id": "C10-SRC-01",
       "unit": "chapter-10",
       "category": "source_question",
-      "status": "pending_check",
+      "status": "verified",
       "gate": "G3",
       "revisionReported": false,
       "recordPath": "issues/chapter-10.md",
@@ -7542,6 +7672,12 @@
         "version": "1.0.0",
         "status": "verified",
         "evidence": "proofreading/private-edition-v1.0.0.md"
+      },
+      "webFormalVerification": {
+        "version": "1.0.0",
+        "status": "verified",
+        "deployedCommit": "bfe353c97bfdfb8012cd0ad76977b7142808c686",
+        "evidence": "proofreading/web-edition-v1.0.0.md"
       }
     },
     {

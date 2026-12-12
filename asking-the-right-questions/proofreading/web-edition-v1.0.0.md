@@ -1,6 +1,6 @@
 # 《学会提问》第 12 版线上阅读版 v1.0.0
 
-已按用户确认生成 GitHub Pages 发布包，目标为[线上阅读入口](https://yangw0223.github.io/my-book/asking-the-right-questions/)。
+已按用户确认发布至 GitHub Pages。[线上阅读入口](https://yangw0223.github.io/my-book/asking-the-right-questions/)。
 
 ## 版本和范围
 
@@ -14,3 +14,8 @@
 - 1366、375、320 像素宽度通过目录、索引、正文、图表、搜索、原书注和字号设置测试。
 - 真实 Service Worker 保存后断网复开验证通过。缓存不完整、并发保存、取消和更新失败均有相应处理。
 - 阅读数据及学习数据测试通过。GitHub Pages 实际部署以线上读回结果为准。
+
+## 线上验收
+
+- GitHub Pages 部署 [8493705964](https://github.com/YangW0223/my-book/actions/runs/48962580641) 成功。发布提交为 [`bfe353c`](https://github.com/YangW0223/my-book/commit/bfe353c97bfdfb8012cd0ad76977b7142808c686)。
+- 公网书架、阅读目录、各篇正文、索引、搜索和离线清单已回读。17 个阅读单元及 4 个站点资源均返回 HTTP 200，文件哈希与验收构建一致。
