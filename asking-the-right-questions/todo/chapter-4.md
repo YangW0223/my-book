@@ -11,22 +11,26 @@
 ## G0｜原文与版面定位
 
 - [ ] 重新打开第 12 版 PDF 并现场比对整份文件 SHA-256；确认本篇物理页、英文首尾及印刷页标记。
-- [ ] 对照可视页核查所有主标题、子标题、列表、图、表、框图、图注、引文、作者原注、练习、答案及跨页连接；记录缺失/非适用项。
+- [ ] 关闭 PDF 附加批注层，按[书内规则](../AGENTS.md)逐页核查所有主标题、子标题、列表、图、表、框图、图注、引文、作者原注、练习、答案及跨页连接；记录缺失/非适用项。
 - [ ] 创建此篇 `sources/chapter-4.json` 并验证稳定块 ID、源文、物理页定位及图表顺序与可视 PDF 相符。
+- [ ] 按[来源映射规则](../sources/README.md)将每个应译块分配给一个任务，核对未列入书签的内容，记录排除项及理由。
 - [ ] 为本篇术语、数字、语义限定、例题原作者立场和疑点建立可复查的来源记录。
 
 ## G1｜按原文实际结构翻译
 
-- [ ] T01：翻译 **The Confusing Flexibility of Words**，逐块核对原文上下文，保留论证功能与图文关系。
-- [ ] T02：翻译 **Locating Key Terms and Phrases**，逐块核对原文上下文，保留论证功能与图文关系。
-- [ ] T03：翻译 **Checking for Ambiguity and Determining Ambiguity**，逐块核对原文上下文，保留论证功能与图文关系。
-- [ ] T04：翻译 **Context and Ambiguity**，逐块核对原文上下文，保留论证功能与图文关系。
-- [ ] T05：翻译 **Ambiguity, Definitions, and the Dictionary**，逐块核对原文上下文，保留论证功能与图文关系。
-- [ ] T06：翻译 **Limits of Your Responsibility to Clarify Ambiguity**，逐块核对原文上下文，保留论证功能与图文关系。
-- [ ] T07：翻译 **Writing and Speaking as Critical Thinkers**，逐块核对原文上下文，保留论证功能与图文关系。
-- [ ] T08：翻译 **Practice Exercises and Sample Responses**，逐块核对原文上下文，保留论证功能与图文关系。
-- [ ] 合并全部自然小节，确保每个实有英文来源块都有对应中文译文，不重不漏、顺序正确；保存 `drafts/chapter-4.json`。
-- [ ] 更新本篇 TODO、全书进度与 manifest 的**真实**草稿状态；确认草稿远端存在后才标记本篇已提交。
+本章重点：保留示例的歧义，避免译文提前消除作者要讨论的多义性。
+
+- [ ] T00（PDF 第 52 页起）翻译章题、Learning Objectives 及首个小节前的引入内容。
+- [ ] T01 翻译 **The Confusing Flexibility of Words**（PDF 第 53 页起）。
+- [ ] T02 翻译 **Locating Key Terms and Phrases**（PDF 第 54 页起）。
+- [ ] T03 翻译 **Checking for Ambiguity**（PDF 第 55 页起）、**Determining Ambiguity**（PDF 第 56 页起）。
+- [ ] T04 翻译 **Context and Ambiguity**（PDF 第 58 页起）。
+- [ ] T05 翻译 **Ambiguity, Definitions, and the Dictionary**（PDF 第 58 页起）。
+- [ ] T06 翻译 **Limits of Your Responsibility to Clarify Ambiguity**（PDF 第 60 页起）。
+- [ ] T07 翻译 **Writing and Speaking as Critical Thinkers**（PDF 第 60 页起）。
+- [ ] T08 翻译 **Practice Exercises**（PDF 第 63 页起）、**Sample Responses**（PDF 第 64 页起）。
+- [ ] 按原书顺序合稿，逐项核对来源块 ID 与译文，确认缺失、重复及无来源项均为零，保存 `drafts/chapter-4.json`。
+- [ ] 同步本篇 TODO、全书进度、manifest 和草稿检查记录，远端提交另行回读登记。
 
 ## G2｜三遍自检与不同审校者独立对校
 
@@ -34,21 +38,23 @@
 - [ ] 第二遍：不看英文连续通读中文，修复中文逻辑、指代、风格和段落衔接，再回查大幅改写处。
 - [ ] 第三遍：最终逐块英中回核，复核图表中的文字、箭头、统计及练习题与示范回答。
 - [ ] **独立审校**：未参与本章初译的审校者逐块对照第 12 版 PDF 与草稿，记录问题、覆盖范围和文件真实 SHA。
-- [ ] 修订/复核问题闭环，独立审校者给出明确通过结论，保存 `proofreading/chapter-4.md`。
+- [ ] 按[通用准则](../../TRANSLATION_STANDARDS.md)逐项分级、处理并复核。独审者核对最终稿 SHA-256 并明确通过，记录于 `proofreading/chapter-4.md`。
 - [ ] 全部通过后才晋级 `translations/chapter-4.json`；无独审记录时保持草稿，严禁假装已正式发布。
 
 ## G3–G5｜正式章节、验证和提交
 
 - [ ] G3：按原章/原篇结构制作完整正式阅读内容，保留小节、图表、原书题/答案、锚点和链接。
 - [ ] G4：运行适用的质量验证、全站构建与技术检查，确认其他书籍未受到影响。
-- [ ] G5：提交该篇所有实有产物及 TODO 更新，推送后回读 GitHub 远端文件、提交和目录信息。
-- [ ] 同步全书 TODO、translation-plan、manifest 和书架真实发布状态；**不能仅凭本地修改勾选此项**。
+- [ ] G5：按[分支策略](../translation-plan.md)核对本篇交付范围，回读 GitHub 目标分支、提交、文件和目录。
+- [ ] 核实 main 合并结果与实际阅读入口，再同步全书 TODO、计划、manifest 和书架的发布状态。
 
 ## 待填执行证据
 
 - 当前源/稿实际 SHA：未生成。
 - 本篇 PDF 可视检查：未开展。
-- 草稿 commit：无。
+- 来源块 / 已译块 / 缺失 / 重复 / 无来源项：未统计。
+- 交审分支及草稿 commit：无。
 - 译者三遍自检：未开始。
 - 独立审校者及通过结论：无。
-- 正式发布：无。
+- 问题处理、复核记录及最终稿 SHA-256：无。
+- 正式分支提交 / 部署验证：无。

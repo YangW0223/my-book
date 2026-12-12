@@ -7,7 +7,7 @@
 - 英文书名：*Asking the Right Questions: A Guide to Critical Thinking*；作者 M. Neil Browne、Stuart M. Keeley；**Twelfth Edition，2018，Pearson**。
 - 用户提供的 PDF：**191 物理页、8,218,457 字节、SHA-256 `0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544`**。PDF 第 16 页为正文印刷第 1 页；第 12–15 页为 Preface；第 188–191 页为 Index。
 - **原件已存私人 ChatGPT Library**：`/my-book/asking-the-right-questions/original/Asking-the-Right-Questions-12th-Edition-English.pdf`。公开 GitHub 的 `original/` 仅保存书目元数据和校验说明，**完整 PDF 并未进入 Git**；没有公开传播许可前不得推送该二进制。
-- 开始任何新的 source/或 draft/ 文件前，先取得可实际打开的完整 PDF，并现场比对 SHA-256；不能凭旧版提取块、文件名或对话记忆确认来源。
+- 开始任何新的 `sources/` 或 `drafts/` 文件前，先取得可实际打开的完整 PDF，并现场比对 SHA-256；不能凭旧版提取块、文件名或对话记忆确认来源。
 - 状态：**新版本翻译 0/13 章，序言/目录/索引均未翻译**。书架 `books.json` 为 `preparing`，不得生成占位正式章节。
 
 ## 2. 第 12 版的篇章结构与顺序
@@ -43,81 +43,46 @@
 
 ## 4. 分篇任务和检查门禁
 
-- **G0｜来源完整性**：核实当前 PDF 哈希及实际可见页；清点本篇 Learning Objectives、主小节、图表、Attention、Critical Question、Exercises、Sample Responses、作者注释与版式；明确不适用项目和任何文本缺失。提取 `sources/<id>.json` 时每块带稳定 ID、物理页、原文和图片定位；**只有本版来源可以写入**。
-- **G1｜逐小节翻译初稿**：按照每篇 TODO 中列出的真实小节分组翻译，保留观点/结论/理由/证据的区分、条件、否定、概率、示例的立场；图表与文字共同译出。合稿到 `drafts/<id>.json`，不进入正式译文目录。
-- **G2｜译者三遍自检 + 强制独立审校**：先逐句英中语义对校，再脱离原文通读中文，再对照终稿复核；由不同审校者独立逐块审校、问题闭环及记录真实 SHA-256 后才可放行。未通过不能生成 `translations/`。
+- **G0｜来源完整性**：核实当前 PDF 哈希及关闭附加批注层后的可视页；清点本篇 Learning Objectives、主小节、图表、Attention、Critical Question、Exercises、Sample Responses、作者注释与版式；明确不适用项目和任何文本缺失。提取 `sources/<id>.json` 时每块带稳定 ID、物理页、原文和图片定位；**只有本版来源可以写入**。
+- **G1｜逐小节翻译初稿**：按[来源映射规则](./sources/README.md)逐任务翻译并核对块 ID，漏项、重复和无来源项清零，保留观点/结论/理由/证据的区分、条件、否定、概率、示例的立场；图表与文字共同译出。合稿到 `drafts/<id>.json`，不进入正式译文目录。
+- **G2｜译者三遍自检 + 强制独立审校**：先逐句英中语义对校，再脱离原文通读中文，再对照终稿复核；由不同审校者独立逐块审校、按[统一准则](../TRANSLATION_STANDARDS.md)分级处理问题并记录真实 SHA-256 后才可放行。未通过的篇章保留在 `drafts/`。
 - **G3｜正式结构化章节**：经 G2 放行后，生成一原章一 HTML，保留章题、插图、练习、示范回答、小节锚点及相邻章节；未发布篇章不建假 HTML。
 - **G4｜验证**：依据 `TRANSLATION_STANDARDS.md` 内容与图像验证，并在需要发布时执行全站构建与技术检查；程序验证不代表语义审校。
-- **G5｜逐篇提交和核实**：每章的来源、译文、审校报告和本篇 TODO 一起提交；远端成功后才能标记该项提交完成，回读 commit SHA、相关文件、manifest 与书籍展示状态。
+- **G5｜逐篇提交和核实**：按篇核对许可范围内的交付文件、审校记录和 TODO，回读目标分支的提交、文件、manifest 和书架状态。正式发布还须确认合并及实际阅读入口。
 
-**每完成一项才将其 Markdown `- [ ]` 勾成 `- [x]`。** G0、G1、G2、G3、G4、G5 相互独立；旧版任务上的已勾选记录一律不继承。
+**每完成一项才将其 Markdown `- [ ]` 勾成 `- [x]`。** G0 至 G5 依次验收，分别记录；旧版任务上的已勾选记录一律不继承。
+
+### 分支与提交策略
+
+一篇独立交付，允许按阶段提交。以下为本书默认分工，具体推送与合并按用户指定的范围执行。分支名称不能证明审校独立性。
+
+| 阶段 | 分支 | 操作和证据 |
+| --- | --- | --- |
+| G0–G1、G2 自检 | `translate/asking-12e` | 从最新正式基线开始，按篇保存来源映射、草稿、实际检查记录和 TODO。记录交审提交及草稿哈希。 |
+| G2 独审与晋级 | `review/asking-12e` | 从已核实的交审版本建立或同步。独审者提报问题，译者修订，独审者复核，分次记录。通过后晋级并核对最终文件哈希。 |
+| G3–G5 | 审校分支验证后合入 `main` | 仅纳入本次获准交付的内容。先同步最新基线，生成正式章节与目录并验证差异，排除其他未审稿。合并后回读正式分支，再核实部署。 |
+
+分支复用前核对版本和提交范围，避免混入第 8 版历史分支的文件。推送前核对原文、图像和译文的许可范围，受限内容留在私人归档。回读后才能勾选远端事项，可在后续状态提交补记已验证的 SHA。审校分支推送成功不代表正式发布。
 
 ## 5. 逐章重点与图文完整性
 
-### 第 1 章：正确提问的益处与方法
-- 原文：*The Benefit and Manner of Asking the Right Questions*；物理页 16–30；预计 6159 个英文词。
-- 工作分组：1. The Noisy, Confused World We Live In；2. Experts Cannot Rescue Us, Despite What They Say；3. The Necessity of Relying on Our Mind；4. Critical Thinking to the Rescue；5. The Sponge and Panning for Gold: Alternative Thinking Styles；6. Weak-Sense and Strong-Sense Critical Thinking；7. Critical Thinking and Other People；8. Keeping the Conversation Going；9. Writing and Speaking as Critical Thinkers。
-- 完整性要求：按本章 PDF 可视内容核对图表、章节目标、例子、Practice Exercises 与 Sample Responses；未核对项不得勾选。
+各章分组以表中链接的逐章任务为准。各章 T00 覆盖章题、Learning Objectives 和首个小节前的引入内容。后续任务列出组内每个书签标题及其 PDF 物理起始页，按标题分界，保留层级。印刷页另记。未列入书签的图表、正文、原注等仍须在 G0 逐页定位并分配到任务。未核对项保持未勾选。
 
-### 第 2 章：争议问题与结论是什么？
-- 原文：*What Are the Issue and the Conclusion?*；物理页 31–39；预计 3411 个英文词。
-- 工作分组：1. Kinds of Issues；2. Searching for the Issue；3. Searching for the Author’s or Speaker’s Conclusion；4. Clues to Discovery: How to Find the Conclusion；5. Practice Exercises and Sample Responses。
-- 完整性要求：按本章 PDF 可视内容核对图表、章节目标、例子、Practice Exercises 与 Sample Responses；未核对项不得勾选。
-
-### 第 3 章：理由是什么？
-- 原文：*What Are the Reasons?*；物理页 40–51；预计 4281 个英文词。
-- 工作分组：1. Initiating the Questioning Process；2. Words That Identify Reasons；3. Keeping the Reasons and Conclusions Straight；4. Reasons First, Then Conclusions；5. Writing and Speaking as Critical Thinkers；6. Practice Exercises and Sample Responses。
-- 完整性要求：按本章 PDF 可视内容核对图表、章节目标、例子、Practice Exercises 与 Sample Responses；未核对项不得勾选。
-
-### 第 4 章：哪些词语或短语存在歧义？
-- 原文：*What Words or Phrases Are Ambiguous?*；物理页 52–66；预计 6157 个英文词。
-- 工作分组：1. The Confusing Flexibility of Words；2. Locating Key Terms and Phrases；3. Checking for Ambiguity and Determining Ambiguity；4. Context and Ambiguity；5. Ambiguity, Definitions, and the Dictionary；6. Limits of Your Responsibility to Clarify Ambiguity；7. Writing and Speaking as Critical Thinkers；8. Practice Exercises and Sample Responses。
-- 完整性要求：按本章 PDF 可视内容核对图表、章节目标、例子、Practice Exercises 与 Sample Responses；未核对项不得勾选。
-
-### 第 5 章：有哪些价值观假设与描述性假设？
-- 原文：*What Are the Value and Descriptive Assumptions?*；物理页 67–85；预计 7563 个英文词。
-- 工作分组：1. General Guide for Identifying Assumptions；2. Value Conflicts and Assumptions；3. From Values to Value Assumptions and Typical Value Conflicts；4. The Communicator’s Background and Consequences as Clues；5. The Value of Knowing the Value Priorities of Others; Values and Relativism；6. Identifying and Evaluating Descriptive Assumptions；7. Illustrating Descriptive Assumptions and Common Descriptive Assumptions；8. Clues for Locating Assumptions；9. Writing and Speaking as Critical Thinkers；10. Practice Exercises and Sample Responses。
-- 完整性要求：按本章 PDF 可视内容核对图表、章节目标、例子、Practice Exercises 与 Sample Responses；未核对项不得勾选。
-
-### 第 6 章：推理中是否存在谬误？
-- 原文：*Are There Any Fallacies in the Reasoning?*；物理页 86–102；预计 6204 个英文词。
-- 工作分组：1. A Questioning Approach to Finding Reasoning Fallacies；2. Evaluating Assumptions as a Starting Point；3. Discovering Other Common Reasoning Fallacies；4. Looking for Diversions；5. Sleight of Hand: Begging the Question；6. Summary of Reasoning Errors and Expanding Your Knowledge；7. Practice Exercises and Sample Responses。
-- 完整性要求：按本章 PDF 可视内容核对图表、章节目标、例子、Practice Exercises 与 Sample Responses；未核对项不得勾选。
-
-### 第 7 章：个人经验、个案、证言与权威陈述作为证据的价值
-- 原文：*The Worth of Personal Experience, Case Examples, Testimonials, and Statements of Authority as Evidence*；物理页 103–114；预计 4618 个英文词。
-- 工作分组：1. Fact or Opinion?；2. The Need for Dependable Evidence；3. Sources of Evidence；4. Personal Experience as Evidence；5. Case Examples as Evidence；6. Testimonials as Evidence；7. Appeals to Authority as Evidence；8. Practice Exercises and Sample Responses。
-- 完整性要求：按本章 PDF 可视内容核对图表、章节目标、例子、Practice Exercises 与 Sample Responses；未核对项不得勾选。
-
-### 第 8 章：证据质量如何：个人观察与研究？
-- 原文：*How Good Is the Evidence: Personal Observation and Research Studies?*；物理页 115–133；预计 8028 个英文词。
-- 工作分组：1. Personal Observation as Evidence；2. Biased Surveys and Questionnaires；3. Research Studies as Evidence；4. General Problems with Research Findings；5. Generalizing from the Research Sample；6. Generalizing from the Research Measures；7. When You Can Most Trust Expert Opinion；8. Research and the Internet；9. Writing and Speaking as Critical Thinkers；10. Practice Exercises and Sample Responses。
-- 完整性要求：按本章 PDF 可视内容核对图表、章节目标、例子、Practice Exercises 与 Sample Responses；未核对项不得勾选。
-
-### 第 9 章：是否存在其他可能的原因？
-- 原文：*Are There Rival Causes?*；物理页 134–147；预计 4941 个英文词。
-- 工作分组：1. When to Look for Rival Causes；2. The Pervasiveness of Rival Causes；3. Detecting Rival Causes；4. The Cause or a Cause；5. Multiple Perspectives as a Guide to Rival Causes；6. Confusing Causation with Association；7. Confusing “After This” with “Because of This”；8. Explaining Individual Events or Acts；9. Evaluating Rival Causes；10. Rival Causes and Your Own Communication；11. Practice Exercises and Sample Responses。
-- 完整性要求：按本章 PDF 可视内容核对图表、章节目标、例子、Practice Exercises 与 Sample Responses；未核对项不得勾选。
-
-### 第 10 章：统计数据是否具有误导性？
-- 原文：*Are Any Statistics Deceptive?*；物理页 148–157；预计 3782 个英文词。
-- 工作分组：1. Unknowable and Biased Statistics；2. Confusing Averages；3. Measurement Errors；4. Concluding One Thing, Proving Another；5. Deceiving by Omitting Information；6. Using Statistics in Your Writing；7. Practice Exercises and Sample Responses。
-- 完整性要求：按本章 PDF 可视内容核对图表、章节目标、例子、Practice Exercises 与 Sample Responses；未核对项不得勾选。
-
-### 第 11 章：遗漏了哪些重要信息？
-- 原文：*What Significant Information Is Omitted?*；物理页 158–169；预计 4948 个英文词。
-- 工作分组：1. The Benefits of Detecting Omitted Information；2. The Certainty of Incomplete Reasoning；3. Questions That Identify Omitted Information；4. But We Need to Know the Numbers；5. The Importance of the Negative View；6. Omitted Information That Remains Missing；7. Writing and Speaking as Critical Thinkers；8. Practice Exercises and Sample Responses。
-- 完整性要求：按本章 PDF 可视内容核对图表、章节目标、例子、Practice Exercises 与 Sample Responses；未核对项不得勾选。
-
-### 第 12 章：可以得出哪些合理结论？
-- 原文：*What Reasonable Conclusions Are Possible?*；物理页 170–177；预计 2689 个英文词。
-- 工作分组：1. Dichotomous Thinking: Impediment to Considering Multiple Conclusions；2. Grey Thinking: Two Sides or Many?；3. Productivity of If-Clauses；4. The Liberating Effect of Recognizing Alternative Conclusions；5. Summary, Practice Exercises and Sample Responses。
-- 完整性要求：按本章 PDF 可视内容核对图表、章节目标、例子、Practice Exercises 与 Sample Responses；未核对项不得勾选。
-
-### 第 13 章：妨碍批判性思维的障碍
-- 原文：*Speed Bumps Interfering with Your Critical Thinking*；物理页 178–187；预计 3952 个英文词。
-- 工作分组：1. The Discomfort of Asking the Right Questions；2. Thinking Too Quickly；3. Stereotypes；4. Mental Habits That Betray Us；5. Halo Effect and Belief Perseverance；6. Availability Heuristic and Answering the Wrong Question；7. Egocentrism；8. Wishful Thinking；9. Final Words (本章内部小节，不能拆成独立结语)。
-- 完整性要求：按本章 PDF 可视内容核对图表、章节目标、例子、Practice Exercises 与 Sample Responses；未核对项不得勾选。
+| 章节与分组 | PDF 物理页 | 专项核对 |
+| --- | --- | --- |
+| [第 1 章 · 正确提问的益处与方法](./todo/chapter-1.md) | 16–30 | 区分弱式与强式批判性思维，保留练习、核心价值观和沟通环境三个下级标题。 |
+| [第 2 章 · 争议问题与结论是什么？](./todo/chapter-2.md) | 31–39 | 区分争议问题与结论。练习中不要增加提示结论的连接词。 |
+| [第 3 章 · 理由是什么？](./todo/chapter-3.md) | 40–51 | 区分理由、结论与证据，检查论证图的方向和层级。 |
+| [第 4 章 · 哪些词语或短语存在歧义？](./todo/chapter-4.md) | 52–66 | 保留示例的歧义，避免译文提前消除作者要讨论的多义性。 |
+| [第 5 章 · 有哪些价值观假设与描述性假设？](./todo/chapter-5.md) | 67–85 | 区分价值观假设与描述性假设，核对价值取舍和反方立场。 |
+| [第 6 章 · 推理中是否存在谬误？](./todo/chapter-6.md) | 86–102 | 核对各谬误定义、例证和总结，不替作者改正练习中的错误推理。 |
+| [第 7 章 · 个人经验、个案、证言与权威陈述作为证据的价值](./todo/chapter-7.md) | 103–114 | 区分个人经历、个案、证言和权威陈述，保留各自的证据限度。 |
+| [第 8 章 · 证据质量如何：个人观察与研究？](./todo/chapter-8.md) | 115–133 | 区分样本代表性与测量有效性，检查研究结果的适用范围。 |
+| [第 9 章 · 是否存在其他可能的原因？](./todo/chapter-9.md) | 134–147 | 区分相关、先后与因果，保留其他可能原因及其评价标准。 |
+| [第 10 章 · 统计数据是否具有误导性？](./todo/chapter-10.md) | 148–157 | 逐项核实平均数类型、测量误差、分母和统计图表。 |
+| [第 11 章 · 遗漏了哪些重要信息？](./todo/chapter-11.md) | 158–169 | 分清原文提供的信息与作者指出尚缺的信息，不自行补数。 |
+| [第 12 章 · 可以得出哪些合理结论？](./todo/chapter-12.md) | 170–177 | 保留有条件的结论、灰度思维及多种可能性，核对总结与练习的分界。 |
+| [第 13 章 · 妨碍批判性思维的障碍](./todo/chapter-13.md) | 178–187 | 核对各类思维障碍的例子，保留章内 Final Words。 |
 
 ### 非正文章节
 
@@ -132,3 +97,7 @@
 - 待做：逐页图表/图片/页眉页脚与文字提取对照；对这次完整 PDF 建立每章英文来源块；翻译、三遍自检、独立审校和发布。
 - 恢复顺序：根 `AGENTS.md` → `TRANSLATION_PLAN.md` → `TRANSLATION_STANDARDS.md` → 本书 `AGENTS.md` → 本计划 → [TODO 总索引](./todo/README.md) → 当前篇 TODO → 本版 PDF 真实文件和哈希 → GitHub 当前分支。
 - 旧版无效提交定位见 [VERSION_MIGRATION.md](./VERSION_MIGRATION.md)。若后续要将原版 PDF 公开推送，必须先独立确认传播权限；私人文件库已保存不等于 GitHub 文件可访问。
+
+## 7. 全书验收
+
+17 个内容单元全部完成后，执行[全书最终验收](./todo/99-final-review.md)，记录跨章核对、修订复核、正式分支与部署结果。该清单不计入内容篇数。
