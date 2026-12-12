@@ -1,11 +1,11 @@
 # chapter-2｜互惠：给予与回报（Reciprocation: The Old Give and Take）
 
-- 状态：私人部分草稿；可核范围202/205块完成三遍初审，3项G1遗留未解，整章未放行。
+- 状态：私人部分草稿，可核范围 203/205 块完成初审，2 项遗留。
 - 来源：`OEBPS/text/9780062937674_Chapter_2.xhtml#ch2`（spine 第 8 项），SHA-256 `05e73e71490f4fa8d2297f81f8326f4938a14661bcd98683c935e51d614bbc45`。
 - 约词数：16475（不含图中字符）；图像引用：6；正文集中尾注引用：12。
 - 上一项：[chapter-1](./chapter-1.md)；下一项：[chapter-3](./chapter-3.md)。
 - 目标：私人 `sources/chapter-2.json`、`drafts/chapter-2.json`、独审通过后 `translations/chapter-2.json`；审校记录 `proofreading/chapter-2.md`；获授权后才可生成正式阅读页面。
-- 阻塞：公开传播许可未核验；两幅插图微小文字待核，067 一处集体死亡具体细节为概括表达；可核范围初审完成、整章G1遗留未解，独审未执行。
+- 阻塞：公开传播许可未核验；一幅插图微小文字待核，067 仍为非操作性概括；可核范围初审完成、整章G1遗留未解，独审未执行。
 
 ## G0 来源与拆分
 
@@ -23,7 +23,7 @@
 - [x] T01 `h2` How the Rule Works
 - [ ] T02 `h3` The Rule Is Overpowering（正文初译完成，image-01 小字待核）
 - [x] T03 `h3` Politics
-- [ ] T04 `h3` The Not-So-Free Sample（已写初稿，image-04 小字及 067 表达待核）
+- [ ] T04 `h3` The Not-So-Free Sample（图像 04 补译，067 保留概括）
 - [x] T05 `h3` Personalization via Customization
 - [x] T06 `h3` The Rule Enforces Uninvited Debts
 - [x] T07 `h3` The Rule Can Trigger Unequal Exchanges
@@ -117,3 +117,8 @@
 - 对可核范围完成第一遍英中对照、第二遍中文通读、第三遍最终回核。本轮修订34个不同译文块（按块最高等级P1 11、P2 23），38项局部替换；与上阶段29块、6个修订块不重复。全章累计202/205可完整复核块（178正文、20原注、4幅完整图像），40个修订块。统计量、比较范围、研究判断力度及原文角色为重点。原书历史表述不作为当代事实核验。
 - 原源SHA-256 `536ec5305f0d2b786906077db9ae64d086cdad30456f13d6bfaea8e53e0db930`未变；旧阶段稿 `7c6ab0b25796d9c388722100dd70a1aaea51affc503183d2b819d836eb9a2f26`，新稿 `8868e42d8b1d54691ff320eac74b3fcef067a8ff293f4c22dad6b76077fc4cec`，完整私人报告 `9f7bc671260a4e7e3bb845d30ad120fc658934c84108ce315f01b201054ddb61`。旧阶段草稿与报告已备份；新稿与报告存私人资料库并取回校验字节与SHA完全相符。205个ID、顺序和链接保持，无漏映、重复或空译。
 - 遗留 image-01、image-04、067 不变；两处图像文字仍无法可靠辨认，原有概括仍非完整逐句译文。另046原文比较基准不明示，不自定分母；087–088的作者百分比口径不自行改写。原注08、18、19待集中复用。**G1未通过；整章初审不能计为完整通过。** 保留partial_draft，独审及公开发布均未执行。为避免可核任务停滞，下一可执行单元为chapter-3，最终验收必须回收三项遗留。
+
+## 2026-12-12 · 全书初审回查
+
+- 图像块 04 的书封底部署名依据出版方清晰同期图补译。图像块 01 的分享计数和正文 067 仍保留待核。
+- 来源 SHA-256 `536ec5305f0d2b786906077db9ae64d086cdad30456f13d6bfaea8e53e0db930`，回查稿 `b07ad2384810e5ae5a1209e54fc99d6e44ef1f56af5254f3552b1da1b68721d1`，详细记录 `d11fe5248a1740f3fd86880d1c6f8796ac8c2307734afcd5a05b3db5f9b6ce3f`。已回读核验回查稿和详细记录。

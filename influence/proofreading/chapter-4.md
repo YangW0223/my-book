@@ -11,3 +11,8 @@
 ## 遗留源块
 
 `chapter-4-149`, `chapter-4-178`, `chapter-4-180`, `chapter-4-182`, `chapter-4-184`, `chapter-4-185`, `chapter-4-187`, `chapter-4-196`, `chapter-4-199`, `chapter-4-206`, `chapter-4-207`, `chapter-4-213`, `chapter-4-note-block-18`
+
+## 2026-12-12 · 全书初审回查
+
+- 回查第 020 块合规成本的比较基准，按作者原句调整。
+- 来源 SHA-256 `43b72bc2f0331ff8a76272a343bf221ddfd0b74279cc6d107bdc733245540313`，回查稿 `4f091b81d87ba92b5c656a4a78d03fcbb1dbbdbdab371bac0d0601b25bcd570a`，详细记录 `9cb171ca5094515e49f0be66cdc12cb24e88a1a41e66e603214776e591915512`。已回读核验回查稿和详细记录。

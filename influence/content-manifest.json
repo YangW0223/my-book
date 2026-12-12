@@ -250,7 +250,7 @@
       "draftArchive": {
         "status": "uploaded_private_library",
         "location": "/my-book/influence/drafts/table-of-contents.json",
-        "sha256": "8a4f06bd6ed6b3be6057aa93f755347a2baa9a8c2b9860f104b2ea89e5a7cb6e"
+        "sha256": "7fee34368b6e1370092da649602fab87c43fb1e0917adf31bf107c61fad10064"
       },
       "sourceArchive": {
         "location": "/my-book/influence/sources/table-of-contents.json",
@@ -259,7 +259,7 @@
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/table-of-contents.md",
         "status": "translator_self_review_completed",
-        "sha256": "965a4045357f5afce9eea2961d8f89fad6ddf8dfc2da8753d4c491c5a017709e"
+        "sha256": "3756bb9fcd322f775d73ea31d3b452303dd10152629a31a2f3fdfb2a230dad5a"
       },
       "coverage": {
         "expected": 23,
@@ -279,10 +279,23 @@
         "correctedBlocks": 1,
         "previousDraftSha256": "ed6c523ac0d3a3ebb43b904e4edc9445db565e5e5b294fe97b8ff135b9e48ae7",
         "previousDraftArchive": "/my-book/influence/review-history/2026-12-12-initial/table-of-contents.json",
-        "readbackSha256": "8a4f06bd6ed6b3be6057aa93f755347a2baa9a8c2b9860f104b2ea89e5a7cb6e",
+        "readbackSha256": "7fee34368b6e1370092da649602fab87c43fb1e0917adf31bf107c61fad10064",
         "independentReviewStatus": "not_started",
         "g1": "complete",
-        "publicRelease": "blocked_permission_unverified"
+        "publicRelease": "blocked_permission_unverified",
+        "proofreadingReadbackSha256": "3756bb9fcd322f775d73ea31d3b452303dd10152629a31a2f3fdfb2a230dad5a",
+        "crossChapterReview": {
+          "date": "2026-12-12",
+          "previousDraftSha256": "8a4f06bd6ed6b3be6057aa93f755347a2baa9a8c2b9860f104b2ea89e5a7cb6e",
+          "changedBlocks": [
+            "table-of-contents-008",
+            "table-of-contents-010",
+            "table-of-contents-012",
+            "table-of-contents-013",
+            "table-of-contents-014"
+          ],
+          "resolvedBlocks": []
+        }
       },
       "pendingCrossUnitChecks": [
         "各章副标题工作译法在对应章审校和正式目录验收时统一，不提前标记正式一致性验收通过。"
@@ -467,7 +480,7 @@
       "draftArchive": {
         "status": "uploaded_private_library",
         "location": "/my-book/influence/drafts/chapter-1.json",
-        "sha256": "506741d282013ad2e6763a44fa754361f84edc4c39fdc3361cbc99f194cb6a7f"
+        "sha256": "86b3a944ce5eba8c768348b760ef88eebf3b732dc158006f00eb3c8f1ffd432f"
       },
       "sourceArchive": {
         "location": "/my-book/influence/sources/chapter-1.json",
@@ -476,7 +489,7 @@
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/chapter-1.md",
         "status": "translator_self_review_completed",
-        "sha256": "9c43b5557015a13f80fd84c86ee9e59dcf4c347fbea9d045eb8676d241950bd0"
+        "sha256": "f98900acc7e2a217c3c4826a96f9cfe96d9e24dc4abeb39877a7297acfb990b8"
       },
       "pendingItems": [
         "原注5中的转述指代含混，保持原书引语边界，待独立审校确认。",
@@ -500,9 +513,9 @@
         "previousSourceSha256": "437a2ec2279400687c5ac59878074fd376739bef4661b047698a518d96b88597",
         "previousDraftArchive": "/my-book/influence/review-history/2026-12-12-initial/chapter-1.json",
         "previousSourceArchive": "/my-book/influence/review-history/2026-12-12-initial/source-chapter-1.json",
-        "readbackSha256": "506741d282013ad2e6763a44fa754361f84edc4c39fdc3361cbc99f194cb6a7f",
+        "readbackSha256": "86b3a944ce5eba8c768348b760ef88eebf3b732dc158006f00eb3c8f1ffd432f",
         "sourceReadbackSha256": "771d8651d41c0077acee48e2ddfa5558be3a47a74dccb473f3e2a0bfc1b1f7c9",
-        "proofreadingReadbackSha256": "9c43b5557015a13f80fd84c86ee9e59dcf4c347fbea9d045eb8676d241950bd0",
+        "proofreadingReadbackSha256": "f98900acc7e2a217c3c4826a96f9cfe96d9e24dc4abeb39877a7297acfb990b8",
         "g1": "complete",
         "independentReviewStatus": "not_started",
         "publicRelease": "blocked_permission_unverified",
@@ -512,6 +525,19 @@
           "originalMarkupHashesMatched": 116,
           "authorNoteTargets": 8,
           "figure11": "Original image bottom crop and grayscale contrast adjustment allowed manual reading of craftsmanship and designer attribution; image bytes unchanged."
+        },
+        "crossChapterReview": {
+          "date": "2026-12-12",
+          "previousDraftSha256": "506741d282013ad2e6763a44fa754361f84edc4c39fdc3361cbc99f194cb6a7f",
+          "changedBlocks": [
+            "chapter-1-note-block-09",
+            "chapter-1-013",
+            "chapter-1-019",
+            "chapter-1-020",
+            "chapter-1-036",
+            "chapter-1-095"
+          ],
+          "resolvedBlocks": []
         }
       },
       "pendingCrossUnitChecks": [
@@ -541,13 +567,13 @@
       "proofreadingPath": "proofreading/chapter-2.md",
       "todoPath": "todo/chapter-2.md",
       "sourceBlockCount": 205,
-      "translatedBlockCount": 202,
+      "translatedBlockCount": 203,
       "mappedBlockCount": 205,
       "coverage": {
         "expected": 205,
         "mapped": 205,
-        "translated": 202,
-        "partial": 3,
+        "translated": 203,
+        "partial": 2,
         "missing": 0,
         "duplicate": 0,
         "unmapped": 0,
@@ -565,14 +591,14 @@
         "images": {
           "expected": 6,
           "mapped": 6,
-          "translated": 4,
-          "partial": 2
+          "translated": 5,
+          "partial": 1
         }
       },
       "draftArchive": {
         "status": "uploaded_private_library",
         "location": "/my-book/influence/drafts/chapter-2.json",
-        "sha256": "8868e42d8b1d54691ff320eac74b3fcef067a8ff293f4c22dad6b76077fc4cec"
+        "sha256": "b07ad2384810e5ae5a1209e54fc99d6e44ef1f56af5254f3552b1da1b68721d1"
       },
       "sourceArchive": {
         "location": "/my-book/influence/sources/chapter-2.json",
@@ -581,11 +607,10 @@
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/chapter-2.md",
         "status": "translator_self_review_accessible_scope_complete_g1_blocked",
-        "sha256": "9f7bc671260a4e7e3bb845d30ad120fc658934c84108ce315f01b201054ddb61"
+        "sha256": "d11fe5248a1740f3fd86880d1c6f8796ac8c2307734afcd5a05b3db5f9b6ce3f"
       },
       "pendingItems": [
         "chapter-2-image-01：原图分享计数末位仍不能可靠确认，保留原图及已有转写。",
-        "chapter-2-image-04：书封微小宣传语未能可靠确认，保留原图及已有转写。",
         "chapter-2-067：保持既有概括表达，不能计为完整逐句译文。",
         "chapter-2-046：原书倍数比较的基准未明示，不自行补分母。",
         "可核202/205块已完成三遍自检；整章G1及独审仍受阻。"
@@ -623,8 +648,8 @@
         "sourceSha256": "536ec5305f0d2b786906077db9ae64d086cdad30456f13d6bfaea8e53e0db930",
         "previousDraftSha256": "5efad119515eec0c785009282f78d8ca52166973c380cefa70e07eab71605acc",
         "previousDraftArchive": "/my-book/influence/review-history/2026-12-12-initial/chapter-2.json",
-        "readbackSha256": "8868e42d8b1d54691ff320eac74b3fcef067a8ff293f4c22dad6b76077fc4cec",
-        "proofreadingReadbackSha256": "9f7bc671260a4e7e3bb845d30ad120fc658934c84108ce315f01b201054ddb61",
+        "readbackSha256": "b07ad2384810e5ae5a1209e54fc99d6e44ef1f56af5254f3552b1da1b68721d1",
+        "proofreadingReadbackSha256": "d11fe5248a1740f3fd86880d1c6f8796ac8c2307734afcd5a05b3db5f9b6ce3f",
         "verifiedXhtmlBlocks": 199,
         "verifiedOriginalMarkupHashes": 205,
         "verifiedImageHashes": 6,
@@ -632,7 +657,6 @@
         "nextUnit": "chapter-3",
         "remainingG1": [
           "chapter-2-image-01",
-          "chapter-2-image-04",
           "chapter-2-067"
         ],
         "independentReviewStatus": "not_started",
@@ -658,12 +682,22 @@
           "T18",
           "T19"
         ],
-        "fullySelfReviewedBlockCount": 202,
+        "fullySelfReviewedBlockCount": 203,
         "currentRoundCorrectedBlocks": 34,
         "currentRoundLocalReplacements": 38,
         "previousStageDraftSha256": "7c6ab0b25796d9c388722100dd70a1aaea51affc503183d2b819d836eb9a2f26",
         "previousStageDraftArchive": "/my-book/influence/review-history/2026-12-12-initial/chapter-2-stage1.json",
-        "status": "all_accessible_blocks_self_reviewed_g1_blocked"
+        "status": "all_accessible_blocks_self_reviewed_g1_blocked",
+        "crossChapterReview": {
+          "date": "2026-12-12",
+          "previousDraftSha256": "8868e42d8b1d54691ff320eac74b3fcef067a8ff293f4c22dad6b76077fc4cec",
+          "changedBlocks": [
+            "chapter-2-image-04"
+          ],
+          "resolvedBlocks": [
+            "chapter-2-image-04"
+          ]
+        }
       },
       "pendingCrossUnitChecks": [
         "chapter-2-note-block-08、18、19修订待集中尾注复用最终核验稿。",
@@ -723,7 +757,7 @@
       "draftArchive": {
         "status": "uploaded_private_library",
         "location": "/my-book/influence/drafts/chapter-3.json",
-        "sha256": "a74ae78f23478a34ed86663bebc857a3c62ba5b5fa4b98b5ce50e401703dc220"
+        "sha256": "a4d022a062021863b66850dda290244aaf4c9f2bfe473ae052e01931c2b576b4"
       },
       "sourceArchive": {
         "location": "/my-book/influence/sources/chapter-3.json",
@@ -732,7 +766,7 @@
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/chapter-3.md",
         "status": "translator_self_review_completed",
-        "sha256": "e625c3c039c53bfa5af0b731c25d356126ebf64fbae8df79755122f562dd1753"
+        "sha256": "5cb0eab62a1ba6b5c6a29d56cc7aae668f11f9ab0c229ac9857e3f68f23c9da8"
       },
       "pendingItems": [
         "chapter-3-106：原书自拍实验顺序和括注序号可能存在歧义；忠实保留，是否加译注待独审。",
@@ -763,9 +797,9 @@
         "previousDraftArchive": "/my-book/influence/review-history/2026-12-12-initial/chapter-3-stage0.json",
         "previousStageDraftSha256": "816a2bafa289c96fdcbd91114db9ffc6467457c7e8b4d908c1a9d8ac399892a9",
         "previousStageDraftArchive": "/my-book/influence/review-history/2026-12-12-initial/chapter-3-stage1.json",
-        "readbackSha256": "a74ae78f23478a34ed86663bebc857a3c62ba5b5fa4b98b5ce50e401703dc220",
+        "readbackSha256": "a4d022a062021863b66850dda290244aaf4c9f2bfe473ae052e01931c2b576b4",
         "sourceSha256": "6d70068f92b2bbea8f8ad744af9040cfe95c52b4659af135d338f3420464aaa8",
-        "proofreadingReadbackSha256": "e625c3c039c53bfa5af0b731c25d356126ebf64fbae8df79755122f562dd1753",
+        "proofreadingReadbackSha256": "5cb0eab62a1ba6b5c6a29d56cc7aae668f11f9ab0c229ac9857e3f68f23c9da8",
         "g1": "complete",
         "independentReviewStatus": "not_started",
         "publicRelease": "blocked_permission_unverified",
@@ -796,6 +830,16 @@
           "stage2CorrectedBlocks": 28,
           "stage1LocalReplacements": 28,
           "stage2LocalReplacements": 32
+        },
+        "crossChapterReview": {
+          "date": "2026-12-12",
+          "previousDraftSha256": "a74ae78f23478a34ed86663bebc857a3c62ba5b5fa4b98b5ce50e401703dc220",
+          "changedBlocks": [
+            "chapter-3-106",
+            "chapter-3-note-block-22",
+            "chapter-3-note-block-23"
+          ],
+          "resolvedBlocks": []
         }
       }
     },
@@ -855,7 +899,7 @@
       "draftArchive": {
         "status": "uploaded_private_library",
         "location": "/my-book/influence/drafts/chapter-4.json",
-        "sha256": "1e9df408290e0278fa848de9c41574e410567c0544d06db2ca01260390ee9269"
+        "sha256": "4f091b81d87ba92b5c656a4a78d03fcbb1dbbdbdab371bac0d0601b25bcd570a"
       },
       "sourceArchive": {
         "location": "/my-book/influence/sources/chapter-4.json",
@@ -864,7 +908,7 @@
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/chapter-4.md",
         "status": "translator_self_review_accessible_scope_complete_g1_blocked",
-        "sha256": "f3f90521eaddee23721da68a24521f0e65507e3c1786767a493f3de439790136"
+        "sha256": "9cb171ca5094515e49f0be66cdc12cb24e88a1a41e66e603214776e591915512"
       },
       "pendingItems": [
         "chapter-4-149：原文使用 watts per hour，量纲与节电量不同。正文保留原数和原单位并附译注，实际单位待核。",
@@ -947,13 +991,21 @@
         ],
         "sourceSha256": "43b72bc2f0331ff8a76272a343bf221ddfd0b74279cc6d107bdc733245540313",
         "previousDraftSha256": "6264ef24825adadb25d5b85819c87e2edeaf774db5aa7904d51c05dc97fd9396",
-        "readbackSha256": "1e9df408290e0278fa848de9c41574e410567c0544d06db2ca01260390ee9269",
-        "proofreadingReadbackSha256": "f3f90521eaddee23721da68a24521f0e65507e3c1786767a493f3de439790136",
+        "readbackSha256": "4f091b81d87ba92b5c656a4a78d03fcbb1dbbdbdab371bac0d0601b25bcd570a",
+        "proofreadingReadbackSha256": "9cb171ca5094515e49f0be66cdc12cb24e88a1a41e66e603214776e591915512",
         "verifiedOriginalMarkupHashes": 307,
         "visuallyReviewedImages": 10,
         "verifiedNoteTargets": 16,
         "independentReviewStatus": "not_started",
-        "nextUnit": "chapter-5"
+        "nextUnit": "chapter-5",
+        "crossChapterReview": {
+          "date": "2026-12-12",
+          "previousDraftSha256": "1e9df408290e0278fa848de9c41574e410567c0544d06db2ca01260390ee9269",
+          "changedBlocks": [
+            "chapter-4-020"
+          ],
+          "resolvedBlocks": []
+        }
       }
     },
     {
