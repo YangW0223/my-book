@@ -5,7 +5,7 @@
 - 原文：Pearson 2018，**Twelfth Edition**，191 PDF 物理页，SHA-256 `0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544`。
 - 原文私人归档：`/my-book/asking-the-right-questions/original/Asking-the-Right-Questions-12th-Edition-English.pdf`；**GitHub 仅记录来源元数据，未上传完整 PDF**。
 - [本书详细计划](../translation-plan.md) · [版本迁移说明](../VERSION_MIGRATION.md) · [全仓翻译标准](../../TRANSLATION_STANDARDS.md)
-- **下一项**：[书后索引 Index](./index.md)（PDF 188–191 页）。正文 13/13 章均已形成初译草稿，但全部 G2 独审、正式 HTML 和发布尚未进行。
+- **初译阶段下一步**：所有 **17 个跟踪单元**（书前信息、目录、序言、13 章正文、索引）均有草稿；用户要求暂不审校，因此 G2–G5 维持未完成。待另行启动审校时，从书前信息开始按原书顺序逐篇复核。
 - 所有初译写入 `drafts/`；不同审校者完成独立校对之后才可进入 `translations/`。清单不预勾选内容任务。
 
 ## 新版完整篇章任务表
@@ -28,7 +28,7 @@
 | 14 | 第 11 章 · 遗漏了哪些重要信息？ | 158–169 | ≈4,948 | 草稿完成，未审校 | [chapter-11](./chapter-11.md) |
 | 15 | 第 12 章 · 可以得出哪些合理结论？ | 170–177 | ≈2,689 | 草稿完成，未审校 | [chapter-12](./chapter-12.md) |
 | 16 | 第 13 章 · 妨碍批判性思维的障碍 | 178–187 | ≈3,952 | 草稿完成，未审校 | [chapter-13](./chapter-13.md) |
-| 17 | 索引 | 188–191 | ≈764 | 未开始 | [index](./index.md) |
+| 17 | 索引 | 188–191 | ≈764 | 草稿完成，未审校 | [index](./index.md) |
 
 ## M0｜准备和来源归档
 
@@ -110,3 +110,7 @@
 ## 第 13 章翻译记录
 
 - **2026-12-12**：最终正文章节 PDF 178–187 页已保存 10 个中英对应页级块，含章内 Final Words；12 项图表、术语、历史数字和语义疑点见 [issues/chapter-13.md](../issues/chapter-13.md)，待 G2 审校。
+
+## 索引初译记录
+
+- **2026-12-12**：Index 的 188–191 页（原书印刷 173–176）已建立四个英中对应页级块；双栏、See 交叉引用、Final Word/Final Words 和 194 页码等 7 项疑点见 [issues/index.md](../issues/index.md)。

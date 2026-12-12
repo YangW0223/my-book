@@ -327,7 +327,7 @@
     {
       "id": "index",
       "kind": "index",
-      "status": "not_started",
+      "status": "draft",
       "pdfPages": [
         188,
         191
@@ -335,9 +335,14 @@
       "title": "Index",
       "titleZhWorking": "索引",
       "estimatedEnglishWords": 764,
-      "chapterSectionAuditStatus": "toc_checked_full_visual_audit_pending",
+      "chapterSectionAuditStatus": "Index four two-column page text blocks paired; all-entry visual and cross-reference audit pending",
       "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started"
+      "independentReviewStatus": "not_started",
+      "sourcePath": "sources/index.json",
+      "draftPath": "drafts/index.json",
+      "sourceBlockCount": 4,
+      "issueLogPath": "issues/index.md",
+      "openIssueCount": 7
     }
   ],
   "ignoredPages": [
@@ -391,5 +396,5 @@
     }
   ],
   "lastPlanningAudit": "2026-12-12: PDF metadata, TOC, bookmarks and section boundary audit completed; full visual QA not yet performed",
-  "lastContentProgressAudit": "2026-12-12: all 13 body chapters have Chinese initial drafts, G2 and Index pending"
+  "lastContentProgressAudit": "2026-12-12: all 17 units have initial Chinese draft, all G2/independent review and publication pending"
 }
