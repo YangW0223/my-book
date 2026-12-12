@@ -854,11 +854,11 @@
       "noteCount": 4,
       "draftStatus": "partial_draft",
       "sourceBlockCount": 266,
-      "translatedBlockCount": 257,
-      "partialBlockCount": 9,
+      "translatedBlockCount": 259,
+      "partialBlockCount": 7,
       "notesTranslatedCount": 4,
       "sourceFileSha256": "d0b5b62d7de71bcea4762a9b8990bf4b01ecf6139ab47bcc39a28e013a659f21",
-      "draftFileSha256": "e298bd3d6d44f049c0dad19fb8884be12df77c2a75f7c9bdd361e6fb42ef664d",
+      "draftFileSha256": "92ccc18cd3802831892a80c97ee4b4691f536ca8bf146004f11bab9fccbad423",
       "storage": "private_library",
       "sourceArchivePath": "/my-book/never-split-the-difference/sources/chapter-10.json",
       "draftArchivePath": "/my-book/never-split-the-difference/drafts/chapter-10.json",
@@ -907,6 +907,28 @@
         "priorDraftSha256": "c34cfc7fcf1773545daec545e5d49d49b646f92dcda34b5c4e27e7a125540a6e",
         "independentReview": false,
         "fullChapterPass": false
+      },
+      "readingReview": {
+        "date": "2026-12-12",
+        "scope": "partial_supplement_recheck",
+        "restoredBlocks": [
+          "chapter-10-b0005",
+          "chapter-10-b0006"
+        ],
+        "remainingPartialBlocks": [
+          "chapter-10-b0004",
+          "chapter-10-b0009",
+          "chapter-10-b0017",
+          "chapter-10-b0018",
+          "chapter-10-b0020",
+          "chapter-10-b0021",
+          "chapter-10-b0095"
+        ],
+        "correctedBlocks": 9,
+        "independentPassed": false,
+        "proofSha256": "c2d08bf02de5aa9c0abd981ed6bfd7f10d359b9c6f4209b53eb7b519eb0dcfca",
+        "evidencePath": "/my-book/never-split-the-difference/proofreading/chapter-10-reading-check.json",
+        "evidenceSha256": "e46d878b18600e61c45f7b692a431fdffd4bc1af23c1c7ca344c5cb17e191b1c"
       }
     },
     {
