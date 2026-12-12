@@ -43,7 +43,8 @@
       "sourceBlockCount": 33,
       "selfReviewReportPath": "proofreading/front-matter.md",
       "sourceSha256": "b10fb6a0aa8e30f71cdb56647979c1f2c2ffb6d1659ebd5b48691400e03ffd27",
-      "draftSha256": "6277b83a50c498aa8d89987c6d4a9a9b63f2b545e18433da6cab57162c5c8b08"
+      "draftSha256": "6277b83a50c498aa8d89987c6d4a9a9b63f2b545e18433da6cab57162c5c8b08",
+      "preflightNotePath": "proofreading/preflight-front-matter.md"
     },
     {
       "id": "table-of-contents",

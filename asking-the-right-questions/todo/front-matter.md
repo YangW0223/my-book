@@ -46,3 +46,8 @@
 - 译者三遍自检：**已完成 33/33 英中块**；详细证据见 `proofreading/front-matter.md`。独立审校尚未执行。
 - 独立审校者及通过结论：无。
 - 正式发布：无。
+
+## 2026-12-12 · 审前定向来源核查
+
+- 已复核第1–5页封面、半扉、空白页、出版资料与版权保留声明，见[preflight-front-matter.md](../proofreading/preflight-front-matter.md)。
+- 完整作品与译本的公开传播许可并未获得独立证明；不能凭私人归档或自检将译文升级为GitHub Pages正式发布内容。独审及G3–G5不勾选。
