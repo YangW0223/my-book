@@ -4,7 +4,7 @@
 
 书籍 ID：`influence`；Robert B. Cialdini；Harper Business，2021；ISBN 9780062937674。唯一 EPUB `Influence-New-and-Expanded-2021-English.epub`，25,463,647 字节，SHA-256 `05e73e71490f4fa8d2297f81f8326f4938a14661bcd98683c935e51d614bbc45`。实际原件已保存于私人资料库 `/my-book/influence/original/Influence-New-and-Expanded-2021-English.epub`，GitHub 不含原件二进制。每次执行复算哈希；以真实英文原件为准。
 
-2026-12-12 结构盘点：ZIP CRC 正常，OPF manifest 89 项（26 XHTML、61 JPEG、1 CSS、1 NCX），spine 25 项、正文 9 章；NCX 和 nav 主目录与 spine 对照，发现两个未列于主目录的书后图像资源；所有 XHTML 已解析，img/src 与 a/href 的本地文件/锚点检查未发现缺失；正文 58 个图像引用，序言/导言/9 章共有 118 个集中尾注引用。**不等于内容审校**：图像文字、图题、方框、段落、尾注语义归属仍须逐篇人工检查。词数为解析 body 文本后的近似词数（含标题等，不包含图像内文字）。
+2026-12-12 结构盘点：ZIP CRC 正常，OPF manifest 89 项（26 XHTML、61 JPEG、1 CSS、1 NCX），spine 25 项、正文 9 章；NCX 和 nav 主目录与 spine 对照，发现两个未列于主目录的书后图像资源；所有 XHTML 已解析，img/src 与 a/href 的本地文件/锚点检查未发现缺失；正文 58 个图像引用，序言/导言/9 章共有 118 个集中尾注引用。图像文字、图题、方框、段落与尾注归属的独审结果见第 6 节。词数为解析 body 文本后的近似词数（含标题等，不包含图像内文字）。
 
 ## 2. 全量篇章、源映射及状态
 
@@ -89,7 +89,7 @@
 - 图像、实验、文献和索引随篇独立复核，遗留按块登记。
 - 公开传播许可未核验；如私人归档无法读取或 SHA 不一致，阻塞相关翻译，不能依据摘要补写。
 - 书架保持 preparing；没有正式 HTML，不构建或发布阅读正文。
-- 已完成全书可核范围初审。独立审校与剩余问题处理按[全书初审记录](./proofreading/99-final-review.md)执行。
+- [全书独审报告](./proofreading/99-independent-review.md)列明两处未通过的位置及 25 项审校证据。
 
 ## 覆盖核验与收尾
 

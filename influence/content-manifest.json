@@ -37,7 +37,7 @@
       "allXhtmlParsed": true,
       "localXhtmlAnchorAndResourceReferences": "checked; no unresolved targets among img/src and a/href",
       "chapterImageReferences": 58,
-      "fullVisualAndSemanticAudit": "pending"
+      "fullVisualAndSemanticAudit": "independently_reviewed_with_open_items"
     }
   },
   "entries": [
@@ -116,7 +116,9 @@
         "resolvedIds": [],
         "openIds": [],
         "proofreadingSha256": "18eb487c85d4a5ef8bd2947cda34ad06fb05b3ae42765aea8beafdb6802ac945",
-        "decision": "passed"
+        "decision": "passed",
+        "verifiedCommit": "31b47778ec82d7c6834cfd191508d90026094333",
+        "textChanges": 1
       },
       "pendingItems": [
         "公开传播许可待核验。"
@@ -202,7 +204,9 @@
         "resolvedIds": [],
         "openIds": [],
         "proofreadingSha256": "b62de2d76465bf5fe8a06f0b7bf87eccbf7b1df3a249fc7475360f88bcf8edeb",
-        "decision": "passed"
+        "decision": "passed",
+        "verifiedCommit": "54638320dfd914ff7cc134fc95793c6e4ccd1d7f",
+        "textChanges": 1
       },
       "pendingItems": [
         "公开传播许可待核验。"
@@ -286,7 +290,9 @@
         "resolvedIds": [],
         "openIds": [],
         "proofreadingSha256": "bfd6ff2bcea81094ae26e14dc728e913f182c8ea8bc9db0c8d78b98c96e0fd8a",
-        "decision": "passed"
+        "decision": "passed",
+        "verifiedCommit": "0b2a3acec13a9d3e0f07874c40ec86376ab9fc83",
+        "textChanges": 0
       },
       "pendingItems": [
         "公开传播许可待核验。"
@@ -371,9 +377,6 @@
           "resolvedBlocks": []
         }
       },
-      "pendingCrossUnitChecks": [
-        "各章副标题工作译法在对应章审校和正式目录验收时统一，不提前标记正式一致性验收通过。"
-      ],
       "independentReview": {
         "date": "2026-12-12",
         "reviewer": "front_g2",
@@ -388,7 +391,9 @@
         "resolvedIds": [],
         "openIds": [],
         "proofreadingSha256": "b63de7f47439b163cd9b226285de3114ad3ceaf3e8f55e47d90383eb417b2bad",
-        "decision": "passed"
+        "decision": "passed",
+        "verifiedCommit": "ce29a8b4b59de5f6bf55f651ad1a012e46b00888",
+        "textChanges": 1
       },
       "pendingItems": [
         "公开传播许可待核验。"
@@ -460,9 +465,6 @@
         "g1": "complete",
         "publicRelease": "blocked_permission_unverified"
       },
-      "pendingCrossUnitChecks": [
-        "集中尾注按最终核验的章内稿复用，未勾选集中尾注同步完成。"
-      ],
       "independentReview": {
         "date": "2026-12-12",
         "reviewer": "front_g2",
@@ -478,7 +480,9 @@
         "resolvedIds": [],
         "openIds": [],
         "proofreadingSha256": "de8cd70291eaa1bd474f307181384bd8a888f3e0d8f37840377b8263387c3cc8",
-        "decision": "passed"
+        "decision": "passed",
+        "verifiedCommit": "7f3725410aaf431659e4d125b9550608cd9cf404",
+        "textChanges": 3
       },
       "pendingItems": [
         "公开传播许可待核验。"
@@ -550,9 +554,6 @@
         "g1": "complete",
         "publicRelease": "blocked_permission_unverified"
       },
-      "pendingCrossUnitChecks": [
-        "集中尾注按最终核验的章内稿复用，未勾选集中尾注同步完成。"
-      ],
       "independentReview": {
         "date": "2026-12-12",
         "reviewer": "front_g2",
@@ -568,7 +569,9 @@
         "resolvedIds": [],
         "openIds": [],
         "proofreadingSha256": "83ce711e03616a39693f4a8b61ab5a5514ce9777f342d8f0a671269f40f2f9ce",
-        "decision": "passed"
+        "decision": "passed",
+        "verifiedCommit": "992f79156c8acc6b4296be90b9e616e5c901e2bb",
+        "textChanges": 4
       },
       "pendingItems": [
         "公开传播许可待核验。"
@@ -690,10 +693,6 @@
           "resolvedBlocks": []
         }
       },
-      "pendingCrossUnitChecks": [
-        "chapter-1-note-block-08、chapter-1-note-block-15 集中尾注待复用最终核验稿。",
-        "目录与本章工作译名待跨篇统一。"
-      ],
       "independentReview": {
         "date": "2026-12-12",
         "reviewer": "front_g2",
@@ -709,7 +708,9 @@
         "resolvedIds": [],
         "openIds": [],
         "proofreadingSha256": "8e34f9f59ec4a218ce2c835b22574f229d877d19c35c007af2ed005e29e7c2c8",
-        "decision": "passed"
+        "decision": "passed",
+        "verifiedCommit": "a0cfb93af2dac8f92393f7e51f70f42f59a64ef5",
+        "textChanges": 15
       },
       "translationArchive": {
         "status": "verified_private",
@@ -869,10 +870,6 @@
           ]
         }
       },
-      "pendingCrossUnitChecks": [
-        "chapter-2-note-block-08、18、19修订待集中尾注复用最终核验稿。",
-        "全书术语及目录最终一致性待验收。"
-      ],
       "independentReview": {
         "date": "2026-12-12",
         "reviewer": "reciprocity_g2",
@@ -891,7 +888,9 @@
         ],
         "openIds": [],
         "proofreadingSha256": "f5723ebcb4147107fc338d2db0b7e721785004273bca5915b2381d4f66a42a0d",
-        "decision": "passed"
+        "decision": "passed",
+        "verifiedCommit": "d767475837a17dadef4f0664f34e2834519aa961",
+        "textChanges": 18
       },
       "translationArchive": {
         "status": "verified_private",
@@ -966,10 +965,6 @@
       },
       "pendingItems": [
         "公开传播许可待核验。"
-      ],
-      "pendingCrossUnitChecks": [
-        "chapter-3-note-block-08、10、13、19、20修订，待集中尾注复用最终核验稿。",
-        "目录与本章工作译名待跨篇统一。"
       ],
       "initialReview": {
         "date": "2026-12-12",
@@ -1049,7 +1044,9 @@
         "resolvedIds": [],
         "openIds": [],
         "proofreadingSha256": "04e8aac93dc8bdfeae43c9cbc45c0950a36200479d52c4867b1e30551f2e70ee",
-        "decision": "passed"
+        "decision": "passed",
+        "verifiedCommit": "00bb642c00c8d8f835a021a0fb26f50e4e8487e3",
+        "textChanges": 20
       },
       "translationArchive": {
         "status": "verified_private",
@@ -1239,7 +1236,12 @@
           "chapter-4-180"
         ],
         "proofreadingSha256": "2aef5dfc1432963c4ead3d65cb74e5e5cf13f14433d2600a337e0a2d620a6e86",
-        "decision": "reviewed_with_open_items"
+        "decision": "reviewed_with_open_items",
+        "verifiedCommit": "3257fa194ed3e7774927654e7f16509a3ff7c371",
+        "textChanges": 26,
+        "openByLevel": {
+          "P1": 2
+        }
       }
     },
     {
@@ -1388,7 +1390,9 @@
         ],
         "openIds": [],
         "proofreadingSha256": "2dc2cbd8f28dc2bf51815c9c31070af124cfd170b1d9aeaf4856ba3c73736356",
-        "decision": "passed"
+        "decision": "passed",
+        "verifiedCommit": "45e8eb6f36545443610b74e80452b9c043c0ed02",
+        "textChanges": 24
       },
       "translationArchive": {
         "status": "verified_private",
@@ -1525,7 +1529,9 @@
         ],
         "openIds": [],
         "proofreadingSha256": "0ad12a71f1aa688834aff5a384a2dc50a56434d38db0df7291a4faff4c48f2ee",
-        "decision": "passed"
+        "decision": "passed",
+        "verifiedCommit": "8373863d91acccf9b71daf137f255645471df9c3",
+        "textChanges": 17
       },
       "translationArchive": {
         "status": "verified_private",
@@ -1701,7 +1707,9 @@
         ],
         "openIds": [],
         "proofreadingSha256": "92fb2214c72880fa6d833e420d2e727710d5e7b04b45abea8be3a54667814a62",
-        "decision": "passed"
+        "decision": "passed",
+        "verifiedCommit": "67943519439aede773aad713c4b660300a75ba96",
+        "textChanges": 39
       },
       "translationArchive": {
         "status": "verified_private",
@@ -1875,7 +1883,9 @@
         ],
         "openIds": [],
         "proofreadingSha256": "0bb20c3c0bbe7e3ba0431a01eee5669aaa272b17e757347b634f221a82c24a30",
-        "decision": "passed"
+        "decision": "passed",
+        "verifiedCommit": "1848f662f07115b6963eb25b6877e97c365566c0",
+        "textChanges": 49
       },
       "translationArchive": {
         "status": "verified_private",
@@ -1999,7 +2009,9 @@
         "resolvedIds": [],
         "openIds": [],
         "proofreadingSha256": "2e899b9770626a4c0fdcadf4de6ed7632faf9f4a65cc10432469739b7dd500d8",
-        "decision": "passed"
+        "decision": "passed",
+        "verifiedCommit": "0d8217f927afde529fb635812af5187b9ab3538c",
+        "textChanges": 8
       },
       "translationArchive": {
         "status": "verified_private",
@@ -2083,7 +2095,9 @@
         "resolvedIds": [],
         "openIds": [],
         "proofreadingSha256": "7142b2ebe8e59e08994ddc493c254ea891bb5a1147d62c8658b17e3fea7b55a7",
-        "decision": "passed"
+        "decision": "passed",
+        "verifiedCommit": "ca69d6ca6e26bf65371dedbba21058d4574433f4",
+        "textChanges": 0
       },
       "translationArchive": {
         "status": "verified_private",
@@ -2123,8 +2137,9 @@
         "missing": 0,
         "duplicate": 0,
         "unmapped": 0,
-        "retainedOriginalReferences": 898,
-        "headingsTranslated": 1
+        "retainedOriginalReferences": 899,
+        "headingsTranslated": 1,
+        "retainedOriginalParagraphs": 898
       },
       "draftArchive": {
         "status": "uploaded_private_library",
@@ -2169,7 +2184,9 @@
         "resolvedIds": [],
         "openIds": [],
         "proofreadingSha256": "60162f033a0164eaed151008d1b80f16a3b9bf9fd0db73d25a5fcd94fa35643b",
-        "decision": "passed"
+        "decision": "passed",
+        "verifiedCommit": "c84674a578af26cf77bde8f6593cf1dad0daed31",
+        "textChanges": 0
       },
       "translationArchive": {
         "status": "verified_private",
@@ -2262,7 +2279,9 @@
         ],
         "openIds": [],
         "proofreadingSha256": "5f5b6d8f4d5a57fb3ffc06b6cda57e5da2194f46fc1b2d245c92422f357b0ba3",
-        "decision": "passed"
+        "decision": "passed",
+        "verifiedCommit": "8f18637290c5963597681c1e4da892e5382a1a77",
+        "textChanges": 28
       },
       "translationArchive": {
         "status": "verified_private",
@@ -2356,7 +2375,9 @@
         "resolvedIds": [],
         "openIds": [],
         "proofreadingSha256": "45000ac37d552d1b7cf1019a1c29837eb2fbe27c54ce94b193d14685aa09207e",
-        "decision": "passed"
+        "decision": "passed",
+        "verifiedCommit": "f53580881cf0a13c640d80c0e666236cb1e464f5",
+        "textChanges": 37
       },
       "translationArchive": {
         "status": "verified_private",
@@ -2440,7 +2461,9 @@
         "resolvedIds": [],
         "openIds": [],
         "proofreadingSha256": "f8aae4cb1bd21be6a445fc28dba02bd0b7f00f4e27cc82e0c6b98036b832bbdd",
-        "decision": "passed"
+        "decision": "passed",
+        "verifiedCommit": "c1286efbe9fc1c87150d27eea0009bb7db27f0dd",
+        "textChanges": 0
       },
       "translationArchive": {
         "status": "verified_private",
@@ -2526,7 +2549,9 @@
         "resolvedIds": [],
         "openIds": [],
         "proofreadingSha256": "b5ae296bf04098b6cd53329c59325ddff2a8b00988c843780ed98bf1a7146c3c",
-        "decision": "passed"
+        "decision": "passed",
+        "verifiedCommit": "223957ed6fc553d48292ff7ffaa6d84ccbdb7f06",
+        "textChanges": 1
       },
       "translationArchive": {
         "status": "verified_private",
@@ -2610,7 +2635,9 @@
         "resolvedIds": [],
         "openIds": [],
         "proofreadingSha256": "43337d40836c36a4c2cdd4932ec0bc7dc08abf5b2c647b39355c966ca523d076",
-        "decision": "passed"
+        "decision": "passed",
+        "verifiedCommit": "895b835a1d90f01b5b1c43c5b0448c16be9e879c",
+        "textChanges": 0
       },
       "translationArchive": {
         "status": "verified_private",
@@ -2694,7 +2721,9 @@
         "resolvedIds": [],
         "openIds": [],
         "proofreadingSha256": "db790977476110f4689654305de3b46a962e6b8e5b077eeb008468f86330d54c",
-        "decision": "passed"
+        "decision": "passed",
+        "verifiedCommit": "fbc75d825102e9d6d2fba0f9b5eb8e0cb4afa68d",
+        "textChanges": 0
       },
       "translationArchive": {
         "status": "verified_private",
@@ -2778,7 +2807,9 @@
         "resolvedIds": [],
         "openIds": [],
         "proofreadingSha256": "6badb3e72fbba4be4506d518048a031e539960304fb2786d12600ff57a6694c6",
-        "decision": "passed"
+        "decision": "passed",
+        "verifiedCommit": "2061ea9169dee4b330c47f3adfd683dbd259b672",
+        "textChanges": 0
       },
       "translationArchive": {
         "status": "verified_private",
@@ -2862,7 +2893,9 @@
         "resolvedIds": [],
         "openIds": [],
         "proofreadingSha256": "9a142684889ef054945ce687ccd01146e95081a755d32111bffe0dafd8b2f175",
-        "decision": "passed"
+        "decision": "passed",
+        "verifiedCommit": "2c1005d8b47b45bb86e543bdc96f8955f9cb23f9",
+        "textChanges": 0
       },
       "translationArchive": {
         "status": "verified_private",
@@ -2880,7 +2913,7 @@
     "status": "preparing",
     "partialDraftCount": 1,
     "translatorSelfReviewCompletedCount": 24,
-    "currentTask": "independent-review:cross-check",
+    "currentTask": "chapter-4:unabridged-review",
     "accessibleScopeReviewCompletedButG1BlockedCount": 1,
     "translatorSelfReviewCoverageCount": 25,
     "initialReviewCoverageStatus": "complete_with_open_items",
@@ -2898,6 +2931,30 @@
     "independentReviewCoverageCount": 25,
     "independentReviewOpenCount": 1,
     "privateTranslationCount": 24,
-    "pendingMappings": 2
+    "pendingMappings": 2,
+    "independentReviewCoverageStatus": "complete_with_open_items",
+    "independentReviewCheckpoint": {
+      "date": "2026-12-12",
+      "verifiedGitBaseline": "2c1005d8b47b45bb86e543bdc96f8955f9cb23f9",
+      "originalSpineEntries": 25,
+      "reviewedMappings": 5235,
+      "distinctOriginalBlocks": 5059,
+      "completedMappings": 5233,
+      "pendingOriginIds": [
+        "chapter-4-178",
+        "chapter-4-180"
+      ],
+      "bodyChaptersPassed": 8,
+      "initialPendingMappingsClosed": 52,
+      "changedTextMappings": 292,
+      "updatedNotesTextMappings": 28,
+      "reconciledNoteParagraphs": 176,
+      "verifiedNoteLinks": 118,
+      "staleNoteCopies": 0,
+      "originalBibliographyParagraphs": 898,
+      "originalBibliographyReferences": 899,
+      "verifiedIndexBlocks": 2042,
+      "reviewedImageOccurrencesInBody": 58
+    }
   }
 }
