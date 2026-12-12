@@ -103,7 +103,7 @@
       "title": "The Benefit and Manner of Asking the Right Questions",
       "titleZhWorking": "正确提问的益处与方法",
       "estimatedEnglishWords": 6159,
-      "chapterSectionAuditStatus": "15 PDF pages, 76 text/layout blocks translator 3-pass self-reviewed; 20/22 diagrams and 27 photo checked for text, graphic reproduction pending; independent review required.",
+      "chapterSectionAuditStatus": "Actual PDF pages 16–30 and all 76 source/draft blocks reviewed; 7 historical issues rechecked without closure, 13 local defects corrected (15 changed translation blocks, exact count in report); independent reviewer confirmation pending.",
       "translatorSelfReviewStatus": "completed_pending_independent_review",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/chapter-1.json",
@@ -111,9 +111,9 @@
       "sourceBlockCount": 76,
       "selfReviewReportPath": "proofreading/chapter-1.md",
       "sourceSha256": "6305b7f06f1f6faa7cff7d9352dcf773a991d67c4a839b6c33c2b3c3fc11615f",
-      "draftSha256": "9ced9f3f242196afcf5f2ff5f8b7d907ade576de303d0af31d4465fc6695b2b8",
+      "draftSha256": "f24f050a796128e6ef25ee06db5e6d099b5462a10b32ebf1892c431c8ba14ce6",
       "issueLogPath": "issues/chapter-1.md",
-      "openIssueCount": 7
+      "openIssueCount": 20
     },
     {
       "id": "chapter-2",
@@ -470,16 +470,16 @@
   "issueTriage": {
     "path": "issues/triage.json",
     "sourceSnapshot": "b3ffe256020b1dae16462b37f053e14b681a609f",
-    "totalUnclosed": 139,
+    "totalUnclosed": 152,
     "counts": {
-      "recorded_defect": 30,
+      "recorded_defect": 43,
       "translation_risk": 27,
       "source_question": 17,
       "visual_task": 18,
       "acceptance_check": 47
     },
     "statusCounts": {
-      "fixed_pending_review": 30,
+      "fixed_pending_review": 43,
       "needs_verification": 44,
       "layout_pending": 18,
       "pending_check": 47

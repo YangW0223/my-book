@@ -4,12 +4,12 @@
 
 | 性质 | 数量 | 处理状态 |
 |---|---:|---|
-| 有具体修订记录的缺陷（`recorded_defect`） | 30 | `fixed_pending_review` |
+| 有具体修订记录的缺陷（`recorded_defect`） | 43 | `fixed_pending_review` |
 | 待验证的翻译风险（`translation_risk`） | 27 | `needs_verification` |
 | 原书或抽取疑点（`source_question`） | 17 | `needs_verification` |
 | 图表与排版任务（`visual_task`） | 18 | `layout_pending` |
 | 常规验收任务（`acceptance_check`） | 47 | `pending_check` |
-| 合计 | 139 | 未关闭 |
+| 合计 | 152 | 未关闭 |
 
 ## 逐篇分流
 
@@ -52,3 +52,7 @@ FM-IND-01 已在实际PDF与当前草稿中确认修订正确，见[书前信息
 ## 2026-12-12 · 序言新增复核发现
 
 新增6项有原文依据的局部缺陷，均已修订待独立复核；现139个未闭环编号（修订待复核30，翻译风险27，原书疑点17，图表18，常规验收47）。见[序言问题日志](./preface.md)。
+
+## 2026-12-12 · 第1章新增复核发现
+
+历史7项增加本轮复核证据，未关闭；新增13项均已修订待独立确认：C1-IND-01、C1-IND-02、C1-IND-03、C1-IND-04、C1-IND-05、C1-IND-06、C1-IND-07、C1-IND-08、C1-IND-09、C1-IND-10、C1-IND-11、C1-IND-12、C1-IND-13。现152项未闭环（修订待复核43、翻译风险27、原书疑点17、图表18、常规验收47）。见[第1章问题记录](./chapter-1.md)。

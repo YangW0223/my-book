@@ -47,3 +47,30 @@
 - `p18-003`（P2）：标题 `Experts Cannot Rescue Us, Despite What They Say` 未说“信心十足”，修订为“专家无法拯救我们，不管他们自己怎么说”。
 - `p18-004`（P1）：`too little exposure to the sun may cause more disease ... than does exposure to the sun` 对照的是日照不足与日晒，旧译把第二项无依据地限定为“日照过多”；修订为“日照不足可能比日晒本身造成更多疾病”。
 - 修订后草稿SHA-256：`9ced9f3f242196afcf5f2ff5f8b7d907ade576de303d0af31d4465fc6695b2b8`；前述历史医疗例子仍是原书引用，未查证现代医学事实，独立校验与G2未通过。
+
+
+## 2026-12-12 · 第1章全单元原件复核与局部修订
+
+- 固定受审提交 `e91e2f643190f63d377334b856fea0b209b4d4ff`；实际取回PDF，重新计算完整原件SHA-256 `0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544`，共191页。查看物理16–30页渲染与原件提取文本，重点对照20、22页图，27页图注署名，以及28页原注。
+- 原始英文来源SHA-256 `6305b7f06f1f6faa7cff7d9352dcf773a991d67c4a839b6c33c2b3c3fc11615f`、旧草稿SHA-256 `9ced9f3f242196afcf5f2ff5f8b7d907ade576de303d0af31d4465fc6695b2b8` 均与manifest一致。原件每页英数字符规范化后的计数与来源15/15页一致；按PDF默认提取顺序做英数字符SHA对照，13/15页完全一致，未一致页为16、20（规范化计数一致；不能单凭计数证明顺序或内容等同，须结合版面检查）。此检查不覆盖标点、原图或语义。
+- 实际阅读76/76英文及对应中文，包含16个版式块；对照6个学习目标、三维度图、淘金四问图、强弱式批判性思维、四项核心价值、八项对话策略、影评引文和脚注。第1章没有独立章末练习或答案（原文明确说明本章为导论例外）；没有补造材料。
+- 历史7项重新检查，详见[第1章问题记录](../issues/chapter-1.md)。原书否定关系及电影例子保留，未伪造外部事实核验；图像许可、HTML布局和锚点留待后续验收。
+- 本轮新增13项（P1 4项、P2 9项）已依据英文原件局部修订，实际改动15个中文块，其余61块不变。已回查对应英文和相邻块；不重译全章。
+
+| ID／来源块 | 等级 | 原文依据（关键词） | 修订依据 |
+|---|---|---|---|
+| C1-IND-01 · p16-005 | P2 | Anyone trying to persuade us of anything | 原译将所有说服活动缩小为说服采取行动；恢复前提的普遍范围。 |
+| C1-IND-02 · p17-002 | P1 | locate and listen to them | listen 是听取，而非服从；此处与本章强调自主判断的论证直接相关。 |
+| C1-IND-03 · p18-003 | P2 | sound as if they know far more than they do | 无所不知将相对差异夸大为全知；恢复原文比较程度。 |
+| C1-IND-04 · p19-008/p20-002 | P2 | improve what / we think. The critical questions are also useful | 后一页对应的完整思想及下一句前半提前写在上一页；重分配跨页中文，保留原句内容和对应关系。 |
+| C1-IND-05 · p22-004/p22-005 | P2 | evaluate what was being said / reasonableness of what was said | 恢复图中第三问的评价对象和第四问对陈述整体合理性的判断，不能限定为对方的理由。 |
+| C1-IND-06 · p23-004 | P1 | sometimes reinforce our original commitment to them | 增强对原信念的坚持并不等于证明其有根据；移除原译增添的证明性判断。 |
+| C1-IND-07 · p25-004/p26-002 | P2 | some of us have insights that others / do not have | 跨页出现洞见重复、比较结构悬空及无原文依据的可能；恢复从句与主句的衔接。 |
+| C1-IND-08 · p26-003 | P2 | managed reasoning | 统一第1章、序言、术语表的既定译法；保留原文定义。 |
+| C1-IND-09 · p28-003 | P2 | shoot down a hard question | 语境讨论排斥难题，而非通过推理驳倒一个问题；保留作者对拒绝认真讨论的批评。 |
+| C1-IND-10 · p28-005 | P2 | Writing and Speaking as Critical Thinkers | 正文小节标题与原书目录同名译文不一致；统一既有目录译名，不批量改写正文。 |
+| C1-IND-11 · p29-004 | P2 | jarring and noisy movies | jarring 指令人不适的刺耳或不协调，不能替换成正向的刺激。 |
+| C1-IND-12 · p30-002 | P1 | develop both the claims and the arguments against the claim (counterarguments) fully before developing a thesis | 原文分别要求充分阐述主张与反方论证，而非仅形成正反双方论据；区分主张、论证及中心论点。 |
+| C1-IND-13 · p30-002 | P1 | understanding and voicing clearly our own opinions | understanding 与 voicing 共同指向自己的观点；原译把理解对象指向别人的成果，改变作者要求。 |
+
+- 修订后草稿实际SHA-256 `f24f050a796128e6ef25ee06db5e6d099b5462a10b32ebf1892c431c8ba14ce6`，原始英文文件未改；76个ID及顺序不变。无可验证的独立审校者或隔离代理签署，本轮为原件复核、局部修订及待独立复核证据，不是G2正式放行；全部草稿仍保留，G3–G5未执行。
