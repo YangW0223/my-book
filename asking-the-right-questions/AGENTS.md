@@ -27,7 +27,7 @@
 4. 一篇一提交，远端验证前不得把 G5 勾选为完成。没有正式已发布章节前，书架状态保持 `preparing`。
 5. 完整 PDF 只存私人归档；公开仓库里只放许可范围内的内容，不得未经权限核验公开传播整本英文原书。
 
-**当前状态**　17/17 单元文本独审通过，[私人正式阅读版 v1.0.0](./proofreading/private-edition-v1.0.0.md)已交付。公开发布许可待核。第 8 版仍作废。[独审与校样验收](./proofreading/independent-acceptance.md)
+**当前状态**　17/17 单元文本独审通过，[私人正式阅读版 v1.0.0](./proofreading/private-edition-v1.0.0.md)已交付。[线上版发布与验收记录](./proofreading/web-edition-v1.0.0.md)。第 8 版仍作废。[独审与校样验收](./proofreading/independent-acceptance.md)
 
 ## 本书独审阶段任务入口
 

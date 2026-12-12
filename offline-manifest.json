@@ -1,29 +1,29 @@
 {
   "schema": 1,
-  "version": "435017187bb9867d21c0",
+  "version": "74d4fa7285790367b20d",
   "shell": [
     {
       "path": "index.html",
-      "bytes": 1347389,
-      "sha256": "bfac22c2ca1bc3884d9470742600ac53e5025ee12a2ec70ed4c506242a9adce7",
+      "bytes": 1359420,
+      "sha256": "e32bfed6dd07d2f6f0d8610f59067532709c9870273dc474cb977d376f5f5723",
       "type": "html"
     },
     {
       "path": "learn.html",
-      "bytes": 760628,
-      "sha256": "cd8bc10d27816053d13d64999fe91cf85f920d767bca5c62a5bbc917d77d1e65",
+      "bytes": 773069,
+      "sha256": "889cd61f5f6e77bfba9d34cc9910a8bc634e59eb8c3cf3ac909113706deb9f40",
       "type": "html"
     },
     {
       "path": "notes.html",
-      "bytes": 760637,
-      "sha256": "d44e6ff53b320240ce8f3a60c760b0c9f6bc8319955ea9ef01bb699326d2b6e6",
+      "bytes": 773071,
+      "sha256": "6082847f4ac6dfc51a0fb48dbb57debf16167395053092790ae7fc2194358600",
       "type": "html"
     },
     {
       "path": "offline.html",
-      "bytes": 733182,
-      "sha256": "31b90f29d33a798679f97156a8acbbcb03ecdd581edd66ab2220f57bde54b6f0",
+      "bytes": 733742,
+      "sha256": "2342a6f988e9f7bfe8868a7c7cb4445e83ab52130173b8fbf956f3d86540fa69",
       "type": "html"
     },
     {
@@ -596,6 +596,262 @@
           "path": "atomic-habits/subject-index.html",
           "bytes": 156554,
           "sha256": "0547967d08e48714a595a274dcb0924d838e5e6eebf21f0903dd1af2c546fa87",
+          "type": "html"
+        },
+        {
+          "path": "shared/offline/offline-client.js",
+          "bytes": 18377,
+          "sha256": "b5b224d8ea90d54f85b3149ec048f30e7515a38fc66196dfe8a0069c3ad29b53",
+          "type": "script"
+        },
+        {
+          "path": "shared/reader/reader-navigation.css",
+          "bytes": 105897,
+          "sha256": "ce3e9a381e22f6984738b3ce1783b763a6839f4b0e21a222253b66410e764b1a",
+          "type": "css"
+        },
+        {
+          "path": "shared/reader/reader-navigation.js",
+          "bytes": 65500,
+          "sha256": "97817cf08461484a841fefc846f9d873078875e40a205255834dcb954060fe36",
+          "type": "script"
+        },
+        {
+          "path": "shared/reader/reader-notes.css",
+          "bytes": 9017,
+          "sha256": "b4f520ee5c54186f75561c3cb0ead6fecd3a353db039b9d29d8bd562cade12db",
+          "type": "css"
+        },
+        {
+          "path": "shared/reader/reader-notes.js",
+          "bytes": 28944,
+          "sha256": "86c0a0b887eab8a73b8a46da1f467cf7969831f9be877f4b79df521a66de654d",
+          "type": "script"
+        },
+        {
+          "path": "shared/reader/reader-practice.css",
+          "bytes": 7520,
+          "sha256": "b69857c1f6307ee37b148cad868fac217269c5764ec34640c486065b0b520581",
+          "type": "css"
+        },
+        {
+          "path": "shared/reader/reader-practice.js",
+          "bytes": 25914,
+          "sha256": "c3a9469f180111d2bab59031395ae1ed84fe3e011c1f370c95d50eb633c4532c",
+          "type": "script"
+        },
+        {
+          "path": "shared/reader/reader-review.css",
+          "bytes": 9973,
+          "sha256": "2a793780d17f3c4abd3700da4832009f799aa948f6c1638ec3d22fba31a8eac2",
+          "type": "css"
+        },
+        {
+          "path": "shared/reader/reader-review.js",
+          "bytes": 30778,
+          "sha256": "dbc8eddd319b46ad5384ad48a26ce0260372a3cb1ab837f6c055c86093b095ff",
+          "type": "script"
+        },
+        {
+          "path": "shared/reader/reader-search.css",
+          "bytes": 4439,
+          "sha256": "72b096256082e882758423c085657aee191622846dea2885c6c5227e817fa4b1",
+          "type": "css"
+        },
+        {
+          "path": "shared/reader/reader-search.js",
+          "bytes": 18531,
+          "sha256": "44de17ab4b80f4b41f0d41506348dea8620ccbaf51c173f8b2c7103d9c11fa93",
+          "type": "script"
+        },
+        {
+          "path": "shared/reader/reader-store.js",
+          "bytes": 28842,
+          "sha256": "ecbf9470979a002012d55fe0297f4eb929e3b93679f2d2a4655e80a2c9ffdf88",
+          "type": "script"
+        },
+        {
+          "path": "shared/reader/reader-study-store.js",
+          "bytes": 21520,
+          "sha256": "ea75693ed61bb97ae01073b9106a6dc18377839d06b7b36ecbb0f6f6dd8042b0",
+          "type": "script"
+        },
+        {
+          "path": "shared/reader/reader-theme.js",
+          "bytes": 783,
+          "sha256": "f7652e7cb5fab1c7f0e079a461d30310b63b0dfbb957ab64a9385946319467b2",
+          "type": "script"
+        },
+        {
+          "path": "shared/ui/site.css",
+          "bytes": 9585,
+          "sha256": "1090b5fb2ac39a0d40a1e5fa343afee72bdfe63fac84a36cffe258c958eba0a9",
+          "type": "css"
+        },
+        {
+          "path": "shared/ui/site.js",
+          "bytes": 721,
+          "sha256": "f643d90f4e59365d5d10a6679ad9d56f72692b0dd10923f85a333fea76a15ab6",
+          "type": "script"
+        }
+      ]
+    },
+    {
+      "id": "asking-the-right-questions",
+      "title": "学会提问（第 12 版）",
+      "directory": "asking-the-right-questions",
+      "version": "0adaa05b34d86e99a690",
+      "pageCount": 24,
+      "bytes": 6272385,
+      "files": [
+        {
+          "path": "asking-the-right-questions/assets/reading.css",
+          "bytes": 1734,
+          "sha256": "071619cf95e19149d989d2582bb938dd579422bba5ac656634b70fc9a8b910a8",
+          "type": "css"
+        },
+        {
+          "path": "asking-the-right-questions/back-index.html",
+          "bytes": 102707,
+          "sha256": "3a39f5c53fc30665fc5920f34af92c70b0463c920524629cf779809e00318d07",
+          "type": "html"
+        },
+        {
+          "path": "asking-the-right-questions/bookmarks.html",
+          "bytes": 77252,
+          "sha256": "6e105add4f3e12c4c966b620fc2a0a883982e56ecec342b4d8da330dc90aac1a",
+          "type": "html"
+        },
+        {
+          "path": "asking-the-right-questions/chapter-1.html",
+          "bytes": 863546,
+          "sha256": "f6fd760f0ea9d122d1cdab0a11d6110ddd1a257ffa9f5394b953a3d671bd52ac",
+          "type": "html"
+        },
+        {
+          "path": "asking-the-right-questions/chapter-10.html",
+          "bytes": 224275,
+          "sha256": "e1254107d797df866872ea7a960f5da4146096b79236d3b585a0aa5e25eff912",
+          "type": "html"
+        },
+        {
+          "path": "asking-the-right-questions/chapter-11.html",
+          "bytes": 150969,
+          "sha256": "6b019d810a5d89c71b16d2de0f6313de805bfa339ca24dc23b0b148e70e65c91",
+          "type": "html"
+        },
+        {
+          "path": "asking-the-right-questions/chapter-12.html",
+          "bytes": 84925,
+          "sha256": "03ce95e4daabb2d015f8915fc396e8109263c57571a7d73373350e24b50eb06b",
+          "type": "html"
+        },
+        {
+          "path": "asking-the-right-questions/chapter-13.html",
+          "bytes": 392338,
+          "sha256": "8c49acef5a049f065f9936402f5b07d60bff7f28cda5c9f86d51fb3eb0d5f547",
+          "type": "html"
+        },
+        {
+          "path": "asking-the-right-questions/chapter-2.html",
+          "bytes": 88636,
+          "sha256": "8ad47a4ebc1572d0f9f2ecc0963e19e6c5e7f484f5432dd89e59eb64a5b7cef0",
+          "type": "html"
+        },
+        {
+          "path": "asking-the-right-questions/chapter-3.html",
+          "bytes": 309971,
+          "sha256": "1d00fe9617515f6d0a19ed59fe38d77fd2659ec2c3e313cad724a6eeeadd89fb",
+          "type": "html"
+        },
+        {
+          "path": "asking-the-right-questions/chapter-4.html",
+          "bytes": 196991,
+          "sha256": "6858521038dcc97727c12f0b71a1e68288d43c5d2ac0230a14d7a5443bcc79d9",
+          "type": "html"
+        },
+        {
+          "path": "asking-the-right-questions/chapter-5.html",
+          "bytes": 315124,
+          "sha256": "491c66c588325509baffe090ac6b27e468df774d5b67635b0b2c13afaa3c0d9e",
+          "type": "html"
+        },
+        {
+          "path": "asking-the-right-questions/chapter-6.html",
+          "bytes": 219924,
+          "sha256": "7a0664be8afdeca9e51148d7a9ae00a11f4a013ba1a9c5b6707c845fbb312feb",
+          "type": "html"
+        },
+        {
+          "path": "asking-the-right-questions/chapter-7.html",
+          "bytes": 138256,
+          "sha256": "b5e6fceb8a74dd426c6955d66edcbae8653d444062ef08e9a963077e3e6f6da6",
+          "type": "html"
+        },
+        {
+          "path": "asking-the-right-questions/chapter-8.html",
+          "bytes": 250497,
+          "sha256": "9102eb05f34610383c94c44342e57c6ee991a6307e9dc820ab0e1f5e19bdbb87",
+          "type": "html"
+        },
+        {
+          "path": "asking-the-right-questions/chapter-9.html",
+          "bytes": 422012,
+          "sha256": "d8cd24bafabf6d5ec2ceca536b94c08012c6d396588b056156acef8b62444222",
+          "type": "html"
+        },
+        {
+          "path": "asking-the-right-questions/front-matter.html",
+          "bytes": 878597,
+          "sha256": "fe5b2bf0e0ec1db5e1ee80b4a7fdbe4fc4662bba86a75d9b477d241c9cfe165b",
+          "type": "html"
+        },
+        {
+          "path": "asking-the-right-questions/index.html",
+          "bytes": 80288,
+          "sha256": "18defa083bde61d5869e6d9a45fe713db0d0ed1e8d08d71ebc1c7bfde1bb7b8a",
+          "type": "html"
+        },
+        {
+          "path": "asking-the-right-questions/notes.html",
+          "bytes": 75007,
+          "sha256": "90ddc8e380714539446d3015c34524df29c00654ab12c27728b88027f0f80288",
+          "type": "html"
+        },
+        {
+          "path": "asking-the-right-questions/practice.html",
+          "bytes": 75037,
+          "sha256": "d06acede6f17cce01d6d7794acb3c63afa204de79310bfb5b94d25fbae4e9c76",
+          "type": "html"
+        },
+        {
+          "path": "asking-the-right-questions/preface.html",
+          "bytes": 79598,
+          "sha256": "0a817a808717b1287093457bb3621076f83ec0e1469744b84ccaa6e6b32e1889",
+          "type": "html"
+        },
+        {
+          "path": "asking-the-right-questions/reading-data.html",
+          "bytes": 77978,
+          "sha256": "68154b4684e936d8e70a227705ce7aab1007ba1ae9416ca96e20365bfa8a7e47",
+          "type": "html"
+        },
+        {
+          "path": "asking-the-right-questions/review.html",
+          "bytes": 75046,
+          "sha256": "1f692ad6786f142c20a8b23ffab5fb43ffae1eda9b696e9a8fbbfc30715c99a7",
+          "type": "html"
+        },
+        {
+          "path": "asking-the-right-questions/search.html",
+          "bytes": 620154,
+          "sha256": "bf201aeb6bbf4233aa8df4e7c67a15850109c1088bebfaddb14e664c6d2a9b89",
+          "type": "html"
+        },
+        {
+          "path": "asking-the-right-questions/table-of-contents.html",
+          "bytes": 85182,
+          "sha256": "0ea2a8f0d30deebdcbe5af2651247eaacc2bcaf8f6110d2e449463ec334ffaaa",
           "type": "html"
         },
         {

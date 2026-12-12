@@ -27,7 +27,7 @@
     {
       "id": "front-matter",
       "kind": "front_matter",
-      "status": "draft",
+      "status": "ready_for_publication",
       "pdfPages": [
         1,
         5
@@ -35,7 +35,7 @@
       "title": "Cover, Title Page and Copyright Page",
       "titleZhWorking": "封面、扉页与版权页",
       "estimatedEnglishWords": 397,
-      "chapterSectionAuditStatus": "Independent text comparison and post-edit verification complete. See proofreading/front-matter.md. Draft retained, no publication or promotion.",
+      "chapterSectionAuditStatus": "独审通过，签署稿已晋级，正式页面通过构建验收。",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "text_approved",
       "sourcePath": "sources/front-matter.json",
@@ -47,12 +47,15 @@
       "openIssueCount": 0,
       "reviewer": "front",
       "reviewBaseline": "b2814c5fa5febf8a16a8b9ac1da61683252b1755",
-      "independentReviewCommit": "d317666362a9172dec6ca333d03e0b87d9a2e7da"
+      "independentReviewCommit": "d317666362a9172dec6ca333d03e0b87d9a2e7da",
+      "translationPath": "translations/front-matter.json",
+      "translationSha256": "9f77544b2cc3268a5bfad31c21d8625d66332b693b1953a230b9434b02634230",
+      "readerPath": "front-matter.html"
     },
     {
       "id": "table-of-contents",
       "kind": "table_of_contents",
-      "status": "draft",
+      "status": "ready_for_publication",
       "pdfPages": [
         6,
         10
@@ -60,7 +63,7 @@
       "title": "Contents",
       "titleZhWorking": "原书目录",
       "estimatedEnglishWords": 675,
-      "chapterSectionAuditStatus": "Independent text comparison and post-edit verification complete. See proofreading/table-of-contents.md. Draft retained, no publication or promotion.",
+      "chapterSectionAuditStatus": "独审通过，签署稿已晋级，正式页面通过构建验收。",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "text_approved",
       "sourcePath": "sources/table-of-contents.json",
@@ -73,12 +76,15 @@
       "issueLogPath": "issues/table-of-contents.md",
       "reviewer": "front",
       "reviewBaseline": "b2814c5fa5febf8a16a8b9ac1da61683252b1755",
-      "independentReviewCommit": "1beb3bbe6103c691ea296a1c78e251fed6264a86"
+      "independentReviewCommit": "1beb3bbe6103c691ea296a1c78e251fed6264a86",
+      "translationPath": "translations/table-of-contents.json",
+      "translationSha256": "dd1155a353fbe5ba533ef67a3374fc7e50ba1a8d8ebde4dbdea0678b090e3b93",
+      "readerPath": "table-of-contents.html"
     },
     {
       "id": "preface",
       "kind": "preface",
-      "status": "draft",
+      "status": "ready_for_publication",
       "pdfPages": [
         12,
         15
@@ -86,7 +92,7 @@
       "title": "Preface",
       "titleZhWorking": "序言",
       "estimatedEnglishWords": 1635,
-      "chapterSectionAuditStatus": "Independent text comparison and post-edit verification complete. See proofreading/preface.md. Draft retained, no publication or promotion.",
+      "chapterSectionAuditStatus": "独审通过，签署稿已晋级，正式页面通过构建验收。",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "text_approved",
       "sourcePath": "sources/preface.json",
@@ -99,12 +105,15 @@
       "openIssueCount": 0,
       "reviewer": "front",
       "reviewBaseline": "b2814c5fa5febf8a16a8b9ac1da61683252b1755",
-      "independentReviewCommit": "e3eaf2aed1b49bd002c6ddee962fd4de9885a2c5"
+      "independentReviewCommit": "e3eaf2aed1b49bd002c6ddee962fd4de9885a2c5",
+      "translationPath": "translations/preface.json",
+      "translationSha256": "a8bb5bea4356c8cc41a2b68920ed73591e3f642cf8a9053ebe32883c2c3dff76",
+      "readerPath": "preface.html"
     },
     {
       "id": "chapter-1",
       "kind": "chapter",
-      "status": "draft",
+      "status": "ready_for_publication",
       "pdfPages": [
         16,
         30
@@ -112,7 +121,7 @@
       "title": "The Benefit and Manner of Asking the Right Questions",
       "titleZhWorking": "正确提问的益处与方法",
       "estimatedEnglishWords": 6159,
-      "chapterSectionAuditStatus": "Independent text comparison and post-edit verification complete. See proofreading/chapter-1.md. Draft retained, no publication or promotion.",
+      "chapterSectionAuditStatus": "独审通过，签署稿已晋级，正式页面通过构建验收。",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "text_approved",
       "sourcePath": "sources/chapter-1.json",
@@ -125,12 +134,15 @@
       "openIssueCount": 3,
       "reviewer": "front",
       "reviewBaseline": "b2814c5fa5febf8a16a8b9ac1da61683252b1755",
-      "independentReviewCommit": "4eb806ae4f0745d26422001c2474dd454a29c0c8"
+      "independentReviewCommit": "4eb806ae4f0745d26422001c2474dd454a29c0c8",
+      "translationPath": "translations/chapter-1.json",
+      "translationSha256": "5db37733110402e0372cd60e78dc715fab9c8cae80e45a7e52be96621db35981",
+      "readerPath": "chapter-1.html"
     },
     {
       "id": "chapter-2",
       "kind": "chapter",
-      "status": "draft",
+      "status": "ready_for_publication",
       "pdfPages": [
         31,
         39
@@ -138,7 +150,7 @@
       "title": "What Are the Issue and the Conclusion?",
       "titleZhWorking": "争议问题与结论是什么？",
       "estimatedEnglishWords": 3411,
-      "chapterSectionAuditStatus": "Independent text comparison and post-edit verification complete. See proofreading/chapter-2.md. Draft retained, no publication or promotion.",
+      "chapterSectionAuditStatus": "独审通过，签署稿已晋级，正式页面通过构建验收。",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "text_approved",
       "sourcePath": "sources/chapter-2.json",
@@ -151,12 +163,15 @@
       "openIssueCount": 0,
       "reviewer": "logic",
       "reviewBaseline": "b2814c5fa5febf8a16a8b9ac1da61683252b1755",
-      "independentReviewCommit": "4ab5c4733a03f07a11e6577604ea012b3906fa09"
+      "independentReviewCommit": "4ab5c4733a03f07a11e6577604ea012b3906fa09",
+      "translationPath": "translations/chapter-2.json",
+      "translationSha256": "2a131ccc5f43efbc78a9a557f6de6917b7009a3000daab87340d6329845fb0bc",
+      "readerPath": "chapter-2.html"
     },
     {
       "id": "chapter-3",
       "kind": "chapter",
-      "status": "draft",
+      "status": "ready_for_publication",
       "pdfPages": [
         40,
         51
@@ -164,7 +179,7 @@
       "title": "What Are the Reasons?",
       "titleZhWorking": "理由是什么？",
       "estimatedEnglishWords": 4281,
-      "chapterSectionAuditStatus": "Independent text comparison and post-edit verification complete. See proofreading/chapter-3.md. Draft retained, no publication or promotion.",
+      "chapterSectionAuditStatus": "独审通过，签署稿已晋级，正式页面通过构建验收。",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "text_approved",
       "sourcePath": "sources/chapter-3.json",
@@ -177,12 +192,15 @@
       "openIssueCount": 2,
       "reviewer": "logic",
       "reviewBaseline": "b2814c5fa5febf8a16a8b9ac1da61683252b1755",
-      "independentReviewCommit": "dad686d08b23a851704b7597f6a1e14f7adee02c"
+      "independentReviewCommit": "dad686d08b23a851704b7597f6a1e14f7adee02c",
+      "translationPath": "translations/chapter-3.json",
+      "translationSha256": "e81d1c4b05689ab18ec15be448d442ff9483d746ca696d3e62007a0ff8ed6d35",
+      "readerPath": "chapter-3.html"
     },
     {
       "id": "chapter-4",
       "kind": "chapter",
-      "status": "draft",
+      "status": "ready_for_publication",
       "pdfPages": [
         52,
         66
@@ -190,7 +208,7 @@
       "title": "What Words or Phrases Are Ambiguous?",
       "titleZhWorking": "哪些词语或短语存在歧义？",
       "estimatedEnglishWords": 6157,
-      "chapterSectionAuditStatus": "Independent text comparison and post-edit verification complete. See proofreading/chapter-4.md. Draft retained, no publication or promotion.",
+      "chapterSectionAuditStatus": "独审通过，签署稿已晋级，正式页面通过构建验收。",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "text_approved",
       "sourcePath": "sources/chapter-4.json",
@@ -203,12 +221,15 @@
       "openIssueCount": 1,
       "reviewer": "logic",
       "reviewBaseline": "b2814c5fa5febf8a16a8b9ac1da61683252b1755",
-      "independentReviewCommit": "8f495b3b1fee3a5083c95b5bf286a3a2a0842ea9"
+      "independentReviewCommit": "8f495b3b1fee3a5083c95b5bf286a3a2a0842ea9",
+      "translationPath": "translations/chapter-4.json",
+      "translationSha256": "d8aed75374155b5b70042e2b3bf44941668e7d2c1db654406804e8e214806b1c",
+      "readerPath": "chapter-4.html"
     },
     {
       "id": "chapter-5",
       "kind": "chapter",
-      "status": "draft",
+      "status": "ready_for_publication",
       "pdfPages": [
         67,
         85
@@ -216,7 +237,7 @@
       "title": "What Are the Value and Descriptive Assumptions?",
       "titleZhWorking": "有哪些价值观假设与描述性假设？",
       "estimatedEnglishWords": 7563,
-      "chapterSectionAuditStatus": "Independent text comparison and post-edit verification complete. See proofreading/chapter-5.md. Draft retained, no publication or promotion.",
+      "chapterSectionAuditStatus": "独审通过，签署稿已晋级，正式页面通过构建验收。",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "text_approved",
       "sourcePath": "sources/chapter-5.json",
@@ -229,12 +250,15 @@
       "openIssueCount": 3,
       "reviewer": "assumptions",
       "reviewBaseline": "b2814c5fa5febf8a16a8b9ac1da61683252b1755",
-      "independentReviewCommit": "d50f071ed1aaaaaba0cdc23dd51c4a78b56c179e"
+      "independentReviewCommit": "d50f071ed1aaaaaba0cdc23dd51c4a78b56c179e",
+      "translationPath": "translations/chapter-5.json",
+      "translationSha256": "13fe4a973afbec327f00636cbcdff3fb52a6f48e366fde8b85304460c8de1ec0",
+      "readerPath": "chapter-5.html"
     },
     {
       "id": "chapter-6",
       "kind": "chapter",
-      "status": "draft",
+      "status": "ready_for_publication",
       "pdfPages": [
         86,
         102
@@ -242,7 +266,7 @@
       "title": "Are There Any Fallacies in the Reasoning?",
       "titleZhWorking": "推理中是否存在谬误？",
       "estimatedEnglishWords": 6204,
-      "chapterSectionAuditStatus": "Independent text comparison and post-edit verification complete. See proofreading/chapter-6.md. Draft retained, no publication or promotion.",
+      "chapterSectionAuditStatus": "独审通过，签署稿已晋级，正式页面通过构建验收。",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "text_approved",
       "sourcePath": "sources/chapter-6.json",
@@ -255,12 +279,15 @@
       "openIssueCount": 1,
       "reviewer": "assumptions",
       "reviewBaseline": "b2814c5fa5febf8a16a8b9ac1da61683252b1755",
-      "independentReviewCommit": "88a23dab50220d4bfdac487d60bd7860771eff9b"
+      "independentReviewCommit": "88a23dab50220d4bfdac487d60bd7860771eff9b",
+      "translationPath": "translations/chapter-6.json",
+      "translationSha256": "304becf95aa363133770467344e037d65c816dd1be9c4c8514519a8edb8c944b",
+      "readerPath": "chapter-6.html"
     },
     {
       "id": "chapter-7",
       "kind": "chapter",
-      "status": "draft",
+      "status": "ready_for_publication",
       "pdfPages": [
         103,
         114
@@ -268,7 +295,7 @@
       "title": "The Worth of Personal Experience, Case Examples, Testimonials, and Statements of Authority as Evidence",
       "titleZhWorking": "个人经历、个案、证言与权威陈述作为证据的价值",
       "estimatedEnglishWords": 4618,
-      "chapterSectionAuditStatus": "Independent text comparison and post-edit verification complete. See proofreading/chapter-7.md. Draft retained, no publication or promotion.",
+      "chapterSectionAuditStatus": "独审通过，签署稿已晋级，正式页面通过构建验收。",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "text_approved",
       "sourcePath": "sources/chapter-7.json",
@@ -281,12 +308,15 @@
       "openIssueCount": 1,
       "reviewer": "evidence",
       "reviewBaseline": "b2814c5fa5febf8a16a8b9ac1da61683252b1755",
-      "independentReviewCommit": "7eac2715afec1cbdf21e50a4de97e8715f1da8b8"
+      "independentReviewCommit": "7eac2715afec1cbdf21e50a4de97e8715f1da8b8",
+      "translationPath": "translations/chapter-7.json",
+      "translationSha256": "25dab81c452b9fadf59c15fa29ac9dfb2b766578c480fef945b8f38881b9317b",
+      "readerPath": "chapter-7.html"
     },
     {
       "id": "chapter-8",
       "kind": "chapter",
-      "status": "draft",
+      "status": "ready_for_publication",
       "pdfPages": [
         115,
         133
@@ -294,7 +324,7 @@
       "title": "How Good Is the Evidence: Personal Observation and Research Studies?",
       "titleZhWorking": "证据质量如何：个人观察与研究？",
       "estimatedEnglishWords": 8028,
-      "chapterSectionAuditStatus": "Independent text comparison and post-edit verification complete. See proofreading/chapter-8.md. Draft retained, no publication or promotion.",
+      "chapterSectionAuditStatus": "独审通过，签署稿已晋级，正式页面通过构建验收。",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "text_approved",
       "sourcePath": "sources/chapter-8.json",
@@ -307,12 +337,15 @@
       "selfReviewReportPath": "proofreading/chapter-8.md",
       "reviewer": "evidence",
       "reviewBaseline": "b2814c5fa5febf8a16a8b9ac1da61683252b1755",
-      "independentReviewCommit": "e712cfa3a25eb7b159774bed4e7ad4feefd36237"
+      "independentReviewCommit": "e712cfa3a25eb7b159774bed4e7ad4feefd36237",
+      "translationPath": "translations/chapter-8.json",
+      "translationSha256": "13419821c810b0396c76e2c99956fde89081f50e24017ecc5d74c7a1ba50bd5f",
+      "readerPath": "chapter-8.html"
     },
     {
       "id": "chapter-9",
       "kind": "chapter",
-      "status": "draft",
+      "status": "ready_for_publication",
       "pdfPages": [
         134,
         147
@@ -320,7 +353,7 @@
       "title": "Are There Rival Causes?",
       "titleZhWorking": "是否存在其他可能的原因？",
       "estimatedEnglishWords": 4941,
-      "chapterSectionAuditStatus": "Independent text comparison and post-edit verification complete. See proofreading/chapter-9.md. Draft retained, no publication or promotion.",
+      "chapterSectionAuditStatus": "独审通过，签署稿已晋级，正式页面通过构建验收。",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "text_approved",
       "sourcePath": "sources/chapter-9.json",
@@ -333,12 +366,15 @@
       "draftSha256": "dbd980c313196b0a9635228315647c7cce240ad4b8ccabc76735b8923e156c32",
       "reviewer": "statistics",
       "reviewBaseline": "b2814c5fa5febf8a16a8b9ac1da61683252b1755",
-      "independentReviewCommit": "f66e8d5c9dd1bc1b3147e69624aef526752365f5"
+      "independentReviewCommit": "f66e8d5c9dd1bc1b3147e69624aef526752365f5",
+      "translationPath": "translations/chapter-9.json",
+      "translationSha256": "dbd980c313196b0a9635228315647c7cce240ad4b8ccabc76735b8923e156c32",
+      "readerPath": "chapter-9.html"
     },
     {
       "id": "chapter-10",
       "kind": "chapter",
-      "status": "draft",
+      "status": "ready_for_publication",
       "pdfPages": [
         148,
         157
@@ -346,7 +382,7 @@
       "title": "Are Any Statistics Deceptive?",
       "titleZhWorking": "统计数据是否具有误导性？",
       "estimatedEnglishWords": 3782,
-      "chapterSectionAuditStatus": "Independent text comparison and post-edit verification complete. See proofreading/chapter-10.md. Draft retained, no publication or promotion.",
+      "chapterSectionAuditStatus": "独审通过，签署稿已晋级，正式页面通过构建验收。",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "text_approved",
       "sourcePath": "sources/chapter-10.json",
@@ -359,12 +395,15 @@
       "selfReviewReportPath": "proofreading/chapter-10.md",
       "reviewer": "statistics",
       "reviewBaseline": "b2814c5fa5febf8a16a8b9ac1da61683252b1755",
-      "independentReviewCommit": "c6d037422c8689e7a32e6c8825e0c52f5a1a2b9a"
+      "independentReviewCommit": "c6d037422c8689e7a32e6c8825e0c52f5a1a2b9a",
+      "translationPath": "translations/chapter-10.json",
+      "translationSha256": "85d048a92a1220c145f3589666c8e44ddd7a4ca4280c6f22dc003a6f8a304b44",
+      "readerPath": "chapter-10.html"
     },
     {
       "id": "chapter-11",
       "kind": "chapter",
-      "status": "draft",
+      "status": "ready_for_publication",
       "pdfPages": [
         158,
         169
@@ -372,7 +411,7 @@
       "title": "What Significant Information Is Omitted?",
       "titleZhWorking": "遗漏了哪些重要信息？",
       "estimatedEnglishWords": 4948,
-      "chapterSectionAuditStatus": "Independent text comparison and post-edit verification complete. See proofreading/chapter-11.md. Draft retained, no publication or promotion.",
+      "chapterSectionAuditStatus": "独审通过，签署稿已晋级，正式页面通过构建验收。",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "text_approved",
       "sourcePath": "sources/chapter-11.json",
@@ -385,12 +424,15 @@
       "selfReviewReportPath": "proofreading/chapter-11.md",
       "reviewer": "statistics",
       "reviewBaseline": "b2814c5fa5febf8a16a8b9ac1da61683252b1755",
-      "independentReviewCommit": "d4724b12d7c9c8defa8a600f6c6e70405865a1c9"
+      "independentReviewCommit": "d4724b12d7c9c8defa8a600f6c6e70405865a1c9",
+      "translationPath": "translations/chapter-11.json",
+      "translationSha256": "0f16df7a57c9effabc8c01b96f3b6cea3e442b5213a33bb1da6a93d67c27d506",
+      "readerPath": "chapter-11.html"
     },
     {
       "id": "chapter-12",
       "kind": "chapter",
-      "status": "draft",
+      "status": "ready_for_publication",
       "pdfPages": [
         170,
         177
@@ -398,7 +440,7 @@
       "title": "What Reasonable Conclusions Are Possible?",
       "titleZhWorking": "可以得出哪些合理结论？",
       "estimatedEnglishWords": 2689,
-      "chapterSectionAuditStatus": "Independent text comparison and post-edit verification complete. See proofreading/chapter-12.md. Draft retained, no publication or promotion.",
+      "chapterSectionAuditStatus": "独审通过，签署稿已晋级，正式页面通过构建验收。",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "text_approved",
       "sourcePath": "sources/chapter-12.json",
@@ -411,12 +453,15 @@
       "selfReviewReportPath": "proofreading/chapter-12.md",
       "reviewer": "conclusions",
       "reviewBaseline": "b2814c5fa5febf8a16a8b9ac1da61683252b1755",
-      "independentReviewCommit": "099bd66a7a684f6c090c3a9a18606a25bab138d0"
+      "independentReviewCommit": "099bd66a7a684f6c090c3a9a18606a25bab138d0",
+      "translationPath": "translations/chapter-12.json",
+      "translationSha256": "707de23f19fee41d6a36f01b04b65bb562304e33c53678e645022eb76a6f5ea8",
+      "readerPath": "chapter-12.html"
     },
     {
       "id": "chapter-13",
       "kind": "chapter",
-      "status": "draft",
+      "status": "ready_for_publication",
       "pdfPages": [
         178,
         187
@@ -424,7 +469,7 @@
       "title": "Speed Bumps Interfering with Your Critical Thinking",
       "titleZhWorking": "妨碍批判性思维的障碍",
       "estimatedEnglishWords": 3952,
-      "chapterSectionAuditStatus": "Independent text comparison and post-edit verification complete. See proofreading/chapter-13.md. Draft retained, no publication or promotion.",
+      "chapterSectionAuditStatus": "独审通过，签署稿已晋级，正式页面通过构建验收。",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "text_approved",
       "sourcePath": "sources/chapter-13.json",
@@ -437,12 +482,15 @@
       "selfReviewReportPath": "proofreading/chapter-13.md",
       "reviewer": "conclusions",
       "reviewBaseline": "b2814c5fa5febf8a16a8b9ac1da61683252b1755",
-      "independentReviewCommit": "dcce93fb6ea0013fa3aabac5316434e7352229be"
+      "independentReviewCommit": "dcce93fb6ea0013fa3aabac5316434e7352229be",
+      "translationPath": "translations/chapter-13.json",
+      "translationSha256": "99354d8d0b15f662aa1163e7d5297628ed90a6a9c7e2077efd82e46c84ed97ef",
+      "readerPath": "chapter-13.html"
     },
     {
       "id": "index",
       "kind": "index",
-      "status": "draft",
+      "status": "ready_for_publication",
       "pdfPages": [
         188,
         191
@@ -450,7 +498,7 @@
       "title": "Index",
       "titleZhWorking": "索引",
       "estimatedEnglishWords": 764,
-      "chapterSectionAuditStatus": "Independent text comparison and post-edit verification complete. See proofreading/index.md. Draft retained, no publication or promotion.",
+      "chapterSectionAuditStatus": "独审通过，签署稿已晋级，正式页面通过构建验收。",
       "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "text_approved",
       "sourcePath": "sources/index.json",
@@ -463,7 +511,10 @@
       "selfReviewReportPath": "proofreading/index.md",
       "reviewer": "conclusions",
       "reviewBaseline": "b2814c5fa5febf8a16a8b9ac1da61683252b1755",
-      "independentReviewCommit": "68f14d9ccc7aa2827502602119f127f2d84916e1"
+      "independentReviewCommit": "68f14d9ccc7aa2827502602119f127f2d84916e1",
+      "translationPath": "translations/index.json",
+      "translationSha256": "7759464c8b76fe5fcc3261620bc50ded40231ab772905ac25562b3dcdd7f3cd3",
+      "readerPath": "back-index.html"
     }
   ],
   "ignoredPages": [
@@ -550,6 +601,15 @@
     "reviewedUnitCount": 17,
     "verifiedFormalChecks": 23,
     "report": "proofreading/private-edition-v1.0.0.md",
-    "publicReleaseState": "permission_unverified"
+    "publicReleaseState": "see_web_edition"
+  },
+  "webEdition": {
+    "version": "1.0.0",
+    "readerUrl": "https://yangw0223.github.io/my-book/asking-the-right-questions/",
+    "sourceReviewedCommit": "4d188bee35f4fc31c5541aba1f192557520e17b5",
+    "releaseConfirmation": "user_confirmed_for_web_edition",
+    "state": "ready_for_deployment",
+    "unitCount": 17,
+    "report": "proofreading/web-edition-v1.0.0.md"
   }
 }

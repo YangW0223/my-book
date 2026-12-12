@@ -1,6 +1,6 @@
 # 第12版｜逐篇独立审校执行清单
 
-17/17 单元文本独审通过，[私人正式阅读版 v1.0.0](../proofreading/private-edition-v1.0.0.md)已交付。公开发布许可待核。[独审与校样验收](../proofreading/independent-acceptance.md)
+17/17 单元文本独审通过，[私人正式阅读版 v1.0.0](../proofreading/private-edition-v1.0.0.md)已交付。[线上版发布与验收记录](../proofreading/web-edition-v1.0.0.md)。[独审与校样验收](../proofreading/independent-acceptance.md)
 
 - [x] 将15份问题日志的131个编号分类并保留历史证据（[问题分类台账](../issues/triage.md)）。
 - [x] 使用实际私人PDF重新确认版本和SHA-256（书前信息复核报告已记录）。

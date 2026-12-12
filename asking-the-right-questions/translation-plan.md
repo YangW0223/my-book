@@ -8,29 +8,29 @@
 - 用户提供的 PDF：**191 物理页、8,218,457 字节、SHA-256 `0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544`**。PDF 第 16 页为正文印刷第 1 页；第 12–15 页为 Preface；第 188–191 页为 Index。
 - **原件已存私人 ChatGPT Library**：`/my-book/asking-the-right-questions/original/Asking-the-Right-Questions-12th-Edition-English.pdf`。公开 GitHub 的 `original/` 仅保存书目元数据和校验说明，**完整 PDF 并未进入 Git**；没有公开传播许可前不得推送该二进制。
 - 开始任何新的 source/或 draft/ 文件前，先取得可实际打开的完整 PDF，并现场比对 SHA-256；不能凭旧版提取块、文件名或对话记忆确认来源。
-- 17/17 单元文本独审通过，[私人正式阅读版 v1.0.0](./proofreading/private-edition-v1.0.0.md)已交付。公开发布许可待核。书架仍为 `preparing`。[独审与校样验收](./proofreading/independent-acceptance.md)
+- 17/17 单元文本独审通过，[私人正式阅读版 v1.0.0](./proofreading/private-edition-v1.0.0.md)已交付。[线上版发布与验收记录](./proofreading/web-edition-v1.0.0.md)。书架仍为 `preparing`。[独审与校样验收](./proofreading/independent-acceptance.md)
 
 ## 2. 第 12 版的篇章结构与顺序
 
 | 顺序 | 任务 | PDF 物理页 | 英文词数（估计） | 状态 | TODO |
 | ---: | --- | ---: | ---: | --- | --- |
-| 1 | 封面、扉页与版权页 | 1–5 | ≈397 | 文本独审通过，未晋级 | [front-matter](./todo/front-matter.md) |
-| 2 | 原书目录 | 6–10 | ≈675 | 文本独审通过，未晋级 | [table-of-contents](./todo/table-of-contents.md) |
-| 3 | 序言 | 12–15 | ≈1,635 | 文本独审通过，未晋级 | [preface](./todo/preface.md) |
-| 4 | 第 1 章 · 正确提问的益处与方法 | 16–30 | ≈6,159 | 文本独审通过，未晋级 | [chapter-1](./todo/chapter-1.md) |
-| 5 | 第 2 章 · 争议问题与结论是什么？ | 31–39 | ≈3,411 | 文本独审通过，未晋级 | [chapter-2](./todo/chapter-2.md) |
-| 6 | 第 3 章 · 理由是什么？ | 40–51 | ≈4,281 | 文本独审通过，未晋级 | [chapter-3](./todo/chapter-3.md) |
-| 7 | 第 4 章 · 哪些词语或短语存在歧义？ | 52–66 | ≈6,157 | 文本独审通过，未晋级 | [chapter-4](./todo/chapter-4.md) |
-| 8 | 第 5 章 · 有哪些价值观假设与描述性假设？ | 67–85 | ≈7,563 | 文本独审通过，未晋级 | [chapter-5](./todo/chapter-5.md) |
-| 9 | 第 6 章 · 推理中是否存在谬误？ | 86–102 | ≈6,204 | 文本独审通过，未晋级 | [chapter-6](./todo/chapter-6.md) |
-| 10 | 第 7 章 · 个人经历、个案、证言与权威陈述作为证据的价值 | 103–114 | ≈4,618 | 文本独审通过，未晋级 | [chapter-7](./todo/chapter-7.md) |
-| 11 | 第 8 章 · 证据质量如何：个人观察与研究？ | 115–133 | ≈8,028 | 文本独审通过，未晋级 | [chapter-8](./todo/chapter-8.md) |
-| 12 | 第 9 章 · 是否存在其他可能的原因？ | 134–147 | ≈4,941 | 文本独审通过，未晋级 | [chapter-9](./todo/chapter-9.md) |
-| 13 | 第 10 章 · 统计数据是否具有误导性？ | 148–157 | ≈3,782 | 文本独审通过，未晋级 | [chapter-10](./todo/chapter-10.md) |
-| 14 | 第 11 章 · 遗漏了哪些重要信息？ | 158–169 | ≈4,948 | 文本独审通过，未晋级 | [chapter-11](./todo/chapter-11.md) |
-| 15 | 第 12 章 · 可以得出哪些合理结论？ | 170–177 | ≈2,689 | 文本独审通过，未晋级 | [chapter-12](./todo/chapter-12.md) |
-| 16 | 第 13 章 · 妨碍批判性思维的障碍 | 178–187 | ≈3,952 | 文本独审通过，未晋级 | [chapter-13](./todo/chapter-13.md) |
-| 17 | 索引 | 188–191 | ≈764 | 文本独审通过，未晋级 | [index](./todo/index.md) |
+| 1 | 封面、扉页与版权页 | 1–5 | ≈397 | 文本独审通过，正式稿已晋级 | [front-matter](./todo/front-matter.md) |
+| 2 | 原书目录 | 6–10 | ≈675 | 文本独审通过，正式稿已晋级 | [table-of-contents](./todo/table-of-contents.md) |
+| 3 | 序言 | 12–15 | ≈1,635 | 文本独审通过，正式稿已晋级 | [preface](./todo/preface.md) |
+| 4 | 第 1 章 · 正确提问的益处与方法 | 16–30 | ≈6,159 | 文本独审通过，正式稿已晋级 | [chapter-1](./todo/chapter-1.md) |
+| 5 | 第 2 章 · 争议问题与结论是什么？ | 31–39 | ≈3,411 | 文本独审通过，正式稿已晋级 | [chapter-2](./todo/chapter-2.md) |
+| 6 | 第 3 章 · 理由是什么？ | 40–51 | ≈4,281 | 文本独审通过，正式稿已晋级 | [chapter-3](./todo/chapter-3.md) |
+| 7 | 第 4 章 · 哪些词语或短语存在歧义？ | 52–66 | ≈6,157 | 文本独审通过，正式稿已晋级 | [chapter-4](./todo/chapter-4.md) |
+| 8 | 第 5 章 · 有哪些价值观假设与描述性假设？ | 67–85 | ≈7,563 | 文本独审通过，正式稿已晋级 | [chapter-5](./todo/chapter-5.md) |
+| 9 | 第 6 章 · 推理中是否存在谬误？ | 86–102 | ≈6,204 | 文本独审通过，正式稿已晋级 | [chapter-6](./todo/chapter-6.md) |
+| 10 | 第 7 章 · 个人经历、个案、证言与权威陈述作为证据的价值 | 103–114 | ≈4,618 | 文本独审通过，正式稿已晋级 | [chapter-7](./todo/chapter-7.md) |
+| 11 | 第 8 章 · 证据质量如何：个人观察与研究？ | 115–133 | ≈8,028 | 文本独审通过，正式稿已晋级 | [chapter-8](./todo/chapter-8.md) |
+| 12 | 第 9 章 · 是否存在其他可能的原因？ | 134–147 | ≈4,941 | 文本独审通过，正式稿已晋级 | [chapter-9](./todo/chapter-9.md) |
+| 13 | 第 10 章 · 统计数据是否具有误导性？ | 148–157 | ≈3,782 | 文本独审通过，正式稿已晋级 | [chapter-10](./todo/chapter-10.md) |
+| 14 | 第 11 章 · 遗漏了哪些重要信息？ | 158–169 | ≈4,948 | 文本独审通过，正式稿已晋级 | [chapter-11](./todo/chapter-11.md) |
+| 15 | 第 12 章 · 可以得出哪些合理结论？ | 170–177 | ≈2,689 | 文本独审通过，正式稿已晋级 | [chapter-12](./todo/chapter-12.md) |
+| 16 | 第 13 章 · 妨碍批判性思维的障碍 | 178–187 | ≈3,952 | 文本独审通过，正式稿已晋级 | [chapter-13](./todo/chapter-13.md) |
+| 17 | 索引 | 188–191 | ≈764 | 文本独审通过，正式稿已晋级 | [index](./todo/index.md) |
 
 **统计口径：** 13 章正文，另有书前信息、位于书前的 Contents、Preface、Index 四项，共 **17 个跟踪单元**。第 3 页与第 11 页为空白说明页，不算章节；原书 **Final Words 位于第 13 章中（约 PDF 185 页起）**，不能另立独立结语。英文词数仅用于排任务，不是版面/完整性验收凭据。
 
@@ -129,8 +129,8 @@
 ## 6. 当前准备阶段、风险与恢复顺序
 
 - 已核实 PDF 的版次、作者、页数、哈希、书前目录、13 章边界和内部 Final Words；并已把 PDF **私人归档**。
-- 17/17 单元文本独审通过，[私人正式阅读版 v1.0.0](./proofreading/private-edition-v1.0.0.md)已交付。公开发布许可待核。
-- 私人正式稿和阅读页已交付。公开站点按授权范围继续。
+- 17/17 单元文本独审通过，[私人正式阅读版 v1.0.0](./proofreading/private-edition-v1.0.0.md)已交付。[线上版发布与验收记录](./proofreading/web-edition-v1.0.0.md)。
+- 私人正式稿和阅读页已交付。线上版以发布与验收记录为准。
 - 恢复顺序：根 `AGENTS.md` → `TRANSLATION_PLAN.md` → `TRANSLATION_STANDARDS.md` → 本书 `AGENTS.md` → 本计划 → [TODO 总索引](./todo/README.md) → 当前篇 TODO → 本版 PDF 真实文件和哈希 → GitHub 当前分支。
 - 旧版无效提交定位见 [VERSION_MIGRATION.md](./VERSION_MIGRATION.md)。若后续要将原版 PDF 公开推送，必须先独立确认传播权限；私人文件库已保存不等于 GitHub 文件可访问。
 
