@@ -36,7 +36,7 @@
 | 22 | chapter | 第 17 章 · 均值回归 | 9781429969352_ch17.xhtml | 3750 | [chapter-17](./todo/chapter-17.md) | 私人草稿已保存，待自检 |
 | 23 | chapter | 第 18 章 · 约束直觉预测 | 9781429969352_ch18.xhtml | 3921 | [chapter-18](./todo/chapter-18.md) | 私人草稿已保存，待自检 |
 | 24 | part_divider | 第3部分 · 过度自信 | 9781429969352_pt03.xhtml | 3 | [part-3](./todo/part-3.md) | 私人草稿已保存，待自检 |
-| 25 | chapter | 第 19 章 · 理解的错觉 | 9781429969352_ch19.xhtml | 3986 | [chapter-19](./todo/chapter-19.md) | 未开始 |
+| 25 | chapter | 第 19 章 · 理解的错觉 | 9781429969352_ch19.xhtml | 3986 | [chapter-19](./todo/chapter-19.md) | 私人草稿已保存，待自检 |
 | 26 | chapter | 第 20 章 · 有效性错觉 | 9781429969352_ch20.xhtml | 5346 | [chapter-20](./todo/chapter-20.md) | 未开始 |
 | 27 | chapter | 第 21 章 · 直觉与公式 | 9781429969352_ch21.xhtml | 4644 | [chapter-21](./todo/chapter-21.md) | 未开始 |
 | 28 | chapter | 第 22 章 · 专家直觉：何时可以信任？ | 9781429969352_ch22.xhtml | 4407 | [chapter-22](./todo/chapter-22.md) | 未开始 |
@@ -141,3 +141,5 @@
 - 2026-12-12：chapter-18 初稿 74 块已存私人工作区（无独立审校）；源稿 SHA 与路径详见 content-manifest.json。
 
 - 2026-12-12：part-3 初稿 2 块已存私人工作区（无独立审校）；源稿 SHA 与路径详见 content-manifest.json。
+
+- 2026-12-12：chapter-19 初稿 60 块已存私人工作区（无独立审校）；源稿 SHA 与路径详见 content-manifest.json。

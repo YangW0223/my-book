@@ -36,7 +36,7 @@
     "chapterCount": 38,
     "partCount": 5,
     "trackedUnits": 55,
-    "draftCount": 24,
+    "draftCount": 25,
     "independentReviewedCount": 0,
     "publishedCount": 0,
     "spineCoverage": 70
@@ -1260,7 +1260,7 @@
         "Recipes for Success",
         "Speaking of Hindsight"
       ],
-      "status": "not_started",
+      "status": "draft",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "number": 19,
@@ -1270,7 +1270,29 @@
         "file": "OEBPS/9781429969352_not01.xhtml",
         "group": "19: The Illusion of Understanding"
       },
-      "footnotes": []
+      "footnotes": [],
+      "sourceBlockCount": 60,
+      "translatedBlockCount": 60,
+      "coverage": {
+        "expected": 60,
+        "translated": 60,
+        "missing": 0,
+        "duplicate": 0,
+        "withoutSource": 0
+      },
+      "sourceArchive": {
+        "location": "/my-book/thinking-fast-and-slow/sources/chapter-19.json",
+        "sha256": "0b634cbe04763a6936a755cadebc96b6de8882f0d5ca363677dc77d15f891788",
+        "sizeBytes": 84421
+      },
+      "draftArchive": {
+        "location": "/my-book/thinking-fast-and-slow/drafts/chapter-19.json",
+        "sha256": "c7366f1b14b7d91735394a3b0ddee37262f73053826f3b54163203ed5fb1a03e",
+        "sizeBytes": 31117
+      },
+      "storage": "private_library",
+      "sourceAuditNotes": "正文42块、集中尾注18块。原件第二条尾注只有定位短语和标点，照录；相关系数0.30、胜算1:1与3:2、60%及10个百分点、调查比例24%与56%等保留原始数据。作者关于相关系数的概念表述按原文翻译，数学适用边界待核。区分后见之明偏差、结果偏差、光环效应和均值回归；历史商业案例与研究按原作者陈述，不作当代事实核验。",
+      "proofreadingPath": "proofreading/chapter-19.md"
     },
     {
       "id": "chapter-20",
