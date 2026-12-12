@@ -36,7 +36,7 @@
     "chapterCount": 38,
     "partCount": 5,
     "trackedUnits": 55,
-    "draftCount": 8,
+    "draftCount": 9,
     "independentReviewedCount": 0,
     "publishedCount": 0,
     "spineCoverage": 70
@@ -445,7 +445,7 @@
         "Ease, Mood, and Intuition",
         "Speaking of Cognitive Ease"
       ],
-      "status": "not_started",
+      "status": "draft",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "number": 5,
@@ -457,7 +457,29 @@
       },
       "footnotes": [
         "OEBPS/footnote1.xhtml"
-      ]
+      ],
+      "sourceBlockCount": 102,
+      "translatedBlockCount": 102,
+      "coverage": {
+        "expected": 102,
+        "translated": 102,
+        "missing": 0,
+        "duplicate": 0,
+        "withoutSource": 0
+      },
+      "sourceArchive": {
+        "location": "/my-book/thinking-fast-and-slow/sources/chapter-5.json",
+        "sha256": "6344cf07566896369662f566404a39c1f1485b919864780ca16d48ff826c20d0",
+        "sizeBytes": 106963
+      },
+      "draftArchive": {
+        "location": "/my-book/thinking-fast-and-slow/drafts/chapter-5.json",
+        "sha256": "fb398b16020b3267ff0aa6b91831e1451ceb5dff2421877e16a18156eb7edeb8",
+        "sizeBytes": 39419
+      },
+      "storage": "private_library",
+      "sourceAuditNotes": "正文76块（含图5资源块）、集中尾注25块、独立脚注1块。核对图5四个输入与四个输出、箭头方向、原图中文字；保留原版实验句的粗细对照、英文押韵格言、土耳其词语、股票代码、虚构人名和词语联想测试的原始刺激材料。独立答案脚注保留双向关联，不提前展示。内部链接、资源、来源ID对齐检查通过。作者对历史研究的论断按原意呈现，未核验当代复现。三遍自检与独立审校未开始。",
+      "proofreadingPath": "proofreading/chapter-5.md"
     },
     {
       "id": "chapter-6",

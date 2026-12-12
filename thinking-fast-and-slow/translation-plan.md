@@ -20,7 +20,7 @@
 | 6 | chapter | 第 2 章 · 注意力与努力 | 9781429969352_ch02.xhtml | 3271 | [chapter-2](./todo/chapter-2.md) | 私人草稿已保存，待自检 |
 | 7 | chapter | 第 3 章 · 懒惰的控制者 | 9781429969352_ch03.xhtml | 4409 | [chapter-3](./todo/chapter-3.md) | 私人草稿已保存，待自检 |
 | 8 | chapter | 第 4 章 · 联想机器 | 9781429969352_ch04.xhtml | 3636 | [chapter-4](./todo/chapter-4.md) | 私人草稿已保存，待自检 |
-| 9 | chapter | 第 5 章 · 认知轻松感 | 9781429969352_ch05.xhtml、footnote1.xhtml | 4468 | [chapter-5](./todo/chapter-5.md) | 未开始 |
+| 9 | chapter | 第 5 章 · 认知轻松感 | 9781429969352_ch05.xhtml、footnote1.xhtml | 4468 | [chapter-5](./todo/chapter-5.md) | 私人草稿已保存，待自检 |
 | 10 | chapter | 第 6 章 · 常态、意外与原因 | 9781429969352_ch06.xhtml | 3087 | [chapter-6](./todo/chapter-6.md) | 未开始 |
 | 11 | chapter | 第 7 章 · 仓促下结论的机器 | 9781429969352_ch07.xhtml | 4024 | [chapter-7](./todo/chapter-7.md) | 未开始 |
 | 12 | chapter | 第 8 章 · 判断如何发生 | 9781429969352_ch08.xhtml | 2761 | [chapter-8](./todo/chapter-8.md) | 未开始 |
@@ -109,3 +109,5 @@
 - 2026-12-12：chapter-3 初稿 79 块已存私人工作区（无独立审校）；源稿 SHA 与路径详见 content-manifest.json。
 
 - 2026-12-12：chapter-4 初稿 56 块已存私人工作区（无独立审校）；源稿 SHA 与路径详见 content-manifest.json。
+
+- 2026-12-12：chapter-5 初稿 102 块已存私人工作区（无独立审校）；源稿 SHA 与路径详见 content-manifest.json。
