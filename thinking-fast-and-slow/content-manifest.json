@@ -36,7 +36,7 @@
     "chapterCount": 38,
     "partCount": 5,
     "trackedUnits": 55,
-    "draftCount": 52,
+    "draftCount": 53,
     "independentReviewedCount": 0,
     "publishedCount": 0,
     "spineCoverage": 70
@@ -2480,7 +2480,7 @@
         "Concluding Remarks",
         "References"
       ],
-      "status": "not_started",
+      "status": "draft",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "authors": [
@@ -2489,7 +2489,29 @@
       ],
       "footnotes": [
         "OEBPS/footnote8.xhtml"
-      ]
+      ],
+      "sourceBlockCount": 128,
+      "translatedBlockCount": 128,
+      "coverage": {
+        "expected": 128,
+        "translated": 128,
+        "missing": 0,
+        "duplicate": 0,
+        "withoutSource": 0
+      },
+      "sourceArchive": {
+        "location": "/my-book/thinking-fast-and-slow/sources/appendix-b.json",
+        "sha256": "b949a16bf9502df17f9ccd00bd930e9557870d3b0f3c8678428e804011ce9347",
+        "sizeBytes": 154276
+      },
+      "draftArchive": {
+        "location": "/my-book/thinking-fast-and-slow/drafts/appendix-b.json",
+        "sha256": "89d1346ddf0f42def8aaf19f326726a145938944d51063cb3300ff8bbdccea84",
+        "sizeBytes": 56301
+      },
+      "storage": "private_library",
+      "sourceAuditNotes": "附录B正文127来源块（包含原论文图1、图2及27条参考文献）、footnote8独立脚注1块，共128块。同序来源映射覆盖完整。图1资源445.jpg的S形价值函数及图2资源449.jpg的决策权重非线性曲线已经目视核对并中文说明。第60段85%与前面80%数值差异、Erakar/Eraker姓名差异、文献122漏空格、原刊脚注卷号34等已登记为待审项；尚未进行三遍自检和独立审校。",
+      "proofreadingPath": "proofreading/appendix-b.md"
     },
     {
       "id": "acknowledgments",

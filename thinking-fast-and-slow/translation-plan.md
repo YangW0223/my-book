@@ -60,7 +60,7 @@
 | 46 | chapter | 第 38 章 · 思考人生 | 9781429969352_ch38.xhtml | 4127 | [chapter-38](./todo/chapter-38.md) | 私人草稿已保存，待自检 |
 | 47 | conclusion | 结语 | 9781429969352_bm01.xhtml | 4690 | [conclusions](./todo/conclusions.md) | 私人草稿已保存，待自检 |
 | 48 | appendix | 不确定性下的判断：启发式与偏差 | 9781429969352_bm02.xhtml、9781429969352_dm02.xhtml、footnote7.xhtml | 8304 | [appendix-a](./todo/appendix-a.md) | 私人草稿已保存，待自检 |
-| 49 | appendix | 选择、价值与框架 | 9781429969352_bm03.xhtml、footnote8.xhtml | 8442 | [appendix-b](./todo/appendix-b.md) | 未开始 |
+| 49 | appendix | 选择、价值与框架 | 9781429969352_bm03.xhtml、footnote8.xhtml | 8442 | [appendix-b](./todo/appendix-b.md) | 私人草稿已保存，待自检 |
 | 50 | acknowledgments | 致谢 | 9781429969352_ack01.xhtml | 258 | [acknowledgments](./todo/acknowledgments.md) | 私人草稿已保存，待自检 |
 | 51 | notes | 集中尾注 | 9781429969352_notdis.xhtml、9781429969352_not01.xhtml | 16572 | [notes](./todo/notes.md) | 未开始 |
 | 52 | index | 索引 | 9781429969352_ind01.xhtml | 3229 | [index](./todo/index.md) | 未开始 |
@@ -197,3 +197,5 @@
 - 2026-12-12：conclusions 初稿39块已保存私人工作区；三遍自检及独立审校尚未开始。
 
 - 2026-12-12：appendix-a 原论文初稿99块已存私人工作区；涉及印刷公式的符号、参考文献疑点记录至对应TODO，尚未独立审校。
+
+- 2026-12-12：appendix-b 128块私人初稿（含原图2幅及参考文献）已归档，未独立审校；来源映射及SHA详见content-manifest.json。
