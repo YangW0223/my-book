@@ -236,12 +236,17 @@
       "title": "The Worth of Personal Experience, Case Examples, Testimonials, and Statements of Authority as Evidence",
       "titleZhWorking": "个人经历、个案、证言与权威陈述作为证据的价值",
       "estimatedEnglishWords": 4618,
-      "chapterSectionAuditStatus": "PDF source pages 103–114 mapped; Exhibit 7-1 seven types of evidence located; full visual/semantic audit pending",
-      "translatorSelfReviewStatus": "not_started",
+      "chapterSectionAuditStatus": "PDF103–114 66/66 source-draft blocks translator three-pass self-reviewed; removed translator parentheticals, Exhibit7-1 and historical citations still pending independent review.",
+      "translatorSelfReviewStatus": "completed_pending_independent_review",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/chapter-7.json",
       "draftPath": "drafts/chapter-7.json",
-      "sourceBlockCount": 66
+      "sourceBlockCount": 66,
+      "sourceSha256": "75efb60f74f3ff1f7a2d3b38f5c4f513e9856c34ed1e529fca66f4de87d9d93b",
+      "draftSha256": "e3ea2ffce6081237602703fcb1bc0a1e5717d39440f2203f6bf615326434f7ad",
+      "selfReviewReportPath": "proofreading/chapter-7.md",
+      "issueLogPath": "issues/chapter-7.md",
+      "openIssueCount": 6
     },
     {
       "id": "chapter-8",
@@ -435,5 +440,5 @@
     }
   ],
   "lastPlanningAudit": "2026-12-12: PDF metadata, TOC, bookmarks and section boundary audit completed; full visual QA not yet performed",
-  "lastContentProgressAudit": "2026-12-12: chapter 6 translator 3-pass self-review 116 blocks; independent review pending"
+  "lastContentProgressAudit": "2026-12-12: chapter7 66 source/Chinese blocks self-reviewed, independent review pending"
 }
