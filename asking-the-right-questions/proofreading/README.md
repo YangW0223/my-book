@@ -7,3 +7,5 @@
 - [front-matter.md](./front-matter.md)：第 12 版原 PDF 第 1–5 页／33 个来源块的译者三遍自检报告，**未独立审校、未放行**。
 
 - [table-of-contents.md](./table-of-contents.md)：PDF 第 6–10 页 143 个目录条目三遍译者自检，包含印刷页码、跨页和 toc-019 修订；**独立审校未开始**。
+
+- [preface.md](./preface.md)：序言 32/32 块译者三遍自检，修订 1 项 P1、2 项 P2；**独立审校尚未执行**。

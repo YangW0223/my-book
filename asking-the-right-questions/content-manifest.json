@@ -77,12 +77,15 @@
       "title": "Preface",
       "titleZhWorking": "序言",
       "estimatedEnglishWords": 1635,
-      "chapterSectionAuditStatus": "PDF pages 12–15 textual and visual check, 7 list items, no detached illustrations",
-      "translatorSelfReviewStatus": "not_started",
+      "chapterSectionAuditStatus": "PDF pages 12–15, 32/32 translation blocks checked by translator in three passes; independent review required.",
+      "translatorSelfReviewStatus": "completed_pending_independent_review",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/preface.json",
       "draftPath": "drafts/preface.json",
-      "sourceBlockCount": 32
+      "sourceBlockCount": 32,
+      "selfReviewReportPath": "proofreading/preface.md",
+      "sourceSha256": "76e2bdc2673021bd654dae7cbbaa8e6507a13d658cadbdcb7dcef4beabc8e8cc",
+      "draftSha256": "3d2db6c95c624b1d74f1b6ce216c2107584a3bd36be8a2f19724b2b6955d382f"
     },
     {
       "id": "chapter-1",
@@ -402,5 +405,5 @@
     }
   ],
   "lastPlanningAudit": "2026-12-12: PDF metadata, TOC, bookmarks and section boundary audit completed; full visual QA not yet performed",
-  "lastContentProgressAudit": "2026-12-12: contents translator three-pass self-review complete, independent review pending; no formal release"
+  "lastContentProgressAudit": "2026-12-12: preface 32/32 translator three-pass self-review complete; independent review pending"
 }
