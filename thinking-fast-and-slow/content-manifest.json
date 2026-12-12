@@ -36,7 +36,7 @@
     "chapterCount": 38,
     "partCount": 5,
     "trackedUnits": 55,
-    "draftCount": 42,
+    "draftCount": 43,
     "independentReviewedCount": 0,
     "publishedCount": 0,
     "spineCoverage": 70
@@ -2487,9 +2487,31 @@
       "sections": [
         "书目与介绍、链接"
       ],
-      "status": "not_started",
+      "status": "draft",
       "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started"
+      "independentReviewStatus": "not_started",
+      "sourceBlockCount": 7,
+      "translatedBlockCount": 7,
+      "coverage": {
+        "expected": 7,
+        "translated": 7,
+        "missing": 0,
+        "duplicate": 0,
+        "withoutSource": 0
+      },
+      "sourceArchive": {
+        "location": "/my-book/thinking-fast-and-slow/sources/also-by.json",
+        "sha256": "d6e4d18092229ad18a358bbcb117d5307a4d8c0b4c601a979d822f0ffc9e5ec0",
+        "sizeBytes": 4934
+      },
+      "draftArchive": {
+        "location": "/my-book/thinking-fast-and-slow/drafts/also-by.json",
+        "sha256": "70a6f27faaba296d665dd3665f41e18b87e73e0cdbbdffa1389fa0175f28a1c8",
+        "sizeBytes": 2206
+      },
+      "storage": "private_library",
+      "sourceAuditNotes": "保留六部英文书名、合作作者及合著/合编区别；中文书名为工作译名，不声称为出版译名。",
+      "proofreadingPath": "proofreading/also-by.md"
     },
     {
       "id": "newsletter",
