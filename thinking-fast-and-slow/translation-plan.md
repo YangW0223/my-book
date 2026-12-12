@@ -29,7 +29,7 @@
 | 15 | chapter | 第 10 章 · 小数定律 | 9781429969352_ch10.xhtml | 4212 | [chapter-10](./todo/chapter-10.md) | 私人草稿已保存，待自检 |
 | 16 | chapter | 第 11 章 · 锚定效应 | 9781429969352_ch11.xhtml | 4100 | [chapter-11](./todo/chapter-11.md) | 私人草稿已保存，待自检 |
 | 17 | chapter | 第 12 章 · 可得性的科学 | 9781429969352_ch12.xhtml | 2818 | [chapter-12](./todo/chapter-12.md) | 私人草稿已保存，待自检 |
-| 18 | chapter | 第 13 章 · 可得性、情绪与风险 | 9781429969352_ch13.xhtml | 3391 | [chapter-13](./todo/chapter-13.md) | 未开始 |
+| 18 | chapter | 第 13 章 · 可得性、情绪与风险 | 9781429969352_ch13.xhtml | 3391 | [chapter-13](./todo/chapter-13.md) | 私人草稿已保存，待自检 |
 | 19 | chapter | 第 14 章 · 汤姆 W 的专业 | 9781429969352_ch14.xhtml | 3525 | [chapter-14](./todo/chapter-14.md) | 未开始 |
 | 20 | chapter | 第 15 章 · 琳达：少即是多 | 9781429969352_ch15.xhtml | 3734 | [chapter-15](./todo/chapter-15.md) | 未开始 |
 | 21 | chapter | 第 16 章 · 原因胜过统计 | 9781429969352_ch16.xhtml | 3414 | [chapter-16](./todo/chapter-16.md) | 未开始 |
@@ -127,3 +127,5 @@
 - 2026-12-12：chapter-11 初稿 67 块已存私人工作区（无独立审校）；源稿 SHA 与路径详见 content-manifest.json。
 
 - 2026-12-12：chapter-12 初稿 64 块已存私人工作区（无独立审校）；源稿 SHA 与路径详见 content-manifest.json。
+
+- 2026-12-12：chapter-13 初稿 43 块已存私人工作区（无独立审校）；源稿 SHA 与路径详见 content-manifest.json。

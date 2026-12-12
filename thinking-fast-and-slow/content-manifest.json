@@ -36,7 +36,7 @@
     "chapterCount": 38,
     "partCount": 5,
     "trackedUnits": 55,
-    "draftCount": 17,
+    "draftCount": 18,
     "independentReviewedCount": 0,
     "publishedCount": 0,
     "spineCoverage": 70
@@ -912,7 +912,7 @@
         "The Public and the Experts",
         "Speaking of Availability Cascades"
       ],
-      "status": "not_started",
+      "status": "draft",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "number": 13,
@@ -922,7 +922,29 @@
         "file": "OEBPS/9781429969352_not01.xhtml",
         "group": "13: Availability, Emotion, and Risk"
       },
-      "footnotes": []
+      "footnotes": [],
+      "sourceBlockCount": 43,
+      "translatedBlockCount": 43,
+      "coverage": {
+        "expected": 43,
+        "translated": 43,
+        "missing": 0,
+        "duplicate": 0,
+        "withoutSource": 0
+      },
+      "sourceArchive": {
+        "location": "/my-book/thinking-fast-and-slow/sources/chapter-13.json",
+        "sha256": "72a9682188a5e4e637796eafc9e7bee088c28e8e185e65652166c0eac043bde3",
+        "sizeBytes": 65702
+      },
+      "draftArchive": {
+        "location": "/my-book/thinking-fast-and-slow/drafts/chapter-13.json",
+        "sha256": "c8985f9863a6b1f8170ed513f4b24ad95483da4936aa2ee7062c8a080f9aca70",
+        "sizeBytes": 26479
+      },
+      "storage": "private_library",
+      "sourceAuditNotes": "正文36块（含5项死因对照列表）、集中尾注7块，无图像或表格。原书历史统计、调查数字、风险倍数及公众、专家与作者立场分别保留，未作当代事实核验。原书死因第5项比率、尾注页码及成本与收益负相关表述与举例之间的疑点均原样保留并登记待核。统一情感启发式、可得性级联、概率忽视等工作译名。内部链接和来源ID检查通过；三遍自检及独立审校未开始。",
+      "proofreadingPath": "proofreading/chapter-13.md"
     },
     {
       "id": "chapter-14",
