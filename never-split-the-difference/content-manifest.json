@@ -430,11 +430,26 @@
       "partialBlockCount": 1,
       "notesTranslatedCount": 0,
       "sourceFileSha256": "2ce14bca46dc92e2769a06d8710ca2c0b0307f4c667a19c43fadc5f541781f83",
-      "draftFileSha256": "35a2d1adcde01f1babe8de9c38728f544463374753a7657264753ffab5a26c28",
+      "draftFileSha256": "e5e8bc5f575a4c3e351080672e5dfa2a0619c6ebf6f559941058fb55849c1c20",
       "storage": "private_library",
       "sourceArchivePath": "/my-book/never-split-the-difference/sources/chapter-5.json",
       "draftArchivePath": "/my-book/never-split-the-difference/drafts/chapter-5.json",
-      "reviewArchivePath": "/my-book/never-split-the-difference/proofreading/chapter-5.md"
+      "reviewArchivePath": "/my-book/never-split-the-difference/proofreading/chapter-5.md",
+      "selfReview": {
+        "date": "2026-12-12",
+        "stage": "ordinary_blocks_three_pass_review",
+        "ordinaryBlockCoverage": 143,
+        "partialContextBlocks": 1,
+        "noteCoverage": 0,
+        "revisedTextBlocks": 52,
+        "issueBlockCounts": {
+          "P1": 6,
+          "P2": 46
+        },
+        "priorDraftSha256": "35a2d1adcde01f1babe8de9c38728f544463374753a7657264753ffab5a26c28",
+        "independentReview": false,
+        "fullChapterPass": false
+      }
     },
     {
       "id": "chapter-6",
@@ -1068,10 +1083,10 @@
     "independentReviewPassed": false,
     "publicationVerified": false,
     "latestTargetedCheck": {
-      "entryId": "chapter-4",
-      "scope": "chapter_4_only; prior whole-book snapshot retained",
-      "privateEvidencePath": "/my-book/never-split-the-difference/proofreading/chapter-4-check.json",
-      "sha256": "a420cc232561b12c79633393a1d72dff29371f1a1c34f3874c7f8a577c84f71d",
+      "entryId": "chapter-5",
+      "scope": "chapter_5_only; prior whole-book snapshot retained",
+      "privateEvidencePath": "/my-book/never-split-the-difference/proofreading/chapter-5-check.json",
+      "sha256": "3deba4b370643c8aca176870b02de76ced6e1303553a89d63ad77b3458776b78",
       "sourceDraftHashPairMatched": true
     }
   }
