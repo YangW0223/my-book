@@ -259,14 +259,17 @@
       "title": "How Good Is the Evidence: Personal Observation and Research Studies?",
       "titleZhWorking": "证据质量如何：个人观察与研究？",
       "estimatedEnglishWords": 8028,
-      "chapterSectionAuditStatus": "Page-level English/Chinese draft coverage complete; 121 figure and 127 small image inspected; all-page full visual review and fine-grained paragraph alignment pending",
-      "translatorSelfReviewStatus": "not_started",
+      "chapterSectionAuditStatus": "PDF115–133 19 page-level English/Chinese blocks translator three-pass self-reviewed; P1 causal subject repaired; figure121 text checked 3 PROS/4 CONS, other visual paragraph-level audit independent pending.",
+      "translatorSelfReviewStatus": "completed_pending_independent_review",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/chapter-8.json",
       "draftPath": "drafts/chapter-8.json",
       "sourceBlockCount": 19,
       "issueLogPath": "issues/chapter-8.md",
-      "openIssueCount": 10
+      "openIssueCount": 12,
+      "sourceSha256": "ee5f1a517ad1fa148cdf27d6d7744c97ab18d281be1cd5198d07489e8c4e8f54",
+      "draftSha256": "efcc7eec2d734c698889303bf7f4185d4d79185fa981894eb803b60e9b49cb98",
+      "selfReviewReportPath": "proofreading/chapter-8.md"
     },
     {
       "id": "chapter-9",
@@ -440,5 +443,5 @@
     }
   ],
   "lastPlanningAudit": "2026-12-12: PDF metadata, TOC, bookmarks and section boundary audit completed; full visual QA not yet performed",
-  "lastContentProgressAudit": "2026-12-12: chapter7 66 source/Chinese blocks self-reviewed, independent review pending"
+  "lastContentProgressAudit": "2026-12-12: chapter8 19 page-block translator self-review complete; 12 OPEN issues; independent review pending"
 }
