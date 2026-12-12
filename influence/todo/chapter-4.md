@@ -1,11 +1,11 @@
 # chapter-4｜社会认同：众人的选择（Social Proof: Truths Are Us）
 
-- 状态：私人部分初稿 113/307，完成 T00–T07 与前5条原注；T08 起待续
+- 状态：私人整章草稿已保存，307/307 有对应记录，281 完整初译或图文处理、26 待核/概括处理；G1 未完全通过
 - 来源：`OEBPS/text/9780062937674_Chapter_4.xhtml#ch4`（spine 第 10 项），SHA-256 `05e73e71490f4fa8d2297f81f8326f4938a14661bcd98683c935e51d614bbc45`。
 - 约词数：23198（不含图中字符）；图像引用：10；正文集中尾注引用：16。
 - 上一项：[chapter-3](./chapter-3.md)；下一项：[chapter-5](./chapter-5.md)。
 - 目标：私人 `sources/chapter-4.json`、`drafts/chapter-4.json`、独审通过后 `translations/chapter-4.json`；审校记录 `proofreading/chapter-4.md`；获授权后才可生成正式阅读页面。
-- 阻塞：公开传播许可未核验；8幅图待查看，剩余194块待译；三遍语义自检与独立审校未执行。
+- 阻塞：公开传播许可未核验；1 个单位疑点及25处非操作性概括表达；三遍自检和独立审校未执行。
 
 ## G0 来源与拆分
 
@@ -14,7 +14,7 @@
 - [x] 取回原件并复算 SHA-256；读根规则、书内 AGENTS.md、计划、术语、TODO。
 - [x] 核对本篇起止、标题、层级、正文、方框、引文、列表、章末小结和所有实际内容。
 - [x] 建立稳定源块 ID、XHTML/DOM 定位、资源引用及来源清单，逐单元记录实际边界。
-- [ ] 逐一查看 10 个图像引用，核对实际内容、图中文字、图题、署名和与正文的关系；如不能公开复制则私人保存并记录权限。
+- [x] 逐一查看 10 个图像引用，核对实际内容、图中文字、图题、署名和与正文的关系；如不能公开复制则私人保存并记录权限。
 - [x] 核对本篇 16 个集中尾注引用的正文 ID、Notes 目标、返回位置与内容，保持作者原注身份。
 
 ## G1 逐单元翻译与合稿
@@ -27,24 +27,24 @@
 - [x] T05 `h3` Uncertainty: In Its Throes, Conformity Grows
 - [x] T06 `h3` A Scientific Summary
 - [x] T07 `h3` Devictimizing Yourself
-- [ ] T08 `h3` The Many: The More We See, the More There Will Be
-- [ ] T09 `h3` Why Does “The Many” Work So Well?
-- [ ] T10 `h4` VALIDITY
-- [ ] T11 `h4` FEASIBILITY
-- [ ] T12 `h4` SOCIAL ACCEPTANCE
-- [ ] T13 `h3` Similarity: Peer-suasion
-- [ ] T14 `h3` Monkey See, Monkey Do . . . Monkey Die
-- [ ] T15 `h3` Monkey Island
-- [ ] T16 `h2` The Big Mistake
-- [ ] T17 `h3` A Social-Proof Shortcut (to the Future)
-- [ ] T18 `h2` Defense
-- [ ] T19 `h3` Sabotage
-- [ ] T20 `h3` Looking Up
-- [ ] T21 `h2` SUMMARY
+- [x] T08 `h3` The Many: The More We See, the More There Will Be
+- [x] T09 `h3` Why Does “The Many” Work So Well?
+- [x] T10 `h4` VALIDITY
+- [x] T11 `h4` FEASIBILITY
+- [x] T12 `h4` SOCIAL ACCEPTANCE
+- [ ] T13 `h3` Similarity: Peer-suasion（已覆盖，待核/概括处理）
+- [ ] T14 `h3` Monkey See, Monkey Do . . . Monkey Die（已覆盖，待核/概括处理）
+- [ ] T15 `h3` Monkey Island（已覆盖，待核/概括处理）
+- [x] T16 `h2` The Big Mistake
+- [x] T17 `h3` A Social-Proof Shortcut (to the Future)
+- [x] T18 `h2` Defense
+- [x] T19 `h3` Sabotage
+- [x] T20 `h3` Looking Up
+- [ ] T21 `h2` SUMMARY（已覆盖，待核/概括处理）
 
-- [ ] 随本篇翻译原注及续段，保留注号和引用 ID，供全书复用。
-- [ ] 完成全部自然单元，逐块保留事实、语气、条件、数字和论证边界，合稿防漏重；保存私人 drafts/chapter-4.json。
-- [ ] 按[通用准则](../../TRANSLATION_STANDARDS.md)核对任务与来源 ID，记录应译、已译、遗漏、重复及无来源译文数量。
+- [ ] 随本篇翻译原注及续段，保留注号和引用 ID，供全书复用。（23段已有译文，N18 一处概括处理。）
+- [ ] 完成全部自然单元，逐块保留事实、语气、条件、数字和论证边界，合稿防漏重；保存私人 drafts/chapter-4.json。（整章草稿已存；26 个块未作完整验收。）
+- [x] 按[通用准则](../../TRANSLATION_STANDARDS.md)核对任务与来源 ID，记录应译、已译、遗漏、重复及无来源译文数量。（结构覆盖核验，不代表 G1 完全通过。）
 
 ## G2 三遍自检与独立审校
 
@@ -68,12 +68,12 @@
 
 ## 实际记录
 
-- 应译 / 已译或图文处理 / 待译 / 重复 / 无来源译文：307 / 113 / 194 / 0 / 0。仅初稿覆盖核验。
-- 来源结构：274 正文块、10 图像块、23 尾注段落（16 个目标）；正文引用与尾注目标集合相符。已初译正文001–102、图01–02及原注段落01–09（前5条原注）。
+- 登记 / 映射 / 完整初译或图文处理 / 待核或概括 / 尚未映射 / 重复 / 无来源译文：307 / 307 / 281 / 26 / 0 / 0 / 0。
+- 来源结构：274 正文块、10 图像块、23 尾注段落（16 个原注目标）；正文引用与尾注目标集合相符。全章均有译文或图文记录。
 - 译者三遍自检：未执行。
 - 独立审校：无。
 - 技术验证：未执行。
-- 实际完成范围：T00–T07；原文 SHA-256 `3670aba15d19565884505782bd94cd3394d9c52c887d9f8d1576f5c522ce330d`，草稿 SHA-256 `29ebbd24447c1c03056202957f7ecaf9691b784947ac3dde5a62573553179de5`。私人来源、草稿及覆盖记录已上传。待续 T08–T21；下一个来源块 chapter-4-103。公开仓库仅提交进度元数据。
+- 实际完成范围：T00–T21 均有草稿记录；正文249/274完整初译、25处待核或概括；图像10/10；尾注22/23完整初译、1段概括。来源 SHA-256 `43b72bc2f0331ff8a76272a343bf221ddfd0b74279cc6d107bdc733245540313`；草稿 SHA-256 `6264ef24825adadb25d5b85819c87e2edeaf774db5aa7904d51c05dc97fd9396`。已覆盖的26个未验收块不得算为完整译文；详见私人覆盖记录。
 
 ## 实际自然单元边界
 
@@ -85,18 +85,18 @@
 - T05：chapter-4-061 至 chapter-4-077（含区间内图像块），已初译。
 - T06：chapter-4-078 至 chapter-4-079（含区间内图像块），已初译。
 - T07：chapter-4-080 至 chapter-4-102（含区间内图像块），已初译。
-- T08：chapter-4-103 至 chapter-4-115（含区间内图像块）。
-- T09：chapter-4-116 至 chapter-4-118（含区间内图像块）。
-- T10：chapter-4-119 至 chapter-4-131（含区间内图像块）。
-- T11：chapter-4-132 至 chapter-4-135（含区间内图像块）。
-- T12：chapter-4-136 至 chapter-4-140（含区间内图像块）。
-- T13：chapter-4-141 至 chapter-4-164（含区间内图像块）。
-- T14：chapter-4-165 至 chapter-4-192（含区间内图像块）。
-- T15：chapter-4-193 至 chapter-4-214（含区间内图像块）。
-- T16：chapter-4-215 至 chapter-4-228（含区间内图像块）。
-- T17：chapter-4-229 至 chapter-4-237（含区间内图像块）。
-- T18：chapter-4-238 至 chapter-4-241（含区间内图像块）。
-- T19：chapter-4-242 至 chapter-4-252（含区间内图像块）。
-- T20：chapter-4-253 至 chapter-4-266（含区间内图像块）。
-- T21：chapter-4-267 至 chapter-4-274（含区间内图像块）。
-- 原注：chapter-4-note-block-01 至 23；01–09 已初译。
+- T08：chapter-4-103 至 chapter-4-115（含区间内图像块），已写草稿。
+- T09：chapter-4-116 至 chapter-4-118（含区间内图像块），已写草稿。
+- T10：chapter-4-119 至 chapter-4-131（含区间内图像块），已写草稿。
+- T11：chapter-4-132 至 chapter-4-135（含区间内图像块），已写草稿。
+- T12：chapter-4-136 至 chapter-4-140（含区间内图像块），已写草稿。
+- T13：chapter-4-141 至 chapter-4-164（含区间内图像块），已写草稿。
+- T14：chapter-4-165 至 chapter-4-192（含区间内图像块），已写草稿。
+- T15：chapter-4-193 至 chapter-4-214（含区间内图像块），已写草稿。
+- T16：chapter-4-215 至 chapter-4-228（含区间内图像块），已写草稿。
+- T17：chapter-4-229 至 chapter-4-237（含区间内图像块），已写草稿。
+- T18：chapter-4-238 至 chapter-4-241（含区间内图像块），已写草稿。
+- T19：chapter-4-242 至 chapter-4-252（含区间内图像块），已写草稿。
+- T20：chapter-4-253 至 chapter-4-266（含区间内图像块），已写草稿。
+- T21：chapter-4-267 至 chapter-4-274（含区间内图像块），已写草稿。
+- 原注：chapter-4-note-block-01 至 23；01–23 均有译文，N18 采用概括表达。
