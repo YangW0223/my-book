@@ -36,7 +36,7 @@
     "chapterCount": 38,
     "partCount": 5,
     "trackedUnits": 55,
-    "draftCount": 33,
+    "draftCount": 34,
     "independentReviewedCount": 0,
     "publishedCount": 0,
     "spineCoverage": 70
@@ -1718,7 +1718,7 @@
         "Thinking Like a Trader",
         "Speaking of the Endowment Effect"
       ],
-      "status": "not_started",
+      "status": "draft",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "number": 27,
@@ -1728,7 +1728,29 @@
         "file": "OEBPS/9781429969352_not01.xhtml",
         "group": "27: The Endowment Effect"
       },
-      "footnotes": []
+      "footnotes": [],
+      "sourceBlockCount": 72,
+      "translatedBlockCount": 72,
+      "coverage": {
+        "expected": 72,
+        "translated": 72,
+        "missing": 0,
+        "duplicate": 0,
+        "withoutSource": 0
+      },
+      "sourceArchive": {
+        "location": "/my-book/thinking-fast-and-slow/sources/chapter-27.json",
+        "sha256": "7b49441a6d1824145381bfdd983b01956cdf76601646488e398dd049fc06ef6e",
+        "sizeBytes": 96223
+      },
+      "draftArchive": {
+        "location": "/my-book/thinking-fast-and-slow/drafts/chapter-27.json",
+        "sha256": "793f07a7cf1658bad8b7b133f06261666b74a5dd1b4e1f4d974a78ba52112bdd",
+        "sizeBytes": 35244
+      },
+      "storage": "private_library",
+      "sourceAuditNotes": "图11已目视核对，保留三条曲线、A/B/1和轴单位；估值表7.12/3.12/2.87美元全部保留。区分禀赋效应、为使用持有及为交换持有、收入效应与现状偏差；保留实验对照、交易数据及学派争议。末条尾注双重否定照录提示待核；历史研究未作外部事实核验。",
+      "proofreadingPath": "proofreading/chapter-27.md"
     },
     {
       "id": "chapter-28",
