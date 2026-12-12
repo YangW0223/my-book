@@ -1,6 +1,6 @@
 # 第 9 章 · 是否存在其他可能的原因？ · 第 12 版逐篇 TODO
 
-- **状态**：第 12 版原文已按 PDF 134–147 页分块保存；**中文初译尚未完成**，图表/版式核查与全部 G1–G5 均待执行。
+- **状态**：第 12 版 PDF 134–147 页已完成全章中文初译（82 个源译块）；图表/版式全页核查及三遍自检、独立审校、正式发布均未进行。详见 [问题台账](../issues/chapter-9.md)。
 - **英语原名**：Are There Rival Causes?。
 - **唯一来源**：Twelfth Edition，Pearson 2018；PDF 物理页 **134–147**；整份 PDF SHA-256 `0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544`。
 - **预计工作量**：约 4,941 英文词（仅用于规划）。
@@ -10,25 +10,25 @@
 
 ## G0｜原文与版面定位
 
-- [ ] 重新打开第 12 版 PDF 并现场比对整份文件 SHA-256；确认本篇物理页、英文首尾及印刷页标记。
+- [x] 本轮重新打开第 12 版原 PDF，整文件 SHA-256 与 `0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544` 一致，物理页 134–147／印刷页 119–132 已定位。
 - [ ] 对照可视页核查所有主标题、子标题、列表、图、表、框图、图注、引文、作者原注、练习、答案及跨页连接；记录缺失/非适用项。
 - [ ] 已创建 `sources/chapter-9.json` 原文来源块，文本与物理页码已程序核对；**图表顺序、可视 PDF 完整性尚未核验，故此项整体不勾选**。
-- [ ] 为本篇术语、数字、语义限定、例题原作者立场和疑点建立可复查的来源记录。
+- [x] 已将数字、因果术语、原书假说、跨页图表与示范回答疑点登记到 `issues/chapter-9.md`，11 项均待审校（OPEN）。
 
 ## G1｜按原文实际结构翻译
 
-- [ ] T01：翻译 **When to Look for Rival Causes**，逐块核对原文上下文，保留论证功能与图文关系。
-- [ ] T02：翻译 **The Pervasiveness of Rival Causes**，逐块核对原文上下文，保留论证功能与图文关系。
-- [ ] T03：翻译 **Detecting Rival Causes**，逐块核对原文上下文，保留论证功能与图文关系。
-- [ ] T04：翻译 **The Cause or a Cause**，逐块核对原文上下文，保留论证功能与图文关系。
-- [ ] T05：翻译 **Multiple Perspectives as a Guide to Rival Causes**，逐块核对原文上下文，保留论证功能与图文关系。
-- [ ] T06：翻译 **Confusing Causation with Association**，逐块核对原文上下文，保留论证功能与图文关系。
-- [ ] T07：翻译 **Confusing “After This” with “Because of This”**，逐块核对原文上下文，保留论证功能与图文关系。
-- [ ] T08：翻译 **Explaining Individual Events or Acts**，逐块核对原文上下文，保留论证功能与图文关系。
-- [ ] T09：翻译 **Evaluating Rival Causes**，逐块核对原文上下文，保留论证功能与图文关系。
-- [ ] T10：翻译 **Rival Causes and Your Own Communication**，逐块核对原文上下文，保留论证功能与图文关系。
-- [ ] T11：翻译 **Practice Exercises and Sample Responses**，逐块核对原文上下文，保留论证功能与图文关系。
-- [ ] 合并全部自然小节，确保每个实有英文来源块都有对应中文译文，不重不漏、顺序正确；保存 `drafts/chapter-9.json`。
+- [x] T01：翻译 **When to Look for Rival Causes**，逐块核对原文上下文，保留论证功能与图文关系。
+- [x] T02：翻译 **The Pervasiveness of Rival Causes**，逐块核对原文上下文，保留论证功能与图文关系。
+- [x] T03：翻译 **Detecting Rival Causes**，逐块核对原文上下文，保留论证功能与图文关系。
+- [x] T04：翻译 **The Cause or a Cause**，逐块核对原文上下文，保留论证功能与图文关系。
+- [x] T05：翻译 **Multiple Perspectives as a Guide to Rival Causes**，逐块核对原文上下文，保留论证功能与图文关系。
+- [x] T06：翻译 **Confusing Causation with Association**，逐块核对原文上下文，保留论证功能与图文关系。
+- [x] T07：翻译 **Confusing “After This” with “Because of This”**，逐块核对原文上下文，保留论证功能与图文关系。
+- [x] T08：翻译 **Explaining Individual Events or Acts**，逐块核对原文上下文，保留论证功能与图文关系。
+- [x] T09：翻译 **Evaluating Rival Causes**，逐块核对原文上下文，保留论证功能与图文关系。
+- [x] T10：翻译 **Rival Causes and Your Own Communication**，逐块核对原文上下文，保留论证功能与图文关系。
+- [x] T11：翻译 **Practice Exercises and Sample Responses**，逐块核对原文上下文，保留论证功能与图文关系。
+- [x] 依据现有 82 个来源块建立 `drafts/chapter-9.json` 中文初译，ID 逐一匹配；结构检查不等于语义审核。
 - [ ] 更新本篇 TODO、全书进度与 manifest 的**真实**草稿状态；确认草稿远端存在后才标记本篇已提交。
 
 ## G2｜三遍自检与不同审校者独立对校
@@ -49,9 +49,9 @@
 
 ## 待填执行证据
 
-- 原版 PDF SHA-256 `0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544`；英文源文 `asking-the-right-questions/sources/chapter-9.json` 共 82 块；**中文草稿尚未生成**。
+- PDF SHA-256 `0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544`；现有英文来源 82 块、对应中文初译 82 块，见 `drafts/chapter-9.json`；文件内容最终 SHA-256 在 G2 时记录。
 - 可视页面检查：尚未完成；需要核对图文、小节和跨页续句。
-- 草稿 commit：无。
+- 草稿 commit：本篇提交并回读远端时核验；不代表独审或正式发布。
 - 译者三遍自检：未开始。
 - 独立审校者及通过结论：无。
 - 正式发布：无。

@@ -227,7 +227,7 @@
     {
       "id": "chapter-9",
       "kind": "chapter",
-      "status": "in_progress",
+      "status": "draft",
       "pdfPages": [
         134,
         147
@@ -235,11 +235,14 @@
       "title": "Are There Rival Causes?",
       "titleZhWorking": "是否存在其他可能的原因？",
       "estimatedEnglishWords": 4941,
-      "chapterSectionAuditStatus": "Original source text extracted, full visual audit and G1 Chinese translation pending",
+      "chapterSectionAuditStatus": "English source 82 blocks paired with Chinese initial draft; visual layout of Figure page 142 and Exhibit 9-1 page 143 pending",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/chapter-9.json",
-      "sourceBlockCount": 82
+      "sourceBlockCount": 82,
+      "draftPath": "drafts/chapter-9.json",
+      "issueLogPath": "issues/chapter-9.md",
+      "openIssueCount": 11
     },
     {
       "id": "chapter-10",
@@ -372,5 +375,5 @@
     }
   ],
   "lastPlanningAudit": "2026-12-12: PDF metadata, TOC, bookmarks and section boundary audit completed; full visual QA not yet performed",
-  "lastContentProgressAudit": "2026-12-12: chapter 8 initial Chinese draft 19 PDF page blocks; all review issues remain OPEN"
+  "lastContentProgressAudit": "2026-12-12: chapters 1–9 have Chinese initial drafts; chapter 9 review OPEN"
 }
