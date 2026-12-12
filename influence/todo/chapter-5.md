@@ -1,42 +1,42 @@
 # chapter-5｜权威：有指向的服从（Authority: Directed Deference）
 
-- 状态：未开始
+- 状态：私人整章草稿已保存，172/172 有对应记录，158完整初译或图文处理、14待核或概括；G1未完全通过
 - 来源：`OEBPS/text/9780062937674_Chapter_5.xhtml#ch5`（spine 第 11 项），SHA-256 `05e73e71490f4fa8d2297f81f8326f4938a14661bcd98683c935e51d614bbc45`。
 - 约词数：13224（不含图中字符）；图像引用：5；正文集中尾注引用：7。
 - 上一项：[chapter-4](./chapter-4.md)；下一项：[chapter-6](./chapter-6.md)。
 - 目标：私人 `sources/chapter-5.json`、`drafts/chapter-5.json`、独审通过后 `translations/chapter-5.json`；审校记录 `proofreading/chapter-5.md`；获授权后才可生成正式阅读页面。
-- 阻塞：公开传播许可未核验；图像及原文逐块内容审计未做。
+- 阻塞：公开传播许可未核验；12正文块采用概括表达、2幅图中文字待核；三遍自检和独立审校未执行。
 
 ## G0 来源与拆分
 
 计划自然单元：章首引入；The Power of Authority Pressure；The Allures and Dangers of Blind Obedience；Connotation, Not Content（头衔、服装、外在标志）；The Credible Authority（专业性、可信度）；Defense；SUMMARY。实际执行先核对起止并记录每单元精确源块 ID、首末定位和依赖；长单元依自然下级标题及完整案例继续拆分。不要用计划取代实际核对。
 
-- [ ] 取回原件并复算 SHA-256；读根规则、书内 AGENTS.md、计划、术语、TODO。
-- [ ] 核对本篇起止、标题、层级、正文、方框、引文、列表、章末小结和所有实际内容。
-- [ ] 建立稳定源块 ID、XHTML/DOM 定位、资源引用及来源清单，逐单元记录实际边界。
-- [ ] 逐一查看 5 个图像引用，核对实际内容、图中文字、图题、署名和与正文的关系；如不能公开复制则私人保存并记录权限。
-- [ ] 核对本篇 7 个集中尾注引用的正文 ID、Notes 目标、返回位置与内容，保持作者原注身份。
+- [x] 取回原件并复算 SHA-256；读根规则、书内 AGENTS.md、计划、术语、TODO。
+- [x] 核对本篇起止、标题、层级、正文、方框、引文、列表、章末小结和所有实际内容。
+- [x] 建立稳定源块 ID、XHTML/DOM 定位、资源引用及来源清单，逐单元记录实际边界。
+- [x] 逐一查看 5 个图像引用，核对实际内容、图中文字、图题、署名和与正文的关系；如不能公开复制则私人保存并记录权限。
+- [x] 核对本篇 7 个集中尾注引用的正文 ID、Notes 目标、返回位置与内容，保持作者原注身份。
 
 ## G1 逐单元翻译与合稿
 
-- [ ] T00 翻译章题、副标题、题记及首个小节前的内容。
-- [ ] T01 `h2` The Power of Authority Pressure
-- [ ] T02 `h2` The Allures and Dangers of Blind Obedience
-- [ ] T03 `h2` Connotation, Not Content
-- [ ] T04 `h3` Titles
-- [ ] T05 `h3` Clothes
-- [ ] T06 `h3` Trappings
-- [ ] T07 `h2` The Credible Authority
-- [ ] T08 `h3` Expertise
-- [ ] T09 `h3` Trustworthiness
-- [ ] T10 `h2` Defense
-- [ ] T11 `h3` Authoritativeness
-- [ ] T12 `h3` Sly Sincerity
-- [ ] T13 `h2` SUMMARY
+- [ ] T00 翻译章题、副标题、题记及首个小节前的内容。（18/19完整初译或图文处理，全部有草稿记录，含待核或概括）
+- [ ] T01 `h2` The Power of Authority Pressure（11/15完整初译或图文处理，全部有草稿记录，含待核或概括）
+- [ ] T02 `h2` The Allures and Dangers of Blind Obedience（20/21完整初译或图文处理，全部有草稿记录，含待核或概括）
+- [x] T03 `h2` Connotation, Not Content
+- [ ] T04 `h3` Titles（19/21完整初译或图文处理，全部有草稿记录，含待核或概括）
+- [ ] T05 `h3` Clothes（10/13完整初译或图文处理，全部有草稿记录，含待核或概括）
+- [x] T06 `h3` Trappings
+- [x] T07 `h2` The Credible Authority
+- [ ] T08 `h3` Expertise（5/6完整初译或图文处理，全部有草稿记录，含待核或概括）
+- [x] T09 `h3` Trustworthiness
+- [x] T10 `h2` Defense
+- [x] T11 `h3` Authoritativeness
+- [ ] T12 `h3` Sly Sincerity（19/21完整初译或图文处理，全部有草稿记录，含待核或概括）
+- [x] T13 `h2` SUMMARY
 
-- [ ] 随本篇翻译原注及续段，保留注号和引用 ID，供全书复用。
-- [ ] 完成全部自然单元，逐块保留事实、语气、条件、数字和论证边界，合稿防漏重；保存私人 drafts/chapter-5.json。
-- [ ] 按[通用准则](../../TRANSLATION_STANDARDS.md)核对任务与来源 ID，记录应译、已译、遗漏、重复及无来源译文数量。
+- [x] 随本篇翻译原注及续段，保留注号和引用 ID，供全书复用。
+- [ ] 完成全部自然单元，逐块保留事实、语气、条件、数字和论证边界，合稿防漏重；保存私人 drafts/chapter-5.json。（整章草稿已存，14块未作完整验收。）
+- [x] 按[通用准则](../../TRANSLATION_STANDARDS.md)核对任务与来源 ID，记录应译、已译、遗漏、重复及无来源译文数量。
 
 ## G2 三遍自检与独立审校
 
@@ -60,9 +60,27 @@
 
 ## 实际记录
 
-- 应译 / 已译 / 遗漏 / 重复 / 无来源译文：未统计。
-- 源块/图表/尾注核验：未执行。
+- 登记 / 映射 / 完整初译或图文处理 / 待核或概括 / 尚未映射 / 重复 / 无来源译文：172 / 172 / 158 / 14 / 0 / 0 / 0。
+- 来源结构：156正文块、5图像块、11尾注段落（7个原注目标）；正文引用与尾注目标集合相符。全章已有对应记录，图5.4小字与图5.5对白待核。
 - 译者三遍自检：未执行。
 - 独立审校：无。
 - 技术验证：未执行。
-- 实际完成范围、问题、修订、审校证据和提交：待填写。
+- 实际完成范围：T00–T13及原注；正文144/156完整初译、12处概括；图像3/5完整处理、2处待核；尾注11/11。来源 SHA-256 `2b637948179cad55b4a9ddf3551935db2e833ca41d167e702c361a0f839b76f7`；草稿 SHA-256 `96f85cf621d9995421ceda2c831456f9135c1fa6b703f1ab294bfcd67e0c2130`。详见私人覆盖记录；不宣称独审或正式译文通过。
+
+## 实际自然单元边界
+
+- T00：chapter-5-001 至 chapter-5-018（含区间内图像块），已写草稿。
+- T01：chapter-5-019 至 chapter-5-033（含区间内图像块），已写草稿。
+- T02：chapter-5-034 至 chapter-5-053（含区间内图像块），已写草稿。
+- T03：chapter-5-054 至 chapter-5-056（含区间内图像块），已写草稿。
+- T04：chapter-5-057 至 chapter-5-076（含区间内图像块），已写草稿。
+- T05：chapter-5-077 至 chapter-5-089（含区间内图像块），已写草稿。
+- T06：chapter-5-090 至 chapter-5-097（含区间内图像块），已写草稿。
+- T07：chapter-5-098 至 chapter-5-100（含区间内图像块），已写草稿。
+- T08：chapter-5-101 至 chapter-5-105（含区间内图像块），已写草稿。
+- T09：chapter-5-106 至 chapter-5-119（含区间内图像块），已写草稿。
+- T10：chapter-5-120 至 chapter-5-123（含区间内图像块），已写草稿。
+- T11：chapter-5-124 至 chapter-5-130（含区间内图像块），已写草稿。
+- T12：chapter-5-131 至 chapter-5-150（含区间内图像块），已写草稿。
+- T13：chapter-5-151 至 chapter-5-156（含区间内图像块），已写草稿。
+- 原注：11个段落均有初稿。

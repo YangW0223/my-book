@@ -594,15 +594,65 @@
       "imageReferences": 5,
       "noteReferences": 7,
       "plannedUnits": "章首引入；The Power of Authority Pressure；The Allures and Dangers of Blind Obedience；Connotation, Not Content（头衔、服装、外在标志）；The Credible Authority（专业性、可信度）；Defense；SUMMARY",
-      "status": "not_started",
-      "sourceAuditStatus": "structure_checked_content_audit_pending",
+      "status": "partial_draft",
+      "sourceAuditStatus": "source_blocks_registered_all_5_images_viewed",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/chapter-5.json",
       "draftPath": "drafts/chapter-5.json",
       "translationPath": "translations/chapter-5.json",
       "proofreadingPath": "proofreading/chapter-5.md",
-      "todoPath": "todo/chapter-5.md"
+      "todoPath": "todo/chapter-5.md",
+      "sourceBlockCount": 172,
+      "mappedBlockCount": 172,
+      "translatedBlockCount": 158,
+      "coverage": {
+        "expected": 172,
+        "mapped": 172,
+        "translated": 158,
+        "partial": 14,
+        "missing": 0,
+        "duplicate": 0,
+        "unmapped": 0,
+        "bodyText": {
+          "expected": 156,
+          "mapped": 156,
+          "translated": 144,
+          "partial": 12
+        },
+        "authorNotes": {
+          "expected": 11,
+          "mapped": 11,
+          "translated": 11,
+          "partial": 0,
+          "uniqueNoteTargets": 7,
+          "translatedNoteTargets": 7
+        },
+        "images": {
+          "expected": 5,
+          "mapped": 5,
+          "translated": 3,
+          "partial": 2
+        }
+      },
+      "draftArchive": {
+        "status": "uploaded_private_library",
+        "location": "/my-book/influence/drafts/chapter-5.json",
+        "sha256": "96f85cf621d9995421ceda2c831456f9135c1fa6b703f1ab294bfcd67e0c2130"
+      },
+      "sourceArchive": {
+        "location": "/my-book/influence/sources/chapter-5.json",
+        "sha256": "2b637948179cad55b4a9ddf3551935db2e833ca41d167e702c361a0f839b76f7"
+      },
+      "proofreadingArchive": {
+        "location": "/my-book/influence/proofreading/chapter-5.md",
+        "status": "coverage_record_only"
+      },
+      "pendingItems": [
+        "正文018、021、027、032、033、036、068、075、083–085、141：涉及危险行为、欺骗性操作或案例的具体细节采用概括表达；未作为完整逐句翻译验收。",
+        "图5.4广告小字、图5.5模糊对白待核。",
+        "三遍自检及独立审校未执行。"
+      ]
     },
     {
       "id": "chapter-6",
@@ -920,6 +970,6 @@
     "independentReviewPassedCount": 0,
     "publishedChapterCount": 0,
     "status": "preparing",
-    "partialDraftCount": 3
+    "partialDraftCount": 4
   }
 }
