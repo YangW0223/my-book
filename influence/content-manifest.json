@@ -317,15 +317,58 @@
       "imageReferences": 3,
       "noteReferences": 8,
       "plannedUnits": "章首引入；Click, Run；Simplifying by Betting the Shortcut Odds；The Profiteers；Jujitsu；SUMMARY",
-      "status": "not_started",
-      "sourceAuditStatus": "structure_checked_content_audit_pending",
+      "status": "partial_draft",
+      "sourceAuditStatus": "source_blocks_registered_image_small_print_pending",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/chapter-1.json",
       "draftPath": "drafts/chapter-1.json",
       "translationPath": "translations/chapter-1.json",
       "proofreadingPath": "proofreading/chapter-1.md",
-      "todoPath": "todo/chapter-1.md"
+      "todoPath": "todo/chapter-1.md",
+      "sourceBlockCount": 116,
+      "translatedBlockCount": 115,
+      "mappedBlockCount": 116,
+      "coverage": {
+        "expected": 116,
+        "mapped": 116,
+        "translated": 115,
+        "partial": 1,
+        "missing": 0,
+        "duplicate": 0,
+        "unmapped": 0,
+        "bodyText": {
+          "expected": 98,
+          "translated": 98
+        },
+        "authorNotes": {
+          "expected": 15,
+          "translated": 15,
+          "uniqueNoteTargets": 8
+        },
+        "images": {
+          "expected": 3,
+          "mapped": 3,
+          "partial": 1
+        }
+      },
+      "draftArchive": {
+        "status": "uploaded_private_library",
+        "location": "/my-book/influence/drafts/chapter-1.json",
+        "sha256": "84a2f2f87371298d0d0c1064b5a37c709483e878eaf1f93a4e73783a5ad3fa04"
+      },
+      "sourceArchive": {
+        "location": "/my-book/influence/sources/chapter-1.json",
+        "sha256": "437a2ec2279400687c5ac59878074fd376739bef4661b047698a518d96b88597"
+      },
+      "proofreadingArchive": {
+        "location": "/my-book/influence/proofreading/chapter-1.md",
+        "status": "coverage_record_only"
+      },
+      "pendingItems": [
+        "chapter-1-image-01: 图1.1底部一行细小文字待可靠辨认；G1 未完全通过。",
+        "三遍自检及独立审校均未执行。"
+      ]
     },
     {
       "id": "chapter-2",
@@ -730,6 +773,7 @@
     "draftCount": 6,
     "independentReviewPassedCount": 0,
     "publishedChapterCount": 0,
-    "status": "preparing"
+    "status": "preparing",
+    "partialDraftCount": 1
   }
 }
