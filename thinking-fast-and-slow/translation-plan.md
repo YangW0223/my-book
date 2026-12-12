@@ -26,7 +26,7 @@
 | 12 | chapter | 第 8 章 · 判断如何发生 | 9781429969352_ch08.xhtml | 2761 | [chapter-8](./todo/chapter-8.md) | 私人草稿已保存，待自检 |
 | 13 | chapter | 第 9 章 · 回答一个更容易的问题 | 9781429969352_ch09.xhtml、footnote2.xhtml、footnote3.xhtml、footnote4.xhtml、footnote5.xhtml、footnote6.xhtml | 2750 | [chapter-9](./todo/chapter-9.md) | 私人草稿已保存，待自检 |
 | 14 | part_divider | 第2部分 · 启发式与偏差 | 9781429969352_pt02.xhtml | 5 | [part-2](./todo/part-2.md) | 私人草稿已保存，待自检 |
-| 15 | chapter | 第 10 章 · 小数定律 | 9781429969352_ch10.xhtml | 4212 | [chapter-10](./todo/chapter-10.md) | 未开始 |
+| 15 | chapter | 第 10 章 · 小数定律 | 9781429969352_ch10.xhtml | 4212 | [chapter-10](./todo/chapter-10.md) | 私人草稿已保存，待自检 |
 | 16 | chapter | 第 11 章 · 锚定效应 | 9781429969352_ch11.xhtml | 4100 | [chapter-11](./todo/chapter-11.md) | 未开始 |
 | 17 | chapter | 第 12 章 · 可得性的科学 | 9781429969352_ch12.xhtml | 2818 | [chapter-12](./todo/chapter-12.md) | 未开始 |
 | 18 | chapter | 第 13 章 · 可得性、情绪与风险 | 9781429969352_ch13.xhtml | 3391 | [chapter-13](./todo/chapter-13.md) | 未开始 |
@@ -121,3 +121,5 @@
 - 2026-12-12：chapter-9 初稿 80 块已存私人工作区（无独立审校）；源稿 SHA 与路径详见 content-manifest.json。
 
 - 2026-12-12：part-2 初稿 2 块已存私人工作区（无独立审校）；源稿 SHA 与路径详见 content-manifest.json。
+
+- 2026-12-12：chapter-10 初稿 59 块已存私人工作区（无独立审校）；源稿 SHA 与路径详见 content-manifest.json。

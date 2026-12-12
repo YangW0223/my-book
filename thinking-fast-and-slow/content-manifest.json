@@ -36,7 +36,7 @@
     "chapterCount": 38,
     "partCount": 5,
     "trackedUnits": 55,
-    "draftCount": 14,
+    "draftCount": 15,
     "independentReviewedCount": 0,
     "publishedCount": 0,
     "spineCoverage": 70
@@ -760,7 +760,7 @@
         "Cause and Chance",
         "Speaking of the Law of Small Numbers"
       ],
-      "status": "not_started",
+      "status": "draft",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "number": 10,
@@ -770,7 +770,29 @@
         "file": "OEBPS/9781429969352_not01.xhtml",
         "group": "10: The Law of Small Numbers"
       },
-      "footnotes": []
+      "footnotes": [],
+      "sourceBlockCount": 59,
+      "translatedBlockCount": 59,
+      "coverage": {
+        "expected": 59,
+        "translated": 59,
+        "missing": 0,
+        "duplicate": 0,
+        "withoutSource": 0
+      },
+      "sourceArchive": {
+        "location": "/my-book/thinking-fast-and-slow/sources/chapter-10.json",
+        "sha256": "c38ca8031d6aa46d4a122b99b3258afc38bc3c9cb856706d7d826c2625e05d82",
+        "sizeBytes": 75834
+      },
+      "draftArchive": {
+        "location": "/my-book/thinking-fast-and-slow/drafts/chapter-10.json",
+        "sha256": "bc7b3b1ae2eb261d69e6791334b005153b6e67d587750ce9d9a3a3423ba31236",
+        "sizeBytes": 29605
+      },
+      "storage": "private_library",
+      "sourceAuditNotes": "保留原始抽样概率、调查数字、婴儿性别序列、学校规模统计和投资金额；六条尾注均关联正文，解释性注释已翻译。关于篮球热手现象的历史研究表述按原文保留，尚未核验后续研究。",
+      "proofreadingPath": "proofreading/chapter-10.md"
     },
     {
       "id": "chapter-11",
