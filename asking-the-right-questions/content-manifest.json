@@ -172,17 +172,17 @@
       "title": "What Words or Phrases Are Ambiguous?",
       "titleZhWorking": "哪些词语或短语存在歧义？",
       "estimatedEnglishWords": 6157,
-      "chapterSectionAuditStatus": "81/81 blocks PDF 52-66 3-pass translator self-reviewed. Corrected cross-page source placement 53/54 and 60/61; diagrams 55 and historical issues pending independent review.",
+      "chapterSectionAuditStatus": "Actual PDF pages 52–66 and 81 source/draft blocks reviewed; 7 historical items rechecked; 13 local defects corrected (14 translation blocks); independent confirmation pending.",
       "translatorSelfReviewStatus": "completed_pending_independent_review",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/chapter-4.json",
       "draftPath": "drafts/chapter-4.json",
       "sourceBlockCount": 81,
       "sourceSha256": "b411ca9033349d7744fecf10c409480f232cd80d8323cb082bb562de918af804",
-      "draftSha256": "92f661aa413416a3627cbe40ab4016c13c3edac99abaf9d11caf73ce7822e1aa",
+      "draftSha256": "d0d913ccd3c188ef1ce7c6181ffeccc51ed1853693a8c7e673784f446fc7e54e",
       "selfReviewReportPath": "proofreading/chapter-4.md",
       "issueLogPath": "issues/chapter-4.md",
-      "openIssueCount": 7
+      "openIssueCount": 20
     },
     {
       "id": "chapter-5",
@@ -470,16 +470,16 @@
   "issueTriage": {
     "path": "issues/triage.json",
     "sourceSnapshot": "b3ffe256020b1dae16462b37f053e14b681a609f",
-    "totalUnclosed": 171,
+    "totalUnclosed": 184,
     "counts": {
-      "recorded_defect": 62,
+      "recorded_defect": 75,
       "translation_risk": 27,
       "source_question": 17,
       "visual_task": 18,
       "acceptance_check": 47
     },
     "statusCounts": {
-      "fixed_pending_review": 62,
+      "fixed_pending_review": 75,
       "needs_verification": 44,
       "layout_pending": 18,
       "pending_check": 47

@@ -41,3 +41,28 @@
 - **P1**：原文 `those who tan` 无频率限定，旧译“经常晒黑皮肤的人”增加 `经常`，已去掉；此处研究观点仍是原书示例材料，不当作已经当代医学核实的事实。
 - **P2**：`p55-007` 清除来源并无的“（图题）”作者正文备注，图示归属仍保留在来源块。
 - 修订后草稿 SHA-256 `92f661aa413416a3627cbe40ab4016c13c3edac99abaf9d11caf73ce7822e1aa`。`issues/chapter-4.md` 中记录待另一审校者复核歧义与原图，G2仍未通过。
+
+
+## 2026-12-12 · 第4章全单元原件复核
+
+- 固定受审提交 `32f9799232e6f5eac7800f58bfdfe4ce6b9ee5ec`，实际原件重新计算SHA-256 `0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544`，191页。本轮查看实际PDF52–66页15页渲染及提取文字。受审源/旧稿SHA-256 `b411ca9033349d7744fecf10c409480f232cd80d8323cb082bb562de918af804` / `92f661aa413416a3627cbe40ab4016c13c3edac99abaf9d11caf73ce7822e1aa` 与manifest一致。
+- 实际阅读81/81英中块，核对定义、例题、四条关键词语图示、三篇练习和两篇示范答案。按实际PDF默认提取顺序规范化英数字符，SHA一致13/15页，计数一致15/15页；不匹配页52、58，不以字符计数或哈希替代语义及视觉顺序核验。
+- 历史7项补证，新增13项（P1 6、P2 7），修改14个译文块；其余67块保持。PDF66页原书texts及reduced cost argument疑点均保留，译注候选与作者正文分离，不自行更正原书。图示、独立审校与正式发布未放行。
+
+| ID／来源块 | 等级 | 英文依据 | 修订原因 |
+|---|---|---|---|
+| C4-IND-01 · p53-005 | P2 | difficult to judge | 原书判断推理质量很困难，并未说绝对无法判断。 |
+| C4-IND-02 · p54-002 | P2 | what can and should be avoided is ambiguity in an argument | 原文没有额外添加'妨碍判断'及'尽量'限定，保留原书此处提出的要求。 |
+| C4-IND-03 · p55-002 | P1 | refers less and less to particular, specific instances | 抽象程度描述词义越来越不针对具体实例，而非词所指的实例数量越来越少；原译可能误导读者理解抽象概念。 |
+| C4-IND-04 · p56-003 | P2 | you just cannot ... agree with the reasoning | 作者明确要求歧义消除前不能认同推理，原译弱化为不能贸然接受。 |
+| C4-IND-05 · p57-002/p57-003 | P2 | Advertisers intentionally engage in ambiguity; italicized words or phrases | 移除无原文依据的可能限定；恢复广告例句两处斜体，保留歧义识别教学设计。 |
+| C4-IND-06 · p57-006/p57-006 | P1 | we should put limits on tanning; amount of time spent tanning | 历史C4-07修订仍残留将tanning缩窄为日光浴的译法，并增加'每次'时间范围；统一晒黑行为并保留时长的开放含义。 |
+| C4-IND-07 · p58-003 | P2 | typically your only guide | 原译主要线索弱化only；原书typically已限定通常情况下。 |
+| C4-IND-08 · p60-002 | P1 | degree to which you will want to agree | 作者强调定义会改变接受论证的程度，并非仅二元地决定是否接受。 |
+| C4-IND-09 · p60-005 | P2 | ignore any reason containing ambiguity | 原译暂时不采用加入时间限定，原书建议在无法判断可接受性时不予考虑。 |
+| C4-IND-10 · p61-003 | P2 | the more likely we will need to clarify it | 原文为可能性随抽象程度增加，并非所有较抽象词语一律需要澄清。 |
+| C4-IND-11 · p63-006 | P1 | more cost-effective | 成本效益不仅指节省支出，原译缩窄了本章要检视的抽象概念。 |
+| C4-IND-12 · p64-003 | P1 | give citizens more spending power | 消费能力不等同可支配收入；原译替换了经济概念。 |
+| C4-IND-13 · p66-002 | P1 | the texts are said to “cost less” | 实际PDF66页写texts，虽与练习中tablets更便宜相矛盾，不得静默改正。按原文恢复课本，矛盾与reduced cost argument均在译注候选记录保留。 |
+
+- 新草稿SHA-256 `d0d913ccd3c188ef1ce7c6181ffeccc51ed1853693a8c7e673784f446fc7e54e`，全部英文块和ID不变，与manifest同步。所有修订均待真正独立审校确认；未证实独立审校者身份或隔离代理，G2–G5仍未放行。
