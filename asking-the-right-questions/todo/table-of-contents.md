@@ -46,3 +46,8 @@
 - 译者三遍自检：**143/143 条完成**。修改和文件 SHA-256 见 `proofreading/table-of-contents.md`；独立审校仍未执行。
 - 独立审校者及通过结论：无。
 - 正式发布：无。
+
+## 2026-12-12 · 审前目录映射校验
+
+- 来源143个条目：142个阿拉伯数字页码符合+15页转换；Preface罗马xi映射PDF12；所有143项落在其目标章节物理页范围内。参见[preflight-table-of-contents.md](../proofreading/preflight-table-of-contents.md)。
+- 本轮是程序页码与版面定向核对，不证明独立语义审校，G2/G3–G5保持未完成。
