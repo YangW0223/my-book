@@ -886,15 +886,64 @@
       "imageReferences": 1,
       "noteReferences": 1,
       "plannedUnits": "章首引入；Primitive Automaticity；Modern Automaticity；Shortcuts Shall Be Sacred；SUMMARY",
-      "status": "not_started",
-      "sourceAuditStatus": "structure_checked_content_audit_pending",
+      "status": "draft",
+      "sourceAuditStatus": "source_blocks_registered_all_1_images_viewed",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/chapter-9.json",
       "draftPath": "drafts/chapter-9.json",
       "translationPath": "translations/chapter-9.json",
       "proofreadingPath": "proofreading/chapter-9.md",
-      "todoPath": "todo/chapter-9.md"
+      "todoPath": "todo/chapter-9.md",
+      "sourceBlockCount": 45,
+      "mappedBlockCount": 45,
+      "translatedBlockCount": 45,
+      "coverage": {
+        "expected": 45,
+        "mapped": 45,
+        "translated": 45,
+        "partial": 0,
+        "missing": 0,
+        "duplicate": 0,
+        "unmapped": 0,
+        "bodyText": {
+          "expected": 43,
+          "mapped": 43,
+          "translated": 43,
+          "partial": 0
+        },
+        "authorNotes": {
+          "expected": 1,
+          "mapped": 1,
+          "translated": 1,
+          "partial": 0,
+          "uniqueNoteTargets": 1,
+          "translatedNoteTargets": 1
+        },
+        "images": {
+          "expected": 1,
+          "mapped": 1,
+          "translated": 1,
+          "partial": 0
+        }
+      },
+      "draftArchive": {
+        "status": "uploaded_private_library",
+        "location": "/my-book/influence/drafts/chapter-9.json",
+        "sha256": "0309daf9513cae13622a46687c21be02612c4f23dd6e3fa0535ebdeef2233194"
+      },
+      "sourceArchive": {
+        "location": "/my-book/influence/sources/chapter-9.json",
+        "sha256": "0ff78da67f1a4a507307396b178b93a02309583008e7be6d4b4628c7edfa1aa5"
+      },
+      "proofreadingArchive": {
+        "location": "/my-book/influence/proofreading/chapter-9.md",
+        "status": "coverage_record_only"
+      },
+      "pendingItems": [
+        "原文历史统计与作者措辞待语义审校；不作时代更新。",
+        "三遍自检及独立审校未执行。"
+      ]
     },
     {
       "id": "acknowledgments",
@@ -1120,7 +1169,7 @@
   "progress": {
     "totalSpineEntries": 25,
     "bodyChapters": 9,
-    "draftCount": 7,
+    "draftCount": 8,
     "independentReviewPassedCount": 0,
     "publishedChapterCount": 0,
     "status": "preparing",
