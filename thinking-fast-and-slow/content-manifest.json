@@ -36,7 +36,7 @@
     "chapterCount": 38,
     "partCount": 5,
     "trackedUnits": 55,
-    "draftCount": 6,
+    "draftCount": 7,
     "independentReviewedCount": 0,
     "publishedCount": 0,
     "spineCoverage": 70
@@ -340,7 +340,7 @@
         "Intelligence, Control, Rationality",
         "Speaking of Control"
       ],
-      "status": "not_started",
+      "status": "draft",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "number": 3,
@@ -350,7 +350,29 @@
         "file": "OEBPS/9781429969352_not01.xhtml",
         "group": "3: The Lazy Controller"
       },
-      "footnotes": []
+      "footnotes": [],
+      "sourceBlockCount": 79,
+      "translatedBlockCount": 79,
+      "coverage": {
+        "expected": 79,
+        "translated": 79,
+        "missing": 0,
+        "duplicate": 0,
+        "withoutSource": 0
+      },
+      "sourceArchive": {
+        "location": "/my-book/thinking-fast-and-slow/sources/chapter-3.json",
+        "sha256": "0457aa30245fe8d5084d1438d15101ec56430a24cd4184e87533f5b5d85822e3",
+        "sizeBytes": 93561
+      },
+      "draftArchive": {
+        "location": "/my-book/thinking-fast-and-slow/drafts/chapter-3.json",
+        "sha256": "90c6a8e11e10aa3b7aace2f94d15b9a1f8380f2a69e583ccf1670bad18bac504",
+        "sizeBytes": 33742
+      },
+      "storage": "private_library",
+      "sourceAuditNotes": "正文62块、集中尾注17块。无正文图像或表格；按原书定位短语关联尾注，保留原始参考文献；内部链接目标和锚点通过检查。保留心流、自我损耗、球棒与球、三段论、密歇根州/底特律、法官及延迟满足实验的原书数据和论证边界；涉及历史研究未作当代事实核验。仅初稿，三遍自检与独立审校均未开始。",
+      "proofreadingPath": "proofreading/chapter-3.md"
     },
     {
       "id": "chapter-4",
