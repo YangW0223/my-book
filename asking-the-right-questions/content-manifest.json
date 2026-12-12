@@ -81,7 +81,7 @@
     {
       "id": "chapter-1",
       "kind": "chapter",
-      "status": "not_started",
+      "status": "draft",
       "pdfPages": [
         16,
         30
@@ -89,9 +89,12 @@
       "title": "The Benefit and Manner of Asking the Right Questions",
       "titleZhWorking": "正确提问的益处与方法",
       "estimatedEnglishWords": 6159,
-      "chapterSectionAuditStatus": "toc_checked_full_visual_audit_pending",
+      "chapterSectionAuditStatus": "PDF text blocks 16–30 mapped; charts pages 20/22 and photo page 27 inspected; final content QA pending",
       "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started"
+      "independentReviewStatus": "not_started",
+      "sourcePath": "sources/chapter-1.json",
+      "draftPath": "drafts/chapter-1.json",
+      "sourceBlockCount": 76
     },
     {
       "id": "chapter-2",
@@ -340,5 +343,5 @@
     }
   ],
   "lastPlanningAudit": "2026-12-12: PDF metadata, TOC, bookmarks and section boundary audit completed; full visual QA not yet performed",
-  "lastContentProgressAudit": "2026-12-12: full twelfth-edition preface draft created; no reviews, 0/13 chapters"
+  "lastContentProgressAudit": "2026-12-12 (chapter 1 full initial draft, not reviewed)"
 }

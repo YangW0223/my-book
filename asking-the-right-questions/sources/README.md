@@ -12,3 +12,5 @@
 - [table-of-contents.json](./table-of-contents.json)：第 12 版 PDF 第 6–10 页，143 条目录与章节小节条目，包含原书印刷页码与目标物理页。
 
 - [preface.json](./preface.json)：第 12 版序言 PDF 第 12–15 页，32 块；包含七项新版特点、致谢、两个博客和 MyWritingLab 介绍。
+
+- [chapter-1.json](./chapter-1.json)：第 1 章 PDF 第 16–30 页，76 个英文原文块；图表 PDF 20/22 页、照片 PDF 27 页和来源原注已定位。

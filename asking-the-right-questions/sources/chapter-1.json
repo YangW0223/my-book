@@ -1,0 +1,629 @@
+{
+  "id": "chapter-1",
+  "kind": "chapter",
+  "number": 1,
+  "titleEn": "The Benefit and Manner of Asking the Right Questions",
+  "originalSha256": "0dfa4515a57c7b4542bff9ef7c7ad43f8ba75c90ae78f39b7796a6a93a495544",
+  "originalFile": "Asking the Right Questions A Guide to Critical Thinking (M. Neil Browne, Stuart M. Keeley) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+  "pdfPages": [
+    16,
+    30
+  ],
+  "printedPages": [
+    1,
+    15
+  ],
+  "format": "PDF",
+  "language": "en",
+  "blocks": [
+    {
+      "id": "p16-001",
+      "pdfPage": 16,
+      "printedPage": 1,
+      "kind": "layout_marker",
+      "text": "C h a p t e r"
+    },
+    {
+      "id": "p16-002",
+      "pdfPage": 16,
+      "printedPage": 1,
+      "kind": "body_or_heading",
+      "text": "1 The Benefit and Manner of Asking the Right Questions"
+    },
+    {
+      "id": "p16-003",
+      "pdfPage": 16,
+      "printedPage": 1,
+      "kind": "body_or_heading",
+      "text": "Learning Objectives 1. Contrast a world where no critical thinking is needed with the world we live in. 2. Understand the role of experts in forming our beliefs and conclusions. 3. Clarify the meaning of critical thinking. 4. Distinguish between weak-sense and strong-sense critical thinking. 5. Integrate the role of values with critical thinking. 6. Identify techniques for using critical thinking as a conversation stimulus."
+    },
+    {
+      "id": "p16-004",
+      "pdfPage": 16,
+      "printedPage": 1,
+      "kind": "body_or_heading",
+      "text": "The Noisy, Confused World we Live in This text encourages you to learn something we think can change your life for the better. That something is “critical thinking.” But there is an imaginary world that some of us inhabit where there is no need at all for critical thinking. In this imaginary world several conditions prevail:"
+    },
+    {
+      "id": "p16-005",
+      "pdfPage": 16,
+      "printedPage": 1,
+      "kind": "body_or_heading",
+      "text": "1. Anyone trying to persuade us of anything will always explain the disad- vantages of what he or she wants us to do. 2. Any time we are confused about one of life’s important questions, we can quickly find a dependable expert, authority, or wise person. Further- more, these voices of knowledge will all agree with one another. In short, we need not be anxious about what to do or believe because the"
+    },
+    {
+      "id": "p16-006",
+      "pdfPage": 16,
+      "printedPage": 1,
+      "kind": "layout_marker",
+      "text": "1"
+    },
+    {
+      "id": "p17-001",
+      "pdfPage": 17,
+      "printedPage": 2,
+      "kind": "running_header",
+      "text": "2 Chapter 1 • The Benefit and Manner of Asking the Right Questions"
+    },
+    {
+      "id": "p17-002",
+      "pdfPage": 17,
+      "printedPage": 2,
+      "kind": "body_or_heading",
+      "text": "wise ones will have the answer. Our task is simply to locate and listen to them. 3. Our minds are calm, engaged, reflective, and curious whenever faced with an important choice."
+    },
+    {
+      "id": "p17-003",
+      "pdfPage": 17,
+      "printedPage": 2,
+      "kind": "body_or_heading",
+      "text": "We hope you realize that the world we actually live in is nothing like the Never-Never Land we just described. In the real world, we are assaulted on all sides by others who insist that we must do what they tell us we should do. They know best. They know what we should wear, eat, buy, and believe. They claim to possess a truth that we must accept. They say they want to help us. They will not leave us alone to form our own understanding of who we should become. In a five-minute Internet search for the possible negative effects of yoga, we found the following cautionary concerns:"
+    },
+    {
+      "id": "p17-004",
+      "pdfPage": 17,
+      "printedPage": 2,
+      "kind": "body_or_heading",
+      "text": "1. uncontrolled release of fears, illnesses, sexual attachment, and terrifying archetypal formations from the unconscious; 2. pseudo death, pseudo psychosis, confusion, increased anxiety, panic attacks, suicidal patterns, depression, homicidal urges, and desire to self- mutilate; and 3. mania, psychosis, hallucination, depression and suicidal tendency, ner- vous breakdown, sudden surge of heart rate, chronic pain, and split personality."
+    },
+    {
+      "id": "p17-005",
+      "pdfPage": 17,
+      "printedPage": 2,
+      "kind": "body_or_heading",
+      "text": "Planning to end your yoga practice now? To make matters worse, those trying to persuade us do not play fair as they try to shape us. They tell us half-truths at best. The socialist does not explain the dangers of a large government. The conservative does not explain to us the severe inequality in our country that makes it very difficult for many of us to pull ourselves up by our bootstraps. The people selling us the latest jeans do not explain to us that the low prices they claim to charge are possible only because they exploit workers in Asia. The drug companies who tell us we need the yellow or blue pill to solve our problems do not explain to us that much of the research that supports the effectiveness of the drugs was paid for by the very companies selling you the drugs. We think you get the picture. But the scenario we are sketching here would not be much of a problem if we could depend on the wise people, the experts, to have the answers we need. If they could give us the right answers we could resist the noisy per- suaders. But when we need those who claim to have the answers, they are not there for us. They are often wrong, and they disagree among themselves. The next section emphasizes the significance of this reality for you and how you think. Chapter 13 will focus on ways in which our brains often fail us as we try to handle our messy, confusing world. Sometimes our brains perform amazing,"
+    },
+    {
+      "id": "p18-001",
+      "pdfPage": 18,
+      "printedPage": 3,
+      "kind": "running_header",
+      "text": "Chapter 1 • The Benefit and Manner of Asking the Right Questions 3"
+    },
+    {
+      "id": "p18-002",
+      "pdfPage": 18,
+      "printedPage": 3,
+      "kind": "body_or_heading",
+      "text": "imaginative, and complex tasks. But the human brain is frequently guided by what Daniel Kahneman calls “fast thinking” or “System 1 thinking.” Our brains often rely on patterns of thinking that get us into trouble. Fast thinking is auto- matic, immediate, and typically controlled by our emotions. Jonathan Haidt describes our reliance on emotion as a raging elephant tearing through the countryside with our rational tendencies taking the form of a tiny rider trying desperately to control the elephant’s passionate rampage."
+    },
+    {
+      "id": "p18-003",
+      "pdfPage": 18,
+      "printedPage": 3,
+      "kind": "body_or_heading",
+      "text": "Experts Cannot Rescue US, Despite what they Say We already made the point that if you expect to lean on experts as the tool with which to wade through the multitude of people wishing to own your mind, you are in for a big disappointment. They often sound as if they know far more than they do. They probably understand at some level that you are much more likely to listen to them when they sound certain about what they claim to be true. So, they give you what you want to hear. But we want to drive this point home to you by providing three exam- ples from David Freedman’s important 2010 book, Wrong: Why Experts Keep Failing Us:"
+    },
+    {
+      "id": "p18-004",
+      "pdfPage": 18,
+      "printedPage": 3,
+      "kind": "body_or_heading",
+      "text": "1. Should you stay out of the sun? The U.S. Centers for Disease Control and Prevention says that exposure to the sun’s ultraviolet rays may be the most important factor influencing the development of skin cancer. In short, stay out of the sun. But wait. The World Health Organization says exposure to ultraviolet light is a minor contributor to disease in the world. Then to confuse us all the more they add that too little exposure to the sun may cause more disease in the world than does exposure to the sun. 2. Does it make sense to buy a pet as a means of having better health? The American Heart Association says that many studies have demonstrated the positive effect of pet ownership on the owner’s health. However, a reliable study in Finland found that pet ownership is linked to poor health. 3. Do cell phones emit harmful radiation? The director of the International Epidemiology Institute says there is no basis for believing that cell phones produce harmful emissions. But an expert linked to a South Carolina hospital has a quite different response to this question. He claims there is sufficient evidence to justify a health advisory warning about the link between cell phones and cancer."
+    },
+    {
+      "id": "p18-005",
+      "pdfPage": 18,
+      "printedPage": 3,
+      "kind": "body_or_heading",
+      "text": "Experts provide us with more or less reasonable assertions. They give us the materials for a thoughtful decision. But we are the carpenters who must measure and construct those assertions into a decision that is ours. We need to be very careful here. We are definitely not saying that experts cannot be helpful. Indeed, we cannot function without depending on people"
+    },
+    {
+      "id": "p19-001",
+      "pdfPage": 19,
+      "printedPage": 4,
+      "kind": "running_header",
+      "text": "4 Chapter 1 • The Benefit and Manner of Asking the Right Questions"
+    },
+    {
+      "id": "p19-002",
+      "pdfPage": 19,
+      "printedPage": 4,
+      "kind": "body_or_heading",
+      "text": "who we think might have knowledge we can use. In a sense, we are encour- aging you to pay even more attention to experts than you might already give them. But, as will be clear soon, we need to listen to experts of many different kinds, sorting and discarding as we listen and evaluate. We listen to them to construct our answer. We do not listen to them to follow their advice, as if we were but a helpless lamb or a puppet on the expert’s string."
+    },
+    {
+      "id": "p19-003",
+      "pdfPage": 19,
+      "printedPage": 4,
+      "kind": "body_or_heading",
+      "text": "The Necessity of Relying on our Mind Once we have a clear grasp of where we live in the sense of the environment in which we make decisions, we come face to face with a heavy responsibility:"
+    },
+    {
+      "id": "p19-004",
+      "pdfPage": 19,
+      "printedPage": 4,
+      "kind": "body_or_heading",
+      "text": "WE MUST ASSERT RATIONAL CONTROL OF OUR BELIEFS AND CONCLUSIONS. THE ALTERNATIVE IS BEING THE MENTAL SLAVE OF THE LAST PERSON WE ENCOUNTERED."
+    },
+    {
+      "id": "p19-005",
+      "pdfPage": 19,
+      "printedPage": 4,
+      "kind": "body_or_heading",
+      "text": "Critical thinking teaches you skills and attitudes that make you proud to have rationally discovered answers that make sense to you. Critical thinking encourages you to listen to and learn from others, while at the same time weighing the quality of what others say. In this regard, you are learning that we must depend on others, but only selectively. Critical thinking thereby liber- ates you, empowering you to be the supervisor of who you are becoming."
+    },
+    {
+      "id": "p19-006",
+      "pdfPage": 19,
+      "printedPage": 4,
+      "kind": "body_or_heading",
+      "text": "Critical Thinking to the Rescue Listening and reading critically—that is, reacting with systematic evaluation to what you have heard and read—requires a set of skills and attitudes. These skills and attitudes are built around a series of related critical questions. While we will learn these questions one by one, our goal is to be able to use them as a unit to identify the best decision available. Ideally, asking these questions will become part of who you are, not just something you studied in a book. Critical thinking, as we will use the term, refers to evaluation skills activated by the following:"
+    },
+    {
+      "id": "p19-007",
+      "pdfPage": 19,
+      "printedPage": 4,
+      "kind": "body_or_heading",
+      "text": "1. awareness of a set of interrelated critical questions; 2. ability to ask and answer these critical questions in an appropriate ­manner; and 3. desire to actively use the critical questions."
+    },
+    {
+      "id": "p19-008",
+      "pdfPage": 19,
+      "printedPage": 4,
+      "kind": "body_or_heading",
+      "text": "The goal of this text is to encourage you in all three of these dimensions. Questions require the person being asked the question to do something in response. By our questions, we are saying to the person, “I am curious”; “I want to know more”; “help me.” This request shows respect for the other per- son. Critical questions exist to inform and provide direction for all who hear them. In that respect, critical thinking begins with the desire to improve what"
+    },
+    {
+      "id": "p20-001",
+      "pdfPage": 20,
+      "printedPage": 5,
+      "kind": "running_header",
+      "text": "Chapter 1 • The Benefit and Manner of Asking the Right Questions 5"
+    },
+    {
+      "id": "p20-002",
+      "pdfPage": 20,
+      "printedPage": 5,
+      "kind": "body_or_heading",
+      "text": "we think. The critical questions are also useful in improving your own writing and speaking because they will assist you when you"
+    },
+    {
+      "id": "p20-003",
+      "pdfPage": 20,
+      "printedPage": 5,
+      "kind": "body_or_heading",
+      "text": "1. react critically to an essay or to evidence presented in a textbook, in a periodical, or on a Web site; 2. judge the quality of a lecture or a speech; 3. form a persuasive argument; 4. write an essay based on a reading assignment; or 5. participate in class."
+    },
+    {
+      "id": "p20-004",
+      "pdfPage": 20,
+      "printedPage": 5,
+      "kind": "figure_label",
+      "text": "Desire to actively use the critical questions"
+    },
+    {
+      "id": "p20-005",
+      "pdfPage": 20,
+      "printedPage": 5,
+      "kind": "figure_label",
+      "text": "Awareness of a set of interrelated THREE critical questions DIMENSIONS OF CRITICAL THINKING"
+    },
+    {
+      "id": "p20-006",
+      "pdfPage": 20,
+      "printedPage": 5,
+      "kind": "figure_label",
+      "text": "Ability to ask and answer critical questions in an appropriate manner"
+    },
+    {
+      "id": "p20-007",
+      "pdfPage": 20,
+      "printedPage": 5,
+      "kind": "figure_label",
+      "text": "Three Dimensions of Critical Thinking"
+    },
+    {
+      "id": "p20-008",
+      "pdfPage": 20,
+      "printedPage": 5,
+      "kind": "attention",
+      "text": "Attention: Critical thinking consists of an awareness of a set of interrelated evaluative questions, plus the ability and willingness to ask and answer them at appropriate times."
+    },
+    {
+      "id": "p20-009",
+      "pdfPage": 20,
+      "printedPage": 5,
+      "kind": "body_or_heading",
+      "text": "The Sponge and Panning for Gold: Alternative Thinking Styles One common approach to thinking is similar to the way in which a sponge reacts to water: by absorbing. This popular approach has some clear advantages."
+    },
+    {
+      "id": "p21-001",
+      "pdfPage": 21,
+      "printedPage": 6,
+      "kind": "running_header",
+      "text": "6 Chapter 1 • The Benefit and Manner of Asking the Right Questions"
+    },
+    {
+      "id": "p21-002",
+      "pdfPage": 21,
+      "printedPage": 6,
+      "kind": "body_or_heading",
+      "text": "First, the more information you absorb about the world, the more capa- ble you are of understanding its complexities. Knowledge you have acquired provides a foundation for more complicated thinking later. A second advantage of the sponge approach is that it is relatively pas- sive. Rather than requiring strenuous mental effort, it tends to be rather quick and easy, especially when the material is presented in a clear and interesting fashion. Though absorbing information provides a productive start toward becoming a thoughtful person, the sponge approach also has a serious and devastating disadvantage: It provides no method for deciding which information and opinions to believe and which to reject. If a reader relied on the sponge approach all the time, he would believe whatever he read last. We think you would rather choose for yourself what to absorb and what to ignore. To make this choice, you must read with a special attitude—a ques- tion-asking attitude. Such a thinking style requires active participation. The writer is trying to speak to you, and you should try to talk back to him, even though he is not physically present. We call this interactive approach the panning-for-gold style of thinking. The process of panning for gold provides a model for active readers and lis- teners as they try to determine the worth of what they read and hear. Distin- guishing the gold from the gravel in a conversation requires you to ask frequent questions and to reflect on the answers. The sponge approach emphasizes knowledge acquisition; the panning- for-gold approach stresses active interaction with knowledge as it is being acquired. Thus, the two approaches complement each other. To pan for intellectual gold, there must be something in your pan to evaluate. In addi- tion, to evaluate arguments, we must possess knowledge, that is, dependable ­opinions. What does the reader who takes the panning-for-gold approach do? Like the person using the sponge approach, she approaches her reading with the hope that she will acquire new knowledge. There the similarity ends. The panning-for-gold approach requires that the reader ask herself a number of questions designed to uncover the best available decisions or beliefs. The reader who uses the panning-for-gold approach frequently ques- tions why the author makes various claims. She writes notes to herself in the margins indicating problems with the reasoning. She continually interacts with the material. Her intent is to critically evaluate the material and formulate per- sonal conclusions based on the evaluation. The most important characteristic of the panning-for-gold approach is interactive involvement—a dialogue between the writer and the reader, or the speaker and the listener. As a critical thinker, you are willing to agree with others, but first you need some convincing answers to your questions."
+    },
+    {
+      "id": "p22-001",
+      "pdfPage": 22,
+      "printedPage": 7,
+      "kind": "running_header",
+      "text": "Chapter 1 • The Benefit and Manner of Asking the Right Questions 7"
+    },
+    {
+      "id": "p22-002",
+      "pdfPage": 22,
+      "printedPage": 7,
+      "kind": "figure_question",
+      "text": "Did I ask “why” someone wants me to believe something?"
+    },
+    {
+      "id": "p22-003",
+      "pdfPage": 22,
+      "printedPage": 7,
+      "kind": "figure_question",
+      "text": "Did I take notes as I thought about potential problems with what was being said?"
+    },
+    {
+      "id": "p22-004",
+      "pdfPage": 22,
+      "printedPage": 7,
+      "kind": "figure_question",
+      "text": "Did I evaluate what was being said?"
+    },
+    {
+      "id": "p22-005",
+      "pdfPage": 22,
+      "printedPage": 7,
+      "kind": "figure_question",
+      "text": "Did I form my own conclusion about the topic based on the reasonableness of what was said?"
+    },
+    {
+      "id": "p22-006",
+      "pdfPage": 22,
+      "printedPage": 7,
+      "kind": "figure_caption",
+      "text": "Mental Checklist for Panning for Gold"
+    },
+    {
+      "id": "p22-007",
+      "pdfPage": 22,
+      "printedPage": 7,
+      "kind": "body_or_heading",
+      "text": "The inadequacies in what someone says will not always leap out at you. You must be an active reader and listener. You can do this by asking ques- tions. The best search strategy is a critical-questioning strategy. A powerful advantage of these questions is that they permit you to ask probing questions even when you know very little about the topic being discussed. For example, you do not need to be an expert on child care to ask critical questions about the adequacy of day-care centers."
+    },
+    {
+      "id": "p22-008",
+      "pdfPage": 22,
+      "printedPage": 7,
+      "kind": "body_or_heading",
+      "text": "Weak-Sense and Strong-Sense Critical Thinking Previous sections mentioned that you already have opinions about many per- sonal and social issues. You are willing right now to take a position on such questions as, Should prostitution be legalized? Is alcoholism a disease or will- ful misconduct? Was Barack Obama a successful president? You bring these initial opinions to what you hear and read."
+    },
+    {
+      "id": "p23-001",
+      "pdfPage": 23,
+      "printedPage": 8,
+      "kind": "running_header",
+      "text": "8 Chapter 1 • The Benefit and Manner of Asking the Right Questions"
+    },
+    {
+      "id": "p23-002",
+      "pdfPage": 23,
+      "printedPage": 8,
+      "kind": "body_or_heading",
+      "text": "Critical thinking can be used to either (1) defend or (2) evaluate and reconsider your initial beliefs. Professor Richard Paul’s distinction between weak-sense and strong-sense critical thinking helps us appreciate these two antagonistic uses of critical thinking."
+    },
+    {
+      "id": "p23-003",
+      "pdfPage": 23,
+      "printedPage": 8,
+      "kind": "body_or_heading",
+      "text": "Attention: Weak-sense critical thinking is the use of critical think- ing to defend your current beliefs. Strong-sense critical thinking is the use of the same skills to evaluate all claims and beliefs, espe- cially your own."
+    },
+    {
+      "id": "p23-004",
+      "pdfPage": 23,
+      "printedPage": 8,
+      "kind": "body_or_heading",
+      "text": "If you approach critical thinking as a method for defending your present beliefs, you are engaged in weak-sense critical thinking. Why is it weak? To use critical-thinking skills in this manner is to be unconcerned with moving toward truth or virtue. The purpose of weak-sense critical thinking is to resist and anni- hilate opinions and reasoning different from yours. To see domination and vic- tory over those who disagree with you as the objective of critical thinking is to ruin the potentially humane and progressive aspects of critical thinking. In contrast, strong-sense critical thinking requires us to apply the critical questions to all claims, including our own. By forcing ourselves to look criti- cally at our initial beliefs, we help protect ourselves against self-deception and conformity. It is easy to just stick with current beliefs, particularly when many people share them. But when we take this easy road, we run the strong risk of making mistakes we could otherwise avoid. Strong-sense critical thinking does not necessarily force us to give up our initial beliefs. It can provide a basis for strengthening them because critical examination of those beliefs will sometimes reinforce our original commit- ment to them. Another way of thinking about this distinction is to contrast open- and closed-mindedness. When my mind is open, it welcomes criticism of my own beliefs. But when my mind is closed, the beliefs I have are going to be the ones I keep. To feel proud of a particular opinion, it should be one we have selected— selected from alternative opinions that we have understood and evaluated."
+    },
+    {
+      "id": "p23-005",
+      "pdfPage": 23,
+      "printedPage": 8,
+      "kind": "body_or_heading",
+      "text": "The Importance of Practice Our goal is to make your learning as simple as possible. However, the habit of critical thinking will initially take a lot of practice. The practice exercises and sample responses at the end of subsequent chapters, except this introductory chapter, are an important part of this text. Our answers are not necessarily the only correct ones, but they do provide illustrations of how to apply the definitions and question-asking skills. We intentionally failed to provide sample answers for the third passage at the end of each chapter. Our objective is to give you the opportunity to struggle with the answer using your knowledge of the chapter we have just studied."
+    },
+    {
+      "id": "p24-001",
+      "pdfPage": 24,
+      "printedPage": 9,
+      "kind": "running_header",
+      "text": "Chapter 1 • The Benefit and Manner of Asking the Right Questions 9"
+    },
+    {
+      "id": "p24-002",
+      "pdfPage": 24,
+      "printedPage": 9,
+      "kind": "body_or_heading",
+      "text": "Critical Thinking and Other People Think of other people as your most valuable resource, the basis for the facts, opinions, and conclusions that you will eventually have. In an important and ongoing manner, other people are part of your extended family, those who nurture your conclusions. The theme here is connectedness. How these interactions work is shaped by your values and the values you perceive in those with whom you interact. Before you can discover the importance of values in shaping conclusions, you must have some under- standing of what a value is. Values, as we will use the term, are ideas that someone thinks are worthwhile. You will find that it is the importance one assigns to abstract ideas that has the major influence on one’s choices and behavior. Usually objects, experiences, and actions are desired because of some idea we value. For example, we may choose to do things that provide us with contacts with important people. We value “important people” (concrete idea) because we value “status” (abstract idea). When we use the word value in this chapter, we will be referring to an (abstract) idea representing what someone thinks is important and good."
+    },
+    {
+      "id": "p24-003",
+      "pdfPage": 24,
+      "printedPage": 9,
+      "kind": "body_or_heading",
+      "text": "Attention: Values are ideas, often unstated, that people see as worthwhile. They provide standards of conduct by which we mea- sure the quality of human behavior."
+    },
+    {
+      "id": "p24-004",
+      "pdfPage": 24,
+      "printedPage": 9,
+      "kind": "body_or_heading",
+      "text": "To better familiarize yourself with values, write down some of your own values. Try to avoid writing down the names of people, tangible objects, or actions. Pizza and tennis may be important to you, but it is the importance you assign to abstract ideas that most influences your choices and behavior con- cerning controversial public issues. Your willingness to argue for or against assisted suicide, for instance, is strongly related to the importance you assign to the sanctity of human life—an abstract idea. As you create your list of val- ues, focus on those that are so significant that they affect your opinions and behavior in many ways. Do you have problems making your list? We can provide some help. Values are standards of conduct that we endorse and expect people to meet. When we expect our political representatives to “tell the truth,” we are indicat- ing to them and to ourselves that honesty is one of our most cherished values. Ask yourself how you expect your friends to be. What standards of conduct would you want your children to develop? Answers to these questions should help you enlarge your understanding of values. Let’s remind ourselves how knowledge about values relates to the social nature of critical thinking. While we must require ourselves to listen carefully to those who have different value priorities than our own, the most obvious social link established by values is similarity. Those of us who see individual"
+    },
+    {
+      "id": "p25-001",
+      "pdfPage": 25,
+      "printedPage": 10,
+      "kind": "running_header",
+      "text": "10 Chapter 1 • The Benefit and Manner of Asking the Right Questions"
+    },
+    {
+      "id": "p25-002",
+      "pdfPage": 25,
+      "printedPage": 10,
+      "kind": "body_or_heading",
+      "text": "responsibility as an extremely important value tend to be comfortable with and to seek out those who similarly believe that improved personal choices are the solution to most human problems. Hence, many of our most valuable social interactions or learning experiences start with communications with those who have similar value priorities. Our huge challenge in this regard is to make ourselves work hard to understand the reasoning of those whose value priorities differ from ours. While adventure, ambition, autonomy, comfort, excellence, justice, ratio- nality, tolerance, and spontaneity may be important values to us, it is quite likely that other reasonable people will have important values that conflict with many of these. Our normal tendency to listen to only those with similar value priorities needs our active resistance. We have to fight against the ­tendency."
+    },
+    {
+      "id": "p25-003",
+      "pdfPage": 25,
+      "printedPage": 10,
+      "kind": "body_or_heading",
+      "text": "Primary Values of a Critical Thinker This text is dedicated to helping you become a critical thinker. As a critical thinker, you will be pursuing better conclusions, better beliefs, and better deci- sions. Certain values advance your effort to do so; others do not. By knowing and appreciating the primary values of a critical thinker, you have some men- tal muscle that you can use to remind yourself of the necessity of your paying close attention to those who do not share your value priorities. Let’s examine these primary values."
+    },
+    {
+      "id": "p25-004",
+      "pdfPage": 25,
+      "printedPage": 10,
+      "kind": "body_or_heading",
+      "text": "1. Autonomy. At first this value may seem as if it has little to do with encouraging people to pay attention to those with different perspectives. How does a drive to form one’s own conclusions encourage us in any fashion to seek and listen to views that are not our own? Aha! And what raw material should you use in pursuing this autonomy? Surely, we all want to pick and choose from the widest possible array of possibilities; otherwise, we may miss the one decision or option that we would have chosen if only we had paid attention to those who did not share our value priorities. For example, Democrats make a huge mistake if they listen only to other Democrats. 2. Curiosity. To take advantage of the panning-for-gold method of living your life, you need to listen and read, really listen and read. Other peo- ple have the power to move you forward, to liberate you from your cur- rent condition of partial knowledge. To be a critical thinker requires you to then ask questions about what you have encountered. Part of what you gain from other people are their insights and understanding, when what they have to offer meets the standards of good reasoning that you will learn in this text. 3. Humility. Recognizing that even the smartest person in the world makes many mistakes each week provides the ideal platform for engaging actively with other people. Certainly some of us have insights that others"
+    },
+    {
+      "id": "p26-001",
+      "pdfPage": 26,
+      "printedPage": 11,
+      "kind": "running_header",
+      "text": "Chapter 1 • The Benefit and Manner of Asking the Right Questions 11"
+    },
+    {
+      "id": "p26-002",
+      "pdfPage": 26,
+      "printedPage": 11,
+      "kind": "body_or_heading",
+      "text": "do not have, but each of us is very limited in what we can do, and at honest moments, we echo Socrates when he said that he knew that he did not know. Once we accept this reality, we can better recognize that our experiences with other people can fill in at least a few of the gaps in our present understanding. Also, a sense of humility keeps us from avoiding a very common obstacle to critical thinking, the belief that “those who disagree with me are biased, but I am not.” 4. Respect for good reasoning wherever you find it. While we want to respect and listen to other voices, all conclusions or opinions are not equally worthwhile. The critical questions you will learn as you study this text will provide a framework to assist you in picking and choosing from among all the people trying to influence you. When you find strong reasoning, regardless of the race, age, political party, wealth, or citizen- ship of the speaker or writer, rely on it until a better set of reasoning comes along."
+    },
+    {
+      "id": "p26-003",
+      "pdfPage": 26,
+      "printedPage": 11,
+      "kind": "body_or_heading",
+      "text": "By all means, act with confidence based on your beliefs, but hold your conclusions with only that degree of firmness that permits you to still wonder to yourself, “Might I be wrong?” They are your opinions, and you quite understandably feel protective of them. Listen as political satirist Stephen Colbert mocks this attitude of ours: “I’m not a fan of facts. You see, the facts can change, but my opinion will never change, no matter what the facts are.” Anyone determined to keep the conclusions he already has may well use reasons to justify his opinion. However, this kind of reasoning is called “managed reasoning,” meaning that the reasoning is being selected so as to reach a particular conclusion."
+    },
+    {
+      "id": "p26-004",
+      "pdfPage": 26,
+      "printedPage": 11,
+      "kind": "body_or_heading",
+      "text": "Keeping the Conversation Going Because critical thinking is a social activity, we need to consider how other people are likely to react to us when we ask them questions about their beliefs and conclusions. As long as we are interacting with others who share the primary values of critical thinking, our questions will be received as evi- dence that we are a partner in the search for better answers to the questions we share. But that terrific opportunity to grow together is not going to be the only kind of social interaction you will have. Many people are not eager to have their thinking questioned; often, they experience questioning as annoying and unfriendly. Some may wonder, “Why is she asking me all these challenging questions? Why does she not just agree with me?” Don’t be surprised if someone reacts to your quest to learn more by asking you why you are being so mean. Many people are unaccustomed to situations where someone is so excited to know more about why a particular viewpoint is held."
+    },
+    {
+      "id": "p27-001",
+      "pdfPage": 27,
+      "printedPage": 12,
+      "kind": "running_header",
+      "text": "12 Chapter 1 • The Benefit and Manner of Asking the Right Questions"
+    },
+    {
+      "id": "p27-002",
+      "pdfPage": 27,
+      "printedPage": 12,
+      "kind": "figure_caption",
+      "text": "Common Understanding of an Argument © Viorel Sima/Shutterstock"
+    },
+    {
+      "id": "p27-003",
+      "pdfPage": 27,
+      "printedPage": 12,
+      "kind": "body_or_heading",
+      "text": "For purposes of critical thinking, an argument is altogether something else. Because we see argument as the mechanism whereby we fertilize and prune our current conclusions, we will use the concept in a very different manner. An argument is a combination of two forms of statements: a conclu- sion and the reasons allegedly supporting it. The partnership between reasons and conclusion establishes a person’s argument. It is something we provide because we care about how people live their lives and what they believe. Our continual improvement depends on someone’s caring enough about us to offer us arguments and to evaluate the ones we make. Only then will we be able to develop as thoughtful people. Above all else, when you use your critical-thinking skills, make it clear to other people that you want to learn. Furthermore, give them assurances that you wish them well and that any disagreement you have with them, as serious and important as that disagreement might be, need not result in a verbal bloodbath. What follows are a few verbal strategies that you can use to keep the conversation moving:"
+    },
+    {
+      "id": "p27-004",
+      "pdfPage": 27,
+      "printedPage": 12,
+      "kind": "body_or_heading",
+      "text": "1. Try to clarify your understanding of what the other person intends by asking, “Did I hear you say?” 2. Ask the other person whether there is any evidence that would cause him to change his mind. 3. Suggest a time-out in which each of you will try to find the very best evidence for the belief you hold. 4. Ask why the person thinks the evidence on which you are relying is so weak. 5. Try to come together. If you take that person’s best reasons and put them together with your best reasons, is there some conclusion that both of you could embrace?"
+    },
+    {
+      "id": "p28-001",
+      "pdfPage": 28,
+      "printedPage": 13,
+      "kind": "running_header",
+      "text": "Chapter 1 • The Benefit and Manner of Asking the Right Questions 13"
+    },
+    {
+      "id": "p28-002",
+      "pdfPage": 28,
+      "printedPage": 13,
+      "kind": "body_or_heading",
+      "text": "6. Search for common values or other shared conclusions to serve as a basis for determining where the disagreement first appeared in your con- versation. 7. Try to present a model of caring and calm curiosity; as soon as the ver- bal heat turns up, try to remind yourselves that you are learners, not warriors. 8. Make certain that your face and body suggest humility, rather than the demeanor of a know-it-all."
+    },
+    {
+      "id": "p28-003",
+      "pdfPage": 28,
+      "printedPage": 13,
+      "kind": "body_or_heading",
+      "text": "Creating a Friendly Environment for Communication As a writer or speaker, you are faced with an important choice. You have to decide the type of environment you’ll create for your audience. Will you choose one that is hostile to people who disagree with your conclusions? In the current polarized climate, the temptation is great. Just look at the tactics employed during the American election season—the tactics the Daily Show’s Jon Stewart mocked when he said, “I disagree with you, but I am pretty sure you’re not Hitler.” In the spirit of this Jon Stewart quote, you could choose to create an environment in which reasonable people can productively and respectfully disagree—an environment that welcomes discussion and question-asking. Of course we prefer this approach, but let’s be honest: There are some compelling reasons to write in a tone that excludes, even shoots down, critical thinkers. First, it’s easier to shoot down a hard question than to consider and respond to it. Plus, you’ll surely sound authoritative, daring your audience to challenge your expert judgment. Not to mention that this writing style can even be fun. Have you ever read and enjoyed a vicious review of a movie, book, album, or video game? Take a look at the tone and word choice in this review of the 2009 box office success Transformers: Revenge of the Fallen. Popular film critic Roger Ebert suggests: If you want to save yourself the ticket price, go into the kitchen, cue up a male choir singing the music of hell, and get a kid to start banging pots and pans together. Then close your eyes and use your imagination.*"
+    },
+    {
+      "id": "p28-004",
+      "pdfPage": 28,
+      "printedPage": 13,
+      "kind": "body_or_heading",
+      "text": "Just try to convince a person who makes that kind of assessment that he should calm down and reconsider!"
+    },
+    {
+      "id": "p28-005",
+      "pdfPage": 28,
+      "printedPage": 13,
+      "kind": "body_or_heading",
+      "text": "Writing and Speaking as Critical Thinkers As we come to the end of this chapter, we hope it is clear that a Never-Never Land of easy answers to complex questions does not exist. Rather, we are under persistent assault by others who want to tell us what to believe, what choices to make, and how to live. Critical thinking is our defense against this"
+    },
+    {
+      "id": "p28-006",
+      "pdfPage": 28,
+      "printedPage": 13,
+      "kind": "source_footnote",
+      "text": "*Roger Ebert. Transformers: Revenge of the Fallen. June 23, 2009."
+    },
+    {
+      "id": "p29-001",
+      "pdfPage": 29,
+      "printedPage": 14,
+      "kind": "running_header",
+      "text": "14 Chapter 1 • The Benefit and Manner of Asking the Right Questions"
+    },
+    {
+      "id": "p29-002",
+      "pdfPage": 29,
+      "printedPage": 14,
+      "kind": "body_or_heading",
+      "text": "cunning, constant, and incredibly persuasive enemy. And asking critical ques- tions is one of the most effective tools in our defensive arsenal. Remember: Critical thinking is ordinarily a trained reaction to what oth- ers are saying or writing. As critical thinkers, we certainly want to be fair and thoughtful when making our own arguments. Once we are in the role of trying to persuade oth- ers that our views are correct, we don’t want to go around writing poorly reasoned papers or loudly shouting out unexamined opinions. Neither do we want to simply parrot the arguments of others, no matter how well argued. Let’s look at two different strategies suggested in this chapter through which we can increase our critical-thinking effectiveness in our writing and speaking:"
+    },
+    {
+      "id": "p29-003",
+      "pdfPage": 29,
+      "printedPage": 14,
+      "kind": "body_or_heading",
+      "text": "1. recognizing and using tone in our speaking and writing and 2. avoiding “sponging” off the experts."
+    },
+    {
+      "id": "p29-004",
+      "pdfPage": 29,
+      "printedPage": 14,
+      "kind": "body_or_heading",
+      "text": "If these strategies are used effectively, we increase our chances that someone will listen to us while also encouraging the development of our own opinions and ideas. Tone is crucial in engaging our audience when we speak and write. Tone can easily alienate when it is aggressive, intolerant, and judgmental, or it can weave a web around our listeners, binding them to us with a combination of thoughtful and rational reasoning. It’s easy to become passionate about a belief we have and, in our effort to share our passion, to alienate readers or listeners. For example, remember the quote from Ebert at the end of this chap- ter comparing the movie Transformers to a choir in hell? Certainly the power- ful visual language sells reviews, but it also has the potential to alienate readers who would appreciate (and respect) a more considered and balanced tone. How we say or write something can make a big difference in how our listeners “hear” us. If Ebert had said, “If you like jarring and noisy movies, Transformers will be your kind of film,” might we have reacted differently than when he compared it to a choir from hell? Similarly, in more important arguments we can present our criticisms in a way that shows we have given extensive consideration to different perspectives and values. When we say or write that someone is “stupid and uninformed,” the tone is off-putting and will probably go far in making sure that our audience, particularly if they disagree with the claim, tune us out. Once we start calling people names, we’ve reduced our claim to a schoolyard shouting fest: who- ever screams loudest or thinks up the rudest names wins. Instead, let’s try to shape our arguments in language that suggests strong-sense critical thinking. This approach will make our listeners much more likely to “hear” us. If no one is listening when we speak or write, what point is there in our doing it? Tone also can suggest that we are intolerant of the other side’s claims, rather than showing that we have asked questions regarding all relevant con- clusions and used those questions to evaluate our own beliefs. Remind yourself"
+    },
+    {
+      "id": "p30-001",
+      "pdfPage": 30,
+      "printedPage": 15,
+      "kind": "running_header",
+      "text": "Chapter 1 • The Benefit and Manner of Asking the Right Questions 15"
+    },
+    {
+      "id": "p30-002",
+      "pdfPage": 30,
+      "printedPage": 15,
+      "kind": "body_or_heading",
+      "text": "that one of the most famous physicists of the 20th century, Richard Feynman, argued that when a scientist has an idea, one of her first steps is not to go out and find proof for her idea but to consider every conceivable way she might be wrong. In our writing and speech, a good way to approach strong-sense critical thinking is to develop both the claims and the arguments against the claim (counterarguments) fully before developing a thesis. If we believe that tanning beds rock, then we need to hunt for support for other perspectives even before we provide the support for our own claim. Now our reader or listener who disagrees with us will sit up and take notice, perhaps thinking, “This per- son has given my position some thought. Maybe he is worth hearing out.” Another step toward using critical thinking in our speaking and writing is effectively incorporating expert opinions into our own voice. Out of a lack of confidence, fear of being wrong, laziness, and even ignorance, we often “sponge” off the experts. We memorize and quote the work of others rather than doing the hard work of understanding and voicing clearly our own opin- ions. How often have we read something someone else said and been blown away by how well written it is, saying to ourselves, “That’s exactly what I meant!” And that excellent quote we discovered then gets inserted into our own writing. Or, how frequently do we find ourselves stating someone else’s opinion as our own when arguing with others? It’s easy, and it sounds good too. But we have to remember, while it’s certainly easier to parrot those opinions and claim them as our own, doing so is not a sign of a good critical thinker. So, how do we effectively resist “sponging” off experts in our own writ- ing and speaking? If we find ourselves quoting experts repeatedly or fre- quently paraphrasing other people’s opinions, we can take a step back and ask, “What do I think and why?” Quotes and paraphrases have a place in our reasoning, but only as support for our own claims. For example, after reading Ebert’s review of Transformers, we might be tempted to state in a speech that “Transformers is the worst movie ever.” And we might want to quote Ebert as support: His choir from hell example is pretty vivid. But let’s now put aside Ebert’s arguments and ask instead, “What is it that I don’t like about Transformers?” Maybe it’s Mark Wahlberg’s one-dimensional acting, or the never-ending action scenes, or the horribly clichéd dialogue. For our speech and writing, we want to develop our ideas using Ebert as colorful backup. As critical thinkers, we aren’t just developing the skills of an active reader or listener; we are also going through the exciting process of becoming an active speaker and writer. Both incorporating others’ ideas into our own positions and carefully considering tone are ways we can bring critical thinking into our own writing and thinking. If we do both, we are much more likely to be heard. Moreover, we might open up a discussion that gives us an opportunity to learn more, that moves our exploration and reasoning forward, and that asks for dialogue and doesn’t put an end to the discussion."
+    }
+  ],
+  "visualAssets": [
+    {
+      "pdfPage": 20,
+      "kind": "vector_chart",
+      "labelEn": "Three Dimensions of Critical Thinking",
+      "labelZh": "批判性思维的三个维度",
+      "sourceIds": [
+        "p20-004",
+        "p20-005",
+        "p20-006",
+        "p20-007"
+      ],
+      "note": "Translated chart text; actual graphic remains in PDF"
+    },
+    {
+      "pdfPage": 22,
+      "kind": "vector_diagram",
+      "labelEn": "Mental Checklist for Panning for Gold",
+      "labelZh": "淘金式思维检查清单",
+      "sourceIds": [
+        "p22-002",
+        "p22-003",
+        "p22-004",
+        "p22-005",
+        "p22-006"
+      ],
+      "note": "Four labeled boxes translated; diagram not reproduced in JSON"
+    },
+    {
+      "pdfPage": 27,
+      "kind": "photo",
+      "labelEn": "Common Understanding of an Argument",
+      "labelZh": "人们通常理解的争论",
+      "sourceIds": [
+        "p27-002"
+      ],
+      "credit": "© Viorel Sima/Shutterstock",
+      "note": "Photo not copied"
+    }
+  ],
+  "sourceWarnings": [
+    {
+      "pages": [
+        16,
+        17
+      ],
+      "issue": "Introductory numbered list crosses page boundary."
+    },
+    {
+      "pages": [
+        17,
+        18
+      ],
+      "issue": "Examples of yoga harms and contradicting expert claims are historical statements from the book; not contemporary verified advice."
+    },
+    {
+      "pages": [
+        25,
+        26
+      ],
+      "issue": "Humility section list item crosses page boundary."
+    },
+    {
+      "pages": [
+        28,
+        29
+      ],
+      "issue": "Writing and Speaking section crosses page boundary and includes author's footnote."
+    },
+    {
+      "pages": [
+        30,
+        30
+      ],
+      "issue": "Book mentions Mark Wahlberg while discussing film review of Transformers: Revenge of the Fallen (2009); apparent source anachronism left unchanged pending review."
+    }
+  ]
+}
