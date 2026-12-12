@@ -29,3 +29,7 @@
 - 对照实际第12版PDF第31页的手机论证示例和来源块 `p31-005`。
 - `p31-005`（P1）：`try to reduce accidents` 指尝试减少事故，旧译未体现尝试性，改为“试图减少”；`law against the use of a cell phone` 应为驾车使用手机禁令，旧译缩窄为仅禁止发短信；`growing population of cell phones` 修改为“手机日益普及”，避免无依据地只计手机使用者。
 - 修改后草稿SHA-256：`6233649c633aa58c9bcb2475d4d025965f40ccb1919bb048d1d2498d130ed4d0`。仅为已定位局部修订，不代表全章独立审校或审校问题闭环；G2未通过。
+
+## 2026-12-12 · 审前来源核对附记
+
+PDF36/38页原练习与示范回答不一致、PDF32/36页问号图标的实际版式均已核对，见[preflight-chapter-2.md](./preflight-chapter-2.md)。这不是54/54独立审校，原译文SHA不变，G2仍未放行。

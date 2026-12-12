@@ -10,3 +10,8 @@
 | C2-04 | p36-006…p39-003（PDF 36–39 页） | 三篇练习仅有前两篇示范回答；不同情态词 `could`／`would` 的语义力度需独立复核。 | OPEN |
 
 上述 OPEN 项不构成审核通过或译文发布许可。
+
+## 2026-12-12 · 审前定向核查补充
+
+- **C2-01的原书不一致已在PDF目视确认**：PDF36页家教练习材料并无“Few parents who homeschool their child are capable of doing so”这句话；PDF38页示范回答却引用了它。保持原版英文与中文，不增补材料，不将该出入误判为漏译。详见[审前来源核查](../proofreading/preflight-chapter-2.md)。是否加译注待独立审校决定，条目仍OPEN。
+- **C2-02已目视确认问号属于圆形图标**：PDF32、36页各一次“？图标＋Critical Question＋一句问题”，不是来源文本重复问号。正式HTML需还原图标而非给问题加重复问号；独审及发布版式检查项仍OPEN。

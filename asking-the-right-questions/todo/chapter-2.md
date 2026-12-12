@@ -51,3 +51,8 @@
 - 正式发布：无。
 
 - 2026-12-12：第31页 `p31-005` 对照修订情态、法律范围与手机数量表述，草稿SHA-256 `6233649c633aa58c9bcb2475d4d025965f40ccb1919bb048d1d2498d130ed4d0`；独审和正式发布项仍未勾选。
+
+## 2026-12-12 · 审前定向检查
+
+- 原版PDF36/38页确认原练习与Sample Response直接引语不一致；PDF32/36页的Critical Question问号属于装饰图标；原书不擅改，见[preflight-chapter-2.md](../proofreading/preflight-chapter-2.md)。
+- 本轮未对全章54块独立校对，**独立审校和正式发布的checkbox继续未勾选**。
