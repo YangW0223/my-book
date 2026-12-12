@@ -36,7 +36,7 @@
     "chapterCount": 38,
     "partCount": 5,
     "trackedUnits": 55,
-    "draftCount": 43,
+    "draftCount": 44,
     "independentReviewedCount": 0,
     "publishedCount": 0,
     "spineCoverage": 70
@@ -2079,7 +2079,7 @@
         "Good Frames",
         "Speaking of Frames and Reality"
       ],
-      "status": "not_started",
+      "status": "draft",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
       "number": 34,
@@ -2089,7 +2089,29 @@
         "file": "OEBPS/9781429969352_not01.xhtml",
         "group": "34: Frames and Reality"
       },
-      "footnotes": []
+      "footnotes": [],
+      "sourceBlockCount": 86,
+      "translatedBlockCount": 86,
+      "coverage": {
+        "expected": 86,
+        "translated": 86,
+        "missing": 0,
+        "duplicate": 0,
+        "withoutSource": 0
+      },
+      "sourceArchive": {
+        "location": "/my-book/thinking-fast-and-slow/sources/chapter-34.json",
+        "sha256": "0da947f011a2a1f262c90710dd0d550b8abe46292373974c6fe0f0767fa1d2f7",
+        "sizeBytes": 90082
+      },
+      "draftArchive": {
+        "location": "/my-book/thinking-fast-and-slow/drafts/chapter-34.json",
+        "sha256": "688fcea460d7c55de1a567ff1693d7b751eae5409d2d609b9b199fd7c2199d6e",
+        "sizeBytes": 33277
+      },
+      "storage": "private_library",
+      "sourceAuditNotes": "正文79块（含图14一处）及集中尾注7块，共86块。图14 OEBPS/375.jpg 已目视检查，原图中“RECEIVE £50”“KEEP £20”“LOSE £30”与两侧轮盘译文对应。原文第65块措辞“reduced mpg”与每加仑英里数从30增至40的数字不一致，中文按实际数字表述为“提高”，待审校核。2003年器官捐献数据及2013年汽车标签内容仅按原书历史叙述，未做现况核验。",
+      "proofreadingPath": "proofreading/chapter-34.md"
     },
     {
       "id": "part-5",
