@@ -1,3 +1,34 @@
+# 第 20 章 · 有效性错觉 · 修订与独立复核
+
+2026-12-12　|　G2 通过　|　私人审定稿，未发布
+
+修订与自检由 AI 代理 prospects 完成，独立复核由 AI 代理 prediction 完成。覆盖 64 组，从 `chapter-20-001` 到 `chapter-20-064`。修订 13 处译文，另列 0 条译注。
+
+## 核验版本
+
+- 原版 EPUB SHA-256　`42b95962005cffe54197bc782d75ab5c75e58df8a2edbfc26ccbaad86c927bd3`
+- 英文块 `sources/chapter-20.json`　`f972c8f3b1a168837d907200c6f727845c468ac94d4ddfb277698dccc7da60d1`
+- 初稿 `drafts/chapter-20.json`　`074012eed76ec7f67095c57c6933ea37937c616bc8b6f520481235d6cd51c54a`
+- 修订单 `revisions/chapter-20.json`　`af189aa3272699c21c1304063a558e60db2ad8c8089b82be573e1366a33d5cfb`
+- 审定稿 `translations/chapter-20.json`　`18427d953b86fcfd6fbb67b149e9e2edaf0784ea01ae6c42edfe93928a65fbc1`
+
+## 复核范围
+
+全篇逐块对照，中文通读，复核修订及相邻内容。分篇保留校注和版本差异，审校包中可按编号查阅英文依据、原译、处理结果、定稿和独立结论。
+
+[首轮审读记录](./independent-01/chapter-20.md) · [篇章进度](../todo/chapter-20.md)
+
+- chapter-20-015.1 · P2 · 已修订 · 已复核
+- chapter-20-016.1 · P2 · 已修订 · 已复核
+- chapter-20-025.1 · P2 · 已修订 · 已复核
+- chapter-20-037.1 · P2 · 已修订 · 已复核
+- chapter-20-045.1 · P2 · 已修订 · 已复核
+- chapter-20-050.1 · P1 · 已修订 · 已复核
+
+---
+
+## 归档的初稿记录（仅反映当时进度）
+
 # 第20章：有效性错觉审校状态记录（初稿阶段）
 
 - 原件 SHA-256：`42b95962005cffe54197bc782d75ab5c75e58df8a2edbfc26ccbaad86c927bd3`。
