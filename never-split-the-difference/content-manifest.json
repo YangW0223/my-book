@@ -356,7 +356,7 @@
       "translationPath": "translations/chapter-4.json",
       "proofreadingPath": "proofreading/chapter-4.md",
       "todoPath": "todo/chapter-4.md",
-      "translatorSelfReviewStatus": "in_progress",
+      "translatorSelfReviewStatus": "completed",
       "independentReviewStatus": "not_started",
       "noteCount": 1,
       "draftStatus": "complete_initial_draft",
@@ -365,11 +365,29 @@
       "partialBlockCount": 0,
       "notesTranslatedCount": 1,
       "sourceFileSha256": "99f62a29513766550a7baa6fdfdd06565d84e88fc12d7c1e70e9eb8eded3fa28",
-      "draftFileSha256": "b7b182f3f34ac4b48a61e33956aee9479ab0552eaaf54f346a4b84bb3bb737ea",
+      "draftFileSha256": "f67355f1dae59c7df5fa46157370d47602ea2ee0b16ebe3d0d9222a54b80fc88",
       "storage": "private_library",
       "sourceArchivePath": "/my-book/never-split-the-difference/sources/chapter-4.json",
       "draftArchivePath": "/my-book/never-split-the-difference/drafts/chapter-4.json",
-      "reviewArchivePath": "/my-book/never-split-the-difference/proofreading/chapter-4.md"
+      "reviewArchivePath": "/my-book/never-split-the-difference/proofreading/chapter-4.md",
+      "reviewFileSha256": "057e8ffbec5b085c41021a2960738ba53f938ebe7b1a2d9e141935add746061f",
+      "selfReview": {
+        "date": "2026-12-12",
+        "stage": "three_passes_completed_for_ordinary_blocks",
+        "ordinaryBlockCoverage": 195,
+        "partialContextBlocks": 0,
+        "noteCoverage": 1,
+        "revisedTextBlocks": 60,
+        "issueBlockCounts": {
+          "P1": 8,
+          "P2": 52
+        },
+        "emphasisBlockCount": 16,
+        "emphasisSpanCount": 23,
+        "independentReview": false,
+        "fullChapterPass": false,
+        "priorDraftSha256": "b7b182f3f34ac4b48a61e33956aee9479ab0552eaaf54f346a4b84bb3bb737ea"
+      }
     },
     {
       "id": "chapter-5",
@@ -1048,6 +1066,13 @@
     "sourceDraftHashPairsMatched": 22,
     "fullSemanticReviewPassed": false,
     "independentReviewPassed": false,
-    "publicationVerified": false
+    "publicationVerified": false,
+    "latestTargetedCheck": {
+      "entryId": "chapter-4",
+      "scope": "chapter_4_only; prior whole-book snapshot retained",
+      "privateEvidencePath": "/my-book/never-split-the-difference/proofreading/chapter-4-check.json",
+      "sha256": "a420cc232561b12c79633393a1d72dff29371f1a1c34f3874c7f8a577c84f71d",
+      "sourceDraftHashPairMatched": true
+    }
   }
 }
