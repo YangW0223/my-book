@@ -1061,7 +1061,7 @@
       "id": "chapter-4",
       "kind": "chapter",
       "title": "Social Proof: Truths Are Us",
-      "titleZhWorking": "社会认同：众人的选择",
+      "titleZhWorking": "社会认同：众人眼中的真相",
       "spineOrder": 10,
       "epubPath": "OEBPS/text/9780062937674_Chapter_4.xhtml",
       "anchor": "ch4",
@@ -1070,9 +1070,9 @@
       "noteReferences": 16,
       "plannedUnits": "章首引入；Social Proof；Optimizers（不确定性、多数人、相似性及相关案例分别拆分）；The Big Mistake；Defense；SUMMARY",
       "status": "partial_draft",
-      "sourceAuditStatus": "source_blocks_registered_all_10_images_viewed",
+      "sourceAuditStatus": "g1_open_items",
       "translatorSelfReviewStatus": "reviewed_accessible_blocks_pending_g1_resolution",
-      "independentReviewStatus": "not_started",
+      "independentReviewStatus": "reviewed_with_open_items",
       "sourcePath": "sources/chapter-4.json",
       "draftPath": "drafts/chapter-4.json",
       "translationPath": "translations/chapter-4.json",
@@ -1080,26 +1080,26 @@
       "todoPath": "todo/chapter-4.md",
       "sourceBlockCount": 307,
       "mappedBlockCount": 307,
-      "translatedBlockCount": 294,
+      "translatedBlockCount": 305,
       "coverage": {
         "expected": 307,
         "mapped": 307,
-        "translated": 294,
-        "partial": 13,
+        "translated": 305,
+        "partial": 2,
         "missing": 0,
         "duplicate": 0,
         "unmapped": 0,
         "bodyText": {
           "expected": 274,
           "mapped": 274,
-          "translated": 262,
-          "partial": 12
+          "translated": 272,
+          "partial": 2
         },
         "authorNotes": {
           "expected": 23,
           "mapped": 23,
-          "translated": 22,
-          "partial": 1,
+          "translated": 23,
+          "partial": 0,
           "uniqueNoteTargets": 16,
           "translatedNoteTargets": 16
         },
@@ -1113,7 +1113,7 @@
       "draftArchive": {
         "status": "uploaded_private_library",
         "location": "/my-book/influence/drafts/chapter-4.json",
-        "sha256": "4f091b81d87ba92b5c656a4a78d03fcbb1dbbdbdab371bac0d0601b25bcd570a"
+        "sha256": "36b5732935879f45bd455fe9edd4b7871793542b028d569320f9158076da2c25"
       },
       "sourceArchive": {
         "location": "/my-book/influence/sources/chapter-4.json",
@@ -1121,24 +1121,12 @@
       },
       "proofreadingArchive": {
         "location": "/my-book/influence/proofreading/chapter-4.md",
-        "status": "translator_self_review_accessible_scope_complete_g1_blocked",
-        "sha256": "9cb171ca5094515e49f0be66cdc12cb24e88a1a41e66e603214776e591915512"
+        "status": "reviewed_with_open_items",
+        "sha256": "2aef5dfc1432963c4ead3d65cb74e5e5cf13f14433d2600a337e0a2d620a6e86"
       },
       "pendingItems": [
-        "chapter-4-149：原文使用 watts per hour，量纲与节电量不同。正文保留原数和原单位并附译注，实际单位待核。",
-        "chapter-4-178：具体自伤及伤害他人的操作性情节从略；保留研究解释。",
-        "chapter-4-180：原文含具体危险操作及伤亡过程细节，保留研究预测与统计结论，不复述操作。",
-        "chapter-4-182：具体危险行为从略。",
-        "chapter-4-184：具体自伤方式及地点细节从略。",
-        "chapter-4-185：产品破坏方式细节从略。",
-        "chapter-4-187：原文含伤害实施时间选择及动机推测，改为安全的概括表达。",
-        "chapter-4-196：历史案例的具体实施经过与时点保留概括，原书两起事件的间隔由译注单列。",
-        "chapter-4-199：具体伤害方式及过程从略，明确作者与幸存者陈述的边界。",
-        "chapter-4-206：具体伤害过程从略。",
-        "chapter-4-207：具体实施过程从略，保留社会认同的解释。",
-        "chapter-4-213：保留群体心理解释，具体控制手法与赞誉式措辞从略。",
-        "chapter-4-note-block-18：关于具体自伤方式的引文题材概括表达；保留研究出处与年度汇总统计。",
-        "独立审校待执行。",
+        "chapter-4-178：见独审未决清单。",
+        "chapter-4-180：见独审未决清单。",
         "公开传播许可待核验。"
       ],
       "initialReviewPartial": {
@@ -1220,6 +1208,38 @@
           ],
           "resolvedBlocks": []
         }
+      },
+      "independentReview": {
+        "date": "2026-12-12",
+        "reviewer": "social_g2",
+        "reviewedBlocks": 307,
+        "receivedDraftSha256": "4f091b81d87ba92b5c656a4a78d03fcbb1dbbdbdab371bac0d0601b25bcd570a",
+        "recheckedDraftSha256": "36b5732935879f45bd455fe9edd4b7871793542b028d569320f9158076da2c25",
+        "sourceSha256": "43b72bc2f0331ff8a76272a343bf221ddfd0b74279cc6d107bdc733245540313",
+        "changedBlocks": 26,
+        "editsByLevel": {
+          "P2": 23,
+          "P1": 14
+        },
+        "resolvedIds": [
+          "chapter-4-149",
+          "chapter-4-187",
+          "chapter-4-182",
+          "chapter-4-184",
+          "chapter-4-185",
+          "chapter-4-196",
+          "chapter-4-199",
+          "chapter-4-206",
+          "chapter-4-207",
+          "chapter-4-213",
+          "chapter-4-note-block-18"
+        ],
+        "openIds": [
+          "chapter-4-178",
+          "chapter-4-180"
+        ],
+        "proofreadingSha256": "2aef5dfc1432963c4ead3d65cb74e5e5cf13f14433d2600a337e0a2d620a6e86",
+        "decision": "reviewed_with_open_items"
       }
     },
     {
@@ -2563,7 +2583,7 @@
     "status": "preparing",
     "partialDraftCount": 6,
     "translatorSelfReviewCompletedCount": 19,
-    "currentTask": "independent-review:chapter-4",
+    "currentTask": "independent-review:chapter-5",
     "accessibleScopeReviewCompletedButG1BlockedCount": 6,
     "translatorSelfReviewCoverageCount": 25,
     "initialReviewCoverageStatus": "complete_with_open_items",
@@ -2578,9 +2598,9 @@
       "reconciledAuthorNoteParagraphs": 176,
       "reviewedChapterImageOccurrences": 58
     },
-    "independentReviewCoverageCount": 9,
-    "independentReviewOpenCount": 0,
+    "independentReviewCoverageCount": 10,
+    "independentReviewOpenCount": 1,
     "privateTranslationCount": 9,
-    "pendingMappings": 52
+    "pendingMappings": 41
   }
 }

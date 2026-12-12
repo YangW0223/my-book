@@ -1,11 +1,11 @@
-# chapter-4｜社会认同：众人的选择（Social Proof: Truths Are Us）
+# chapter-4｜社会认同：众人眼中的真相（Social Proof: Truths Are Us）
 
-- 状态：294/307 可完整初审，13 项 G1 遗留。
+- 状态：已独审，2 块未通过，保留草稿。
 - 来源：`OEBPS/text/9780062937674_Chapter_4.xhtml#ch4`（spine 第 10 项），SHA-256 `05e73e71490f4fa8d2297f81f8326f4938a14661bcd98683c935e51d614bbc45`。
 - 约词数：23198（不含图中字符）；图像引用：10；正文集中尾注引用：16。
 - 上一项：[chapter-3](./chapter-3.md)；下一项：[chapter-5](./chapter-5.md)。
 - 目标：私人 `sources/chapter-4.json`、`drafts/chapter-4.json`、独审通过后 `translations/chapter-4.json`；审校记录 `proofreading/chapter-4.md`；获授权后才可生成正式阅读页面。
-- 阻塞：13 项遗留按源块登记，独立审校待执行，公开传播许可待核验。
+- 阻塞：2 块待核。公开传播许可待核验。
 
 ## G0 来源与拆分
 
@@ -32,9 +32,9 @@
 - [x] T10 `h4` VALIDITY
 - [x] T11 `h4` FEASIBILITY
 - [x] T12 `h4` SOCIAL ACCEPTANCE
-- [ ] T13 `h3` Similarity: Peer-suasion（已覆盖，待核/概括处理）
-- [ ] T14 `h3` Monkey See, Monkey Do . . . Monkey Die（已覆盖，待核/概括处理）
-- [ ] T15 `h3` Monkey Island（已覆盖，待核/概括处理）
+- [x] T13 `h3` Similarity: Peer-suasion
+- [ ] T14 `h3` Monkey See, Monkey Do . . . Monkey Die（178、180 各有一处节略）
+- [x] T15 `h3` Monkey Island
 - [x] T16 `h2` The Big Mistake
 - [x] T17 `h3` A Social-Proof Shortcut (to the Future)
 - [x] T18 `h2` Defense
@@ -42,8 +42,8 @@
 - [x] T20 `h3` Looking Up
 - [x] T21 `h2` SUMMARY
 
-- [ ] 随本篇翻译原注及续段，保留注号和引用 ID，供全书复用。（23段已有译文，N18 一处概括处理。）
-- [ ] 完成全部自然单元，逐块保留事实、语气、条件、数字和论证边界，合稿防漏重；保存私人 drafts/chapter-4.json。（整章草稿已存；13 个块未作完整验收。）
+- [x] 随本篇翻译原注及续段，保留注号和引用 ID，供全书复用。（23 段与合订尾注一并复核。）
+- [ ] 完成全部自然单元，逐块保留事实、语气、条件、数字和论证边界，合稿防漏重；保存私人 drafts/chapter-4.json。（整章草稿已存；2 个块仍有节略。）
 - [x] 按[通用准则](../../TRANSLATION_STANDARDS.md)核对任务与来源 ID，记录应译、已译、遗漏、重复及无来源译文数量。（结构覆盖核验，不代表 G1 完全通过。）
 
 ## G2 三遍自检与独立审校
@@ -55,7 +55,7 @@
 
 ### 独立审校
 
-- [ ] 另一审校者/独立代理全篇逐块英中核对，记录身份、覆盖范围、真实哈希及问题依据。
+- [x] 另一审校者/独立代理全篇逐块英中核对，记录身份、覆盖范围、真实哈希及问题依据。
 - [ ] 译者完成重要问题修订，独审者复核受影响内容，记录最终哈希及明确通过结论。
 - [ ] 独审通过才晋级私人 translations/chapter-4.json，同步 TODO、清单与审校证据。无独审不得晋级。
 
@@ -111,3 +111,8 @@
 
 - 回查第 020 块合规成本的比较基准，按作者原句调整。
 - 来源 SHA-256 `43b72bc2f0331ff8a76272a343bf221ddfd0b74279cc6d107bdc733245540313`，回查稿 `4f091b81d87ba92b5c656a4a78d03fcbb1dbbdbdab371bac0d0601b25bcd570a`，详细记录 `9cb171ca5094515e49f0be66cdc12cb24e88a1a41e66e603214776e591915512`。已回读核验回查稿和详细记录。
+
+## 2026-12-12 独审结果
+
+逐块对照 307/307，完整处理 305，待核 2。缺失映射、重复及无来源译文均为 0。已独审，2 块未通过，保留草稿。参见[审校人与版本证据](../proofreading/chapter-4.md)。
+待核位置　chapter-4-178、chapter-4-180
