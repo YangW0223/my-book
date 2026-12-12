@@ -1,3 +1,32 @@
+# 第 23 章 · 外部视角 · 修订与独立复核
+
+2026-12-12　|　G2 通过　|　私人审定稿，未发布
+
+修订与自检由 AI 代理 prediction 完成，独立复核由 AI 代理 prospects 完成。覆盖 63 组，从 `chapter-23-001` 到 `chapter-23-063`。修订 10 处译文，另列 0 条译注。
+
+## 核验版本
+
+- 原版 EPUB SHA-256　`42b95962005cffe54197bc782d75ab5c75e58df8a2edbfc26ccbaad86c927bd3`
+- 英文块 `sources/chapter-23.json`　`9ef344d3d8749b4b2911356089ea533aa568754039402451d4055d9e5bae05ea`
+- 初稿 `drafts/chapter-23.json`　`6a1f9522efcf287b243f36efde7946d07a80b8a9348f49f7b43ad2270078f676`
+- 修订单 `revisions/chapter-23.json`　`da1a444c72d744b110e717b795cc3816a8e1b77b64e0ad5b2d1519752275c671`
+- 审定稿 `translations/chapter-23.json`　`e16ff611a9a6bbf77451d5278f90c1b3a1774691d627b7c10663cb5872ab85c4`
+
+## 复核范围
+
+全篇逐块对照，中文通读，复核修订及相邻内容。分篇保留校注和版本差异，审校包中可按编号查阅英文依据、原译、处理结果、定稿和独立结论。
+
+[首轮审读记录](./independent-01/chapter-23.md) · [篇章进度](../todo/chapter-23.md)
+
+- chapter-23-007.1 · P1 · 已修订 · 已复核
+- chapter-23-027.1 · P1 · 已修订 · 已复核
+- chapter-23-033.1 · P2 · 已修订 · 已复核
+- chapter-23-048.1 · P2 · 已修订 · 已复核
+
+---
+
+## 归档的初稿记录（仅反映当时进度）
+
 # 第23章：外部视角审校状态记录（初稿阶段）
 
 - 原件 SHA-256：`42b95962005cffe54197bc782d75ab5c75e58df8a2edbfc26ccbaad86c927bd3`。
