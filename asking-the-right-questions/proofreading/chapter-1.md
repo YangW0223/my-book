@@ -47,3 +47,11 @@
 - `p18-003`（P2）：标题 `Experts Cannot Rescue Us, Despite What They Say` 未说“信心十足”，修订为“专家无法拯救我们，不管他们自己怎么说”。
 - `p18-004`（P1）：`too little exposure to the sun may cause more disease ... than does exposure to the sun` 对照的是日照不足与日晒，旧译把第二项无依据地限定为“日照过多”；修订为“日照不足可能比日晒本身造成更多疾病”。
 - 修订后草稿SHA-256：`9ced9f3f242196afcf5f2ff5f8b7d907ade576de303d0af31d4465fc6695b2b8`；前述历史医疗例子仍是原书引用，未查证现代医学事实，独立校验与G2未通过。
+
+## 2026-12-12 · 并行成果保留后的审前精修（非独审）
+
+本轮基于较新的main已有内容逐项作必要改动，没有把旧审查分支整份译稿覆盖回main：
+- **p22-008**：alcoholism描述酒精成瘾/酒精使用障碍，而不只是‘酗酒’行为，按作者疾病vs有意不当行为的问题精确表达。
+- **p28-006**：英文脚注原行以*开头，但没有‘原书脚注’编者括号；保留*标识、解释写notes。
+
+草稿SHA-256修订前`9ced9f3f242196afcf5f2ff5f8b7d907ade576de303d0af31d4465fc6695b2b8`，修订后`c02b43a2f02677f581614e41adf6cf8ba30c25e4fa58fc5f0a586158c2ca8e95`。这不是独立审校，G2不放行。

@@ -106,7 +106,7 @@
       "sourceBlockCount": 76,
       "selfReviewReportPath": "proofreading/chapter-1.md",
       "sourceSha256": "6305b7f06f1f6faa7cff7d9352dcf773a991d67c4a839b6c33c2b3c3fc11615f",
-      "draftSha256": "9ced9f3f242196afcf5f2ff5f8b7d907ade576de303d0af31d4465fc6695b2b8",
+      "draftSha256": "c02b43a2f02677f581614e41adf6cf8ba30c25e4fa58fc5f0a586158c2ca8e95",
       "issueLogPath": "issues/chapter-1.md",
       "openIssueCount": 7
     },
@@ -151,7 +151,7 @@
       "draftPath": "drafts/chapter-3.json",
       "sourceBlockCount": 65,
       "sourceSha256": "9dbdb2783ab9a11c9c3796fbf692e730ed5f4dba6c939935f4ebe49972125a86",
-      "draftSha256": "4d08c1799fd6762acd1f43df22fb53d5a171301e95b7af214a880e87365a3508",
+      "draftSha256": "0d3a53fe927d33d560e147c6612de7b6beb0ffe85173f40d38e20eb3ed9c51c0",
       "selfReviewReportPath": "proofreading/chapter-3.md",
       "issueLogPath": "issues/chapter-3.md",
       "openIssueCount": 5
@@ -220,7 +220,7 @@
       "draftPath": "drafts/chapter-6.json",
       "sourceBlockCount": 116,
       "sourceSha256": "93583c993736c22103cf6b7bb7f659326b4153dcd2f38792df27c32c4ea4589a",
-      "draftSha256": "e4fc7d7ff0b8afcf9b6fa5dc8cdecd59a67d86767a11edd1a3e745841b02ac16",
+      "draftSha256": "6c224da8468e48fbbfbfa8c3cf37c73d5c12b953e5516943ede76600034ec9e7",
       "selfReviewReportPath": "proofreading/chapter-6.md",
       "issueLogPath": "issues/chapter-6.md",
       "openIssueCount": 8
@@ -292,7 +292,7 @@
       "openIssueCount": 14,
       "selfReviewReportPath": "proofreading/chapter-9.md",
       "sourceSha256": "a23d30f8f9ede166954e68ea036e885ba172b7eac6f3e2ed0a4f045fcd33e910",
-      "draftSha256": "2107c88473df953fabdb0feb06aa6ca0dedba0701f0eb2e5a3495b691da45cdd"
+      "draftSha256": "133b46c93b765bc05ac658ec140165b74ef84af92a68aa4b7aa5bdde330daf5e"
     },
     {
       "id": "chapter-10",
@@ -314,7 +314,7 @@
       "issueLogPath": "issues/chapter-10.md",
       "openIssueCount": 13,
       "sourceSha256": "6c9681a26f82fce83eafb5a407aace5e8f7dba3e9820d2cce82a2d730a5cf792",
-      "draftSha256": "3b97b3f2ef043406b3d6de58fd156bc1fa9b19a827c00366624a3ca955e39755",
+      "draftSha256": "4c5b68a5163c0ec3cc3a0554916ea7c8db9496d053a0dc913de06c3c103cf6dc",
       "selfReviewReportPath": "proofreading/chapter-10.md"
     },
     {
@@ -360,7 +360,7 @@
       "issueLogPath": "issues/chapter-12.md",
       "openIssueCount": 10,
       "sourceSha256": "91e1680f36f667e976074be781d224b56aad1aada307b4ba9d6dcbc6578b3957",
-      "draftSha256": "c9e02c504067a1b2150a7c6d9f9cf3dddd33b0cd2288e61e967045af89d1e253",
+      "draftSha256": "bb7704db4503914ffc121ac5b92187eee5539e936903df3fb7f06bfe43ce024f",
       "selfReviewReportPath": "proofreading/chapter-12.md"
     },
     {
@@ -461,5 +461,6 @@
     }
   ],
   "lastPlanningAudit": "2026-12-12: PDF metadata, TOC, bookmarks and section boundary audit completed; full visual QA not yet performed",
-  "lastContentProgressAudit": "2026-12-12: Targeted pre-independent-review fixes completed for all 17 draft units; verified main 82b882f5a9f6aa71b46baa1e2dae425ce034384b with 17/17 source/draft pairs (34/34 SHA-256 matched manifest), 1010/1010 non-empty aligned block IDs and PDF source hash; 130 uniquely numbered OPEN issues in 14 issue logs; independent review 0/17, published 0/17."
+  "lastContentProgressAudit": "2026-12-12: Targeted pre-independent-review fixes completed for all 17 draft units; verified main 82b882f5a9f6aa71b46baa1e2dae425ce034384b with 17/17 source/draft pairs (34/34 SHA-256 matched manifest), 1010/1010 non-empty aligned block IDs and PDF source hash; 130 uniquely numbered OPEN issues in 14 issue logs; independent review 0/17, published 0/17.",
+  "lastReconciledPreflight": "2026-12-12: Safely applied 11 targeted text replacements to 6 draft units on up-to-date main snapshot; preserved all parallel main refinements; no independent approval"
 }
