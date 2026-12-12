@@ -27,7 +27,16 @@
       "gate": "G2",
       "revisionReported": true,
       "legacyStatus": "OPEN",
-      "recordPath": "issues/front-matter.md"
+      "recordPath": "issues/front-matter.md",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "6e82cf02c5dd05f39289ebce745313e63a424eb1",
+        "scope": "实际PDF第5页、p5-019/p5-023及对应当前源译稿",
+        "result": "correction_confirmed_in_separate_review_task",
+        "independence": "not_verified",
+        "evidence": "proofreading/front-matter.md",
+        "draftSha256": "f43a623dc4e2327e2f212b6d3ba561cd33a542fc3014434ddeeae26c8cb6ffef"
+      }
     },
     {
       "id": "C1-01",

@@ -38,3 +38,7 @@
 - `pending_check` 为验收任务，由[独审TODO](../todo/independent-review.md)执行，不计作翻译错误。图表 `layout_pending` 必须在G2确认文字、数值及语义关系，只有最终页面形式可以留给G3。
 - 独审发现缺陷按根准则P0–P3定级（不以分类代替严重程度），登记实际PDF页、源块、文件哈希、修订及复核证据。独立复核确认、验收完成或有依据保留后才置 `verified`／`closed`；不自动关闭问题。
 - `openIssueCount` 仍表示未关闭的历史编号（含验收任务），不是未修复的译文错误数。独审、G2及发布独立统计。
+
+## 当前复核证据
+
+FM-IND-01 已在实际PDF与当前草稿中确认修订正确，见[书前信息复核](../proofreading/front-matter.md)。由于独审者身份/隔离证据未确认，状态仍为 `fixed_pending_review`，未减少未关闭编号数。
