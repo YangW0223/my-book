@@ -20,3 +20,5 @@
 - 189页原书确印Final Word（单数），191页确印Omitted information 194，均保留原样，不凭推测更改。原来混入中文词条的译者校验括注已转移到notes。
 - 修正“Rival causes and how you communicate”及“Preponderance of reliable evidence”两项的译法。
 - **七项依旧OPEN**：另一审校者独立复核、可点击索引锚点与逐独立词条ID结构尚未完成。
+
+- **INDEX-08（OPEN）**：原书 `p190-001` 的 `Managed reasoning, 30`、`Respect for Good Reasoning, 11` 已与正文统一，尚需独立逐词条核验章内位置及正式索引链接；未完成G2。
