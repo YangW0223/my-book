@@ -47,3 +47,7 @@
 - `p18-003`（P2）：标题 `Experts Cannot Rescue Us, Despite What They Say` 未说“信心十足”，修订为“专家无法拯救我们，不管他们自己怎么说”。
 - `p18-004`（P1）：`too little exposure to the sun may cause more disease ... than does exposure to the sun` 对照的是日照不足与日晒，旧译把第二项无依据地限定为“日照过多”；修订为“日照不足可能比日晒本身造成更多疾病”。
 - 修订后草稿SHA-256：`9ced9f3f242196afcf5f2ff5f8b7d907ade576de303d0af31d4465fc6695b2b8`；前述历史医疗例子仍是原书引用，未查证现代医学事实，独立校验与G2未通过。
+
+## 2026-12-12 · 审前定向复核附记
+
+p22-008酒精成瘾术语修订、p30-002派拉蒙官方演员资料核验，以及p26-002PDF原文异常确认，详见[审前复核记录](./preflight-chapter-1.md)。本项不是独立审校通过，草稿新SHA-256 `e37e7f6a94c21e7878738f9d62ec709986a61b11f1da5520a46df6a4ae0712dc`。

@@ -13,3 +13,9 @@
 | C1-07 | 28–30 · `p28-003/p28-006/p29-002/p30-002` | 影评引文、脚注和后续个人评价跨页；原书还涉及 Feynman 引语。 | 核对引文与作者解释边界，保留完整出处和作者事实疑点。 | OPEN |
 
 说明：上列 OPEN 不表示自检没有进行，而是确有需要独立审校或正式发布前验收的事项。不得因为 76 个 ID 齐备就将本章标为独审通过。
+
+## 2026-12-12 · 审前事实核验补充（不作为独立审校结论）
+
+- **C1-02已有外部证据**：第12版 PDF物理30页确印Mark Wahlberg。派拉蒙官方[2009年《Transformers: Revenge of the Fallen》](https://www.paramount.com/movies/transformers-revenge-of-the-fallen)列主演Shia LaBeouf等；[2014年《Age of Extinction》](https://www.paramountpictures.com/movies/transformers-age-of-extinction)才列Mark Wahlberg。说明原书2009影片例子中的演员归属不一致；英文来源/中文作者正文不擅改，待不同审校者决定是否加“译注：原书此处存在人物年份不一致”。**C1-02仍OPEN**。
+- **p22-008术语精修**：原词`alcoholism`指酒精成瘾，不仅是单次酗酒，已将`drafts/chapter-1.json`的“酗酒”改为“酒精成瘾”。与作者疾病/有意不当行为的对照结构保持一致。
+- PDF物理26页已目视确认确写`keeps us from avoiding a very common obstacle`，并非抓取错误。C1-01原书英语本身的逻辑疑点仍OPEN，现有直译未擅自变动。

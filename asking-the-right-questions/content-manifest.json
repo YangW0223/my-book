@@ -106,9 +106,10 @@
       "sourceBlockCount": 76,
       "selfReviewReportPath": "proofreading/chapter-1.md",
       "sourceSha256": "6305b7f06f1f6faa7cff7d9352dcf773a991d67c4a839b6c33c2b3c3fc11615f",
-      "draftSha256": "9ced9f3f242196afcf5f2ff5f8b7d907ade576de303d0af31d4465fc6695b2b8",
+      "draftSha256": "e37e7f6a94c21e7878738f9d62ec709986a61b11f1da5520a46df6a4ae0712dc",
       "issueLogPath": "issues/chapter-1.md",
-      "openIssueCount": 7
+      "openIssueCount": 7,
+      "preflightNotePath": "proofreading/preflight-chapter-1.md"
     },
     {
       "id": "chapter-2",
