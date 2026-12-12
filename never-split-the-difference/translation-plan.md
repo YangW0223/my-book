@@ -22,7 +22,7 @@
 | 12 | `chapter-9` | 有力地讨价还价 | `text/part0011.html` | 7529 | 已完成独立审校（私人正式译稿） |
 | 13 | `chapter-10` | 寻找黑天鹅 | `text/part0012.html` | 9848 | 普通块已自检，7处带提示概述 |
 | 14 | `acknowledgments` | 致谢 | `text/part0013.html` | 892 | 未开始 |
-| 15 | `appendix` | 制作一页纸谈判准备表 | `text/part0014.html` | 2089 | 未开始 |
+| 15 | `appendix` | 制作一页纸谈判准备表 | `text/part0014.html` | 2089 | 独审通过，私人审定稿 |
 | 16 | `notes` | 原书尾注 | `text/part0015.html` | 620 | 未开始 |
 | 17 | `index` | 索引 | `text/part0016.html` | 3786 | 未开始 |
 | 18 | `about-the-authors` | 关于作者 | `text/part0017.html` | 157 | 未开始 |
@@ -292,3 +292,5 @@ G0：核对实际源件、结构、每章源块与尾注归属；先完成书前
 - 2026-12-12 chapter-8，普通块已自检，1处带提示概述。定向复核记录见 [`chapter-8`](proofreading/chapter-8.md)。
 
 - 2026-12-12 chapter-10，普通块已自检，7处带提示概述。定向复核记录见 [`chapter-10`](proofreading/chapter-10.md)。
+
+- 2026-12-12 appendix，独审通过，私人审定稿。定向复核记录见 [`appendix`](proofreading/appendix.md)。
