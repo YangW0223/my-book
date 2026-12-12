@@ -4,12 +4,12 @@
 
 | 性质 | 数量 | 处理状态 |
 |---|---:|---|
-| 有具体修订记录的缺陷（`recorded_defect`） | 24 | `fixed_pending_review` |
+| 有具体修订记录的缺陷（`recorded_defect`） | 30 | `fixed_pending_review` |
 | 待验证的翻译风险（`translation_risk`） | 27 | `needs_verification` |
 | 原书或抽取疑点（`source_question`） | 17 | `needs_verification` |
 | 图表与排版任务（`visual_task`） | 18 | `layout_pending` |
 | 常规验收任务（`acceptance_check`） | 47 | `pending_check` |
-| 合计 | 133 | 未关闭 |
+| 合计 | 139 | 未关闭 |
 
 ## 逐篇分流
 
@@ -17,6 +17,7 @@
 |---|---|---|---|---|---|
 | [front-matter](./front-matter.md) | FM-IND-01 | — | — | — | — |
 | [table-of-contents](./table-of-contents.md) | TOC-IND-01、TOC-IND-02 | — | — | — | — |
+| [preface](./preface.md) | PF-IND-01、PF-IND-02、PF-IND-03、PF-IND-04、PF-IND-05、PF-IND-06 | — | — | — | — |
 | [chapter-1](./chapter-1.md) | — | — | C1-01、C1-02 | C1-03、C1-04、C1-05 | C1-06、C1-07 |
 | [chapter-2](./chapter-2.md) | — | — | C2-01 | — | C2-02、C2-03、C2-04 |
 | [chapter-3](./chapter-3.md) | — | C3-01、C3-04 | — | C3-02、C3-03 | C3-05 |
@@ -47,3 +48,7 @@ FM-IND-01 已在实际PDF与当前草稿中确认修订正确，见[书前信息
 ## 2026-12-12 · 目录新增复核发现
 
 历史131项之外新增目录2项已修复缺陷、待独立复核；当前133项未闭环（已修订待复核24项，翻译风险27，原书疑点17，图表18，常规验收47）。详见[目录问题](./table-of-contents.md)。
+
+## 2026-12-12 · 序言新增复核发现
+
+新增6项有原文依据的局部缺陷，均已修订待独立复核；现139个未闭环编号（修订待复核30，翻译风险27，原书疑点17，图表18，常规验收47）。见[序言问题日志](./preface.md)。

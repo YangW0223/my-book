@@ -80,7 +80,7 @@
       "title": "Preface",
       "titleZhWorking": "序言",
       "estimatedEnglishWords": 1635,
-      "chapterSectionAuditStatus": "PDF pages 12–15, 32/32 translation blocks checked by translator in three passes; independent review required.",
+      "chapterSectionAuditStatus": "Actual PDF pages 12–15 and all 32 source/draft blocks reviewed; 6 local corrections to scope, degree, terms, and action; independent reviewer confirmation pending.",
       "translatorSelfReviewStatus": "completed_pending_independent_review",
       "independentReviewStatus": "not_started",
       "sourcePath": "sources/preface.json",
@@ -88,7 +88,9 @@
       "sourceBlockCount": 32,
       "selfReviewReportPath": "proofreading/preface.md",
       "sourceSha256": "76e2bdc2673021bd654dae7cbbaa8e6507a13d658cadbdcb7dcef4beabc8e8cc",
-      "draftSha256": "0f95b08224404e9880d9a4e9cae3fc99cf973a220dcb0381be8a0531b2da92ae"
+      "draftSha256": "07eb5db9c5c1da96f7453d2282020bb90ebdfa8100cde68597b05de45e1ea916",
+      "issueLogPath": "issues/preface.md",
+      "openIssueCount": 6
     },
     {
       "id": "chapter-1",
@@ -468,16 +470,16 @@
   "issueTriage": {
     "path": "issues/triage.json",
     "sourceSnapshot": "b3ffe256020b1dae16462b37f053e14b681a609f",
-    "totalUnclosed": 133,
+    "totalUnclosed": 139,
     "counts": {
-      "recorded_defect": 24,
+      "recorded_defect": 30,
       "translation_risk": 27,
       "source_question": 17,
       "visual_task": 18,
       "acceptance_check": 47
     },
     "statusCounts": {
-      "fixed_pending_review": 24,
+      "fixed_pending_review": 30,
       "needs_verification": 44,
       "layout_pending": 18,
       "pending_check": 47

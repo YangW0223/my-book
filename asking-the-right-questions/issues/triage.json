@@ -4,16 +4,16 @@
   "sourceSnapshot": "b3ffe256020b1dae16462b37f053e14b681a609f",
   "date": "2026-12-12",
   "scope": "历史编号保留，新增原件复核发现；分类及复核不构成独立G2放行",
-  "count": 133,
+  "count": 139,
   "counts": {
-    "recorded_defect": 24,
+    "recorded_defect": 30,
     "translation_risk": 27,
     "source_question": 17,
     "visual_task": 18,
     "acceptance_check": 47
   },
   "statusCounts": {
-    "fixed_pending_review": 24,
+    "fixed_pending_review": 30,
     "needs_verification": 44,
     "layout_pending": 18,
     "pending_check": 47
@@ -1376,6 +1376,126 @@
         "independence": "not_verified",
         "sourceSha256": "4b693dc906aca86f8de07cf7675d2381d89ad445366de9d29e46f9facb6cb3fe",
         "draftSha256": "cfb59e767f0b78ea281d46e75445caec86c4e8927198bf320ea2f3e480af288d"
+      }
+    },
+    {
+      "id": "PF-IND-01",
+      "unit": "preface",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/preface.md",
+      "severity": "P1",
+      "summary": "原句描述最佳运行状态，不是排他性的必要条件；删除无依据的“才”。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "513757d85a2209ba906bb0ad56dc79cd4fd75a2c",
+        "scope": "p12-004",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "76e2bdc2673021bd654dae7cbbaa8e6507a13d658cadbdcb7dcef4beabc8e8cc",
+        "draftSha256": "07eb5db9c5c1da96f7453d2282020bb90ebdfa8100cde68597b05de45e1ea916"
+      }
+    },
+    {
+      "id": "PF-IND-02",
+      "unit": "preface",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/preface.md",
+      "severity": "P2",
+      "summary": "原句积极认可对事实争议与不完整性的承认；“无可厚非”弱化为仅可容忍。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "513757d85a2209ba906bb0ad56dc79cd4fd75a2c",
+        "scope": "p12-006",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "76e2bdc2673021bd654dae7cbbaa8e6507a13d658cadbdcb7dcef4beabc8e8cc",
+        "draftSha256": "07eb5db9c5c1da96f7453d2282020bb90ebdfa8100cde68597b05de45e1ea916"
+      }
+    },
+    {
+      "id": "PF-IND-03",
+      "unit": "preface",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/preface.md",
+      "severity": "P2",
+      "summary": "原句不只强调提出问题，而是寻找答案；补回该行为。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "513757d85a2209ba906bb0ad56dc79cd4fd75a2c",
+        "scope": "p13-002",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "76e2bdc2673021bd654dae7cbbaa8e6507a13d658cadbdcb7dcef4beabc8e8cc",
+        "draftSha256": "07eb5db9c5c1da96f7453d2282020bb90ebdfa8100cde68597b05de45e1ea916"
+      }
+    },
+    {
+      "id": "PF-IND-04",
+      "unit": "preface",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/preface.md",
+      "severity": "P2",
+      "summary": "恢复原文often、听者及举例关系；去掉无来源的“总是”和“只要”。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "513757d85a2209ba906bb0ad56dc79cd4fd75a2c",
+        "scope": "p14-003",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "76e2bdc2673021bd654dae7cbbaa8e6507a13d658cadbdcb7dcef4beabc8e8cc",
+        "draftSha256": "07eb5db9c5c1da96f7453d2282020bb90ebdfa8100cde68597b05de45e1ea916"
+      }
+    },
+    {
+      "id": "PF-IND-05",
+      "unit": "preface",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/preface.md",
+      "severity": "P2",
+      "summary": "描述性原译意思基本正确，但作为原书新增小节名称应与既有术语表统一。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "513757d85a2209ba906bb0ad56dc79cd4fd75a2c",
+        "scope": "p14-004",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "76e2bdc2673021bd654dae7cbbaa8e6507a13d658cadbdcb7dcef4beabc8e8cc",
+        "draftSha256": "07eb5db9c5c1da96f7453d2282020bb90ebdfa8100cde68597b05de45e1ea916"
+      }
+    },
+    {
+      "id": "PF-IND-06",
+      "unit": "preface",
+      "category": "recorded_defect",
+      "status": "fixed_pending_review",
+      "gate": "G2",
+      "revisionReported": true,
+      "recordPath": "issues/preface.md",
+      "severity": "P2",
+      "summary": "enter the course指开始该课程，不是进入学校；修正适用范围。",
+      "latestVerification": {
+        "date": "2026-12-12",
+        "reviewedCommit": "513757d85a2209ba906bb0ad56dc79cd4fd75a2c",
+        "scope": "p15-007",
+        "result": "corrected_pending_independent_confirmation",
+        "independence": "not_verified",
+        "sourceSha256": "76e2bdc2673021bd654dae7cbbaa8e6507a13d658cadbdcb7dcef4beabc8e8cc",
+        "draftSha256": "07eb5db9c5c1da96f7453d2282020bb90ebdfa8100cde68597b05de45e1ea916"
       }
     }
   ]
