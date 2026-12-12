@@ -1,14 +1,14 @@
 # 本书翻译 TODO
 
 - [详细翻译计划](../translation-plan.md)；[原文归档](../original/README.md)；[统一术语](../glossary.md)。
-- 正文 0/10；书前资料草稿 1/3，独审0，正式发布0。
-- 下一项：dedication。
+- 正文 0/10；书前资料草稿 2/3，独审0，正式发布0。
+- 下一项：table-of-contents。
 - 原件已保存私人 Library；公开传播许可未核验，阻塞公开全文及未经许可图像/译文发布，不阻塞私人翻译准备。
 
 | 顺序 | 篇章 | TODO | 状态 | 已核验提交 |
 |---|---|---|---|---|
 | 1 | 封面与扉页 | [front-matter](front-matter.md) | 待独立审校（私人草稿） | 本次提交，远端核验后补记 |
-| 2 | 献词 | [dedication](dedication.md) | 未开始 | — |
+| 2 | 献词 | [dedication](dedication.md) | 待独立审校（私人草稿） | 本次提交，远端核验后补记 |
 | 3 | 目录与电子书导航 | [table-of-contents](table-of-contents.md) | 未开始 | — |
 | 4 | 谈判的新规则 | [chapter-1](chapter-1.md) | 未开始 | — |
 | 5 | 镜像回应 | [chapter-2](chapter-2.md) | 未开始 | — |

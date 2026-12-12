@@ -9,7 +9,7 @@
 | 顺序 | ID | 工作标题 | EPUB资源 | 估计词数 | 状态 |
 |---|---|---|---|---:|---|
 | 1 | `front-matter` | 封面与扉页 | `titlepage.xhtml`、`text/part0000.html` | 0 | 待独立审校 |
-| 2 | `dedication` | 献词 | `text/part0001.html` | 21 | 未开始 |
+| 2 | `dedication` | 献词 | `text/part0001.html` | 21 | 待独立审校 |
 | 3 | `table-of-contents` | 目录与电子书导航 | `text/part0002_split_000.html`、`text/part0002_split_001.html` | 438 | 未开始 |
 | 4 | `chapter-1` | 谈判的新规则 | `text/part0003.html` | 6487 | 未开始 |
 | 5 | `chapter-2` | 镜像回应 | `text/part0004.html` | 8352 | 未开始 |
@@ -214,3 +214,5 @@ G0：核对实际源件、结构、每章源块与尾注归属；先完成书前
 全部 22 项内容完成后执行[全书最终验收](./todo/99-final-review.md)。跨章检查发现实质性问题时重新打开受影响任务，修订并独立复核。
 
 - 2026-12-12：front-matter 已完成私人草稿（11/11 来源块）与三遍译者自检；待独审。下一项 dedication。
+
+- 2026-12-12：dedication 已完成私人草稿（4/4 来源块）与三遍译者自检；待独审。下一项 table-of-contents。
