@@ -8,7 +8,7 @@
 
 | 顺序 | ID | 工作标题 | EPUB资源 | 估计词数 | 状态 |
 |---|---|---|---|---:|---|
-| 1 | `front-matter` | 封面与扉页 | `titlepage.xhtml`、`text/part0000.html` | 0 | 未开始 |
+| 1 | `front-matter` | 封面与扉页 | `titlepage.xhtml`、`text/part0000.html` | 0 | 待独立审校 |
 | 2 | `dedication` | 献词 | `text/part0001.html` | 21 | 未开始 |
 | 3 | `table-of-contents` | 目录与电子书导航 | `text/part0002_split_000.html`、`text/part0002_split_001.html` | 438 | 未开始 |
 | 4 | `chapter-1` | 谈判的新规则 | `text/part0003.html` | 6487 | 未开始 |
@@ -212,3 +212,5 @@ G0：核对实际源件、结构、每章源块与尾注归属；先完成书前
 按[统一准则](../TRANSLATION_STANDARDS.md)核对 G1 来源块覆盖，G2 记录三遍自检、独审、问题等级、修订与复核结果。每篇可分阶段提交。私人稿件与审校证据留在受限位置，仅提交允许公开的内容。未获公开许可时如实登记私人进度，公开发布保持受阻。
 
 全部 22 项内容完成后执行[全书最终验收](./todo/99-final-review.md)。跨章检查发现实质性问题时重新打开受影响任务，修订并独立复核。
+
+- 2026-12-12：front-matter 已完成私人草稿（11/11 来源块）与三遍译者自检；待独审。下一项 dedication。

@@ -35,7 +35,7 @@
       "kind": "front_matter",
       "title": "Cover and title page",
       "titleZhWorking": "封面与扉页",
-      "status": "not_started",
+      "status": "draft",
       "epubResources": [
         "titlepage.xhtml",
         "text/part0000.html"
@@ -55,8 +55,16 @@
       "translationPath": "translations/front-matter.json",
       "proofreadingPath": "proofreading/front-matter.md",
       "todoPath": "todo/front-matter.md",
-      "translatorSelfReviewStatus": "not_started",
-      "independentReviewStatus": "not_started"
+      "translatorSelfReviewStatus": "completed",
+      "independentReviewStatus": "not_started",
+      "sourceBlockCount": 11,
+      "translatedBlockCount": 11,
+      "sourceFileSha256": "22c7ddfbb57e51ed30201a3713eeb05e44e6fb37ab1a8f495a54be80542f38a4",
+      "draftFileSha256": "05d49a27f77e70b69df14262aa563c5532967962111d36536f91050971d0fb67",
+      "storage": "private_library",
+      "sourceArchivePath": "/my-book/never-split-the-difference/sources/front-matter.json",
+      "draftArchivePath": "/my-book/never-split-the-difference/drafts/front-matter.json",
+      "reviewArchivePath": "/my-book/never-split-the-difference/proofreading/front-matter.md"
     },
     {
       "id": "dedication",
@@ -741,7 +749,7 @@
     "estimatedMainChapterWords": 74120,
     "sourceSpineItems": 24,
     "plannedEntries": 22,
-    "draftCount": 0,
+    "draftCount": 1,
     "independentReviewedCount": 0,
     "publishedCount": 0
   },

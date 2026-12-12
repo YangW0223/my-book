@@ -1,6 +1,6 @@
 # 《掌控谈话》
 
-*Never Split the Difference: Negotiating As If Your Life Depended On It* — Chris Voss · Tahl Raz（HarperCollins，2016）。本项目依据指定英文版独立翻译。正文章数10，正文约74,120英文词，当前0/10；22项计划任务（含非正文），无草稿、无独审、无正式章节。
+*Never Split the Difference: Negotiating As If Your Life Depended On It* — Chris Voss · Tahl Raz（HarperCollins，2016）。本项目依据指定英文版独立翻译。正文章数10，正文约74,120英文词，当前0/10；22项计划任务（含非正文），书前资料草稿 1/3、无独审、无正式章节。
 
 - [本书专属规则](AGENTS.md)
 - [翻译计划](translation-plan.md)
@@ -9,4 +9,4 @@
 - [内容清单](content-manifest.json)
 - [原件归档](original/README.md)
 
-本次只初始化。原件已保存私人 Library，公开仓库不包含 EPUB 二进制；公开传播许可未核验。遵循根翻译、审校与发布规范。
+已开始翻译，草稿存私人 Library。原件已保存私人 Library，公开仓库不包含 EPUB 二进制；公开传播许可未核验。遵循根翻译、审校与发布规范。
