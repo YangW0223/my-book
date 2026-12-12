@@ -323,8 +323,9 @@
       "issueLogPath": "issues/chapter-10.md",
       "openIssueCount": 12,
       "sourceSha256": "6c9681a26f82fce83eafb5a407aace5e8f7dba3e9820d2cce82a2d730a5cf792",
-      "draftSha256": "859008c333b957c216116ad1410c724ecf68216f1545ccf55b8eb5d794050f31",
-      "selfReviewReportPath": "proofreading/chapter-10.md"
+      "draftSha256": "b6b8204d6b3c39a0466d7883a28eaff0e7f6e6a2cb4e120e942fa2eea1453b46",
+      "selfReviewReportPath": "proofreading/chapter-10.md",
+      "preflightNotePath": "proofreading/preflight-chapter-10.md"
     },
     {
       "id": "chapter-11",
