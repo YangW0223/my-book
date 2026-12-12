@@ -36,7 +36,7 @@
     "chapterCount": 38,
     "partCount": 5,
     "trackedUnits": 55,
-    "draftCount": 53,
+    "draftCount": 54,
     "independentReviewedCount": 0,
     "publishedCount": 0,
     "spineCoverage": 70
@@ -2608,10 +2608,32 @@
         "38: Thinking About Life",
         "Conclusions"
       ],
-      "status": "not_started",
+      "status": "draft",
       "translatorSelfReviewStatus": "not_started",
       "independentReviewStatus": "not_started",
-      "handling": "按实际引文短语或链接定位到导言、38 章与结语；全书核对仅一次，不重复译作新注；保存作者、文献、年份和链接；未确认归属另列"
+      "handling": "按实际引文短语或链接定位到导言、38 章与结语；全书核对仅一次，不重复译作新注；保存作者、文献、年份和链接；未确认归属另列",
+      "sourceBlockCount": 444,
+      "translatedBlockCount": 444,
+      "coverage": {
+        "expected": 444,
+        "translated": 444,
+        "missing": 0,
+        "duplicate": 0,
+        "withoutSource": 0
+      },
+      "sourceArchive": {
+        "location": "/my-book/thinking-fast-and-slow/sources/notes.json",
+        "sha256": "9f90d00a7d3c01a8b43352cda14a24ff6e83ee2a09c5cafd01965c747e4bcf73",
+        "sizeBytes": 446427
+      },
+      "draftArchive": {
+        "location": "/my-book/thinking-fast-and-slow/drafts/notes.json",
+        "sha256": "cb568b1e14c6d98650a171e166e4ba620b0712bca2aa3b7e5e31225b07a4e6ca",
+        "sizeBytes": 164139
+      },
+      "storage": "private_library",
+      "sourceAuditNotes": "原EPUB集中尾注not01.xhtml 443个非空结构块，其中402条正文注释均与先前导言/第1–38章/结语中翻译的注释通过唯一XPath与英文文本双重匹配后直接复用；41个分组标题已对应中文章名；原文notdis.xhtml电子书检索说明已另译1块，共444块，覆盖无缺失/重复，未开展独立语义审校。",
+      "proofreadingPath": "proofreading/notes.md"
     },
     {
       "id": "index",

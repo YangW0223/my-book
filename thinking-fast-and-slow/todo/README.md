@@ -1,6 +1,6 @@
 # 《思考，快与慢》· TODO 总索引
 
-**正文草稿 38/38；草稿 53；独立审校 0；正式发布 0。** 共 55 个跟踪单元（包含 5 部标题与书前/书后资料）。[详细计划](../translation-plan.md) · [书内规则](../AGENTS.md) · [统一审校准则](../../TRANSLATION_STANDARDS.md)
+**正文草稿 38/38；草稿 54；独立审校 0；正式发布 0。** 共 55 个跟踪单元（包含 5 部标题与书前/书后资料）。[详细计划](../translation-plan.md) · [书内规则](../AGENTS.md) · [统一审校准则](../../TRANSLATION_STANDARDS.md)
 
 ## M0 准备
 - [x] 读取本次 EPUB、核对元数据、大小、SHA-256 与 ZIP 完整性。
@@ -64,14 +64,14 @@
 | 48 | appendix | 不确定性下的判断：启发式与偏差 | 9781429969352_bm02.xhtml、9781429969352_dm02.xhtml、footnote7.xhtml | 8304 | [appendix-a](./appendix-a.md) | 私人草稿已保存，待自检 |
 | 49 | appendix | 选择、价值与框架 | 9781429969352_bm03.xhtml、footnote8.xhtml | 8442 | [appendix-b](./appendix-b.md) | 私人草稿已保存，待自检 |
 | 50 | acknowledgments | 致谢 | 9781429969352_ack01.xhtml | 258 | [acknowledgments](./acknowledgments.md) | 私人草稿已保存，待自检 |
-| 51 | notes | 集中尾注 | 9781429969352_notdis.xhtml、9781429969352_not01.xhtml | 16572 | [notes](./notes.md) | 未开始 |
+| 51 | notes | 集中尾注 | 9781429969352_notdis.xhtml、9781429969352_not01.xhtml | 16572 | [notes](./notes.md) | 私人草稿已保存，待自检 |
 | 52 | index | 索引 | 9781429969352_ind01.xhtml | 3229 | [index](./index.md) | 未开始 |
 | 53 | author_bio | 作者简介 | abouttheauthor.xhtml | 57 | [about-the-author](./about-the-author.md) | 私人草稿已保存，待自检 |
 | 54 | bibliography | 作者其他作品 | 9781429969352_adc01.xhtml | 68 | [also-by](./also-by.md) | 私人草稿已保存，待自检 |
 | 55 | publisher_material | 出版方通讯订阅信息 | newsletter.xhtml | 47 | [newsletter](./newsletter.md) | 私人草稿已保存，待自检 |
 
 ## 下一任务
-[notes](./notes.md)。恢复时重新打开实际 EPUB 核对 SHA；私人草稿尚未经过三遍自检或独立审校。
+[index](./index.md)。恢复时重新打开实际 EPUB 核对 SHA；私人草稿尚未经过三遍自检或独立审校。
 
 ## 实际完成记录
 - 2026-12-12：原件归档成功，建立来源元数据、结构映射与初始化 TODO；初始化时无译文或审校证据。
@@ -185,3 +185,5 @@
 - 2026-12-12：appendix-a 私人初稿99块（正文72、附录注释26、原刊独立脚注1），来源ID对齐检查通过，已归档；数学图文疑点已记录，未进行三遍自检或独立审校。
 
 - 2026-12-12：appendix-b 私人初稿128块（原论文127块、独立脚注1块，含两幅原图及27条文献），来源ID对齐检查通过，已归档；研究概率、书目疑点已登记，尚未自检及独立审校。
+
+- 2026-12-12：notes 集中尾注私人汇总草稿444块（402条注释逐条复用已译内容、41个分组标题、1条检索说明），来源XPath和英文字符串匹配校验通过；仍待三遍自检与独立审校。
