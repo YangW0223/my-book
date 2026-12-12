@@ -369,7 +369,7 @@
       "kind": "chapter",
       "title": "BEND THEIR REALITY",
       "titleZhWorking": "改变对方对现实的认知",
-      "status": "not_started",
+      "status": "in_progress",
       "epubResources": [
         "text/part0008.html"
       ],
@@ -398,9 +398,20 @@
       "translationPath": "translations/chapter-6.json",
       "proofreadingPath": "proofreading/chapter-6.md",
       "todoPath": "todo/chapter-6.md",
-      "translatorSelfReviewStatus": "not_started",
+      "translatorSelfReviewStatus": "in_progress",
       "independentReviewStatus": "not_started",
-      "noteCount": 4
+      "noteCount": 4,
+      "draftStatus": "partial_draft",
+      "sourceBlockCount": 208,
+      "translatedBlockCount": 206,
+      "partialBlockCount": 2,
+      "notesTranslatedCount": 4,
+      "sourceFileSha256": "8f266dbc2d98059be5df253f66c021eed8884be9a560cb9574a7301c9fef9a44",
+      "draftFileSha256": "613937d6c4bcd0cb4507a403ecccc3ad477efc73e7ba3da28dd5c722ed74f50c",
+      "storage": "private_library",
+      "sourceArchivePath": "/my-book/never-split-the-difference/sources/chapter-6.json",
+      "draftArchivePath": "/my-book/never-split-the-difference/drafts/chapter-6.json",
+      "reviewArchivePath": "/my-book/never-split-the-difference/proofreading/chapter-6.md"
     },
     {
       "id": "chapter-7",
@@ -823,7 +834,7 @@
     "draftCount": 5,
     "independentReviewedCount": 0,
     "publishedCount": 0,
-    "partialDraftCount": 3
+    "partialDraftCount": 4
   },
   "publicRights": "not_verified"
 }
