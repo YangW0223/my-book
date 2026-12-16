@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="890" viewBox="0 0 1080 890" role="img" aria-labelledby="title desc">
+<title id="title">马克思主义哲学知识地图</title><desc id="desc">按教材常用框架，左列为辩证唯物主义的唯物论、辩证法、认识论，右列为历史唯物主义的五个主题。实践贯穿两部分。</desc>
+<g font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<rect x="0" y="0" width="1080" height="890" rx="0" fill="#f7f9fc"/>
+<path d="M540 90V116 M284 140V116H796V140" stroke="#8ca1b7" fill="none" stroke-width="3"/>
+<rect x="341" y="24" width="398" height="72" rx="36" fill="#172f49"/>
+<text x="540" y="73" fill="white" font-size="36" font-weight="700" text-anchor="middle">马克思主义哲学</text>
+<rect x="40" y="138" width="488" height="636" rx="18" fill="#e6eefb"/>
+<rect x="40" y="138" width="488" height="74" rx="16" fill="#205597"/>
+<rect x="40" y="180" width="488" height="32" rx="0" fill="#205597"/>
+<text x="284" y="186" fill="white" font-size="31" font-weight="700" text-anchor="middle">辩证唯物主义</text>
+<rect x="552" y="138" width="488" height="636" rx="18" fill="#e3f2ed"/>
+<rect x="552" y="138" width="488" height="74" rx="16" fill="#08695e"/>
+<rect x="552" y="180" width="488" height="32" rx="0" fill="#08695e"/>
+<text x="796" y="186" fill="white" font-size="31" font-weight="700" text-anchor="middle">历史唯物主义</text>
+<rect x="56" y="228" width="456" height="166" rx="12" fill="white"/>
+<text x="82" y="271" fill="#205597" font-size="28" font-weight="700" text-anchor="start">唯物论</text>
+<text x="82" y="320" fill="#263e52" font-size="24" font-weight="400" text-anchor="start">物质与意识</text>
+<text x="82" y="360" fill="#263e52" font-size="24" font-weight="400" text-anchor="start">客观规律与主观能动性</text>
+<rect x="56" y="410" width="456" height="166" rx="12" fill="white"/>
+<text x="82" y="453" fill="#205597" font-size="28" font-weight="700" text-anchor="start">辩证法</text>
+<text x="82" y="502" fill="#263e52" font-size="24" font-weight="400" text-anchor="start">联系与发展　　对立统一</text>
+<text x="82" y="542" fill="#263e52" font-size="24" font-weight="400" text-anchor="start">量变与质变　　否定之否定</text>
+<rect x="56" y="592" width="456" height="166" rx="12" fill="white"/>
+<text x="82" y="635" fill="#205597" font-size="28" font-weight="700" text-anchor="start">认识论</text>
+<text x="82" y="684" fill="#263e52" font-size="24" font-weight="400" text-anchor="start">实践与认识　　真理与谬误</text>
+<text x="82" y="724" fill="#263e52" font-size="24" font-weight="400" text-anchor="start">感性认识与理性认识</text>
+<rect x="568" y="228" width="456" height="94" rx="12" fill="white"/>
+<text x="592" y="265" fill="#08695e" font-size="26" font-weight="700" text-anchor="start">社会存在与社会意识</text>
+<text x="592" y="301" fill="#263e52" font-size="22" font-weight="400" text-anchor="start">生活条件如何影响人的观念？</text>
+<rect x="568" y="337" width="456" height="94" rx="12" fill="white"/>
+<text x="592" y="374" fill="#08695e" font-size="26" font-weight="700" text-anchor="start">生产力与生产关系</text>
+<text x="592" y="410" fill="#263e52" font-size="22" font-weight="400" text-anchor="start">人们如何生产、协作与分配？</text>
+<rect x="568" y="446" width="456" height="94" rx="12" fill="white"/>
+<text x="592" y="483" fill="#08695e" font-size="26" font-weight="700" text-anchor="start">经济基础与上层建筑</text>
+<text x="592" y="519" fill="#263e52" font-size="22" font-weight="400" text-anchor="start">经济关系与政治法律如何相互作用？</text>
+<rect x="568" y="555" width="456" height="94" rx="12" fill="white"/>
+<text x="592" y="592" fill="#08695e" font-size="26" font-weight="700" text-anchor="start">人民群众与历史发展</text>
+<text x="592" y="628" fill="#263e52" font-size="22" font-weight="400" text-anchor="start">人们怎样在既定条件下创造历史？</text>
+<rect x="568" y="664" width="456" height="94" rx="12" fill="white"/>
+<text x="592" y="701" fill="#08695e" font-size="26" font-weight="700" text-anchor="start">人的自由与全面发展</text>
+<text x="592" y="737" fill="#263e52" font-size="22" font-weight="400" text-anchor="start">怎样的劳动条件有利于人的发展？</text>
+<rect x="40" y="794" width="1000" height="72" rx="12" fill="#172f49"/>
+<text x="72" y="839" fill="#a3e3d5" font-size="24" font-weight="700" text-anchor="start">贯穿线索</text>
+<path d="M199 813V847" stroke="#61758b" fill="none" stroke-width="3"/>
+<text x="230" y="839" fill="white" font-size="25" font-weight="700" text-anchor="start">人在实践中认识和改变世界，也改变自身。</text>
+</g>
+</svg>
