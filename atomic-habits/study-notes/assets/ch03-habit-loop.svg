@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 320" role="img" aria-labelledby="title desc">
+<title id="title">四个环节与两个阶段</title><desc id="desc">提示→渴望→反应→奖赏。奖赏产生的反馈会影响下一次提示与行动的联结。</desc><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#758D82"/></marker></defs><style>text{font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}</style>
+<rect width="740" height="320" rx="20" fill="#FAFCFA" stroke="#DDE6E0"/>
+<text x="26" y="35" fill="#243A34" font-size="23" font-weight="700" text-anchor="start">习惯循环：行为怎样发生并被学习</text>
+<rect x="20" y="55" width="350" height="147" rx="17" fill="#EAF1F8" stroke="none"/>
+<rect x="370" y="55" width="350" height="147" rx="17" fill="#EAF2E9" stroke="none"/>
+<text x="195" y="81" fill="#355D80" font-size="18" font-weight="650" text-anchor="middle">问题阶段 · 想改变什么</text>
+<text x="545" y="81" fill="#236E59" font-size="18" font-weight="650" text-anchor="middle">解决阶段 · 做了什么</text>
+<rect x="34" y="98" width="150" height="81" rx="14" fill="#DAEAF7" stroke="none"/>
+<text x="109.0" y="134.5" fill="#355D80" font-size="22" font-weight="700" text-anchor="middle">提示</text>
+<text x="109.0" y="160.5" fill="#355D80" font-size="17" font-weight="400" text-anchor="middle">出现信号</text>
+<path d="M185 139 H203" stroke="#758D82" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="208" y="98" width="150" height="81" rx="14" fill="#DAEAF7" stroke="none"/>
+<text x="283.0" y="134.5" fill="#355D80" font-size="22" font-weight="700" text-anchor="middle">渴望</text>
+<text x="283.0" y="160.5" fill="#355D80" font-size="17" font-weight="400" text-anchor="middle">期望变化</text>
+<path d="M359 139 H377" stroke="#758D82" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="382" y="98" width="150" height="81" rx="14" fill="#DEEEE5" stroke="none"/>
+<text x="457.0" y="134.5" fill="#236E59" font-size="22" font-weight="700" text-anchor="middle">反应</text>
+<text x="457.0" y="160.5" fill="#236E59" font-size="17" font-weight="400" text-anchor="middle">采取行动</text>
+<path d="M533 139 H551" stroke="#758D82" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="556" y="98" width="150" height="81" rx="14" fill="#236E59" stroke="none"/>
+<text x="631.0" y="134.5" fill="white" font-size="22" font-weight="700" text-anchor="middle">奖赏</text>
+<text x="631.0" y="160.5" fill="white" font-size="17" font-weight="400" text-anchor="middle">实际结果</text>
+<path d="M631 179 V258 H109 V185" stroke="#236E59" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="202" y="240" width="336" height="35" rx="14" fill="#FAFCFA" stroke="none"/>
+<text x="370" y="263" fill="#236E59" font-size="19" font-weight="650" text-anchor="middle">后果提供反馈：改变下次的联结</text>
+<text x="370" y="301" fill="#53665D" font-size="17" font-weight="400" text-anchor="middle">奖赏可满足渴望，也可能影响未来行动</text></svg>

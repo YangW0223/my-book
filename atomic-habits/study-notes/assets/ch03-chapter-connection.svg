@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 422" role="img" aria-labelledby="title desc">
+<title id="title">前三章与后续法则的逻辑关系</title><desc id="desc">第一章建立系统的价值，第二章确定方向，第三章解释习惯机制，第四章起逐步应用四大法则。</desc><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#758D82"/></marker></defs><style>text{font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}</style>
+<rect width="740" height="422" rx="20" fill="#FAFCFA" stroke="#DDE6E0"/>
+<rect x="94" y="22" width="552" height="73" rx="14" fill="#DAEAF7" stroke="none"/>
+<text x="370.0" y="54.5" fill="#355D80" font-size="22" font-weight="700" text-anchor="middle">第一章：系统与积累</text>
+<text x="370.0" y="80.5" fill="#355D80" font-size="17" font-weight="400" text-anchor="middle">为什么持续的小改变有价值？</text>
+<path d="M370 95 V118" stroke="#758D82" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="94" y="124" width="552" height="73" rx="14" fill="#DEEEE5" stroke="none"/>
+<text x="370.0" y="156.5" fill="#236E59" font-size="22" font-weight="700" text-anchor="middle">第二章：身份认同</text>
+<text x="370.0" y="182.5" fill="#236E59" font-size="17" font-weight="400" text-anchor="middle">想成为怎样的人？</text>
+<path d="M370 197 V220" stroke="#758D82" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="94" y="226" width="552" height="73" rx="14" fill="#236E59" stroke="none"/>
+<text x="370.0" y="258.5" fill="white" font-size="22" font-weight="700" text-anchor="middle">第三章：习惯循环</text>
+<text x="370.0" y="284.5" fill="white" font-size="17" font-weight="400" text-anchor="middle">行动怎样发生、重复并学习？</text>
+<path d="M370 299 V322" stroke="#758D82" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="94" y="328" width="552" height="73" rx="14" fill="#E9E3F2" stroke="none"/>
+<text x="370.0" y="360.5" fill="#614F79" font-size="22" font-weight="700" text-anchor="middle">第四章起：应用四大法则</text>
+<text x="370.0" y="386.5" fill="#614F79" font-size="17" font-weight="400" text-anchor="middle">怎样改变行动的具体条件？</text></svg>

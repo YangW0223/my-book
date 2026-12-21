@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 508" role="img" aria-labelledby="title desc">
+<title id="title">桑代克迷笼实验：12号猫的24次记录</title><desc id="desc">纵轴为完成用时（秒），横轴为试验序号。首三次均值93.3秒，末三次均值6.3秒；有波动。</desc><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#758D82"/></marker></defs><style>text{font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}</style>
+<rect width="740" height="508" rx="20" fill="#FAFCFA" stroke="#DDE6E0"/>
+<text x="26" y="35" fill="#243A34" font-size="23" font-weight="700" text-anchor="start">12 号猫：重复试验的完成用时</text>
+<text x="26" y="59" fill="#53665D" font-size="16" font-weight="400" text-anchor="start">原书所列 24 次记录 · 单位：秒</text>
+<rect x="80" y="80" width="68.78260869565219" height="246" rx="0" fill="#DAEAF7" stroke="none"/>
+<rect x="641.2173913043479" y="80" width="68.78260869565213" height="246" rx="0" fill="#DEEEE5" stroke="none"/>
+<path d="M80 326.0 H710" stroke="#D5E2DA" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="68" y="332.0" fill="#53665D" font-size="17" font-weight="400" text-anchor="end">0</text>
+<path d="M80 264.5 H710" stroke="#D5E2DA" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="68" y="270.5" fill="#53665D" font-size="17" font-weight="400" text-anchor="end">40</text>
+<path d="M80 203.0 H710" stroke="#D5E2DA" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="68" y="209.0" fill="#53665D" font-size="17" font-weight="400" text-anchor="end">80</text>
+<path d="M80 141.5 H710" stroke="#D5E2DA" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="68" y="147.5" fill="#53665D" font-size="17" font-weight="400" text-anchor="end">120</text>
+<path d="M80 80.0 H710" stroke="#D5E2DA" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="68" y="86.0" fill="#53665D" font-size="17" font-weight="400" text-anchor="end">160</text>
+<path d="M80 80 V326 H710" stroke="#8B9D94" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M80.0 326 v6" stroke="#8B9D94" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="80.0" y="350" fill="#53665D" font-size="16" font-weight="400" text-anchor="middle">1</text>
+<path d="M162.17391304347825 326 v6" stroke="#8B9D94" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="162.17391304347825" y="350" fill="#53665D" font-size="16" font-weight="400" text-anchor="middle">4</text>
+<path d="M271.7391304347826 326 v6" stroke="#8B9D94" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="271.7391304347826" y="350" fill="#53665D" font-size="16" font-weight="400" text-anchor="middle">8</text>
+<path d="M381.30434782608694 326 v6" stroke="#8B9D94" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="381.30434782608694" y="350" fill="#53665D" font-size="16" font-weight="400" text-anchor="middle">12</text>
+<path d="M490.8695652173913 326 v6" stroke="#8B9D94" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="490.8695652173913" y="350" fill="#53665D" font-size="16" font-weight="400" text-anchor="middle">16</text>
+<path d="M600.4347826086956 326 v6" stroke="#8B9D94" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="600.4347826086956" y="350" fill="#53665D" font-size="16" font-weight="400" text-anchor="middle">20</text>
+<path d="M710.0 326 v6" stroke="#8B9D94" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="710.0" y="350" fill="#53665D" font-size="16" font-weight="400" text-anchor="middle">24</text>
+<text x="396" y="380" fill="#53665D" font-size="17" font-weight="400" text-anchor="middle">试验序号</text>
+<polyline points="80.00,80.00 107.39,279.88 134.78,187.62 162.17,233.75 189.57,302.94 216.96,282.95 244.35,295.25 271.74,279.88 299.13,292.18 326.52,309.09 353.91,302.94 381.30,295.25 408.70,307.55 436.09,310.62 463.48,304.48 490.87,310.62 518.26,313.70 545.65,313.70 573.04,318.31 600.43,310.62 627.83,313.70 655.22,316.77 682.61,316.77 710.00,315.24" stroke="#236E59" stroke-width="3.2" fill="none" stroke-linejoin="round"/>
+<circle cx="80.00" cy="80.00" r="3.6" fill="#236E59" stroke="white" stroke-width="1"><title>第1次：160秒</title></circle>
+<circle cx="107.39" cy="279.88" r="3.6" fill="#236E59" stroke="white" stroke-width="1"><title>第2次：30秒</title></circle>
+<circle cx="134.78" cy="187.62" r="3.6" fill="#236E59" stroke="white" stroke-width="1"><title>第3次：90秒</title></circle>
+<circle cx="162.17" cy="233.75" r="3.6" fill="#236E59" stroke="white" stroke-width="1"><title>第4次：60秒</title></circle>
+<circle cx="189.57" cy="302.94" r="3.6" fill="#236E59" stroke="white" stroke-width="1"><title>第5次：15秒</title></circle>
+<circle cx="216.96" cy="282.95" r="3.6" fill="#236E59" stroke="white" stroke-width="1"><title>第6次：28秒</title></circle>
+<circle cx="244.35" cy="295.25" r="3.6" fill="#236E59" stroke="white" stroke-width="1"><title>第7次：20秒</title></circle>
+<circle cx="271.74" cy="279.88" r="3.6" fill="#236E59" stroke="white" stroke-width="1"><title>第8次：30秒</title></circle>
+<circle cx="299.13" cy="292.18" r="3.6" fill="#236E59" stroke="white" stroke-width="1"><title>第9次：22秒</title></circle>
+<circle cx="326.52" cy="309.09" r="3.6" fill="#236E59" stroke="white" stroke-width="1"><title>第10次：11秒</title></circle>
+<circle cx="353.91" cy="302.94" r="3.6" fill="#236E59" stroke="white" stroke-width="1"><title>第11次：15秒</title></circle>
+<circle cx="381.30" cy="295.25" r="3.6" fill="#236E59" stroke="white" stroke-width="1"><title>第12次：20秒</title></circle>
+<circle cx="408.70" cy="307.55" r="3.6" fill="#236E59" stroke="white" stroke-width="1"><title>第13次：12秒</title></circle>
+<circle cx="436.09" cy="310.62" r="3.6" fill="#236E59" stroke="white" stroke-width="1"><title>第14次：10秒</title></circle>
+<circle cx="463.48" cy="304.48" r="3.6" fill="#236E59" stroke="white" stroke-width="1"><title>第15次：14秒</title></circle>
+<circle cx="490.87" cy="310.62" r="3.6" fill="#236E59" stroke="white" stroke-width="1"><title>第16次：10秒</title></circle>
+<circle cx="518.26" cy="313.70" r="3.6" fill="#236E59" stroke="white" stroke-width="1"><title>第17次：8秒</title></circle>
+<circle cx="545.65" cy="313.70" r="3.6" fill="#236E59" stroke="white" stroke-width="1"><title>第18次：8秒</title></circle>
+<circle cx="573.04" cy="318.31" r="3.6" fill="#236E59" stroke="white" stroke-width="1"><title>第19次：5秒</title></circle>
+<circle cx="600.43" cy="310.62" r="3.6" fill="#236E59" stroke="white" stroke-width="1"><title>第20次：10秒</title></circle>
+<circle cx="627.83" cy="313.70" r="3.6" fill="#236E59" stroke="white" stroke-width="1"><title>第21次：8秒</title></circle>
+<circle cx="655.22" cy="316.77" r="3.6" fill="#236E59" stroke="white" stroke-width="1"><title>第22次：6秒</title></circle>
+<circle cx="682.61" cy="316.77" r="3.6" fill="#236E59" stroke="white" stroke-width="1"><title>第23次：6秒</title></circle>
+<circle cx="710.00" cy="315.24" r="3.6" fill="#236E59" stroke="white" stroke-width="1"><title>第24次：7秒</title></circle>
+<text x="93" y="113" fill="#236E59" font-size="19" font-weight="700" text-anchor="start">160 秒</text>
+<text x="698" y="297" fill="#236E59" font-size="18" font-weight="700" text-anchor="end">7 秒</text>
+<rect x="26" y="402" width="337" height="61" rx="14" fill="#DAEAF7" stroke="none"/>
+<text x="194" y="428" fill="#355D80" font-size="21" font-weight="700" text-anchor="middle">首三次均值 93.3 秒</text>
+<text x="194" y="449" fill="#355D80" font-size="15" font-weight="400" text-anchor="middle">原书约记为 1.5 分钟</text>
+<rect x="377" y="402" width="337" height="61" rx="14" fill="#DEEEE5" stroke="none"/>
+<text x="545" y="428" fill="#236E59" font-size="21" font-weight="700" text-anchor="middle">末三次均值 6.3 秒</text>
+<text x="545" y="449" fill="#236E59" font-size="15" font-weight="400" text-anchor="middle">用时整体减少，并非逐次下降</text>
+<text x="26" y="488" fill="#53665D" font-size="16" font-weight="400" text-anchor="start">这是单只猫的数据，不是人类习惯形成期限。</text></svg>

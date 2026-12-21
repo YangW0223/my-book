@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 440" role="img" aria-labelledby="title desc">
+<title id="title">奖赏不仅满足渴望也提供学习反馈</title><desc id="desc">行动的结果一方面可能满足当下渴望，另一方面可能改变下一次的期待和情境联结。</desc><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#758D82"/></marker></defs><style>text{font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}</style>
+<rect width="740" height="440" rx="20" fill="#FAFCFA" stroke="#DDE6E0"/>
+<text x="26" y="35" fill="#243A34" font-size="23" font-weight="700" text-anchor="start">奖赏的两种作用</text>
+<rect x="210" y="58" width="320" height="75" rx="14" fill="#236E59" stroke="none"/>
+<text x="370.0" y="91.5" fill="white" font-size="22" font-weight="700" text-anchor="middle">行动发生后的结果</text>
+<text x="370.0" y="117.5" fill="white" font-size="17" font-weight="400" text-anchor="middle">例如读到期待的消息</text>
+<path d="M370 133 V154 H190 V175" stroke="#758D82" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M370 154 H550 V175" stroke="#758D82" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="30" y="180" width="320" height="90" rx="14" fill="#DEEEE5" stroke="none"/>
+<text x="190.0" y="221.0" fill="#236E59" font-size="22" font-weight="700" text-anchor="middle">当下的满足</text>
+<text x="190.0" y="247.0" fill="#236E59" font-size="17" font-weight="400" text-anchor="middle">希望知道内容 → 得知内容</text>
+<rect x="390" y="180" width="320" height="90" rx="14" fill="#DAEAF7" stroke="none"/>
+<text x="550.0" y="221.0" fill="#355D80" font-size="22" font-weight="700" text-anchor="middle">长期的学习反馈</text>
+<text x="550.0" y="247.0" fill="#355D80" font-size="17" font-weight="400" text-anchor="middle">结果 → 关联此前的提示</text>
+<path d="M190 270 V292" stroke="#758D82" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M550 270 V292" stroke="#758D82" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="30" y="297" width="320" height="84" rx="14" fill="#DEEEE5" stroke="none"/>
+<text x="190.0" y="335.0" fill="#236E59" font-size="22" font-weight="700" text-anchor="middle">原本的渴望缓解</text>
+<text x="190.0" y="361.0" fill="#236E59" font-size="17" font-weight="400" text-anchor="middle">这是当次实际体验</text>
+<rect x="390" y="297" width="320" height="84" rx="14" fill="#DAEAF7" stroke="none"/>
+<text x="550.0" y="335.0" fill="#355D80" font-size="22" font-weight="700" text-anchor="middle">影响未来的预期</text>
+<text x="550.0" y="361.0" fill="#355D80" font-size="17" font-weight="400" text-anchor="middle">下次或继续选择该行动</text>
+<text x="370" y="417" fill="#53665D" font-size="18" font-weight="400" text-anchor="middle">如果预期与实际结果不同，也可能产生新的学习。</text></svg>

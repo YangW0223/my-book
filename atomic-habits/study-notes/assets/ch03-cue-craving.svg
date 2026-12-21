@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 458" role="img" aria-labelledby="title desc">
+<title id="title">相同提示经由不同解释可能引起不同渴望</title><desc id="desc">两个人听见手机通知，一人等待重要答复，另一人无此期待，引发的动机与行动可能不同。</desc><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#758D82"/></marker></defs><style>text{font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}</style>
+<rect width="740" height="458" rx="20" fill="#FAFCFA" stroke="#DDE6E0"/>
+<text x="26" y="35" fill="#243A34" font-size="23" font-weight="700" text-anchor="start">相同的提示，不一定产生相同的渴望</text>
+<rect x="210" y="60" width="320" height="70" rx="14" fill="#DAEAF7" stroke="none"/>
+<text x="370.0" y="91.0" fill="#355D80" font-size="22" font-weight="700" text-anchor="middle">提示</text>
+<text x="370.0" y="117.0" fill="#355D80" font-size="17" font-weight="400" text-anchor="middle">听到手机通知音</text>
+<path d="M370 130 V151 H190 V171" stroke="#758D82" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M370 151 H550 V171" stroke="#758D82" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="35" y="175" width="310" height="76" rx="14" fill="#DEEEE5" stroke="none"/>
+<text x="190.0" y="209.0" fill="#236E59" font-size="22" font-weight="700" text-anchor="middle">甲：正在等待重要回复</text>
+<text x="190.0" y="235.0" fill="#236E59" font-size="17" font-weight="400" text-anchor="middle">预期消息有价值</text>
+<rect x="395" y="175" width="310" height="76" rx="14" fill="#E9E3F2" stroke="none"/>
+<text x="550.0" y="209.0" fill="#614F79" font-size="22" font-weight="700" text-anchor="middle">乙：没有期待这类消息</text>
+<text x="550.0" y="235.0" fill="#614F79" font-size="17" font-weight="400" text-anchor="middle">将声音当作背景</text>
+<path d="M190 251 V274" stroke="#758D82" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M550 251 V274" stroke="#758D82" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="35" y="278" width="310" height="77" rx="14" fill="#236E59" stroke="none"/>
+<text x="190.0" y="312.5" fill="white" font-size="22" font-weight="700" text-anchor="middle">产生渴望</text>
+<text x="190.0" y="338.5" fill="white" font-size="17" font-weight="400" text-anchor="middle">想马上知道消息内容</text>
+<rect x="395" y="278" width="310" height="77" rx="14" fill="#E9E3F2" stroke="none"/>
+<text x="550.0" y="312.5" fill="#614F79" font-size="22" font-weight="700" text-anchor="middle">渴望很弱或没有</text>
+<text x="550.0" y="338.5" fill="#614F79" font-size="17" font-weight="400" text-anchor="middle">未必想打开手机</text>
+<path d="M190 355 V377" stroke="#758D82" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M550 355 V377" stroke="#758D82" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="190" y="403" fill="#236E59" font-size="20" font-weight="700" text-anchor="middle">可能拿起手机查看</text>
+<text x="550" y="403" fill="#614F79" font-size="20" font-weight="700" text-anchor="middle">可能继续原来的事情</text>
+<text x="370" y="440" fill="#53665D" font-size="17" font-weight="400" text-anchor="middle">不同经验、期待和当前情境，会影响对提示的解读。</text></svg>

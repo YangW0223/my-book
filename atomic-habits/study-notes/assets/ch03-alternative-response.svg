@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 516" role="img" aria-labelledby="title desc">
+<title id="title">对同一个工作问题尝试不同反应</title><desc id="desc">任务受阻的提示及希望缓解挫败感的渴望相近，可尝试不同反应；各自的即时和长期后果需要观察。</desc><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#758D82"/></marker></defs><style>text{font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}</style>
+<rect width="740" height="516" rx="20" fill="#FAFCFA" stroke="#DDE6E0"/>
+<text x="26" y="35" fill="#243A34" font-size="23" font-weight="700" text-anchor="start">同一个问题，可以寻找不同的反应</text>
+<rect x="190" y="58" width="360" height="69" rx="14" fill="#DAEAF7" stroke="none"/>
+<text x="370.0" y="88.5" fill="#355D80" font-size="22" font-weight="700" text-anchor="middle">提示</text>
+<text x="370.0" y="114.5" fill="#355D80" font-size="17" font-weight="400" text-anchor="middle">开发任务受阻，觉得卡住了</text>
+<path d="M370 127 V146" stroke="#758D82" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="190" y="152" width="360" height="69" rx="14" fill="#E9E3F2" stroke="none"/>
+<text x="370.0" y="182.5" fill="#614F79" font-size="22" font-weight="700" text-anchor="middle">可能的渴望</text>
+<text x="370.0" y="208.5" fill="#614F79" font-size="17" font-weight="400" text-anchor="middle">缓解挫败感 / 恢复掌控感</text>
+<path d="M370 221 V239 H190 V258" stroke="#758D82" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M370 239 H550 V258" stroke="#758D82" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="30" y="263" width="320" height="85" rx="14" fill="#F3E8DA" stroke="none"/>
+<text x="190.0" y="301.5" fill="#815E34" font-size="22" font-weight="700" text-anchor="middle">原有反应</text>
+<text x="190.0" y="327.5" fill="#815E34" font-size="17" font-weight="400" text-anchor="middle">无计划地刷社交媒体</text>
+<rect x="390" y="263" width="320" height="85" rx="14" fill="#DEEEE5" stroke="none"/>
+<text x="550.0" y="301.5" fill="#236E59" font-size="22" font-weight="700" text-anchor="middle">可尝试替代反应</text>
+<text x="550.0" y="327.5" fill="#236E59" font-size="17" font-weight="400" text-anchor="middle">计划休息或列出下一步</text>
+<path d="M190 348 V371" stroke="#758D82" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M550 348 V371" stroke="#758D82" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="30" y="377" width="320" height="85" rx="14" fill="#F3E8DA" stroke="none"/>
+<text x="190.0" y="415.5" fill="#815E34" font-size="22" font-weight="700" text-anchor="middle">可能的即时结果</text>
+<text x="190.0" y="441.5" fill="#815E34" font-size="17" font-weight="400" text-anchor="middle">暂时分心，问题可能仍在</text>
+<rect x="390" y="377" width="320" height="85" rx="14" fill="#236E59" stroke="none"/>
+<text x="550.0" y="415.5" fill="white" font-size="22" font-weight="700" text-anchor="middle">需要验证的结果</text>
+<text x="550.0" y="441.5" fill="white" font-size="17" font-weight="400" text-anchor="middle">有效恢复或更清楚下一步</text>
+<text x="370" y="494" fill="#53665D" font-size="17" font-weight="400" text-anchor="middle">替代行为是否有效，要看真实反馈，不能预先保证。</text></svg>

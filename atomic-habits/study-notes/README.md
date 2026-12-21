@@ -5,6 +5,7 @@
 | 篇章 | 核心问题 | 笔记 | 阅读版 |
 | --- | --- | --- | --- |
 | 第 2 章：习惯与身份认同 | 尚未成为理想中的自己，如何通过行动逐渐成为？ | [Markdown 深度研读](./chapter-02.md) | [HTML 阅读版（含投票演示）](./chapter-02.html) |
+| 第 3 章：习惯循环与四大法则 | 习惯怎样自动发生，如何设计更容易持续的好习惯？ | [Markdown 深度研读](./chapter-03.md) | [HTML 阅读版](./chapter-03.html) |
 
 [返回原书目录](../index.html) · [通用研读规范](../../templates/README.md) · [章节研读模板](../../templates/study-note-template.md)
 
