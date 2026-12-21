@@ -1,1 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 588" role="img" aria-labelledby="title desc"><title id="title">统一研读笔记的阅读逻辑</title><desc id="desc">从核心问题与结论，经知识框架、疑难、边界，走向实践和复习。</desc><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#859B90"/></marker></defs><style>text{font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}</style><rect width="740" height="588" rx="20" fill="#FAFCFA" stroke="#DDE6E0"/><rect x="110" y="16" width="520" height="58" rx="14" fill="#DEEEE5" stroke="none"/><text x="370.0" y="41.0" fill="#243A34" font-size="21" font-weight="650" text-anchor="middle">核心问题</text><text x="370.0" y="68.0" fill="#243A34" font-size="16" font-weight="400" text-anchor="middle">为什么要学</text><path d="M370 75 V94" fill="none" stroke="#859B90" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arrow)"/><rect x="110" y="99" width="520" height="58" rx="14" fill="#DEEEE5" stroke="none"/><text x="370.0" y="124.0" fill="#243A34" font-size="21" font-weight="650" text-anchor="middle">核心结论</text><text x="370.0" y="151.0" fill="#243A34" font-size="16" font-weight="400" text-anchor="middle">学到了什么</text><path d="M370 158 V177" fill="none" stroke="#859B90" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arrow)"/><rect x="110" y="182" width="520" height="58" rx="14" fill="#DEEEE5" stroke="none"/><text x="370.0" y="207.0" fill="#243A34" font-size="21" font-weight="650" text-anchor="middle">知识框架与原理</text><text x="370.0" y="234.0" fill="#243A34" font-size="16" font-weight="400" text-anchor="middle">为什么成立</text><path d="M370 241 V260" fill="none" stroke="#859B90" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arrow)"/><rect x="110" y="265" width="520" height="58" rx="14" fill="#DEEEE5" stroke="none"/><text x="370.0" y="290.0" fill="#243A34" font-size="21" font-weight="650" text-anchor="middle">疑难解答与案例</text><text x="370.0" y="317.0" fill="#243A34" font-size="16" font-weight="400" text-anchor="middle">如何理解</text><path d="M370 324 V343" fill="none" stroke="#859B90" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arrow)"/><rect x="110" y="348" width="520" height="58" rx="14" fill="#DEEEE5" stroke="none"/><text x="370.0" y="373.0" fill="#243A34" font-size="21" font-weight="650" text-anchor="middle">适用边界</text><text x="370.0" y="400.0" fill="#243A34" font-size="16" font-weight="400" text-anchor="middle">如何判断</text><path d="M370 407 V426" fill="none" stroke="#859B90" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arrow)"/><rect x="110" y="431" width="520" height="58" rx="14" fill="#236E59" stroke="none"/><text x="370.0" y="456.0" fill="white" font-size="21" font-weight="650" text-anchor="middle">实践指南</text><text x="370.0" y="483.0" fill="white" font-size="16" font-weight="400" text-anchor="middle">怎样运用</text><path d="M370 490 V509" fill="none" stroke="#859B90" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arrow)"/><rect x="110" y="514" width="520" height="58" rx="14" fill="#DEEEE5" stroke="none"/><text x="370.0" y="539.0" fill="#243A34" font-size="21" font-weight="650" text-anchor="middle">章节关联与记忆要点</text><text x="370.0" y="566.0" fill="#243A34" font-size="16" font-weight="400" text-anchor="middle">如何内化</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 480" role="img" aria-labelledby="title desc">
+  <title id="title">从读懂到内化：研读笔记的三个部分</title>
+  <desc id="desc">深度讲解是主体，沿真实问题、核心概念、案例、原理与继续追问自然展开；之后归纳知识，最后用实际行动产生可观察的证据。</desc>
+  <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#859B90"/></marker></defs>
+  <style>text{font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}</style>
+  <rect width="740" height="480" rx="20" fill="#FAFCFA" stroke="#DDE6E0"/>
+  <rect x="20" y="20" width="700" height="200" rx="18" fill="#E4F0E9" stroke="#A4CBB7"/>
+  <text x="46" y="58" fill="#236E59" font-size="26" font-weight="700">第一部分 · 深度讲解</text>
+  <text x="46" y="88" fill="#415D4F" font-size="17">沿真实疑惑和知识之间的逻辑，循序渐进地讲懂。</text>
+  <g font-size="19" font-weight="650" text-anchor="middle">
+    <rect x="42" y="114" width="144" height="58" rx="12" fill="#FFF"/>
+    <text x="114" y="149" fill="#243A34">真实问题</text>
+    <path d="M187 143 H205" fill="none" stroke="#859B90" stroke-width="2" marker-end="url(#arrow)"/>
+    <rect x="210" y="114" width="144" height="58" rx="12" fill="#FFF"/>
+    <text x="282" y="149" fill="#243A34">概念与案例</text>
+    <path d="M355 143 H373" fill="none" stroke="#859B90" stroke-width="2" marker-end="url(#arrow)"/>
+    <rect x="378" y="114" width="144" height="58" rx="12" fill="#FFF"/>
+    <text x="450" y="149" fill="#243A34">原理与图解</text>
+    <path d="M523 143 H541" fill="none" stroke="#859B90" stroke-width="2" marker-end="url(#arrow)"/>
+    <rect x="546" y="114" width="152" height="58" rx="12" fill="#236E59"/>
+    <text x="622" y="149" fill="#FFF">追问与理解</text>
+  </g>
+  <text x="370" y="199" font-size="16" fill="#53665D" text-anchor="middle">边界与反例放在对应的解释处，不打断阅读主线。</text>
+  <path d="M370 221 V239" fill="none" stroke="#859B90" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="20" y="244" width="700" height="92" rx="16" fill="#E3EEF8" stroke="#B4CBDF"/>
+  <text x="46" y="280" fill="#355D80" font-size="24" font-weight="700">第二部分 · 知识总结</text>
+  <text x="46" y="310" fill="#415D6E" font-size="17">提炼概念关系、记忆要点与章节关联，方便复习。</text>
+  <path d="M370 337 V355" fill="none" stroke="#859B90" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="20" y="360" width="700" height="92" rx="16" fill="#236E59"/>
+  <text x="46" y="396" fill="white" font-size="24" font-weight="700">第三部分 · 实践应用</text>
+  <text x="46" y="426" fill="white" font-size="17">选择真实场景，采取小行动，观察证据并复盘调整。</text>
+</svg>
