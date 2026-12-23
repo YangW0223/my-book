@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 826" role="img" aria-labelledby="title desc">
+<title id="title">个人能力成长路线图</title><desc id="desc">理解自己的思维，建立独立判断，理解他人与表达自己，分为影响他人与解决利益分歧，最后转化为持续行为。原子习惯贯穿整个过程。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#667670"/></marker></defs>
+<rect x="1" y="1" width="798" height="824" rx="20" fill="#fafbf9" stroke="#d9dfda"/>
+<g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" text-anchor="middle">
+<rect x="24" y="24" width="752" height="122" rx="14" fill="#e1ebf5"/>
+<text x="400" y="57" font-size="22" font-weight="bold" fill="#315d7d">理解自己的思维</text>
+<text x="400" y="94" font-size="20" fill="#315d7d">《思考，快与慢》</text><text x="400" y="122" font-size="17" fill="#4d6169">认识人类思维的局限</text>
+<rect x="24" y="180" width="752" height="122" rx="14" fill="#e7e1f2"/>
+<text x="400" y="213" font-size="22" font-weight="bold" fill="#675181">建立独立判断能力</text>
+<text x="400" y="250" font-size="20" fill="#675181">《学会提问》</text><text x="400" y="278" font-size="17" fill="#565467">分析问题、论证、证据与假设</text>
+<rect x="24" y="336" width="752" height="122" rx="14" fill="#dceee5"/>
+<text x="400" y="369" font-size="22" font-weight="bold" fill="#246654">理解他人与表达自己</text>
+<text x="400" y="406" font-size="20" fill="#246654">《谈话的力量》</text><text x="400" y="434" font-size="17" fill="#4d6a61">提问、倾听、理解、表达</text>
+<rect x="24" y="510" width="366" height="122" rx="14" fill="#f4e8da"/>
+<rect x="410" y="510" width="366" height="122" rx="14" fill="#f4e8da"/>
+<text x="207" y="543" font-size="22" font-weight="bold" fill="#805c37">影响他人</text>
+<text x="207" y="580" font-size="20" fill="#805c37">《影响力》</text><text x="207" y="608" font-size="17" fill="#66594b">理解说服机制</text>
+<text x="593" y="543" font-size="22" font-weight="bold" fill="#805c37">解决利益分歧</text>
+<text x="593" y="580" font-size="20" fill="#805c37">《掌控谈话》</text><text x="593" y="608" font-size="17" fill="#66594b">谈判与协商</text>
+<rect x="24" y="684" width="752" height="122" rx="14" fill="#216654"/>
+<text x="400" y="717" font-size="22" font-weight="bold" fill="#fff">将知识转化为长期行为</text>
+<text x="400" y="754" font-size="20" fill="#fff">《原子习惯》</text><text x="400" y="782" font-size="17" fill="#d9eee6">通过系统、行动和反馈持续成长</text>
+</g>
+<g fill="none" stroke="#667670" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow)">
+<path d="M400 151V175"/><path d="M400 307V331"/>
+<path d="M400 463V483H207V505"/><path d="M400 463V483H593V505"/>
+<path d="M207 637V658H400V679"/><path d="M593 637V658H400V679"/>
+</g>
+</svg>

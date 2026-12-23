@@ -24,6 +24,7 @@
 
 ## 深度研读笔记
 
+- [个人能力成长 · 跨书籍深度研读路线图](./study-notes/README.md) · [HTML 阅读版](./study-notes/index.html)：能力关系图、各书研读策略、实际研读顺序与综合实践。
 - [统一的研读笔记模板与维护流程](./templates/README.md)：区分原书观点、深度解读、实践示例与适用边界。
 - [《原子习惯》第 2 章深度研读（Markdown）](./atomic-habits/study-notes/chapter-02.md) · [HTML 阅读版](./atomic-habits/study-notes/chapter-02.html)：包含身份认同、行动反馈、正反案例、矢量图解与阅读投票演示。
 

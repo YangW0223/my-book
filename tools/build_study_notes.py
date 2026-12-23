@@ -62,7 +62,8 @@ def render(source):
     script = rel(SHARED / "study-notes.js")
     source_url = rel(source)
     note_index = '<a href="./index.html">研读目录</a>' if page.name != "index.html" else ''
-    nav = f'<a href="../index.html">原书目录</a>{note_index}<a href="{escape(source_url, quote=True)}">Markdown 源文件</a>'
+    parent_label = "书架" if source.parent.parent == ROOT else "原书目录"
+    nav = f'<a href="../index.html">{parent_label}</a>{note_index}<a href="{escape(source_url, quote=True)}">Markdown 源文件</a>'
     toc_html = f'<details class="toc" open><summary>本篇目录</summary><nav aria-label="本篇目录">{toc}</nav></details>' if toc else ''
     content = f'''<!doctype html>
 <html lang="zh-CN">
