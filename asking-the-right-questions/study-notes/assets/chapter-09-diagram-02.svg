@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 422" role="img" aria-label="同一相关关系可能有不同机制">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10Z" fill="#73877f"/></marker></defs>
+<rect x="1" y="1" width="738" height="420" rx="18" fill="#f7f9f6" stroke="#dce4df"/>
+<g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><text x="24" y="37" font-size="21" font-weight="700" fill="#233a35">同一相关关系可能有不同机制</text>
+<rect x="24.0" y="58" width="328.0" height="82" rx="13" fill="#d9e8f6"/>
+<text x="188.0" y="105.5" text-anchor="middle" fill="#315d83" font-size="19" font-weight="700">使用 AI</text>
+<path d="M357.0 99 H382.0" stroke="#73877f" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="388.0" y="58" width="328.0" height="82" rx="13" fill="#eee7f4"/>
+<text x="552.0" y="105.5" text-anchor="middle" fill="#675181" font-size="19" font-weight="700">任务完成更多</text>
+<rect x="24.0" y="166" width="328.0" height="82" rx="13" fill="#eee7f4"/>
+<text x="188.0" y="213.5" text-anchor="middle" fill="#675181" font-size="19" font-weight="700">开发经验强</text>
+<path d="M357.0 207 H382.0" stroke="#73877f" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="388.0" y="166" width="328.0" height="82" rx="13" fill="#dceee5"/>
+<text x="552.0" y="213.5" text-anchor="middle" fill="#246654" font-size="19" font-weight="700">更常使用 AI</text>
+<rect x="24.0" y="274" width="328.0" height="82" rx="13" fill="#dceee5"/>
+<text x="188.0" y="321.5" text-anchor="middle" fill="#246654" font-size="19" font-weight="700">开发经验强</text>
+<path d="M357.0 315 H382.0" stroke="#73877f" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="388.0" y="274" width="328.0" height="82" rx="13" fill="#f2e6d7"/>
+<text x="552.0" y="321.5" text-anchor="middle" fill="#805c37" font-size="19" font-weight="700">任务完成更多</text>
+</g></svg>

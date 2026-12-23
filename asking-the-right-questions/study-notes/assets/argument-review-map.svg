@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 666" role="img" aria-labelledby="title">
+<title id="title">全书批判性思维流程：态度、定位论证、检查推理、检查证据、综合决策、自我审查</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#71827b"/></marker></defs>
+<rect x="1" y="1" width="738" height="664" rx="18" fill="#f7f9f6" stroke="#dce4df"/>
+<g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" text-anchor="middle">
+<rect x="24" y="22" width="692" height="80" rx="12" fill="#e1ebf5"/><text x="370" y="54" font-size="21" font-weight="bold" fill="#315d83">第 1 章 · 建立独立思考态度</text><text x="370" y="80" font-size="17" fill="#315d83">主动追问，也审视自己的观点</text>
+<rect x="24" y="130" width="692" height="80" rx="12" fill="#eee7f4"/><text x="370" y="162" font-size="21" font-weight="bold" fill="#675181">第 2—3 章 · 找到论证</text><text x="370" y="188" font-size="17" fill="#675181">争议问题 → 结论及理由</text>
+<rect x="24" y="238" width="692" height="80" rx="12" fill="#dceee5"/><text x="370" y="270" font-size="21" font-weight="bold" fill="#246654">第 4—6 章 · 检查推理</text><text x="370" y="296" font-size="17" fill="#246654">歧义、价值与事实假设、谬误</text>
+<rect x="24" y="346" width="692" height="80" rx="12" fill="#f2e6d7"/><text x="370" y="378" font-size="21" font-weight="bold" fill="#805c37">第 7—10 章 · 检查证据</text><text x="370" y="404" font-size="17" fill="#805c37">来源、观察、研究、其他原因、统计</text>
+<rect x="24" y="454" width="692" height="80" rx="12" fill="#e1ebf5"/><text x="370" y="486" font-size="21" font-weight="bold" fill="#315d83">第 11—12 章 · 补全信息和决策</text><text x="370" y="512" font-size="17" fill="#315d83">寻找显著遗漏、形成条件化结论</text>
+<rect x="24" y="562" width="692" height="80" rx="12" fill="#216654"/><text x="370" y="594" font-size="21" font-weight="bold" fill="#fff">第 13 章 · 自我审查与持续练习</text><text x="370" y="620" font-size="17" fill="#d9eee6">识别思维障碍，必要时返回前面重新检查</text>
+</g>
+<g stroke="#71827b" stroke-width="2.5" fill="none" marker-end="url(#a)">
+<path d="M370 106V126"/><path d="M370 214V234"/><path d="M370 322V342"/><path d="M370 430V450"/><path d="M370 538V558"/>
+</g></svg>
