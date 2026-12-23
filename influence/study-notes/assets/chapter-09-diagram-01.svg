@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 385" role="img" aria-labelledby="title desc">
+<title id="title">给每次应允选合适的核查深度</title>
+<desc id="desc">先还原当前请求，在什么时候答应什么；低代价且可逆，确认最小条件，做小试验 / 代价高或难撤回，复核关键信号，验证失败条件；写下决定和依据，明确范围与重新检查的时点</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#5f736a"/></marker></defs>
+<rect x="1" y="1" width="498" height="383" rx="16" fill="#fbfaf6" stroke="#dce4df"/>
+<g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">
+<text x="20.0" y="34.0" text-anchor="start" font-size="23" font-weight="700" fill="#263b35">给每次应允选合适的核查深度</text>
+<rect x="20.0" y="59" width="460.0" height="72" rx="12" fill="#e2edf6"/>
+<text x="250.0" y="93.0" text-anchor="middle" font-size="21" font-weight="700" fill="#214d6e">先还原当前请求</text>
+<text x="250.0" y="114.0" text-anchor="middle" font-size="17" font-weight="400" fill="#214d6e">在什么时候答应什么</text>
+<path d="M250.0 135V145H132.0V155" stroke="#5f736a" stroke-width="2.2" fill="none" marker-end="url(#arrow)"/>
+<path d="M250.0 135V145H368.0V155" stroke="#5f736a" stroke-width="2.2" fill="none" marker-end="url(#arrow)"/>
+<rect x="20.0" y="160" width="224.0" height="95" rx="12" fill="#efe8f5"/>
+<text x="132.0" y="194.0" text-anchor="middle" font-size="21" font-weight="700" fill="#594274">低代价且可逆</text>
+<text x="132.0" y="215.0" text-anchor="middle" font-size="17" font-weight="400" fill="#594274">确认最小条件，做小试验</text>
+<rect x="256.0" y="160" width="224.0" height="95" rx="12" fill="#deefe7"/>
+<text x="368.0" y="194.0" text-anchor="middle" font-size="21" font-weight="700" fill="#225747">代价高或难撤回</text>
+<text x="368.0" y="215.0" text-anchor="middle" font-size="17" font-weight="400" fill="#225747">复核关键信号，验证失败</text>
+<text x="368.0" y="238.0" text-anchor="middle" font-size="17" font-weight="400" fill="#225747">条件</text>
+<path d="M132.0 259V269H250.0V279" stroke="#5f736a" stroke-width="2.2" fill="none" marker-end="url(#arrow)"/>
+<path d="M368.0 259V269H250.0V279" stroke="#5f736a" stroke-width="2.2" fill="none" marker-end="url(#arrow)"/>
+<rect x="20.0" y="284" width="460.0" height="72" rx="12" fill="#deefe7"/>
+<text x="250.0" y="318.0" text-anchor="middle" font-size="21" font-weight="700" fill="#225747">写下决定和依据</text>
+<text x="250.0" y="339.0" text-anchor="middle" font-size="17" font-weight="400" fill="#225747">明确范围与重新检查的时点</text>
+</g>
+</svg>

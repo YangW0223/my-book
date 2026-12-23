@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 401" role="img" aria-labelledby="title desc">
+<title id="title">同一句“他是我这边的”可能含义不同</title>
+<desc id="desc">喜好，我愿意和这个人打交道；社会认同，他的情况和我相近，经验值得参考；共同身份，我们共同承担这件事的结果；核对内容，合作关系、证据和受影响的人</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#5f736a"/></marker></defs>
+<rect x="1" y="1" width="498" height="399" rx="16" fill="#fbfaf6" stroke="#dce4df"/>
+<g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">
+<text x="20.0" y="34.0" text-anchor="start" font-size="23" font-weight="700" fill="#263b35">同一句“他是我这边的”可能含义不同</text>
+<rect x="20.0" y="59" width="460.0" height="72" rx="12" fill="#e2edf6"/>
+<text x="250.0" y="93.0" text-anchor="middle" font-size="21" font-weight="700" fill="#214d6e">喜好</text>
+<text x="250.0" y="114.0" text-anchor="middle" font-size="17" font-weight="400" fill="#214d6e">我愿意和这个人打交道</text>
+<rect x="20.0" y="143" width="460.0" height="72" rx="12" fill="#efe8f5"/>
+<text x="250.0" y="177.0" text-anchor="middle" font-size="21" font-weight="700" fill="#594274">社会认同</text>
+<text x="250.0" y="198.0" text-anchor="middle" font-size="17" font-weight="400" fill="#594274">他的情况和我相近，经验值得参考</text>
+<rect x="20.0" y="227" width="460.0" height="72" rx="12" fill="#deefe7"/>
+<text x="250.0" y="261.0" text-anchor="middle" font-size="21" font-weight="700" fill="#225747">共同身份</text>
+<text x="250.0" y="282.0" text-anchor="middle" font-size="17" font-weight="400" fill="#225747">我们共同承担这件事的结果</text>
+<rect x="20.0" y="311" width="460.0" height="72" rx="12" fill="#f6eadb"/>
+<text x="250.0" y="345.0" text-anchor="middle" font-size="21" font-weight="700" fill="#694b2b">核对内容</text>
+<text x="250.0" y="366.0" text-anchor="middle" font-size="17" font-weight="400" fill="#694b2b">合作关系、证据和受影响的人</text>
+</g>
+</svg>

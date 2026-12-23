@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 362" role="img" aria-labelledby="title desc">
+<title id="title">从收到请求到作出有依据的应允</title>
+<desc id="desc">还原请求，对方希望我答应哪件事？；查信号，来源、相关性和独立性 / 算代价，钱、时间、数据和退出；选择核查深度，小试验先取证，重要承诺先验收</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#5f736a"/></marker></defs>
+<rect x="1" y="1" width="498" height="360" rx="16" fill="#fbfaf6" stroke="#dce4df"/>
+<g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">
+<text x="20.0" y="34.0" text-anchor="start" font-size="23" font-weight="700" fill="#263b35">从收到请求到作出有依据的应允</text>
+<rect x="20.0" y="59" width="460.0" height="72" rx="12" fill="#e2edf6"/>
+<text x="250.0" y="93.0" text-anchor="middle" font-size="21" font-weight="700" fill="#214d6e">还原请求</text>
+<text x="250.0" y="114.0" text-anchor="middle" font-size="17" font-weight="400" fill="#214d6e">对方希望我答应哪件事？</text>
+<path d="M250.0 135V145H132.0V155" stroke="#5f736a" stroke-width="2.2" fill="none" marker-end="url(#arrow)"/>
+<path d="M250.0 135V145H368.0V155" stroke="#5f736a" stroke-width="2.2" fill="none" marker-end="url(#arrow)"/>
+<rect x="20.0" y="160" width="224.0" height="72" rx="12" fill="#efe8f5"/>
+<text x="132.0" y="194.0" text-anchor="middle" font-size="21" font-weight="700" fill="#594274">查信号</text>
+<text x="132.0" y="215.0" text-anchor="middle" font-size="17" font-weight="400" fill="#594274">来源、相关性和独立性</text>
+<rect x="256.0" y="160" width="224.0" height="72" rx="12" fill="#deefe7"/>
+<text x="368.0" y="194.0" text-anchor="middle" font-size="21" font-weight="700" fill="#225747">算代价</text>
+<text x="368.0" y="215.0" text-anchor="middle" font-size="17" font-weight="400" fill="#225747">钱、时间、数据和退出</text>
+<path d="M132.0 236V246H250.0V256" stroke="#5f736a" stroke-width="2.2" fill="none" marker-end="url(#arrow)"/>
+<path d="M368.0 236V246H250.0V256" stroke="#5f736a" stroke-width="2.2" fill="none" marker-end="url(#arrow)"/>
+<rect x="20.0" y="261" width="460.0" height="72" rx="12" fill="#deefe7"/>
+<text x="250.0" y="295.0" text-anchor="middle" font-size="21" font-weight="700" fill="#225747">选择核查深度</text>
+<text x="250.0" y="316.0" text-anchor="middle" font-size="17" font-weight="400" fill="#225747">小试验先取证，重要承诺先验收</text>
+</g>
+</svg>

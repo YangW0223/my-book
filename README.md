@@ -29,6 +29,7 @@
 - [《学会提问》第 12 版全书深度研读（13 章）](./asking-the-right-questions/study-notes/README.md) · [HTML 阅读版](./asking-the-right-questions/study-notes/index.html)：论证拆解、正反案例、逻辑图解、逐章练习与全书综合审查。
 - [《谈话的力量》全书深度研读（13 章）](./conversationally-speaking/study-notes/README.md) · [HTML 阅读版](./conversationally-speaking/study-notes/index.html)。从提问、倾听和开始交谈，练到应对批评、拒绝与协商。
 - [《掌控谈话》全书深度研读（10 章与附录）](./never-split-the-difference/study-notes/README.md) · [HTML 阅读版](./never-split-the-difference/study-notes/index.html)。包含报价、需求变更、协商落地和一页纸准备表。
+- [《影响力》2021 年增订版全书深度研读（9 章）](./influence/study-notes/README.md) · [HTML 阅读版](./influence/study-notes/index.html)。包括原始研究核查、七项原则的对照案例、图解和决策练习。
 - [《原子习惯》全书深度研读](./atomic-habits/study-notes/README.md) · [HTML 阅读版](./atomic-habits/study-notes/index.html)。
 - [《原子习惯》第 2 章深度研读（Markdown）](./atomic-habits/study-notes/chapter-02.md) · [HTML 阅读版](./atomic-habits/study-notes/chapter-02.html)：包含身份认同、行动反馈、正反案例、矢量图解与阅读投票演示。
 

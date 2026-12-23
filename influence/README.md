@@ -13,6 +13,10 @@ Robert B. Cialdini，Harper Business，2021 年增订版。
 
 2026-12-12，用户确认公开中文阅读版，范围包括封面、配图和书前书后材料。英文 EPUB、原文抽取、草稿和审定稿 JSON 仍仅作私人归档。
 
+## 深度研读
+
+[全书 9 章研读目录](./study-notes/index.html) · [Markdown](./study-notes/README.md)。包括序言和导言导读、逐章讲解、研究证据与适用边界、对照案例、图解和练习。
+
 ## 重新构建
 
 公共导航、搜索和离线清单由仓库根目录的 `python3 tools/build_site.py` 生成。仅更新公共界面时，可直接使用仓库中的阅读页。

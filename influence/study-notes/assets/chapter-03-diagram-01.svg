@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 463" role="img" aria-labelledby="title desc">
+<title id="title">好感怎样改变对一项请求的判断</title>
+<desc id="desc">感到亲近或愉快，来自熟悉、相似、赞美或一起做事；愿意听下去，更容易接受对方的解释；分开问两个问题，我如何看待这个人？这件事有哪些依据？；决定是否答应，按照需求、条件和可验证结果判断</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#5f736a"/></marker></defs>
+<rect x="1" y="1" width="498" height="461" rx="16" fill="#fbfaf6" stroke="#dce4df"/>
+<g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">
+<text x="20.0" y="34.0" text-anchor="start" font-size="23" font-weight="700" fill="#263b35">好感怎样改变对一项请求的判断</text>
+<rect x="20.0" y="59" width="460.0" height="72" rx="12" fill="#e2edf6"/>
+<text x="250.0" y="93.0" text-anchor="middle" font-size="21" font-weight="700" fill="#214d6e">感到亲近或愉快</text>
+<text x="250.0" y="114.0" text-anchor="middle" font-size="17" font-weight="400" fill="#214d6e">来自熟悉、相似、赞美或一起做事</text>
+<path d="M250.0 135V155" stroke="#5f736a" stroke-width="2.2" fill="none" marker-end="url(#arrow)"/>
+<rect x="20.0" y="160" width="460.0" height="72" rx="12" fill="#efe8f5"/>
+<text x="250.0" y="194.0" text-anchor="middle" font-size="21" font-weight="700" fill="#594274">愿意听下去</text>
+<text x="250.0" y="215.0" text-anchor="middle" font-size="17" font-weight="400" fill="#594274">更容易接受对方的解释</text>
+<path d="M250.0 236V256" stroke="#5f736a" stroke-width="2.2" fill="none" marker-end="url(#arrow)"/>
+<rect x="20.0" y="261" width="460.0" height="72" rx="12" fill="#deefe7"/>
+<text x="250.0" y="295.0" text-anchor="middle" font-size="21" font-weight="700" fill="#225747">分开问两个问题</text>
+<text x="250.0" y="316.0" text-anchor="middle" font-size="17" font-weight="400" fill="#225747">我如何看待这个人？这件事有哪些依据？</text>
+<path d="M250.0 337V357" stroke="#5f736a" stroke-width="2.2" fill="none" marker-end="url(#arrow)"/>
+<rect x="20.0" y="362" width="460.0" height="72" rx="12" fill="#f6eadb"/>
+<text x="250.0" y="396.0" text-anchor="middle" font-size="21" font-weight="700" fill="#694b2b">决定是否答应</text>
+<text x="250.0" y="417.0" text-anchor="middle" font-size="17" font-weight="400" fill="#694b2b">按照需求、条件和可验证结果判断</text>
+</g>
+</svg>

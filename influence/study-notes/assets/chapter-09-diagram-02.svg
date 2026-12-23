@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 401" role="img" aria-labelledby="title desc">
+<title id="title">不同线索有不同的核查对象</title>
+<desc id="desc">关于人和关系，来历、专业范围、利益、共同责任；关于行为和趋势，独立来源、时间、分母、适用条件；关于机会和责任，真实容量、同意的范围、退出成本；用任务验收收束，用最关键的失败条件决定下一步</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#5f736a"/></marker></defs>
+<rect x="1" y="1" width="498" height="399" rx="16" fill="#fbfaf6" stroke="#dce4df"/>
+<g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">
+<text x="20.0" y="34.0" text-anchor="start" font-size="23" font-weight="700" fill="#263b35">不同线索有不同的核查对象</text>
+<rect x="20.0" y="59" width="460.0" height="72" rx="12" fill="#e2edf6"/>
+<text x="250.0" y="93.0" text-anchor="middle" font-size="21" font-weight="700" fill="#214d6e">关于人和关系</text>
+<text x="250.0" y="114.0" text-anchor="middle" font-size="17" font-weight="400" fill="#214d6e">来历、专业范围、利益、共同责任</text>
+<rect x="20.0" y="143" width="460.0" height="72" rx="12" fill="#efe8f5"/>
+<text x="250.0" y="177.0" text-anchor="middle" font-size="21" font-weight="700" fill="#594274">关于行为和趋势</text>
+<text x="250.0" y="198.0" text-anchor="middle" font-size="17" font-weight="400" fill="#594274">独立来源、时间、分母、适用条件</text>
+<rect x="20.0" y="227" width="460.0" height="72" rx="12" fill="#deefe7"/>
+<text x="250.0" y="261.0" text-anchor="middle" font-size="21" font-weight="700" fill="#225747">关于机会和责任</text>
+<text x="250.0" y="282.0" text-anchor="middle" font-size="17" font-weight="400" fill="#225747">真实容量、同意的范围、退出成本</text>
+<rect x="20.0" y="311" width="460.0" height="72" rx="12" fill="#f6eadb"/>
+<text x="250.0" y="345.0" text-anchor="middle" font-size="21" font-weight="700" fill="#694b2b">用任务验收收束</text>
+<text x="250.0" y="366.0" text-anchor="middle" font-size="17" font-weight="400" fill="#694b2b">用最关键的失败条件决定下一步</text>
+</g>
+</svg>

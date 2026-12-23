@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 317" role="img" aria-labelledby="title desc">
+<title id="title">判断一位专业人士的建议是否可信</title>
+<desc id="desc">判断能力，做过什么？条件与当前任务相近吗？；信息可信度，交代了利害关系和重要局限吗？；从建议回到依据，换一个知情的人也能复核吗？</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#5f736a"/></marker></defs>
+<rect x="1" y="1" width="498" height="315" rx="16" fill="#fbfaf6" stroke="#dce4df"/>
+<g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">
+<text x="20.0" y="34.0" text-anchor="start" font-size="23" font-weight="700" fill="#263b35">判断一位专业人士的建议是否可信</text>
+<rect x="20.0" y="59" width="460.0" height="72" rx="12" fill="#e2edf6"/>
+<text x="250.0" y="93.0" text-anchor="middle" font-size="21" font-weight="700" fill="#214d6e">判断能力</text>
+<text x="250.0" y="114.0" text-anchor="middle" font-size="17" font-weight="400" fill="#214d6e">做过什么？条件与当前任务相近吗？</text>
+<rect x="20.0" y="143" width="460.0" height="72" rx="12" fill="#efe8f5"/>
+<text x="250.0" y="177.0" text-anchor="middle" font-size="21" font-weight="700" fill="#594274">信息可信度</text>
+<text x="250.0" y="198.0" text-anchor="middle" font-size="17" font-weight="400" fill="#594274">交代了利害关系和重要局限吗？</text>
+<rect x="20.0" y="227" width="460.0" height="72" rx="12" fill="#deefe7"/>
+<text x="250.0" y="261.0" text-anchor="middle" font-size="21" font-weight="700" fill="#225747">从建议回到依据</text>
+<text x="250.0" y="282.0" text-anchor="middle" font-size="17" font-weight="400" fill="#225747">换一个知情的人也能复核吗？</text>
+</g>
+</svg>
