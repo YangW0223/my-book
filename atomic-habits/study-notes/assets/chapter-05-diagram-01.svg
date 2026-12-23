@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 314" role="img" aria-label="三组研究中多出来的关键安排">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10Z" fill="#73877f"/></marker></defs>
+<rect x="1" y="1" width="738" height="312" rx="18" fill="#f7f9f6" stroke="#dce4df"/>
+<g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><text x="24" y="37" font-size="21" font-weight="700" fill="#233a35">三组研究中多出来的关键安排</text>
+<rect x="24.0" y="58" width="220.0" height="82" rx="13" fill="#d9e8f6"/>
+<text x="134.0" y="96.5" text-anchor="middle" fill="#315d83" font-size="19" font-weight="700">第一组</text>
+<text x="134.0" y="117.5" text-anchor="middle" fill="#315d83" font-size="15">仅记录运动</text>
+<rect x="260.0" y="58" width="220.0" height="82" rx="13" fill="#eee7f4"/>
+<text x="370.0" y="96.5" text-anchor="middle" fill="#675181" font-size="19" font-weight="700">第二组</text>
+<text x="370.0" y="117.5" text-anchor="middle" fill="#675181" font-size="15">记录并了解益处</text>
+<rect x="496.0" y="58" width="220.0" height="82" rx="13" fill="#dceee5"/>
+<text x="606.0" y="96.5" text-anchor="middle" fill="#246654" font-size="19" font-weight="700">第三组</text>
+<text x="606.0" y="117.5" text-anchor="middle" fill="#246654" font-size="15">再填写行动计划</text>
+<rect x="24.0" y="166" width="338.0" height="82" rx="13" fill="#eee7f4"/>
+<text x="193.0" y="204.5" text-anchor="middle" fill="#675181" font-size="19" font-weight="700">35%至38%</text>
+<text x="193.0" y="225.5" text-anchor="middle" fill="#675181" font-size="15">前两组的报告范围</text>
+<rect x="378.0" y="166" width="338.0" height="82" rx="13" fill="#dceee5"/>
+<text x="547.0" y="204.5" text-anchor="middle" fill="#246654" font-size="19" font-weight="700">91%</text>
+<text x="547.0" y="225.5" text-anchor="middle" fill="#246654" font-size="15">第三组每周至少一次</text>
+</g></svg>

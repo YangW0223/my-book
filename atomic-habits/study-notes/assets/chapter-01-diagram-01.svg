@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 314" role="img" aria-label="小改变如何通过重复放大">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10Z" fill="#73877f"/></marker></defs>
+<rect x="1" y="1" width="738" height="312" rx="18" fill="#f7f9f6" stroke="#dce4df"/>
+<g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><text x="24" y="37" font-size="21" font-weight="700" fill="#233a35">小改变如何通过重复放大</text>
+<rect x="24.0" y="58" width="206.7" height="82" rx="13" fill="#d9e8f6"/>
+<text x="127.3" y="96.5" text-anchor="middle" fill="#315d83" font-size="19" font-weight="700">今天的小改进</text>
+<text x="127.3" y="117.5" text-anchor="middle" fill="#315d83" font-size="15">改善一个环节</text>
+<path d="M235.7 99 H260.7" stroke="#73877f" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="266.7" y="58" width="206.7" height="82" rx="13" fill="#eee7f4"/>
+<text x="370.0" y="96.5" text-anchor="middle" fill="#675181" font-size="19" font-weight="700">下一次行动</text>
+<text x="370.0" y="117.5" text-anchor="middle" fill="#675181" font-size="15">继承已有经验</text>
+<path d="M478.3 99 H503.3" stroke="#73877f" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="509.3" y="58" width="206.7" height="82" rx="13" fill="#dceee5"/>
+<text x="612.7" y="96.5" text-anchor="middle" fill="#246654" font-size="19" font-weight="700">长期方向</text>
+<text x="612.7" y="117.5" text-anchor="middle" fill="#246654" font-size="15">差异逐渐累积</text>
+<rect x="24.0" y="166" width="338.0" height="82" rx="13" fill="#eee7f4"/>
+<text x="193.0" y="204.5" text-anchor="middle" fill="#675181" font-size="19" font-weight="700">正向累积</text>
+<text x="193.0" y="225.5" text-anchor="middle" fill="#675181" font-size="15">经验与反馈相互支持</text>
+<rect x="378.0" y="166" width="338.0" height="82" rx="13" fill="#dceee5"/>
+<text x="547.0" y="204.5" text-anchor="middle" fill="#246654" font-size="19" font-weight="700">负向累积</text>
+<text x="547.0" y="225.5" text-anchor="middle" fill="#246654" font-size="15">重复错误与欠下的工作</text>
+</g></svg>

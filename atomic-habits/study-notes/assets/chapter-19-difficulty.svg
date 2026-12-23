@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 360" role="img" aria-label="恰到好处：在当前能力附近寻找挑战">
+<rect x="1" y="1" width="738" height="358" rx="18" fill="#f7f9f6" stroke="#dce4df"/>
+<g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" fill="#30453f">
+<text x="24" y="34" font-size="22" font-weight="700">恰到好处：在当前能力附近寻找挑战</text>
+<text x="24" y="59" fill="#64746d" font-size="15">定性示意 · 不是统一的心理量表或实测曲线</text>
+<rect x="287" y="87" width="166" height="203" rx="9" fill="#dceee5"/>
+<line x1="74" y1="288" x2="673" y2="288" stroke="#73877f" stroke-width="2"/>
+<line x1="74" y1="288" x2="74" y2="87" stroke="#73877f" stroke-width="2"/>
+<path d="M80 266 C164 252 235 111 370 111 S571 252 665 266" fill="none" stroke="#236b59" stroke-width="4" stroke-linecap="round"/>
+<text x="370" y="100" fill="#246654" text-anchor="middle" font-size="17" font-weight="700">可管理的挑战附近</text>
+<text x="169" y="306" fill="#30453f" text-anchor="middle" font-size="16" font-weight="normal">太简单</text>
+<text x="370" y="306" fill="#30453f" text-anchor="middle" font-size="16" font-weight="normal">略有挑战</text>
+<text x="577" y="306" fill="#30453f" text-anchor="middle" font-size="16" font-weight="normal">过于困难</text>
+<text x="75" y="78" fill="#30453f" text-anchor="start" font-size="16" font-weight="normal">投入程度</text>
+<text x="672" y="335" fill="#30453f" text-anchor="end" font-size="16" font-weight="normal">挑战难度 →</text>
+</g></svg>
