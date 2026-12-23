@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 362" role="img" aria-labelledby="title desc">
+<title id="title">把心里的认可说出来</title>
+<desc id="desc">观察确实发生的事，把正常和异常路径分开写；说明它带来的帮助，我照着验证，少来回查找；让对方自然回应，道谢到此即可，也可问方法</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#5f736a"/></marker></defs>
+<rect x="1" y="1" width="498" height="360" rx="16" fill="#fbfaf6" stroke="#dce4df"/>
+<g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">
+<text x="20.0" y="34.0" text-anchor="start" font-size="23" font-weight="700" fill="#263b35">把心里的认可说出来</text>
+<rect x="20.0" y="59" width="460.0" height="72" rx="12" fill="#e2edf6"/>
+<text x="250.0" y="93.0" text-anchor="middle" font-size="21" font-weight="700" fill="#214d6e">观察确实发生的事</text>
+<text x="250.0" y="114.0" text-anchor="middle" font-size="17" font-weight="400" fill="#214d6e">把正常和异常路径分开写</text>
+<path d="M250.0 135V155" stroke="#5f736a" stroke-width="2.2" fill="none" marker-end="url(#arrow)"/>
+<rect x="20.0" y="160" width="460.0" height="72" rx="12" fill="#efe8f5"/>
+<text x="250.0" y="194.0" text-anchor="middle" font-size="21" font-weight="700" fill="#594274">说明它带来的帮助</text>
+<text x="250.0" y="215.0" text-anchor="middle" font-size="17" font-weight="400" fill="#594274">我照着验证，少来回查找</text>
+<path d="M250.0 236V256" stroke="#5f736a" stroke-width="2.2" fill="none" marker-end="url(#arrow)"/>
+<rect x="20.0" y="261" width="460.0" height="72" rx="12" fill="#deefe7"/>
+<text x="250.0" y="295.0" text-anchor="middle" font-size="21" font-weight="700" fill="#225747">让对方自然回应</text>
+<text x="250.0" y="316.0" text-anchor="middle" font-size="17" font-weight="400" fill="#225747">道谢到此即可，也可问方法</text>
+</g>
+</svg>

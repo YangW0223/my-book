@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 238" role="img" aria-labelledby="title desc">
+<title id="title">按实际回复调整下一步</title>
+<desc id="desc">听对方明确说出的答复；同意或提出替代，核对时间和活动 / 婉拒且未提替代，接受答复，结束这一轮</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#5f736a"/></marker></defs>
+<rect x="1" y="1" width="498" height="236" rx="16" fill="#fbfaf6" stroke="#dce4df"/>
+<g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">
+<text x="20.0" y="34.0" text-anchor="start" font-size="23" font-weight="700" fill="#263b35">按实际回复调整下一步</text>
+<rect x="20.0" y="59" width="460.0" height="49" rx="12" fill="#e2edf6"/>
+<text x="250.0" y="93.0" text-anchor="middle" font-size="21" font-weight="700" fill="#214d6e">听对方明确说出的答复</text>
+<path d="M250.0 112V122H132.0V132" stroke="#5f736a" stroke-width="2.2" fill="none" marker-end="url(#arrow)"/>
+<path d="M250.0 112V122H368.0V132" stroke="#5f736a" stroke-width="2.2" fill="none" marker-end="url(#arrow)"/>
+<rect x="20.0" y="137" width="224.0" height="72" rx="12" fill="#efe8f5"/>
+<text x="132.0" y="171.0" text-anchor="middle" font-size="21" font-weight="700" fill="#594274">同意或提出替代</text>
+<text x="132.0" y="192.0" text-anchor="middle" font-size="17" font-weight="400" fill="#594274">核对时间和活动</text>
+<rect x="256.0" y="137" width="224.0" height="72" rx="12" fill="#deefe7"/>
+<text x="368.0" y="171.0" text-anchor="middle" font-size="21" font-weight="700" fill="#225747">婉拒且未提替代</text>
+<text x="368.0" y="192.0" text-anchor="middle" font-size="17" font-weight="400" fill="#225747">接受答复，结束这一轮</text>
+</g>
+</svg>

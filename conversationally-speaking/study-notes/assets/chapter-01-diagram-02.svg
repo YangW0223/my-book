@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 233" role="img" aria-labelledby="title desc">
+<title id="title">同一个议题，两种提问方式</title>
+<desc id="desc">预设答案，问对方能否同意你 / 了解理由，问上一次遇到什么；容易只收到表态，实际约束仍未知 / 得到具体经历，可以核对和继续谈</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#5f736a"/></marker></defs>
+<rect x="1" y="1" width="498" height="231" rx="16" fill="#fbfaf6" stroke="#dce4df"/>
+<g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">
+<text x="20.0" y="34.0" text-anchor="start" font-size="23" font-weight="700" fill="#263b35">同一个议题，两种提问方式</text>
+<rect x="20.0" y="59" width="224.0" height="72" rx="12" fill="#e2edf6"/>
+<text x="132.0" y="93.0" text-anchor="middle" font-size="21" font-weight="700" fill="#214d6e">预设答案</text>
+<text x="132.0" y="114.0" text-anchor="middle" font-size="17" font-weight="400" fill="#214d6e">问对方能否同意你</text>
+<rect x="256.0" y="59" width="224.0" height="72" rx="12" fill="#efe8f5"/>
+<text x="368.0" y="93.0" text-anchor="middle" font-size="21" font-weight="700" fill="#594274">了解理由</text>
+<text x="368.0" y="114.0" text-anchor="middle" font-size="17" font-weight="400" fill="#594274">问上一次遇到什么</text>
+<rect x="20.0" y="143" width="224.0" height="72" rx="12" fill="#efe8f5"/>
+<text x="132.0" y="177.0" text-anchor="middle" font-size="21" font-weight="700" fill="#594274">容易只收到表态</text>
+<text x="132.0" y="198.0" text-anchor="middle" font-size="17" font-weight="400" fill="#594274">实际约束仍未知</text>
+<rect x="256.0" y="143" width="224.0" height="72" rx="12" fill="#deefe7"/>
+<text x="368.0" y="177.0" text-anchor="middle" font-size="21" font-weight="700" fill="#225747">得到具体经历</text>
+<text x="368.0" y="198.0" text-anchor="middle" font-size="17" font-weight="400" fill="#225747">可以核对和继续谈</text>
+</g>
+</svg>

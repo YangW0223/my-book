@@ -44,7 +44,7 @@
 | --- | --- | --- | --- |
 | [《原子习惯》](../atomic-habits/study-notes/index.html) | 行为改变 | 机制图解、实践计划 | 可执行的习惯系统与复盘记录 |
 | [《学会提问》](../asking-the-right-questions/study-notes/index.html) | 逻辑与判断 | 论证拆解、正反案例、推理练习 | 能独立写出论证审查报告 |
-| [《谈话的力量》](../conversationally-speaking/index.html) | 日常交流 | 对话模拟、错误示范、表达训练 | 会提问、倾听、复述、表达和验证理解 |
+| [《谈话的力量》](../conversationally-speaking/study-notes/index.html) | 日常交流 | 对话模拟、错误示范、表达训练 | 会提问、倾听、复述、表达和验证理解 |
 | [《掌控谈话》](../never-split-the-difference/index.html) | 谈判与协商 | 真实情境、角色扮演、策略分析 | 可执行的协商方案与复盘 |
 | [《影响力》](../influence/index.html) | 社会心理 | 心理机制、实验分析、现实应用 | 能识别影响机制及其边界，不以操纵为目的 |
 | [《思考，快与慢》](../thinking-fast-and-slow/index.html) | 认知机制 | 实验图解、思维测试、理论辨析 | 决策检查清单与对不确定性的认识 |

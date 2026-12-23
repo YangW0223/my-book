@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 463" role="img" aria-labelledby="title desc">
+<title id="title">试探性复述在倾听中的位置</title>
+<desc id="desc">听完一段意思，听到了哪些话、哪些感受；形成暂时的理解，它会怎样影响下一步；用一句话核对，我理解的是……对吗；听对方补充或纠正，如果猜错，重新理解再回应</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#5f736a"/></marker></defs>
+<rect x="1" y="1" width="498" height="461" rx="16" fill="#fbfaf6" stroke="#dce4df"/>
+<g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">
+<text x="20.0" y="34.0" text-anchor="start" font-size="23" font-weight="700" fill="#263b35">试探性复述在倾听中的位置</text>
+<rect x="20.0" y="59" width="460.0" height="72" rx="12" fill="#e2edf6"/>
+<text x="250.0" y="93.0" text-anchor="middle" font-size="21" font-weight="700" fill="#214d6e">听完一段意思</text>
+<text x="250.0" y="114.0" text-anchor="middle" font-size="17" font-weight="400" fill="#214d6e">听到了哪些话、哪些感受</text>
+<path d="M250.0 135V155" stroke="#5f736a" stroke-width="2.2" fill="none" marker-end="url(#arrow)"/>
+<rect x="20.0" y="160" width="460.0" height="72" rx="12" fill="#efe8f5"/>
+<text x="250.0" y="194.0" text-anchor="middle" font-size="21" font-weight="700" fill="#594274">形成暂时的理解</text>
+<text x="250.0" y="215.0" text-anchor="middle" font-size="17" font-weight="400" fill="#594274">它会怎样影响下一步</text>
+<path d="M250.0 236V256" stroke="#5f736a" stroke-width="2.2" fill="none" marker-end="url(#arrow)"/>
+<rect x="20.0" y="261" width="460.0" height="72" rx="12" fill="#deefe7"/>
+<text x="250.0" y="295.0" text-anchor="middle" font-size="21" font-weight="700" fill="#225747">用一句话核对</text>
+<text x="250.0" y="316.0" text-anchor="middle" font-size="17" font-weight="400" fill="#225747">我理解的是……对吗</text>
+<path d="M250.0 337V357" stroke="#5f736a" stroke-width="2.2" fill="none" marker-end="url(#arrow)"/>
+<rect x="20.0" y="362" width="460.0" height="72" rx="12" fill="#f6eadb"/>
+<text x="250.0" y="396.0" text-anchor="middle" font-size="21" font-weight="700" fill="#694b2b">听对方补充或纠正</text>
+<text x="250.0" y="417.0" text-anchor="middle" font-size="17" font-weight="400" fill="#694b2b">如果猜错，重新理解再回应</text>
+</g>
+</svg>

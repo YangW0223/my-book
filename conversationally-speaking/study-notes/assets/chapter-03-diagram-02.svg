@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 233" role="img" aria-labelledby="title desc">
+<title id="title">观察和解释之间留一问</title>
+<desc id="desc">可直接观察，谈到排期时停了一下 / 暂时的解释，也许在考虑依赖；中性询问，当时你在考虑什么 / 听对方给的背景，时间、风险或其他原因</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#5f736a"/></marker></defs>
+<rect x="1" y="1" width="498" height="231" rx="16" fill="#fbfaf6" stroke="#dce4df"/>
+<g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">
+<text x="20.0" y="34.0" text-anchor="start" font-size="23" font-weight="700" fill="#263b35">观察和解释之间留一问</text>
+<rect x="20.0" y="59" width="224.0" height="72" rx="12" fill="#e2edf6"/>
+<text x="132.0" y="93.0" text-anchor="middle" font-size="21" font-weight="700" fill="#214d6e">可直接观察</text>
+<text x="132.0" y="114.0" text-anchor="middle" font-size="17" font-weight="400" fill="#214d6e">谈到排期时停了一下</text>
+<rect x="256.0" y="59" width="224.0" height="72" rx="12" fill="#efe8f5"/>
+<text x="368.0" y="93.0" text-anchor="middle" font-size="21" font-weight="700" fill="#594274">暂时的解释</text>
+<text x="368.0" y="114.0" text-anchor="middle" font-size="17" font-weight="400" fill="#594274">也许在考虑依赖</text>
+<rect x="20.0" y="143" width="224.0" height="72" rx="12" fill="#efe8f5"/>
+<text x="132.0" y="177.0" text-anchor="middle" font-size="21" font-weight="700" fill="#594274">中性询问</text>
+<text x="132.0" y="198.0" text-anchor="middle" font-size="17" font-weight="400" fill="#594274">当时你在考虑什么</text>
+<rect x="256.0" y="143" width="224.0" height="72" rx="12" fill="#deefe7"/>
+<text x="368.0" y="177.0" text-anchor="middle" font-size="21" font-weight="700" fill="#225747">听对方给的背景</text>
+<text x="368.0" y="198.0" text-anchor="middle" font-size="17" font-weight="400" fill="#225747">时间、风险或其他原因</text>
+</g>
+</svg>

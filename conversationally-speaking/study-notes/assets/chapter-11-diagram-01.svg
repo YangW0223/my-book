@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 256" role="img" aria-labelledby="title desc">
+<title id="title">用动作表达注意，用话语确认意思</title>
+<desc id="desc">你可以调整的动作，放下手机，留出距离，点头 / 对方表现出来的信号，表情、停顿、姿势和语气；你说出的关心，我在听你刚才讲的流程 / 你要核对的意思，这一步还有什么顾虑吗</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#5f736a"/></marker></defs>
+<rect x="1" y="1" width="498" height="254" rx="16" fill="#fbfaf6" stroke="#dce4df"/>
+<g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">
+<text x="20.0" y="34.0" text-anchor="start" font-size="23" font-weight="700" fill="#263b35">用动作表达注意，用话语确认意思</text>
+<rect x="20.0" y="59" width="224.0" height="95" rx="12" fill="#e2edf6"/>
+<text x="132.0" y="93.0" text-anchor="middle" font-size="21" font-weight="700" fill="#214d6e">你可以调整的动作</text>
+<text x="132.0" y="114.0" text-anchor="middle" font-size="17" font-weight="400" fill="#214d6e">放下手机，留出距离，点</text>
+<text x="132.0" y="137.0" text-anchor="middle" font-size="17" font-weight="400" fill="#214d6e">头</text>
+<rect x="256.0" y="59" width="224.0" height="95" rx="12" fill="#efe8f5"/>
+<text x="368.0" y="93.0" text-anchor="middle" font-size="21" font-weight="700" fill="#594274">对方表现出来的信号</text>
+<text x="368.0" y="114.0" text-anchor="middle" font-size="17" font-weight="400" fill="#594274">表情、停顿、姿势和语气</text>
+<rect x="20.0" y="166" width="224.0" height="72" rx="12" fill="#efe8f5"/>
+<text x="132.0" y="200.0" text-anchor="middle" font-size="21" font-weight="700" fill="#594274">你说出的关心</text>
+<text x="132.0" y="221.0" text-anchor="middle" font-size="17" font-weight="400" fill="#594274">我在听你刚才讲的流程</text>
+<rect x="256.0" y="166" width="224.0" height="72" rx="12" fill="#deefe7"/>
+<text x="368.0" y="200.0" text-anchor="middle" font-size="21" font-weight="700" fill="#225747">你要核对的意思</text>
+<text x="368.0" y="221.0" text-anchor="middle" font-size="17" font-weight="400" fill="#225747">这一步还有什么顾虑吗</text>
+</g>
+</svg>

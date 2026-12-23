@@ -10,6 +10,10 @@
 
 网站离线使用时，先在[离线阅读](https://yangw0223.github.io/my-book/offline.html?book=conversationally-speaking)保存整本书，完成后在同一浏览器打开原来的地址即可断网阅读。也可下载本目录，将 `index.html`、`bookmarks.html`、`notes.html`、`search.html`、`review.html`、`practice.html`、`reading-data.html`、序言与各章 HTML 保持在同一文件夹，再用浏览器打开 `index.html`。正文、样式、目录交互和图片均内嵌在对应 HTML 内，不需要联网。单独下载某篇 HTML 也能阅读该篇；跨篇跳转与个人记录页面需要相应文件一同保留。
 
+## 深度研读
+
+[全书 13 章研读目录](./study-notes/README.md) · [在线阅读](https://yangw0223.github.io/my-book/conversationally-speaking/study-notes/)。每章包含完整讲解、对话正反例、逻辑图解和可展开的练习参考回应。
+
 ## 英文原版
 
 [下载英文原版 EPUB](https://yangw0223.github.io/my-book/conversationally-speaking/original/Conversationally-Speaking-Alan-Garner-English.epub) · [查看仓库文件](./original/Conversationally-Speaking-Alan-Garner-English.epub)。文件与提供的英文原书逐字节一致，仅调整保存文件名。目录首页也提供下载入口。
