@@ -15,6 +15,10 @@
 
 当前审校：全书独审已有 22/22 项结论，16 项完整通过。正文仍有 14 处带提示的概述。
 
+## 深度研读
+
+[10 章与附录研读目录](./study-notes/README.md) · [在线阅读](https://yangw0223.github.io/my-book/never-split-the-difference/study-notes/)。包含对话正反例、推理图解、逐章练习和一页纸谈判准备表。研读所用原书与馆藏记录的版本一致。
+
 ## 构建与核验
 
 书内目录和各篇 HTML 是阅读器的内容源。运行根目录的 `python3 tools/build_site.py` 重建阅读器、搜索与离线清单，再运行 `python3 tools/check_site.py`。条目与文件映射见内容清单的 `readingEdition`。独审快照记录审校时的发布状态，当前阅读版另行登记。
