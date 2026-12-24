@@ -47,7 +47,7 @@
 | [《谈话的力量》](../conversationally-speaking/study-notes/index.html) | 日常交流 | 对话模拟、错误示范、表达训练 | 会提问、倾听、复述、表达和验证理解 |
 | [《掌控谈话》](../never-split-the-difference/study-notes/index.html) | 谈判与协商 | 真实情境、角色扮演、策略分析 | 可执行的协商方案与复盘 |
 | [《影响力》](../influence/study-notes/index.html) | 社会心理 | 心理机制、实验分析、现实应用 | 能识别影响机制及其边界，不以操纵为目的 |
-| [《思考，快与慢》](../thinking-fast-and-slow/index.html) | 认知机制 | 实验图解、思维测试、理论辨析 | 决策检查清单与对不确定性的认识 |
+| [《思考，快与慢》](../thinking-fast-and-slow/study-notes/index.html) | 认知机制 | 实验图解、思维测试、理论辨析 | 决策检查清单与对不确定性的认识 |
 | [马克思主义哲学](../marxist-philosophy/README.md) | 哲学思维 | 概念辨析、逻辑关系、原著对照 | 概念关系图与实际问题分析 |
 
 心理实验应区分原书报告的研究和后来独立核查的证据，避免把单项实验结论当作普遍规律；哲学原著应注明具体作品和语境，不把研究性讨论误写为已证实的经验规律。模拟对话与例题必须注明为自拟，不能冒充实际谈判或个人经历。

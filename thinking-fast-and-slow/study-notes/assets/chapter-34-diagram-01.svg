@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="397" viewBox="0 0 540 397" role="img" aria-labelledby="title desc">
+<title id="title">把两种说法还原成相同结果分布</title>
+<desc id="desc">确定方案。保住 200，也就是失去 400 风险方案的一支。三分之一机会全保住 风险方案的另一支。三分之二机会全失去 统一总体后重比。每支同时写得到什么与失去什么</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#526b64"/></marker></defs>
+<rect x="1" y="1" width="538" height="395" rx="15" fill="#faf9f5" stroke="#dce4df"/>
+<g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">
+<text x="18.0" y="35.0" font-size="23" fill="#273d35" text-anchor="start" font-weight="700">把两种说法还原成相同结果分布</text>
+<rect x="18.0" y="63" width="504.0" height="70" rx="11" fill="#e2eef3"/>
+<text x="270.0" y="93.0" font-size="21" fill="#234a60" text-anchor="middle" font-weight="700">确定方案</text>
+<text x="270.0" y="117.0" font-size="17" fill="#234a60" text-anchor="middle" font-weight="400">保住 200，也就是失去 400</text>
+<rect x="18.0" y="145" width="504.0" height="70" rx="11" fill="#e9e5f4"/>
+<text x="270.0" y="175.0" font-size="21" fill="#51436d" text-anchor="middle" font-weight="700">风险方案的一支</text>
+<text x="270.0" y="199.0" font-size="17" fill="#51436d" text-anchor="middle" font-weight="400">三分之一机会全保住</text>
+<rect x="18.0" y="227" width="504.0" height="70" rx="11" fill="#e3eee3"/>
+<text x="270.0" y="257.0" font-size="21" fill="#2e5847" text-anchor="middle" font-weight="700">风险方案的另一支</text>
+<text x="270.0" y="281.0" font-size="17" fill="#2e5847" text-anchor="middle" font-weight="400">三分之二机会全失去</text>
+<rect x="18.0" y="309" width="504.0" height="70" rx="11" fill="#f3e8d9"/>
+<text x="270.0" y="339.0" font-size="21" fill="#694a2d" text-anchor="middle" font-weight="700">统一总体后重比</text>
+<text x="270.0" y="363.0" font-size="17" fill="#694a2d" text-anchor="middle" font-weight="400">每支同时写得到什么与失去什么</text>
+</g>
+</svg>

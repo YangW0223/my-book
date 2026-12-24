@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第
+20 章深度研读 · 为什么判断很有把握，还要把它拿去预测记录里验证？ · 深度研读</title>
+<link rel="stylesheet" href="../../shared/study-notes/study-notes.css">
+<script src="../../shared/study-notes/study-notes.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">跳至笔记正文</a>
+<header class="top"><nav aria-label="研读导航"><a href="../index.html">原书目录</a><a href="./index.html">研读目录</a><a href="chapter-20.md">Markdown 源文件</a></nav></header>
+<main class="layout">
+<details class="toc" open><summary>本篇目录</summary><nav aria-label="本篇目录"><a href="#第一部分深度讲解">第一部分：深度讲解</a><a href="#第二部分知识总结">第二部分：知识总结</a><a href="#第三部分实践应用">第三部分：实践应用</a><a href="#原书定位">原书定位</a></nav></details>
+<article class="note" id="content"><h1 id="第-20-章深度研读--为什么判断很有把握还要把它拿去预测记录里验证">第
+20 章深度研读 · 为什么判断很有把握，还要把它拿去预测记录里验证？</h1>
+<p><strong>原书篇章</strong>　《思考，快与慢》第 20 章《有效性错觉》</p>
+<p><a href="../chapter-20.html">对应中文阅读页</a> · <a href="./index.html">研读目录</a></p>
+<h2 id="第一部分深度讲解">第一部分：深度讲解</h2>
+<h3 id="能讲清楚我为何这样判断与能预测接下来的结果有多远">能讲清楚“我为何这样判断”，与能预测接下来的结果有多远？</h3>
+<p>书中回忆了作者观察候选军官参加团队任务的经历。候选人在短时任务里的表现会让评估者形成鲜明、连贯的印象。后来对照任职或训练中的表现，预测结果没有达到评估时的确信程度。知道整体效度很有限，也不总能消除下一次观察中形成的确信。你当然可以准确描述他在题目里做了什么。推到“以后在其他任务中也将这样做”，要由预测样本校验。</p>
+<p>看出其中的断点，就能解释<strong>有效性错觉</strong>。信心往往来自此刻的材料拼得顺，还受熟悉感和讲述者的经验影响。预测效度问的是分数或判断能否对应之后观察到的目标。在软件项目里，一个案例结构完整、技术栈熟悉，有助于我们表达理由。要预测交付，仍应看它在相同业务限制和未知故障下解释了多少。</p>
+<p><img src="./assets/chapter-20-diagram-01.svg" alt="主观确信如何接受预测效度检查"></p>
+<h3 id="赢过一次会让我们学到什么">赢过一次会让我们学到什么？</h3>
+<p>原书讨论了历史股票账户和政治预测。投资研究把实际账户的成本、交易和结果带入比较，提醒人们高交易活跃度不足以证明稳定选股能力。做一般预测也有同样的麻烦：目标会变，预测反馈迟，事后常更记得成功押注。要学到可复用的判断，就得保留每次预测及当时的条件，与简单基准比较。经常给出
+80%
+判断的人可以按概率等级汇总长期实际频率。在特定分组里，只有分母足够、定义一致，频率才有更稳定的含义。</p>
+<p><strong>证据边界。</strong>
+军官任务是作者的亲历说明，研究段落和实务用的是不同预测目标。Barber 和
+Odean
+对特定历史样本中的账户行为作实证分析，适合说明需要核算成本并进行基准比较。把一个场景的低效度搬到另一个熟练任务上，需要实际验证。第
+22 章将解释什么时候能通过规律和反馈形成准直觉。<a href="https://doi.org/10.1111/0022-1082.00226">交易账户历史研究</a></p>
+<h2 id="第二部分知识总结">第二部分：知识总结</h2>
+<ul>
+<li>说明理由、给出高信心和预测有效性，分别要看过程、主观报告与真实对照。</li>
+<li>同时检查区分能力与校准。排序大体正确的人，仍可能把每件事的风险都报得太高。</li>
+<li>目标变了或样本独立性弱时，重新验证。保留失败预报才能产生反馈。</li>
+</ul>
+<h2 id="第三部分实践应用">第三部分：实践应用</h2>
+<h3 id="练习一--看出评分高和预测准之间缺什么">练习一 ·
+看出评分高和预测准之间缺什么</h3>
+<p>你擅长在演示中发现“架构不稳”的气息。怎样检验它能否预测三个月后的维护负担？</p>
+<details>
+<summary>展开参考思路</summary>
+
+<p>演示后先定时记录判断和看到的信号。事前写下维护负担的指标，例如返工工时、变更失败和恢复时间。三个月后拿未见结果时的预测与项目规模基准比较。没来得及上线的项也写明原因，避免漏掉。</p>
+</details>
+
+<h3 id="练习二--校准一组八成会成的判断">练习二 ·
+校准一组“八成会成”的判断</h3>
+<p>你近期把 20 次小改动按八成成功承诺，实际 12
+次按原条件过验收。怎样更新下一次的预测？</p>
+<details>
+<summary>展开参考思路</summary>
+
+<p>该组实际成功
+12/20，估计偏乐观。先看未达项是否集中在两种已知条件，或近期条件已改变。小样本下可降一点确信、保留区间并继续积累记录。别把同批
+12/20 当成任何未来工作的固定概率。</p>
+</details>
+
+<h2 id="原书定位">原书定位</h2>
+<p>Daniel Kahneman，<em>Thinking, Fast and Slow</em>，Farrar, Straus and
+Giroux，2011 年版权 EPUB（9781429969352）。正文对应
+<code>OEBPS/9781429969352_ch20.xhtml</code>，重点位置为“The Illusion of
+Validity”、“The Illusion of Stock-Picking Skill”、“The Illusions of
+Pundits”。 可在集中尾注按章名查研究出处。<a href="../author-notes.html">集中尾注</a> <a href="../original/README.md">原件信息</a></p>
+<p><a href="./chapter-19.html">上篇 · 理解的错觉</a> · <a href="./index.html">研读目录</a> · <a href="./chapter-21.html">下篇 ·
+直觉与公式</a></p>
+</article>
+</main>
+</body>
+</html>

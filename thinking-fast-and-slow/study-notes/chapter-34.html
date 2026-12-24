@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第
+34 章深度研读 · 说“保住 200”与说“损失
+400”，为什么同一个方案变了味？ · 深度研读</title>
+<link rel="stylesheet" href="../../shared/study-notes/study-notes.css">
+<script src="../../shared/study-notes/study-notes.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">跳至笔记正文</a>
+<header class="top"><nav aria-label="研读导航"><a href="../index.html">原书目录</a><a href="./index.html">研读目录</a><a href="chapter-34.md">Markdown 源文件</a></nav></header>
+<main class="layout">
+<details class="toc" open><summary>本篇目录</summary><nav aria-label="本篇目录"><a href="#第一部分深度讲解">第一部分：深度讲解</a><a href="#第二部分知识总结">第二部分：知识总结</a><a href="#第三部分实践应用">第三部分：实践应用</a><a href="#原书定位">原书定位</a></nav></details>
+<article class="note" id="content"><h1 id="第-34-章深度研读--说保住-200与说损失-400为什么同一个方案变了味">第
+34 章深度研读 · 说“保住 200”与说“损失
+400”，为什么同一个方案变了味？</h1>
+<p><strong>原书篇章</strong>　《思考，快与慢》第 34 章《框架与现实》</p>
+<p><a href="../chapter-34.html">对应中文阅读页</a> · <a href="./index.html">研读目录</a></p>
+<h2 id="第一部分深度讲解">第一部分：深度讲解</h2>
+<h3 id="选择题换了词结果真的变了吗">选择题换了词，结果真的变了吗？</h3>
+<p>Tversky 和 Kahneman 的假设题给出总人数
+600，两组参与者分别用保住多少人或失去多少人看风险方案。等价的确定选项保住
+200 或失去
+400。等价的风险选项有三分之一机会都保住、三分之二机会都失去。研究观察到收益框架下更偏向确定项，损失框架下较多人选风险项。因为总人数和每支概率都一致，变化来自呈现方式和读者如何理解它。若成本、时限或受影响群体不同，则要先纠正事实差异。只有结果真正等价，才能诊断框架效应。<a href="https://pubmed.ncbi.nlm.nih.gov/7455683/">框架效应原始论文</a></p>
+<p><img src="./assets/chapter-34-diagram-01.svg" alt="把两种说法还原成相同结果分布"></p>
+<h3 id="为什么有些框架本身就更适合计算">为什么有些框架本身就更适合计算？</h3>
+<p>原书借 Larrick 和 Soll 的油耗例子。两辆车各跑 100 英里，A 从每加仑跑
+12 英里改善到 14，B 从 30 到 40。以“增加了几英里”看，B
+进步大。实际上固定路程的消耗是 100 ÷ 每加仑英里数。A 从约 8.33 加仑降到
+7.14，省 1.19；B 从 3.33 到 2.50，省约 0.83。要回答节省多少，直接报告每
+100
+英里用多少燃料更易于比较。两种单位都能正确表示数据，合适的框架使关键计算直接可见。<a href="https://doi.org/10.1126/science.1154983">油耗框架原研究</a></p>
+<p>日常产品还有默认选项。默认勾选会改变主动决定所需的动作，有时还暗示推荐。在保留明确选择、公开后果和退出方式的情况下，呈现能帮助人理解条件。要判断一次改版有没有提高知情选择，同时记录理解程度与使用结果，别只看按钮点击率。对方案表达可以练双向写法：“本期覆盖
+3 个流程，剩余 2
+个下期再决定。”两端都可见时，更容易知道自己同意什么。</p>
+<h2 id="第二部分知识总结">第二部分：知识总结</h2>
+<ul>
+<li>同一结果分布换表达可能改变偏好。用共同的总体、时点和保障条件还原。</li>
+<li>好的单位能使真正的问题更易计算，例如固定距离下的燃油消耗。</li>
+<li>默认行为、用户真正偏好和操作结果应分别观察。</li>
+</ul>
+<h2 id="第三部分实践应用">第三部分：实践应用</h2>
+<h3 id="练习一--还原两个等价的服务描述">练习一 ·
+还原两个等价的服务描述</h3>
+<p>说明 A 写“恢复成功率 98%”，说明 B 写“每 100 次有 2
+次恢复失败”。何时可以当作同一种结果？</p>
+<details>
+<summary>展开参考思路</summary>
+
+<p>同一期间、用户类型、故障组合与恢复定义，且其他结果为成功和失败两类时，表述互为补足。若
+98% 只统计有人值班的场景，2
+次失败还包含无人时段，两者不是同一总体。先核对条件再比较。</p>
+</details>
+
+<h3 id="练习二--给团队写一个双向的变更公告">练习二 ·
+给团队写一个双向的变更公告</h3>
+<p>本期因数据迁移延后而保留旧版下载，同时减少一个次要功能。怎样把所得和所失安排在一句话内？</p>
+<details>
+<summary>展开参考思路</summary>
+
+<p>“本期继续保留旧版下载与同期支持，列表批量变更推迟到下一轮；搜索、导出与回退方式如下。”标清延后期限、现有入口和哪个动作最需要用户留意，避免只说“体验升级”。</p>
+</details>
+
+<h2 id="原书定位">原书定位</h2>
+<p>Daniel Kahneman，<em>Thinking, Fast and Slow</em>，Farrar, Straus and
+Giroux，2011 年版权 EPUB（9781429969352）。正文对应
+<code>OEBPS/9781429969352_ch34.xhtml</code>，重点位置为“Emotional
+Framing”、“Empty Intuitions”、“Good Frames”。
+可在集中尾注按章名查研究出处。<a href="../author-notes.html">集中尾注</a> <a href="../original/README.md">原件信息</a></p>
+<p><a href="./chapter-33.html">上篇 · 偏好反转</a> · <a href="./index.html">研读目录</a> · <a href="./chapter-35.html">下篇 ·
+两个自我</a></p>
+</article>
+</main>
+</body>
+</html>

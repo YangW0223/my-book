@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="451" viewBox="0 0 540 451" role="img" aria-labelledby="title desc">
+<title id="title">瞳孔研究怎样观察短时任务负荷</title>
+<desc id="desc">给定节奏呈现材料。让参与者记住或加工数字 连续记录瞳孔变化。对照任务阶段和难度 以报告阶段作比较。呈现与报告对应不同负荷 解释限于实验条件。瞳孔还会受光线与唤醒影响</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#526b64"/></marker></defs>
+<rect x="1" y="1" width="538" height="449" rx="15" fill="#faf9f5" stroke="#dce4df"/>
+<g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">
+<text x="18.0" y="35.0" font-size="23" fill="#273d35" text-anchor="start" font-weight="700">瞳孔研究怎样观察短时任务负荷</text>
+<rect x="18.0" y="63" width="504.0" height="70" rx="11" fill="#e2eef3"/>
+<text x="270.0" y="93.0" font-size="21" fill="#234a60" text-anchor="middle" font-weight="700">给定节奏呈现材料</text>
+<text x="270.0" y="117.0" font-size="17" fill="#234a60" text-anchor="middle" font-weight="400">让参与者记住或加工数字</text>
+<path d="M270.0 138V147H270.0V158" fill="none" stroke="#526b64" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="18.0" y="163" width="504.0" height="70" rx="11" fill="#e9e5f4"/>
+<text x="270.0" y="193.0" font-size="21" fill="#51436d" text-anchor="middle" font-weight="700">连续记录瞳孔变化</text>
+<text x="270.0" y="217.0" font-size="17" fill="#51436d" text-anchor="middle" font-weight="400">对照任务阶段和难度</text>
+<path d="M270.0 238V247H270.0V258" fill="none" stroke="#526b64" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="18.0" y="263" width="504.0" height="70" rx="11" fill="#e3eee3"/>
+<text x="270.0" y="293.0" font-size="21" fill="#2e5847" text-anchor="middle" font-weight="700">以报告阶段作比较</text>
+<text x="270.0" y="317.0" font-size="17" fill="#2e5847" text-anchor="middle" font-weight="400">呈现与报告对应不同负荷</text>
+<path d="M270.0 338V347H270.0V358" fill="none" stroke="#526b64" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="18.0" y="363" width="504.0" height="70" rx="11" fill="#f3e8d9"/>
+<text x="270.0" y="393.0" font-size="21" fill="#694a2d" text-anchor="middle" font-weight="700">解释限于实验条件</text>
+<text x="270.0" y="417.0" font-size="17" fill="#694a2d" text-anchor="middle" font-weight="400">瞳孔还会受光线与唤醒影响</text>
+</g>
+</svg>

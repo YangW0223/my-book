@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="290" viewBox="0 0 540 290" role="img" aria-labelledby="title desc">
+<title id="title">冷水实验的两种时程与选择指标</title>
+<desc id="desc">短试次与长试次前60秒采用相同条件，长试次随后还有30秒较缓和的结束。两次之后记录受试者愿意再经历哪一次。</desc>
+<rect x="1" y="1" width="538" height="288" rx="15" fill="#faf9f5" stroke="#dce4df"/>
+<rect x="125" y="78" width="248" height="38" rx="6" fill="#e9e1f3"/>
+<rect x="125" y="132" width="248" height="38" rx="6" fill="#e9e1f3"/>
+<rect x="373" y="132" width="124" height="38" rx="6" fill="#deeee5"/>
+<rect x="22" y="216" width="496" height="51" rx="10" fill="#e2eef3"/>
+<path d="M125 183H497M125 178V187M373 178V187M497 178V187" fill="none" stroke="#719182" stroke-width="1.6"/>
+<g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#273d35">
+<text x="22" y="36" font-size="23" font-weight="700">冷水实验怎样改变结束时刻</text>
+<text x="22" y="103" font-size="19" font-weight="700">短试次</text>
+<text x="22" y="157" font-size="19" font-weight="700">长试次</text>
+<text x="249" y="103" text-anchor="middle" font-size="17">相同初始条件</text>
+<text x="249" y="157" text-anchor="middle" font-size="17">相同初始条件</text>
+<text x="435" y="157" text-anchor="middle" font-size="17">稍缓和</text>
+<text x="125" y="204" text-anchor="middle" font-size="15">0 秒</text>
+<text x="373" y="204" text-anchor="middle" font-size="15">60 秒</text>
+<text x="497" y="204" text-anchor="middle" font-size="15">90 秒</text>
+<text x="270" y="248" text-anchor="middle" font-size="18">之后比较：愿意再经历哪一次？</text>
+</g>
+</svg>

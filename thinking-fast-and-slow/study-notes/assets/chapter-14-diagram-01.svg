@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="397" viewBox="0 0 540 397" role="img" aria-labelledby="title desc">
+<title id="title">汤姆 W 问题的三个不同判断</title>
+<desc id="desc">基础概率。看描述之前，各专业各占多少？ 原型相似度。描述像不像人们想象中的学生？ 线索诊断性。该行为在不同专业各多常见？ 概率更新。以基础分布为起点，用有区分力的证据调整</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#526b64"/></marker></defs>
+<rect x="1" y="1" width="538" height="395" rx="15" fill="#faf9f5" stroke="#dce4df"/>
+<g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">
+<text x="18.0" y="35.0" font-size="23" fill="#273d35" text-anchor="start" font-weight="700">汤姆 W 问题的三个不同判断</text>
+<rect x="18.0" y="63" width="504.0" height="70" rx="11" fill="#e2eef3"/>
+<text x="270.0" y="93.0" font-size="21" fill="#234a60" text-anchor="middle" font-weight="700">基础概率</text>
+<text x="270.0" y="117.0" font-size="17" fill="#234a60" text-anchor="middle" font-weight="400">看描述之前，各专业各占多少？</text>
+<rect x="18.0" y="145" width="504.0" height="70" rx="11" fill="#e9e5f4"/>
+<text x="270.0" y="175.0" font-size="21" fill="#51436d" text-anchor="middle" font-weight="700">原型相似度</text>
+<text x="270.0" y="199.0" font-size="17" fill="#51436d" text-anchor="middle" font-weight="400">描述像不像人们想象中的学生？</text>
+<rect x="18.0" y="227" width="504.0" height="70" rx="11" fill="#e3eee3"/>
+<text x="270.0" y="257.0" font-size="21" fill="#2e5847" text-anchor="middle" font-weight="700">线索诊断性</text>
+<text x="270.0" y="281.0" font-size="17" fill="#2e5847" text-anchor="middle" font-weight="400">该行为在不同专业各多常见？</text>
+<rect x="18.0" y="309" width="504.0" height="70" rx="11" fill="#f3e8d9"/>
+<text x="270.0" y="339.0" font-size="21" fill="#694a2d" text-anchor="middle" font-weight="700">概率更新</text>
+<text x="270.0" y="363.0" font-size="17" fill="#694a2d" text-anchor="middle" font-weight="400">以基础分布为起点，用有区分力的证据调整</text>
+</g>
+</svg>

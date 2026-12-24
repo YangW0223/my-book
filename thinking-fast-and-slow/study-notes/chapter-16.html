@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第
+16 章深度研读 · 同一个基础概率，为什么加个理由我们就更愿意用？ · 深度研读</title>
+<link rel="stylesheet" href="../../shared/study-notes/study-notes.css">
+<script src="../../shared/study-notes/study-notes.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">跳至笔记正文</a>
+<header class="top"><nav aria-label="研读导航"><a href="../index.html">原书目录</a><a href="./index.html">研读目录</a><a href="chapter-16.md">Markdown 源文件</a></nav></header>
+<main class="layout">
+<details class="toc" open><summary>本篇目录</summary><nav aria-label="本篇目录"><a href="#第一部分深度讲解">第一部分：深度讲解</a><a href="#第二部分知识总结">第二部分：知识总结</a><a href="#第三部分实践应用">第三部分：实践应用</a><a href="#原书定位">原书定位</a></nav></details>
+<article class="note" id="content"><h1 id="第-16-章深度研读--同一个基础概率为什么加个理由我们就更愿意用">第
+16 章深度研读 · 同一个基础概率，为什么加个理由我们就更愿意用？</h1>
+<p><strong>原书篇章</strong>　《思考，快与慢》第 16
+章《原因胜过统计》</p>
+<p><a href="../chapter-16.html">对应中文阅读页</a> · <a href="./index.html">研读目录</a></p>
+<h2 id="第一部分深度讲解">第一部分：深度讲解</h2>
+<h3 id="证人八成辨色正确为什么听到蓝色以后蓝车依旧未必过半">证人八成辨色正确，为什么听到“蓝色”以后蓝车依旧未必过半？</h3>
+<p>原书用蓝、绿出租车的假设题说明基础概率和证词的合并。若事故中的蓝车先验为
+15%，辨色测试表明对两种颜色分别有 80% 判对、20% 判错。先模拟 1,000
+个与题目同条件的案例。150 个真蓝，其中 120 个被判蓝。850 个真绿，其中
+170 个误判成蓝。听到“蓝色”时，证词来自 290 个判断，120 个是真的，约
+41%。80% 对应的是<strong>知道真颜色时，证人认对的概率</strong>，41%
+对应的是<strong>听到蓝色证词后，真为蓝的概率</strong>。条件掉了个方向。先验若只提供街上车辆占比，还需假定两类车的事故暴露与发生率可比，才可直接拿作事故车先验。</p>
+<p><img src="./assets/chapter-16-diagram-01.svg" alt="把出租车题换成 1000 个假设案例"></p>
+<h3 id="为什么看到原因故事后才觉得统计与这个人有关">为什么看到原因故事后，才觉得统计与这个人有关？</h3>
+<p>另一题让两家车一样多，但绿车占事故的
+85%。事故构成可直接用于这个案件的先验。人们可能额外推断其中一类车的司机更容易出事故。原书借此区分只被当作分布描述的<strong>统计性基础概率</strong>，和容易被带进个案发生机制的<strong>因果性基础概率</strong>。这个归因需要再查里程、路况、班次、记录方法。光凭不同颜色组的事故构成，无法把差异归给司机个人。</p>
+<p>Nisbett 和 Borgida
+研究了参与者怎样利用助人行为的总体结果预测具体个人，又比较了看到个案表现时如何形成对总体的认识。书用它说明，个案故事比只报分布更容易改变直觉。用于学习时可以先给基础率，再让人预测一个案例，等结果出来后回到群体分布。每一步都写清楚为什么有理由修订，避免从一个鲜明个案推到整群人。<a href="https://experts.umn.edu/en/publications/attribution-and-the-psychology-of-prediction/">归因与预测研究</a>
+· <a href="https://doi.org/10.1126/science.185.4157.1124">启发式综述原文</a></p>
+<h2 id="第二部分知识总结">第二部分：知识总结</h2>
+<ul>
+<li>用频数表能保留反向条件。证词正确率、后验概率和真实发生率是不同的分母。</li>
+<li>更符合直觉的故事能够帮助理解统计。因果机制仍需条件和独立证据。</li>
+<li>群体比例用于限定不确定性，具体个案要继续核对直接证据。</li>
+</ul>
+<h2 id="第三部分实践应用">第三部分：实践应用</h2>
+<h3 id="练习一--把告警的准确反应写成频数">练习一 ·
+把告警的准确反应写成频数</h3>
+<p>1,000 次运行里真正异常 10 次。规则检出其中 8 次，而正常运行中有 20
+次误报。听到一次告警时，真有异常的比例是多少？</p>
+<details>
+<summary>展开参考思路</summary>
+
+<p>真正异常且告警 8 次，正常而告警 20 次。总告警是 28 次，8/28 约
+29%。检出率是
+8/10，描述另一件事。如果要减少值班负担，追踪真正严重后果并尽量降低正常误报。</p>
+</details>
+
+<h3 id="练习二--给交付速度的差别找需要调查的原因">练习二 ·
+给交付速度的差别找需要调查的原因</h3>
+<p>两个供应商按期率不同。什么信息帮助判断是能力差异还是项目结构差异？</p>
+<details>
+<summary>展开参考思路</summary>
+
+<p>问实际项目数量、规模、变更次数、验收定义和期间。先比较已有时间和复杂度相近的项目。若差异缩小，先前的总体差异可能含有项目结构作用。差异稳定也仍需更多交付记录核对原因。</p>
+</details>
+
+<h2 id="原书定位">原书定位</h2>
+<p>Daniel Kahneman，<em>Thinking, Fast and Slow</em>，Farrar, Straus and
+Giroux，2011 年版权 EPUB（9781429969352）。正文对应
+<code>OEBPS/9781429969352_ch16.xhtml</code>，重点位置为“Causal
+Stereotypes”、“Causal Situations”、“Can Psychology be Taught?”。
+可在集中尾注按章名查研究出处。<a href="../author-notes.html">集中尾注</a> <a href="../original/README.md">原件信息</a></p>
+<p><a href="./chapter-15.html">上篇 · 琳达：少即是多</a> · <a href="./index.html">研读目录</a> · <a href="./chapter-17.html">下篇 ·
+均值回归</a></p>
+</article>
+</main>
+</body>
+</html>

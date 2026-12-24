@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第
+31 章深度研读 · 一次风险看着很难接受，放进一组决定时会怎样？ · 深度研读</title>
+<link rel="stylesheet" href="../../shared/study-notes/study-notes.css">
+<script src="../../shared/study-notes/study-notes.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">跳至笔记正文</a>
+<header class="top"><nav aria-label="研读导航"><a href="../index.html">原书目录</a><a href="./index.html">研读目录</a><a href="chapter-31.md">Markdown 源文件</a></nav></header>
+<main class="layout">
+<details class="toc" open><summary>本篇目录</summary><nav aria-label="本篇目录"><a href="#第一部分深度讲解">第一部分：深度讲解</a><a href="#第二部分知识总结">第二部分：知识总结</a><a href="#第三部分实践应用">第三部分：实践应用</a><a href="#原书定位">原书定位</a></nav></details>
+<article class="note" id="content"><h1 id="第-31-章深度研读--一次风险看着很难接受放进一组决定时会怎样">第
+31 章深度研读 · 一次风险看着很难接受，放进一组决定时会怎样？</h1>
+<p><strong>原书篇章</strong>　《思考，快与慢》第 31 章《风险策略》</p>
+<p><a href="../chapter-31.html">对应中文阅读页</a> · <a href="./index.html">研读目录</a></p>
+<h2 id="第一部分深度讲解">第一部分：深度讲解</h2>
+<h3 id="一次一个看和一起看哪些事实会变">一次一个看和一起看，哪些事实会变？</h3>
+<p>把一项新功能的试验单独放上谈判桌，大家只想到这一次失败要重做。如果团队一年有十次各自能撤回的小试验，结果并不完全依赖同一个外部条件。决定可以同时看成功机会、整体成本上限和学习成果。<strong>窄框架</strong>把这一项拿出来决定，<strong>宽框架</strong>把它放进相应的组合和期间。合并的好处是让可对冲的波动和共同成本可见。若故障来自同一家上游，所有试验会同时失败，组合的风险改善就不同了。</p>
+<p>原书借 Samuelson 的问题演示：有人拒绝一次各半机会赚 200 或亏 100
+的赌局，却愿意考虑一长串同样的赌局。两次独立进行，模拟三种净结果是
++400（25%）、+100（50%）、−200（25%）。单次损失概率是 50%，两次相加跌为
+25%，最差损失却从 100 变成
+200。看组合能发现损失机会与损失上限可以往不同方向变化。若两次完全同进同出，仍有一半机会承受两次损失。愿承担多少还受预算和退出选项限制。</p>
+<p><img src="./assets/chapter-31-diagram-01.svg" alt="两次独立选择的结果分布"></p>
+<h3 id="风险策略应提前说清什么">风险策略应提前说清什么？</h3>
+<p>风险策略是一类决策的预先原则。团队可以约定隔离环境、小样本和明确暂停点。每次只花很小的可承受成本，先让一组试验产生信息，再根据已知结果决定下一批。规则还需标出需独立审查的情形。比如涉及生产隐私和系统稳定时，全部小试验可能共用一项失效机制，需核对组合暴露。Benartzi
+与 Thaler
+的短视损失厌恶模型把关注周期和损失厌恶放在一起，说明频繁看独立波动如何影响偏好。它是解释历史金融现象的模型。拿来设计业务决策，重点是选择符合实际后果的观察期间和预算边界。<a href="https://doi.org/10.2307/2118511">短视损失厌恶研究</a></p>
+<h2 id="第二部分知识总结">第二部分：知识总结</h2>
+<ul>
+<li>看风险组合时，同时查相关性、最差后果、兑现时点与承受能力。</li>
+<li>宽框架不要求接受不适合的单项，也不消除共同失效。</li>
+<li>事先定试验预算、检查周期和停止条件，能够留下学习反馈。</li>
+</ul>
+<h2 id="第三部分实践应用">第三部分：实践应用</h2>
+<h3 id="练习一--五个小试验能否分散风险">练习一 ·
+五个小试验能否分散风险？</h3>
+<p>五个验证项目都依赖同一家新接口。每个单独损失不大，怎样算这组风险？</p>
+<details>
+<summary>展开参考思路</summary>
+
+<p>分出共同风险和各自的额外成本。模拟接口同时失效时总工时、客户影响、恢复方案。若共同风险压过收益，可以分别拿不同实现验证，或减少同一时间的投入。</p>
+</details>
+
+<h3 id="练习二--给一个月的试验写规则">练习二 · 给一个月的试验写规则</h3>
+<p>你希望试三种获客方式。写下可共同管理的风险、单项停止条件和整组复盘时点。</p>
+<details>
+<summary>展开参考思路</summary>
+
+<p>固定每项的时间和金额上限，明确允许的公开范围和样本记录。预先写何时停止无反馈的做法，约定月底一起比较真实的接洽、试做和付费转化。若三项都依赖同一内容平台，另算共同覆盖限制。</p>
+</details>
+
+<h2 id="原书定位">原书定位</h2>
+<p>Daniel Kahneman，<em>Thinking, Fast and Slow</em>，Farrar, Straus and
+Giroux，2011 年版权 EPUB（9781429969352）。正文对应
+<code>OEBPS/9781429969352_ch31.xhtml</code>，重点位置为“Broad or
+Narrow?”、“Samuelson’s Problem”、“Risk Policies”。
+可在集中尾注按章名查研究出处。<a href="../author-notes.html">集中尾注</a> <a href="../original/README.md">原件信息</a></p>
+<p><a href="./chapter-30.html">上篇 · 罕见事件</a> · <a href="./index.html">研读目录</a> · <a href="./chapter-32.html">下篇 ·
+心理记账</a></p>
+</article>
+</main>
+</body>
+</html>

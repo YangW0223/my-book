@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="304" viewBox="0 0 540 304" role="img" aria-labelledby="title desc">
+<title id="title">琳达题要比较事件覆盖的范围</title>
+<desc id="desc">大框 A 是所有银行柜员。左侧小框是既是柜员又参与女性权益运动的人，右侧是其余柜员。左框的所有成员也在大框内。面积未按实际人数比例绘制。</desc>
+<rect x="1" y="1" width="538" height="302" rx="15" fill="#faf9f5" stroke="#dce4df"/>
+<rect x="22" y="59" width="496" height="160" rx="12" fill="#e2eef3" stroke="#8da9b6"/>
+<rect x="38" y="116" width="227" height="81" rx="10" fill="#e9e5f4" stroke="#9686a9"/>
+<rect x="275" y="116" width="227" height="81" rx="10" fill="#e3eee3" stroke="#91ab98"/>
+<g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#273d35">
+<text x="24" y="35" font-size="23" font-weight="700">琳达题要比较事件覆盖的范围</text>
+<text x="270" y="92" text-anchor="middle" font-size="22" font-weight="700">A　所有银行柜员</text>
+<text x="151" y="148" text-anchor="middle" font-size="20" font-weight="700">A 且 B</text>
+<text x="151" y="175" text-anchor="middle" font-size="16">柜员且参与女性权益运动</text>
+<text x="388" y="148" text-anchor="middle" font-size="20" font-weight="700">A 且非 B</text>
+<text x="388" y="175" text-anchor="middle" font-size="16">柜员且没有参与该活动</text>
+<text x="24" y="255" font-size="19" font-weight="700">左侧人群全部属于大框 A</text>
+<text x="24" y="282" font-size="16">因此合取事件的概率最多等于 A 的概率</text>
+</g>
+</svg>

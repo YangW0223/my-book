@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第 15
+章深度研读 · 描述更完整的选项，怎么可能概率反而更低？ · 深度研读</title>
+<link rel="stylesheet" href="../../shared/study-notes/study-notes.css">
+<script src="../../shared/study-notes/study-notes.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">跳至笔记正文</a>
+<header class="top"><nav aria-label="研读导航"><a href="../index.html">原书目录</a><a href="./index.html">研读目录</a><a href="chapter-15.md">Markdown 源文件</a></nav></header>
+<main class="layout">
+<details class="toc" open><summary>本篇目录</summary><nav aria-label="本篇目录"><a href="#第一部分深度讲解">第一部分：深度讲解</a><a href="#第二部分知识总结">第二部分：知识总结</a><a href="#第三部分实践应用">第三部分：实践应用</a><a href="#原书定位">原书定位</a></nav></details>
+<article class="note" id="content"><h1 id="第-15-章深度研读--描述更完整的选项怎么可能概率反而更低">第 15
+章深度研读 · 描述更完整的选项，怎么可能概率反而更低？</h1>
+<p><strong>原书篇章</strong>　《思考，快与慢》第 15
+章《琳达：少即是多》</p>
+<p><a href="../chapter-15.html">对应中文阅读页</a> · <a href="./index.html">研读目录</a></p>
+<h2 id="第一部分深度讲解">第一部分：深度讲解</h2>
+<h3 id="先画出符合选项的人再考虑谁看起来更像">先画出符合选项的人，再考虑谁看起来更像</h3>
+<p>原书虚构了琳达的履历。她关心社会议题，参加过相关活动。给出“琳达是银行柜员”和“琳达是银行柜员，并积极参与女性权益运动”，很多人觉得后一项更像她。书问概率时，先把两个选项放到同一个总体。所有“柜员而且参与运动”的人，也在“柜员”之中。第二个选项加了一项必要条件，只保留一部分情况。事件概率遵循
+P(A∩B) ≤ P(A)，不要求活动与职业彼此独立。</p>
+<p><img src="./assets/chapter-15-diagram-01.svg" alt="琳达题要比较事件覆盖的范围"></p>
+<p>你也可能把普通会话里的“是银行柜员”听成“是柜员但没有别的这些事”。如果听成了后一种，两个选项就是互不包含的两类，原概率比较不再适用。实验讨论包含措辞和听者怎样理解问题。Tversky
+与 Kahneman
+在多种题目中记录了合取判断，核心法则是确定的，特定措辞下一次错误究竟来自相似性、会话理解，还是两者都有，需要用更明确的指令区分。频数题可以先问“每百人有多少属于
+A，其中有多少也属于 B”。<a href="https://doi.org/10.1037/0033-295X.90.4.293">1983
+年合取研究</a></p>
+<h3 id="为什么加了东西有时还会降低评估">为什么加了东西，有时还会降低评估？</h3>
+<p>原书借用 Hsee
+的餐具实验。一个组合有较多完好的餐具并附若干破损品，另一个组合较少但都完好。分开看时，完好比例、整洁感容易用来评整个组合。把两套放在一起，看清共有和新增的餐具后，判断可能反过来。在没有处理破损的成本时，额外的可用餐具带来实物增量。若破损品的清理费、储运或安全要求改变了净价值，价值比较也会改变。这个例子帮助理解“代表印象和总量”的张力。概率的集合关系有严格数学约束，交易价值另需要写明成本。</p>
+<h2 id="第二部分知识总结">第二部分：知识总结</h2>
+<ul>
+<li>细节会提升情景的贴合感，同时缩小满足情景的范围。画出集合就能核对。</li>
+<li>先确定两项的语义能否互相包含。澄清会话默认假设后再谈合取。</li>
+<li>比较方案价值时拆出共有项、增量和增量成本。第 33
+章继续讨论评价方式如何改变偏好。</li>
+</ul>
+<h2 id="第三部分实践应用">第三部分：实践应用</h2>
+<h3 id="练习一--检查工程预测的合取">练习一 · 检查工程预测的合取</h3>
+<p>“按时完成并通过移动端验收”听起来比“按时完成”更符合这个成熟团队。哪项概率可以更高？</p>
+<details>
+<summary>展开参考思路</summary>
+
+<p>按时且通过验收包含在所有按时交付内。若 100 项里有 80 项按时，其中 64
+项同时通过验收，事件概率分别为 80% 和
+64%。认为合取更像这个团队，可以用于解释对团队的印象，概率关系仍按集合计算。</p>
+</details>
+
+<h3 id="练习二--价格方案加进了几个用不上的功能">练习二 ·
+价格方案加进了几个用不上的功能</h3>
+<p>方案 A 包含方案 B 的功能，还包含三项用不到的功能。是否由此一定判断 A
+更值？</p>
+<details>
+<summary>展开参考思路</summary>
+
+<p>要看价格、维护负担、退出方式和附加功能是否可关。若所需功能和服务完全相同，额外功能无成本，A
+至少能提供 B
+的用途。若新增条件增添培训负担，即使用不上也要付更多钱，净价值可以较低。</p>
+</details>
+
+<h2 id="原书定位">原书定位</h2>
+<p>Daniel Kahneman，<em>Thinking, Fast and Slow</em>，Farrar, Straus and
+Giroux，2011 年版权 EPUB（9781429969352）。正文对应
+<code>OEBPS/9781429969352_ch15.xhtml</code>，重点位置为“Linda: Less Is
+More”、“Less Is More, Sometimes Even In Joint Evaluation”、“Speaking of
+Less is More”。 可在集中尾注按章名查研究出处。<a href="../author-notes.html">集中尾注</a> <a href="../original/README.md">原件信息</a></p>
+<p><a href="./chapter-14.html">上篇 · 汤姆 W 的专业</a> · <a href="./index.html">研读目录</a> · <a href="./chapter-16.html">下篇 ·
+原因胜过统计</a></p>
+</article>
+</main>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第 8
+章深度研读 · 我们能一眼看出“平均什么样”，为什么常常算不出总量？ · 深度研读</title>
+<link rel="stylesheet" href="../../shared/study-notes/study-notes.css">
+<script src="../../shared/study-notes/study-notes.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">跳至笔记正文</a>
+<header class="top"><nav aria-label="研读导航"><a href="../index.html">原书目录</a><a href="./index.html">研读目录</a><a href="chapter-08.md">Markdown 源文件</a></nav></header>
+<main class="layout">
+<details class="toc" open><summary>本篇目录</summary><nav aria-label="本篇目录"><a href="#第一部分深度讲解">第一部分：深度讲解</a><a href="#第二部分知识总结">第二部分：知识总结</a><a href="#第三部分实践应用">第三部分：实践应用</a><a href="#原书定位">原书定位</a></nav></details>
+<article class="note" id="content"><h1 id="第-8-章深度研读--我们能一眼看出平均什么样为什么常常算不出总量">第 8
+章深度研读 · 我们能一眼看出“平均什么样”，为什么常常算不出总量？</h1>
+<p><strong>原书篇章</strong>　《思考，快与慢》第 8
+章《判断如何发生》</p>
+<p><a href="../chapter-8.html">对应中文阅读页</a> · <a href="./index.html">研读目录</a></p>
+<h2 id="第一部分深度讲解">第一部分：深度讲解</h2>
+<h3 id="平均像什么和总共有多少需要不同动作">平均像什么和总共有多少，需要不同动作</h3>
+<p>你扫一眼整排工作卡片，大概知道典型任务写得多复杂。要回答全部完成需多久，光知道典型大小还不够。原书让读者看一组线段，先估平均长度，再估总长度。平均值常有一个可立即作答的感觉。总长度要把条数与长度一起纳入。工作中“代表工单大约多久”是有用的初步印象，资源计划还需要各类别的数量、平均负荷与例外情况。可以先算总量，另外标出少量特别长的工作。这两个结果分别解决排期与风险问题。</p>
+<p><img src="./assets/chapter-08-diagram-01.svg" alt="同一组材料可以回答两种数量问题"></p>
+<h3 id="为什么能把惊人程度搬到另一条尺度">为什么能把“惊人程度”搬到另一条尺度？</h3>
+<p>你听说一个孩子很早就能流畅阅读，问他可能拿到多好的大学成绩，你可能立刻给出一个很高的等级。原书称为<strong>强度匹配</strong>：把一个尺度上“多突出”的感觉，搬到另一尺度上。这是比喻、打分和交流能够迅速展开的一种能力。拿它预测未来分数时，需要知道两个指标的实际关联和预测中间发生的事。如果关系弱或支持信息少，优秀的起点还有许多不同走向。第
+18 章会用均值回归说明如何让估计更稳。</p>
+<p>原书说系统 1
+还会进行一些任务没要求的判断，称为“心理散弹”。例如你本来只需了解候选人说了什么，对方的表情和语气也不足为奇地进入评价。Todorov
+等让人根据候选人照片评价能力，并用评分对照几个选举结果。面孔印象在该材料上与结果有关，这个指标没有衡量候选人的实际治理能力，也不能单靠它推断投票的因果机制。回到面试或方案评审，要保留对应目标的独立评分。<a href="https://pubmed.ncbi.nlm.nih.gov/15947187/">面孔印象和选举结果研究</a></p>
+<h2 id="第二部分知识总结">第二部分：知识总结</h2>
+<ul>
+<li>基本评估、原型和强度匹配能给快速判断和交流提供输入。</li>
+<li>需要加总时，显式保留条数或暴露量。把突出程度用于预测时，查实际关联和基础分布。</li>
+<li>记录被额外评估了什么，可以识别哪些印象进入了原本只评成果的任务。</li>
+</ul>
+<h2 id="第三部分实践应用">第三部分：实践应用</h2>
+<h3 id="练习一--哪个团队的日常和总负荷更重">练习一 ·
+哪个团队的日常和总负荷更重？</h3>
+<p>A 队做 10 件平均 4 工时的任务，B 队做 25 件平均 2
+工时的任务。谁的典型任务更大？谁承担的总工时更多？</p>
+<details>
+<summary>展开参考思路</summary>
+
+<p>A 的典型耗时更大，总量 40 工时。B 单件少一些，总量 50
+工时。若讨论哪个队需要更多人月、哪个队承担更复杂的任务，两种提问分别用总量和任务分布回答。</p>
+</details>
+
+<h3 id="练习二--给强度匹配一个反例">练习二 · 给强度匹配一个反例</h3>
+<p>有人说“他第一次演示非常惊艳，所以交付成功率应该是
+95%”。怎样把这个想法转成可检查的预测？</p>
+<details>
+<summary>展开参考思路</summary>
+
+<p>记录演示确实运行的场景，然后查它与过去交付成功的关系。再请对方演示迁移、失败恢复等被漏掉的路径。没有频率和可比案例时，95%
+代表感觉到的确定程度，无法校准为发生比例。</p>
+</details>
+
+<h2 id="原书定位">原书定位</h2>
+<p>Daniel Kahneman，<em>Thinking, Fast and Slow</em>，Farrar, Straus and
+Giroux，2011 年版权 EPUB（9781429969352）。正文对应
+<code>OEBPS/9781429969352_ch08.xhtml</code>，重点位置为“Basic
+Assessments”、“Sets and Prototypes”、“Intensity Matching”、“The Mental
+Shotgun”。 可在集中尾注按章名查研究出处。<a href="../author-notes.html">集中尾注</a> <a href="../original/README.md">原件信息</a></p>
+<p><a href="./chapter-07.html">上篇 · 仓促下结论的机器</a> · <a href="./index.html">研读目录</a> · <a href="./chapter-09.html">下篇 ·
+回答一个更容易的问题</a></p>
+</article>
+</main>
+</body>
+</html>

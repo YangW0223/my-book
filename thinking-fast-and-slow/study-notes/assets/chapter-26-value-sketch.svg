@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="322" viewBox="0 0 540 322" role="img" aria-labelledby="title desc">
+<title id="title">前景理论的价值函数示意</title>
+<desc id="desc">纵轴为主观价值，横轴为相对参照点的变化。曲线在零的两侧离参照越远越平，参照点附近损失侧较陡。曲线为解释示意，未拟合任何数据。</desc>
+<rect x="1" y="1" width="538" height="320" rx="15" fill="#faf9f5" stroke="#dce4df"/>
+<g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#273d35">
+<text x="22" y="36" font-size="23" font-weight="700">相对参照的变化与主观价值</text>
+<text x="214" y="75" font-size="17">主观价值增加</text>
+<text x="426" y="162" font-size="17">收益侧</text>
+<text x="47" y="162" font-size="17">损失侧</text>
+<text x="285" y="205" font-size="17">参照点</text>
+<text x="20" y="295" font-size="16">定性示意，损失侧在接近参照时通常较陡</text>
+</g>
+<path d="M45 176H495l-8 -5m8 5 -8 5M270 269V90l-5 8m5 -8 5 8" fill="none" stroke="#91a498" stroke-width="1.6"/>
+<path d="M64 254C160 252 230 224 270 176" fill="none" stroke="#a05937" stroke-width="4.5" stroke-linecap="round"/>
+<path d="M270 176C315 130 396 111 481 109" fill="none" stroke="#276d61" stroke-width="4.5" stroke-linecap="round"/>
+<circle cx="270" cy="176" r="4" fill="#283c34"/>
+</svg>

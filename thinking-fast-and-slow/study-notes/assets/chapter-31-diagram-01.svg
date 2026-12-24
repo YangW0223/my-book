@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="315" viewBox="0 0 540 315" role="img" aria-labelledby="title desc">
+<title id="title">两次独立选择的结果分布</title>
+<desc id="desc">两次都赢。+400，概率 25% / 一赢一输。+100，概率 50% 两次都输。−200，概率 25% 合看概率与上限。相对一次，净损概率下降而最差损失增加</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#526b64"/></marker></defs>
+<rect x="1" y="1" width="538" height="313" rx="15" fill="#faf9f5" stroke="#dce4df"/>
+<g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">
+<text x="18.0" y="35.0" font-size="23" fill="#273d35" text-anchor="start" font-weight="700">两次独立选择的结果分布</text>
+<rect x="18.0" y="63" width="246.0" height="70" rx="11" fill="#e2eef3"/>
+<text x="141.0" y="93.0" font-size="21" fill="#234a60" text-anchor="middle" font-weight="700">两次都赢</text>
+<text x="141.0" y="117.0" font-size="17" fill="#234a60" text-anchor="middle" font-weight="400">+400，概率 25%</text>
+<rect x="276.0" y="63" width="246.0" height="70" rx="11" fill="#e9e5f4"/>
+<text x="399.0" y="93.0" font-size="21" fill="#51436d" text-anchor="middle" font-weight="700">一赢一输</text>
+<text x="399.0" y="117.0" font-size="17" fill="#51436d" text-anchor="middle" font-weight="400">+100，概率 50%</text>
+<rect x="18.0" y="145" width="504.0" height="70" rx="11" fill="#e9e5f4"/>
+<text x="270.0" y="175.0" font-size="21" fill="#51436d" text-anchor="middle" font-weight="700">两次都输</text>
+<text x="270.0" y="199.0" font-size="17" fill="#51436d" text-anchor="middle" font-weight="400">−200，概率 25%</text>
+<rect x="18.0" y="227" width="504.0" height="70" rx="11" fill="#e3eee3"/>
+<text x="270.0" y="257.0" font-size="21" fill="#2e5847" text-anchor="middle" font-weight="700">合看概率与上限</text>
+<text x="270.0" y="281.0" font-size="17" fill="#2e5847" text-anchor="middle" font-weight="400">相对一次，净损概率下降而最差损失增加</text>
+</g>
+</svg>

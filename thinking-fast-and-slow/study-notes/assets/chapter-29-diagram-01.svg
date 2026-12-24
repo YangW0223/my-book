@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="233" viewBox="0 0 540 233" role="img" aria-labelledby="title desc">
+<title id="title">典型四重模式中的四项选择</title>
+<desc id="desc">高概率收益。常愿保住确定收益 / 高概率损失。常愿冒险避免确定损失 低概率收益。罕见收益令人愿意试 / 低概率损失。愿付代价去掉灾难风险</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#526b64"/></marker></defs>
+<rect x="1" y="1" width="538" height="231" rx="15" fill="#faf9f5" stroke="#dce4df"/>
+<g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">
+<text x="18.0" y="35.0" font-size="23" fill="#273d35" text-anchor="start" font-weight="700">典型四重模式中的四项选择</text>
+<rect x="18.0" y="63" width="246.0" height="70" rx="11" fill="#e2eef3"/>
+<text x="141.0" y="93.0" font-size="21" fill="#234a60" text-anchor="middle" font-weight="700">高概率收益</text>
+<text x="141.0" y="117.0" font-size="17" fill="#234a60" text-anchor="middle" font-weight="400">常愿保住确定收益</text>
+<rect x="276.0" y="63" width="246.0" height="70" rx="11" fill="#e9e5f4"/>
+<text x="399.0" y="93.0" font-size="21" fill="#51436d" text-anchor="middle" font-weight="700">高概率损失</text>
+<text x="399.0" y="117.0" font-size="17" fill="#51436d" text-anchor="middle" font-weight="400">常愿冒险避免确定损失</text>
+<rect x="18.0" y="145" width="246.0" height="70" rx="11" fill="#e9e5f4"/>
+<text x="141.0" y="175.0" font-size="21" fill="#51436d" text-anchor="middle" font-weight="700">低概率收益</text>
+<text x="141.0" y="199.0" font-size="17" fill="#51436d" text-anchor="middle" font-weight="400">罕见收益令人愿意试</text>
+<rect x="276.0" y="145" width="246.0" height="70" rx="11" fill="#e3eee3"/>
+<text x="399.0" y="175.0" font-size="21" fill="#2e5847" text-anchor="middle" font-weight="700">低概率损失</text>
+<text x="399.0" y="199.0" font-size="17" fill="#2e5847" text-anchor="middle" font-weight="400">愿付代价去掉灾难风险</text>
+</g>
+</svg>

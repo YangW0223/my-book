@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第
+30 章深度研读 ·
+同一个罕见事件，为什么听人描述和自己试过，会给出不同判断？ · 深度研读</title>
+<link rel="stylesheet" href="../../shared/study-notes/study-notes.css">
+<script src="../../shared/study-notes/study-notes.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">跳至笔记正文</a>
+<header class="top"><nav aria-label="研读导航"><a href="../index.html">原书目录</a><a href="./index.html">研读目录</a><a href="chapter-30.md">Markdown 源文件</a></nav></header>
+<main class="layout">
+<details class="toc" open><summary>本篇目录</summary><nav aria-label="本篇目录"><a href="#第一部分深度讲解">第一部分：深度讲解</a><a href="#第二部分知识总结">第二部分：知识总结</a><a href="#第三部分实践应用">第三部分：实践应用</a><a href="#原书定位">原书定位</a></nav></details>
+<article class="note" id="content"><h1 id="第-30-章深度研读--同一个罕见事件为什么听人描述和自己试过会给出不同判断">第
+30 章深度研读 ·
+同一个罕见事件，为什么听人描述和自己试过，会给出不同判断？</h1>
+<p><strong>原书篇章</strong>　《思考，快与慢》第 30 章《罕见事件》</p>
+<p><a href="../chapter-30.html">对应中文阅读页</a> · <a href="./index.html">研读目录</a></p>
+<h2 id="第一部分深度讲解">第一部分：深度讲解</h2>
+<h3 id="把会多常见和我多在乎分别问出来">把“会多常见”和“我多在乎”分别问出来</h3>
+<p>一个故障画面特别具体，大家可能把发生率想高一些。也可能都知道它少见，但不愿意承担一次巨额损失。前者叫<strong>高估概率</strong>，需要用真实发生次数和所有暴露机会核对。后者是<strong>决策中赋予过大或较大的分量</strong>，要看替代成本、实际风险承受能力和各方偏好。两者能同时出现，检查方式不同。书中举两罐彩球，10
+颗有 1 颗中奖，100 颗有 8
+颗中奖。只看中奖球数会觉得后罐更好，换成全罐比例就是 10% 对
+8%。把分子和分母写在一起，比较才有同一单位。</p>
+<p><img src="./assets/chapter-30-diagram-01.svg" alt="同一组罕见后果的两种学习条件"></p>
+<h3 id="为什么自己试过十次无故障仍有可能忘掉罕见情形">为什么自己试过十次无故障，仍有可能忘掉罕见情形？</h3>
+<p>Hertwig
+等比较按文字描述选择和先通过抽样学习再选择。在描述条件里，小概率后果可以很突出。在按经验选择时，由于样本通常有限，罕见结果可能完全没出现，近期样本也会影响选择。研究发现两类条件下小概率后果的作用可呈不同方向。并非所有经验学习都忽视罕见情形。一旦抽到难忘的罕见案例，或经过大量独立观察，估计可能改变。实验把选择差异与信息获得方式相联系，具体差距还要结合样本量、过程与反馈。<a href="https://pubmed.ncbi.nlm.nih.gov/15270998/">描述与经验实验</a></p>
+<p>真实工作可并用两个视角。团队试迁移十次都顺利，知道一般流程大体可行。仍需故意覆盖断电、上传中断或权限配置冲突等低频但代价高的条件，用演练补齐经验缺口。反过来，收到一次严重报错的截屏，也要收集分母、影响面和恢复能力，控制对单一故事的高估。</p>
+<h2 id="第二部分知识总结">第二部分：知识总结</h2>
+<ul>
+<li>估概率要写分子、分母、期间与观察方法。评后果还需看影响和代价。</li>
+<li>文字描述会使罕见结果显眼，少量抽样则可能没遇到它。两种信息可相互补足。</li>
+<li>一个总印象不足以覆盖稀有失败。主动替真实决定加一条罕见条件的核验。</li>
+</ul>
+<h2 id="第三部分实践应用">第三部分：实践应用</h2>
+<h3 id="练习一--在相同分母下比较两条信息">练习一 ·
+在相同分母下比较两条信息</h3>
+<p>工具 A 每 20 次出现 1 次错误，B 每 200 次出现 8
+次。哪项报告中的比例小？接下来问什么？</p>
+<details>
+<summary>展开参考思路</summary>
+
+<p>A 为 5%，B 为
+4%。再问两类错误定义、样本期间、影响用户有多重、能否恢复。差距很小且样本不同，先保留波动和任务条件，避免被“8
+次比 1 次多”带走。</p>
+</details>
+
+<h3 id="练习二--第十一批前还要查什么">练习二 ·
+第十一批前还要查什么？</h3>
+<p>十次正常数据切换都没问题，客户要安排全量迁移。写两项历史经验之外的验证。</p>
+<details>
+<summary>展开参考思路</summary>
+
+<p>演练中途失败后重启，核对是否重复写入；比较一份有特殊权限和格式的旧数据批次，确认异常能定位并完整回滚。在使用分阶段上线时，还需设判断阈值和回退负责人。</p>
+</details>
+
+<h2 id="原书定位">原书定位</h2>
+<p>Daniel Kahneman，<em>Thinking, Fast and Slow</em>，Farrar, Straus and
+Giroux，2011 年版权 EPUB（9781429969352）。正文对应
+<code>OEBPS/9781429969352_ch30.xhtml</code>，重点位置为“Overestimation
+and Overweighting”、“Vivid Outcomes”、“Vivid Probabilities”、“Decisions
+from Global Impressions”。 可在集中尾注按章名查研究出处。<a href="../author-notes.html">集中尾注</a> <a href="../original/README.md">原件信息</a></p>
+<p><a href="./chapter-29.html">上篇 · 四重模式</a> · <a href="./index.html">研读目录</a> · <a href="./chapter-31.html">下篇 ·
+风险策略</a></p>
+</article>
+</main>
+</body>
+</html>
